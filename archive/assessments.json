@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T20:00:27Z",
+"updated_at": "2026-12-16T20:20:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6748,6 +6748,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T20:00:27Z"
+}
+},
+"ce19525d131f": {
+"hash": "a17e6313e6f2794e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AtomVie Global Radiopharma 为 Actithera 的镥-177 放射治疗药物 ACT319 交付首例临床用剂量，用于 1/2 期临床试验",
+"summary_zh": "该新闻稿仅宣布 AtomVie 已完成 Actithera 放射性药物 ACT319（镥-177 标记的放射治疗药物）首例临床用剂量的生产与交付，以支持其 1/2 期临床试验的开展。文中没有披露受试者、靶点或临床结果数据。这属于产业链/生产能力里程碑公告，而不是疗效或安全性的研究结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有企业新闻稿形式的“首例临床剂量交付”信息，既无试验设计细节，也无效力或安全性结果，无法判断任何临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于药企/合同生产方的里程碑公告，未提供任何原始试验数据、终点或统计信息，因此不能作为循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该公告仅说明供应和首次施用的能力已就绪；相对于现有标准治疗，未新增任何疗效或安全性证据，只有后续试验报告产生后才可能贡献证据。",
+"key_points": [
+"AtomVie 为 Actithera 的 ACT319（镥-177 放射治疗药物）完成首例临床剂量交付。",
+"用于一项 1/2 期临床试验；公告未披露靶点、适应证、样本量或任何结果。",
+"这是供应和生产方面的里程碑，不是临床疗效或安全性数据。"
+],
+"limitations": [
+"仅有企业新闻稿来源，未经同行评议，也未提供试验注册号或方案细节。",
+"没有终点数据，也没有不良事件信息；临床价值仍完全未知。",
+"镥-177 放射配体治疗领域已有既有多项证据；本品能否带来增量价值仍需以试验数据验证。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T20:20:34Z"
 }
 }
 }

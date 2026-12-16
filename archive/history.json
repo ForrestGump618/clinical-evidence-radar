@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T20:10:15Z",
+ "updated_at": "2026-12-16T20:20:25Z",
  "items": {
+  "ce19525d131f": {
+   "title": "AtomVie Global Radiopharma livre la première dose clinique d'ACT319, radiothérapeutique au lutétium-177 d'Actithera, pour un essai clinique de phase 1/2",
+   "title_zh": "AtomVie Global Radiopharma 为 Actithera 的镥-177 放射治疗药物 ACT319 交付首例临床用剂量，用于 1/2 期临床试验",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T20:05:00Z",
+   "first_seen_at": "2026-12-16T20:20:25Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/atomvie-global-radiopharma-livre-la-premiere-dose-clinique-dact319-radiotherapeutique-au-lutetium-177-dactithera-pour-un-essai-clinique-de-phase-12-302969796.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cef442098dbe": {
    "title": "Trua Senior Living Locators Expands to Northeast Ohio",
    "title_zh": "Trua Senior Living Locators 业务扩展至俄亥俄州东北部",
