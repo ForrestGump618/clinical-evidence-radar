@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-16T10:30:14Z",
+"updated_at": "2026-12-16T10:40:25Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -10,10 +10,10 @@
 "status": "ok",
 "fetched": 18,
 "error": "",
-"duration_ms": 279,
+"duration_ms": 205,
 "count": 18,
 "retained": 18,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -24,10 +24,10 @@
 "status": "ok",
 "fetched": 10,
 "error": "",
-"duration_ms": 297,
+"duration_ms": 210,
 "count": 10,
 "retained": 10,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -38,10 +38,10 @@
 "status": "ok",
 "fetched": 18,
 "error": "",
-"duration_ms": 2695,
+"duration_ms": 2890,
 "count": 18,
 "retained": 18,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -52,10 +52,10 @@
 "status": "ok",
 "fetched": 18,
 "error": "",
-"duration_ms": 735,
+"duration_ms": 991,
 "count": 18,
 "retained": 11,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "ctis_trials",
@@ -66,10 +66,10 @@
 "status": "ok",
 "fetched": 10,
 "error": "",
-"duration_ms": 1450,
+"duration_ms": 1707,
 "count": 10,
 "retained": 10,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "ctgov_china",
@@ -80,10 +80,10 @@
 "status": "ok",
 "fetched": 10,
 "error": "",
-"duration_ms": 315,
+"duration_ms": 218,
 "count": 10,
 "retained": 7,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -94,10 +94,10 @@
 "status": "ok",
 "fetched": 10,
 "error": "",
-"duration_ms": 2613,
+"duration_ms": 2964,
 "count": 10,
 "retained": 7,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "asco_post_conferences",
@@ -108,10 +108,10 @@
 "status": "ok",
 "fetched": 21,
 "error": "",
-"duration_ms": 316,
+"duration_ms": 553,
 "count": 21,
 "retained": 21,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "pharma_news",
@@ -122,10 +122,10 @@
 "status": "ok",
 "fetched": 24,
 "error": "",
-"duration_ms": 448,
+"duration_ms": 493,
 "count": 24,
 "retained": 36,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "drug_regulators",
@@ -136,10 +136,10 @@
 "status": "ok",
 "fetched": 8,
 "error": "",
-"duration_ms": 212,
+"duration_ms": 130,
 "count": 8,
 "retained": 8,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "tech_blogs",
@@ -150,10 +150,10 @@
 "status": "ok",
 "fetched": 13,
 "error": "",
-"duration_ms": 2308,
+"duration_ms": 2266,
 "count": 13,
 "retained": 13,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 },
 {
 "id": "wechat_clinical",
@@ -164,10 +164,10 @@
 "status": "ok",
 "fetched": 9,
 "error": "",
-"duration_ms": 564,
+"duration_ms": 679,
 "count": 9,
 "retained": 9,
-"last_success_at": "2026-12-16T10:30:14Z"
+"last_success_at": "2026-12-16T10:40:25Z"
 }
 ]
 }
