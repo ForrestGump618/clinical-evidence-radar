@@ -1,0 +1,34 @@
+# 临床证据雷达 · Clinical Evidence Radar
+
+追踪关键临床试验结果与权威机构最新临床指南的独立静态站点，部署为博客子页面：
+
+https://forrestgump618.github.io/clinical-evidence-radar/
+
+## 功能
+
+- **临床试验**：ClinicalTrials.gov API v2 的 II/III 期近期公开结果（18 条）+ 关键 III 期在研试验（10 条）。
+- **临床指南**：PubMed E-utilities 最新 guideline / practice guideline / consensus 文献 + WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构指南检索。
+- **医学学科**：19 个学科（含综合/其他），自动规则分类并在首页、全部记录、学科页展示；可按学科和证据价值筛选。
+- **结果明确性**：AI 判断 clear / moderate / unclear / pending 并给出理由。
+- **证据价值**：AI 给出 practice_changing / high / moderate / low / insufficient 与 0–100 分及理由。
+- **是否新增证据**：yes / no / uncertain 及对照既有证据的理由。
+- **中文速读**：AI 同步输出中文标题与要点摘要；卡片、列表、详情页均可显示。
+- **规则预评**：未完成 AI 评估时显示明确的规则预评，不把规则分当 AI 分；后台按内容哈希缓存，每轮补评。
+- **读者讨论**：Utterances + GitHub Issues；阅读评论无需后端，写入需 GitHub 登录和仓库一次性安装 Utterances App。
+- **继承科研站点的优秀交互**：扁平浅色界面、暗色主题、自定义指针与点击微环、搜索（⌘K）、本地收藏、加载更多保持滚动位置、学科横栏鼠标边缘自动滚动、来源健康状态、开放 JSON/llms.txt、GitHub Actions 自动更新、浏览器版本轮询。
+
+## 数据与安全
+
+- DeepSeek API Key 仅通过 GitHub Actions Secret `DEEPSEEK_API_KEY` 注入，从未写进仓库；模型 `deepseek-flash`。
+- AI 评估缓存位于 `archive/assessments.json`；长期目录在 `archive/history.json`；首次发现记忆在 `state/seen.json`。
+- 更新流程：Actions 采集 → 规则分类 → AI/规则预评 → 生成静态 `dist/` → 机器人提交状态/缓存 → GitHub Pages 发布。页面每 60 秒检查 `data/meta.json` 版本并静默切换。
+- 本页面只做研究信息追踪与 AI 预评，不构成医疗建议。
+
+## 本地运行
+
+```bash
+pip install -r requirements.txt
+python scripts/refresh.py --dist dist --state state --archive archive
+python -m http.server 8790 --directory dist
+```
+

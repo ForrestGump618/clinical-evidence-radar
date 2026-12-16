@@ -1,0 +1,61 @@
+{
+"updated_at": "2026-12-16T07:26:53Z",
+"sources": [
+{
+"id": "ctgov_results",
+"name": "ClinicalTrials.gov · 近期结果",
+"kind": "trial_registry",
+"homepage": "https://clinicaltrials.gov/",
+"method": "ClinicalTrials.gov API v2：II/III 期、已公开结果，按结果首次发布日期倒序",
+"status": "ok",
+"fetched": 18,
+"error": "",
+"duration_ms": 1719,
+"count": 18,
+"retained": 18,
+"last_success_at": "2026-12-16T07:26:53Z"
+},
+{
+"id": "ctgov_ongoing",
+"name": "ClinicalTrials.gov · 关键在研试验",
+"kind": "trial_registry",
+"homepage": "https://clinicaltrials.gov/",
+"method": "ClinicalTrials.gov API v2：III 期、招募中/进行中、入组≥80 的关键试验",
+"status": "ok",
+"fetched": 10,
+"error": "",
+"duration_ms": 1359,
+"count": 10,
+"retained": 10,
+"last_success_at": "2026-12-16T07:26:53Z"
+},
+{
+"id": "pubmed_guidelines",
+"name": "PubMed · 最新临床指南",
+"kind": "guideline_index",
+"homepage": "https://pubmed.ncbi.nlm.nih.gov/",
+"method": "PubMed E-utilities：近 120 天 guideline / practice guideline / consensus 文献",
+"status": "ok",
+"fetched": 18,
+"error": "",
+"duration_ms": 4828,
+"count": 18,
+"retained": 18,
+"last_success_at": "2026-12-16T07:26:53Z"
+},
+{
+"id": "pubmed_authoritative_guidelines",
+"name": "PubMed · 权威机构指南",
+"kind": "guideline_index",
+"homepage": "https://pubmed.ncbi.nlm.nih.gov/",
+"method": "PubMed E-utilities：WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等机构近 150 天指南/共识",
+"status": "ok",
+"fetched": 18,
+"error": "",
+"duration_ms": 2311,
+"count": 18,
+"retained": 11,
+"last_success_at": "2026-12-16T07:26:53Z"
+}
+]
+}

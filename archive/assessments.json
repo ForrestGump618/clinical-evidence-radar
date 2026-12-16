@@ -1,0 +1,62 @@
+{
+"version": 1,
+"updated_at": "2026-12-16T07:27:08Z",
+"items": {
+"cee6c2e83638": {
+"hash": "2ce8cbfb45999a28",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "KRT-232（MDM2抑制剂）联合acalabrutinib治疗复发/难治性DLBCL或CLL的I/II期研究",
+"summary_zh": "该I/II期研究评估口服MDM2抑制剂KRT-232联合BTK抑制剂acalabrutinib在49例复发/难治性DLBCL或CLL成人患者中的安全性与疗效，登记状态为已完成并已录入结果。已公布的主要终点数据仅为各剂量组的完全缓解（CR）人数：DLBCL队列4个组分别为0、1、0、2，CLL队列3个组分别为0、4、0，未给出分母、百分比或统计分析。整体上完全缓解例数极少、各组样本量很小，属于早期探索性信号。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "结果表仅列出各组的CR绝对例数（无分母、无百分比、无置信区间），也未提供安全性结果、缓解持续时间或任何组间统计比较；因此无法判断缓解率高低或剂量-效应关系。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "属单臂、非随机的早期（I/II期）剂量探索研究，样本量仅49例，多个亚组仅数例，已报告的CR例数很少且无对照，只能提示该联合方案活性有限，不能确立疗效。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "MDM2抑制剂联合BTK抑制剂是新颖组合，可能为后续研究提供早期耐受性与活性线索，但当前仅有登记平台上的分散计数，缺乏可解读的疗效与安全性数据，尚不足以构成相对于现有复发/难治性B细胞淋巴瘤治疗的新证据。",
+"key_points": [
+"I/II期、49例、已完成并录入结果的KRT-232+acalabrutinib联合治疗研究。",
+"DLBCL队列各组CR例数0–2例，CLL队列各组CR/CRi 0–4例，完全缓解例数少。",
+"仅提供原始计数，未报告缓解率、安全性与生存结局。"
+],
+"limitations": [
+"只有每组绝对例数，缺少分母、置信区间和统计分析，无法计算可解释缓解率。",
+"无对照组、随机化，早期阶段且各队列样本量极小，结果易受偶然性影响。",
+"仅来自ClinicalTrials.gov登记结果，未经同行评议完整报告；安全性数据未提供。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T07:27:08Z"
+}
+},
+"ce8b9d681a62": {
+"hash": "d1670af45e0ba5ca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Daratumumab联合ixazomib、pomalidomide和dexamethasone作为复发/难治性多发性骨髓瘤挽救治疗的II期研究",
+"summary_zh": "该单臂II期研究（计划入组54例）在复发/难治性多发性骨髓瘤中评估Daratumumab+ixazomib+pomalidomide+dexamethasone的总体缓解率与安全性，登记状态为已终止，且已录入结果。结果中总体缓解率数值为38，Grade 2–5治疗相关不良事件数为42，但均未标注单位、分母或置信区间。研究终止原因未在登记信息中说明。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "试验标记为Terminated但未给出终止原因；ORR数值38究竟是38%还是38例无法从登记信息确认（n=54），且无置信区间、无统计分析，安全事件同样缺少分母与严重程度分布，结论方向不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "单臂II期研究且提前终止、样本量有限，主要终点数值定义与分母不清，无对照或统计检验；即使在四药联合方案中提示一定活性，也只能作为假设性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "Daratumumab+免疫调节剂+蛋白酶体抑制剂的组合已有类似方案（如Dara-Pd）数据，此项单臂研究若ORR与安全性可核实，可属验证性证据；但因提前终止且数值表述含糊，目前不能认定其新增可靠证据。",
+"key_points": [
+"单臂II期、计划54例、状态为已终止的复发/难治性MM四药联合研究。",
+"登记结果显示ORR数值38、Grade 2–5不良事件42例次/例，但单位与分母未明确。",
+"终止原因与统计细节缺失，无法据此判断该方案的净临床获益。"
+],
+"limitations": [
+"试验提前终止且未说明原因，可能影响结果代表性并带来选择/报告偏倚。",
+"主要终点数值（38）缺乏单位、分母和置信区间，无法判断是缓解率还是缓解例数。",
+"单臂设计、无对照，仅来自登记平台，未见同行评议完整报告。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T07:27:08Z"
+}
+}
+}
+}

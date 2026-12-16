@@ -1,0 +1,239 @@
+from __future__ import annotations
+
+import hashlib
+import json
+import shutil
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any, Callable
+
+from .assess import assess_and_attach
+from .config import (BEIJING, SITE_DESCRIPTION, SITE_NAME, SITE_SUBTITLE, SITE_TITLE, SITE_URL, VERSION,
+                     iso, local_dt, parse_iso, read_json, write_json)
+from .sources import (collect_guidelines_authoritative, collect_guidelines_broad, collect_trial_ongoing,
+                      collect_trial_results, make_session)
+from .taxonomy import SPECIALTIES, classify_specialty, specialty_meta
+
+SOURCE_DEFS: list[dict[str, Any]] = [
+    {"id": "ctgov_results", "name": "ClinicalTrials.gov · 近期结果", "kind": "trial_registry", "homepage": "https://clinicaltrials.gov/",
+     "method": "ClinicalTrials.gov API v2：II/III 期、已公开结果，按结果首次发布日期倒序", "fetcher": collect_trial_results},
+    {"id": "ctgov_ongoing", "name": "ClinicalTrials.gov · 关键在研试验", "kind": "trial_registry", "homepage": "https://clinicaltrials.gov/",
+     "method": "ClinicalTrials.gov API v2：III 期、招募中/进行中、入组≥80 的关键试验", "fetcher": collect_trial_ongoing},
+    {"id": "pubmed_guidelines", "name": "PubMed · 最新临床指南", "kind": "guideline_index", "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
+     "method": "PubMed E-utilities：近 120 天 guideline / practice guideline / consensus 文献", "fetcher": collect_guidelines_broad},
+    {"id": "pubmed_authoritative_guidelines", "name": "PubMed · 权威机构指南", "kind": "guideline_index", "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
+     "method": "PubMed E-utilities：WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等机构近 150 天指南/共识", "fetcher": collect_guidelines_authoritative},
+]
+
+
+def _source_meta(d: dict[str, Any]) -> dict[str, Any]:
+    return {k: d[k] for k in ("id", "name", "kind", "homepage", "method")}
+
+
+def fetch_all(now: datetime, verbose: bool = True) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    def run(defn: dict[str, Any]) -> tuple[str, list[dict[str, Any]], dict[str, Any]]:
+        started = time.monotonic()
+        try:
+            s = make_session()
+            try:
+                rows = defn["fetcher"](s, now)
+            finally:
+                s.close()
+            return defn["id"], rows, {"status": "ok", "fetched": len(rows), "error": "", "duration_ms": int((time.monotonic() - started) * 1000)}
+        except Exception as exc:
+            msg = f"{type(exc).__name__}: {str(exc)[:180]}"
+            return defn["id"], [], {"status": "error", "fetched": 0, "error": msg, "duration_ms": int((time.monotonic() - started) * 1000)}
+    results: dict[str, tuple[list[dict[str, Any]], dict[str, Any]]] = {}
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        futures = [ex.submit(run, d) for d in SOURCE_DEFS]
+        for f in as_completed(futures):
+            sid, rows, info = f.result()
+            results[sid] = (rows, info)
+            if verbose:
+                print(f"[ce] {sid}: {info['status']} {info['fetched']} records ({info['duration_ms']}ms)" + (f" {info['error']}" if info["error"] else ""), flush=True)
+    all_rows: list[dict[str, Any]] = []
+    health: list[dict[str, Any]] = []
+    for d in SOURCE_DEFS:
+        rows, info = results.get(d["id"], ([], {"status": "error", "fetched": 0, "error": "no result", "duration_ms": 0}))
+        all_rows.extend(rows)
+        health.append({**_source_meta(d), **info, "count": info["fetched"]})
+    return all_rows, health
+
+
+def item_id(item: dict[str, Any]) -> str:
+    return "ce" + hashlib.sha1(str(item.get("external_id") or item.get("title") or "unknown").encode("utf-8")).hexdigest()[:10]
+
+
+def normalize_and_merge(raw: list[dict[str, Any]], *, seen_prev: dict[str, Any], now: datetime) -> list[dict[str, Any]]:
+    # Latest record wins, while preserving first_seen and provenance.
+    by_key: dict[str, dict[str, Any]] = {}
+    for row in raw:
+        ext = str(row.get("external_id") or "").strip()
+        if not ext:
+            continue
+        item = dict(row)
+        item["id"] = item_id(item)
+        dt = parse_iso(item.get("published_at"))
+        if not dt:
+            continue
+        # PubMed issue dates can be ahead of electronic availability; clamp far future dates.
+        if dt > now + timedelta(days=14):
+            dt = now.replace(hour=0, minute=0, second=0, microsecond=0)
+            item["published_at"] = iso(dt)
+        if dt < now - timedelta(days=240):
+            continue
+        old = by_key.get(ext)
+        if old is None or (item.get("published_at") or "") > (old.get("published_at") or ""):
+            if old:
+                item["sources"] = list({*(old.get("sources") or []), *(item.get("sources") or [])})
+            by_key[ext] = item
+    out: list[dict[str, Any]] = []
+    for item in by_key.values():
+        old_seen = (seen_prev.get("items") or {}).get(item["id"]) if isinstance(seen_prev, dict) else None
+        item["first_seen_at"] = (old_seen or {}).get("first_seen") or iso(now)
+        # one logical record, may be indexed by multiple databases; retain one primary provenance.
+        item["sources"] = item.get("sources") or [{"source": item.get("source"), "source_name": item.get("source_name"), "url": item.get("url")}]
+        text = "\n".join([item.get("title") or "", item.get("summary_en") or "", item.get("abstract") or "",
+                          " ".join(item.get("conditions") or []), " ".join(item.get("interventions") or []),
+                          item.get("venue") or "", item.get("organization") or ""])
+        sid, conf = classify_specialty(text)
+        item["specialty_id"] = sid
+        item["specialty_confidence"] = conf
+        item.update({k: v for k, v in specialty_meta(sid).items() if k in ("name", "short", "color")})
+        item["specialty_name"] = item.pop("name")
+        item["specialty_short"] = item.pop("short")
+        item["specialty_color"] = item.pop("color")
+        # Keep only fields useful for the public API and the LLM prompt.
+        item.pop("summary_en", None) if False else None
+        out.append(item)
+    out.sort(key=lambda x: (x.get("published_at") or "", x.get("id") or ""), reverse=True)
+    return out
+
+
+def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: list[dict[str, Any]], previous_seen: dict[str, Any],
+                   previous_health: list[dict[str, Any]], archive_dir: Path, verbose: bool = True) -> dict[str, Any]:
+    items = normalize_and_merge(raw_items, seen_prev=previous_seen, now=now)
+    assess_counts = assess_and_attach(items, archive_dir)
+    prev_h = {x.get("id"): x for x in previous_health or [] if isinstance(x, dict)}
+    now_s = iso(now)
+    for s in health:
+        s["retained"] = sum(1 for it in items if (it.get("source") == s["id"]) or any(src.get("source") == s["id"] for src in it.get("sources") or []))
+        prev = prev_h.get(s["id"], {})
+        s["last_success_at"] = now_s if s["status"] == "ok" else prev.get("last_success_at")
+    errors = [{"source": s["id"], "name": s["name"], "error": s["error"]} for s in health if s["status"] != "ok" and s.get("error")]
+    status = "ok" if not errors else ("partial" if items else "failed")
+    # Track source provenance on merged records.
+    for it in items:
+        entry = {"source": it.get("source"), "source_name": it.get("source_name"), "url": it.get("url")}
+        if not any(x.get("source") == entry["source"] for x in it.get("sources") or []):
+            it["sources"] = [entry] + list(it.get("sources") or [])
+    # specialty stats
+    spec_meta: list[dict[str, Any]] = []
+    all_specs = [{**s} for s in SPECIALTIES] + [{"id": "general", "name": "综合 / 其他", "short": "综合", "color": "#64748b"}]
+    for s in all_specs:
+        pool = [i for i in items if i.get("specialty_id") == s["id"]]
+        pool_sorted = sorted(pool, key=lambda x: (x.get("assessment", {}).get("evidence_value_score") or 0, x.get("published_at") or ""), reverse=True)
+        spec_meta.append({
+            "id": s["id"], "name": s["name"], "short": s["short"], "color": s["color"],
+            "count": len(pool), "trials": sum(1 for x in pool if x.get("item_type") == "trial"),
+            "guidelines": sum(1 for x in pool if x.get("item_type") == "guideline"),
+            "high_value": sum(1 for x in pool if x.get("assessment", {}).get("evidence_value_level") in ("practice_changing", "high")),
+            "today_count": sum(1 for x in pool if (parse_iso(x.get("first_seen_at")) or now).astimezone(BEIJING).date() == local_dt(now).date()),
+            "latest_title": pool_sorted[0].get("assessment", {}).get("title_zh") or pool_sorted[0].get("title") if pool_sorted else "",
+            "latest_at": pool_sorted[0].get("published_at") if pool_sorted else "",
+        })
+    covered = sum(1 for s in spec_meta if s["count"] > 0)
+    trials = sum(1 for x in items if x.get("item_type") == "trial")
+    guidelines = sum(1 for x in items if x.get("item_type") == "guideline")
+    with_results = sum(1 for x in items if x.get("item_type") == "trial" and (x.get("trial_results") or {}).get("has_results"))
+    ai_items = [x for x in items if (x.get("assessment") or {}).get("status") == "ai"]
+    high = sum(1 for x in ai_items if (x.get("assessment") or {}).get("evidence_value_level") in ("practice_changing", "high"))
+    practice = sum(1 for x in ai_items if (x.get("assessment") or {}).get("evidence_value_level") == "practice_changing")
+    new_yes = sum(1 for x in ai_items if (x.get("assessment") or {}).get("adds_new_evidence") == "yes")
+    stats = {
+        "total": len(items), "trials": trials, "guidelines": guidelines, "with_results": with_results,
+        "ongoing": sum(1 for x in items if (x.get("trial_results") or {}).get("ongoing")),
+        "specialties_total": len(all_specs), "specialties_covered": covered,
+        "ai_assessed": len(ai_items), "rule_preassessed": sum(1 for x in items if (x.get("assessment") or {}).get("status") == "rule"),
+        "high_value": high, "practice_changing": practice, "new_evidence_yes": new_yes,
+        "today": sum(1 for x in items if (parse_iso(x.get("first_seen_at")) or now).astimezone(BEIJING).date() == local_dt(now).date()),
+    }
+    material = json.dumps({
+        "items": [[x["id"], x.get("title"), (x.get("assessment") or {}).get("status"), (x.get("assessment") or {}).get("evidence_value_score"),
+                   (x.get("assessment") or {}).get("clarity_level"), (x.get("assessment") or {}).get("adds_new_evidence"),
+                   (x.get("assessment") or {}).get("title_zh"), (x.get("assessment") or {}).get("summary_zh")] for x in items],
+        "stats": stats,
+    }, ensure_ascii=False, sort_keys=True)
+    data_version = now.strftime("%Y%m%d") + "-" + hashlib.sha1(material.encode("utf-8")).hexdigest()[:10]
+    meta = {
+        "site": {"name": SITE_NAME, "title": SITE_TITLE, "subtitle": SITE_SUBTITLE, "description": SITE_DESCRIPTION,
+                 "version": VERSION, "data_version": data_version, "site_url": SITE_URL, "generated_at": now_s,
+                 "generated_at_local": local_dt(now).strftime("%Y-%m-%d %H:%M"), "day": local_dt(now).strftime("%Y-%m-%d")},
+        "stats": stats, "specialties": spec_meta, "source_health": health,
+        "latest_run": {"status": status, "errors": errors, "started_at": now_s, "duration_ms": 0, "ai_counts": assess_counts},
+        "methodology": {
+            "evidence": "临床试验来自 ClinicalTrials.gov API v2；指南/共识来自 PubMed 近 120–150 天 guideline / practice guideline / consensus 文献，并优先纳入 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构的指南。",
+            "ai": "AI 评估使用 DeepSeek 对公开登记/摘要与主要结局做结构化判断；仅作研究辅助，不替代系统评价、临床判断或正式指南解读。",
+            "clarity": "结论明确性（clear/moderate/unclear/pending）评估现有结果是否足以回答预设问题；证据价值（practice_changing/high/moderate/low/insufficient）评估可能影响实践或指南的程度；新增证据（yes/no/uncertain）评估相对既有证据的增量。",
+            "disclaimer": "本页面为临床研究信息追踪工具，不构成医疗建议；试验登记与会议/AI 评估不等同于同行评议全文或正式临床决策。",
+        },
+    }
+    write_json(archive_dir / "history.json", {"version": 1, "updated_at": now_s, "items": {x["id"]: {
+        "title": x.get("title"), "title_zh": (x.get("assessment") or {}).get("title_zh"), "item_type": x.get("item_type"),
+        "specialty_id": x.get("specialty_id"), "published_at": x.get("published_at"), "first_seen_at": x.get("first_seen_at"),
+        "organization": x.get("organization"), "nct_id": x.get("nct_id"), "pmid": x.get("pmid"), "doi": x.get("doi"),
+        "url": x.get("url"), "evidence_value_score": (x.get("assessment") or {}).get("evidence_value_score"),
+        "clarity_level": (x.get("assessment") or {}).get("clarity_level"), "adds_new_evidence": (x.get("assessment") or {}).get("adds_new_evidence"),
+    } for x in items}}, indent=1)
+    return {"items": items, "meta": meta, "now": now}
+
+
+def save_state(data: dict[str, Any], *, state_dir: Path) -> None:
+    now: datetime = data["now"]
+    seen_path = state_dir / "seen.json"
+    old = read_json(seen_path, {"version": 1, "items": {}})
+    entries = dict(old.get("items") or {}) if isinstance(old, dict) else {}
+    for it in data["items"]:
+        prev = entries.get(it["id"]) or {}
+        entries[it["id"]] = {"first_seen": prev.get("first_seen") or it.get("first_seen_at") or iso(now),
+                             "last_seen": iso(now), "title": it.get("title"), "item_type": it.get("item_type")}
+    # bounded seen memory; long-term history is in archive/history.json
+    for iid in sorted(entries, key=lambda k: entries[k].get("last_seen") or "", reverse=True)[12000:]:
+        entries.pop(iid, None)
+    write_json(seen_path, {"version": 1, "updated_at": iso(now), "items": entries})
+    write_json(state_dir / "heartbeat.json", {
+        "last_run_at": iso(now), "last_run_local": local_dt(now).strftime("%Y-%m-%d %H:%M"),
+        "status": data["meta"]["latest_run"]["status"], "total": len(data["items"]), "data_version": data["meta"]["site"]["data_version"],
+    }, indent=2)
+
+
+def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
+    data_dir = dist_dir / "data"
+    dist_dir.mkdir(parents=True, exist_ok=True)
+    if web_dir.exists():
+        for entry in web_dir.iterdir():
+            target = dist_dir / entry.name
+            if entry.is_dir():
+                if target.exists():
+                    shutil.rmtree(target)
+                shutil.copytree(entry, target)
+            else:
+                shutil.copy2(entry, target)
+    items_public = []
+    for x in data["items"]:
+        y = dict(x)
+        y.pop("summary_en", None)
+        items_public.append(y)
+    write_json(data_dir / "items.json", items_public)
+    write_json(data_dir / "meta.json", data["meta"], indent=1)
+    lines = [f"# {SITE_TITLE}（{SITE_SUBTITLE}）", "", SITE_DESCRIPTION, "", f"- 数据版本：{data['meta']['site']['data_version']}",
+             f"- 更新时间：{data['meta']['site']['generated_at_local']}（北京时间）",
+             f"- 记录：{data['meta']['stats']['total']}（试验 {data['meta']['stats']['trials']}，指南 {data['meta']['stats']['guidelines']}）",
+             "- AI 评估仅作研究辅助，不构成医疗建议。", "", "## 最新记录", ""]
+    for x in data["items"][:40]:
+        a = x.get("assessment") or {}
+        lines.append(f"- [{a.get('title_zh') or x.get('title')}]({x.get('url')}) — {x.get('specialty_name')} · {'临床试验' if x.get('item_type') == 'trial' else '临床指南'} · 证据价值 {a.get('evidence_value_score', '—')}/100")
+    (dist_dir / "llms.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (dist_dir / ".nojekyll").write_text("", encoding="utf-8")

@@ -1,0 +1,6 @@
+dist/
+__pycache__/
+*.py[cod]
+qa_run*.log
+.pytest_cache/
+qa/

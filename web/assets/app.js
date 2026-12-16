@@ -1,0 +1,532 @@
+(() => {
+  'use strict';
+  const ICONS = {
+    home: '<path d="M4 11.5 12 4l8 7.5"/><path d="M6 10.5V20h12v-9.5"/>',
+    all: '<path d="M4 7h16M4 12h16M4 17h10"/>',
+    trial: '<path d="M9 3.5h6M10 3.5v5.2L5.3 17a2.3 2.3 0 0 0 2 3.5h9.4a2.3 2.3 0 0 0 2-3.5L14 8.7V3.5"/><path d="M7.3 15h9.4"/>',
+    guideline: '<path d="M6 3.8h9a2.4 2.4 0 0 1 2.4 2.4v14H8.4A2.4 2.4 0 0 1 6 17.8V3.8Z"/><path d="M6 17.8a2.4 2.4 0 0 1 2.4-2.4h9"/><path d="M9 7.8h5.2M9 11.2h4"/>',
+    grid: '<rect x="3.8" y="3.8" width="7" height="7" rx="2"/><rect x="13.2" y="3.8" width="7" height="7" rx="2"/><rect x="3.8" y="13.2" width="7" height="7" rx="2"/><rect x="13.2" y="13.2" width="7" height="7" rx="2"/>',
+    bookmark: '<path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-4-6 4V5.5a1 1 0 0 1 1-1Z"/>',
+    about: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.2"/>',
+    search: '<circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.6 4.6"/>',
+    external: '<path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5.2a.8.8 0 0 1-.8.8H5.8a.8.8 0 0 1-.8-.8V7.8a.8.8 0 0 1 .8-.8H11"/>',
+    arrowLeft: '<path d="M19 12H5M11 6l-6 6 6 6"/>',
+    arrowRight: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    arrowUpRight: '<path d="M7 17 17 7M9 7h8v8"/>',
+    sparkles: '<path d="m12 3 1.6 4.7L18 9.5l-4.4 1.8L12 16l-1.6-4.7L6 9.5l4.4-1.8L12 3Z"/><path d="m19 15 .7 2.1L22 18l-2.3.8L19 21l-.7-2.2L16 18l2.3-.9L19 15Z"/>',
+    clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.3 2"/>',
+    building: '<path d="M4 20h16M6 20V5h8v15M14 9h4v11M9 8h2M9 12h2M9 16h2"/>',
+    chevronDown: '<path d="m6 9 6 6 6-6"/>',
+    chevronRight: '<path d="m9 6 6 6-6 6"/>',
+    shield: '<path d="M12 3.5 19 6v5.3c0 4.4-2.8 7.7-7 9.2-4.2-1.5-7-4.8-7-9.2V6l7-2.5Z"/><path d="m9 12 2.2 2.2L15 10.4"/>',
+    target: '<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/>',
+    layers: '<path d="m12 4 8 4.2-8 4.2-8-4.2L12 4ZM4 12.2l8 4.2 8-4.2M4 16.2l8 4.2 8-4.2"/>',
+    link: '<path d="M10 14a3.6 3.6 0 0 0 5.1 0l2.1-2.1a3.6 3.6 0 0 0-5.1-5.1L10.8 8M14 10a3.6 3.6 0 0 0-5.1 0l-2.1 2.1a3.6 3.6 0 0 0 5.1 5.1l1.3-1.2"/>',
+    check: '<path d="m5 12.5 4.4 4.4L19 6.8"/>',
+    moon: '<path d="M20 15.2A8.2 8.2 0 0 1 8.8 4 8.2 8.2 0 1 0 20 15.2Z"/>',
+    refresh: '<path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.3 8.3A7.2 7.2 0 0 1 19.5 11M5 13a7.2 7.2 0 0 0 12.7 3.7"/>',
+  };
+  function icon(name, size = 16) {
+    return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ICONS.sparkles}</svg>`;
+  }
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const num = (n) => Number(n || 0).toLocaleString('en-US');
+  const safeUrl = (u) => { try { const x = new URL(String(u), location.href); return ['http:', 'https:'].includes(x.protocol) ? x.href : '#'; } catch (_) { return '#'; } };
+  const pad2 = (n) => String(n).padStart(2, '0');
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+  const SPECIALTY_ICON = {
+    oncology: 'target', cardiology: 'heart', neurology: 'brain', psychiatry: 'brain', infectious: 'shield', endocrinology: 'layers',
+    respiratory: 'layer', gastroenterology: 'layers', nephrology: 'layers', hematology: 'drop', immunology: 'shield', obgyn: 'heart',
+    pediatrics: 'sparkles', ophthalmology: 'eye', dermatology: 'sparkles', orthopedics: 'grid', surgery_critical: 'shield', public_health: 'building', general: 'grid',
+  };
+  function specIcon(sid) {
+    const map = { heart: '<path d="M12 20s-7-4.3-7-9.6A4 4 0 0 1 12 7.8 4 4 0 0 1 19 10.4C19 15.7 12 20 12 20Z"/>', brain: '<path d="M9.5 5.5a3.2 3.2 0 0 0-4.7 4.5 3.2 3.2 0 0 0 2.1 5.2A3 3 0 0 0 12 18V6.8a2.8 2.8 0 0 0-2.5-1.3ZM14.5 5.5a3.2 3.2 0 0 1 4.7 4.5 3.2 3.2 0 0 1-2.1 5.2A3 3 0 0 1 12 18"/>', drop: '<path d="M12 3.8c3.2 4.4 5.5 6.9 5.5 10.2a5.5 5.5 0 0 1-11 0c0-3.3 2.3-5.8 5.5-10.2Z"/>', eye: '<path d="M3 12s3.4-5.2 9-5.2S21 12 21 12s-3.4 5.2-9 5.2S3 12 3 12Z"/><circle cx="12" cy="12" r="2.1"/>', layer: '<path d="m12 4 8 4-8 4-8-4 8-4ZM4 12l8 4 8-4M4 16l8 4 8-4"/>' };
+    const n = SPECIALTY_ICON[sid] || 'layers';
+    return map[n] ? `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${map[n]}</svg>` : icon(n, 18);
+  }
+  const CLARITY = { clear: '明确', moderate: '部分明确', unclear: '不明确', pending: '待结果' };
+  const VALUE = { practice_changing: '可能改变实践', high: '高价值', moderate: '中等价值', low: '有限价值', insufficient: '信息不足' };
+  const NEWEV = { yes: '新增证据', no: '非新增', uncertain: '不确定' };
+  const STATUS_MAP = { Completed: '已完成', Terminated: '已终止', Recruiting: '招募中', 'Active Not Recruiting': '进行中未招募', 'Not Yet Recruiting': '尚未招募', Suspended: '暂停', Withdrawn: '已撤回', 'Unknown status': '状态未知', 'Active Not Recruiting ': '进行中未招募' };
+
+  const state = {
+    meta: null, items: [], itemMap: new Map(), specMap: {}, loading: true, error: '',
+    route: { name: 'home' }, filters: { type: 'all', spec: 'all', value: 'all', sort: 'latest', limit: 14 },
+    bookmarks: new Set(), bookmarkOrder: [], searchOpen: false, searchQuery: '', pollTimer: 0, rafResize: 0,
+  };
+  function loadBookmarks() {
+    try {
+      const saved = JSON.parse(localStorage.getItem('ce-bookmarks') || '[]');
+      if (Array.isArray(saved)) { state.bookmarkOrder = saved.filter((x) => typeof x === 'string'); state.bookmarks = new Set(state.bookmarkOrder); }
+    } catch (_) {}
+  }
+  function saveBookmarks() { try { localStorage.setItem('ce-bookmarks', JSON.stringify(state.bookmarkOrder)); } catch (_) {} }
+  function updateBookmarkCount() { const n = state.bookmarkOrder.filter((id) => state.itemMap.has(id)).length; const el = $('#bookmark-count'); if (el) el.textContent = String(n); }
+  function bookmarked(id) { return state.bookmarks.has(id); }
+  function bookmarkBtn(item) { return `<button class="bookmark-btn${bookmarked(item.id) ? ' active' : ''}" type="button" data-action="bookmark" data-id="${esc(item.id)}" aria-label="${bookmarked(item.id) ? '取消收藏' : '收藏'}：${esc(item.assessment?.title_zh || item.title)}" aria-pressed="${bookmarked(item.id)}">${icon('bookmark', 16)}</button>`; }
+
+  /* ---------- routing / data ---------- */
+  function parseHash() {
+    const raw = (location.hash || '#/').replace(/^#\/?/, '');
+    const parts = raw.split('/').filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch (_) { return x; } });
+    if (!parts.length) return { name: 'home' };
+    if (parts[0] === 'item' && parts[1]) return { name: 'detail', id: parts[1] };
+    if (['all', 'trials', 'guidelines', 'specialties', 'bookmarks', 'about'].includes(parts[0])) return { name: parts[0] };
+    if (parts[0] === 'specialty' && parts[1]) return { name: 'specialty', id: parts[1] };
+    return { name: 'notfound' };
+  }
+  async function fetchJSON(path) {
+    const r = await fetch(path + (path.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.json();
+  }
+  async function loadData(force = false) {
+    const meta = await fetchJSON('./data/meta.json');
+    const items = await fetchJSON('./data/items.json');
+    state.meta = meta; state.items = Array.isArray(items) ? items : [];
+    indexData(); state.loading = false; state.error = '';
+    updateStatus(); updateBookmarkCount();
+  }
+  function indexData() {
+    state.itemMap = new Map(state.items.map((x) => [x.id, x]));
+    state.specMap = {};
+    for (const s of state.meta?.specialties || []) state.specMap[s.id] = s;
+  }
+  function updateStatus() {
+    const m = state.meta; if (!m) return;
+    const stats = m.stats || {};
+    const side = $('#side-updated');
+    if (side) side.textContent = `${stats.total || 0} 条记录 · AI 评估 ${stats.ai_assessed || 0} · 更新于 ${m.site?.generated_at_local || '—'}`;
+    const air = m.latest_run?.status === 'ok' ? '采集正常' : m.latest_run?.status === 'partial' ? '部分信源重试中' : '数据更新异常';
+    const dot = $('.side-status .live-dot'); if (dot) dot.style.background = m.latest_run?.status === 'ok' ? 'var(--green)' : 'var(--orange)';
+    const beta = $('.status-beta'); if (beta) beta.textContent = air;
+  }
+  async function checkForUpdate() {
+    if (document.hidden || !state.meta || state.searchOpen) return;
+    try {
+      const m = await fetchJSON('./data/meta.json');
+      if (m.site?.data_version && m.site.data_version !== state.meta.site?.data_version) {
+        const items = await fetchJSON('./data/items.json');
+        state.meta = m; state.items = Array.isArray(items) ? items : []; indexData(); updateStatus(); updateBookmarkCount();
+        if (state.route.name !== 'detail' && !(document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName))) render({ silent: true });
+        toast('数据已更新至最新快照');
+      }
+    } catch (_) {}
+  }
+  function toast(msg) {
+    const region = $('#toast-region'); if (!region) return;
+    const el = document.createElement('div'); el.className = 'toast'; el.textContent = msg; region.append(el);
+    setTimeout(() => el.remove(), 2600);
+  }
+
+  /* ---------- labels / helpers ---------- */
+  function specialtyOf(id) { return state.specMap[id] || state.specMap.general || { id: 'general', name: '综合 / 其他', short: '综合', color: '#64748b' }; }
+  function specVars(sid) { const s = specialtyOf(sid); return `--sc:${esc(s.color || '#64748b')};--tc:${esc(s.color || '#64748b')};`; }
+  function assessmentOf(item) { return item.assessment || { status: 'rule', clarity_level: 'pending', evidence_value_level: 'insufficient', evidence_value_score: 0, adds_new_evidence: 'uncertain' }; }
+  function titleOf(item) { const a = assessmentOf(item); return a.title_zh || item.title; }
+  function summaryOf(item, fallbackLimit = 240) {
+    const a = assessmentOf(item);
+    if (a.summary_zh) return a.summary_zh;
+    if (item.item_type === 'trial' && (item.trial_results?.outcome_line || '')) return item.trial_results.outcome_line;
+    return String(item.abstract || '').slice(0, fallbackLimit);
+  }
+  function typeLabel(item) { return item.item_type === 'trial' ? '临床试验' : '临床指南'; }
+  function badgeType(item) { return item.item_type === 'trial' ? `<span class="badge badge-trial">${icon('trial', 11)}${(item.trial_results?.ongoing) ? '在研关键试验' : '临床试验结果'}</span>` : `<span class="badge badge-guideline">${icon('guideline', 11)}${esc(item.guideline?.guideline_type || '临床指南')}</span>`; }
+  function clarityChip(a) { return `<span class="assess-chip clarity-${esc(a.clarity_level || 'pending')}">${icon('check', 10)}结论明确性：${CLARITY[a.clarity_level] || '待评估'}</span>`; }
+  function valueChip(a) { return `<span class="assess-chip value-${esc(a.evidence_value_level || 'insufficient')}">${icon('sparkles', 10)}证据价值：${VALUE[a.evidence_value_level] || '待评估'}${a.status === 'ai' ? ` ${a.evidence_value_score ?? '—'}/100` : ''}</span>`; }
+  function newChip(a) { return `<span class="assess-chip new-${esc(a.adds_new_evidence || 'uncertain')}">${icon('layers', 10)}${NEWEV[a.adds_new_evidence] || '不确定'}</span>`; }
+  function statusText(s) { return STATUS_MAP[s] || s || '—'; }
+  function aiBadge(a) { return a.status === 'ai' ? '<span class="badge badge-ai">AI 循证评估</span>' : '<span class="badge badge-rule">规则预评 · AI 排队中</span>'; }
+  function metaIcon(name) { return icon(name, 13); }
+  function timeText(value) {
+    const d = new Date(value || ''); if (isNaN(d.getTime())) return '—';
+    const diff = Math.max(0, Date.now() - d.getTime()), day = 86400000;
+    if (diff < 3600000) return `${Math.max(1, Math.round(diff / 60000))} 分钟前`;
+    if (diff < day) return `${Math.round(diff / 3600000)} 小时前`;
+    if (diff < 30 * day) return `${Math.round(diff / day)} 天前`;
+    return d.toLocaleDateString('zh-CN', { year: 'numeric', month: 'short', day: 'numeric' });
+  }
+  function dateText(value) { const d = new Date(value || ''); return isNaN(d.getTime()) ? '—' : d.toLocaleDateString('zh-CN', { year: 'numeric', month: 'short', day: 'numeric' }); }
+
+  /* ---------- cards ---------- */
+  function itemCard(item) {
+    const s = specialtyOf(item.specialty_id); const a = assessmentOf(item); const score = Number(a.evidence_value_score || 0);
+    const zh = a.title_zh || ''; const summary = summaryOf(item);
+    return `<article class="item-card" data-href="#/item/${encodeURIComponent(item.id)}" style="${specVars(item.specialty_id)}">
+      <div class="item-main">
+        <div class="item-top">${badgeType(item)}<span class="badge badge-spec">${esc(s.short || s.name)}</span>${item.trial_results?.has_results ? '<span class="badge badge-soft">已公开结果</span>' : item.trial_results?.ongoing ? '<span class="badge badge-soft">尚无结果</span>' : ''}</div>
+        <a class="item-title" href="#/item/${encodeURIComponent(item.id)}"${zh ? ` title="${esc(item.title)}"` : ''} lang="${zh ? 'zh-CN' : 'en'}">${esc(zh || item.title)}</a>
+        ${zh ? `<div class="item-title-en" lang="en">${esc(item.title)}</div>` : ''}
+        ${summary ? `<p class="item-summary" lang="${a.summary_zh ? 'zh-CN' : 'en'}">${esc(summary)}</p>` : ''}
+        <div class="item-assess">${clarityChip(a)}${valueChip(a)}${newChip(a)}</div>
+        <div class="item-foot"><span class="org">${esc(item.organization || item.source_name || '')}</span><span class="sep">·</span><span>${esc(item.venue || '')}</span><span class="sep">·</span><span>${esc(timeText(item.published_at))}</span>${item.item_type === 'trial' && item.phase_label ? `<span class="sep">·</span><span>${esc(item.phase_label)} 期</span>` : ''}</div>
+      </div>
+      <div class="item-side"><div class="score-mini" title="${a.status === 'ai' ? 'AI 证据价值评分' : '规则预评，AI 评估待完成'}"><strong>${a.status === 'ai' ? Math.round(score) : '—'}</strong><small>${a.status === 'ai' ? '证据价值 /100' : '待 AI 评估'}</small><div class="score-mini-bar"><span style="width:${Math.max(4, Math.min(100, score))}%"></span></div></div>${bookmarkBtn(item)}</div>
+    </article>`;
+  }
+  function priorityCard(item) {
+    const a = assessmentOf(item); const s = specialtyOf(item.specialty_id);
+    return `<article class="priority-card" data-href="#/item/${encodeURIComponent(item.id)}" style="${specVars(item.specialty_id)}">
+      <div class="item-top">${badgeType(item)}<span class="badge badge-spec">${esc(s.short || s.name)}</span></div>
+      <a class="item-title" href="#/item/${encodeURIComponent(item.id)}"${a.title_zh ? ` title="${esc(item.title)}"` : ''} lang="${a.title_zh ? 'zh-CN' : 'en'}">${esc(titleOf(item))}</a>
+      <p class="item-summary" lang="${a.summary_zh ? 'zh-CN' : 'en'}">${esc(summaryOf(item, 280))}</p>
+      <div class="priority-bottom"><div class="item-assess">${clarityChip(a)}${newChip(a)}</div><span class="priority-score">${a.status === 'ai' ? Math.round(a.evidence_value_score || 0) : '—'}<small>价值 /100</small></span></div>
+    </article>`;
+  }
+  function specCard(s) {
+    return `<a class="spec-card" href="#/specialty/${encodeURIComponent(s.id)}" style="--sc:${esc(s.color)}">
+      <span class="spec-icon">${specIcon(s.id)}</span><span class="spec-name">${esc(s.name)}</span>
+      <span class="spec-count">${num(s.count)} 条${s.high_value ? ` · ${num(s.high_value)} 高价值` : ''}</span>
+    </a>`;
+  }
+
+  /* ---------- pages ---------- */
+  function homePage() {
+    const m = state.meta, stats = m.stats || {};
+    const sortedByScore = state.items.filter((x) => (assessmentOf(x).status === 'ai') && ['practice_changing', 'high'].includes(assessmentOf(x).evidence_value_level))
+      .sort((a, b) => (assessmentOf(b).evidence_value_score || 0) - (assessmentOf(a).evidence_value_score || 0));
+    const hasHigh = sortedByScore.length > 0;
+    const priorities = (hasHigh ? sortedByScore : state.items.slice().sort((a, b) => String(b.published_at || '').localeCompare(String(a.published_at || '')))).slice(0, 4);
+    const latest = state.items.slice().sort((a, b) => String(b.published_at || '').localeCompare(String(a.published_at || ''))).slice(0, 8);
+    const allSpecs = (m.specialties || []).filter((s) => s.count > 0).sort((a, b) => b.count - a.count);
+    const totalSpecs = (m.specialties || []).length;
+    return `<div class="page view-enter">
+      <section class="hero-card" aria-label="站点概览">
+        <div class="hero-main"><div><h1 class="hero-title">临床证据雷达</h1><p class="hero-desc">追踪关键临床试验结果与权威机构最新临床指南，按医学学科整理；用 AI 辅助判断结论是否明确、证据价值高低，以及是否新增循证医学证据。</p></div>
+          <div class="hero-actions"><a class="btn btn-primary" href="#/all">${icon('all', 14)}浏览全部证据</a><a class="btn" href="#/about">方法与信源${icon('arrowRight', 13)}</a></div></div>
+        <div class="hero-metrics">
+          <div class="metric"><span class="metric-value num">${num(stats.total)}</span><span class="metric-label">追踪记录</span></div>
+          <div class="metric"><span class="metric-value num">${num(stats.trials)}</span><span class="metric-label">关键临床试验</span></div>
+          <div class="metric"><span class="metric-value num">${num(stats.guidelines)}</span><span class="metric-label">临床指南 / 共识</span></div>
+          <div class="metric"><span class="metric-value num">${num(stats.ai_assessed)}</span><span class="metric-label">AI 已评估</span></div>
+          <div class="metric"><span class="metric-value num">${num(stats.high_value)}</span><span class="metric-label">高价值 / 改变实践</span></div>
+        </div>
+        <div class="hero-foot"><span>${metaIcon('clock')}更新于 ${esc(m.site?.generated_at_local || '—')}（北京时间）</span><span class="dot-sep">·</span><span>${metaIcon('layers')}覆盖 ${num(stats.specialties_covered)} / ${num(totalSpecs)} 个学科</span><span class="dot-sep">·</span><span>${metaIcon('trial')}${num(stats.with_results)} 项试验已公开结果</span></div>
+      </section>
+      ${priorities.length ? `<section class="section"><div class="section-head"><div><h2 class="section-title">${hasHigh ? '高价值证据' : '最新证据'}</h2><p class="section-sub">${hasHigh ? 'AI 评估为高价值或可能改变实践的近期更新' : '最新收录的试验结果与指南；AI 评估正在后台队列中补充'}</p></div><a class="section-link" href="#/all">查看全部${icon('arrowRight', 13)}</a></div><div class="priority-grid">${priorities.map(priorityCard).join('')}</div></section>` : ''}
+      <section class="section"><div class="section-head"><div><h2 class="section-title">按学科浏览</h2><p class="section-sub">覆盖 ${num(allSpecs.length)} 个有内容的医学学科</p></div><a class="section-link" href="#/specialties">完整学科列表${icon('arrowRight', 13)}</a></div>
+        <div class="rail-shell"><button class="rail-control rail-prev" data-action="rail-scroll" data-value="-1" type="button" aria-label="向左查看更多学科" disabled>${icon('chevronRight', 15)}</button><div class="specialty-rail" data-edge-scroll>${allSpecs.map(specCard).join('')}</div><button class="rail-control rail-next" data-action="rail-scroll" data-value="1" type="button" aria-label="向右查看更多学科" disabled>${icon('chevronRight', 15)}</button></div>
+      </section>
+      <section class="section"><div class="section-head"><div><h2 class="section-title">最新更新</h2><p class="section-sub">按发表日期与结果公开时间倒序</p></div><a class="section-link" href="#/all">全部动态${icon('arrowRight', 13)}</a></div><div class="evidence-list">${latest.map(itemCard).join('')}</div><div class="load-more"><a class="btn btn-sm" href="#/all">查看全部 ${num(state.items.length)} 条记录${icon('arrowRight', 12)}</a></div></section>
+    </div>`;
+  }
+  function filteredItems(pageType = 'all') {
+    const f = state.filters; let pool = state.items.slice();
+    const forcedType = pageType === 'all' || pageType === 'specialty' ? null : (pageType === 'trials' ? 'trial' : pageType === 'guidelines' ? 'guideline' : pageType);
+    const type = forcedType || (pageType === 'specialty' ? (f.type === 'all' ? null : f.type) : f.type);
+    if (type && type !== 'all') pool = pool.filter((x) => x.item_type === type);
+    if (pageType === 'specialty' && state.route.id) pool = pool.filter((x) => x.specialty_id === state.route.id);
+    if (f.spec !== 'all' && pageType === 'all') pool = pool.filter((x) => x.specialty_id === f.spec);
+    if (f.value !== 'all') {
+      pool = pool.filter((x) => {
+        const a = assessmentOf(x); const lvl = a.evidence_value_level;
+        if (f.value === 'practice_changing') return lvl === 'practice_changing';
+        if (f.value === 'high') return lvl === 'practice_changing' || lvl === 'high';
+        if (f.value === 'moderate') return lvl === 'moderate';
+        if (f.value === 'low') return lvl === 'low' || lvl === 'insufficient';
+        return true;
+      });
+    }
+    pool.sort(f.sort === 'score' ? (a, b) => (assessmentOf(b).evidence_value_score || 0) - (assessmentOf(a).evidence_value_score || 0) || String(b.published_at || '').localeCompare(String(a.published_at || '')) : (a, b) => String(b.published_at || '').localeCompare(String(a.published_at || '')));
+    return pool;
+  }
+  function toolbar(pageType) {
+    const f = state.filters; const forced = ['trials', 'guidelines'].includes(pageType); const hideSpec = pageType !== 'all';
+    const typeSeg = forced ? '' : `<div class="segmented" role="group" aria-label="内容类型">${[['all', '全部'], ['trial', '临床试验'], ['guideline', '临床指南']].map(([v, l]) => `<button class="seg-btn${f.type === v ? ' active' : ''}" type="button" data-action="set-type" data-value="${v}" aria-pressed="${f.type === v}">${l}</button>`).join('')}</div>`;
+    const sortSeg = `<div class="segmented" role="group" aria-label="排序方式">${[['latest', '最新'], ['score', '证据价值']].map(([v, l]) => `<button class="seg-btn${f.sort === v ? ' active' : ''}" type="button" data-action="set-sort" data-value="${v}" aria-pressed="${f.sort === v}">${l}</button>`).join('')}</div>`;
+    const values = [['all', '全部价值'], ['practice_changing', '可能改变实践'], ['high', '高价值及以上'], ['moderate', '中等价值'], ['low', '有限 / 信息不足']];
+    const valChips = values.map(([v, l]) => `<button class="chip${f.value === v ? ' active' : ''}" type="button" data-action="set-value" data-value="${v}" aria-pressed="${f.value === v}">${l}</button>`).join('');
+    const specs = hideSpec ? '' : `<div class="chip-scroll" role="group" aria-label="医学学科">${[['all', '全部学科'], ...(state.meta.specialties || []).filter((s) => s.count > 0).map((s) => [s.id, s.short || s.name])].map(([v, l]) => `<button class="chip${f.spec === v ? ' active' : ''}" type="button" data-action="set-spec" data-value="${v}" aria-pressed="${f.spec === v}">${esc(l)}</button>`).join('')}</div>`;
+    return `<div class="toolbar"><div class="toolbar-row">${typeSeg ? `${typeSeg}` : `<span class="section-sub">按最新证据更新时间整理</span>`}<div style="display:flex;gap:7px;flex-wrap:wrap">${sortSeg}</div></div>${specs}<div class="chip-scroll" role="group" aria-label="证据价值筛选">${valChips}</div></div>`;
+  }
+  function listPage(title, subtitle, eyebrow, pageType) {
+    const pool = filteredItems(pageType); const visible = pool.slice(0, state.filters.limit);
+    const more = visible.length < pool.length ? `<div class="load-more"><button class="btn btn-sm" type="button" data-action="load-more">再看 ${Math.min(10, pool.length - visible.length)} 条${icon('chevronDown', 13)}</button></div>` : '';
+    const empty = `<div class="empty-state"><strong>没有符合条件的记录</strong><p>可以切换筛选条件，或查看全部学科。</p><button class="btn btn-sm" type="button" data-action="reset-filters">${icon('refresh', 13)}重置筛选</button></div>`;
+    return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">${esc(eyebrow)}</span><h1 class="page-title">${esc(title)}</h1><p class="page-subtitle">${esc(subtitle)}</p></header>${toolbar(pageType)}<div class="result-line"><span>当前显示 ${visible.length} / ${num(pool.length)} 条</span><span>${state.filters.sort === 'score' ? '按 AI 证据价值评分排序' : '按发表日期 / 结果公开时间倒序'}</span></div>${visible.length ? `<div class="evidence-list">${visible.map(itemCard).join('')}</div>` : empty}${more}</div>`;
+  }
+  function allPage() { return listPage('全部证据', '汇集关键临床试验结果、权威临床指南与专家共识，按学科分类并用 AI 整理结果明确性与循证价值。', 'EVIDENCE LIBRARY', 'all'); }
+  function trialsPage() { return listPage('关键临床试验', '追踪 II/III 期临床试验的近期结果公开与关键在研试验；优先展示已公开主要结局的注册记录。', 'KEY TRIALS', 'trials'); }
+  function guidelinesPage() { return listPage('临床指南', '追踪 PubMed 收录的最新临床实践指南与共识，重点关注 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC 等权威机构。', 'CLINICAL GUIDELINES', 'guidelines'); }
+  function specialtiesPage() {
+    const specs = (state.meta.specialties || []).slice().sort((a, b) => (b.count || 0) - (a.count || 0));
+    return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">SPECIALTIES</span><h1 class="page-title">医学学科</h1><p class="page-subtitle">按临床学科浏览最新临床试验与指南；每条记录归入一个主学科，覆盖肿瘤、心血管、神经、感染、呼吸、内分泌、消化、肾脏、血液、免疫、妇产、儿科、眼科、皮肤、骨科、外科重症、全科公卫等。</p></header><div class="specialties-grid">${specs.map((s, i) => `<a class="spec-tile" href="#/specialty/${encodeURIComponent(s.id)}" style="--sc:${esc(s.color)}"><div class="spec-tile-top"><span class="spec-tile-icon">${specIcon(s.id)}</span><span class="spec-tile-index">${pad2(i + 1)}</span></div><h3>${esc(s.name)}</h3><div class="spec-tile-stats"><span><b>${num(s.trials)}</b> 项试验</span><span><b>${num(s.guidelines)}</b> 份指南</span><span><b>${num(s.high_value)}</b> 高价值</span></div><p class="spec-tile-latest">${s.latest_title ? `最新 · ${esc(s.latest_title)}` : '暂无记录，持续追踪中'}</p></a>`).join('')}</div></div>`;
+  }
+  function specialtyPage() {
+    const s = specialtyOf(state.route.id);
+    if (!state.specMap[state.route.id]) return notFoundPage('没有找到这个医学学科。');
+    const pool = state.items.filter((x) => x.specialty_id === s.id);
+    const trials = pool.filter((x) => x.item_type === 'trial').length, guides = pool.filter((x) => x.item_type === 'guideline').length;
+    return `<div class="page view-enter" style="${specVars(s.id)}"><header class="page-header"><span class="eyebrow">MEDICAL SPECIALTY</span><h1 class="page-title">${esc(s.name)}</h1><p class="page-subtitle">${num(pool.length)} 条证据记录 · ${num(trials)} 项临床试验 · ${num(guides)} 份指南/共识 · ${num(s.high_value)} 条高价值。以下按最新更新排列，AI 评估与规则预评会明确标识。</p></header>${toolbar('specialty')}<div class="result-line"><span>当前显示 ${Math.min(state.filters.limit, filteredItems('specialty').length)} / ${num(filteredItems('specialty').length)} 条</span><span>${state.filters.sort === 'score' ? '按 AI 证据价值评分排序' : '按发表日期 / 结果公开时间倒序'}</span></div>${(() => { const p = filteredItems('specialty'); return p.length ? `<div class="evidence-list">${p.slice(0, state.filters.limit).map(itemCard).join('')}</div>${p.length > state.filters.limit ? `<div class="load-more"><button class="btn btn-sm" type="button" data-action="load-more">再看 ${Math.min(10, p.length - state.filters.limit)} 条${icon('chevronDown', 13)}</button></div>` : ''}` : `<div class="empty-state"><strong>这个学科暂时没有符合条件的记录</strong><p>切换筛选查看其他记录。</p><button class="btn btn-sm" type="button" data-action="reset-filters">${icon('refresh', 13)}重置筛选</button></div>`; })()}</div>`;
+  }
+  function bookmarksPage() {
+    const items = state.bookmarkOrder.map((id) => state.itemMap.get(id)).filter(Boolean);
+    return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">收藏保存在当前浏览器，不收集账号信息和邮箱。已收藏 ${items.length} 条。</p></header>${items.length ? `<div class="evidence-list">${items.map(itemCard).join('')}</div>` : `<div class="empty-state"><strong>还没有收藏</strong><p>在证据卡片或详情页点击书签即可保存到本地阅读清单。</p><a class="btn btn-primary btn-sm" href="#/all">浏览全部证据</a></div>`}</div>`;
+  }
+  function detailPage(id) {
+    const item = state.itemMap.get(id);
+    if (!item) return notFoundPage('这条记录可能已被新的快照替换，或链接有误。');
+    const a = assessmentOf(item), s = specialtyOf(item.specialty_id), zh = a.title_zh || '';
+    const isTrial = item.item_type === 'trial';
+    const kv = [];
+    if (isTrial) {
+      kv.push(['登记号', item.nct_id || '—'], ['登记状态', statusText(item.status)], ['研究分期', item.phase_label ? item.phase_label + ' 期' : '—'], ['计划入组', item.enrollment ? num(item.enrollment) + ' 人' : '—'], ['申办方', item.organization || '—'], ['疾病 / 条件', (item.conditions || []).join('；') || '—'], ['干预措施', (item.interventions || []).join('；') || '—'], ['结果首次公开', item.trial_results?.results_first_post_date ? dateText(item.trial_results.results_first_post_date) : '尚未公开'], ['收录日期', dateText(item.published_at)]);
+    } else {
+      kv.push(['发布机构 / 学会', item.organization || '—'], ['期刊', item.venue || '—'], ['文献类型', item.guideline?.guideline_type || '临床指南'], ['发表日期', dateText(item.published_at)], ['PMID', item.pmid || '—'], ['DOI', item.doi || '—']);
+    }
+    const kvHtml = kv.map(([k, v]) => `<div class="kv"><small>${esc(k)}</small><p>${esc(v)}</p></div>`).join('');
+    const outcomes = (item.trial_results?.primary_outcomes || []);
+    const outcomesHtml = outcomes.map((o) => {
+      const vals = (o.measurements || []).map((m) => `<div class="outcome-value"><span>${esc(m.group || m.group_id || '组')}</span><strong>${esc(m.value)}${o.unit ? ' ' + esc(o.unit) : ''}${m.lower && m.upper ? ` <small>(${esc(m.lower)}–${esc(m.upper)})</small>` : ''}</strong></div>`).join('');
+      const stats = (o.analyses || []).map((q) => [q.param_type && q.param_value ? `${q.param_type} ${q.param_value}` : '', q.p_value ? `P ${q.p_value}` : '', q.ci_lower && q.ci_upper ? `${q.ci_pct || 95}% CI ${q.ci_lower}–${q.ci_upper}` : '', q.non_inferiority || ''].filter(Boolean).join(' · ')).filter(Boolean).map((x) => `<span>${esc(x)}</span>`).join('');
+      return `<div class="outcome-card"><div class="outcome-title">${esc(o.title || '主要结局')}</div>${o.description ? `<p class="outcome-desc">${esc(o.description)}</p>` : ''}${vals ? `<div class="outcome-values">${vals}</div>` : ''}${stats ? `<div class="outcome-stat">${stats}</div>` : ''}${o.time_frame ? `<div class="outcome-desc" style="margin-top:6px">随访时点：${esc(o.time_frame)}</div>` : ''}</div>`;
+    }).join('');
+    const assessmentHtml = `<section class="ai-card" aria-label="AI 循证评估">
+      <div class="ai-card-head"><span class="ai-card-title">${icon('sparkles', 16)}AI 循证评估</span>${aiBadge(a)}</div>
+      <p class="ai-summary" lang="${a.title_zh ? 'zh-CN' : 'en'}">${esc(a.summary_zh || summaryOf(item))}</p>
+      <div class="ai-grid ai-panels-3">
+        <div class="ai-panel"><small>${isTrial ? '结论明确性' : '推荐明确性'}</small><strong><span class="assess-chip clarity-${esc(a.clarity_level || 'pending')}">${CLARITY[a.clarity_level] || '待评估'}</span></strong><p>${esc(a.clarity_reason_zh || '等待 AI 进一步评估。')}</p></div>
+        <div class="ai-panel"><small>证据价值</small><div class="ai-score-row"><span class="ai-score">${a.status === 'ai' ? Math.round(a.evidence_value_score || 0) : '—'}<small>/100</small></span><strong>${VALUE[a.evidence_value_level] || '待评估'}</strong></div><div class="ai-score-bar"><span style="width:${a.status === 'ai' ? Math.max(4, Math.min(100, Number(a.evidence_value_score) || 0)) : 0}%"></span></div><p>${esc(a.evidence_value_reason_zh || '等待 AI 进一步评估。')}</p></div>
+        <div class="ai-panel"><small>是否新增循证证据</small><strong><span class="assess-chip new-${esc(a.adds_new_evidence || 'uncertain')}">${NEWEV[a.adds_new_evidence] || '不确定'}</span></strong><p>${esc(a.new_evidence_reason_zh || '等待 AI 进一步评估。')}</p></div>
+      </div>
+      <div class="ai-bullets"><div><h3>${icon('check', 12)}关键要点</h3><ul>${(a.key_points || []).map((x) => `<li>${esc(x)}</li>`).join('') || '<li>暂无</li>'}</ul></div><div><h3>${icon('shield', 12)}局限与解读边界</h3><ul>${(a.limitations || []).map((x) => `<li>${esc(x)}</li>`).join('') || '<li>暂无</li>'}</ul></div></div>
+      <p class="ai-note">${a.status === 'ai' ? `由 ${esc(a.model || 'DeepSeek')} 生成${a.assessed_at ? ' · ' + dateText(a.assessed_at) : ''} · ` : '当前为规则预评，AI 评估将在后台队列中补充 · '}AI 评估仅作研究辅助，不替代系统评价、同行评议全文或临床决策；请以原始登记/论文为准。</p>
+    </section>`;
+    return `<div class="page view-enter"><div class="detail-toolbar"><button class="back-btn" type="button" data-action="back">${icon('arrowLeft', 15)}返回</button><div class="detail-toolbar-actions"><button class="btn btn-sm" type="button" data-action="copy-link">${icon('link', 13)}复制链接</button>${bookmarkBtn(item)}</div></div>
+      <article class="detail-card" style="${specVars(item.specialty_id)}"><header><div class="detail-badges">${badgeType(item)}<span class="badge badge-spec">${esc(s.name)}</span>${clarityChip(a)}${valueChip(a)}${newChip(a)}</div>
+      <h1 class="detail-title" lang="${zh ? 'zh-CN' : 'en'}">${esc(zh || item.title)}</h1>${zh ? `<p class="detail-title-orig" lang="en">${esc(item.title)}</p>` : ''}
+      <div class="detail-meta"><span>${metaIcon('building')}${esc(item.organization || item.source_name || '—')}</span><span>${metaIcon('guideline')}${esc(item.venue || '—')}</span><span>${metaIcon('clock')}${esc(dateText(item.published_at))}</span>${isTrial && item.phase_label ? `<span>${metaIcon('trial')}${esc(item.phase_label)} 期 · ${esc(statusText(item.status))}</span>` : ''}</div></header>
+      ${assessmentHtml}
+      ${isTrial ? `<section class="detail-section"><h2 class="detail-section-title">关键结果<small>ClinicalTrials.gov 公开主要结局</small></h2>${outcomesHtml || `<p class="abstract-text">${item.trial_results?.ongoing ? '这是一项正在追踪的关键在研试验，尚未公开可解析的主要结局。' : '登记记录未提供可解析的主要结局测量值；请查看原始登记与论文。'}</p>`}${item.trial_results?.limitations ? `<p class="abstract-text" style="margin-top:8px"><strong>登记方限制说明：</strong>${esc(item.trial_results.limitations)}</p>` : ''}</section>` : ''}
+      <section class="detail-section"><h2 class="detail-section-title">${isTrial ? '研究与登记信息' : '指南信息'}</h2><div class="kv-grid">${kvHtml}</div></section>
+      <section class="detail-section"><h2 class="detail-section-title">${isTrial ? '研究摘要（原文）' : '指南摘要（原文）'}</h2><div class="abstract-text abstract-collapsed" id="detail-abstract" lang="en">${esc(item.abstract || '源记录未提供摘要。')}</div><button class="abstract-toggle" type="button" data-action="toggle-abstract">展开完整摘要</button></section>
+      <div class="detail-actions"><a class="btn btn-primary" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">${icon('external', 14)}${isTrial ? '查看 ClinicalTrials.gov 登记' : '查看 PubMed 记录'}${icon('arrowUpRight', 13)}</a><span class="spacer"></span><span class="fineprint">AI 评估与中文摘要仅作辅助；以原始公开记录和正式发表版本为准</span></div></article>
+      ${commentsHtml(item)}${relatedHtml(item)}</div>`;
+  }
+  function commentsHtml(item) {
+    return `<section class="comments-card" id="comments" aria-labelledby="comments-title"><div class="comments-head"><div><span class="eyebrow">READER COMMENTS</span><h2 id="comments-title">读者讨论</h2><p>评论由 GitHub Issues 托管，使用 GitHub 账号登录后即可参与；本站不保存邮箱或手机号。</p></div><a class="btn btn-sm" href="https://github.com/ForrestGump618/clinical-evidence-radar/issues" target="_blank" rel="noopener noreferrer">在 GitHub 查看讨论${icon('arrowUpRight', 12)}</a></div><div class="comments-slot" id="comments-slot"><div class="comments-skeleton">评论区将在滚动到附近时加载…</div></div><noscript><p class="comments-note">启用 JavaScript 后可直接评论，或前往 GitHub Issues 参与讨论。</p></noscript></section>`;
+  }
+  function relatedHtml(item) {
+    const related = state.items.filter((x) => x.specialty_id === item.specialty_id && x.id !== item.id).sort((a, b) => (assessmentOf(b).evidence_value_score || 0) - (assessmentOf(a).evidence_value_score || 0)).slice(0, 3);
+    return related.length ? `<section class="related-block"><h2 class="related-title">${esc(specialtyOf(item.specialty_id).name)}的其他证据</h2><div class="evidence-list">${related.map(itemCard).join('')}</div></section>` : '';
+  }
+  function aboutPage() {
+    const m = state.meta, stats = m.stats || {}; const health = m.source_health || [];
+    const sources = health.map((s) => `<div class="source-card"><span class="source-dot${s.status !== 'ok' ? ' err' : ''}"></span><div class="source-main"><div class="source-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${esc(s.method || '')}${s.status === 'ok' ? ` · 本次抓取 ${s.fetched} 条 · 保留 ${s.retained ?? s.count} 条` : ` · 本次异常：${esc(s.error || '未知错误')}`}${s.last_success_at ? ` · 最近成功 ${dateText(s.last_success_at)}` : ''}</p></div><div class="source-count"><b>${s.status === 'ok' ? num(s.retained ?? s.count) : '—'}</b>${s.status === 'ok' ? '条保留' : '待恢复'}</div></div>`).join('');
+    return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">METHODOLOGY & SOURCES</span><h1 class="page-title">方法与信源</h1><p class="page-subtitle">本追踪站只汇总公开的临床试验登记与指南文献元数据，再用 AI 对公开信息做结构化预评；它不是系统综述，也不替代同行评议全文、正式指南或临床决策。</p></header>
+      <div class="about-grid"><div>
+        <section class="prose-card"><h2>${icon('target', 17)}追踪范围</h2><p>临床试验优先纳入 ClinicalTrials.gov 近期公开主要结局的 II/III 期研究，以及招募中/进行中、计划入组较大的关键 III 期试验。临床指南来自 PubMed 近期 guideline、practice guideline、consensus 文献，并单独检索主要国际机构与学会发布的指南/共识。</p><div class="about-stats"><span class="about-stat"><b>${num(stats.total)}</b>条记录</span><span class="about-stat"><b>${num(stats.trials)}</b>项试验</span><span class="about-stat"><b>${num(stats.guidelines)}</b>份指南</span><span class="about-stat"><b>${num(stats.ai_assessed)}</b>条 AI 已评估</span><span class="about-stat"><b>${num(stats.specialties_covered)}/${num(stats.specialties_total)}</b>学科覆盖</span></div></section>
+        <section class="prose-card"><h2>${icon('layers', 17)}AI 评估框架</h2><p>每条记录独立评估三个维度，卡片和详情页显示同一套原始结果；AI 未完成时保留规则预评并明确标识，不用规则分数冒充 AI 结论。</p><div class="rubric-grid"><div class="rubric"><strong>结论 / 推荐明确性</strong><p>明确 clear · 部分明确 moderate · 不明确 unclear · 待结果 pending。判断现有公开信息是否足以回答预设的临床问题。</p></div><div class="rubric"><strong>证据价值（0–100）</strong><p>可能改变实践 85–100 · 高价值 70–84 · 中等价值 50–69 · 有限价值 25–49 · 信息不足 0–24。</p></div><div class="rubric"><strong>是否新增循证证据</strong><p>新增 yes · 非新增 no · 不确定 uncertain。评估相对于既有标准治疗或既往证据的增量，而非单看发表期刊。</p></div><div class="rubric"><strong>边界与纠错</strong><p>AI 只能读取登记摘要、主要结局数值与指南摘要；无法完整判断偏倚风险或替代系统评价。保留笔记/纠错空间与原始链接。</p></div></div></section>
+        <section class="prose-card"><h2>${icon('refresh', 17)}更新方式</h2><ul><li>GitHub Actions 定时重新采集，生成新的数据版本；页面浏览器每分钟检查版本并静默切换，不需要发信或其他后端。</li><li>每个来源独立失败隔离；上游短暂失败时保留当前公开快照并继续重试。</li><li>AI 评估按内容哈希缓存，每轮只评估有限的新记录，未完成 AI 的记录会显示规则预评与排队状态。</li><li>翻译式中文标题与速读摘要来自同一 AI 评估；评论由 GitHub Issues 托管，按文章标题映射，不受浏览量影响。</li></ul></section>
+      </div><div>
+        <section class="prose-card"><h2>${icon('shield', 17)}数据来源 <small style="margin-left:auto;color:var(--text-3);font-size:10.5px;font-weight:500">${health.filter((s) => s.status === 'ok').length}/${health.length} 正常</small></h2><p>每个信源独立重试与失败隔离；只读取公开登记/文献索引与公开摘要，不绕过付费墙。</p><div class="source-list" tabindex="0" aria-label="全部数据来源，可滚动查看">${sources}</div></section>
+        <section class="prose-card"><h2>${icon('link', 17)}开放数据与评论</h2><p>只读静态 JSON，无 API Key，无需登录。</p><div class="about-actions"><a class="btn btn-sm" href="./data/items.json" target="_blank" rel="noopener">全部记录 JSON</a><a class="btn btn-sm" href="./data/meta.json" target="_blank" rel="noopener">站点元数据</a><a class="btn btn-sm" href="./llms.txt" target="_blank" rel="noopener">llms.txt</a><a class="btn btn-sm" href="https://github.com/ForrestGump618/clinical-evidence-radar/issues" target="_blank" rel="noopener">读者讨论 · GitHub Issues</a></div><p style="margin-top:10px">评论与回复保存在公开 GitHub Issues 中；写入前仓库管理员需一次性授权 Utterances App。AI 评估数据保存在仓库归档中，方便复核与纠错。</p></section>
+        <section class="prose-card"><h2>${icon('about', 17)}使用边界</h2><ul><li>本站不是医疗建议工具，不能用于个体诊疗决策。</li><li>临床试验登记结果不等于完整同行评议论文；在研试验尚无结论。</li><li>指南摘要可能省略推荐强度和实施细节，请回到原始指南/论文核对。</li><li>AI 评估可能存在误读、过度概括或偏见；证据价值评分不是期刊影响因子，也不是正式 GRADE 分级。</li><li>所有标题、摘要与元数据版权归原作者与出版方；本站保留原文链接与标识。</li></ul></section>
+      </div></div></div>`;
+  }
+  function notFoundPage(msg) { return `<div class="page error-state view-enter"><h2>页面没有找到</h2><p>${esc(msg || '链接可能已失效，或记录不在当前快照中。')}</p><a class="btn btn-primary btn-sm" href="#/">回到总览</a></div>`; }
+  function loadingPage() { return `<div class="loading-page"><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-card"></div><div class="skeleton skeleton-card"></div></div>`; }
+  function errorPage(msg) { return `<div class="error-state"><h2>数据暂时没有抵达</h2><p>读取公开数据快照失败（${esc(msg || '网络异常')}）。请稍后刷新页面；站点本身已随 GitHub Pages 发布。</p><button class="btn btn-primary btn-sm" type="button" data-action="reload-data">${icon('refresh', 14)}重新加载</button></div>`; }
+
+  /* ---------- chrome / render ---------- */
+  function updateChrome() {
+    const r = state.route, meta = state.meta; if (!r) return;
+    const navKey = r.name === 'detail' ? 'all' : r.name === 'specialty' ? 'specialties' : r.name;
+    $$('[data-nav]').forEach((el) => { const active = el.dataset.nav === navKey || (el.dataset.nav === 'all' && r.name === 'detail'); el.classList.toggle('active', active); if (active) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current'); });
+    const titles = { home: '临床指南与关键临床试验追踪', all: '全部证据', trials: '关键临床试验', guidelines: '临床指南', specialties: '医学学科', specialty: '医学学科', bookmarks: '我的收藏', about: '方法与信源', detail: '证据详情' };
+    const top = $('#topbar-title'); if (top) top.textContent = titles[r.name] || '临床证据雷达';
+    let pageTitle = `${titles[r.name] || '临床证据雷达'} · 临床证据雷达`;
+    if (r.name === 'home') pageTitle = '临床证据雷达 · 临床指南与关键临床试验追踪';
+    if (r.name === 'detail') { const it = state.itemMap.get(r.id); if (it) pageTitle = `${titleOf(it)} · 临床证据雷达`; }
+    document.title = pageTitle;
+    updateBookmarkCount();
+  }
+  function render(options = {}) {
+    const view = $('#view'); if (!view) return;
+    document.body.dataset.route = state.route.name;
+    if (!state.meta && state.loading) { view.innerHTML = loadingPage(); return; }
+    if (!state.meta && state.error) { view.innerHTML = errorPage(state.error); return; }
+    let html = '';
+    switch (state.route.name) {
+      case 'home': html = homePage(); break;
+      case 'all': html = allPage(); break;
+      case 'trials': html = trialsPage(); break;
+      case 'guidelines': html = guidelinesPage(); break;
+      case 'specialties': html = specialtiesPage(); break;
+      case 'specialty': html = specialtyPage(); break;
+      case 'bookmarks': html = bookmarksPage(); break;
+      case 'about': html = aboutPage(); break;
+      case 'detail': html = detailPage(state.route.id); break;
+      default: html = notFoundPage();
+    }
+    const silent = Boolean(options.silent); const scrollY = window.scrollY;
+    if (silent) document.documentElement.classList.add('silent-render');
+    view.innerHTML = html;
+    if (silent) { $$('.view-enter', view).forEach((n) => n.classList.remove('view-enter')); window.scrollTo(0, scrollY); requestAnimationFrame(() => document.documentElement.classList.remove('silent-render')); }
+    view.setAttribute('aria-busy', 'false');
+    updateChrome(); initRails(view); setupComments(view);
+    if (!silent) window.scrollTo(0, 0);
+  }
+  function go(hash) { if (location.hash === hash) { render(); } else location.hash = hash; }
+
+  /* ---------- rail auto-pan ---------- */
+  const railUpdaters = [];
+  function initRails(root) {
+    railUpdaters.length = 0;
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    $$('[data-edge-scroll]', root).forEach((rail) => {
+      const shell = rail.closest('.rail-shell'); if (!shell) return;
+      const controls = $$('.rail-control', shell); let dir = 0, strength = 0, raf = 0, lastTs = 0, dwellUntil = 0, hover = false;
+      const maxScroll = () => Math.max(0, rail.scrollWidth - rail.clientWidth);
+      const update = () => {
+        const max = maxScroll(), overflow = max > 4, canPrev = overflow && rail.scrollLeft > 2, canNext = overflow && rail.scrollLeft < max - 2;
+        shell.classList.toggle('can-prev', canPrev); shell.classList.toggle('can-next', canNext);
+        controls.forEach((btn) => { const on = Number(btn.dataset.value) < 0 ? canPrev : canNext; btn.disabled = !on; btn.tabIndex = on ? 0 : -1; });
+      };
+      const stop = () => { dir = 0; strength = 0; lastTs = 0; if (raf) cancelAnimationFrame(raf); raf = 0; };
+      const step = (ts) => {
+        raf = 0; if (!dir || !hover || document.hidden) return; if (ts < dwellUntil) { raf = requestAnimationFrame(step); return; }
+        if (!lastTs) lastTs = ts; const dt = Math.min(40, ts - lastTs); lastTs = ts; const max = maxScroll();
+        if ((dir < 0 && rail.scrollLeft <= .5) || (dir > 0 && rail.scrollLeft >= max - .5)) { stop(); update(); return; }
+        const speed = 65 + 580 * Math.pow(strength, 1.35); rail.scrollLeft = Math.max(0, Math.min(max, rail.scrollLeft + dir * speed * dt / 1000)); update(); if (dir) raf = requestAnimationFrame(step);
+      };
+      shell.addEventListener('pointermove', (event) => {
+        if (reduced || event.pointerType === 'touch') return; const rect = rail.getBoundingClientRect(); if (!rect.width) return; hover = true;
+        const x = event.clientX - rect.left, zone = Math.min(72, Math.max(44, rect.width * .11)); let nd = 0, ns = 0;
+        if (x <= zone) { nd = -1; ns = (zone - Math.max(0, x)) / zone; } else if (x >= rect.width - zone) { nd = 1; ns = (Math.min(rect.width, x) - (rect.width - zone)) / zone; }
+        if (nd && nd !== dir) { dwellUntil = performance.now() + 120; lastTs = 0; } dir = nd; strength = Math.max(0, Math.min(1, ns));
+        if (dir) { if (!raf) raf = requestAnimationFrame(step); } else if (raf) { cancelAnimationFrame(raf); raf = 0; } update();
+      });
+      shell.addEventListener('pointerleave', () => { hover = false; stop(); update(); });
+      controls.forEach((btn) => btn.addEventListener('click', () => {
+        const stepBy = Math.max(160, rail.clientWidth * .55, 160); const target = Number(btn.dataset.value) > 0 ? Math.min(maxScroll(), rail.scrollLeft + stepBy) : Math.max(0, rail.scrollLeft - stepBy);
+        if (reduced) { rail.scrollLeft = target; update(); } else rail.scrollTo({ left: target, behavior: 'smooth' });
+      }));
+      rail.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+      railUpdaters.push(update); requestAnimationFrame(update);
+    });
+  }
+  window.addEventListener('resize', () => { clearTimeout(state.rafResize); state.rafResize = setTimeout(() => railUpdaters.forEach((f) => { try { f(); } catch (_) {} }), 120); });
+  function renderMore() {
+    const scrollY = window.scrollY; render({ silent: true }); window.scrollTo(0, scrollY);
+    requestAnimationFrame(() => { const next = $('[data-action="load-more"]'); if (next) next.focus({ preventScroll: true }); window.scrollTo(0, scrollY); requestAnimationFrame(() => window.scrollTo(0, scrollY)); });
+  }
+
+  /* ---------- comments (Utterances / GitHub Issues) ---------- */
+  let commentsObserver = null;
+  function commentTheme() { return currentTheme() === 'dark' ? 'github-dark' : 'github-light'; }
+  function syncCommentTheme() { $$('iframe.utterances-frame').forEach((frame) => { try { frame.contentWindow.postMessage({ type: 'set-theme', theme: commentTheme() }, 'https://utteranc.es'); } catch (_) {} }); }
+  function setupComments(root) {
+    const slot = $('#comments-slot', root); if (!slot) return;
+    if (commentsObserver) { commentsObserver.disconnect(); commentsObserver = null; }
+    const load = () => {
+      if (slot.dataset.loaded === '1') return; slot.dataset.loaded = '1';
+      const script = document.createElement('script'); script.src = 'https://utteranc.es/client.js'; script.async = true; script.crossOrigin = 'anonymous';
+      script.setAttribute('repo', 'ForrestGump618/clinical-evidence-radar'); script.setAttribute('issue-term', 'title'); script.setAttribute('theme', commentTheme());
+      script.onerror = () => { slot.innerHTML = `<p class="comments-note">评论组件暂时没有加载成功，可直接前往 <a href="https://github.com/ForrestGump618/clinical-evidence-radar/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 参与讨论。</p>`; };
+      slot.replaceChildren(script);
+    };
+    if ('IntersectionObserver' in window) {
+      commentsObserver = new IntersectionObserver((entries) => { for (const entry of entries) if (entry.isIntersecting) { commentsObserver.disconnect(); commentsObserver = null; load(); break; } }, { rootMargin: '240px 0px' });
+      commentsObserver.observe(slot);
+    } else load();
+  }
+
+  /* ---------- theme / search ---------- */
+  function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
+  function applyTheme(theme) {
+    document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+    const meta = $('meta[name="theme-color"]'); if (meta) meta.setAttribute('content', theme === 'dark' ? '#0b1020' : '#f6f7f9');
+    const btn = $('#theme-toggle'); if (btn) btn.setAttribute('aria-label', theme === 'dark' ? '切换到浅色主题' : '切换到深色主题');
+    syncCommentTheme();
+  }
+  function toggleTheme() { const next = currentTheme() === 'dark' ? 'light' : 'dark'; try { localStorage.setItem('ce-theme', next); } catch (_) {} applyTheme(next); toast(next === 'dark' ? '已切换到深色主题' : '已切换到浅色主题'); }
+  const SEARCH_CACHE = new WeakMap();
+  function searchIndexFor(item) {
+    if (SEARCH_CACHE.has(item)) return SEARCH_CACHE.get(item);
+    const a = assessmentOf(item); const s = specialtyOf(item.specialty_id);
+    const idx = { title: `${item.title || ''} ${a.title_zh || ''} ${item.nct_id || ''} ${item.pmid || ''} ${item.doi || ''}`.toLowerCase(), summary: `${a.summary_zh || ''} ${item.abstract || ''} ${a.key_points || ''}`.toLowerCase(), org: `${item.organization || ''} ${item.venue || ''} ${s.name || ''} ${s.short || ''}`.toLowerCase(), extra: `${(item.conditions || []).join(' ')} ${(item.interventions || []).join(' ')} ${item.phase_label || ''} ${item.status || ''}`.toLowerCase() };
+    SEARCH_CACHE.set(item, idx); return idx;
+  }
+  function renderSearchResults() {
+    const input = $('#search-input'), results = $('#search-results'), meta = $('#search-meta'), clear = $('#search-clear'); if (!input || !results || !meta) return;
+    const query = state.searchQuery.trim(); if (clear) clear.hidden = !query;
+    if (!query) { meta.textContent = `在 ${num(state.items.length)} 条记录中搜索`; results.innerHTML = `<div class="search-empty">可以搜索疾病、药物、NCT 号、机构、学科或中文标题。</div>`; return; }
+    const tokens = query.toLowerCase().split(/\s+/).filter(Boolean), matches = [];
+    for (const item of state.items) {
+      const idx = searchIndexFor(item); let ok = true, score = 0;
+      for (const token of tokens) { let hit = false; if (idx.title.includes(token)) { hit = true; score += 12; } if (idx.org.includes(token)) { hit = true; score += 6; } if (idx.extra.includes(token)) { hit = true; score += 4; } if (idx.summary.includes(token)) { hit = true; score += 1; } if (!hit) { ok = false; break; } }
+      if (ok) matches.push([score, item]);
+    }
+    matches.sort((a, b) => b[0] - a[0] || String(b[1].published_at || '').localeCompare(String(a[1].published_at || '')));
+    meta.textContent = matches.length ? `找到 ${matches.length} 条结果${matches.length > 18 ? ' · 显示最相关的 18 条' : ''}` : `没有找到与“${query}”匹配的记录`;
+    results.innerHTML = matches.length ? matches.slice(0, 18).map(([, item]) => { const s = specialtyOf(item.specialty_id); const a = assessmentOf(item); return `<a class="search-row" href="#/item/${encodeURIComponent(item.id)}" style="--sc:${esc(s.color)}"><span class="search-row-icon">${specIcon(item.specialty_id)}</span><span class="search-row-main"><span class="search-row-title">${esc(titleOf(item))}</span><span class="search-row-meta">${esc(s.short)} · ${esc(item.organization || '')} · ${typeLabel(item)}${a.status === 'ai' ? ` · 价值 ${Math.round(a.evidence_value_score || 0)}/100` : ''}</span></span></a>`; }).join('') : `<div class="search-empty">可以缩短关键词，或改用英文疾病/药物名称、NCT 号、PMID。</div>`;
+  }
+  function openSearch() {
+    if (!state.meta) return; state.searchOpen = true; const overlay = $('#search-overlay'), input = $('#search-input'); if (!overlay || !input) return;
+    overlay.hidden = false; overlay.setAttribute('aria-hidden', 'false'); document.body.classList.add('search-open'); input.value = state.searchQuery; renderSearchResults(); setTimeout(() => input.focus(), 30);
+  }
+  function closeSearch() { state.searchOpen = false; const overlay = $('#search-overlay'); if (overlay) { overlay.hidden = true; overlay.setAttribute('aria-hidden', 'true'); } document.body.classList.remove('search-open'); }
+  function resetFilters() { state.filters = { type: 'all', spec: 'all', value: 'all', sort: 'latest', limit: 14 }; }
+
+  /* ---------- events ---------- */
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+    const railBtn = target.closest('[data-action="rail-scroll"]'); if (railBtn) return;
+    const actionEl = target.closest('[data-action]');
+    if (actionEl) {
+      const action = actionEl.dataset.action, value = actionEl.dataset.value;
+      if (action === 'bookmark') { event.preventDefault(); event.stopPropagation(); const id = actionEl.dataset.id; if (state.bookmarks.has(id)) { state.bookmarks.delete(id); state.bookmarkOrder = state.bookmarkOrder.filter((x) => x !== id); } else { state.bookmarks.add(id); state.bookmarkOrder.unshift(id); } saveBookmarks(); if (state.route.name === 'bookmarks' || state.route.name === 'detail') render({ silent: true }); else { $$(`[data-action="bookmark"][data-id="${CSS.escape(id)}"]`).forEach((b) => { const on = state.bookmarks.has(id); b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', (on ? '取消收藏' : '收藏') + '：'); }); } updateBookmarkCount(); toast(state.bookmarks.has(id) ? '已加入收藏' : '已取消收藏'); return; }
+      if (action === 'set-type' && ['all', 'trial', 'guideline'].includes(value)) { state.filters.type = value; state.filters.limit = 14; render({ silent: true }); window.scrollTo(0, Math.min(window.scrollY, 240)); return; }
+      if (action === 'set-spec') { state.filters.spec = value === 'all' || state.specMap[value] ? value : 'all'; state.filters.limit = 14; render({ silent: true }); return; }
+      if (action === 'set-value' && ['all', 'practice_changing', 'high', 'moderate', 'low'].includes(value)) { state.filters.value = value; state.filters.limit = 14; render({ silent: true }); return; }
+      if (action === 'set-sort' && ['latest', 'score'].includes(value)) { state.filters.sort = value; render({ silent: true }); return; }
+      if (action === 'load-more') { state.filters.limit = Math.min(state.filters.limit + 10, 300); renderMore(); return; }
+      if (action === 'reset-filters') { resetFilters(); render({ silent: true }); return; }
+      if (action === 'back') { if (state.route.name === 'detail') go('#/all'); else history.length > 1 ? history.back() : go('#/'); return; }
+      if (action === 'reload-data') { reloadData(); return; }
+      if (action === 'copy-link') { copyText(location.href); return; }
+      if (action === 'toggle-abstract') { const el = $('#detail-abstract'); if (el) { const collapsed = el.classList.toggle('abstract-collapsed'); actionEl.textContent = collapsed ? '展开完整摘要' : '收起摘要'; } return; }
+    }
+    const card = target.closest('[data-href]');
+    if (card && !target.closest('a,button')) { go(card.dataset.href); }
+    const result = target.closest('.search-row'); if (result) closeSearch();
+  });
+  document.addEventListener('keydown', (event) => {
+    if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); openSearch(); }
+    else if (event.key === 'Escape') { if (state.searchOpen) closeSearch(); }
+    if (state.searchOpen && document.activeElement && document.activeElement.id === 'search-input') { if (event.key === 'Enter') event.preventDefault(); }
+  });
+  function copyText(text) { const input = document.createElement('textarea'); input.value = text; input.style.position = 'fixed'; input.style.opacity = '0'; document.body.appendChild(input); input.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (_) {} input.remove(); if (ok) toast('链接已复制'); else toast('复制失败，请从地址栏复制'); }
+  async function reloadData() { try { toast('正在刷新数据…'); await loadData(true); render(); toast('已加载最新数据快照'); } catch (err) { toast('刷新失败，请稍后重试'); } }
+
+  function bind() {
+    $('#theme-toggle')?.addEventListener('click', toggleTheme);
+    $('#reload-data')?.addEventListener('click', reloadData);
+    $('#search-open')?.addEventListener('click', openSearch);
+    $('#search-close')?.addEventListener('click', closeSearch);
+    $('#search-clear')?.addEventListener('click', () => { state.searchQuery = ''; const i = $('#search-input'); if (i) { i.value = ''; i.focus(); } renderSearchResults(); });
+    $('#search-input')?.addEventListener('input', (e) => { state.searchQuery = e.target.value; renderSearchResults(); });
+    $('#search-overlay')?.addEventListener('click', (e) => { if (e.target === e.currentTarget) closeSearch(); });
+    window.addEventListener('hashchange', () => { closeSearch(); state.route = parseHash(); state.filters.limit = 14; if (state.route.name === 'all') { state.filters.type = 'all'; state.filters.value = 'all'; state.filters.spec = 'all'; } if (state.meta) { render(); } });
+    window.addEventListener('resize', () => { clearTimeout(state.rafResize); state.rafResize = setTimeout(() => railUpdaters.forEach((f) => { try { f(); } catch (_) {} }), 120); });
+  }
+  document.addEventListener('pointerdown', (event) => {
+    if (event.button !== 0 || event.pointerType === 'touch') return;
+    if (!window.matchMedia || !window.matchMedia('(pointer: fine)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ring = document.createElement('span'); ring.className = 'pointer-click-ring'; ring.setAttribute('aria-hidden', 'true'); ring.style.setProperty('--cx', `${event.clientX}px`); ring.style.setProperty('--cy', `${event.clientY}px`); document.body.append(ring);
+    const cleanup = () => ring.remove(); ring.addEventListener('animationend', cleanup, { once: true }); setTimeout(cleanup, 440);
+  }, { passive: true });
+
+  async function init() {
+    loadBookmarks(); state.route = parseHash(); applyTheme(currentTheme()); bind(); updateBookmarkCount();
+    try { await loadData(); } catch (err) { state.error = err.message || '网络异常'; state.loading = false; render(); return; }
+    state.route = parseHash(); render();
+    state.pollTimer = setInterval(checkForUpdate, 60000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) checkForUpdate(); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
