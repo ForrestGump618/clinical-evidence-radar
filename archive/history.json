@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T12:00:16Z",
+ "updated_at": "2026-12-16T12:10:24Z",
  "items": {
+  "ceef5ff87251": {
+   "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
+   "title_zh": "Alkermes称食欲素药物改善特发性嗜睡症日间嗜睡，已准备进入III期",
+   "item_type": "drug_news",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-16T12:02:53Z",
+   "first_seen_at": "2026-12-16T12:10:24Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce9244099662": {
+   "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
+   "title_zh": "AI生物公司Polyphron完成8200万美元A轮融资，布局人体组织平台",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T12:00:37Z",
+   "first_seen_at": "2026-12-16T12:10:24Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/exclusive-ai-bio-polyphron-raises-82m-series-a-for-human-tissue-platform/",
+   "evidence_value_score": 2,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cef89e89b8c6": {
    "title": "MHRA grants PIM status to Felzartamab",
    "title_zh": "MHRA授予Felzartamab“有前景创新药”（PIM）认定",
