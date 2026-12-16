@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T21:10:23Z",
+"updated_at": "2026-12-16T21:30:25Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6888,6 +6888,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T21:10:23Z"
+}
+},
+"ce61b364033e": {
+"hash": "0c27b69a5fb6cb4f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Episteme Prognostics 宣布融资 540 万美元以推进 PancEpistemeDx™ 商业化",
+"summary_zh": "这是一则企业融资新闻稿：Episteme Prognostics 宣布完成 540 万美元融资，累计融资达 980 万美元，用于推进其表观遗传学检测产品 PancEpistemeDx™ 的商业化。该产品定位为精准肿瘤学中辅助癌症治疗决策的检测，但稿件未提供任何临床性能数据、试验结果或监管批准信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有融资与商业化意向信息，未披露检测的分析性能/临床有效性数据、研究设计、适应人群或监管状态，无法判断其临床价值与推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "新闻稿属于企业公告类二手线索，不含原始研究数据或同行评议全文，不能作为循证证据来源；资金到位不等于证据产生。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "融资事件不构成相对于既有标准诊疗或既往证据的新增循证医学证据；PancEpistemeDx™ 的临床效用此前与目前均未在本材料中被验证。",
+"key_points": [
+"Episteme Prognostics 完成 540 万美元融资，累计 980 万美元，用于 PancEpistemeDx™ 商业化推进",
+"PancEpistemeDx™ 为表观遗传学检测，目标为辅助癌症治疗决策",
+"稿件未含任何临床性能、试验结果或监管批准数据"
+],
+"limitations": [
+"仅为企业新闻稿，未经同行评议，非原始研究数据",
+"缺少检测的灵敏度/特异度、临床效用研究及监管状态信息",
+"『精准肿瘤学』『指导治疗决策』属公司自述定位，不能等同于临床验证结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T21:30:25Z"
 }
 }
 }

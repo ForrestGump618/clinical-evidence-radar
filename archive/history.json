@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T21:20:30Z",
+ "updated_at": "2026-12-16T21:30:15Z",
  "items": {
+  "ce61b364033e": {
+   "title": "Episteme Prognostics Announces $5.4 Million Financing to Advance Commercialization of PancEpistemeDx™",
+   "title_zh": "Episteme Prognostics 宣布融资 540 万美元以推进 PancEpistemeDx™ 商业化",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T21:27:00Z",
+   "first_seen_at": "2026-12-16T21:30:15Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/episteme-prognostics-announces-5-4-million-financing-to-advance-commercialization-of-pancepistemedx-302969872.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce9936604cbb": {
    "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
    "title_zh": "GSK 以最高 14 亿美元收购 COPD/哮喘生物技术公司 Clement，为其 2026 年第四笔并购",
