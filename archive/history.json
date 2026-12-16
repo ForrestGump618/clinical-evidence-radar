@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T08:15:30Z",
+ "updated_at": "2026-12-16T08:18:04Z",
  "items": {
   "ceeb141a7d50": {
    "title": "ASH 2026: Loncastuximab Tesirine-lpyl Plus Rituximab as Second-Line Therapy for DLBCL",
@@ -692,7 +692,7 @@
   },
   "ce3a613c427e": {
    "title": "ASH 2026: Epcoritamab Plus Lenalidomide vs Standard Chemoimmunotherapy for Hard-to-Treat DLBCL",
-   "title_zh": "",
+   "title_zh": "ASH 2026：Epcoritamab联合来那度胺对比标准化免治疗用于难治性DLBCL",
    "item_type": "conference",
    "specialty_id": "hematology",
    "published_at": "2026-12-14T00:00:00Z",
@@ -702,13 +702,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/epcoritamab-plus-lenalidomide-vs-standard-chemoimmunotherapy-for-hard-to-treat-dlbcl/",
-   "evidence_value_score": 55,
+   "evidence_value_score": 78,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce27381e5538": {
    "title": "ASH 2026: Iberdomide Triplet Improves Responses in Patients With Relapsed/Refractory Multiple Myeloma",
-   "title_zh": "",
+   "title_zh": "ASH 2026：Iberdomide三联方案提高复发/难治性多发性骨髓瘤缓解率",
    "item_type": "conference",
    "specialty_id": "hematology",
    "published_at": "2026-12-14T00:00:00Z",
@@ -718,13 +718,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/iberdomide-triplet-improves-responses-in-patients-with-relapsed-refractory-multiple-myeloma/",
-   "evidence_value_score": 55,
+   "evidence_value_score": 73,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce1f4a322607": {
    "title": "ASH 2026: Chemotherapy-Free Regimen Shows Superiority in First-Line Mantle Cell Lymphoma",
-   "title_zh": "",
+   "title_zh": "ASH 2026：无化疗方案在一线套细胞淋巴瘤中显示优效",
    "item_type": "conference",
    "specialty_id": "hematology",
    "published_at": "2026-12-14T00:00:00Z",
@@ -734,9 +734,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/chemotherapy-free-regimen-shows-superiority-in-first-line-mantle-cell-lymphoma/",
-   "evidence_value_score": 55,
+   "evidence_value_score": 80,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce1a9c9bc7a9": {
    "title": "Efficacy and Safety of REC-2282 in Patients With Progressive Neurofibromatosis Type 2 (NF2) Mutated Meningiomas",
@@ -868,7 +868,7 @@
   },
   "cefd3246d461": {
    "title": "SABCS 2026: Is Stopping HER2-Targeted Therapy Possible for Select Patients With HER2-Positive Metastatic Breast Cancer?",
-   "title_zh": "",
+   "title_zh": "SABCS 2026：HER2阳性转移性乳腺癌中能否停止抗HER2治疗？",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-11T00:00:00Z",
@@ -879,12 +879,12 @@
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/stopping-her2-targeted-therapy-possible-for-select-patients-with-her2-positive-metastatic-breast-cancer/",
    "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cecea48f3810": {
    "title": "SABCS 2026: MRI May Help Identify Which Patients With Early-Stage Breast Cancer Can Skip Radiotherapy After Surgery",
-   "title_zh": "",
+   "title_zh": "SABCS 2026：MRI或有助于识别早期乳腺癌术后可豁免放疗的患者",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-11T00:00:00Z",
@@ -894,13 +894,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-mri-may-help-identify-which-patients-with-early-stage-breast-cancer-can-skip-radiotherapy-after-surgery/",
-   "evidence_value_score": 55,
+   "evidence_value_score": 68,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "cea095190f90": {
    "title": "SABCS 2026: Early Study Findings Suggest Neoadjuvant T-DXd as Possible Alternative to Chemotherapy-Based Regimen for HER2-Positive Breast Cancer",
-   "title_zh": "",
+   "title_zh": "SABCS 2026：早期研究提示新辅助T-DXd或可作为HER2阳性乳腺癌化疗方案的替代",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-11T00:00:00Z",
@@ -910,13 +910,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-early-study-findings-suggest-neoadjuvant-t-dxd-as-possible-alternative-to-chemotherapy-based-regimen-for-her2-positive-breast-cancer/",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 52,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "yes"
   },
   "ce8317893c63": {
    "title": "SABCS 2026: Some Patients With Early-Stage, HER2-Positive Breast Cancer With No Detectable Disease After Treatment May Skip Surgery",
-   "title_zh": "",
+   "title_zh": "SABCS 2026：早期HER2阳性乳腺癌治疗后未见病灶者或可豁免手术",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-11T00:00:00Z",
@@ -926,9 +926,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-some-patients-with-early-stage-her2-positive-breast-cancer-with-no-detectable-disease-after-treatment-may-skip-surgery/",
-   "evidence_value_score": 55,
+   "evidence_value_score": 74,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce5ea6ff9eca": {
    "title": "Expert Consensus on Occlusal Splint Therapy for Temporomandibular Disorders.",
@@ -948,7 +948,7 @@
   },
   "ce3f92ab8021": {
    "title": "SABCS 2026: Preclinical Research Examines Vaccine for PARP Resistance in BRCA1/2 -Mutated Breast Cancer",
-   "title_zh": "",
+   "title_zh": "SABCS 2026：临床前研究探索针对BRCA1/2突变乳腺癌PARP抑制剂耐药的疫苗",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-11T00:00:00Z",
@@ -958,8 +958,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-preclinical-research-suggests-vaccine-could-overcome-parp-resistance-in-brca12-mutated-breast-cancer/",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 26,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce2fdf4b0743": {
@@ -980,7 +980,7 @@
   },
   "ce1aa8eaab95": {
    "title": "SABCS 2026: Can ALND Be Omitted in Patients With Breast Cancer With Micrometastases After Neoadjuvant Chemotherapy?",
-   "title_zh": "",
+   "title_zh": "SABCS 2026：乳腺癌新辅助化疗后前哨淋巴结微转移患者能否豁免ALND？（NEONOD2试验）",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-11T00:00:00Z",
@@ -990,8 +990,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-can-alnd-be-omitted-in-patients-with-breast-cancer-with-micrometastases-after-neoadjuvant-chemotherapy/",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 58,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cea4abd67e00": {
@@ -1028,7 +1028,7 @@
   },
   "ce898cdb4662": {
    "title": "A Phase II/III Randomized, Open-Label Clinical Study of Napabucasin in Combination with Weekly Paclitaxel and Low-dose Gemcitabine in Patients with Metastatic Pancreatic Cancer Following Chemotherapy Failure",
-   "title_zh": "",
+   "title_zh": "Napabucasin联合每周紫杉醇与低剂量吉西他滨治疗化疗失败后转移性胰腺癌的II/III期随机开放标签研究（注册信息）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-10T00:00:00Z",
@@ -1038,9 +1038,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-518205-17-00",
-   "evidence_value_score": 35,
+   "evidence_value_score": 12,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce83977295fb": {
    "title": "[Extending the working lives of older workers - the role of occupational health services].",
@@ -1092,7 +1092,7 @@
   },
   "cebc8f618ea6": {
    "title": "DANTE / FLOT8 A randomized, open-label Phase II/III efficacy and safety study of atezolizumab in combination with FLOT versus FLOT alone in patients with gastric cancer and adenocarcinoma of the oesophago-gastric junction and high immune responsiveness (MO30039/MO43340)– The IKF-DANTE Trial A Trial of AIO in collaboration with SAKK",
-   "title_zh": "",
+   "title_zh": "DANTE/FLOT8（IKF-DANTE）：Atezolizumab联合FLOT对比单用FLOT治疗免疫高反应性胃/胃食管结合部腺癌的II/III期随机研究（注册信息）",
    "item_type": "trial",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-09T00:00:00Z",
@@ -1102,13 +1102,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-514945-12-00",
-   "evidence_value_score": 35,
+   "evidence_value_score": 15,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce7d86df9b1a": {
    "title": "SABCS 2026: Can Anthracycline-Based Chemoimmunotherapy Be Omitted for Some Patients With Triple-Negative Breast Cancer?",
-   "title_zh": "",
+   "title_zh": "SABCS 2026：部分三阴性乳腺癌能否豁免蒽环类化疗免疫治疗？（II期NeoTRACT试验）",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-09T00:00:00Z",
@@ -1118,13 +1118,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-can-anthracycline-based-chemoimmunotherapy-be-omitted-for-some-patients-with-triple-negative-breast-cancer/",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 38,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce0d519a08e0": {
    "title": "SABCS 2026: First-Line Sacituzumab Tirumotecan Outperforms Chemotherapy for Advanced Triple-Negative Breast Cancer",
-   "title_zh": "",
+   "title_zh": "SABCS 2026：Sacituzumab Tirumotecan 一线治疗晚期三阴性乳腺癌疗效优于化疗",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-09T00:00:00Z",
@@ -1134,13 +1134,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-first-line-sacituzumab-tirumotecan-outperforms-chemotherapy-for-advanced-triple-negative-breast-cancer/",
-   "evidence_value_score": 55,
+   "evidence_value_score": 72,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce084828b018": {
    "title": "SABCS 2026: New AI Model Improves Prognostication for Patients With Intermediate-Risk, HR-Positive/HER2-Negative Breast Cancer",
-   "title_zh": "",
+   "title_zh": "SABCS 2026：新型AI模型改进中危HR阳性/HER2阴性乳腺癌预后分层",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-09T00:00:00Z",
@@ -1150,8 +1150,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-new-ai-model-improves-prognostication-for-patients-with-intermediate-risk-hr-her2-breast-cancer/",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 42,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ced8e72d082b": {
@@ -1300,7 +1300,7 @@
   },
   "cec2f9dbbc67": {
    "title": "PSMAcTION: A phase II/III, open-label, international, multi-center, randomized study of AAA817 versus standard of care in the treatment of adult participants with PSMA-positive metastatic castration-resistant prostate cancer who progressed on or after [177Lu]Lu-PSMA targeted therapy.",
-   "title_zh": "",
+   "title_zh": "PSMAcTION：AAA817对比标准治疗用于177Lu-PSMA治疗后进展的PSMA阳性mCRPC的II/III期随机研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-11-27T00:00:00Z",
@@ -1310,13 +1310,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-512342-42-01",
-   "evidence_value_score": 35,
+   "evidence_value_score": 15,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce1f7668a4dc": {
    "title": "An open label, multicenter roll-over extension program (REP) to characterize the long-term safety and tolerability of iptacopan (LNP023) in patients with Paroxysmal Nocturnal Hemoglobinuria (PNH) who have completed PNH Phase 2 and Phase 3 studies with iptacopan.",
-   "title_zh": "",
+   "title_zh": "Iptacopan（LNP023）用于阵发性睡眠性血红蛋白尿（PNH）的长期安全性与耐受性滚动扩展项目（REP）",
    "item_type": "trial",
    "specialty_id": "general",
    "published_at": "2026-11-27T00:00:00Z",
@@ -1326,13 +1326,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2023-509843-28-00",
-   "evidence_value_score": 35,
+   "evidence_value_score": 18,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce17f46f5bd9": {
    "title": "A Multicenter, Randomized, Double-blind, Phase 2/3 Study of Ficerafusp Alfa (BCA101) or Placebo in Combination with Pembrolizumab for First-Line Treatment of PD-L1-positive, Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma (FORTIFI-HN01).",
-   "title_zh": "",
+   "title_zh": "Ficerafusp Alfa（BCA101）或安慰剂联合帕博利珠单抗一线治疗PD-L1阳性复发/转移性头颈部鳞癌的多中心、随机、双盲2/3期研究（FORTIFI-HN01）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-11-26T00:00:00Z",
@@ -1342,13 +1342,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-519654-37-00",
-   "evidence_value_score": 35,
+   "evidence_value_score": 44,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce637fd175c4": {
    "title": "A Phase 2/3 Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Safety and Efficacy of Oral Brepocitinib in Adults with Lichen Planopilaris",
-   "title_zh": "",
+   "title_zh": "口服Brepocitinib治疗成人毛发扁平苔藓的2/3期随机、双盲、安慰剂对照研究",
    "item_type": "trial",
    "specialty_id": "general",
    "published_at": "2026-11-23T00:00:00Z",
@@ -1358,7 +1358,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2025-524656-56-01",
-   "evidence_value_score": 35,
+   "evidence_value_score": 36,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -1380,7 +1380,7 @@
   },
   "ce9f7aa8977c": {
    "title": "A Randomized, Open-Label, Phase 2/3 Study of Datopotamab Deruxtecan (Dato-DXd) plus Carboplatin or Cisplatin versus Gemcitabine plus Carboplatin or Cisplatin in Participants with Locally Advanced or Metastatic Urothelial Carcinoma (la/mUC) who Progressed During or After Enfortumab Vedotin (EV) plus Pembrolizumab Combination Treatment. TROPION-Urothelial03 (TU03).",
-   "title_zh": "",
+   "title_zh": "Datopotamab Deruxtecan（Dato-DXd）联合卡铂或顺铂对比吉西他滨联合卡铂或顺铂治疗EV联合帕博利珠单抗治疗期间或之后进展的局部晚期或转移性尿路上皮癌的随机、开放标签2/3期研究（TROPION-Urothelial03, TU03）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-11-18T00:00:00Z",
@@ -1390,13 +1390,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-516906-47-00",
-   "evidence_value_score": 35,
+   "evidence_value_score": 46,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce86a6a9eab3": {
    "title": "A Phase 2/3 Randomized, Double-Blind, Placebo-Controlled, Dose-Ranging Study to Investigate the Safety and Efficacy of Oral Brepocitinib in Adults with Cutaneous Sarcoidosis",
-   "title_zh": "",
+   "title_zh": "口服Brepocitinib治疗成人皮肤结节病的2/3期随机、双盲、安慰剂对照、剂量探索研究",
    "item_type": "trial",
    "specialty_id": "general",
    "published_at": "2026-11-17T00:00:00Z",
@@ -1406,7 +1406,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2026-526437-25-00",
-   "evidence_value_score": 35,
+   "evidence_value_score": 30,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -1428,7 +1428,7 @@
   },
   "cea2e3d87365": {
    "title": "A Phase Ib/III, Open-label, Randomised Study of Capivasertib plus CDK4/6 Inhibitors and Fulvestrant versus CDK4/6 Inhibitors and Fulvestrant in Hormone Receptor-Positive and Human Epidermal Growth Factor Receptor 2-Negative Locally Advanced, Unresectable or Metastatic Breast Cancer (CAPItello-292)",
-   "title_zh": "",
+   "title_zh": "Capivasertib联合CDK4/6抑制剂及氟维司群对比CDK4/6抑制剂及氟维司群治疗HR阳性、HER2阴性局部晚期不可切除或转移性乳腺癌的Ib/III期开放标签随机研究（CAPItello-292）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-11-04T00:00:00Z",
@@ -1438,7 +1438,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2023-504997-39-00",
-   "evidence_value_score": 35,
+   "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },

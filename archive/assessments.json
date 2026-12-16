@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T08:16:54Z",
+"updated_at": "2026-12-16T08:19:12Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -2271,6 +2271,594 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T08:16:54Z"
+}
+},
+"ce3a613c427e": {
+"hash": "2ecc50b407db4863",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：Epcoritamab联合来那度胺对比标准化免治疗用于难治性DLBCL",
+"summary_zh": "III期EPCORE DLBCL-4试验显示，在不适合自体干细胞移植或CAR-T的复发/难治性DLBCL患者中，Epcoritamab联合来那度胺的无化疗方案较标准化免治疗降低疾病进展或死亡风险。该结果以会议报告形式发布，摘要未给出风险比、置信区间及总生存数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "III期随机对照的方向性结论明确（PFS获益），但仅会议摘要，缺少效应量、随访时长和OS数据，尚不足以判断获益幅度与适用人群边界。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "针对移植/CAR-T不合格这一高危且治疗选择有限人群的III期随机对照阳性结果，具有较强实践影响力，但未经完整同行评议全文验证。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为无化疗双特异性抗体联合方案在移植/CAR-T不合格R/R DLBCL中提供首个III期随机对照证据，属新增证据。",
+"key_points": [
+"III期EPCORE DLBCL-4：Epcoritamab+来那度胺优于标准化免治疗",
+"人群为不适合移植或CAR-T的R/R DLBCL",
+"无化疗方案降低进展或死亡风险"
+],
+"limitations": [
+"会议摘要，未经完整同行评议全文验证",
+"未报告HR/CI、OS及安全性细节",
+"“不适合移植/CAR-T”定义与可推广性待全文确认"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:16Z"
+}
+},
+"ce27381e5538": {
+"hash": "2ae6c4550f7e3863",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：Iberdomide三联方案提高复发/难治性多发性骨髓瘤缓解率",
+"summary_zh": "III期EXCALIBER-RRMM试验显示，Iberdomide联合达雷妥尤单抗和地塞米松的完全缓解率约为标准达雷妥尤单抗+硼替佐米+地塞米松方案的两倍。该结果为会议报告，摘要未提供PFS/OS及安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向性结论（CR率提高）明确，但终点为完全缓解率这一替代终点，缺乏PFS/OS与效应量细节，尚不能确认能否转化为长期生存获益。",
+"evidence_value_level": "high",
+"evidence_value_score": 73,
+"evidence_value_reason_zh": "III期随机对照、针对标准D-Vd方案的阳性对照结果，但以替代终点CR率为主要报告指标，需等待生存数据支撑。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为Iberdomide（新一代CELMoD）三联方案在R/R MM中提供III期对照证据，属新增证据。",
+"key_points": [
+"III期EXCALIBER-RRMM：Iberdomide+Dara+地塞米松 vs D-Vd",
+"完全缓解率接近翻倍",
+"复发/难治性多发性骨髓瘤人群"
+],
+"limitations": [
+"会议摘要，未经同行评议全文验证",
+"主要报告为CR率替代终点，缺PFS/OS",
+"未提供样本量、统计检验细节与安全性/毒性比较"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:16Z"
+}
+},
+"ce1f4a322607": {
+"hash": "39224feae765676b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：无化疗方案在一线套细胞淋巴瘤中显示优效",
+"summary_zh": "随机III期MANGROVE试验显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗改善初治套细胞淋巴瘤患者的无进展生存期。摘要未报告具体HR、随访时间及OS数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "随机III期、PFS优效方向明确，但缺效应量与安全性数据，且摘要未说明是否含高危特征（如TP53突变）亚组结果。",
+"evidence_value_level": "high",
+"evidence_value_score": 80,
+"evidence_value_reason_zh": "初治MCL一线采用无化疗BTK抑制剂联合方案对比标准化疗免疫治疗的III期阳性结果，可能影响一线治疗路径，循证价值较高；但尚未经全文发表。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为BTK抑制剂+利妥昔单抗无化疗方案作为初治MCL一线治疗提供III期随机对照证据，属新增证据。",
+"key_points": [
+"随机III期MANGROVE：泽布替尼+利妥昔单抗 vs 苯达莫司汀+利妥昔单抗",
+"初治套细胞淋巴瘤人群PFS改善",
+"支持一线无化疗策略"
+],
+"limitations": [
+"会议摘要，未经完整同行评议全文验证",
+"未报告HR/CI、OS与长期毒性（心脏毒性、感染等）",
+"高危亚组（TP53/复杂核型）获益情况不明"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:16Z"
+}
+},
+"cefd3246d461": {
+"hash": "40e3e51380d50d8b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SABCS 2026：HER2阳性转移性乳腺癌中能否停止抗HER2治疗？",
+"summary_zh": "II期STOP-HER2试验提示，对抗HER2治疗获得卓越应答的HER2阳性转移性乳腺癌患者，在治疗3年后或可安全停药。该研究为II期探索性去强化策略，样本量与随访尚有限。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "提问式标题与摘要描述为“可能安全停药”，而II期单组设计无法排除停药后复发风险的选择性偏倚，尚不足以确立临床决策标准。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "去强化/停药策略具有潜在重要临床意义，但目前为II期探索性证据，需随机对照试验验证，属增量证据而非改变实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了HER2阳性转移性乳腺癌停药可行性的早期信号，但是否构成可靠新证据仍需III期随机或更长随访确认。",
+"key_points": [
+"II期STOP-HER2：卓越应答者治疗3年后停药",
+"转移性HER2阳性乳腺癌去强化治疗策略",
+"结论为探索性，不宜作为常规停药依据"
+],
+"limitations": [
+"会议摘要，未经同行评议全文验证",
+"II期单组设计，缺乏随机对照与足够随访",
+"未提供样本量、复发事件数及是否报告生物标志物指导停药"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:16Z"
+}
+},
+"cecea48f3810": {
+"hash": "be6cc80f17fcec36",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SABCS 2026：MRI或有助于识别早期乳腺癌术后可豁免放疗的患者",
+"summary_zh": "PROSPECT试验10年随访数据显示，术前MRI可识别Ⅰ期乳腺癌中在保乳术后可安全豁免放疗的患者。该结果以会议报道形式发布，摘要中未给出具体事件率、纳入人数或对照臂数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向性结论明确（MRI筛选+豁免放疗），且来自III期试验长期随访，但输入信息仅为一句会议摘要，缺少绝对风险、置信区间与亚组数据，无法量化获益与安全边界。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 68,
+"evidence_value_reason_zh": "若为PROSPECT试验10年完整随访结果，属降阶梯治疗的重要长期证据，有影响部分实践的潜力；但当前仅有会议报道、无同行评议全文，尚不足以作为指南级别证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在既有保乳术后放疗指征基础上，补充了以术前MRI作为豁免放疗筛选工具的长期（10年）随访证据，属验证性/增量性新证据。",
+"key_points": [
+"术前MRI用于筛选可豁免保乳术后放疗的Ⅰ期乳腺癌患者",
+"证据来源为PROSPECT试验10年随访数据",
+"目前仅有会议报道，缺量化疗效与安全性指标"
+],
+"limitations": [
+"会议摘要未经完整同行评议与全文发表",
+"未提供样本量、局部复发率、置信区间等关键数值",
+"缺少与标准放疗组的同期对照数据呈现"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:27Z"
+}
+},
+"cea095190f90": {
+"hash": "561918fcf04bf4a9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SABCS 2026：早期研究提示新辅助T-DXd或可作为HER2阳性乳腺癌化疗方案的替代",
+"summary_zh": "WSG ADAPT-HER2-IV试验初报结果提示，18周新辅助T-DXd单药或可作为部分Ⅱ期HER2阳性早期乳腺癌患者四药标准联合方案的替代选择。报道未给出病理完全缓解率、随访时长或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有“可能有效替代”的定性表述，缺少pCR率、组间比较、样本量与安全性数据，无法判断等效性或优效性是否成立。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "去化疗的新辅助降阶梯策略具有临床意义，ADAPT系列为信号探索型研究；但初报结果信息极简，属早期、假设生成性证据，尚不能支持改变实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "若结果成立，将新增“HER2阳性早期乳腺癌新辅助阶段以ADC单药替代化疗联合抗HER2”的直接证据，属新治疗路径的早期临床数据。",
+"key_points": [
+"18周T-DXd单药作为新辅助治疗",
+"目标人群为部分Ⅱ期HER2阳性早期乳腺癌",
+"对照为含化疗的四药标准方案"
+],
+"limitations": [
+"会议初报，未提供任何疗效与安全性数值",
+"样本量与是否为随机对照设计不明确",
+"随访时间短，无法评估长期生存与远期毒性"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:27Z"
+}
+},
+"ce8317893c63": {
+"hash": "f3f9ca4645dae4b7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SABCS 2026：早期HER2阳性乳腺癌治疗后未见病灶者或可豁免手术",
+"summary_zh": "前瞻性III期AMATERAS-BC试验主要结果显示，经化疗联合抗HER2治疗后影像学未见病灶且未接受手术的早期HER2阳性乳腺癌女性，中位4.3年随访时98.5%无远处转移。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "给出了明确的比例数值（98.5%）与随访时长（中位4.3年），但缺少患者例数、入组选择标准细节、对照组或历史对照比较及总生存数据，结论强度受限。",
+"evidence_value_level": "high",
+"evidence_value_score": 74,
+"evidence_value_reason_zh": "若数据经完整发表验证，“对影像学完全缓解者豁免手术”属改变实践的重大降阶梯策略，前瞻性III期设计提升其价值；但仅会议报道、随访仅4.3年，尚不足以直接进入指南。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对新辅助治疗后影像学无病灶的HER2阳性早期乳腺癌，新增“豁免手术”这一前瞻性III期临床路径证据，而非既有标准的增量优化。",
+"key_points": [
+"前瞻性III期AMATERAS-BC试验主要结果",
+"化疗+抗HER2后无病灶且未手术者，中位4.3年98.5%无远处转移",
+"属潜在改变实践的降阶梯策略"
+],
+"limitations": [
+"会议报道，未经完整同行评议全文验证",
+"中位随访4.3年，不足以评估晚期复发与总生存",
+"摘要未说明例数、筛选失败率及单臂/对照臂结构"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:27Z"
+}
+},
+"ce3f92ab8021": {
+"hash": "6bd81f7373454547",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SABCS 2026：临床前研究探索针对BRCA1/2突变乳腺癌PARP抑制剂耐药的疫苗",
+"summary_zh": "会议报道的临床前研究提示，疫苗可能克服导致BRCA1/2突变转移性乳腺癌PARP抑制剂耐药的回复突变。尚未见人体安全性或疗效数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅为临床前机制性结论，无动物/人体数据、样本量或终点指标，无法判断可行性、安全性与转化价值。",
+"evidence_value_level": "low",
+"evidence_value_score": 26,
+"evidence_value_reason_zh": "属早期临床前概念验证，与临床应用间存在较大距离，对当前治疗决策和指南不构成影响。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为耐药机制干预提供新的研究方向，但尚无临床数据，不构成相对于现行标准的循证医学证据。",
+"key_points": [
+"针对PARP抑制剂耐药相关回复突变的疫苗构想",
+"疾病背景为BRCA1/2突变转移性乳腺癌",
+"仅临床前层面，无临床终点"
+],
+"limitations": [
+"临床前研究，无人体安全性与疗效证据",
+"会议摘要信息极少，无法评估模型、终点与效应大小",
+"需多年转化研究验证方可进入临床评估"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:27Z"
+}
+},
+"ce1aa8eaab95": {
+"hash": "fa634c39f4004868",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SABCS 2026：乳腺癌新辅助化疗后前哨淋巴结微转移患者能否豁免ALND？（NEONOD2试验）",
+"summary_zh": "会议报道称，NEONOD2研究显示新辅助治疗后前哨淋巴结存在微转移的患者，豁免腋窝淋巴结清扫（ALND）的肿瘤学结局与淋巴结阴性且未行ALND的患者相当。该结果提示新辅助治疗后微转移患者或可安全降阶梯腋窝处理。但当前仅有会议摘要层面的方向性描述，未见样本量、事件数、风险比及随访时长等关键数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有会议报道的结论性表述，缺乏效应量、置信区间、随访时间与绝对事件率；未说明对照设置（历史对照、队列）、本研究分期及是否达到预设非劣效界值，无法判断结论强度。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "该问题（新辅助治疗后微转移是否可豁免ALND）确属现有指南（如Z0011类证据主要针对初始手术人群）覆盖不足的空白，研究设计有针对性；但会议摘要未经完整同行评议全文验证，且ALND降阶梯涉及局控与生存，须等待成熟数据与全文发表，故暂评为中等价值而非高价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若全文数据证实非劣效且随访成熟，将填补新辅助治疗后微转移豁免ALND的证据空白；但目前仅会议报告、无量化结果，尚不能确认构成新增循证证据。",
+"key_points": [
+"新辅助治疗后前哨淋巴结微转移者豁免ALND，肿瘤学结局与无淋巴结转移且未行ALND者相近",
+"针对的是现行腋窝管理指南证据未覆盖的临床情境，具有潜在降阶梯意义",
+"仅有会议摘要，无样本量、随访、效应量等可核查数据"
+],
+"limitations": [
+"会议报告未经完整同行评议全文验证，不能作为处方或术式决策的最终依据",
+"缺少效应量与随访时长，无法评估非劣效性与长期局控风险",
+"摘要未说明研究设计细节（对照组来源、分期、终点定义）"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:39Z"
+}
+},
+"ce898cdb4662": {
+"hash": "bd6d8797b9a8f4a8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Napabucasin联合每周紫杉醇与低剂量吉西他滨治疗化疗失败后转移性胰腺癌的II/III期随机开放标签研究（注册信息）",
+"summary_zh": "EU CTIS登记信息显示，1globe Health Institute发起的II/III期整合研究，在经治转移性胰腺导管腺癌中评估Napabucasin联合每周紫杉醇及低剂量吉西他滨（含Bendatax/Bendacitabin纳米制剂）。II期主要终点为PFS与安全性，III期主要终点为总生存，并在预设生物标志物阳性人群中分析OS、PFS、ORR、DCR。目前状态为已获授权，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为主管部门临床试验登记信息，无入组完成情况、无疗效或安全性结果，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "注册信息仅说明研究设计、干预与终点，未产生任何可评价结果；且计划样本量84例对III期生存终点而言偏小，需待结果报告后评估。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无任何结果输出，仅表明研究已获授权，未对现有标准治疗或既往证据构成新增循证证据。",
+"key_points": [
+"经治转移性胰腺导管腺癌的II/III期整合设计，评估Napabucasin联合每周紫杉醇与低剂量吉西他滨",
+"III期主要终点为OS，并设预设生物标志物阳性亚组分析",
+"当前无结果，处于待读状态"
+],
+"limitations": [
+"仅有注册信息，无疗效/安全性数据",
+"计划样本量84例，对III期OS终点把握度存疑",
+"干预描述中同时出现Bendatax/Bendacitabin等不同制剂名称，具体给药方案需以方案全文核对"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:39Z"
+}
+},
+"cebc8f618ea6": {
+"hash": "0921f33cfae4549a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "DANTE/FLOT8（IKF-DANTE）：Atezolizumab联合FLOT对比单用FLOT治疗免疫高反应性胃/胃食管结合部腺癌的II/III期随机研究（注册信息）",
+"summary_zh": "EU CTIS登记显示，IKF与SAKK合作的DANTE/FLOT8研究计划入组624例可切除的局部进展期胃或胃食管结合部腺癌，随机比较Atezolizumab联合FLOT与单用FLOT围手术期治疗。III期主要终点为无事件生存（EFS），II期探索性终点为pCR/TRG1a率，并设PD-L1 CPS≥5/≥10及MSI亚组分析与ctDNA探索性终点。目前无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，未公布入组进度或任何疗效、安全性数据，结果明确性无从判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "围手术期免疫检查点抑制剂联合FLOT用于胃/胃食管结合部腺癌已有大型随机研究（如MATTERHORN、KEYNOTE-585等）结果发表，本研究的增量价值取决于最终数据与既往证据的对比；当前仅注册信息，无可评价结果。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果披露，不构成相对现有标准治疗的新增循证证据。",
+"key_points": [
+"围手术期Atezolizumab+FLOT对比FLOT，计划入组624例可切除胃/胃食管结合部腺癌",
+"III期主要终点为EFS，辅以pCR/TRG、R0切除率、PD-L1 CPS与MSI亚组及ctDNA探索性终点",
+"当前仅有注册信息，无结果"
+],
+"limitations": [
+"仅有注册信息，无任何疗效/安全性结果",
+"同领域已有其他PD-(L)1抑制剂的随机证据，需待结果后进行间接比较",
+"摘要文本被截断，部分设计与终点表述不完整"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:39Z"
+}
+},
+"ce7d86df9b1a": {
+"hash": "eea5a11edf5c2ada",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SABCS 2026：部分三阴性乳腺癌能否豁免蒽环类化疗免疫治疗？（II期NeoTRACT试验）",
+"summary_zh": "会议报道称，II期NeoTRACT研究提示，利用肿瘤浸润淋巴细胞（TIL）富集特征可识别出可接受更短、强度更低的新辅助治疗方案的早期三阴性乳腺癌患者，从而可能豁免蒽环类化疗免疫治疗。该策略属生物标志物驱动的降阶梯探索。目前无样本量、缓解率、事件数等具体数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有会议摘要的方向性描述，未给出分组的pCR率、样本量、置信区间及终点定义，无法判断疗效与安全性结论的确定性。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "为II期、单臂或小样本生物标志物富集探索性研究，降阶梯策略涉及能否豁免蒽环类与免疫治疗等关键决策；会议摘要未经完整同行评议，且缺乏对照与成熟生存数据，仅属早期探索性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若后续全文证实TIL富集可安全筛选降阶梯人群，将为TNBC新辅助降阶提供新证据；但当前证据层级低且数据不完整，尚不能确认构成新增循证证据。",
+"key_points": [
+"II期NeoTRACT提示TIL富集或可用于筛选适合更短、更低强度新辅助方案的早期TNBC患者",
+"方向为豁免蒽环类化疗免疫治疗的降阶梯策略",
+"仅为会议摘要，无疗效与安全性量化数据"
+],
+"limitations": [
+"会议报告未经完整同行评议全文验证，不可直接作为治疗选择依据",
+"II期探索性设计、样本量小、缺乏对照，长期生存结局未知",
+"生物标志物阈值与检测方法未在摘要层面交代，可重复性待验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:39Z"
+}
+},
+"ce0d519a08e0": {
+"hash": "aa961fa7a30e030f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SABCS 2026：Sacituzumab Tirumotecan 一线治疗晚期三阴性乳腺癌疗效优于化疗",
+"summary_zh": "2026年SABCS会议报道了III期OptiTROP-Breast03试验，在不可手术复发或转移性三阴性乳腺癌、PD-L1 CPS<10或早期已接受PD-1/PD-L1抑制剂的患者中，sacituzumab tirumotecan（sac-TMT）较化疗显著延长无进展生存期。该结果支持新型TROP2抗体偶联药物用于不适合免疫检查点抑制剂人群的一线治疗。目前仅有会议摘要，无具体效应量、随访时间及总生存数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "结论方向明确（III期随机对照、PFS显著获益），但仅有会议摘要，未给出HR/置信区间、中位PFS数值、OS成熟度及安全性细节，效应大小与稳健性无法判断。",
+"evidence_value_level": "high",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "III期随机对照首次报告阳性结果，针对PD-L1阴性或早期已用免疫治疗这一存在未满足需求的亚组，可能影响该人群一线治疗选择；但证据仅来自会议报告，未经完整同行评议全文验证，且无OS数据，尚不足以改变指南。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该人群目前标准治疗为化疗为主，sac-TMT作为新TROP2 ADC在III期随机对照中显示PFS优效，属于新增循证证据（增量但非颠覆性）。",
+"key_points": [
+"III期OptiTROP-Breast03：sac-TMT较化疗显著延长PFS",
+"人群限定为PD-L1 CPS<10或早期已用PD-1/PD-L1抑制剂的晚期TNBC",
+"仅会议摘要，无HR/CI、OS及完整安全性数据"
+],
+"limitations": [
+"会议报道，未经完整同行评议全文验证",
+"未报告效应量、随访时长与总生存结果",
+"未提供交叉用药、后续治疗及生活质量信息，不能作为处方依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:49Z"
+}
+},
+"ce084828b018": {
+"hash": "e0f33d02534b52eb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SABCS 2026：新型AI模型改进中危HR阳性/HER2阴性乳腺癌预后分层",
+"summary_zh": "基于III期TAILORx试验数据的分析显示，一个旨在改进Oncotype DX预后判断的AI模型，在淋巴结阴性、HR阳性/HER2阴性乳腺癌中展现出较强的预后与预测能力，可识别从内分泌治疗基础上加用化疗获益的患者。该结果为回顾性模型开发/验证性质。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要未给出模型性能指标（如C指数、校准度、预测化疗获益的交互作用检验）、风险分组切点及与Oncotype DX的头对头比较结果，方向性表述无法量化确认。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "基于已完成III期试验数据的回顾性建模，属于探索性增量证据，缺乏前瞻性验证与临床效用评估（是否改变治疗决策、是否改善结局），目前不足以影响实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能为预后/预测工具提供增量信息，但尚无前瞻性验证和临床效用数据，对现有标准治疗证据体系未构成实质性新增证据。",
+"key_points": [
+"数据来自TAILORx III期试验的回顾性分析",
+"目标为改进Oncotype DX对化疗获益的预测",
+"未报告性能指标及前瞻性验证"
+],
+"limitations": [
+"会议摘要，缺少模型性能与校准数据",
+"回顾性建模，存在过拟合与验证缺失风险",
+"无临床效用或决策影响证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:49Z"
+}
+},
+"cec2f9dbbc67": {
+"hash": "0fb9347370287a72",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "PSMAcTION：AAA817对比标准治疗用于177Lu-PSMA治疗后进展的PSMA阳性mCRPC的II/III期随机研究",
+"summary_zh": "Novartis发起的国际多中心II/III期开放标签随机试验，在既往接受或进展于[177Lu]Lu-PSMA靶向治疗的PSMA阳性转移性去势抵抗性前列腺癌患者中，比较AAA817与标准治疗（含多西他赛、阿比特龙、卡铂、镭-223等）。主要终点包括rPFS、PFS、ORR、DCR及OS。目前仅登记信息，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅EU CTIS注册信息，未公布任何疗效或安全性结果，无法判断治疗获益方向与幅度；计划入组仅45例，样本量信息与终点体系需在结果报告时再评估。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属于尚未产生结果的注册试验，无法提供可用于实践的循证依据；其价值在于提示镥-177治疗后进展人群这一未满足需求领域的在研方向。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "无结果数据，尚未新增任何循证证据，仅表明研究设计已获批准。",
+"key_points": [
+"II/III期随机对照，针对177Lu-PSMA治疗后进展的PSMA阳性mCRPC",
+"对照组为标准治疗（多西他赛、阿比特龙、卡铂、镭-223等）",
+"登记无结果，计划入组45例"
+],
+"limitations": [
+"无疗效/安全性结果，无法评估",
+"注册信息不完整（primary_outcomes字段为空），终点定义需核对",
+"开放标签设计可能引入评估偏倚"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:49Z"
+}
+},
+"ce1f7668a4dc": {
+"hash": "0480035c03da341d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Iptacopan（LNP023）用于阵发性睡眠性血红蛋白尿（PNH）的长期安全性与耐受性滚动扩展项目（REP）",
+"summary_zh": "Novartis发起的开放标签、多中心滚动扩展研究，纳入已完成iptacopan II期和III期PNH研究的患者，评估长期安全性并观察持续血红蛋白≥12 g/dL且不依赖输血等指标。目前仅有注册信息，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "注册信息仅描述研究设计与年度随访评估指标，未披露任何长期安全性或疗效数据，无法形成明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "扩展项目本身属长期安全性随访性质的登记记录，无结果；其循证价值取决于后续数据发布，目前不足以支撑任何结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果输出，未新增关于长期安全性或耐受性的证据。",
+"key_points": [
+"开放标签滚动扩展项目，纳入已完成iptacopan II/III期PNH试验者",
+"主要关注长期安全性与年度评估的持续血红蛋白应答、免输血",
+"登记阶段，无结果发布"
+],
+"limitations": [
+"无结果数据，无法评估长期安全性",
+"为开放标签扩展项目，无对照且存在选择偏倚",
+"入组86例，代表性受限于既往试验入组人群"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:18:49Z"
+}
+},
+"ce17f46f5bd9": {
+"hash": "44e94c4d0d77b856",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ficerafusp Alfa（BCA101）或安慰剂联合帕博利珠单抗一线治疗PD-L1阳性复发/转移性头颈部鳞癌的多中心、随机、双盲2/3期研究（FORTIFI-HN01）",
+"summary_zh": "这是Bicara Therapeutics发起的整合2/3期、随机双盲安慰剂对照研究，计划入组216例PD-L1阳性复发或转移性头颈部鳞癌，一线比较ficerafusp alfa（EGFR×TGF-β靶向双功能抗体融合蛋白）联合帕博利珠单抗与安慰剂联合帕博利珠单抗。登记信息显示，3期主要终点包括安全性/耐受性、PFS、ORR和DOR（BICR按RECIST 1.1评估）。目前仅为EU CTIS注册信息、无结果，尚不能判断疗效与安全性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅登记信息，has_results=false，primary_outcomes字段为空，主要终点只能从摘要转述中推测，因此无法形成任何结果层面的结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 44,
+"evidence_value_reason_zh": "设计本身循证强度较高：随机、双盲、安慰剂对照、3期、样本216例；在既有一线帕博利珠单抗标准治疗基础上加用新机制药物，问题是临床相关的“加药”问题，对照设置合理。但当前无任何疗效或安全性数据，注册状态不能等同于证据；若最终阳性，可能影响部分一线实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "试验刚获授权，尚未产生或披露结果，相对于现有标准治疗尚未新增循证证据；是否新增取决于未来读出。",
+"key_points": [
+"一线PD-L1阳性复发/转移性HNSCC中，在帕博利珠单抗基础上加用ficerafusp alfa与安慰剂进行对照",
+"整合2/3期、随机双盲设计，计划入组216例，3期主要终点含安全性、PFS、ORR、DOR",
+"仅有注册信息，无结果披露"
+],
+"limitations": [
+"仅EU CTIS注册信息，无结果、无统计假设和分层因素细节",
+"摘要中干预描述重复，且部分主要终点被截断，方案信息不完整",
+"注册状态和授权时间不能推断疗效或安全性"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:19:02Z"
+}
+},
+"ce637fd175c4": {
+"hash": "bdef36e4551a6e5b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "口服Brepocitinib治疗成人毛发扁平苔藓的2/3期随机、双盲、安慰剂对照研究",
+"summary_zh": "这是Priovant Therapeutics发起的整合2/3期、随机双盲安慰剂对照研究，计划入组105例成人毛发扁平苔藓（LPP）患者，评估口服brepocitinib（TYK2/JAK1抑制剂）45 mg片剂与匹配安慰剂的比较。摘要把2期主要终点列为TEAE、SAE、导致停药的不良事件、AESI，以及生命体征、心电图和实验室检查变化；把3期主要终点列为LPP疾病活动度相对基线的变化，并包含更多患者和医生报告结局。覆盖9个欧洲国家，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册摘要，无结果数据；摘要中2期与3期主要终点的表述有歧义：2期主要终点列为安全性，而疗效指标出现在另一终点栏，因此难以确认主要终点层级。",
+"evidence_value_level": "low",
+"evidence_value_score": 36,
+"evidence_value_reason_zh": "LPP为罕见、缺乏获批疗法的疾病，随机双盲安慰剂对照设计在此领域价值较高；但样本仅105例，为2/3期整合设计，且当前无任何数据，现有循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "仅注册信息，尚无结果披露，未对现有LPP治疗证据体系产生新增；未来若读出阳性结果，可能构成该适应症的首个高质量随机证据。",
+"key_points": [
+"口服brepocitinib（TYK2/JAK1抑制剂）对比安慰剂治疗成人毛发扁平苔藓",
+"整合2/3期、随机双盲，计划入组105例，随访患者和医生报告结局与疾病活动度",
+"仅注册信息，无结果"
+],
+"limitations": [
+"无结果数据；2期主要终点与疗效终点字段表述混乱，难以判断终点层级",
+"样本量小，2/3期整合设计可能使部分终点把握度有限",
+"缺乏既往同适应症随机对照证据可供比较"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:19:02Z"
+}
+},
+"ce9f7aa8977c": {
+"hash": "8eb0bc9e2994a00c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Datopotamab Deruxtecan（Dato-DXd）联合卡铂或顺铂对比吉西他滨联合卡铂或顺铂治疗EV联合帕博利珠单抗治疗期间或之后进展的局部晚期或转移性尿路上皮癌的随机、开放标签2/3期研究（TROPION-Urothelial03, TU03）",
+"summary_zh": "这是Daiichi Sankyo发起的整合2/3期、随机、开放标签研究，计划入组343例在Enfortumab Vedotin（EV）联合帕博利珠单抗治疗期间或之后进展的局部晚期或转移性尿路上皮癌（la/mUC）患者，比较Dato-DXd联合卡铂或顺铂与吉西他滨联合卡铂或顺铂。2期终点包括研究者评估的DoR、PFS、OS和TTR（RECIST 1.1）。目前为注册信息，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅EU CTIS注册摘要，无结果；摘要主要列出2期终点，3期主要终点未明确列出，具体主要终点层级待方案确认。",
+"evidence_value_level": "low",
+"evidence_value_score": 46,
+"evidence_value_reason_zh": "该研究针对EV联合帕博利珠单抗之后进展这一新出现的、标准治疗尚不明确的窘境，临床问题重要，且采用随机对照、样本343例，设计合理；但为开放标签（对ORR等主观终点有偏倚风险），并且当前无任何疗效数据，现有证据价值有限，若最终阳性结果可能影响后线实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "试验刚获授权，尚未有结果披露，现在不能认为相对吉西他滨联合铂类的既往证据新增了循证医学证据。",
+"key_points": [
+"针对EV联合帕博利珠单抗治疗失败后的la/mUC人群，比较Dato-DXd联合铂类与吉西他滨联合铂类",
+"整合2/3期、随机、开放标签设计，计划入组343例",
+"仅在注册阶段，无结果数据"
+],
+"limitations": [
+"无结果；摘要未清晰列出3期主要终点",
+"开放标签设计，客观缓解率等需结合盲态独立评估审慎解读",
+"EV联合帕博利珠单抗后进展人群的预后与最佳对照方案仍无共识，可能影响外推性"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:19:02Z"
+}
+},
+"ce86a6a9eab3": {
+"hash": "742449b1736f2ff2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "口服Brepocitinib治疗成人皮肤结节病的2/3期随机、双盲、安慰剂对照、剂量探索研究",
+"summary_zh": "这是Priovant Therapeutics发起的2/3期、随机双盲、安慰剂对照、剂量探索研究，计划入组47例成人皮肤结节病（CS）患者，评估口服brepocitinib与匹配安慰剂的比较。登记摘要将3期主要终点列为皮肤结节病疾病活动度相对基线变化，以及附加的患者与医生报告结局。覆盖德国、奥地利、荷兰、西班牙、比利时、意大利、法国，目前无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅注册摘要，无结果数据；摘要中2期与3期主要终点表述不完整，难以确定2期主要终点及剂量探索层级。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "皮肤结节病缺乏获批的靶向治疗，问题本身有价值，但样本量在前述三项中最小，仅47例，且属于早期探索性剂量探索整合设计；目前无任何数据，循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "仅注册阶段，未产生结果，尚无新增循证证据；未来若报告阳性结果，可能为皮肤结节病提供小样本随机证据。",
+"key_points": [
+"口服brepocitinib对比安慰剂治疗成人皮肤结节病，含剂量探索",
+"整合2/3期、随机双盲设计，计划仅入组47例",
+"注册信息，无结果披露"
+],
+"limitations": [
+"无结果数据；主要终点描述不完整，2期终点缺失",
+"样本量仅47例，统计把握度与亚组分析能力有限",
+"仅登记7个欧洲国家的中心，外推性待考察"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:19:02Z"
+}
+},
+"cea2e3d87365": {
+"hash": "b5219e302cadc755",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Capivasertib联合CDK4/6抑制剂及氟维司群对比CDK4/6抑制剂及氟维司群治疗HR阳性、HER2阴性局部晚期不可切除或转移性乳腺癌的Ib/III期开放标签随机研究（CAPItello-292）",
+"summary_zh": "该登记为AstraZeneca发起的Ib/III期开放标签随机研究，在HR+/HER2-局部晚期不可切除或转移性乳腺癌中，评估Capivasertib联合一种CDK4/6抑制剂（哌柏西利、瑞波西利或阿贝西利）及氟维司群，对比CDK4/6抑制剂联合氟维司群。Ib期主要观察多种CDK4/6抑制剂与Capivasertib的药代动力学参数和ORR/CBR/DoR/PFS；III期主要终点为OS与ORR，并包含PFS2、DoR、CBR、生活质量及功能恶化时间等。当前仅见登记信息，尚未公布结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有临床试验注册信息（EU CTIS），未提供任何疗效或安全性结果，主要终点虽在摘要中列出，但无法据此判断结论方向，故为待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "登记信息本身不构成可评价的循证证据；缺乏样本结果、效应量与统计分析细节，无法判断其证据强度，需等待同行评议全文或正式结果披露。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "研究设计为在CDK4/6抑制剂+氟维司群标准方案基础上加用AKT抑制剂Capivasertib，属于有潜在增量价值的假设检验，但在结果公布前不能认定新增循证医学证据。",
+"key_points": [
+"Ib/III期开放标签随机设计，入组214例HR+/HER2-局部晚期或转移性乳腺癌患者",
+"III期主要终点为总生存（OS）与客观缓解率（ORR），并评估PFS2、DoR、CBR及生活质量",
+"联合的CDK4/6抑制剂包括哌柏西利、瑞波西利、阿贝西利，Ib期同时评估药代动力学相互作用"
+],
+"limitations": [
+"仅有注册信息，无结果数据，不能推断疗效或安全性",
+"开放标签设计可能影响主观终点（如生活质量、缓解评估）的解释",
+"联合三种不同CDK4/6抑制剂，人群与方案异质性可能影响结果外推；需关注既往CDK4/6抑制剂治疗后进展人群的界定"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:19:12Z"
 }
 }
 }
