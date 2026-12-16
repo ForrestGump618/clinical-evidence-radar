@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T14:20:14Z",
+ "updated_at": "2026-12-16T14:30:22Z",
  "items": {
   "ce00ace1f6c0": {
    "title": "First Commercial Patients Treated with SonoMotion's Anesthesia-Free Kidney Stone Technology at UCI Health",
@@ -31,6 +31,38 @@
    "doi": null,
    "url": "https://www.prnewswire.com/news-releases/formedics-and-aga-launch-agas-ibd-home-a-digital-destination-for-ibd-research-and-clinical-guidance-302968443.html",
    "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce9bc183085a": {
+   "title": "AtomVie Global Radiopharma Delivers First Clinical Dose of ACT319, Actithera's Lutetium-177 Radiotherapeutic, for Phase 1/2 Clinical Trial",
+   "title_zh": "AtomVie Global Radiopharma 交付 Actithera 镥-177 放射治疗药物 ACT319 首例临床剂量，用于 1/2 期临床试验",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T14:00:00Z",
+   "first_seen_at": "2026-12-16T14:30:22Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/atomvie-global-radiopharma-delivers-first-clinical-dose-of-act319-actitheras-lutetium-177-radiotherapeutic-for-phase-12-clinical-trial-302968415.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce718d5ae24f": {
+   "title": "Insilico Medicine Nominates Eye Drop Formulation of ISM6200 as Potential First-in-Class Preclinical Candidate for Glucocorticoid-Induced Ocular Diseases",
+   "title_zh": "Insilico Medicine 提名 ISM6200 滴眼液配方为潜在同类首创临床前候选药物，用于糖皮质激素诱导的眼部疾病",
+   "item_type": "drug_news",
+   "specialty_id": "immunology",
+   "published_at": "2026-12-16T14:00:00Z",
+   "first_seen_at": "2026-12-16T14:30:22Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/insilico-medicine-nominates-eye-drop-formulation-of-ism6200-as-potential-first-in-class-preclinical-candidate-for-glucocorticoid-induced-ocular-diseases-302969062.html",
+   "evidence_value_score": 8,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },

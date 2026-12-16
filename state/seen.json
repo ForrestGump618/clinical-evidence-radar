@@ -1,1301 +1,1313 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T14:20:14Z",
+"updated_at": "2026-12-16T14:30:22Z",
 "items": {
 "cee6c2e83638": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Safety and Efficacy of KRT-232 in Combination With Acalabrutinib in Subjects With R/R DLBCL or R/R CLL",
 "item_type": "trial"
 },
 "ced7a2b615f0": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study Evaluating the Efficacy and Safety of Pegozafermin in Participants With MASH and Fibrosis (ENLIGHTEN-Fibrosis)",
 "item_type": "trial"
 },
 "cead012cf6e8": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Assess the Efficacy and Safety of Elismetrep (K-304) in the Acute Treatment of Migraine",
 "item_type": "trial"
 },
 "ce8b9d681a62": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Daratumumab, Ixazomib, Pomalidomide, and Dexamethasone as Salvage Therapy in Relapsed/Refractory Multiple Myeloma",
 "item_type": "trial"
 },
 "ce7f47414436": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study of MK-8527 to Prevent Human Immunodeficiency Virus Type 1 (HIV-1) (MK-8527-010)",
 "item_type": "trial"
 },
 "ce7e1d124c4f": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[French National Council of Universities in Oncology and Radiation Oncology: Updated evaluation criteria for 2026].",
 "item_type": "guideline"
 },
 "ce7619905562": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Co-administration Study of an Investigational Live-Attenuated Respiratory Syncytial Virus Vaccine in Infants and Toddlers",
 "item_type": "trial"
 },
 "ce6c017ca6a1": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
 "item_type": "trial"
 },
 "ce689a8e547c": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Testing BVD-523FB (Ulixertinib) as Potentially Targeted Treatment in Cancers With Genetic Changes (MATCH - Subprotocol Z1L)",
 "item_type": "trial"
 },
 "ce64be235894": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
 "item_type": "trial"
 },
 "ce5f27c9bd68": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Study to Examine the Effects of Oral Fenretinide",
 "item_type": "trial"
 },
 "ce54f536e86d": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have Residual Invasive Disease After Surgery and Neoadjuvant Therapy (ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63)",
 "item_type": "trial"
 },
 "ce4ab106b3a9": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Evaluate the Efficacy and Safety of Pegozafermin in Participants With Compensated Cirrhosis Due to MASH",
 "item_type": "trial"
 },
 "ce40c3a53dde": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Clinical Study of Molnupiravir to Prevent Severe Illness From Coronavirus Disease 2019 (COVID-19) in People Who Are High Risk (MK-4482-023)",
 "item_type": "trial"
 },
 "ce24eaa1dbb4": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Learn How Well Participants With a Specific Type of Early Breast Cancer (ER-Positive, HER2-Negative) Tolerate and Stay on Treatment With Giredestrant and How They Feel During Treatment",
 "item_type": "trial"
 },
 "ce19b7fbdafb": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Steroids and Cross-linking for Ulcer Treatment",
 "item_type": "trial"
 },
 "cef271eecb2a": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Extension Study to Evaluate How Safe and Tolerable NBI-921352 is as an Adjunctive Therapy for Participants With SCN8A-DEE",
 "item_type": "trial"
 },
 "cee6b0a4e8a0": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Evaluate MILR1444A in the Prevention of Allergen-Induced Airway Obstruction in Adults With Mild Allergic Asthma",
 "item_type": "trial"
 },
 "cebdfb05abe9": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study for Safety and Efficacy Evaluation of Various Doses of STP705 in Reducing Keloid Recurrence",
 "item_type": "trial"
 },
 "cea7f59f9cc3": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Subcutaneous Anifrolumab in Adult Patients With Systemic Lupus Erythematosus",
 "item_type": "trial"
 },
 "ce89c784ecbd": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Prospective Study of Breast Cancer Patients With Abnormal Strain Imaging",
 "item_type": "trial"
 },
 "ce7adb4b6246": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Recommendations of the SP2A (French paediatric society of pneumology and allergology) for the management of asthma (excluding asthma attacks) in children aged 6 to 12 years-short text.",
 "item_type": "guideline"
 },
 "ce6edf934cf4": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Trial of Centanafadine Efficacy and Safety as Monotherapy or as Adjunct to SSRI in Adults With Major Depressive Disorder",
 "item_type": "trial"
 },
 "ce641c9b7f1e": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Trial of Centanafadine Efficacy and Safety in Children With Attention-deficit/ Hyperactivity Disorder (ADHD)",
 "item_type": "trial"
 },
 "ce619d07021e": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Protection From Acute Kidney Injury (AKI) With Basis™ Treatment",
 "item_type": "trial"
 },
 "ce59dbe87c4e": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "REGN5381 in Adult Participants With Uncontrolled Hypertension",
 "item_type": "trial"
 },
 "ce1a9c9bc7a9": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Efficacy and Safety of REC-2282 in Patients With Progressive Neurofibromatosis Type 2 (NF2) Mutated Meningiomas",
 "item_type": "trial"
 },
 "ce13bd11709c": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "CCT-102 or Expectant Management in Delayed Pregnancy Loss",
 "item_type": "trial"
 },
 "ce0d02b9058e": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Study of the Safety and Neuroprotective Capacity of Scp776 in Acute Ischemic Stroke",
 "item_type": "trial"
 },
 "ce01a24ae232": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Technical Update No. 473: Contemporary Devices for the Management of Postpartum Hemorrhage.",
 "item_type": "guideline"
 },
 "ce15f206350a": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ISRS-ESTRO guidelines on dose-escalated radiotherapy for WHO grade 2 and 3 meningiomas: the SEaSTORM systematic review and meta-analysis.",
 "item_type": "guideline"
 },
 "cebaec639518": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
 "item_type": "guideline"
 },
 "ceac67a3e15d": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[Key updates to the management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
 "item_type": "guideline"
 },
 "ce39779343aa": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[Chinese national guideline on diagnosis and management of cough (2026 edition)].",
 "item_type": "guideline"
 },
 "ce8de0f91089": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
 "item_type": "guideline"
 },
 "ce83977295fb": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[Extending the working lives of older workers - the role of occupational health services].",
 "item_type": "guideline"
 },
 "ce50a7b5e24e": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Ethical charter governing simulation training for healthcare professionals on situations involving minors at risk or in danger and their reporting.",
 "item_type": "guideline"
 },
 "ceec42819151": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society.",
 "item_type": "guideline"
 },
 "ced23ab9175d": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Clinical practice guideline for the management of systemic lupus erythematosus in adults in Costa Rica: Costa Rican Association of Rheumatology Consensus.",
 "item_type": "guideline"
 },
 "ce60b21289dd": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[Update of the 2011 Clinical Practice Guidelines on prolonged pregnancy: Should induction of labour be routinely offered from 41+0 weeks of gestation?].",
 "item_type": "guideline"
 },
 "ce1f807d862c": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
 "item_type": "guideline"
 },
 "ce1ed53fa23a": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "European Respiratory Society clinical practice guidelines update for the treatment of pulmonary arterial hypertension.",
 "item_type": "guideline"
 },
 "ce84035a33a7": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Current state of knowledge on the epidemiology, aetiology, diagnosis, and management of heart involvement in eosinophilia. A Clinical Consensus Statement of the ESC Working Group on Myocardial & Pericardial Diseases.",
 "item_type": "guideline"
 },
 "ce41eb3afb4a": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "NCCN Guidelines® Insights: Neuroendocrine and Adrenal Tumors, Version 2.2026.",
 "item_type": "guideline"
 },
 "ce2cec6b9d79": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Central Nervous System Cancers, Version 4.2026, NCCN Clinical Practice Guidelines In Oncology.",
 "item_type": "guideline"
 },
 "ced83dcf00ce": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Non-hormonal management of menopause symptoms-the statement of the European Society of Gynecology.",
 "item_type": "guideline"
 },
 "ce8921eac1fc": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Promoting physical, mental, and social health during adolescence: a position statement and recommendations.",
 "item_type": "guideline"
 },
 "ce9d317a9866": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Rapid post-mortem human temporal bone retrieval and cochlear preservation: a standardised protocol with systematic comparison of published methodologies.",
 "item_type": "guideline"
 },
 "ce94d9a4f972": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "From consensus statements to clinical practice- PSOGI consensus recommendations clarifying optimal management of peritoneal malignancy.",
 "item_type": "guideline"
 },
 "ce4e2f344e84": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Acute-on-chronic liver failure: A global multisociety consensus on definitions.",
 "item_type": "guideline"
 },
 "ce8c14680fe7": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[How to support the mental health of older employees? Identification of psychosocial hazards and recommended directions for employer interventions].",
 "item_type": "guideline"
 },
 "cef60a1548d3": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Clinical Practice Guidelines for Pleural Effusion and Bronchoalveolar Lavage Fluid-Based Circulating Tumor DNA Testing in Lung Cancer.",
 "item_type": "guideline"
 },
 "ce80b9ddf270": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Management of type 2 diabetes, 2026. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
 "item_type": "guideline"
 },
 "ce49885712d0": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "The management of type 1 diabetes in adults. The updated 2026 consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
 "item_type": "guideline"
 },
 "cea900d9ba60": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Capivasertib+Abiraterone as Treatment for Patients With Metastatic Hormone-sensitive Prostate Cancer and PTEN Deficiency",
 "item_type": "trial"
 },
 "ce880b20400d": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO Guideline.",
 "item_type": "guideline"
 },
 "ce6085e725b1": {
 "first_seen": "2026-12-16T07:25:39Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Medical Therapy for Hormone Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Stage I to III Breast Cancer: ASCO Living Guideline, Version 2026.1.0.",
 "item_type": "guideline"
 },
 "ceeb141a7d50": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Loncastuximab Tesirine-lpyl Plus Rituximab as Second-Line Therapy for DLBCL",
 "item_type": "conference"
 },
 "cee1e737dcbd": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "eValuating the Efficacy and Safety of InitiatinG depemokImab earLy therApy iN Chronic Obstructive Pulmonary Disorder (COPD) With Type 2 Inflammation",
 "item_type": "trial"
 },
 "cec29aec1d97": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Elranatamab Improves Outcomes Over Triplet Therapy in Relapsed or Refractory Multiple Myeloma",
 "item_type": "conference"
 },
 "cea86f28dbaf": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Assessing the Impact of Lipoprotein (a) Lowering With Pelacarsen (TQJ230) on Major Cardiovascular Events in Patients With CVD",
 "item_type": "trial"
 },
 "ce9c60081012": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Immunogenicity and Safety Study of an Investigational Quadrivalent Meningococcal Conjugate Vaccine Administered in Healthy Infants and Toddlers in China",
 "item_type": "trial"
 },
 "ce89c086cd62": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Co-Infusing Two CAR T-Cell Therapies in Highly Refractory B-Cell ALL",
 "item_type": "conference"
 },
 "ce5308da7ede": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Study of TDXd, Chemotherapy, Pembrolizumab, and Trastuzumab in First-Line Metastatic HER2-Positive Gastric or Gastroesophageal Junction Cancer",
 "item_type": "trial"
 },
 "ce33f34f47ee": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Venetoclax Triplet Induces High CR Rates in FLT3-Mutant AML",
 "item_type": "conference"
 },
 "ce33395e11c4": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Cardiovascular Outcome Study to Evaluate the Effect of Obicetrapib in Patients With Cardiovascular Disease",
 "item_type": "trial"
 },
 "ce2f15340cc2": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Fecal Microbiota Transplantation May Reduce Risk of Severe Acute GVHD After Stem Cell Transplant",
 "item_type": "conference"
 },
 "ce24d57a17ae": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Efficacy, Safety, and Tolerability Study of Lunsekimig Compared With Placebo in Adult Participants With Inadequately Controlled Chronic Obstructive Pulmonary Disease (COPD) Characterized by an Eosinophilic Phenotype",
 "item_type": "trial"
 },
 "ce0a93ffe19c": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Addition of Ivosidenib to Intensive Chemotherapy in IDH1 -Mutated AML",
 "item_type": "conference"
 },
 "ce0213a6c887": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Study of ALXN2220 Versus Placebo in Adults With ATTR-CM",
 "item_type": "trial"
 },
 "ceefc39c2d9b": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: ‘Strong Early Signal’ With Novel Trispecific Antibody Regimen in Newly Diagnosed Multiple Myeloma",
 "item_type": "conference"
 },
 "cee7918f7145": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma",
 "item_type": "conference"
 },
 "ce6db0e1d39f": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Phase 2/3, Multicenter, Randomized Study of Raludotatug Deruxtecan (R-DXd), a CDH6-directed Antibody-drug Conjugate, in Subjects with Platinum-resistant, High-grade Ovarian, Primary Peritoneal, or Fallopian Tube Cancer",
 "item_type": "trial"
 },
 "ce63efd82d6b": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Acalabrutinib/Venetoclax vs Venetoclax/Obinutuzumab for CLL/SLL",
 "item_type": "conference"
 },
 "ce3a613c427e": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Epcoritamab Plus Lenalidomide vs Standard Chemoimmunotherapy for Hard-to-Treat DLBCL",
 "item_type": "conference"
 },
 "ce27381e5538": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Iberdomide Triplet Improves Responses in Patients With Relapsed/Refractory Multiple Myeloma",
 "item_type": "conference"
 },
 "ce1f4a322607": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ASH 2026: Chemotherapy-Free Regimen Shows Superiority in First-Line Mantle Cell Lymphoma",
 "item_type": "conference"
 },
 "cefd3246d461": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: Is Stopping HER2-Targeted Therapy Possible for Select Patients With HER2-Positive Metastatic Breast Cancer?",
 "item_type": "conference"
 },
 "cecea48f3810": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: MRI May Help Identify Which Patients With Early-Stage Breast Cancer Can Skip Radiotherapy After Surgery",
 "item_type": "conference"
 },
 "cea095190f90": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: Early Study Findings Suggest Neoadjuvant T-DXd as Possible Alternative to Chemotherapy-Based Regimen for HER2-Positive Breast Cancer",
 "item_type": "conference"
 },
 "ce8317893c63": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: Some Patients With Early-Stage, HER2-Positive Breast Cancer With No Detectable Disease After Treatment May Skip Surgery",
 "item_type": "conference"
 },
 "ce5ea6ff9eca": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Expert Consensus on Occlusal Splint Therapy for Temporomandibular Disorders.",
 "item_type": "guideline"
 },
 "ce3f92ab8021": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: Preclinical Research Examines Vaccine for PARP Resistance in BRCA1/2 -Mutated Breast Cancer",
 "item_type": "conference"
 },
 "ce2fdf4b0743": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[Chinese expert consensus on the diagnosis and treatment of limbal stem cell deficiency (2026)].",
 "item_type": "guideline"
 },
 "ce1aa8eaab95": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: Can ALND Be Omitted in Patients With Breast Cancer With Micrometastases After Neoadjuvant Chemotherapy?",
 "item_type": "conference"
 },
 "cea4abd67e00": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[Expert consensus on the diagnosis and treatment of Kabuki syndrome (2026 Edition)].",
 "item_type": "guideline"
 },
 "ce898cdb4662": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Phase II/III Randomized, Open-Label Clinical Study of Napabucasin in Combination with Weekly Paclitaxel and Low-dose Gemcitabine in Patients with Metastatic Pancreatic Cancer Following Chemotherapy Failure",
 "item_type": "trial"
 },
 "cebc8f618ea6": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "DANTE / FLOT8 A randomized, open-label Phase II/III efficacy and safety study of atezolizumab in combination with FLOT versus FLOT alone in patients with gastric cancer and adenocarcinoma of the oesophago-gastric junction and high immune responsiveness (MO30039/MO43340)– The IKF-DANTE Trial A Trial of AIO in collaboration with SAKK",
 "item_type": "trial"
 },
 "ce7d86df9b1a": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: Can Anthracycline-Based Chemoimmunotherapy Be Omitted for Some Patients With Triple-Negative Breast Cancer?",
 "item_type": "conference"
 },
 "ce0d519a08e0": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: First-Line Sacituzumab Tirumotecan Outperforms Chemotherapy for Advanced Triple-Negative Breast Cancer",
 "item_type": "conference"
 },
 "ce084828b018": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: New AI Model Improves Prognostication for Patients With Intermediate-Risk, HR-Positive/HER2-Negative Breast Cancer",
 "item_type": "conference"
 },
 "ced8e72d082b": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[Expert consensus on percutaneous coronary intervention in patients with coronary artery disease complicated by platelet abnormalities (2026 edition)].",
 "item_type": "guideline"
 },
 "ce95abbae383": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "[Expert consensus on weight management based on dietary energy control for populations with a preference for wheat-based staple foods (2026 edition)].",
 "item_type": "guideline"
 },
 "cec2f9dbbc67": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "PSMAcTION: A phase II/III, open-label, international, multi-center, randomized study of AAA817 versus standard of care in the treatment of adult participants with PSMA-positive metastatic castration-resistant prostate cancer who progressed on or after [177Lu]Lu-PSMA targeted therapy.",
 "item_type": "trial"
 },
 "ce1f7668a4dc": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "An open label, multicenter roll-over extension program (REP) to characterize the long-term safety and tolerability of iptacopan (LNP023) in patients with Paroxysmal Nocturnal Hemoglobinuria (PNH) who have completed PNH Phase 2 and Phase 3 studies with iptacopan.",
 "item_type": "trial"
 },
 "ce17f46f5bd9": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Multicenter, Randomized, Double-blind, Phase 2/3 Study of Ficerafusp Alfa (BCA101) or Placebo in Combination with Pembrolizumab for First-Line Treatment of PD-L1-positive, Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma (FORTIFI-HN01).",
 "item_type": "trial"
 },
 "ce637fd175c4": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Phase 2/3 Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Safety and Efficacy of Oral Brepocitinib in Adults with Lichen Planopilaris",
 "item_type": "trial"
 },
 "ce9f7aa8977c": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Randomized, Open-Label, Phase 2/3 Study of Datopotamab Deruxtecan (Dato-DXd) plus Carboplatin or Cisplatin versus Gemcitabine plus Carboplatin or Cisplatin in Participants with Locally Advanced or Metastatic Urothelial Carcinoma (la/mUC) who Progressed During or After Enfortumab Vedotin (EV) plus Pembrolizumab Combination Treatment. TROPION-Urothelial03 (TU03).",
 "item_type": "trial"
 },
 "ce86a6a9eab3": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Phase 2/3 Randomized, Double-Blind, Placebo-Controlled, Dose-Ranging Study to Investigate the Safety and Efficacy of Oral Brepocitinib in Adults with Cutaneous Sarcoidosis",
 "item_type": "trial"
 },
 "cea2e3d87365": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Phase Ib/III, Open-label, Randomised Study of Capivasertib plus CDK4/6 Inhibitors and Fulvestrant versus CDK4/6 Inhibitors and Fulvestrant in Hormone Receptor-Positive and Human Epidermal Growth Factor Receptor 2-Negative Locally Advanced, Unresectable or Metastatic Breast Cancer (CAPItello-292)",
 "item_type": "trial"
 },
 "ce15bb09dd75": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Clinical practice guidance for imaging selection in pulsatile tinnitus: an evidence-based expert consensus.",
 "item_type": "guideline"
 },
 "ce9b027ed391": {
 "first_seen": "2026-12-16T08:15:30Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Chinese expert consensus on botulinum toxin injection for the treatment of disabling spasticity in adults.",
 "item_type": "guideline"
 },
 "cee46598d845": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Johns Hopkins Medicine comments on its decision to adopt Micropos Medical's Raypilot® System",
 "item_type": "drug_news"
 },
 "ce8a275d9dac": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Bayer ramps up cardio R&D, striking multiprogram siRNA deal with Ribo",
 "item_type": "drug_news"
 },
 "cebb6f188038": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "BC Platforms and Lifen Research join forces to advance lung cancer research",
 "item_type": "drug_news"
 },
 "ce6fc94b5589": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "CARB-X supports BioVersys with US$1.06 million to evaluate a clinical-stage antibiotic combination against new bacterial targets",
 "item_type": "drug_news"
 },
 "ce7f554d5032": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "KIND Presents New Data at ASH 2026 Highlighting AND017's Novel Approach to Sickle Cell Disease Through Enhanced Mitochondrial Clearance",
 "item_type": "drug_news"
 },
 "ceaecfc99900": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment",
 "item_type": "drug_news"
 },
 "ce701bd30786": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Verismo Therapeutics Announces Indication Expansion in CELESTIAL-301 Phase 1 Clinical Trial of SynKIR™-310 Multi-chain KIR-CAR to Include Patients with Central Nervous System Lymphoma",
 "item_type": "drug_news"
 },
 "cece99531ec0": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Nidra™ Therapy Gains Additional Clinical Recognition for Treatment of Restless Legs Syndrome",
 "item_type": "drug_news"
 },
 "ce0ea57be636": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "How a top FDA official talks about CDER's new trial modernization office",
 "item_type": "drug_news"
 },
 "ced4c7bcb67d": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "FDA rejects Praxis’ rare epilepsy drug, company says agency 'inaccurate' in reasoning",
 "item_type": "drug_news"
 },
 "ced0d6a5de60": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
 "item_type": "drug_news"
 },
 "ce38fa42d5f4": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Diabetes-Associated Microbiota Blunt Alveolar Macrophage Influenza Defense in Mice",
 "item_type": "drug_news"
 },
 "ce93f374143d": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
 "item_type": "drug_news"
 },
 "ce6b5568d6ba": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Immune Cell Triads Linked with Clinical Response to Glioma Virotherapy",
 "item_type": "drug_news"
 },
 "cef5a114a74a": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Pfizer's patent cliff gets steeper with $12.5B hit through 2028",
 "item_type": "drug_news"
 },
 "ce42e219c5ec": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AstraZeneca, with $10B Rhythm buy, doubles down on rare disease",
 "item_type": "drug_news"
 },
 "ce0c6e186584": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Merck’s next-gen immune drug ‘underwhelms’ in ulcerative colitis study",
 "item_type": "drug_news"
 },
 "ce5316de75b2": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "FDA approves Grail's multi-cancer test",
 "item_type": "drug_news"
 },
 "ce6b7e125552": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Absci shares surge, then fall off a cliff, after early look at baldness results",
 "item_type": "drug_news"
 },
 "ced27f7652c0": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Kodiak gets another late-stage eye disease win, but the low dose beats the high",
 "item_type": "drug_news"
 },
 "ce8f0d1680e7": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Cabaletta Pauses Clinical Program After Patient Dies Following Treatment with Lead CAR T-Cell Candidate",
 "item_type": "drug_news"
 },
 "ce83467a612e": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Treprostinil (Atybry) approved to treat pulmonary hypertension associated with interstitial lung disease",
 "item_type": "drug_news"
 },
 "cec5178ae659": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Neural Organoids Reveal New Insights Into Rare Genetic Parkinsonism",
 "item_type": "drug_news"
 },
 "ce71207db2b4": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Vertex’s pipeline strategy: Continuing to expand beyond its cystic fibrosis stronghold",
 "item_type": "drug_news"
 },
 "ce1f70518d6a": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "他汀吃了就浑身疼真是药物所致？",
 "item_type": "commentary"
 },
 "ce1ec78e50dc": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
 "item_type": "commentary"
 },
 "ce804755a746": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Nature一作在线解读：全球医学知识来源的不平等性｜集智读书会特别活动",
 "item_type": "commentary"
 },
 "ce22da9fb1fc": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
 "item_type": "commentary"
 },
 "ce0dfdca2325": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
 "item_type": "commentary"
 },
 "cef4812234d7": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
 "item_type": "drug_news"
 },
 "cea3871738ec": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "【答疑解惑】第二类多联检体外诊断试剂注册申报常见问题解答",
 "item_type": "commentary"
 },
 "ce04b6ac60df": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "胡大一：贯穿“心脏健康五环”，关注全面身心健康，构筑心血管疾病防治的整体防线",
 "item_type": "commentary"
 },
 "ce20d6134f39": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "New MHRA guideline on use of real world data external control arms in clinical trials",
 "item_type": "drug_news"
 },
 "ce408098bfd9": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
 "item_type": "commentary"
 },
 "ce7db3316bb5": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Statement on Drug Safety Update for progestogen containing medicines",
 "item_type": "drug_news"
 },
 "ced0547e42c5": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "科学前沿：量化科学、技术、商业与药物领域中的⽹络脱离动⼒学",
 "item_type": "commentary"
 },
 "ced37fba46ed": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Here’s how AI is hijacking the drug industry from the inside",
 "item_type": "commentary"
 },
 "cec163dd7506": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
 "item_type": "commentary"
 },
 "ce123a12fd68": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Are you accidentally doubling up on your cold and flu medicines?",
 "item_type": "drug_news"
 },
 "ced5234be4e7": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
 "item_type": "commentary"
 },
 "ce2565ffd43b": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "MHRA approves zanidatamab (Ziihera) for the treatment of gastroesophageal cancer",
 "item_type": "drug_news"
 },
 "ce6979e6a169": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "MHRA approves linvoseltamab to treat adults with multiple myeloma",
 "item_type": "drug_news"
 },
 "cebefd689f41": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "【答疑解惑】如何做好生产质量管理体系提升？器审小编带您划重点（五）",
 "item_type": "commentary"
 },
 "ce31ab98953a": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "MHRA authorises obicetrapib and ezetimibe for adults with high cholesterol when current treatments are insufficient",
 "item_type": "drug_news"
 },
 "ce3b1269c568": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "【指南文件】医用强脉冲光与激光设备生产环节风险清单和核查指南",
 "item_type": "commentary"
 },
 "ceb64fa8f843": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "【器审科普小课堂】解码黑科技：脑机接口技术在临床上可以做什么",
 "item_type": "commentary"
 },
 "ce8f9d1fc21f": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
 "item_type": "commentary"
 },
 "ce9ef3a9187a": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
 "item_type": "commentary"
 },
 "ce3792d28bad": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "教皇利奥确诊癌症并已切除",
 "item_type": "commentary"
 },
 "ce82d5080a44": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
 "item_type": "commentary"
 },
 "cee6dd8d0320": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Transfer learning for genomic prediction in underrepresented populations",
 "item_type": "commentary"
 },
 "ced9a2f333ed": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
 "item_type": "commentary"
 },
 "ce351d2dc570": {
 "first_seen": "2026-12-16T09:46:28Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Advancing AMIE towards expert-level audio-visual clinical consultations",
 "item_type": "commentary"
 },
 "ce7ea87dbc21": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Don’t miss out",
 "item_type": "drug_news"
 },
 "cefbb66e4bb9": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
 "item_type": "drug_news"
 },
 "ce08d66cc8b9": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
 "item_type": "drug_news"
 },
 "ce1ee170515f": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "15 biotech companies we are betting on for 2027",
 "item_type": "drug_news"
 },
 "ce23c8192435": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SABCS 2026: trends and highlights of breast cancer research",
 "item_type": "drug_news"
 },
 "ce1543358dba": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Valkai secures over $250m to expedite research and product development",
 "item_type": "drug_news"
 },
 "cebc7bba859f": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Sobi signs $4.4bn siRNA licensing pact with Suzhou Ribo",
 "item_type": "drug_news"
 },
 "ce34489cd173": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Safe casino play: account protection and payment features to check",
 "item_type": "drug_news"
 },
 "ced48d2bb12b": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "GENFIT advances GNS561 after positive trial data",
 "item_type": "drug_news"
 },
 "ce7dd5ba0b4b": {
 "first_seen": "2026-12-16T09:50:44Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Evogene expands University of Toronto cancer research partnership",
 "item_type": "drug_news"
 },
 "cea260440921": {
 "first_seen": "2026-12-16T10:00:25Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
 "item_type": "drug_news"
 },
 "cecd723ccf10": {
 "first_seen": "2026-12-16T10:00:25Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "New data reinforce Calquence as the leading backbone therapy for 1st-line chronic lymphocytic leukaemia, offering durable outcomes and treatment flexibility",
 "item_type": "drug_news"
 },
 "ce7177a94ddf": {
 "first_seen": "2026-12-16T10:00:25Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AstraZeneca demonstrates breadth of innovation across haematology and cell therapy portfolio and pipeline at ASH 2026",
 "item_type": "drug_news"
 },
 "ce2238cb069f": {
 "first_seen": "2026-12-16T11:50:19Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Asthma approval expands Trimbow options",
 "item_type": "drug_news"
 },
 "ce0234844f59": {
 "first_seen": "2026-12-16T11:50:19Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "European Commission approves Lilly's Foundayo (orforglipron), the first non-peptide, once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
 "item_type": "drug_news"
 },
 "cef89e89b8c6": {
 "first_seen": "2026-12-16T12:00:16Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "MHRA grants PIM status to Felzartamab",
 "item_type": "drug_news"
 },
 "ceef5ff87251": {
 "first_seen": "2026-12-16T12:10:24Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
 "item_type": "drug_news"
 },
 "ce9244099662": {
 "first_seen": "2026-12-16T12:10:24Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AI bio Polyphron raises $82M Series A for human tissue platform",
 "item_type": "drug_news"
 },
 "cedc14afcc0d": {
 "first_seen": "2026-12-16T12:15:09Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "SIM0500 Phase I Dose Escalation Data in 6L+ RRMM Presented in an Oral Session at 2026 ASH Annual Meeting, Demonstrating an ORR of >90%",
 "item_type": "drug_news"
 },
 "ce1eee1fa45b": {
 "first_seen": "2026-12-16T13:00:17Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ObvioGo Brings Critical Decentralized Trial Capabilities to Oracle Clinical One",
 "item_type": "drug_news"
 },
 "ce798f4d9920": {
 "first_seen": "2026-12-16T13:10:13Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "/D I S R E G A R D - Eli Lilly and Company/",
 "item_type": "drug_news"
 },
 "ce5b376a7a77": {
 "first_seen": "2026-12-16T13:10:13Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
 "item_type": "drug_news"
 },
 "cefc32179137": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study Evaluating the Effects of GLPG3667 Administered as Oral Treatment in Adult Participants With Active Systemic Lupus Erythematosus",
 "item_type": "trial"
 },
 "cef8597b5e77": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Safety and Efficacy of ALXN1720 in Adults With Generalized Myasthenia Gravis",
 "item_type": "trial"
 },
 "ceebcff0a5da": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With Teriflunomide in Relapsing Multiple Sclerosis (RMS)",
 "item_type": "trial"
 },
 "ceeacc669328": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With Ocrelizumab in Adult Participants With Primary Progressive Multiple Sclerosis",
 "item_type": "trial"
 },
 "cedfa4f3ee4f": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study Comparing TAK-928 With Docetaxel in Adults With Non-Small Cell Lung Cancer",
 "item_type": "trial"
 },
 "ced5f35210c5": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Ixazomib Citrate With Gemcitabine Hydrochloride and Doxorubicin Hydrochloride in Treating Patients With Urothelial Cancer That is Metastatic or Cannot Be Removed by Surgery",
 "item_type": "trial"
 },
 "cece4e95737b": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Test the Addition of the Drug Cabozantinib to Chemotherapy in Patients With Newly Diagnosed Osteosarcoma",
 "item_type": "trial"
 },
 "ceb030d78208": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study on the Efficacy of a Vaccine Against Influenza in Adults ≥65 Years of Age",
 "item_type": "trial"
 },
 "cea78aff5544": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Clinical Study of Calderasib (MK-1084) and Other Treatments for Participants With Non-Small Cell Lung Cancer (MK-1084-007/KANDLELIT-007)",
 "item_type": "trial"
 },
 "ce986a4bed5d": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Evaluate the Efficacy and Safety of ONO-4538 in Combination With Ipilimumab and Chemotherapy in Chemotherapy-naïve Participants With HER2-negative Unresectable Advanced or Recurrent Gastric Cancer (Including Esophagogastric Junction Cancer)",
 "item_type": "trial"
 },
 "ce9204c45c1a": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Phase III Study to Evaluate the Effect of Balcinrenone/Dapagliflozin in Patients With CKD Stage 3b and 4 (BalanceD-CKD)",
 "item_type": "trial"
 },
 "ce87a2647b8c": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Quantitative Liver Function Tests Using Cholates",
 "item_type": "trial"
 },
 "ce71d2330b6c": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Evaluate the Efficacy of Pumitamig Versus Pembrolizumab in Participants With Previously Untreated Advanced Non-Small Cell Lung Cancer and PD-L1 ≥ 50%. (ROSETTA Lung-202)",
 "item_type": "trial"
 },
 "ce5ff5a098c9": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Evaluate the Efficacy and Safety of Tulisokibart (MK-7240) in Participants With Moderate to Severe Crohn's Disease (MK-7240-008)",
 "item_type": "trial"
 },
 "ce5e6180f5ef": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Combined Dose-Finding and CV Outcomes Study With CSL300 (Clazakizumab) in Adult Subjects With ESKD Undergoing Dialysis (POSIBIL6ESKD)",
 "item_type": "trial"
 },
 "ce4f824336b4": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Durvalumab in Combination With Tremelimumab in Subjects With Advanced Rare Solid Tumors",
 "item_type": "trial"
 },
 "ce4cd80bc04a": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Metformin and Nightly Fasting in Women With Early Breast Cancer",
 "item_type": "trial"
 },
 "ce48cc5f84a1": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "A Study to Compare Sacituzumab Tirumotecan (MK-2870) in Combination With Pembrolizumab (MK-3475) Versus Pembrolizumab Alone as Treatment in Participants With Mismatch Repair Proficient Endometrial Cancer (MK-2870-033/TroFuse-033/GOG-3119/ENGOT-en29)",
 "item_type": "trial"
 },
 "ce45e24973ab": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Efficacy and Safety of Maridebart Cafraglutide in Adult Participants With Type 2 Diabetes Mellitus Who Have Obesity or Are Overweight",
 "item_type": "trial"
 },
 "ce3ca32915db": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "TRITON-CM: A Study to Evaluate Nucresiran in Patients With Transthyretin Amyloidosis With Cardiomyopathy",
 "item_type": "trial"
 },
 "ce31ec0d1a7c": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Clinical Trial of TQA3605 Tablet in Combination With Nucleos(t)Ide Analogues(NAs) Versus NAs Alone for the Treatment of Patients With Chronic Hepatitis B Virus Infection Who Have Undergone Treatment and Exhibit Low Viral Load or Poor Response",
 "item_type": "trial"
 },
 "ced71c95eb5b": {
 "first_seen": "2026-12-16T13:20:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Study of ATI-1777 in Participants 12 to 65 Years Old With Mild to Severe Atopic Dermatitis",
 "item_type": "trial"
 },
 "ce9112c8f8e9": {
 "first_seen": "2026-12-16T13:30:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Allocated Free Spins Can Belong to One Particular Slot",
 "item_type": "drug_news"
 },
 "ce3b8daad745": {
 "first_seen": "2026-12-16T13:30:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "BINOBET CASINO op mobiel: log in en speel waar je ook bent",
 "item_type": "drug_news"
 },
 "ce08a1ebb311": {
 "first_seen": "2026-12-16T13:30:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Accédez au casino officiel en toute sécurité et découvrez ses jeux",
 "item_type": "drug_news"
 },
 "ce4e12642437": {
 "first_seen": "2026-12-16T13:40:13Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Vera Health Includes American Society of Clinical Oncology Guidelines",
 "item_type": "drug_news"
 },
 "ce43c3659c8c": {
 "first_seen": "2026-12-16T13:40:13Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "MetaVia Announces Additional Phase 1 Part 3B Data Selected for an Oral Presentation at MASH-TAG 2027, Demonstrating the Potential of DA-1726 to Reduce Liver Fat Beyond Weight Loss Alone",
 "item_type": "drug_news"
 },
 "cef96cbfc142": {
 "first_seen": "2026-12-16T13:40:13Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Neurocrine Biosciences Announces Expert-Led Video Publication on Assessment and Management of Edema and Fluid Retention in People with Prader-Willi Syndrome Prior to and During Treatment with VYKAT® XR (diazoxide choline) for Hyperphagia",
 "item_type": "drug_news"
 },
 "ce9cfc482ac1": {
 "first_seen": "2026-12-16T13:50:15Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "European Commission approves Lilly's Foundayo (orforglipron), the first non-peptide, once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
 "item_type": "drug_news"
 },
 "ce5a59ff4d60": {
 "first_seen": "2026-12-16T13:50:15Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Metropolitan Dermatology Expands Its Ocean County Presence with New Manahawkin Office and Advanced Skin Cancer Services",
 "item_type": "drug_news"
 },
 "ce074cba8947": {
 "first_seen": "2026-12-16T13:50:15Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Promise Bio Reports New Clinical Evidence for AI-Powered Protein Function Intelligence in Precision Medicine",
 "item_type": "drug_news"
 },
 "ce67c94b2981": {
 "first_seen": "2026-12-16T14:00:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "European Commission approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
 "item_type": "drug_news"
 },
 "cec403baa0e6": {
 "first_seen": "2026-12-16T14:00:14Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "GLP-1 Use for Weight Loss Surges as DFW Endocrinologist Sees More Patients Complaining of Exhaustion",
 "item_type": "drug_news"
 },
 "ce00ace1f6c0": {
 "first_seen": "2026-12-16T14:10:15Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "First Commercial Patients Treated with SonoMotion's Anesthesia-Free Kidney Stone Technology at UCI Health",
 "item_type": "drug_news"
 },
 "ce66e206ba2d": {
 "first_seen": "2026-12-16T14:10:15Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Formedics and AGA Launch AGA's IBD Home, a Digital Destination for IBD Research and Clinical Guidance",
 "item_type": "drug_news"
 },
 "ce68c1bc9e3e": {
 "first_seen": "2026-12-16T14:10:15Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "ACCC, AACI, and ASTCT RELEASE \"REFER EARLY AND OFTEN\"",
 "item_type": "drug_news"
 },
 "ce2150a9e123": {
 "first_seen": "2026-12-16T14:10:15Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Biotech in 2026: A retrospective",
 "item_type": "drug_news"
 },
 "ce1cfede5bf3": {
 "first_seen": "2026-12-16T14:10:15Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "AtomVie Global Radiopharma Delivers First Clinical Dose of ACT319, Actithera's Lutetium-177 Radiotherapeutic, for Phase 1/2 Clinical Trial",
 "item_type": "drug_news"
 },
 "ced50e904655": {
 "first_seen": "2026-12-16T14:10:15Z",
-"last_seen": "2026-12-16T14:20:14Z",
+"last_seen": "2026-12-16T14:30:22Z",
 "title": "Oncology biotech news: Key moves to watch in December 2026",
+"item_type": "drug_news"
+},
+"ce9bc183085a": {
+"first_seen": "2026-12-16T14:30:22Z",
+"last_seen": "2026-12-16T14:30:22Z",
+"title": "AtomVie Global Radiopharma Delivers First Clinical Dose of ACT319, Actithera's Lutetium-177 Radiotherapeutic, for Phase 1/2 Clinical Trial",
+"item_type": "drug_news"
+},
+"ce718d5ae24f": {
+"first_seen": "2026-12-16T14:30:22Z",
+"last_seen": "2026-12-16T14:30:22Z",
+"title": "Insilico Medicine Nominates Eye Drop Formulation of ISM6200 as Potential First-in-Class Preclinical Candidate for Glucocorticoid-Induced Ocular Diseases",
 "item_type": "drug_news"
 }
 }

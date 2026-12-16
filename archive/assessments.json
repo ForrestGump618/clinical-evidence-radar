@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T14:11:06Z",
+"updated_at": "2026-12-16T14:30:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6048,6 +6048,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T14:11:06Z"
+}
+},
+"ce9bc183085a": {
+"hash": "f1e91e8cf79ca52f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AtomVie Global Radiopharma 交付 Actithera 镥-177 放射治疗药物 ACT319 首例临床剂量，用于 1/2 期临床试验",
+"summary_zh": "这是一则企业新闻稿，宣布 CDMO AtomVie 已为 Actithera 的 Lu-177 放射性治疗药物 ACT319 交付首例临床给药/剂量，该试验为 1/2 期研究。内容属于生产与供应链里程碑及试验启动进展，未披露适应症细节、入组例数、剂量学或任何疗效/安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有‘首例临床剂量交付/试验启动’的进度性信息，无研究设计细节、终点或结果数据，无法判断任何临床效应。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "新闻稿型产业资讯，仅证明项目进入临床阶段，不提供可评估的疗效或安全性证据，循证价值不足以支撑任何临床或指南层面的判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "首次人体给药属于研发进度信息，并非相对于既有标准治疗的新增循证证据；需等待同行评议的试验结果报告。",
+"key_points": [
+"CDMO AtomVie 为 Actithera 的 Lu-177 放射治疗药物 ACT319 交付首例临床剂量",
+"该药物处于 1/2 期临床试验阶段，属于早期临床研发",
+"新闻稿未提供适应症、样本量、终点或任何疗效/安全性数据"
+],
+"limitations": [
+"企业新闻稿属于产业资讯(二手来源)，非原始研究数据报告",
+"仅涉及生产/给药里程碑，无结果可评估",
+"未说明剂量学、安全性或入组规模，无法判断临床可行性"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T14:30:32Z"
+}
+},
+"ce718d5ae24f": {
+"hash": "ec66f0422d86dc07",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Insilico Medicine 提名 ISM6200 滴眼液配方为潜在同类首创临床前候选药物，用于糖皮质激素诱导的眼部疾病",
+"summary_zh": "Insilico Medicine 宣布提名其 ISM6200 的滴眼液剂型为临床前候选药物，用于治疗糖皮质激素诱导的眼部高压(GIOH)与青光眼(GIG)。该信息处于临床前候选化合物( PCC)阶段，尚未进入人体试验，未披露疗效与安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "属研发节点公告(临床前候选提名)，尚无临床或动物数据披露，无法判断有效性、给药方案或适用人群。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "处于临床前阶段的企业公告，缺乏可供评估的原始实验数据与人体暴露数据，对现有临床实践或指南不构成证据基础。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "临床前候选提名属于研发管线进展而非新增循证医学证据；需后续动物到人体的转化研究及临床试验验证。",
+"key_points": [
+"ISM6200 滴眼液配方被提名为临床前候选药物，定位为潜在同类首创",
+"目标适应症为糖皮质激素诱导的眼部高压(GIOH)与青光眼(GIG)",
+"处于临床前阶段，尚无人用疗效或安全性数据"
+],
+"limitations": [
+"企业新闻稿来源，仅含研发管线信息，非同行评议数据",
+"临床前阶段，缺乏人体药代动力学/安全性数据",
+"GIOH/GIG 目前的标准治疗(如停用激素、降眼压药物)未在公告中被对比评估"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T14:30:32Z"
 }
 }
 }
