@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T20:40:16Z",
+ "updated_at": "2026-12-16T20:50:31Z",
  "items": {
+  "ce6eed4f35dd": {
+   "title": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
+   "title_zh": "肺炎球菌基因发现揭示提高抗生素敏感性与疗效的新途径",
+   "item_type": "drug_news",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-16T20:47:03Z",
+   "first_seen_at": "2026-12-16T20:50:31Z",
+   "organization": "GEN",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.genengnews.com/topics/infectious-diseases/pneumococcal-gene-discoveries-reveal-new-ways-to-increase-antibiotic-sensitivity-and-effectiveness/",
+   "evidence_value_score": 32,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cec6ec748eba": {
+   "title": "Landmark Study Reveals Most Detailed Whole-Brain Blueprint of Neuronal Connectivity",
+   "title_zh": "里程碑研究揭示最详细的小鼠全脑神经元连接蓝图",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T20:39:01Z",
+   "first_seen_at": "2026-12-16T20:50:31Z",
+   "organization": "GEN",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.genengnews.com/topics/translational-medicine/landmark-study-reveals-most-detailed-whole-brain-blueprint-of-neuronal-connectivity/",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce19525d131f": {
    "title": "AtomVie Global Radiopharma livre la première dose clinique d'ACT319, radiothérapeutique au lutétium-177 d'Actithera, pour un essai clinique de phase 1/2",
    "title_zh": "AtomVie Global Radiopharma 为 Actithera 的镥-177 放射治疗药物 ACT319 交付首例临床用剂量，用于 1/2 期临床试验",

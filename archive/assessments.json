@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T20:20:34Z",
+"updated_at": "2026-12-16T20:50:42Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6776,6 +6776,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T20:20:34Z"
+}
+},
+"ce6eed4f35dd": {
+"hash": "890162b260fbc9cf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肺炎球菌基因发现揭示提高抗生素敏感性与疗效的新途径",
+"summary_zh": "洛桑大学团队研究不同肺炎球菌（Streptococcus pneumoniae）菌株的抗生素耐受基因，利用CRISPRi-seq等技术在泛基因组层面识别影响抗生素敏感性的基因。在测试其中两个基因时，去除任一基因都使多个菌株对阿奇霉素更敏感，包括一株原本耐药的菌株。研究结果已作为论文发表于Nature Communications，论文称其提供了保守与谱系特异性易感位点的数据资源。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "新闻稿对研究方向的描述清楚（去除两个基因后菌株对阿奇霉素更敏感），但没有给出效应量、菌株数量、体外/体内模型及耐药逆转的具体幅度；且目前属于机制性、临床前证据，尚无临床或治疗推荐。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "该研究虽发表在同行评议期刊上，但属于基础微生物基因组学与体外增敏研究，未涉及患者结局或临床治疗策略，其候选靶点能否转化至临床仍需验证，因此循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究为抗生素增敏提供了新的候选基因靶点与泛基因组数据资源，属于机制与临床前层面的新知识；但它相对于现有抗感染标准治疗没有新增临床证据，转化价值尚不确定。",
+"key_points": [
+"利用CRISPRi-seq等方法在泛基因组层面系统筛选影响肺炎球菌抗生素敏感性的基因。",
+"去除两个候选基因后，多株肺炎球菌（含阿奇霉素耐药株）对阿奇霉素的敏感性提高。",
+"建立并公开了全基因组抗生素—基因互作图谱（PneumoBrowse 2）。"
+],
+"limitations": [
+"信息来自期刊新闻稿，缺少具体效应量、实验模型及重复性细节，无法评估稳健性。",
+"该研究为临床前体外研究，尚无患者结局数据；不能作为临床用药或联合治疗的依据。",
+"未报告耐药机制是否与临床可达药物浓度相关，也未评估耐药突变或适应度代价。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T20:50:42Z"
+}
+},
+"cec6ec748eba": {
+"hash": "ff8004445a96284f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "里程碑研究揭示最详细的小鼠全脑神经元连接蓝图",
+"summary_zh": "冷泉港实验室（CSHL）Partha Mitra团队与U.S. BRAIN Initiative Cell Census Network（BICCN）合作，在成年小鼠中完成了迄今最全面的脊椎动物全脑神经连接蓝图，电路分辨率较以往全脑研究提高约一个数量级。论文以旗舰论文形式发表于Nature，题为《The neuronal circuit architecture of mouse brains》，并且数据免费开放，可供他人重建约10万个神经元。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "新闻稿主要介绍数据资源规模与方法学（中尺度、电路分辨率），未陈述具体科学假设检验结果或功能结论，也无任何临床或转化层面的明确结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "这是高价值的基础神经科学图谱与共享数据资源，但研究对象为小鼠离体/结构连接，不涉及人类疾病或治疗结局，对临床实践与指南没有直接循证影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该研究新增的是基础解剖学与数据资源层面的知识，相对于既有临床标准治疗或临床证据体系并未增加循证医学证据。",
+"key_points": [
+"BICCN多实验室协作，绘制成年小鼠全脑神经元连接架构，电路分辨率提升约10倍。",
+"成果以Nature旗舰论文发表，并开放数据，支持重建约10万个神经元而无需新实验。",
+"定位为中尺度、共享的神经解剖学基础资源，而不是临床干预研究。"
+],
+"limitations": [
+"新闻稿仅描述资源与规模，未提供具体验证、可重复性或与其他图谱的一致性数据。",
+"为小鼠基础神经科学，尚不能推断人类脑连接或神经精神疾病的诊疗意义。",
+"缺少临床相关终点，数据资源的实际转化价值需后续研究确认。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T20:50:42Z"
 }
 }
 }
