@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T17:10:31Z",
+"updated_at": "2026-12-16T17:20:25Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -5939,31 +5939,31 @@
 }
 },
 "ce68c1bc9e3e": {
-"hash": "d97247bc4b5dbba1",
+"hash": "bb7c637867b204d0",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ACCC、AACI 与 ASTCT 发布“REFER EARLY AND OFTEN”框架，推动多发性骨髓瘤 CAR-T 早期转诊",
-"summary_zh": "三家专业组织联合发布框架，倡导对多发性骨髓瘤患者“尽早且经常”转诊以评估 CAR T 细胞治疗。新闻稿强调转诊时机，但未提供具体转诊标准、证据分级、实施工具或临床结局数据。",
-"clarity_level": "moderate",
-"clarity_reason_zh": "转诊方向性推荐较明确，但缺乏具体标准、时间节点、证据分级和全文细节。",
-"evidence_value_level": "low",
-"evidence_value_score": 42,
-"evidence_value_reason_zh": "来自专业学会的实施框架/共识性倡议，可能影响转诊流程；但当前仅见新闻稿，缺乏方法学、证据分级和结局验证，不能视为高强度新证据。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "若框架汇总既有证据并形成转诊路径，属于证据转化而非新增原始证据；因未见全文，无法确认是否包含新的系统评价或数据。",
+"title_zh": "更正声明：美国社区癌症中心协会（ACCC）、AACI 与 ASTCT 发布“尽早且反复转诊”新闻稿的修订版",
+"summary_zh": "这是一则由 PR Newswire 发布的更正通知，说明 ACCC、AACI 与 ASTCT 于 2026-12-16 联合发布的“REFER EARLY AND OFTEN”新闻稿内容已被公司修订，并给出更正后的完整版本。摘要中没有提供任何研究设计、样本量、终点数据或指南推荐条目。其性质是学会与倡导组织的传播类公告及其文字更正。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有更正声明与新闻稿开头，正文的推荐内容、依据与适用范围均未呈现，无法判断信息实质。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于机构新闻稿及其更正，既非同行评议研究，也非正式指南文本，未提供可评价的数据或方法学信息。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新闻稿更正不产生新的循证医学证据，仅涉及传播文本的修订。",
 "key_points": [
-"ACCC、AACI、ASTCT 联合倡议 CAR-T 早期转诊",
-"核心信息为“Refer Early and Often”",
-"面向多发性骨髓瘤，强调及时评估"
+"ACCC、AACI 与 ASTCT 联合新闻稿“REFER EARLY AND OFTEN”发布了更正版。",
+"摘要未包含任何研究数据、结局指标或推荐分级的细节。",
+"该内容属于机构传播公告，应视为提示线索而非证据来源。"
 ],
 "limitations": [
-"仅新闻稿，无全文与证据分级",
-"未提供转诊标准、时间节点或实施效果",
-"学会框架不等同于前瞻性疗效证据"
+"仅为更正声明，缺少原新闻稿实质内容与依据。",
+"无研究设计、样本量或结局数据可供评估。",
+"未提供正式指南文件、方法学或证据分级信息。"
 ],
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T14:11:02Z"
+"assessed_at": "2026-12-16T17:20:25Z"
 }
 },
 "ce2150a9e123": {
@@ -6580,6 +6580,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T17:10:31Z"
+}
+},
+"ce601e499852": {
+"hash": "d3260b99c4cdbfa2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Intravascular Imaging 公司称：在盲法临床前体内研究中，NIRF-IVUS 较单纯 IVUS 对支架并发症的检出提升约 60%",
+"summary_zh": "这是企业通过新闻通稿发布的消息，声称在一项采用盲法设计的临床前体内研究中，NIRF-IVUS 对支架相关并发症的检出率较单纯 IVUS 提高约 60%。摘要仅有一句“PRNewswire”，未提供研究设计细节、样本量、统计方法、绝对数值或同行评议全文。该结果属于早期器械概念验证信息，尚不能外推至临床。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "结果来自企业自行发布的新闻通稿，仅给出相对提升百分比，缺少绝对检出率、样本量、置信区间与研究细节。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "属企业公告的临床前体内研究，未经同行评议全文验证，且无人体数据与临床结局，无法作为实践依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "临床前器械性能数据不构成相对于既有标准诊疗的新临床证据，也未经独立验证。",
+"key_points": [
+"NIRF-IVUS 与单纯 IVUS 对比，报告支架并发症检出相对提升约 60%。",
+"研究为盲法临床前体内研究，尚无人体或临床结局数据。",
+"信息来源为企业新闻通稿，缺乏完整方法与统计细节。"
+],
+"limitations": [
+"新闻通稿属二手线索，未经同行评议全文验证。",
+"临床前结果不能直接外推至人体疗效与安全性。",
+"相对提升百分比易被误读，缺少绝对效应量与不确定性区间。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T17:20:25Z"
+}
+},
+"cebcd5f9d2ff": {
+"hash": "4397c2d7cce1ed8c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HelloNation 刊载 ABA 治疗专家 Rob Shapiro 关于儿童 ABA 治疗常见小时数的科普文章",
+"summary_zh": "该条目是媒体 HelloNation 刊登的科普文章，由行为分析（ABA）治疗从业者对儿童 ABA 治疗通常需要多少小时进行解释。文章属于专家观点与家长教育内容，不包含原始研究数据、对照组或系统评价。其定位是服务性科普，而非循证医学证据来源。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅为科普文章的标题与来源信息，未呈现具体推荐小时数、证据依据或其适用条件。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "专家撰写的科普或评论性内容，无研究设计、样本或量化结果，不构成可评价的临床证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "个人观点型科普不新增循证医学证据，仅反映个案经验与传播性建议。",
+"key_points": [
+"主题是儿童 ABA 治疗常见时长的家长科普。",
+"内容为从业者个人观点，非研究或指南文件。",
+"不应作为剂量或治疗强度的循证依据。"
+],
+"limitations": [
+"无研究数据、对照或系统评价支持。",
+"科普文章未经同行评议，可能存在选择性与经验性偏差。",
+"缺少适用人群、严重程度分层等限定信息。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T17:20:25Z"
 }
 }
 }
