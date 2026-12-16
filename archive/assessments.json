@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T11:50:32Z",
+"updated_at": "2026-12-16T12:00:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -4760,6 +4760,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T11:50:32Z"
+}
+},
+"cef89e89b8c6": {
+"hash": "c18161f7b11890bd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA授予Felzartamab“有前景创新药”（PIM）认定",
+"summary_zh": "PharmaTimes报道，Biogen宣布其抗CD38单抗Felzartamab获得英国MHRA授予的PIM（Promising Innovative Medicine）认定，被视为早期准入路径上的里程碑。该报道仅涉及监管资格认定这一程序性事件，未披露任何疗效或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "信息仅为监管资格认定（PIM）新闻，无结果数据、无终点、无样本量，无法判断疗效与推荐明确性；仅有企业公告性表述“early access milestone”。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "PIM认定为监管通道/早期信号机制，本身不是临床证据，不构成疗效或安全性的循证支持；缺乏同行评议完整报告。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "监管资格认定不新增相对于既有标准治疗的循证医学证据，仅为后续研发与准入流程的程序性促进；需等待正式试验结果发表。",
+"key_points": [
+"Biogen宣布Felzartamab获MHRA PIM认定，属早期准入/监管通道里程碑",
+"报道未提供疗效、安全性、试验设计或样本量等任何数据",
+"PIM认定提示监管对严重疾病领域潜在获益的早期认可，但不等于获批或疗效确证"
+],
+"limitations": [
+"仅为药企/媒体二手资讯（drug_news），非同行评议原始研究或监管审评文件全文",
+"无具体适应症、试验阶段、终点数据，无法评估循证价值",
+"PIM为程序性资格认定，不能作为处方或临床决策依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T12:00:28Z"
 }
 }
 }

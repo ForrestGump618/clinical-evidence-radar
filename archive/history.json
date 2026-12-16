@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T11:50:19Z",
+ "updated_at": "2026-12-16T12:00:16Z",
  "items": {
+  "cef89e89b8c6": {
+   "title": "MHRA grants PIM status to Felzartamab",
+   "title_zh": "MHRA授予Felzartamab“有前景创新药”（PIM）认定",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T11:50:37Z",
+   "first_seen_at": "2026-12-16T12:00:16Z",
+   "organization": "PharmaTimes",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://pharmatimes.com/news/mhra-grants-pim-status-to-felzartamab/",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce2238cb069f": {
    "title": "Asthma approval expands Trimbow options",
    "title_zh": "哮喘适应症扩展：Trimbow 新增干粉吸入剂型获批",
