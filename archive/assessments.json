@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T13:22:03Z",
+"updated_at": "2026-12-16T13:30:25Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -5572,6 +5572,90 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T13:22:03Z"
+}
+},
+"ce9112c8f8e9": {
+"hash": "adbaf9b2f46a9287",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "分配的免费旋转可归属于某一特定老虎机",
+"summary_zh": "该条目虽标记为 drug_news，但内容实际是博彩平台免费旋转的促销说明：文中用假设示例说明 12 次免费旋转只适用于指定老虎机 A，不能等同于可用于其他游戏或提现的通用筹码或现金。全文未涉及任何药物、干预、临床结局或研究设计。",
+"clarity_level": "pending",
+"clarity_reason_zh": "没有临床问题、结局指标或推荐意见可判断；内容属于博彩促销说明，无法形成医学结论的明确性判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 0,
+"evidence_value_reason_zh": "既非临床试验、指南、系统评价，也非药物/器械信息；与循证医学证据体系无对应关系，不能用于任何临床决策。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于商业促销文案，未提供任何对照数据、疗效或安全性结果，不构成新增循证证据。",
+"key_points": [
+"内容为老虎机免费旋转促销条款解读",
+"假设示例说明促销次数与游戏内功能旋转不能互换",
+"无任何医学或临床研究内容"
+],
+"limitations": [
+"类型被误标为 drug_news，来源与内容不符",
+"无研究设计、样本量、结局或统计信息",
+"商业促销性质，不能作为处方或指南依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:30:25Z"
+}
+},
+"ce3b8daad745": {
+"hash": "cf0733989773bfcd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BINOBET CASINO 手机端：随时登录并游戏（荷兰语博彩推广）",
+"summary_zh": "该条目是荷兰语的在线赌场移动端使用与比较指南，介绍登录、支付方式、奖金条款（如投注要求、有效期）与游戏数量等注意事项。同样未包含任何医药或临床研究信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "无临床问题或结果指标；属博彩平台推广文本，无法建立循证医学层面的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 0,
+"evidence_value_reason_zh": "内容为赌场网站与奖金的消费者提示，不含干预效应、对照或安全性数据，与循证医学证据无关。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "商业推广与使用说明，非同行评议研究或监管文件，不产生任何医学新证据。",
+"key_points": [
+"描述移动端登录、支付与奖金条款",
+"强调奖金金额不等于可直接提取现金",
+"无临床或药物相关信息"
+],
+"limitations": [
+"类型误标为 drug_news，来源为博彩推广",
+"无研究方法学，无可提取数据",
+"潜在商业利益导向"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:30:25Z"
+}
+},
+"ce08a1ebb311": {
+"hash": "e5a88cbd48ab3473",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "安全访问官方赌场并了解其游戏（法语博彩指南）",
+"summary_zh": "该条目为法语在线赌场入门指南，讨论执照与合法性核查、当地法规差异、年龄限制、游戏规则与投注上下限，并提示任何游戏均不能保证获利。内容与医学、药物或临床证据无关。",
+"clarity_level": "pending",
+"clarity_reason_zh": "不涉及任何临床问题或医疗结局，无法评价结果/推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 0,
+"evidence_value_reason_zh": "为博彩平台的消费者教育类推广文本，缺乏对照数据、结局评估或系统检索方法，不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属二手商业资讯文本，既非监管批件亦非原始试验数据，不新增临床证据。",
+"key_points": [
+"介绍在线赌场合法性与规则核查要点",
+"说明各国监管差异与年龄限制",
+"明确指出游戏不保证盈利"
+],
+"limitations": [
+"类型标注与实际内容不符",
+"无研究设计或数据来源",
+"商业网站内容，不能作为医学或政策依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:30:25Z"
 }
 }
 }
