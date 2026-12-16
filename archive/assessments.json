@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T16:30:33Z",
+"updated_at": "2026-12-16T16:40:37Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6356,6 +6356,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T16:30:33Z"
+}
+},
+"cea47140717a": {
+"hash": "e5c6e179f4c77d9d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Annexon 公布时间推迟；Adicet、EyePoint 裁员（企业新闻综述）",
+"summary_zh": "该报道称，Annexon 将 vonaprument（用于地图样萎缩）的疗效数据公布时间推迟至明年，股价当日下跌约 40%；同时提及 Adicet、EyePoint 的裁员信息。报道为产业新闻综述，未披露任何疗效、安全性或统计结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有时间表变更、股价反应与人员调整，没有终点、样本量、效应估计或比较数据，无法判断结果方向与确定性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该报道属于产业动态与二手信息，涉及的是注册/公布进度与公司运营，不包含可供评价的研究结果，无循证医学证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "没有新疗效/安全性数据，只是公布时间推迟与裁员消息，不构成相对既有证据的新增循证证据。",
+"key_points": [
+"vonaprument 的地图样萎缩疗效数据的公布推迟至明年，公司股价单日大跌约 40%",
+"同一报道还提及 Adicet、EyePoint 的裁员信息，属于行业运营类消息",
+"无任何终点数据或统计结果，不能据此推断疗效或安全性"
+],
+"limitations": [
+"摘要极短，数据公布 推迟 的原因以及是否涉及监管沟通等细节均缺失",
+"股价反应是市场情绪指标，不等于疗效或安全性证据",
+"产业新闻均不构成改变临床实践的证据来源"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T16:40:37Z"
+}
+},
+"cef46998d03d": {
+"hash": "adf048a608f23124",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Tagrisso（奥希替尼）联合化疗在 EGFR 突变晚期肺癌显示里程碑生存：5 年生存率超过 40%（AstraZeneca 新闻稿）",
+"summary_zh": "AstraZeneca 新闻稿称，Tagrisso 联合化疗在 EGFR 突变晚期非小细胞肺癌中取得“前所未有”的长期生存结果，超过 40% 的患者在 5 年时仍存活。该消息仅以企业公告形式发布，摘要未给出对照组的数值、风险比、入组例数或研究名称。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "“5 年生存率>40%”这一数值本身表述明确，但缺少对照组数据、风险比与置信区间、样本量及具体试验标识，无法判断相对获益的大小与统计稳健性。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "长期随访里程碑数据来自关键性试验的补充项目，可能具有增量价值，但该信息仅来自企业新闻稿，未经本次提供的同行评议全文验证；且未展示对照组的数值与效应量，因此证据价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若来源于随机对照试验的长期随访，5 年 OS 里程碑可能为联合化疗策略增加长期获益数据；但仅有公司公告、缺少对照组比较与全文数据，无法确认是否构成相对既往证据的实质性新增证据。",
+"key_points": [
+"Tagrisso 联合化疗在 EGFR 突变晚期肺癌中报告 5 年生存率>40%，为长期随访的里程碑数据",
+"“前所未有”是企业公告的定性表述，摘要未提供对照组数据、HR/CI 或样本量",
+"应视为待同行评议全文或学术会议完整报告验证的线索，而非处方依据"
+],
+"limitations": [
+"仅为药企新闻稿，缺少试验名称、样本量、对照组及效应量与统计显著性信息",
+"未提供同行评议全文或会议完整数据，存在选择性报告与解读偏差风险",
+"长期随访结果可能受后续治疗、交叉入组与随访方案影响，需完整方法学信息评估"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T16:40:37Z"
 }
 }
 }

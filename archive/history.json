@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T16:30:13Z",
+ "updated_at": "2026-12-16T16:40:25Z",
  "items": {
+  "cea47140717a": {
+   "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
+   "title_zh": "Annexon 公布时间推迟；Adicet、EyePoint 裁员（企业新闻综述）",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T16:31:48Z",
+   "first_seen_at": "2026-12-16T16:40:25Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/annexons-readout-postponed-adicet-eyepoint-slash-staff/",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce267235dd01": {
    "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
    "title_zh": "Adicet裁员并放弃自身免疫细胞疗法",
@@ -2961,6 +2977,22 @@
    "evidence_value_score": 12,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "cef46998d03d": {
+   "title": "Tagrisso plus chemotherapy demonstrated unprecedented landmark survival in EGFR-mutated advanced lung cancer with more than 40% of patients alive at five years",
+   "title_zh": "Tagrisso（奥希替尼）联合化疗在 EGFR 突变晚期肺癌显示里程碑生存：5 年生存率超过 40%（AstraZeneca 新闻稿）",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-04T01:30:00Z",
+   "first_seen_at": "2026-12-16T16:40:25Z",
+   "organization": "AstraZeneca",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/tagrisso-plus-chemotherapy-demonstrated-unprecedented-landmark-survival-in-egfr-mutated-advanced-lung-cancer.html",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "cec163dd7506": {
    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
