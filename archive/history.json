@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T19:10:17Z",
+ "updated_at": "2026-12-16T19:20:15Z",
  "items": {
+  "ce5f71d77a61": {
+   "title": "Dr. Richard Berger Makes History with 20,000th Outpatient Joint Replacement Surgery",
+   "title_zh": "Dr. Richard Berger 完成第20,000例门诊关节置换手术，创下里程碑",
+   "item_type": "drug_news",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-16T19:10:00Z",
+   "first_seen_at": "2026-12-16T19:20:15Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/dr-richard-berger-makes-history-with-20-000th-outpatient-joint-replacement-surgery-302969738.html",
+   "evidence_value_score": 3,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce7301e63cdb": {
    "title": "American College of Lifestyle Medicine announces Stanford physician, researcher and chef Dr. Michelle Hauser as president",
    "title_zh": "美国生活方式医学会宣布斯坦福医师、研究者兼厨师 Michelle Hauser 博士出任主席",

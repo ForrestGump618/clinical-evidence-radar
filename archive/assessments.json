@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T18:30:27Z",
+"updated_at": "2026-12-16T19:20:22Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6692,6 +6692,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T17:50:23Z"
+}
+},
+"ce5f71d77a61": {
+"hash": "a3aa50dba7d46a03",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Dr. Richard Berger 完成第20,000例门诊关节置换手术，创下里程碑",
+"summary_zh": "这是一则企业新闻稿（PR Newswire Health），宣传某位外科医生累计完成第20,000例门诊关节置换手术的个人手术量里程碑。文中未提供试验设计、对照、患者结局或并发症数据，属于个人业绩/机构宣传信息，而非研究结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题与来源，摘要内容为空白（PRNewswire），无任何疗效、安全性、适用人群或方法学信息，无法判断具体结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "手术例数里程碑属于个人/机构运营数据，既非对照研究也非结局数据，不能用于推断门诊关节置换的疗效或安全性，相对于既有循证证据无贡献。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新闻稿仅报告某医师的手术累计例数，不提供新的人群数据、对照比较或临床结局，未新增循证医学证据。",
+"key_points": [
+"内容为单外科医生累计20,000例门诊关节置换的业绩宣传",
+"无研究设计、对照、结局或安全性数据",
+"来源为新闻稿（PR Newswire Health），属二手宣传线索"
+],
+"limitations": [
+"摘要为空，仅有标题信息，无法评估任何临床内容",
+"非同行评议研究，未经完整方法学与数据核查",
+"手术量里程碑不能替代门诊关节置换的疗效与安全性证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T19:20:22Z"
 }
 }
 }
