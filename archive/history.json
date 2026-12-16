@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T16:40:25Z",
+ "updated_at": "2026-12-16T16:50:16Z",
  "items": {
+  "ce7c9bce9735": {
+   "title": "Study Finds Therapy Dogs Improve Comfort and Satisfaction During Pediatric Echocardiograms",
+   "title_zh": "研究：治疗犬可改善儿童超声心动图检查期间的舒适度与满意度",
+   "item_type": "drug_news",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-16T16:48:00Z",
+   "first_seen_at": "2026-12-16T16:50:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/study-finds-therapy-dogs-improve-comfort-and-satisfaction-during-pediatric-echocardiograms-302969387.html",
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "cebc1245ba08": {
+   "title": "Active Dental Announces Year-End Patient Education Initiative to Help Dallas-Fort Worth Families Make the Most of Their Dental Benefits",
+   "title_zh": "Active Dental 宣布年终患者教育计划，帮助达拉斯-沃斯堡家庭用好牙科福利",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T16:42:00Z",
+   "first_seen_at": "2026-12-16T16:50:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/active-dental-announces-year-end-patient-education-initiative-to-help-dallas-fort-worth-families-make-the-most-of-their-dental-benefits-302969350.html",
+   "evidence_value_score": 3,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cea47140717a": {
    "title": "Annexon's readout postponed; Adicet, EyePoint slash staff",
    "title_zh": "Annexon 公布时间推迟；Adicet、EyePoint 裁员（企业新闻综述）",
@@ -1668,7 +1700,7 @@
   },
   "ce2f15340cc2": {
    "title": "ASH 2026: Fecal Microbiota Transplantation May Reduce Risk of Severe Acute GVHD After Stem Cell Transplant",
-   "title_zh": "ASH 2026：粪菌移植或可降低干细胞移植后重度急性GVHD风险",
+   "title_zh": "ASH 2026：粪菌移植或降低造血干细胞移植后重度急性GVHD风险",
    "item_type": "conference",
    "specialty_id": "hematology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -1680,7 +1712,7 @@
    "url": "https://ascopost.com/articles/2026/12-december/fecal-microbiota-transplantation-may-reduce-risk-of-severe-acute-gvhd-after-stem-cell-transplant/",
    "evidence_value_score": 58,
    "clarity_level": "moderate",
-   "adds_new_evidence": "yes"
+   "adds_new_evidence": "uncertain"
   },
   "ce24eaa1dbb4": {
    "title": "A Study to Learn How Well Participants With a Specific Type of Early Breast Cancer (ER-Positive, HER2-Negative) Tolerate and Stay on Treatment With Giredestrant and How They Feel During Treatment",
