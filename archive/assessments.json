@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T09:47:34Z",
+"updated_at": "2026-12-16T09:50:08Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -3532,6 +3532,678 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T09:47:34Z"
+}
+},
+"ce1f70518d6a": {
+"hash": "26ef000063ecd501",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "他汀吃了就浑身疼真是药物所致？（公众号科普解读）",
+"summary_zh": "文章转述ESC 2026年会《后真相时代的他汀》发言及相关论文观点：在设盲对照条件下，他汀相关肌肉症状的报告仅略高于安慰剂，约每15名服药后喊肌肉不适者中仅1人真正与药物相关，其余多由反安慰剂效应及年龄、劳累等因素解释。文章同时说明横纹肌溶解极罕见但需立即就医，他汀确可轻度升高血糖、多推动糖尿病前期者越线，肝酶多为一过性轻度升高。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "科普评论的定性结论较明确（肌痛多非药物所致、需甄别而非自行停药），但未给出具体文献出处、绝对风险数据或推荐强度，属于面向公众的观点转述而非规范化推荐。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "内容为对既有他汀安全性证据（设盲随机试验汇总、n-of-1设计研究等）的二次通俗解读，与现行血脂指南对肌痛和血糖风险的处理原则基本一致，不构成新的原始数据或系统评价，循证增量有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告新的试验结果或新的定量合成，所引“1/15”类数字源于既往设盲对照数据；文章的价值在纠偏与沟通，而非新增循证证据。",
+"key_points": [
+"设盲对照条件下他汀相关肌痛的报告率仅略高于安慰剂，多数服药后肌肉不适不能归因于药物",
+"需区分常见酸胀乏力与极罕见的横纹肌溶解（明显无力、酱油色尿、CK大幅升高需立即就医）",
+"他汀轻度升高血糖，但对已确诊动脉粥样硬化性心血管病或高危人群，心血管获益远大于血糖小幅变化"
+],
+"limitations": [
+"微信公众号二次转载的科普评论，未列具体研究名称、样本量与效应值，无法独立核验数据",
+"引用2026年8月ESC会议发言，尚无论文全文可核对，存在转述偏差风险",
+"面向公众的一般性说明，不能作为个体停药、减量或监测方案的依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:11Z"
+}
+},
+"ce1ec78e50dc": {
+"hash": "d46571f8a7db99ca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "药企付费采访“医生AI克隆体”用于市场研究（MIT Technology Review报道）",
+"summary_zh": "报道称多家初创公司付费采访医生（肿瘤科、皮肤科为主）训练“AI克隆体”，再向药企出售访问权限，用于了解处方偏好与权衡治疗获益与副作用的方式，最高档年费约200万美元。核心疑问是克隆体能否忠实预测医生对全新问题的回答；报道称这一点极难验证。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道描述的是商业模式与产业动态，未提供任何可验证的准确性数据或验证研究，克隆体是否能代表真实医生决策仍属未知。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "内容涉及药企市场研究与商业资讯，与临床疗效、安全性或指南推荐无直接关系，不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于产业新闻与人物访谈，不涉及任何对照试验、系统评价或临床结局数据。",
+"key_points": [
+"药企以AI克隆体替代真实医生访谈以降低市场研究成本",
+"已有超1000名医生参与克隆训练，肿瘤科医生单次训练收入约3000美元",
+"克隆体对全新问题的预测效度缺乏验证，报道本身即指出“极难回答”"
+],
+"limitations": [
+"媒体报道（二手信息），未披露任何验证性研究的方法与结果",
+"涉及医生报酬与药企采购行为，存在利益相关与选择偏倚",
+"内容与临床治疗决策无直接关联，不能用于推断任何医疗实践"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:11Z"
+}
+},
+"ce804755a746": {
+"hash": "c328204524bb92cb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Nature研究解读：全球临床试验参与的不平等性（集智读书会）",
+"summary_zh": "读书会预告解读南开大学楼雯等发于Nature的《Global Inequalities in Clinical Trials Participation》，基于2000—2024年78,117项随机对照试验、1.856亿受试者与180国疾病负担数据，采用参与-负担比、方差分解与夏普利值等方法。核心结论是不平等主要由国家层面因素解释（贡献88.9%变异），疾病因素仅占3.4%；控制经济条件后，科研能力、健康基础设施与治理仍解释剩余变异的24.8%。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "核心定量结果与政策结论表述清晰（国家结构因素主导、科研能力为可干预杠杆），但文本为读书会预告的二手介绍，未提供原始方法细节、置信区间与敏感性分析。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "研究本身是发表于同行评议期刊的全球meta-流行病学/卫生体系分析，方法学价值较高，但其结论指向科研投资与治理政策，不涉及任何治疗干预的获益或危害，难以直接改变临床实践。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "提供的是关于临床试验地理分布与知识生产不平等的科研政策类新证据，而非相对于现有标准治疗的疗效或安全性证据；对临床诊疗决策无新增循证信息。",
+"key_points": [
+"基于78,117项RCT、1.856亿受试者、180国数据的全球参与不平等定量分析",
+"不平等约88.9%由国家层面因素解释，疾病因素仅解释3.4%",
+"控制经济水平后，科研能力、卫生基础设施与治理仍解释剩余变异的24.8%"
+],
+"limitations": [
+"输入信息为公众号读书会预告，非论文全文，无法核验指标构建与稳健性检验",
+"横断面关联分析难以直接确立因果关系，政策模拟依赖假设条件",
+"结论属卫生体系与科研政策范畴，不能外推为任何患者层面的诊疗建议"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:11Z"
+}
+},
+"ce22da9fb1fc": {
+"hash": "b4feee4195f0b278",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI正渗入试管婴儿流程，但证据尚不明（MIT Technology Review会议报道）",
+"summary_zh": "报道梳理伦敦Progress Educational Trust年会讨论：AI与自动化被用于精子筛选、卵子评估、辅助受精和个体化促排方案，已有“机器人受精”出生的婴儿，个别公司试图自动化几乎整个IVF流程。与会医生、胚胎学家与遗传学家普遍表达兴趣，但同时强调目前缺乏证据表明AI确实改善结局，甚至可能使结果变差。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道的主结论是“尚不知道AI是否改善IVF结局”，既无效应量也无推荐方向，属不确定性陈述而非清晰结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "内容为会议报道加新闻评论，未提供随机对照或前瞻性验证数据，也无系统评价支撑，只能视为研究热点的线索，不足以构成循证判断依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告新的试验结果或汇总数据，仅是学术会议上对现状与不确定性的讨论，且未经完整同行评议论文验证。",
+"key_points": [
+"AI与自动化已广泛出现在IVF实验室与临床，涵盖配子筛选与方案个体化等环节",
+"现有报道强调缺乏证据证明AI改善妊娠或活产结局，且存在潜在变差风险",
+"会议共识倾向于“兴奋但审慎”，需前瞻性验证后再推广"
+],
+"limitations": [
+"会议报道性质，未经完整同行评议全文验证，细节可能被简化",
+"未给出具体研究设计、样本量或结局指标，无法评估效果方向",
+"干预涉及胚胎与配子操作，监管与伦理问题突出，报道未展开"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:11Z"
+}
+},
+"ce0dfdca2325": {
+"hash": "e147bb2d4260393b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AlphaFold Kinome：绘制细胞内部信号传导网络",
+"summary_zh": "Google DeepMind技术博客介绍AlphaFold Kinome，利用蛋白质三维结构映射六个物种中细胞如何传递信号。该内容属于研究方法与数据资源介绍，未提供临床疗效、安全性或患者结局数据。不能据此判断其对临床实践或标准治疗的影响。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有技术博客层面的概念性描述，未给出研究结果指标、验证方法、统计信息或临床转化数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属于技术/研究资源介绍，不是临床试验或系统评价，也未提供可评价的临床结局证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能提供新的结构生物学研究工具或数据资源，但没有提供临床循证医学证据，是否影响疾病诊疗尚不明确。",
+"key_points": [
+"利用三维蛋白结构映射跨物种激酶组信号传导网络",
+"属于技术博客/研究资源介绍，非临床研究结果",
+"未提供患者结局、疗效或安全性数据"
+],
+"limitations": [
+"内容来自机构技术博客，非同行评议完整研究论文",
+"缺乏研究设计、样本、验证与统计细节",
+"无临床转化或患者相关结局数据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:25Z"
+}
+},
+"cef4812234d7": {
+"hash": "a64d87c24283f26f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA批准taletrectinib（Taldroz）用于晚期肺癌治疗",
+"summary_zh": "英国MHRA批准taletrectinib（Taldroz）用于晚期肺癌，包括已发生远处转移的患者。摘要仅说明其通过阻断异常蛋白活性发挥作用，未提供关键试验的疗效、安全性或生物标志物人群数据。该信息属于监管批准公告，本身不是原始试验证据报告。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管批准事实较明确，但适应症限定、目标生物标志物、关键试验结果和安全性信息未在摘要中呈现。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "监管批准是重要的药品可及性信息，但新闻稿未展示关键试验设计、效应量和安全性数据，不能单独作为疗效证据评价。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "批准公告本身不新增原始疗效数据；其循证依据可能来自此前已提交或已发表的试验，但本条信息不足以核实。",
+"key_points": [
+"MHRA批准taletrectinib用于晚期肺癌，包括转移性患者",
+"作用机制描述为阻断促进癌细胞生长的异常蛋白",
+"公告未提供关键试验疗效与安全性数据"
+],
+"limitations": [
+"仅为监管批准新闻摘要，非同行评议完整试验报告",
+"缺乏目标人群、生物标志物、疗效终点和安全性细节",
+"不能把监管批准等同于新增头对头或长期结局证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:25Z"
+}
+},
+"cea3871738ec": {
+"hash": "02ff32fa88c12c30",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "第二类多联检体外诊断试剂注册申报常见问题解答（上海器审）",
+"summary_zh": "上海器审微信公众号梳理第二类多联检体外诊断试剂注册申报的常见问题，强调组合检测需有协同诊断意义、性能研究应覆盖全部被测物、对比方法需逐项论证、临床样本量需逐项满足。内容属于监管审评技术提示，不是临床研究或疗效证据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "文章围绕四类常见注册问题给出了较明确的审评关注点和申报建议，监管要求表述清晰。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "对体外诊断产品研发和注册具有技术指导价值，但不提供患者结局或临床疗效证据，不属于临床循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于监管审评常见问题解读和技术提示，未新增临床试验或系统评价证据。",
+"key_points": [
+"多联检组合需论证协同诊断意义，不能仅以技术可同步检测为依据",
+"精密度、正确度、检出能力等性能研究宜覆盖全部被测物",
+"对比方法与临床样本量需针对各检测项目逐项论证"
+],
+"limitations": [
+"微信公众号监管解读，非原始临床研究",
+"不提供产品疗效、诊断准确性效应量或患者结局数据",
+"具体申报仍需结合产品特性和最新法规要求"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:25Z"
+}
+},
+"ce04b6ac60df": {
+"hash": "e4ba9bf0609275c2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "胡大一：贯穿“心脏健康五环”，关注全面身心健康，构筑心血管疾病防治的整体防线",
+"summary_zh": "胡大一公众号文章阐述心血管病防治的“心脏五环”大预防理念，涵盖防发病、防事件、防后果、防复发和防治心力衰竭，并强调精神心理卫生及药物、运动、营养、心理睡眠、戒烟限酒五大处方。内容属于专家观点和健康科普，未提供研究数据或系统评价。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "总体预防框架和五大处方表述较清楚，但缺乏可操作的目标值、证据等级和适用人群细化。",
+"evidence_value_level": "low",
+"evidence_value_score": 25,
+"evidence_value_reason_zh": "属于专家意见与科普性综述，未提供原始研究、荟萃分析或系统评价数据，循证支撑有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章为既有预防理念的科普和观点表达，未新增临床试验或系统评价证据。",
+"key_points": [
+"提出覆盖预防、治疗和康复的“心脏五环”整体防治框架",
+"强调控制危险因素、胸痛中心救治、康复随访和心衰防治",
+"倡导药物、运动、营养、心理睡眠、戒烟限酒五大处方"
+],
+"limitations": [
+"微信公众号专家科普文章，非同行评议研究",
+"未提供具体研究数据、效应量或证据等级",
+"不能作为个体化诊疗或处方依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:25Z"
+}
+},
+"ce20d6134f39": {
+"hash": "a45376a4e34e0288",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA发布关于在临床试验中使用真实世界数据构建外部对照臂的新指南",
+"summary_zh": "英国MHRA宣布发布新指南，规范使用真实世界数据（RWD）构建外部对照臂，以支持监管决策。该信息仅为监管机构的公告式消息，未披露具体方法学要求、适用条件或证据标准，也无任何临床结果数据。属于监管方法学文件，而非新增疗效或安全性证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "发布主体（MHRA）与文件主题（RWD外部对照臂用于监管决策）明确，但输入信息仅为一句公告，未包含具体推荐条款、适用场景与证据要求，故推荐内容的明确性只能判为中等。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "属于监管方法学/证据生成规范，可能影响未来单臂试验与外部对照设计路径，但本身不提供任何临床结局数据，不能作为疗效证据；对现有标准治疗实践无直接影响。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "它新增的是监管接受度与证据标准框架，而非新的临床循证证据；是否改变实践取决于指南正文的具体严格程度，而正文未提供，故判为不确定。",
+"key_points": [
+"MHRA发布RWD构建外部对照臂的新指南，用于支持监管决策",
+"属于方法学与监管路径信息，不含疗效/安全性结果",
+"具体证据要求与适用条件未在输入信息中呈现"
+],
+"limitations": [
+"仅有公告式摘要，未包含指南正文条款，无法评估其严格度与可操作性",
+"监管指南不等同于同行评议的临床研究证据",
+"公告时间为2026年12月，尚无实际应用或案例验证信息"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:37Z"
+}
+},
+"ce408098bfd9": {
+"hash": "999cb6a1f25119ac",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "面向个体化细胞治疗的机器人制造（批量为1）——Multiply Labs的Fred Parietti访谈",
+"summary_zh": "技术播客与博客对Multiply Labs联合创始人Fred Parietti的访谈，介绍其用于个体化细胞治疗（批量=1）的机器人生产系统，称采用按使用量收费模式，并以单患者成本降至约5万美元为目标。内容为工程与商业模式讨论，涉及机器人抓取、双臂设计、示范学习与AI使用比例等，未提供任何临床疗效、安全性或监管申报数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容为人物访谈与企业技术介绍，5万美元为受访者提出的“目标值”而非实测结果，无工艺验证数据或成本核算细节，无法据以形成任何明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属于技术与商业二手报道，无研究设计、无临床终点、无同行评议数据；仅可作为细胞治疗产业化成本的背景线索，不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何临床或对照研究数据，也未报告经监管批准的产品或疗效结果，相对于现有标准治疗不构成新增循证证据。",
+"key_points": [
+"个体化细胞治疗“批量为1”的自动化生产方案介绍",
+"按使用量收费的商业模式与单患者成本目标约5万美元（非实测）",
+"无临床结局、无工艺验证数据、无监管文件信息"
+],
+"limitations": [
+"企业受访者自述内容，存在显著利益相关与表述偏向",
+"技术博客/播客未经同行评议，无原始数据可核",
+"成本目标尚未验证，不能作为价格或可及性结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:37Z"
+}
+},
+"ce7db3316bb5": {
+"hash": "e556ea2d2afd4620",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA就含孕激素类药品的药物安全性更新发表声明",
+"summary_zh": "MHRA宣布就含孕激素类药品更新后的安全性建议发表声明，但摘要未说明具体安全信号、涉及药品、更新内容或对处方与监测的具体要求。此信息仅为监管沟通的提示性公告。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "输入信息未包含安全信号类型（如血栓风险、肿瘤风险）、涉及的具体药品与人群、以及是限制使用还是补充警示，无法判断其推荐明确性与临床影响方向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "仅有“已发表声明”这一事实，缺乏所依据的数据来源（自发报告、观察性研究或RCT）、效应量与不确定性信息，无法评估证据强度。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "安全性更新可能基于新的监测或研究数据，但输入未提供任何数据细节，无法判断其为新增证据还是既有证据的再评估与沟通。",
+"key_points": [
+"MHRA就含孕激素类药品发布安全性更新声明",
+"具体安全信号、药品范围与建议内容未披露",
+"尚无证据来源与效应量信息"
+],
+"limitations": [
+"仅有一句公告，无法核实安全信号与证据基础",
+"安全性声明的实际处方影响需结合声明全文与原始数据评估",
+"存在不同孕激素品种、剂型与适应证差异，公告层面信息不足以区分"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:37Z"
+}
+},
+"ced0547e42c5": {
+"hash": "651d20233cc1b411",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "集智俱乐部解读：科学、技术、商业与药物领域网络脱离动力学的量化研究",
+"summary_zh": "微信公众号文章解读一项发表于Advanced Science的研究，该研究用微软学术图谱、美国专利数据、手机使用记录与Cortellis药物研发数据库（约64.8万条药物记录、5133家药企、248种机制）比较四个领域的“偏好性脱离”现象，发现已离开的邻居越多、随后离开概率越高，并讨论其对网络瓦解与韧性的影响。内容为科学计量学/复杂网络研究，不涉及患者结局或治疗干预。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "文章对研究数据来源、方法框架与主要统计规律描述较具体（含各领域斜率为正的项目比例），但作为二手解读，未完整呈现效应量、不确定性与模型假设，故明确性中等。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属于科学社会学/研发网络动力学的基础研究，可解释科研与药企研发方向的聚集与退出行为，但与临床疗效、诊断或治疗决策无直接关联，临床循证价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "研究对象为领域/专利/药物机制层面的退出行为统计规律，不是对患者干预效果的评估，相对于临床标准治疗不构成新增循证医学证据。",
+"key_points": [
+"跨科学、技术、商业、药物四个领域观察到“偏好性脱离”共性统计规律",
+"药物领域基于Cortellis近25年约64.8万条研发记录分析药企机制聚焦变化",
+"属复杂网络与科学计量研究，无患者层面结局"
+],
+"limitations": [
+"公众号二手解读，未提供可核验的完整统计量与模型细节",
+"观察性、相关性分析，不能推断因果机制",
+"与临床实践和患者结局无直接联系"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:37Z"
+}
+},
+"ced37fba46ed": {
+"hash": "133647aa27d4cf1e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI 正在从内部“劫持”制药业？MIT Technology Review 评论",
+"summary_zh": "这是一篇评论文章，讨论 Anthropic 等前沿 AI 公司高调宣称 AI 将在十年内让阿尔茨海默病、心脏病等成为“历史遗迹”，并指出该说法与药物研发的客观规律不符：新药人体试验通常需要约七年，且算法无法跳过。文章还强调，科技公司迄今尚未建成成功的制药企业，Isomorphic Labs 虽融资 50 亿美元但尚未启动任何人体试验。文章属观点评论，没有提供临床或试验数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "这是媒体评论，不是研究或指南；核心观点（AI 宣称被夸大）所依据的论据较明确，但它本身没有可核查的临床结果或推荐意见。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "这是观点评论，没有原始数据，也没有同行评议的试验结果，不构成可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章只转述企业高管的表态和行业动态，并加入作者评论；没有新增试验数据，也没有系统评价。",
+"key_points": [
+"AI 公司宣称十年内攻克多种重大疾病，但它与药物研发周期（人体试验约七年）不符",
+"科技公司迄今尚无成功建成制药企业的先例，Isomorphic Labs 尚未开展人体试验",
+"制药不只是发现分子，还包括生产、监管沟通与销售体系"
+],
+"limitations": [
+"这是媒体评论或观点文章，没有原始数据和同行评议",
+"没有可核查的试验结果或监管文件支持",
+"对 AI 药物研发进展的评估属于定性判断"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:46Z"
+}
+},
+"cec163dd7506": {
+"hash": "9705ef1d4fc09a83",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NVIDIA 高管 Rory Kelleher：医疗场景中的 AI 智能体走向床旁与实验室",
+"summary_zh": "这是 NVIDIA 在 GTC 华盛顿站医疗专题会上发布的官方博客，介绍其用于医疗与生命科学的“超级智能体”以及加速工具，包括 Parabricks 基因组学工具、cuPotential 分子动力学库、MONAI 影像库、RFD4-Proteina 蛋白设计模型和 CodonFM 5B 等。文章以行业需求（2030 年预计缺少 1100 万医疗人员）为背景，只介绍产品和技术展示，没有报告临床或健康结局数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "目前只有企业会议发言和工具列表，没有研究问题、终点结果或疗效或安全性数据，因此无法判断其结果是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "这是企业会议博客，旨在展示产品，没有前瞻性研究、对照数据或同行评议结果。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业博客中的工具公告和会议发言属于产业资讯，不是新增的循证证据。",
+"key_points": [
+"内容为 NVIDIA 在 GTC 医疗专场上的发言和企业工具展示",
+"列举基因组分析、分子动力学、医学影像、蛋白设计等加速工具与模型",
+"没有任何临床终点、疗效或安全性数据"
+],
+"limitations": [
+"企业自述与产品宣传，存在利益相关方偏倚",
+"会议博客没有经过同行评议的完整全文验证",
+"“AI 智能体进入床旁”目前仍只是愿景或技术展示层面的表述"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:46Z"
+}
+},
+"ce123a12fd68": {
+"hash": "e0e2bd08193ae5b1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "英国 MHRA 提示：是否在不知不觉中重复服用感冒和流感药物？",
+"summary_zh": "英国药品和健康产品管理局（MHRA）发布公众安全提示，建议民众检查家庭药箱，以免同时服用含有相同活性成分（如对乙酰氨基酚或扑热息痛）的多种感冒和流感复方制剂，从而导致重复用药。该信息属监管安全沟通，未提供新的试验数据或具体流行病学结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "沟通的核心信息（避免重复用药、检查药箱）表述清楚，但所给摘要极简，没有说明具体成分、剂量阈值或证据来源。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "这是监管机构基于已知药物安全知识发布的公众提示，具有用药安全实践价值，但不是新的研究证据，也不改变标准治疗路径。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容属于对既有已知安全风险（复方感冒药中重复活性成分）的监管提醒，没有新增试验或系统评价数据。",
+"key_points": [
+"MHRA 提醒公众检查药箱，避免重复服用感冒和流感药物",
+"重点风险为多种复方制剂含同一活性成分导致过量",
+"属于监管安全沟通，不是新研究结果"
+],
+"limitations": [
+"摘要极简，未列出具体活性成分、警示剂量或证据基础",
+"非同行评议研究，无量化效应数据",
+"面向公众的通用提示，无法据此判断个体风险"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:46Z"
+}
+},
+"ced5234be4e7": {
+"hash": "f0671369fc2ee015",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CellGemma：预测细胞反应以加速癌症研究（Google DeepMind）",
+"summary_zh": "这是 Google DeepMind 发布的技术博客，介绍名为 CellGemma 的模型可用于预测细胞反应，以帮助加速癌症研究。摘要只包含标题和一句话的定位描述，没有模型性能指标、验证数据集、基准对比或同行评议信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "目前只有模型名称和笼统用途描述，没有结果、验证方式或可比较的性能数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "这是企业技术博客，信息严重不足，没有可供评估的模型性能或临床相关性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "如果后续有同行评议的基准测试和实验验证，可能构成方法学增量；但当前仅有公告，无法确认新增证据。",
+"key_points": [
+"DeepMind 发布 CellGemma 模型，定位为预测细胞反应以加速癌症研究",
+"没有性能数据、验证集或与现有方法的比较",
+"属于企业技术公告或博客，不是研究论文"
+],
+"limitations": [
+"信息极度有限，仅有标题级描述",
+"无同行评议全文，无法核查方法学和性能",
+"“加速癌症研究”的宣传性表述不能等同于临床或转化证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:46Z"
+}
+},
+"ce2565ffd43b": {
+"hash": "58c1541fd76c7605",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA批准zanidatamab（Ziihera）用于胃食管癌治疗（现有授权变更）",
+"summary_zh": "英国MHRA于2026年11月27日批准zanidatamab（Ziihera）现有上市许可的变更，使其可用于成人胃食管癌治疗。本条仅为监管公告，未披露适应证分层（HER2状态、治疗线位）、联合方案或支持性试验数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管审批决定本身明确且已生效，但摘要缺乏治疗线位、生物标志物选择、联合用药与疗效/安全性数据，临床推荐定位不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "药监批准属监管行动信息，非完整同行评议数据报告；未提供ORR、PFS、OS等关键结果，无法判断其循证强度或与现行标准的相对价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该授权变更提示监管机构已审阅相应注册数据（可能涉及胃食管癌Ⅲ期研究），但本条资讯本身未呈现任何新数据，是否构成新增循证证据无法从文本判断。",
+"key_points": [
+"MHRA对zanidatamab（Ziihera）作出授权变更，适应证扩展至成人胃食管癌。",
+"信息仅为审批公告，未含疗效、安全性、治疗线位与HER2等生物标志物限定。",
+"与既有HER2阳性胃食管癌标准治疗（化疗+曲妥珠单抗±PD-1）的比较关系未说明。"
+],
+"limitations": [
+"无试验名称、样本量、终点结果或统计量，无法评估证据质量。",
+"未说明批准是基于Ⅲ期随机数据、单臂数据还是境外批准依赖路径。",
+"监管批准不等于指南推荐；不能据此作为处方或治疗决策依据。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:58Z"
+}
+},
+"ce6979e6a169": {
+"hash": "4cd157325b45fa2f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA批准linvoseltamab（Lynozyfic）治疗成人多发性骨髓瘤",
+"summary_zh": "英国MHRA批准linvoseltamab（Lynozyfic），一种用于治疗成人多发性骨髓瘤（骨髓恶性肿瘤）的抗肿瘤药物。公告未说明适用线位、既往治疗要求、给药方案及支持性研究结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "审批事实与药物定位（多发性骨髓瘤）明确，但缺少线位、人群选择标准与疗效数据，临床可操作性信息不完整。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于二手监管资讯，无原始试验数据呈现；对BCMA靶向双特异性抗体类别的既往证据仅为增量性同一数据集的监管落地。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该类BCMA×CD3双特异性抗体的关键研究数据此前已公开并用于其他监管申报，本条仅为MHRA批准这一实施性信息，未新增疗效或安全性证据。",
+"key_points": [
+"MHRA批准linvoseltamab（Lynozyfic）用于成人多发性骨髓瘤。",
+"公告未提供剂量、治疗线位、既往BCMA暴露要求或安全性警示细节。",
+"属监管落地信息，不构成新的疗效证据。"
+],
+"limitations": [
+"缺少支持性研究（如关键Ⅱ期）的具体结果数据。",
+"未提及细胞因子释放综合征、感染等双特异性抗体重要风险监测要求。",
+"新闻稿性质信息不能替代药品说明书与同行评议全文。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:58Z"
+}
+},
+"cebefd689f41": {
+"hash": "e18a8280e2c1cb2e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "上海器审公众号解读化妆品生产质量管理体系提升与整改常见问题",
+"summary_zh": "上海器审微信公众号围绕《化妆品企业生产质量管理体系提升三年行动计划（2026—2028年）》解读企业在生产许可检查整改中的常见缺陷。文中列举整改要素不全、整改证据不充分、原始记录篡改等问题，并援引《化妆品检查管理办法》第十七条说明整改报告应含风险评估与整改后效果。内容属化妆品生产质量合规指导，与临床医学证据无关。",
+"clarity_level": "clear",
+"clarity_reason_zh": "文章对法规条款要求与常见问题的描述具体、指向明确，属于合规解释性文本，其表述清晰度不构成临床不确定性问题。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "主题为化妆品企业生产质量管理体系与检查整改合规，不涉及患者结局或临床干预比较，不属于临床循证证据范畴。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "系监管部门公众号的合规问答与模板性指导，为既有法规的二线解释，不产生新的临床研究证据。",
+"key_points": [
+"强调整改报告须包含风险评估与整改后效果两项易漏要素。",
+"指出整改证据需能证明问题闭环，如供应商COA等佐证材料。",
+"重申原始记录应真实完整，不得篡改或补造。"
+],
+"limitations": [
+"为微信公众号解读，属二手合规线索，非法规原文或临床研究。",
+"与疾病治疗、药物疗效评价无关，不适用于临床证据评估场景。",
+"文中提供的整改模板需结合企业实际与最新法规原文核对。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:58Z"
+}
+},
+"ce31ab98953a": {
+"hash": "d670fc9f192e1fce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA批准obicetrapib联合ezetimibe用于现有治疗不足的高胆固醇成人患者",
+"summary_zh": "MHRA批准obicetrapib与ezetimibe联合用于现有降脂治疗不足的高胆固醇成人患者。所提供摘要仅为持续监测安全性与有效性的常规声明，未给出LDL-C降幅、心血管结局或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要几乎不含临床内容，未说明患者人群界定（如LDL-C阈值、最大耐受他汀使用情况）、剂量与终点结果，无法判断其推荐含义。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属药监审批资讯；CETP抑制剂类药物的相关试验数据此前已公开，本条未提供新的疗效或结局证据，仅提示监管状态变更。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该信息为监管批准与常规安全性监测声明，未报告新的试验结果或终点数据，不构成新增循证证据。",
+"key_points": [
+"MHRA批准obicetrapib联合ezetimibe用于现有治疗不足的高胆固醇成人。",
+"未提供LDL-C降幅、心血管结局或安全性监测细节。",
+"公告强调将继续对该药的安全性与有效性进行密切审查。"
+],
+"limitations": [
+"摘要无任何数值结果，无法评估降脂幅度与结局获益。",
+"未说明是否基于心血管终点研究或替代终点获批。",
+"监管批准资讯不等同于指南推荐或同行评议数据报告。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:49:58Z"
+}
+},
+"ce3b1269c568": {
+"hash": "2a1e5a7169b160d5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "上海器审发布《医用强脉冲光与激光设备生产环节风险清单和核查指南》",
+"summary_zh": "上海市医疗器械化妆品审评核查中心发布医用强脉冲光与激光设备生产环节风险清单和核查指南，供核查人员与注册申请人在现场核查、质量管理体系搭建时参考。文件为生产环节体系核查的指导性文件，不具备法规强制约束力。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "发布主体、文件性质和适用范围（生产环节核查）表述清楚，但仅通过微信公众号通知转载，未附正文，且明确为非强制性指导文件，无具体推荐条款可核查。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "该文件属医疗器械注册生产质量体系核查的监管技术指导，不提供临床疗效、安全性或患者结局数据，对临床诊疗实践的直接循证价值有限，主要意义在注册合规与质量风险管控。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "其性质为监管核查指导文件，并非相对于既有标准治疗的新增临床证据；且本条目仅为发布公告，无原始研究数据。",
+"key_points": [
+"上海器审中心发布的医用强脉冲光与激光设备生产环节风险清单与核查指南",
+"用途是协助核查人员和注册申请人梳理工作原理、实现流程及研发生产质量管控风险点",
+"明确不具备法规强制约束力，申请人仍需按现行法规搭建质量管理体系"
+],
+"limitations": [
+"仅有微信公众号发布通知，指南正文未在条目中呈现",
+"非临床疗效或安全性证据，不能作为治疗决策依据",
+"来源于二手转载（commentary），且声明不具强制约束力"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:50:08Z"
+}
+},
+"ceb64fa8f843": {
+"hash": "0811ffc8318e398e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "上海器审科普：脑机接口技术在临床上的应用方向与监管边界",
+"summary_zh": "科普文章依据《植入式脑机接口临床应用路径管理中国专家共识（2026版）》梳理植入式脑机接口三大临床应用方向：运动功能重建、言语交流功能重建、感知觉功能重建。文章指出运动功能重建国内已有获批器械，而言语交流重建和感知觉重建多处于临床研究阶段；并以预期用途作为区分医疗器械与非医疗类脑机接口产品的核心标准。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章为科普解读，转述专家共识与国家药监局分类界定指导原则，但未给出共识推荐强度、证据等级或具体获批产品适应证细节，读者无法据此判断各项应用的实际证据成熟度。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属科普性二手解读，未提供原始试验数据、样本量或结局指标，仅能作为领域背景与监管边界线索，不足以构成可评价的临床证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容系对既有专家共识和分类界定指导原则的转述与科普化，未报道新的研究结果或新证据。",
+"key_points": [
+"植入式脑机接口按共识分运动、言语交流、感知觉三类功能重建适应证",
+"运动功能重建已有国内获批器械（如颈段脊髓损伤患者意念操控气动手套）；言语与感知觉重建多在临床研究阶段",
+"监管界定核心是预期用途：医疗用途属医疗器械，消费/增强用途不属于"
+],
+"limitations": [
+"科普性评论文章，非同行评议原始研究或指南全文",
+"未说明共识的证据等级与推荐强度，具体适应证须以获批注册信息为准",
+"文中图片标注由AI生成，内容需回查原共识与分类界定指导原则核验"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:50:08Z"
+}
+},
+"ce8f9d1fc21f": {
+"hash": "8b6dda6c72cef7c9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "利用可穿戴设备进行心血管-肾脏-代谢（CKM）风险分层并实施个性化指导",
+"summary_zh": "Google Research 技术与研究博客条目，主题为用可穿戴设备采集数据开展心血管-肾脏-代谢（CKM）风险分层与个性化教练式干预。条目仅提供标题，摘要为空，无法获知研究设计、队列、终点或结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与博客属性，无摘要或结果信息，无法判断干预内容、结局指标及结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "缺少任何可评估信息（人群、指标、结局、样本量），无法形成循证价值判断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "博客性线索可能涉及新方法，但无数据支撑，无法确认是否构成相对于现有CKM风险评估手段的新增证据。",
+"key_points": [
+"主题为可穿戴设备驱动的CKM风险分层与个性化健康指导",
+"来源为研究机构技术博客，非同行评议论文",
+"条目无摘要与结果数据"
+],
+"limitations": [
+"摘要字段为空，信息严重不足",
+"博客属企业/机构资讯，可能存在选择性呈现偏倚",
+"不涉及具体临床终点，不能作为实践依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:50:08Z"
+}
+},
+"ce9ef3a9187a": {
+"hash": "89ea128ac1644539",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AlphaGenome 2：解析细胞如何读取DNA以更好理解疾病",
+"summary_zh": "Google DeepMind 技术与研究博客条目，介绍 AlphaGenome 2 用于预测DNA序列及其变异如何影响特定人类细胞类型与疾病。条目仅提供一句话主题描述，无模型性能、验证数据集或应用结果信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题式简介，缺摘要、验证方法与结论，无法判断技术声明是否得到证实。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属基础基因组学研究工具的介绍性博客，非临床研究，且未提供任何性能评测或验证数据，循证价值无法评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若后续发表完整验证研究，可能对变异致病性解读等基础研究方向产生影响，但当前条目不含数据，不能视为新增循证医学证据。",
+"key_points": [
+"主题为预测DNA序列变异对特定细胞类型与疾病的影响",
+"来源为研究机构博客，非同行评议发表",
+"无性能指标、验证集或临床转化结果"
+],
+"limitations": [
+"信息仅为一句简介，缺乏可核查的模型性能与验证数据",
+"属基础研究工具，不涉及临床结局或标准治疗比较",
+"博客资讯存在宣传性表述，需以同行评议论文核验"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:50:08Z"
 }
 }
 }

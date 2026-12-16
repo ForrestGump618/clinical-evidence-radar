@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T09:46:28Z",
+ "updated_at": "2026-12-16T09:48:51Z",
  "items": {
   "cee46598d845": {
    "title": "Johns Hopkins Medicine comments on its decision to adopt Micropos Medical's Raypilot® System",
@@ -804,7 +804,7 @@
   },
   "ce1f70518d6a": {
    "title": "他汀吃了就浑身疼真是药物所致？",
-   "title_zh": "",
+   "title_zh": "他汀吃了就浑身疼真是药物所致？（公众号科普解读）",
    "item_type": "commentary",
    "specialty_id": "cardiology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -814,9 +814,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530766&idx=2&sn=4b7272b614cad0cb72119b57d6958e37",
-   "evidence_value_score": 35,
+   "evidence_value_score": 34,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce19b7fbdafb": {
    "title": "Steroids and Cross-linking for Ulcer Treatment",
@@ -868,7 +868,7 @@
   },
   "ce1ec78e50dc": {
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "title_zh": "",
+   "title_zh": "药企付费采访“医生AI克隆体”用于市场研究（MIT Technology Review报道）",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-14T10:00:00Z",
@@ -878,9 +878,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "cef271eecb2a": {
    "title": "Extension Study to Evaluate How Safe and Tolerable NBI-921352 is as an Adjunctive Therapy for Participants With SCN8A-DEE",
@@ -1236,7 +1236,7 @@
   },
   "ce804755a746": {
    "title": "Nature一作在线解读：全球医学知识来源的不平等性｜集智读书会特别活动",
-   "title_zh": "",
+   "title_zh": "Nature研究解读：全球临床试验参与的不平等性（集智读书会）",
    "item_type": "commentary",
    "specialty_id": "immunology",
    "published_at": "2026-12-12T06:30:00Z",
@@ -1246,9 +1246,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247738956&idx=3&sn=c406b1c3a014805bf36224925432ef94",
-   "evidence_value_score": 35,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cebaec639518": {
    "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
@@ -1300,7 +1300,7 @@
   },
   "ce22da9fb1fc": {
    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-   "title_zh": "",
+   "title_zh": "AI正渗入试管婴儿流程，但证据尚不明（MIT Technology Review会议报道）",
    "item_type": "commentary",
    "specialty_id": "obgyn",
    "published_at": "2026-12-11T10:00:00Z",
@@ -1310,9 +1310,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "cefd3246d461": {
    "title": "SABCS 2026: Is Stopping HER2-Targeted Therapy Possible for Select Patients With HER2-Positive Metastatic Breast Cancer?",
@@ -1444,7 +1444,7 @@
   },
   "ce0dfdca2325": {
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "title_zh": "",
+   "title_zh": "AlphaFold Kinome：绘制细胞内部信号传导网络",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-12-10T13:59:25Z",
@@ -1454,13 +1454,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cef4812234d7": {
    "title": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
-   "title_zh": "",
+   "title_zh": "MHRA批准taletrectinib（Taldroz）用于晚期肺癌治疗",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-12-10T12:43:50Z",
@@ -1470,13 +1470,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
-   "evidence_value_score": 50,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "cea3871738ec": {
    "title": "【答疑解惑】第二类多联检体外诊断试剂注册申报常见问题解答",
-   "title_zh": "",
+   "title_zh": "第二类多联检体外诊断试剂注册申报常见问题解答（上海器审）",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-10T10:40:00Z",
@@ -1486,9 +1486,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490877&idx=2&sn=c2594a85780ee4da3349650c0cb29567",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "cea4abd67e00": {
    "title": "[Expert consensus on the diagnosis and treatment of Kabuki syndrome (2026 Edition)].",
@@ -1572,7 +1572,7 @@
   },
   "ce04b6ac60df": {
    "title": "胡大一：贯穿“心脏健康五环”，关注全面身心健康，构筑心血管疾病防治的整体防线",
-   "title_zh": "",
+   "title_zh": "胡大一：贯穿“心脏健康五环”，关注全面身心健康，构筑心血管疾病防治的整体防线",
    "item_type": "commentary",
    "specialty_id": "cardiology",
    "published_at": "2026-12-10T00:00:00Z",
@@ -1582,9 +1582,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530737&idx=1&sn=c9411c0af4ea14d910613aecf57404c6",
-   "evidence_value_score": 35,
+   "evidence_value_score": 25,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ceec42819151": {
    "title": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society.",
@@ -1668,7 +1668,7 @@
   },
   "ce20d6134f39": {
    "title": "New MHRA guideline on use of real world data external control arms in clinical trials",
-   "title_zh": "",
+   "title_zh": "MHRA发布关于在临床试验中使用真实世界数据构建外部对照臂的新指南",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-08T12:33:12Z",
@@ -1678,7 +1678,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
-   "evidence_value_score": 50,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1716,7 +1716,7 @@
   },
   "ce408098bfd9": {
    "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-   "title_zh": "",
+   "title_zh": "面向个体化细胞治疗的机器人制造（批量为1）——Multiply Labs的Fred Parietti访谈",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-12-07T22:44:03Z",
@@ -1726,13 +1726,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://latent.space/p/multiply/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 10,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce7db3316bb5": {
    "title": "Statement on Drug Safety Update for progestogen containing medicines",
-   "title_zh": "",
+   "title_zh": "MHRA就含孕激素类药品的药物安全性更新发表声明",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-07T14:17:20Z",
@@ -1742,13 +1742,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
-   "evidence_value_score": 50,
-   "clarity_level": "moderate",
+   "evidence_value_score": 20,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ced0547e42c5": {
    "title": "科学前沿：量化科学、技术、商业与药物领域中的⽹络脱离动⼒学",
-   "title_zh": "",
+   "title_zh": "集智俱乐部解读：科学、技术、商业与药物领域网络脱离动力学的量化研究",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-12-07T06:30:00Z",
@@ -1758,9 +1758,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247738756&idx=1&sn=8ae06f1ea2032d5d2b3a597625cafe38",
-   "evidence_value_score": 35,
+   "evidence_value_score": 28,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ced23ab9175d": {
    "title": "Clinical practice guideline for the management of systemic lupus erythematosus in adults in Costa Rica: Costa Rican Association of Rheumatology Consensus.",
@@ -1796,7 +1796,7 @@
   },
   "ced37fba46ed": {
    "title": "Here’s how AI is hijacking the drug industry from the inside",
-   "title_zh": "",
+   "title_zh": "AI 正在从内部“劫持”制药业？MIT Technology Review 评论",
    "item_type": "commentary",
    "specialty_id": "infectious",
    "published_at": "2026-12-04T10:00:00Z",
@@ -1806,13 +1806,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "cec163dd7506": {
    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "title_zh": "",
+   "title_zh": "NVIDIA 高管 Rory Kelleher：医疗场景中的 AI 智能体走向床旁与实验室",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-03T16:00:33Z",
@@ -1822,9 +1822,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ce1f807d862c": {
    "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
@@ -1860,7 +1860,7 @@
   },
   "ce123a12fd68": {
    "title": "Are you accidentally doubling up on your cold and flu medicines?",
-   "title_zh": "",
+   "title_zh": "英国 MHRA 提示：是否在不知不觉中重复服用感冒和流感药物？",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-02T09:00:01Z",
@@ -1870,9 +1870,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
-   "evidence_value_score": 50,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce84035a33a7": {
    "title": "Current state of knowledge on the epidemiology, aetiology, diagnosis, and management of heart involvement in eosinophilia. A Clinical Consensus Statement of the ESC Working Group on Myocardial & Pericardial Diseases.",
@@ -1892,7 +1892,7 @@
   },
   "ced5234be4e7": {
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "title_zh": "",
+   "title_zh": "CellGemma：预测细胞反应以加速癌症研究（Google DeepMind）",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-01T17:01:46Z",
@@ -1902,8 +1902,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce41eb3afb4a": {
@@ -1940,7 +1940,7 @@
   },
   "ce2565ffd43b": {
    "title": "MHRA approves zanidatamab (Ziihera) for the treatment of gastroesophageal cancer",
-   "title_zh": "",
+   "title_zh": "MHRA批准zanidatamab（Ziihera）用于胃食管癌治疗（现有授权变更）",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-11-27T15:41:22Z",
@@ -1950,13 +1950,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
-   "evidence_value_score": 50,
+   "evidence_value_score": 32,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce6979e6a169": {
    "title": "MHRA approves linvoseltamab to treat adults with multiple myeloma",
-   "title_zh": "",
+   "title_zh": "MHRA批准linvoseltamab（Lynozyfic）治疗成人多发性骨髓瘤",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-11-27T14:26:03Z",
@@ -1966,13 +1966,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
-   "evidence_value_score": 50,
+   "evidence_value_score": 30,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cebefd689f41": {
    "title": "【答疑解惑】如何做好生产质量管理体系提升？器审小编带您划重点（五）",
-   "title_zh": "",
+   "title_zh": "上海器审公众号解读化妆品生产质量管理体系提升与整改常见问题",
    "item_type": "commentary",
    "specialty_id": "public_health",
    "published_at": "2026-11-27T02:15:00Z",
@@ -1982,9 +1982,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490820&idx=1&sn=cdf67dc5007960a851e99a9e132f2a32",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 8,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "cec2f9dbbc67": {
    "title": "PSMAcTION: A phase II/III, open-label, international, multi-center, randomized study of AAA817 versus standard of care in the treatment of adult participants with PSMA-positive metastatic castration-resistant prostate cancer who progressed on or after [177Lu]Lu-PSMA targeted therapy.",
@@ -2020,7 +2020,7 @@
   },
   "ce31ab98953a": {
    "title": "MHRA authorises obicetrapib and ezetimibe for adults with high cholesterol when current treatments are insufficient",
-   "title_zh": "",
+   "title_zh": "MHRA批准obicetrapib联合ezetimibe用于现有治疗不足的高胆固醇成人患者",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-11-26T12:23:39Z",
@@ -2030,13 +2030,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-authorises-obicetrapib-and-ezetimibe-for-adults-with-high-cholesterol-when-current-treatments-are-insufficient",
-   "evidence_value_score": 50,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce3b1269c568": {
    "title": "【指南文件】医用强脉冲光与激光设备生产环节风险清单和核查指南",
-   "title_zh": "",
+   "title_zh": "上海器审发布《医用强脉冲光与激光设备生产环节风险清单和核查指南》",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-11-26T11:00:00Z",
@@ -2046,9 +2046,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490812&idx=1&sn=ebe3c531e059fcfc06c8b40ff5d34de1",
-   "evidence_value_score": 35,
+   "evidence_value_score": 32,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce17f46f5bd9": {
    "title": "A Multicenter, Randomized, Double-blind, Phase 2/3 Study of Ficerafusp Alfa (BCA101) or Placebo in Combination with Pembrolizumab for First-Line Treatment of PD-L1-positive, Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma (FORTIFI-HN01).",
@@ -2132,7 +2132,7 @@
   },
   "ceb64fa8f843": {
    "title": "【器审科普小课堂】解码黑科技：脑机接口技术在临床上可以做什么",
-   "title_zh": "",
+   "title_zh": "上海器审科普：脑机接口技术在临床上的应用方向与监管边界",
    "item_type": "commentary",
    "specialty_id": "neurology",
    "published_at": "2026-11-13T08:30:00Z",
@@ -2142,13 +2142,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490768&idx=1&sn=3d996bdeed7ecb4714c0095550abf1f8",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce8f9d1fc21f": {
    "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-   "title_zh": "",
+   "title_zh": "利用可穿戴设备进行心血管-肾脏-代谢（CKM）风险分层并实施个性化指导",
    "item_type": "commentary",
    "specialty_id": "nephrology",
    "published_at": "2026-11-11T19:54:00Z",
@@ -2158,13 +2158,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce9ef3a9187a": {
    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "title_zh": "",
+   "title_zh": "AlphaGenome 2：解析细胞如何读取DNA以更好理解疾病",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-11-11T15:00:15Z",
@@ -2174,8 +2174,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce8921eac1fc": {
