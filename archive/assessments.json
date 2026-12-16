@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T07:35:34Z",
+"updated_at": "2026-12-16T08:16:54Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1599,6 +1599,678 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T07:35:34Z"
+}
+},
+"ce5ea6ff9eca": {
+"hash": "a2cce47a842d5de2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "颞下颌关节紊乱病咬合板治疗专家共识",
+"summary_zh": "由中华口腔医学会颞下颌关节病学及𬌗学专委会组织，通过文献回顾、专家讨论和多轮修订制定。共识基于研究证据和专家经验，界定了术语，总结治疗机制与原则，并就适应证、设计特征、佩戴时间、复诊与调整间隔、制作要求及不良反应给出推荐，覆盖稳定型、前伸再定位、前牙咬合板、解剖式及软弹性咬合板。目标是规范临床选择与应用。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "共识覆盖范围与推荐主题（适应证、设计、佩戴时间、复诊等）表述明确，但摘要未列出具体推荐条目、推荐强度及证据分级；具体临床操作需查阅全文。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 56,
+"evidence_value_reason_zh": "属规范化专家共识，针对临床应用不统一的实践差异有整合价值，但基于文献回顾与专家经验，未报告系统检索、GRADE分级或患者结局数据，循证强度受限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该共识整合既往证据，规范并提供实践建议，未产生新的一手疗效证据或新的对照研究数据。",
+"key_points": [
+"中华口腔医学会专委会牵头，多轮专家讨论形成",
+"涵盖五类常用咬合板，并给出适应证、佩戴时间和复诊调整等推荐",
+"旨在统一临床实践，减少应用差异"
+],
+"limitations": [
+"仅见摘要，无具体推荐条目、推荐强度与证据等级",
+"缺乏系统评价、RCT支持及患者结局数据",
+"未提及共识制定中患者代表或利益冲突管理细节"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:15:46Z"
+}
+},
+"ce2fdf4b0743": {
+"hash": "c9fddd0480727ea7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "角膜缘干细胞缺乏症(LSCD)诊疗中国专家共识（2026）",
+"summary_zh": "中华医学会眼科学分会角膜病学组组织国内角膜病专家，基于国内外研究证据、规范共识方法和专家临床经验制定。共识围绕4个临床问题形成16条推荐，针对中国LSCD诊断标准与治疗方案不统一的现状。目标是规范LSCD的临床诊断与治疗。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "明确给出4个临床问题、16条推荐的结构，但摘要未展示具体推荐内容、诊断阈值或推荐强度，实际可操作性需查看全文。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 57,
+"evidence_value_reason_zh": "回应国内诊疗不统一问题，采用较规范的共识方法学，对临床有说明与参考价值；但多为共识性推荐，未报告系统评价结果或新临床试验数据，属规范化整合而非强证据升级。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "共识基于国内外已有研究整合而成，未新增对照研究或疗效数据。",
+"key_points": [
+"中华医学会眼科学分会角膜病学组牵头制定",
+"围绕4个临床问题给出16条共识推荐",
+"针对国内LSCD诊断标准与治疗不统一的痛点"
+],
+"limitations": [
+"摘要未列出推荐条目、推荐强度与证据来源",
+"共识性推荐占比可能较高，缺乏高质量RCT支撑",
+"仅见中英文摘要信息，缺乏全文验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:15:46Z"
+}
+},
+"cea4abd67e00": {
+"hash": "a0f9644144f61e7c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Kabuki综合征诊疗专家共识（2026版）",
+"summary_zh": "由中国医师协会青春期医学与健康专委会、中华医学会儿科学分会内分泌遗传代谢学组及中国遗传学会遗传诊断分会等联合组织多学科专家制定。共识涉及KMT2D（组蛋白甲基转移酶）与KDM6A（组蛋白去甲基化酶）表观遗传调控机制，以及特殊面容、智力障碍、生长迟缓、心血管畸形、腭裂、肛门闭锁等多系统表现。旨在规范Kabuki综合征的诊断、治疗与遗传咨询。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "共识目标人群与覆盖领域（诊断、治疗、遗传咨询）清楚，但摘要未呈现具体诊断标准、监测方案或治疗推荐强度，难以仅凭摘要判断操作细节。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 50,
+"evidence_value_reason_zh": "罕见病领域证据天然有限，由多学会联合制定有助于统一国内诊疗与遗传咨询路径，具实践规范价值；但预期以专家意见和小样本观察性证据为主，循证强度不高。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "作为国内首个或更新版的规范化共识，可能在诊疗流程与遗传咨询方面填补空白，但摘要未提示任何新的研究数据或疗效证据；其价值更偏“规范”，而非新增证据。",
+"key_points": [
+"多学会联合制定，跨医学遗传、儿科内分泌与发育行为等多学科",
+"聚焦KMT2D/KDM6A致病机制及多系统表型管理",
+"目的是规范诊断、治疗与遗传咨询流程"
+],
+"limitations": [
+"摘要未给出具体推荐条目与证据分级",
+"罕见病证据基础薄弱，可能依赖专家意见",
+"缺少患者结局数据与长期随访证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:15:46Z"
+}
+},
+"ced8e72d082b": {
+"hash": "da2058b6cb87239e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "冠状动脉疾病合并血小板异常患者经皮冠状动脉介入治疗专家共识（2026版）",
+"summary_zh": "由海峡两岸医药卫生交流协会心脏重症专委会组织多学科专家制定。共识聚焦血小板增多、血小板减少和血小板功能异常三类冠心病患者，就术前病因评估与风险分层、血运重建时机与策略选择、围术期及长期抗栓治疗、血液科协作与支持治疗给出28条推荐。强调个体化、动态评估与多学科协作，在最大化血运重建获益的同时降低血栓与出血风险。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "推荐条目数量（28条）与覆盖维度（3类人群×4个环节）清晰，方向性明确（个体化、动态、多学科）；但摘要未列出具体阈值、药物选择或疗程，也未标注推荐强度与证据级别。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "该人群血栓与出血风险并存、病因异质性强、循证数据有限，共识在此空白领域提供可操作框架，具临床参考价值；但摘要明确承认证据基础有限，推荐多为专家意见驱动，难以达到高证据等级。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "共识填补了血小板异常人群PCI管理的规范化空白，可能改变部分实践路径，但本身不产生新的试验证据，且摘要自述该人群循证数据有限。",
+"key_points": [
+"涵盖血小板增多、减少及功能异常三类冠心病人群",
+"给出28条推荐，涉及术前病因评估、血运重建策略、围术期与长期抗栓、血液科协作",
+"强调个体化、动态评估与多学科团队管理"
+],
+"limitations": [
+"摘要明确提示该人群循证数据有限，推荐多依赖专家意见",
+"未标注推荐强度、证据等级及具体抗栓方案细节",
+"仅见摘要，未经验证全文推荐与实施可行性"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:15:46Z"
+}
+},
+"ce95abbae383": {
+"hash": "c2b43089d5ece50b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于膳食能量控制的以小麦类主食为主人群的体重管理专家共识（2026版）",
+"summary_zh": "由山西省多个学会联合发起、多学科专家参与制定的专家共识，针对习惯以小麦制品为主食的中国人群的体重管理提出六维度建议（主食原料选择、产品选择与标签识别、加工烹饪方式、膳食模式与能量控制、心理行为干预、公共卫生与产业协作）。证据做法为定向检索后的叙述性综合，按2011版牛津CEBM证据分级，并经Delphi问卷形成推荐。摘要未给出具体推荐条款及结局数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "共识已明确主题框架、制定流程与证据分级方法，六个维度清晰，但摘要未呈现具体推荐内容、推荐强度及支持证据量，因此具体推荐条款仍不可知。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 50,
+"evidence_value_reason_zh": "属于结构化共识（Delphi+牛津分级），填补了特定饮食人群体重管理的指导空白，具有一定实用价值；但证据综合为叙述性而非系统评价，缺乏针对该人群的干预性结局证据，且为地方性学会主导，外推性受限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该共识基于既有文献的叙述性综合与专家投票形成推荐，未提供新的原始研究数据，属于对现有知识的整理与共识化。",
+"key_points": [
+"聚焦习惯性小麦类主食摄入人群的体重管理，覆盖原料、产品、烹饪、膳食模式、心理行为、公共卫生六个维度",
+"采用定向文献检索+牛津CEBM 2011分级+Delphi问卷调查形成推荐",
+"指出长期大量摄入小麦制品与我国成人超重肥胖风险正相关，但缺乏针对性体重管理指南"
+],
+"limitations": [
+"摘要未列出具体推荐条款、推荐强度与引用证据量",
+"证据综合为叙述性而非系统评价，未报告纳入文献数量与方法学质量",
+"由省级学会主导，适用人群与地域外推性有限，全文需核对"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:15:59Z"
+}
+},
+"ce15bb09dd75": {
+"hash": "e5eeaa1c0c4d31f0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "搏动性耳鸣影像学检查选择的临床实践指导：循证专家共识",
+"summary_zh": "由中国医院协会医学影像中心分会委托制定的循证专家共识，针对与心跳同步的搏动性耳鸣（PT）提出影像检查选择的策略化推荐，强调以病史、体格检查（含听诊与耳镜）为先导的初步评估。共识明确区分了“基于对比性诊断研究文献的推荐”与“因高级别对比证据有限而由正式专家共识得出的推荐”。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "推荐主题与流程框架明确，并主动标注了推荐所依托的证据类型（对比研究 vs 专家共识）；但摘要未列出具体影像路径、分层标准与推荐强度，具体可操作性需查阅全文。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "针对“先评估再选择影像”的合理诊疗路径进行规范化，有助于减少误诊与不必要检查，并透明区分证据来源，方法学透明度较好；但高级别对比性诊断证据有限，多数推荐可能依赖共识，缺乏患者结局层面的效果验证。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文件将现有诊断性文献与专家经验整合为影像选择建议，未报告新的对比性诊断试验或临床结局数据。",
+"key_points": [
+"PT可由多种血管性与非血管性病因引起，持续症状可显著影响心理健康",
+"强调影像选择必须建立在完整临床初评（病史、体格手法、耳镜）基础上",
+"共识显式区分“对比性诊断证据支持”与“专家共识支持”的推荐类别"
+],
+"limitations": [
+"摘要未提供具体影像模态、适应证分层与推荐强度",
+"缺乏影像路径实施后的成本效益或临床结局验证",
+"为学会委托共识，需查阅全文确认各条款证据支撑"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:15:59Z"
+}
+},
+"ce9b027ed391": {
+"hash": "c004cd4b4df2002b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肉毒毒素注射治疗成人致残性痉挛的中国专家共识",
+"summary_zh": "由中国神经科学学会神经毒素分会（NTCNS）制定，采用GRADE方法形成26条推荐，涵盖成人致残性痉挛的肉毒毒素治疗目标设定、上下肢常见表现与剂量范围、注射时机与重复治疗、引导技术等。38名专家参与线上问卷，以>75%明确意见者同意（或部分同意）作为达成共识标准。证据等级分布为GRADE A 1条、B 5条、C 8条、D 12条；推荐强度为强6条、弱14条、中性6条。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "推荐数量、证据等级与推荐强度分布均在摘要中明确报告，且有明确的共识达成阈值；但具体推荐内容（剂量、时机、引导技术细节）未在摘要中呈现，需查阅全文。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 56,
+"evidence_value_reason_zh": "采用GRADE并透明报告证据强度、推荐强度与Delphi式同意率，方法学规范，可为临床决策提供参考；但26条推荐中仅1条为A级证据，12条为D级，核心内容多依赖低级别证据与专家意见，属于对现有实践的规范化而非强证据更新。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "共识是对既有肉毒毒素治疗痉挛文献与专家实践的整理更新，未提供新的随机对照试验或系统性结局数据；专家问卷调查提供的是实践现状信息而非疗效证据。",
+"key_points": [
+"26条推荐中仅1条GRADE A、5条B、8条C、12条D，推荐强度以弱推荐为主（14条）",
+"覆盖不同病因痉挛的治疗目标设定、上下肢剂量范围、注射时机与重复治疗、引导技术等关键环节",
+"采用GRADE方法+38名专家线上问卷（>75%明确意见者同意为阈值）形成最终共识"
+],
+"limitations": [
+"高级别证据稀缺（过半推荐为C/D级），多数推荐依赖专家意见",
+"专家样本量较小（n=38）且来自单一学会，投票未纳入“不确定”回答",
+"摘要未提供具体剂量学参数与安全性数据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:15:59Z"
+}
+},
+"ceeb141a7d50": {
+"hash": "5ef1212422d584fe",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：Loncastuximab Tesirine-lpyl联合利妥昔单抗作为DLBCL二线治疗",
+"summary_zh": "ASH 2026年会报道III期LOTIS-5试验结果，称loncastuximab tesirine-lpyl联合利妥昔单抗用于一线治疗未缓解或复发的弥漫大B细胞淋巴瘤（DLBCL）患者，优于标准化疗免疫方案。当前仅有会议摘要式结论性描述，未提供具体样本量、终点定义、效应量、随访时长与安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅报告“优于标准方案”的方向性结论，缺少疗效效应量（如PFS/OS风险比及可信区间）、P值、样本量与安全性数据，无法判断差异幅度与临床意义。",
+"evidence_value_level": "high",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "若确为随机III期试验且结果经同行评议全文确认，二线DLBCL中优于标准化疗免疫方案属较强新证据，可能影响部分临床实践；但当前仅为会议报道，未经完整同行评议验证，数据不完整，故不给出practice_changing级别。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为III期随机对照试验（LOTIS-5）报告的新疗效数据，相较既往标准二线化疗免疫方案提供了新的对比性证据；但尚待同行评议全文确认。",
+"key_points": [
+"LOTIS-5为III期试验，比较loncastuximab tesirine-lpyl联合利妥昔单抗与标准化疗免疫方案",
+"目标人群为一线治疗后未缓解或复发的DLBCL患者的二线治疗",
+"会议报道称联合方案优于标准方案"
+],
+"limitations": [
+"仅为学术会议报道（ASH 2026），未经完整同行评议全文验证",
+"缺乏样本量、终点定义、效应量、统计显著性与安全性等关键数据",
+"不能作为最终处方或标准治疗变更依据，需等待全文发表"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:15:59Z"
+}
+},
+"cee1e737dcbd": {
+"hash": "59d3bea78979d183",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Depemokimab早期治疗伴2型炎症的中重度COPD的疗效与安全性评价（III期）",
+"summary_zh": "这是一项由GSK申办的III期随机、安慰剂对照研究，计划入组1196例伴2型炎症的中重度COPD患者，评估在标准治疗基础上早期加用Depemokimab（抗IL-5单抗）的疗效与安全性。登记状态为招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅见注册信息，主要终点未列出、无任何结果数据，无法判断疗效与安全性方向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "仅为研究设计登记，无结果；虽为III期大样本随机对照，但在结果发布前不构成可评价的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "抗IL-5通路药物在COPD伴2型炎症中的既往证据主要来自美泊利单抗、本瑞利单抗等；Depemokimab（超长效）能否在此人群获益须待结果，目前无法判断是否新增证据。",
+"key_points": [
+"III期、随机、安慰剂对照，计划入组1196例中重度COPD伴2型炎症患者",
+"干预为Depemokimab作为附加治疗，强调“早期启动”",
+"登记状态为招募中，无结果，主要终点未在输入信息中列出"
+],
+"limitations": [
+"仅有注册信息，无疗效或安全性结果",
+"未提供主要终点定义、随访时长与统计分析计划",
+"招募中研究的结果外推性未知"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:07Z"
+}
+},
+"cec29aec1d97": {
+"hash": "8796c47023fbda09",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：Elranatamab单药在复发/难治多发性骨髓瘤中优于三联方案（MagnetisMM-5）",
+"summary_zh": "会议报道称，III期MagnetisMM-5研究显示Elranatamab单药对比达雷妥尤单抗+泊马度胺+地塞米松（DPd）在复发/难治多发性骨髓瘤中显著改善无进展生存期。该结果以ASH 2026会议摘要形式公布，尚无同行评议全文。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "结论方向（PFS显著获益）表述明确，但缺少风险比、置信区间、随访时长、安全性等关键数值，且仅来自会议摘要。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "III期随机对照、以PFS为主要终点、对照为现行标准三联方案，设计层面证据强度较高；但会议摘要未经完整同行评议全文验证，缺乏效应量与安全性细节，暂不足以支撑高强度评级或改变实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "首次（据该报道）在III期随机对照中直接比较BCMA×CD3双特异性抗体单药与DPd三联方案，属于新增的头对头随机对照证据；但需全文数据确认。",
+"key_points": [
+"III期MagnetisMM-5：Elranatamab单药 vs 达雷妥尤单抗+泊马度胺+地塞米松",
+"报告显示PFS显著改善",
+"为会议摘要报道，未经同行评议全文验证"
+],
+"limitations": [
+"仅有会议摘要，无HR/CI、随访时长与安全性数据",
+"未说明既往治疗线数、BCMA暴露史等关键亚组",
+"会议报道不能作为最终处方依据，需等待全文发表与监管审评"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:07Z"
+}
+},
+"cea86f28dbaf": {
+"hash": "68a164d1c6547e6b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Pelacarsen（TQJ230）降低脂蛋白(a)对心血管病患者主要心血管事件影响的研究（III期）",
+"summary_zh": "这是诺华申办的III期关键研究，纳入8323例已确诊心血管病且Lp(a)升高的患者，比较Pelacarsen（靶向Lp(a)的反义寡核苷酸）与安慰剂对主要心血管事件的影响。登记状态为已完成，但未公布结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "研究已完成但无结果数据，主要终点与效应量未知，无法作出疗效判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "研究已完成、规模大且设计为关键性III期，但输入信息无任何结果，无法评价其循证价值；只能评估其潜在重要性。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若达到主要心血管终点，将是Lp(a)作为治疗靶点的首个III期结局证据；但当前无结果，无法确认是否新增证据。",
+"key_points": [
+"III期、8323例、已确诊CVD且Lp(a)升高人群",
+"干预为Pelacarsen（TQJ230）对比安慰剂，旨在支持心血管风险降低适应证",
+"状态为已完成但未公布结果，主要终点定义未在输入中列出"
+],
+"limitations": [
+"已完成但结果未公开，无法评价疗效与安全性",
+"无主要终点、随访时长与统计分析信息",
+"登记信息本身不等于疗效结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:07Z"
+}
+},
+"ce9c60081012": {
+"hash": "3f4379491c38810a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "四价脑膜炎球菌结合疫苗在中国健康婴幼儿中的免疫原性与安全性研究（III期）",
+"summary_zh": "赛诺菲申办的III期研究，在中国健康婴幼儿中比较MenQuadfi（MenACYW-TT结合疫苗）与本地已上市Menhycia（ACYW135-CRM197结合疫苗）的免疫原性与安全性，计划入组4568例。当前为招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息与分组/随访安排描述，无免疫原性或安全性结果，无法判断比较结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属注册中研究的桥接/对照性免疫原性评估，尚无数据；即便完成，多属区域注册与免疫原性桥接证据，少见直接改变国际实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能为中国婴幼儿MenACYW结合疫苗的免疫原性与安全性提供本地数据，但无结果，无法判断是否构成新增证据。",
+"key_points": [
+"III期、计划入组4568例中国健康婴幼儿",
+"比较MenQuadfi（MenACYW-TT）与本地Menhycia（ACYW135-CRM197）",
+"含多队列不同免疫程序与6个月安全性随访，当前招募中"
+],
+"limitations": [
+"招募中，无任何免疫原性或安全性结果",
+"摘要文本截断，主要终点与免疫原性判定标准不完整",
+"以免疫原性/安全性为主要评价，缺乏临床终点"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:07Z"
+}
+},
+"ce89c086cd62": {
+"hash": "4096ec7eb940726a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：共输注两种CAR-T细胞疗法治疗高度难治性B细胞ALL",
+"summary_zh": "会议报道称，一项I/II期试验在难治性B细胞急性淋巴细胞白血病（ALL）儿童及年轻成人患者中，联合输注分别靶向CD19和CD22的两种CAR-T产品，使较高比例患者的肿瘤获清除。目前仅有会议摘要层面的定性描述，未提供完全缓解率、无事件生存期、随访时长及毒性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有会议摘要，且为“high proportion”等定性表述，缺少可核查的缓解率、样本量、随访与安全性数值，无法判断效应大小及持久性。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "属于早期I/II期、单臂或小样本探索性研究，且仅有未经完整同行评议的会议摘要；双靶点共输注概念对难治性ALL有潜在意义，但尚不足以支撑实践改变。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "双靶点（CD19/CD22）联合CAR-T在难治性ALL中属探索性方向，可能形成增量证据；但因缺乏定量结果与全文验证，是否构成相对于既有CAR-T证据的新增循证依据尚不确定。",
+"key_points": [
+"I/II期试验：CD19与CD22双CAR-T产品联合输注，人群为难治性B-ALL儿童及年轻成人。",
+"会议报道仅描述“较高比例清除肿瘤细胞”，未给出具体疗效与安全性数值。",
+"双靶点策略理论上可降低抗原逃逸风险，但仍需完整数据验证。"
+],
+"limitations": [
+"会议摘要未经完整同行评议全文验证，不能作为最终治疗决策依据。",
+"缺少样本量、缓解率、随访时长、CAR-T相关毒性（如CRS/神经毒性）等关键数据。",
+"无对照臂，无法与单靶点CAR-T或现有标准治疗进行间接比较。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:17Z"
+}
+},
+"ce5308da7ede": {
+"hash": "c7e51ad1b1ad0473",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "T-DXd联合化疗、帕博利珠单抗及曲妥珠单抗一线治疗转移性HER2阳性胃癌或胃食管结合部癌的III期研究",
+"summary_zh": "这是Daiichi Sankyo申办的III期随机研究，计划入组726例，比较T-DXd+氟尿嘧啶类+帕博利珠单抗与标准治疗化疗+曲妥珠单抗+帕博利珠单抗用于PD-L1 CPS≥1的HER2阳性胃癌/GEJ癌一线治疗，并设CPS<1探索性队列。目前状态为招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息与研究设计，无任何疗效或安全性结果，无法判断结论方向或明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅有临床试验注册信息、尚未产生结果，不能构成循证结论；其潜在价值需待主要终点数据公布后评估。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "目前仅为研究计划与注册状态，未新增可用于实践的循证证据。",
+"key_points": [
+"III期、随机、726例，一线HER2阳性胃癌/GEJ癌，主要队列限定PD-L1 CPS≥1。",
+"试验组为T-DXd+氟尿嘧啶类+帕博利珠单抗，对照组为化疗+曲妥珠单抗+帕博利珠单抗。",
+"另设CPS<1探索性队列评估T-DXd+氟尿嘧啶类对比化疗+曲妥珠单抗。"
+],
+"limitations": [
+"无结果数据，has_results=false，主要终点细节未在输入中列出。",
+"注册信息不能替代疗效与安全性的同行评议报告。",
+"入组人群以CPS≥1为主，结果外推至CPS<1人群需谨慎。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:17Z"
+}
+},
+"ce33f34f47ee": {
+"hash": "619e59a3d3a610ee",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：维奈克拉三联方案在FLT3突变AML中诱导高完全缓解率",
+"summary_zh": "会议报道称，I/II期VICEROY试验中维奈克拉联合阿扎胞苷与吉列替尼，在不适合强化诱导化疗的新诊断FLT3突变阳性AML患者中取得较高缓解率。具体CR率、缓解持续时间及安全性数据未在摘要层面呈现。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有会议摘要的定性描述（“robust response rates”），缺少CR率、MRD、生存与毒性等可量化数据，无法判断效应大小。",
+"evidence_value_level": "low",
+"evidence_value_score": 47,
+"evidence_value_reason_zh": "I/II期早期探索性研究，且为会议摘要；维奈克拉+阿扎胞苷已在非强化治疗AML中有基础证据，加用吉列替尼属增量探索，尚需随机数据支持。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "三联方案可能为不适合强化化疗的FLT3突变AML带来新的选择，但因缺少定量结果、对照及全文验证，是否构成实质性新增证据尚不确定。",
+"key_points": [
+"VICEROY（I/II期）：维奈克拉+阿扎胞苷+吉列替尼用于不适合强化诱导的新诊断FLT3突变AML。",
+"会议报道称缓解率较高，但未给出具体CR率与随访数据。",
+"三联方案的主要顾虑包括骨髓抑制与感染等叠加毒性，需完整安全性数据。"
+],
+"limitations": [
+"会议摘要未经完整同行评议全文验证，不能作为处方依据。",
+"缺乏对照组与定量终点数据，无法评估相对现有方案的优势。",
+"随访时长与安全性细节缺失，缓解持久性未知。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:17Z"
+}
+},
+"ce33395e11c4": {
+"hash": "b1bce2366e9a54b7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Obicetrapib在动脉粥样硬化性心血管疾病患者中的心血管结局研究",
+"summary_zh": "这是NewAmsterdam Pharma申办的III期、安慰剂对照、双盲随机研究，计划入组9541例已确诊ASCVD且在最大耐受降脂治疗下仍控制不佳的患者，评估obicetrapib对心血管结局的影响。目前为活跃但已停止招募，尚无结果公布。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，无主要终点或结果数据，无法判断结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "登记信息尚未产出结果，不构成可用于实践的循证证据；需等待心血管结局数据发布。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "目前仅显示研究设计与招募状态，未新增疗效证据；CETP抑制剂的结局获益历史证据不一，需结果验证。",
+"key_points": [
+"III期、安慰剂对照、双盲、随机，计划9541例ASCVD患者。",
+"研究人群为最大耐受降脂治疗下仍控制不佳者，评估obicetrapib对心血管结局的影响。",
+"状态为Active Not Recruiting，has_results=false。"
+],
+"limitations": [
+"无结果数据，主要终点具体定义未在输入中列出。",
+"注册状态不等于疗效或安全性结论。",
+"CETP抑制剂类既往心血管结局研究结果不一致，外推需谨慎。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:17Z"
+}
+},
+"ce2f15340cc2": {
+"hash": "56c3e58021a68586",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：粪菌移植或可降低干细胞移植后重度急性GVHD风险",
+"summary_zh": "据第68届ASH年会报道，一项随机、双盲、安慰剂对照II期试验显示，粪菌移植（FMT）可降低造血干细胞移植后重度急性移植物抗宿主病（GVHD）风险。目前只有会议摘要，且未报道效应量、样本量、安全性及缓解持续时间等具体数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "随机双盲安慰剂对照设计提示方向性结论较为可靠，但仅有会议摘要定性描述，缺少效应量、置信区间、样本量和安全性数据，无法判断临床意义的量级。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "随机安慰剂对照II期研究为FMT用于GVHD预防提供了较好的机制与随机化证据，但会议摘要未经完整同行评议全文验证，样本量可能有限，且尚未报告关键数值，属于增量证据而非成熟的确证性证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "既往FMT在GVHD多为小样本、非对照或单臂研究；本次为随机双盲安慰剂对照设计，若数据完整，可提供此前缺少的随机化证据。",
+"key_points": [
+"随机、双盲、安慰剂对照II期试验，评估FMT在干细胞移植受者中预防重度急性GVHD的作用",
+"会议报道称FMT组重度急性GVHD风险降低，但没有具体数据",
+"尚未见同行评议全文和完整安全性报告"
+],
+"limitations": [
+"仅有会议摘要，无效应量、置信区间和样本量等关键数据",
+"会议报告未经完整同行评议全文验证，不能作为处方或操作规范依据",
+"FMT的制剂标准化、给药途径、感染传播风险及长期安全性未说明"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:32Z"
+}
+},
+"ce24d57a17ae": {
+"hash": "d832a42b14c9566d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "在嗜酸性炎症表型的控制不佳COPD成人中比较Lunsekimig与安慰剂的疗效、安全性和耐受性研究",
+"summary_zh": "这是Sanofi开展的IIb/III期、三臂平行、随机对照研究，计划入组942例40–80岁嗜酸性表型控制不佳的COPD成人，采用皮下注射Lunsekimig与安慰剂比较，随机治疗期约48周。登记状态为招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，研究正在进行，未公布任何疗效或安全性结果，无法对结果或推荐作出判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "注册信息只说明研究设计、人群和样本量，不含任何结果数据，目前不能提供循证结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果发布，是否能为嗜酸性COPD生物制剂治疗增加新的循证证据尚不确定。",
+"key_points": [
+"IIb/III期、三臂、随机、安慰剂对照，入组942例嗜酸性表型COPD成人",
+"主要评价皮下Lunsekimig的疗效、安全性与耐受性，治疗期约48周",
+"当前状态为招募中，未发布结果"
+],
+"limitations": [
+"仅注册信息，无结果数据",
+"未列出具体主要终点与统计分析计划",
+"注册信息不能等同于疗效或安全性结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:32Z"
+}
+},
+"ce0a93ffe19c": {
+"hash": "138f54e0aa9441a0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：IDH1突变AML中在强化化疗基础上加用ivosidenib",
+"summary_zh": "据第68届ASH年会报道，III期HOVON150/AMLSG29-18试验显示，在IDH1突变急性髓系白血病（AML）初始化疗中加入ivosidenib，可显著改善结局。摘要未给出完全缓解率、生存数据及安全性细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "III期随机试验、分子定义人群、方向明确（“substantially improved outcomes”），但摘要未报告效应量、随访时长、生存曲线或毒性细节，无法量化获益幅度。",
+"evidence_value_level": "high",
+"evidence_value_score": 74,
+"evidence_value_reason_zh": "针对IDH1突变这一明确生物标志物人群的III期随机试验，若数据稳健，可能改变该亚组的诱导治疗实践，甚至有望进入指南推荐；但受限于会议摘要未提供完整数据与同行评议全文，因此未达到“改变实践”级别。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "此前IDH1抑制剂在初治AML强化化疗中的联合应用多为Ib/II期或探索性证据，本项III期随机研究可提供高级别确证性增量证据。",
+"key_points": [
+"III期HOVON150/AMLSG29-18试验，在ishore IDH1突变AML中评估ivosidenib联合强化化疗",
+"会议报道称，主要结局显著改善",
+"尚无效应量、生存数据、毒性及完整方法学信息"
+],
+"limitations": [
+"仅有会议摘要，未经完整同行评议全文验证",
+"未报告效应量、随访时长及安全性细节",
+"亚组、维持治疗策略与移植影响等未明确"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:32Z"
+}
+},
+"ce0213a6c887": {
+"hash": "bdea694de0d9c062",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ALXN2220对比安慰剂治疗ATTR-CM成人患者的III期研究",
+"summary_zh": "这是一项III期、随机、安慰剂对照研究，计划入组1181例转甲状腺素蛋白淀粉样变心肌病（ATTR-CM）成人患者，主要终点为全因死亡和心血管临床事件的总发生次数。当前为“进行中、未招募”，未公布结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅注册信息，无结果或中期分析数据，无法对有效性和安全性作出判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "注册记录仅包含设计和样本量，未产生任何可用于评价的证据，现阶段不能提供循证结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果发布，能否在ATTR-CM现有标准治疗基础上新增证据仍不确定。",
+"key_points": [
+"III期随机、安慰剂对照，入组1181例ATTR-CM成人",
+"主要终点为全因死亡与心血管临床事件的总发生次数",
+"状态为“进行中、未招募”，无结果"
+],
+"limitations": [
+"仅注册信息，无结果数据",
+"未列出次要终点、随访时长与统计分析计划等细节",
+"注册信息不能等同于疗效或安全性结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:32Z"
+}
+},
+"ceefc39c2d9b": {
+"hash": "404a1eae2a9ba72d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：新型三特异性抗体方案治疗初诊多发性骨髓瘤显示“强劲早期信号”",
+"summary_zh": "该项报告介绍 II 期 GMMG-HD10/DSMM-XX/MajesTEC-5 试验的首次结果：ramantamig 联合 daratumumab 和 lenalidomide 的三药方案，用于适合移植的初诊多发性骨髓瘤患者，显示出早期安全性和疗效信号。当前可获取的信息仅为会议报道要点，未给出样本量、缓解率、随访时间或对照数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有“强劲早期信号”这类定性描述，缺乏 ORR、MRD、PFS 和安全性分级等具体数值，也没有对照组或统计不确定性信息，因此无法判断效应大小和确证性。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "该证据来自单臂或早期 II 期探索性设计，且仅为会议摘要报道；虽涉及新机制三特异性抗体，但尚未经过同行评议全文验证，样本量和随访均有限，因此只能视为假设生成性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "三特异性抗体联合标准骨架（Dara-Rd）在初诊患者中属新方向，但早期信号能否转化为可重复的疗效优势尚不确定，需等待完整数据和对照试验。",
+"key_points": [
+"II 期 GMMG-HD10/DSMM-XX/MajesTEC-5 的首批安全性/疗效结果",
+"三药方案：ramantamig + daratumumab + lenalidomide，人群为适合移植的初诊骨髓瘤",
+"目前仅会议报道，无具体疗效数值"
+],
+"limitations": [
+"仅有会议报道及定性描述，未经完整同行评议全文验证",
+"早期 II 期、无随机对照，样本量与随访时间未知",
+"缺乏安全性事件明细与统计不确定性区间"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:54Z"
+}
+},
+"cee7918f7145": {
+"hash": "966eed32581eb274",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：双特异性抗体二联方案用于复发/难治多发性骨髓瘤（MonumenTAL-6）",
+"summary_zh": "III 期 MonumenTAL-6 试验报告，在难治性复发/难治多发性骨髓瘤中，两种新型免疫治疗药物联合使用相比三种标准化疗药物联合使用，使死亡或疾病进展风险降低 89%。这是头对头、随机 III 期研究在无进展生存这一主要终点方向上显示出的显著获益，但其方案具体药物、对照组构成及完整安全性数据尚未在可获取信息中展开。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "随机 III 期研究提供了明确的对照方向和很大的效应量（风险降低 89%），但内容来自会议报道摘要，缺少风险比置信区间、随访时长、PFS 绝对值、对照组具体方案及安全性、毒性对比。",
+"evidence_value_level": "high",
+"evidence_value_score": 82,
+"evidence_value_reason_zh": "随机对照 III 期研究显示主要终点出现很大幅度改善，属于可能直接影响复发/难治多发性骨髓瘤二线及后线选择的重要新证据；但由于仅为会议报告而未在同行评议全文中验证，按锚点归为 high 而非 practice_changing。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究以两项全免疫方案的头对头随机对照试验直接比较复发/难治骨髓瘤常用三药化疗方案，属于新增的 III 期随机对照证据，而非既往数据的再分析。",
+"key_points": [
+"III 期 MonumenTAL-6：双免疫联合 vs 三药标准化疗，头对头随机设计",
+"死亡或疾病进展风险相对下降 89%（HR 方向性获益明显）",
+"会议报告，完整疗效与安全性细节待全文公布"
+],
+"limitations": [
+"仅为会议报道摘要，尚未经完整同行评议全文验证",
+"缺少 HR 置信区间、随访时长、绝对 PFS/OS 及对照组具体方案细节",
+"安全性与耐受性（包括免疫相关毒性）对比信息不足"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:54Z"
+}
+},
+"ce6db0e1d39f": {
+"hash": "5ed28a21ff5b201f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Raludotatug Deruxtecan（R-DXd，CDH6 靶向 ADC）治疗铂耐药高级别卵巢/腹膜/输卵管癌的 II/III 期随机研究",
+"summary_zh": "该登记为 Daiichi Sankyo 发起的 II/III 期整合、多中心、随机研究，计划入组 437 例铂耐药高级别浆液性/子宫内膜样卵巢癌、原发性腹膜癌或输卵管癌患者，比较 R-DXd 与脂质体多柔比星、紫杉醇、托泊替康等化疗。II 期主要终点为盲态独立中心评估（BICR）的 ORR，III 期主要终点为 BICR 评估的 PFS；目前尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，无入组进展、无中期或最终结果数据，因此无法判断疗效或安全性明确性；研究终点定义清晰，但这不等于结果明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "当前没有结果数据，研究仍处于待招募或进行阶段；尽管采用随机对照 III 期设计，且 CDH6 是铂耐药卵巢癌的新靶点，但无可评估的疗效证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "注册信息的出现本身不是疗效证据；若研究按设计完成并达到 PFS 终点，可能为该适应证新增 III 期证据，但目前无法判断。",
+"key_points": [
+"CDH6 靶向 ADC R-DXd 对比常规化疗的 II/III 期整合随机研究",
+"计划入组 437 例，覆盖多个欧洲国家中心",
+"主要终点：II 期 BICR-ORR；III 期 BICR-PFS"
+],
+"limitations": [
+"无结果数据，仅为登记信息",
+"尚未见同行评议发表或会议报告",
+"入组完成时间与最终分析时间未知"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:54Z"
+}
+},
+"ce63efd82d6b": {
+"hash": "0a015035ec268319",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：Acalabrutinib/Venetoclax 对比 Venetoclax/Obinutuzumab 治疗 CLL/SLL（MAJIC）",
+"summary_zh": "III 期 MAJIC 试验预先计划的期中分析早期结果显示，Acalabrutinib 联合 Venetoclax 与 Venetoclax 联合 Obinutuzumab 这两种已获批的一线方案，在 2 年缓解率上相似，且两者安全性良好。该结果提示两种已上市一线方案在短期疗效上趋同，但随访时间有限。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究给出了方向一致的相似性结论和“良好安全性”的定性表述，但缺少具体 2 年缓解率数值、差异置信区间、期中分析成熟度及非劣效界值，所以无法判断明确性。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "这是两个已获批一线方案之间的直接随机比较，可为临床选择提供增量比较性证据；但它仅来自预先计划的中期分析，结论为“相似”，因此属于验证性和增量证据，而非改变实践的突破。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究提供了两种标准一线方案头对头随机比较的新数据，减少了以往依赖间接比较的不确定性；但其性质为增量比较性证据，未改变治疗格局。",
+"key_points": [
+"III 期 MAJIC 预先计划期中分析：Acalabrutinib+Venetoclax vs Venetoclax+Obinutuzumab",
+"2 年缓解率相似，两种方案均显示良好安全性",
+"两个方案均已获批用于 CLL/SLL 一线治疗"
+],
+"limitations": [
+"仅为会议报道的期中分析，随访时间短、数据未成熟",
+"缺少具体缓解率数值、差异区间及非劣效统计假设细节",
+"未见同行评议全文，长期 PFS/OS 与安全性（含房颤、感染）尚未确定"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T08:16:54Z"
 }
 }
 }
