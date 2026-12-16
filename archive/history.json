@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T07:29:50Z",
+ "updated_at": "2026-12-16T07:32:04Z",
  "items": {
   "cee6c2e83638": {
    "title": "Safety and Efficacy of KRT-232 in Combination With Acalabrutinib in Subjects With R/R DLBCL or R/R CLL",
@@ -20,7 +20,7 @@
   },
   "ced7a2b615f0": {
    "title": "A Study Evaluating the Efficacy and Safety of Pegozafermin in Participants With MASH and Fibrosis (ENLIGHTEN-Fibrosis)",
-   "title_zh": "",
+   "title_zh": "ENLIGHTEN-Fibrosis：Pegozafermin治疗MASH伴纤维化（F2/F3）的III期研究",
    "item_type": "trial",
    "specialty_id": "gastroenterology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -30,13 +30,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06318169",
-   "evidence_value_score": 35,
+   "evidence_value_score": 15,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cead012cf6e8": {
    "title": "A Study to Assess the Efficacy and Safety of Elismetrep (K-304) in the Acute Treatment of Migraine",
-   "title_zh": "",
+   "title_zh": "Elismetrep（K-304）急性治疗偏头痛的III期研究",
    "item_type": "trial",
    "specialty_id": "neurology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -46,7 +46,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07816367",
-   "evidence_value_score": 35,
+   "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -548,7 +548,7 @@
   },
   "ce8de0f91089": {
    "title": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA Guideline on the Primary Prevention of Cardiovascular Disease: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines.",
-   "title_zh": "",
+   "title_zh": "2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA 心血管疾病一级预防指南",
    "item_type": "guideline",
    "specialty_id": "cardiology",
    "published_at": "2026-12-10T00:00:00Z",
@@ -558,13 +558,13 @@
    "pmid": "43170459",
    "doi": "10.1016/j.jacc.2026.08.038",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43170459/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce83977295fb": {
    "title": "[Extending the working lives of older workers - the role of occupational health services].",
-   "title_zh": "",
+   "title_zh": "延长老年劳动者工作寿命——职业健康服务的作用",
    "item_type": "guideline",
    "specialty_id": "public_health",
    "published_at": "2026-12-10T00:00:00Z",
@@ -574,13 +574,13 @@
    "pmid": "43162234",
    "doi": "10.13075/mp.5893.01780",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43162234/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce50a7b5e24e": {
    "title": "Ethical charter governing simulation training for healthcare professionals on situations involving minors at risk or in danger and their reporting.",
-   "title_zh": "",
+   "title_zh": "涉及处于风险或危险中未成年人的医疗专业人员模拟培训伦理章程及其报告",
    "item_type": "guideline",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-10T00:00:00Z",
@@ -590,13 +590,13 @@
    "pmid": "43166434",
    "doi": "10.1016/j.arcped.2026.105656",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43166434/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 30,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ceec42819151": {
    "title": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society.",
-   "title_zh": "",
+   "title_zh": "2026 ESAIC共识文件：终末期照护、姑息医学与麻醉医师 第1篇：伦理概述",
    "item_type": "guideline",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-09T00:00:00Z",
@@ -606,13 +606,13 @@
    "pmid": "43138618",
    "doi": "10.1097/eja.0000000000002462",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43138618/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ced23ab9175d": {
    "title": "Clinical practice guideline for the management of systemic lupus erythematosus in adults in Costa Rica: Costa Rican Association of Rheumatology Consensus.",
-   "title_zh": "",
+   "title_zh": "哥斯达黎加成人系统性红斑狼疮管理临床实践指南：哥斯达黎加风湿病学会共识",
    "item_type": "guideline",
    "specialty_id": "immunology",
    "published_at": "2026-12-07T00:00:00Z",
@@ -622,13 +622,13 @@
    "pmid": "43149408",
    "doi": "10.1016/j.reumae.2026.502286",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43149408/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce60b21289dd": {
    "title": "[Update of the 2011 Clinical Practice Guidelines on prolonged pregnancy: Should induction of labour be routinely offered from 41+0 weeks of gestation?].",
-   "title_zh": "",
+   "title_zh": "2011年过期妊娠临床实践指南更新：是否应从41+0周起常规提供引产？",
    "item_type": "guideline",
    "specialty_id": "obgyn",
    "published_at": "2026-12-07T00:00:00Z",
@@ -638,13 +638,13 @@
    "pmid": "43148691",
    "doi": "10.1016/j.gofs.2026.11.005",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43148691/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 76,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce1f807d862c": {
    "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
-   "title_zh": "",
+   "title_zh": "2026 AATS/STS专家共识文件：小主动脉根部与主动脉瓣环的外科管理",
    "item_type": "guideline",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-03T00:00:00Z",
@@ -654,13 +654,13 @@
    "pmid": "43130529",
    "doi": "10.1016/j.athoracsur.2026.11.001",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43130529/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 42,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce1ed53fa23a": {
    "title": "European Respiratory Society clinical practice guidelines update for the treatment of pulmonary arterial hypertension.",
-   "title_zh": "",
+   "title_zh": "欧洲呼吸学会肺动脉高压治疗临床实践指南更新",
    "item_type": "guideline",
    "specialty_id": "respiratory",
    "published_at": "2026-12-03T00:00:00Z",
@@ -670,13 +670,13 @@
    "pmid": "42705705",
    "doi": "10.1183/13993003.01178-2026",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42705705/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 86,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce84035a33a7": {
    "title": "Current state of knowledge on the epidemiology, aetiology, diagnosis, and management of heart involvement in eosinophilia. A Clinical Consensus Statement of the ESC Working Group on Myocardial & Pericardial Diseases.",
-   "title_zh": "",
+   "title_zh": "嗜酸性粒细胞增多相关心脏受累的流行病学、病因、诊断与管理：ESC心肌与心包疾病工作组临床共识声明",
    "item_type": "guideline",
    "specialty_id": "cardiology",
    "published_at": "2026-12-02T00:00:00Z",
@@ -686,13 +686,13 @@
    "pmid": "42166484",
    "doi": "10.1093/ejhf/xuag043",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42166484/",
-   "evidence_value_score": 45,
+   "evidence_value_score": 50,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce41eb3afb4a": {
    "title": "NCCN Guidelines® Insights: Neuroendocrine and Adrenal Tumors, Version 2.2026.",
-   "title_zh": "",
+   "title_zh": "NCCN指南共识：神经内分泌肿瘤与肾上腺肿瘤 2026年第2版",
    "item_type": "guideline",
    "specialty_id": "oncology",
    "published_at": "2026-12-01T00:00:00Z",
@@ -702,13 +702,13 @@
    "pmid": "43165989",
    "doi": "10.6004/jnccn.2026.0056",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43165989/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 72,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce2cec6b9d79": {
    "title": "Central Nervous System Cancers, Version 4.2026, NCCN Clinical Practice Guidelines In Oncology.",
-   "title_zh": "",
+   "title_zh": "NCCN中枢神经系统肿瘤指南 2026年第4版",
    "item_type": "guideline",
    "specialty_id": "oncology",
    "published_at": "2026-12-01T00:00:00Z",
@@ -718,13 +718,13 @@
    "pmid": "43165961",
    "doi": "10.6004/jnccn.2026.0055",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43165961/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 66,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ced83dcf00ce": {
    "title": "Non-hormonal management of menopause symptoms-the statement of the European Society of Gynecology.",
-   "title_zh": "",
+   "title_zh": "绝经症状的非激素治疗——欧洲妇科学会声明",
    "item_type": "guideline",
    "specialty_id": "obgyn",
    "published_at": "2026-11-18T00:00:00Z",
@@ -734,13 +734,13 @@
    "pmid": "43049482",
    "doi": "10.1080/09513590.2026.2751783",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43049482/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 64,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce8921eac1fc": {
    "title": "Promoting physical, mental, and social health during adolescence: a position statement and recommendations.",
-   "title_zh": "",
+   "title_zh": "促进青少年期躯体、心理与社会健康：立场声明与建议",
    "item_type": "guideline",
    "specialty_id": "pediatrics",
    "published_at": "2026-11-10T00:00:00Z",
@@ -750,13 +750,13 @@
    "pmid": "43006798",
    "doi": "10.1080/09513590.2026.2758440",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43006798/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce9d317a9866": {
    "title": "Rapid post-mortem human temporal bone retrieval and cochlear preservation: a standardised protocol with systematic comparison of published methodologies.",
-   "title_zh": "",
+   "title_zh": "快速死后人颞骨取材与耳蜗保存：标准化方案及已发表方法的系统比较",
    "item_type": "guideline",
    "specialty_id": "general",
    "published_at": "2026-11-01T00:00:00Z",
@@ -766,13 +766,13 @@
    "pmid": "42966416",
    "doi": "10.1016/j.aanat.2026.153399",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42966416/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 52,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce94d9a4f972": {
    "title": "From consensus statements to clinical practice- PSOGI consensus recommendations clarifying optimal management of peritoneal malignancy.",
-   "title_zh": "",
+   "title_zh": "从共识陈述到临床实践：PSOGI共识推荐明确腹膜恶性肿瘤的最佳管理",
    "item_type": "guideline",
    "specialty_id": "surgery_critical",
    "published_at": "2026-10-28T00:00:00Z",
@@ -782,13 +782,13 @@
    "pmid": "43019824",
    "doi": "10.1016/j.ejso.2026.112341",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43019824/",
-   "evidence_value_score": 45,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 42,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce4e2f344e84": {
    "title": "Acute-on-chronic liver failure: A global multisociety consensus on definitions.",
-   "title_zh": "",
+   "title_zh": "慢加急性肝衰竭：关于定义问题的全球多学会共识",
    "item_type": "guideline",
    "specialty_id": "gastroenterology",
    "published_at": "2026-10-28T00:00:00Z",
@@ -798,13 +798,13 @@
    "pmid": "42962929",
    "doi": "10.1016/j.jhep.2026.09.005",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42962929/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 70,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce8c14680fe7": {
    "title": "[How to support the mental health of older employees? Identification of psychosocial hazards and recommended directions for employer interventions].",
-   "title_zh": "",
+   "title_zh": "如何维护50岁以上年长员工的心理健康？工作环境中的心理社会危害识别及雇主干预推荐方向",
    "item_type": "guideline",
    "specialty_id": "psychiatry",
    "published_at": "2026-10-26T00:00:00Z",
@@ -814,13 +814,13 @@
    "pmid": "42954361",
    "doi": "10.13075/mp.5893.01750",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42954361/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "cef60a1548d3": {
    "title": "Clinical Practice Guidelines for Pleural Effusion and Bronchoalveolar Lavage Fluid-Based Circulating Tumor DNA Testing in Lung Cancer.",
-   "title_zh": "",
+   "title_zh": "肺癌中基于胸腔积液与支气管肺泡灌洗液的ctDNA检测临床实践指南",
    "item_type": "guideline",
    "specialty_id": "oncology",
    "published_at": "2026-10-08T00:00:00Z",
@@ -830,13 +830,13 @@
    "pmid": "42844226",
    "doi": "10.1126/scitranslmed.aat4921",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42844226/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 68,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce80b9ddf270": {
    "title": "Management of type 2 diabetes, 2026. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
-   "title_zh": "",
+   "title_zh": "2型糖尿病管理，2026：美国糖尿病协会（ADA）与欧洲糖尿病研究协会（EASD）共识报告",
    "item_type": "guideline",
    "specialty_id": "endocrinology",
    "published_at": "2026-10-02T00:00:00Z",
@@ -846,13 +846,13 @@
    "pmid": "42825923",
    "doi": "10.1111/dom.14451",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42825923/",
-   "evidence_value_score": 45,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 86,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce49885712d0": {
    "title": "The management of type 1 diabetes in adults. The updated 2026 consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
-   "title_zh": "",
+   "title_zh": "成人1型糖尿病管理：ADA与EASD 2026更新共识报告",
    "item_type": "guideline",
    "specialty_id": "endocrinology",
    "published_at": "2026-09-16T00:00:00Z",
@@ -862,9 +862,9 @@
    "pmid": "42747450",
    "doi": "10.1016/j.eprac.2020.09.012",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42747450/",
-   "evidence_value_score": 45,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 80,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "cea900d9ba60": {
    "title": "Capivasertib+Abiraterone as Treatment for Patients With Metastatic Hormone-sensitive Prostate Cancer and PTEN Deficiency",
@@ -884,7 +884,7 @@
   },
   "ce880b20400d": {
    "title": "2026 Updates to the Diagnosis and Treatment of Non-muscle Invasive Bladder Cancer: AUA/SUO Guideline.",
-   "title_zh": "",
+   "title_zh": "2026年非肌层浸润性膀胱癌诊治更新：AUA/SUO指南",
    "item_type": "guideline",
    "specialty_id": "oncology",
    "published_at": "2026-09-03T00:00:00Z",
@@ -894,13 +894,13 @@
    "pmid": "42689553",
    "doi": "10.1097/ju.0000000000005280",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42689553/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 78,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce6085e725b1": {
    "title": "Medical Therapy for Hormone Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Stage I to III Breast Cancer: ASCO Living Guideline, Version 2026.1.0.",
-   "title_zh": "",
+   "title_zh": "激素受体阳性、HER2阴性I–III期乳腺癌药物治疗：ASCO动态指南2026.1.0版",
    "item_type": "guideline",
    "specialty_id": "oncology",
    "published_at": "2026-08-26T00:00:00Z",
@@ -910,8 +910,8 @@
    "pmid": "42647767",
    "doi": "10.1200/jco-26-02034",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42647767/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
+   "evidence_value_score": 56,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   }
  }
