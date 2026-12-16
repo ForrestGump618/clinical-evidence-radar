@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T09:48:51Z",
+ "updated_at": "2026-12-16T09:50:44Z",
  "items": {
   "cee46598d845": {
    "title": "Johns Hopkins Medicine comments on its decision to adopt Micropos Medical's Raypilot® System",
@@ -383,6 +383,22 @@
    "doi": null,
    "url": "https://www.labiotech.eu/top-pharma-strategy/vertex-pipeline-strategy/",
    "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce7ea87dbc21": {
+   "title": "Don’t miss out",
+   "title_zh": "PharmaTimes 2027 国际临床研究者年度竞赛报名通知",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-15T11:20:15Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "PharmaTimes",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://pharmatimes.com/news/dont-miss-out/",
+   "evidence_value_score": 2,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
@@ -804,7 +820,7 @@
   },
   "ce1f70518d6a": {
    "title": "他汀吃了就浑身疼真是药物所致？",
-   "title_zh": "他汀吃了就浑身疼真是药物所致？（公众号科普解读）",
+   "title_zh": "他汀相关肌肉症状：15 个抱怨者中仅 1 人真正由药物引起（公众号解读）",
    "item_type": "commentary",
    "specialty_id": "cardiology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -814,7 +830,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530766&idx=2&sn=4b7272b614cad0cb72119b57d6958e37",
-   "evidence_value_score": 34,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
@@ -866,9 +882,57 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cefbb66e4bb9": {
+   "title": "Oruka hits ‘home run’ as psoriasis drug shows potential for once-yearly dosing",
+   "title_zh": "Oruka 银屑病药物显示每年一次给药潜力，公司市值突破 70 亿美元",
+   "item_type": "drug_news",
+   "specialty_id": "dermatology",
+   "published_at": "2026-12-14T20:05:00Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+   "evidence_value_score": 28,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce08d66cc8b9": {
+   "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
+   "title_zh": "Cabaletta 自体免疫细胞疗法在患者死亡后暂停试验",
+   "item_type": "drug_news",
+   "specialty_id": "immunology",
+   "published_at": "2026-12-14T17:13:00Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
+   "evidence_value_score": 24,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce1ee170515f": {
+   "title": "15 biotech companies we are betting on for 2027",
+   "title_zh": "Labiotech 评选：2027 年值得关注的 15 家生物科技公司",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-14T14:00:00Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "Labiotech",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.labiotech.eu/best-biotech/biotech-companies-to-watch-2027/",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce1ec78e50dc": {
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-   "title_zh": "药企付费采访“医生AI克隆体”用于市场研究（MIT Technology Review报道）",
+   "title_zh": "医生被支付 500 美元/小时以创建自身 AI 克隆体",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-14T10:00:00Z",
@@ -1236,7 +1300,7 @@
   },
   "ce804755a746": {
    "title": "Nature一作在线解读：全球医学知识来源的不平等性｜集智读书会特别活动",
-   "title_zh": "Nature研究解读：全球临床试验参与的不平等性（集智读书会）",
+   "title_zh": "Nature 一作解读：全球临床试验参与的不平等性（集智读书会特别活动）",
    "item_type": "commentary",
    "specialty_id": "immunology",
    "published_at": "2026-12-12T06:30:00Z",
@@ -1246,9 +1310,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247738956&idx=3&sn=c406b1c3a014805bf36224925432ef94",
-   "evidence_value_score": 38,
+   "evidence_value_score": 55,
    "clarity_level": "moderate",
-   "adds_new_evidence": "no"
+   "adds_new_evidence": "yes"
   },
   "cebaec639518": {
    "title": "[Management of community-acquired pneumonia in adults: 2026 clinical practice guidelines by the Chinese Thoracic Society].",
@@ -1298,9 +1362,25 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "ce23c8192435": {
+   "title": "SABCS 2026: trends and highlights of breast cancer research",
+   "title_zh": "SABCS 2026：乳腺癌研究趋势与亮点",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-11T14:00:00Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "Labiotech",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.labiotech.eu/trends-news/sabcs-2026-trends-and-highlights-breast-cancer-research/",
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ce22da9fb1fc": {
    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-   "title_zh": "AI正渗入试管婴儿流程，但证据尚不明（MIT Technology Review会议报道）",
+   "title_zh": "AI 正在渗入 IVF，但我们并不确定它是否真有帮助",
    "item_type": "commentary",
    "specialty_id": "obgyn",
    "published_at": "2026-12-11T10:00:00Z",
@@ -1310,7 +1390,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-   "evidence_value_score": 18,
+   "evidence_value_score": 20,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
@@ -1444,7 +1524,7 @@
   },
   "ce0dfdca2325": {
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-   "title_zh": "AlphaFold Kinome：绘制细胞内部信号传导网络",
+   "title_zh": "AlphaFold Kinome：绘制细胞内部信号传导的“线路图”",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-12-10T13:59:25Z",
@@ -1454,13 +1534,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-   "evidence_value_score": 12,
+   "evidence_value_score": 28,
    "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cef4812234d7": {
    "title": "MHRA approves taletrectinib (Taldroz) for the treatment of advanced lung cancer",
-   "title_zh": "MHRA批准taletrectinib（Taldroz）用于晚期肺癌治疗",
+   "title_zh": "MHRA 批准 taletrectinib（Taldroz）用于晚期肺癌治疗",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-12-10T12:43:50Z",
@@ -1470,13 +1550,45 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-approves-taletrectinib-taldroz-for-the-treatment-of-advanced-lung-cancer",
-   "evidence_value_score": 35,
+   "evidence_value_score": 60,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce1543358dba": {
+   "title": "Valkai secures over $250m to expedite research and product development",
+   "title_zh": "Valkai 完成超过 2.5 亿美元融资，以加速研发与产品开发",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-10T10:54:26Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/valkai-secures-over-250m-to-expedite-research/",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "cebc7bba859f": {
+   "title": "Sobi signs $4.4bn siRNA licensing pact with Suzhou Ribo",
+   "title_zh": "Sobi与苏州瑞博签署44亿美元siRNA授权合作",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-10T10:45:45Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/sobi-signs-4-4bn-sirna-licensing-pact-with-suzhou-ribo/",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cea3871738ec": {
    "title": "【答疑解惑】第二类多联检体外诊断试剂注册申报常见问题解答",
-   "title_zh": "第二类多联检体外诊断试剂注册申报常见问题解答（上海器审）",
+   "title_zh": "上海器审：第二类多联检体外诊断试剂注册申报常见问题解答",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-10T10:40:00Z",
@@ -1486,9 +1598,41 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490877&idx=2&sn=c2594a85780ee4da3349650c0cb29567",
-   "evidence_value_score": 30,
+   "evidence_value_score": 38,
    "clarity_level": "clear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce34489cd173": {
+   "title": "Safe casino play: account protection and payment features to check",
+   "title_zh": "“安全博彩”账户保护与支付功能指南（非医疗内容）",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-10T10:12:16Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/public/safe-casino-play-account-protection-and-payment-features-to-check/",
+   "evidence_value_score": 0,
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ced48d2bb12b": {
+   "title": "GENFIT advances GNS561 after positive trial data",
+   "title_zh": "GENFIT基于阳性试验数据推进GNS561",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-10T09:26:31Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "PharmaTimes",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://pharmatimes.com/news/genfit-advances-gns561-after-positive-trial-data/",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "cea4abd67e00": {
    "title": "[Expert consensus on the diagnosis and treatment of Kabuki syndrome (2026 Edition)].",
@@ -1582,8 +1726,24 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530737&idx=1&sn=c9411c0af4ea14d910613aecf57404c6",
-   "evidence_value_score": 25,
+   "evidence_value_score": 15,
    "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce7dd5ba0b4b": {
+   "title": "Evogene expands University of Toronto cancer research partnership",
+   "title_zh": "Evogene 扩大与多伦多大学的癌症研究合作",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-09T10:45:00Z",
+   "first_seen_at": "2026-12-16T09:50:44Z",
+   "organization": "PharmaTimes",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://pharmatimes.com/news/evogene-expands-university-of-toronto-cancer-research-partnership/",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ceec42819151": {
@@ -1668,7 +1828,7 @@
   },
   "ce20d6134f39": {
    "title": "New MHRA guideline on use of real world data external control arms in clinical trials",
-   "title_zh": "MHRA发布关于在临床试验中使用真实世界数据构建外部对照臂的新指南",
+   "title_zh": "MHRA 发布关于在临床试验中使用真实世界数据构建外部对照臂的新指南",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-08T12:33:12Z",
@@ -1678,9 +1838,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/new-mhra-guideline-on-use-of-real-world-data-external-control-arms-in-clinical-trials",
-   "evidence_value_score": 45,
+   "evidence_value_score": 65,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ced8e72d082b": {
    "title": "[Expert consensus on percutaneous coronary intervention in patients with coronary artery disease complicated by platelet abnormalities (2026 edition)].",
@@ -1716,7 +1876,7 @@
   },
   "ce408098bfd9": {
    "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
-   "title_zh": "面向个体化细胞治疗的机器人制造（批量为1）——Multiply Labs的Fred Parietti访谈",
+   "title_zh": "面向“批量=1”的个体化细胞治疗机器人——Multiply Labs 的 Fred Parietti",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-12-07T22:44:03Z",
@@ -1726,13 +1886,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://latent.space/p/multiply/",
-   "evidence_value_score": 10,
+   "evidence_value_score": 8,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "ce7db3316bb5": {
    "title": "Statement on Drug Safety Update for progestogen containing medicines",
-   "title_zh": "MHRA就含孕激素类药品的药物安全性更新发表声明",
+   "title_zh": "MHRA就含孕激素药品安全性更新发表声明",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-07T14:17:20Z",
@@ -1742,13 +1902,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/statement-on-drug-safety-update-for-progestogen-containing-medicines",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 28,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ced0547e42c5": {
    "title": "科学前沿：量化科学、技术、商业与药物领域中的⽹络脱离动⼒学",
-   "title_zh": "集智俱乐部解读：科学、技术、商业与药物领域网络脱离动力学的量化研究",
+   "title_zh": "集智俱乐部解读：量化科学、技术、商业与药物领域中的网络脱离动力学",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-12-07T06:30:00Z",
@@ -1758,7 +1918,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247738756&idx=1&sn=8ae06f1ea2032d5d2b3a597625cafe38",
-   "evidence_value_score": 28,
+   "evidence_value_score": 22,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
@@ -1796,7 +1956,7 @@
   },
   "ced37fba46ed": {
    "title": "Here’s how AI is hijacking the drug industry from the inside",
-   "title_zh": "AI 正在从内部“劫持”制药业？MIT Technology Review 评论",
+   "title_zh": "MIT Technology Review评论：AI如何从内部“劫持”制药业",
    "item_type": "commentary",
    "specialty_id": "infectious",
    "published_at": "2026-12-04T10:00:00Z",
@@ -1812,7 +1972,7 @@
   },
   "cec163dd7506": {
    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-   "title_zh": "NVIDIA 高管 Rory Kelleher：医疗场景中的 AI 智能体走向床旁与实验室",
+   "title_zh": "NVIDIA的Rory Kelleher：医疗场景中AI智能体走向床旁与实验台",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-03T16:00:33Z",
@@ -1823,7 +1983,7 @@
    "doi": null,
    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
    "evidence_value_score": 10,
-   "clarity_level": "pending",
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "ce1f807d862c": {
@@ -1860,7 +2020,7 @@
   },
   "ce123a12fd68": {
    "title": "Are you accidentally doubling up on your cold and flu medicines?",
-   "title_zh": "英国 MHRA 提示：是否在不知不觉中重复服用感冒和流感药物？",
+   "title_zh": "",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-02T09:00:01Z",
@@ -1870,9 +2030,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
-   "evidence_value_score": 38,
+   "evidence_value_score": 50,
    "clarity_level": "moderate",
-   "adds_new_evidence": "no"
+   "adds_new_evidence": "uncertain"
   },
   "ce84035a33a7": {
    "title": "Current state of knowledge on the epidemiology, aetiology, diagnosis, and management of heart involvement in eosinophilia. A Clinical Consensus Statement of the ESC Working Group on Myocardial & Pericardial Diseases.",
@@ -1892,7 +2052,7 @@
   },
   "ced5234be4e7": {
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "title_zh": "CellGemma：预测细胞反应以加速癌症研究（Google DeepMind）",
+   "title_zh": "",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-01T17:01:46Z",
@@ -1902,8 +2062,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "evidence_value_score": 8,
-   "clarity_level": "unclear",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce41eb3afb4a": {
@@ -1940,7 +2100,7 @@
   },
   "ce2565ffd43b": {
    "title": "MHRA approves zanidatamab (Ziihera) for the treatment of gastroesophageal cancer",
-   "title_zh": "MHRA批准zanidatamab（Ziihera）用于胃食管癌治疗（现有授权变更）",
+   "title_zh": "",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-11-27T15:41:22Z",
@@ -1950,13 +2110,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
-   "evidence_value_score": 32,
+   "evidence_value_score": 50,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce6979e6a169": {
    "title": "MHRA approves linvoseltamab to treat adults with multiple myeloma",
-   "title_zh": "MHRA批准linvoseltamab（Lynozyfic）治疗成人多发性骨髓瘤",
+   "title_zh": "",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-11-27T14:26:03Z",
@@ -1966,13 +2126,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
-   "evidence_value_score": 30,
+   "evidence_value_score": 50,
    "clarity_level": "moderate",
-   "adds_new_evidence": "no"
+   "adds_new_evidence": "uncertain"
   },
   "cebefd689f41": {
    "title": "【答疑解惑】如何做好生产质量管理体系提升？器审小编带您划重点（五）",
-   "title_zh": "上海器审公众号解读化妆品生产质量管理体系提升与整改常见问题",
+   "title_zh": "",
    "item_type": "commentary",
    "specialty_id": "public_health",
    "published_at": "2026-11-27T02:15:00Z",
@@ -1982,9 +2142,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490820&idx=1&sn=cdf67dc5007960a851e99a9e132f2a32",
-   "evidence_value_score": 8,
-   "clarity_level": "clear",
-   "adds_new_evidence": "no"
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "cec2f9dbbc67": {
    "title": "PSMAcTION: A phase II/III, open-label, international, multi-center, randomized study of AAA817 versus standard of care in the treatment of adult participants with PSMA-positive metastatic castration-resistant prostate cancer who progressed on or after [177Lu]Lu-PSMA targeted therapy.",
@@ -2020,7 +2180,7 @@
   },
   "ce31ab98953a": {
    "title": "MHRA authorises obicetrapib and ezetimibe for adults with high cholesterol when current treatments are insufficient",
-   "title_zh": "MHRA批准obicetrapib联合ezetimibe用于现有治疗不足的高胆固醇成人患者",
+   "title_zh": "",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-11-26T12:23:39Z",
@@ -2030,13 +2190,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-authorises-obicetrapib-and-ezetimibe-for-adults-with-high-cholesterol-when-current-treatments-are-insufficient",
-   "evidence_value_score": 28,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "no"
+   "evidence_value_score": 50,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce3b1269c568": {
    "title": "【指南文件】医用强脉冲光与激光设备生产环节风险清单和核查指南",
-   "title_zh": "上海器审发布《医用强脉冲光与激光设备生产环节风险清单和核查指南》",
+   "title_zh": "",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-11-26T11:00:00Z",
@@ -2046,9 +2206,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490812&idx=1&sn=ebe3c531e059fcfc06c8b40ff5d34de1",
-   "evidence_value_score": 32,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
-   "adds_new_evidence": "no"
+   "adds_new_evidence": "uncertain"
   },
   "ce17f46f5bd9": {
    "title": "A Multicenter, Randomized, Double-blind, Phase 2/3 Study of Ficerafusp Alfa (BCA101) or Placebo in Combination with Pembrolizumab for First-Line Treatment of PD-L1-positive, Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma (FORTIFI-HN01).",
@@ -2132,7 +2292,7 @@
   },
   "ceb64fa8f843": {
    "title": "【器审科普小课堂】解码黑科技：脑机接口技术在临床上可以做什么",
-   "title_zh": "上海器审科普：脑机接口技术在临床上的应用方向与监管边界",
+   "title_zh": "",
    "item_type": "commentary",
    "specialty_id": "neurology",
    "published_at": "2026-11-13T08:30:00Z",
@@ -2142,13 +2302,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490768&idx=1&sn=3d996bdeed7ecb4714c0095550abf1f8",
-   "evidence_value_score": 28,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "no"
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce8f9d1fc21f": {
    "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-   "title_zh": "利用可穿戴设备进行心血管-肾脏-代谢（CKM）风险分层并实施个性化指导",
+   "title_zh": "",
    "item_type": "commentary",
    "specialty_id": "nephrology",
    "published_at": "2026-11-11T19:54:00Z",
@@ -2158,13 +2318,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-   "evidence_value_score": 12,
-   "clarity_level": "pending",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce9ef3a9187a": {
    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "title_zh": "AlphaGenome 2：解析细胞如何读取DNA以更好理解疾病",
+   "title_zh": "",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-11-11T15:00:15Z",
@@ -2174,8 +2334,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "evidence_value_score": 15,
-   "clarity_level": "pending",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce8921eac1fc": {
