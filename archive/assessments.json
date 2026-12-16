@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T17:30:23Z",
+"updated_at": "2026-12-16T17:50:23Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6664,6 +6664,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T17:30:23Z"
+}
+},
+"ce7301e63cdb": {
+"hash": "44269f9e2428af2c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "美国生活方式医学会宣布斯坦福医师、研究者兼厨师 Michelle Hauser 博士出任主席",
+"summary_zh": "这是一则企业/学会新闻稿，报道美国生活方式医学会（ACLM）任命斯坦福大学医师兼研究者 Michelle Hauser 博士担任主席。内容为人事任命信息，未涉及任何临床研究数据、疗效结果或指南推荐。",
+"clarity_level": "pending",
+"clarity_reason_zh": "信息仅为人事任命公告，无临床问题、无结局指标、无推荐意见，无法判断任何结果或推荐的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 1,
+"evidence_value_reason_zh": "学会人事公告属于组织资讯，不包含研究设计、样本、结局或系统评价信息，对临床实践证据链无贡献。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为组织人事新闻，未提供任何新增的临床或流行病学数据，相对于既有标准治疗与既往证据无新增循证证据。",
+"key_points": [
+"ACLM 宣布 Michelle Hauser 博士（斯坦福医师、研究者兼厨师）出任主席",
+"内容为机构人事公告，无临床数据或指南推荐",
+"来源为 PR Newswire 新闻稿，属二手资讯"
+],
+"limitations": [
+"企业/学会新闻稿性质，未经同行评议",
+"无研究设计、样本量、结局指标等可评估证据要素",
+"不能作为临床决策或处方依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T17:50:23Z"
 }
 }
 }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T17:40:15Z",
+ "updated_at": "2026-12-16T17:50:17Z",
  "items": {
+  "ce7301e63cdb": {
+   "title": "American College of Lifestyle Medicine announces Stanford physician, researcher and chef Dr. Michelle Hauser as president",
+   "title_zh": "美国生活方式医学会宣布斯坦福医师、研究者兼厨师 Michelle Hauser 博士出任主席",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T17:42:00Z",
+   "first_seen_at": "2026-12-16T17:50:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/american-college-of-lifestyle-medicine-announces-stanford-physician-researcher-and-chef-dr-michelle-hauser-as-president-302969603.html",
+   "evidence_value_score": 1,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce68c1bc9e3e": {
    "title": "/C O R R E C T I O N - Association of Cancer Care Centers (ACCC)/",
    "title_zh": "更正声明：美国社区癌症中心协会（ACCC）、AACI 与 ASTCT 发布“尽早且反复转诊”新闻稿的修订版",
