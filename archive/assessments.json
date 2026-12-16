@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T13:00:29Z",
+"updated_at": "2026-12-16T13:10:25Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -4900,6 +4900,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T13:00:29Z"
+}
+},
+"ce798f4d9920": {
+"hash": "d6ea8bce797e4688",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "【已撤回】礼来 Foundayo（orforglipron）欧盟获批新闻稿被声明作废",
+"summary_zh": "该条为 PR Newswire 发布的撤回声明，称此前一日发布的“欧盟委员会批准礼来 Foundayo（orforglipron）—首个非肽类、每日一次口服 GLP-1 减重/2型糖尿病药物”新闻稿系误发并应予以忽略。所输入信息未提供任何试验数据、审批文号或监管机构原始文件可供核实。因此本条不能作为 orforglipron 在欧盟获批或具有疗效的证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容本身是一条撤回/作废声明，未包含获批状态、适应症细节或任何疗效安全性结果，无法据此判断药物审批或临床结论是否成立。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "属于被撤回的企业新闻稿线索，无原始试验数据、无监管批件原文，不构成可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "撤回声明本身不新增任何临床或监管证据；如确需确认 orforglipron 的审批与疗效，应以 EMA 官方批准文件及 orforglipron 关键 III 期（如减重、降糖）同行评议全文为准。",
+"key_points": [
+"该新闻稿已被发布方声明撤回，要求不予理会",
+"未提供任何疗效、安全性或监管审批原始信息",
+"不能据此认定 orforglipron 在欧盟获批或有效"
+],
+"limitations": [
+"发布方仅说明误发或含错误，未说明具体原因与涉及内容",
+"缺乏 EMA 官方文件或试验全文交叉验证",
+"企业新闻稿属二手信息，本身不等同于循证证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:10:25Z"
+}
+},
+"ce5b376a7a77": {
+"hash": "c36d61c3af3eb4ba",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI 生物技术公司 Terray Therapeutics 完成 1.57 亿美元 C 轮融资",
+"summary_zh": "Endpoints News 报道，Terray Therapeutics 完成 1.57 亿美元 C 轮融资，投资方包括 Nvidia、Jane Street 等。公司主打镍片大小的化学芯片，可同时测量数百万分子，并计划于明年将其技术推进至临床阶段。该报道属于产业融资资讯，未披露任何候选药物的临床前或临床数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅描述融资规模、投资方与技术平台概念，未提供适应症、候选分子、试验设计或任何结果数据，临床结果明确性无从判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 4,
+"evidence_value_reason_zh": "融资新闻属产业/资本信息，与疗效或安全性证据无关，不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "融资与技术平台介绍不改变任何治疗标准或既往证据体；即便其技术明年进入临床，也需待正式注册与同行评议结果发布后才可能形成新证据。",
+"key_points": [
+"完成 1.57 亿美元 C 轮融资，投资方含 Nvidia、Jane Street",
+"核心为可高通量测量数百万分子的化学芯片平台",
+"计划明年将技术推进至临床阶段，尚无临床数据"
+],
+"limitations": [
+"无候选药物、适应症及临床前/临床数据",
+"信息来源于媒体报道，非同行评议论文或监管文件",
+"技术平台的“进入临床”计划存在不确定性，需关注后续注册与试验结果"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:10:25Z"
 }
 }
 }

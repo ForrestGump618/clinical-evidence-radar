@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T13:00:17Z",
+ "updated_at": "2026-12-16T13:10:13Z",
  "items": {
+  "ce798f4d9920": {
+   "title": "/D I S R E G A R D - Eli Lilly and Company/",
+   "title_zh": "【已撤回】礼来 Foundayo（orforglipron）欧盟获批新闻稿被声明作废",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-16T13:06:00Z",
+   "first_seen_at": "2026-12-16T13:10:13Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/d-i-s-r-e-g-a-r-d--eli-lilly-and-company-302969285.html",
+   "evidence_value_score": 3,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce5b376a7a77": {
+   "title": "AI bio Terray raises $157M Series C from Nvidia, Jane Street",
+   "title_zh": "AI 生物技术公司 Terray Therapeutics 完成 1.57 亿美元 C 轮融资",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T13:00:24Z",
+   "first_seen_at": "2026-12-16T13:10:13Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/ai-bio-terray-raises-157m-series-c-from-nvidia-jane-street/",
+   "evidence_value_score": 4,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce1eee1fa45b": {
    "title": "ObvioGo Brings Critical Decentralized Trial Capabilities to Oracle Clinical One",
    "title_zh": "ObvioGo 为 Oracle Clinical One 平台引入去中心化临床试验（DCT）关键能力",
