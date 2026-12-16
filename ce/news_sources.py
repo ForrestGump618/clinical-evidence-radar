@@ -212,7 +212,7 @@ def _collect_group(feeds: list[dict[str, Any]], now: datetime, group_id: str, to
         key = row["external_id"]
         if key not in dedup or len(row["abstract"]) > len(dedup[key]["abstract"]):
             dedup[key] = row
-    rows = sorted(dedup.values(), key=lambda x: x["published_at"], reverse=True)[:total_limit]
+    rows = sorted(dedup.values(), key=lambda x: x["published_at"], reverse=True)
     # Some PR feeds publish the same release under more than one URL.
     unique: list[dict[str, Any]] = []
     seen_titles: set[str] = set()
@@ -222,7 +222,27 @@ def _collect_group(feeds: list[dict[str, Any]], now: datetime, group_id: str, to
             continue
         seen_titles.add(title_key)
         unique.append(row)
-    return unique
+    # Round-robin across feeds, then sort by date: a high-volume wire feed
+    # must not crowd official companies, smaller regulators or boutique blogs
+    # out of the snapshot.
+    buckets: dict[str, list[dict[str, Any]]] = {}
+    for row in unique:
+        fid = str((row.get("meta") or {}).get("feed_id") or row.get("source_name") or "")
+        buckets.setdefault(fid, []).append(row)
+    for bucket in buckets.values():
+        bucket.sort(key=lambda x: x["published_at"], reverse=True)
+    selected: list[dict[str, Any]] = []
+    while len(selected) < total_limit:
+        progressed = False
+        for feed in feeds:
+            bucket = buckets.get(feed["id"]) or []
+            if bucket and len(selected) < total_limit:
+                selected.append(bucket.pop(0))
+                progressed = True
+        if not progressed:
+            break
+    selected.sort(key=lambda x: x["published_at"], reverse=True)
+    return selected
 
 
 def collect_pharma_news(session, now: datetime) -> list[dict[str, Any]]:
