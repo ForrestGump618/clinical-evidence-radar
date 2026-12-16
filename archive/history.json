@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T16:00:19Z",
+ "updated_at": "2026-12-16T16:10:16Z",
  "items": {
   "ceae0c354ba6": {
    "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
@@ -372,9 +372,9 @@
   },
   "ceef5ff87251": {
    "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
-   "title_zh": "Alkermes称食欲素药物改善特发性嗜睡症日间嗜睡，已准备进入III期",
+   "title_zh": "Alkermes称其orexin药物在特发性嗜睡中减轻嗜睡，已具备III期条件",
    "item_type": "drug_news",
-   "specialty_id": "neurology",
+   "specialty_id": "general",
    "published_at": "2026-12-16T12:02:53Z",
    "first_seen_at": "2026-12-16T12:10:24Z",
    "organization": "Endpoints News",
@@ -382,7 +382,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://endpoints.news/alkermes-says-it-is-phase-3-ready-as-orexin-drug-cuts-sleepiness-in-idiopathic-hypersomnia/",
-   "evidence_value_score": 18,
+   "evidence_value_score": 15,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
@@ -993,6 +993,22 @@
    "evidence_value_score": 16,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce33b6120e5a": {
+   "title": "ASH 2026: Chemotherapy-Free Regimen Demonstrates Improved Survival in Relapsed or Refractory Follicular Lymphoma",
+   "title_zh": "ASH 2026：无化疗方案在复发/难治性滤泡性淋巴瘤中改善生存结局",
+   "item_type": "conference",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-16T16:10:16Z",
+   "organization": "American Society of Hematology",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://ascopost.com/articles/2026/12-december/chemotherapy-free-regimen-demonstrates-improved-survival-in-relapsed-or-refractory-follicular-lymphoma/",
+   "evidence_value_score": 78,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ce31ec0d1a7c": {
    "title": "Clinical Trial of TQA3605 Tablet in Combination With Nucleos(t)Ide Analogues(NAs) Versus NAs Alone for the Treatment of Patients With Chronic Hepatitis B Virus Infection Who Have Undergone Treatment and Exhibit Low Viral Load or Poor Response",

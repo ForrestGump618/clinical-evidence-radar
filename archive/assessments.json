@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T16:00:30Z",
+"updated_at": "2026-12-16T16:10:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -4791,31 +4791,31 @@
 }
 },
 "ceef5ff87251": {
-"hash": "e53ef9cd68a3d5fc",
+"hash": "c20399c790bda62f",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Alkermes称食欲素药物改善特发性嗜睡症日间嗜睡，已准备进入III期",
-"summary_zh": "Alkermes宣布其食欲素2受体激动剂alixorexton在特发性嗜睡症中减少过度日间嗜睡，并计划明年启动III期试验。该报道是企业公告，未提供样本量、效应量、安全性或统计结果。",
+"title_zh": "Alkermes称其orexin药物在特发性嗜睡中减轻嗜睡，已具备III期条件",
+"summary_zh": "Alkermes宣布其orexin 2受体激动剂alixorexton在慢性睡眠障碍研究中降低日间过度嗜睡，并称支持明年启动III期试验。该信息来自企业资讯，未披露样本量、效应量、统计显著性及安全性数据。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅为企业新闻稿转述，无具体试验数据、置信区间或统计检验，无法判断疗效明确性。",
+"clarity_reason_zh": "仅有企业公告性描述，缺少具体疗效数值、样本量、终点定义和安全性信息，无法判断结果明确性。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 18,
-"evidence_value_reason_zh": "缺乏同行评议全文和可核查的疗效/安全性数据，仅能提示研发方向，不足以形成循证结论。",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属于药企资讯/二手线索，非同行评议原始研究报告，未提供可核查的试验数据，不能作为循证依据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "企业公告未提供可验证的原始数据，不能视为相对现有标准治疗新增的循证医学证据。",
+"new_evidence_reason_zh": "未展示可核查的原始试验结果，仅说明研发进展，不构成新增循证医学证据。",
 "key_points": [
-"alixorexton为食欲素2受体激动剂，适应症为特发性嗜睡症。",
-"公司称日间嗜睡改善并支持明年进入III期。",
-"未公布样本量、效应量及安全性细节。"
+"候选药为orexin 2受体激动剂alixorexton",
+"公司称在慢性睡眠障碍研究中降低日间过度嗜睡",
+"计划于明年启动III期试验，但未披露具体数据"
 ],
 "limitations": [
-"信息来源为企业新闻稿，未经完整同行评议。",
-"无具体疗效和安全性数据，无法评估临床意义。",
-"III期尚未启动，结果存在不确定性。"
+"企业新闻稿属于二手线索，非同行评议全文",
+"缺少样本量、效应量、统计显著性和安全性数据",
+"无法核对试验设计、研究人群和终点定义"
 ],
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T12:10:41Z"
+"assessed_at": "2026-12-16T16:10:31Z"
 }
 },
 "ce9244099662": {
@@ -6244,6 +6244,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T16:00:30Z"
+}
+},
+"ce33b6120e5a": {
+"hash": "915aff8e643c6d07",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：无化疗方案在复发/难治性滤泡性淋巴瘤中改善生存结局",
+"summary_zh": "III期CELESTIMO试验在ASH 2026报告，复发/难治性滤泡性淋巴瘤患者接受mosunetuzumab联合lenalidomide后，疾病进展或死亡风险较rituximab联合lenalidomide对照组降低约30%。该结果为无化疗组合提供了新的III期对照证据，但仅有会议报告，缺少完整统计与安全性细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报告给出了明确方向和约30%的风险降低，但未提供HR置信区间、P值、样本量、随访时长及安全性数据，明确性有限。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "随机III期试验、对照设置合理，且为无化疗方案，可能影响复发/难治性滤泡性淋巴瘤的治疗选择；但会议摘要尚未经完整同行评议全文验证。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了新的III期随机对照数据，比较mosunetuzumab联合lenalidomide与rituximab联合lenalidomide，属于新增循证证据。",
+"key_points": [
+"CELESTIMO为III期试验，人群为复发/难治性滤泡性淋巴瘤",
+"mosunetuzumab联合lenalidomide较rituximab联合lenalidomide使疾病进展或死亡风险降低约30%",
+"方案为无化疗组合，但会议报告缺少完整统计和安全性数据"
+],
+"limitations": [
+"仅为ASH会议报告，未经完整同行评议全文验证",
+"缺少HR置信区间、P值、样本量、随访时长和安全性细节",
+"不能据此作为最终处方依据，需等待全文或监管审评资料"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T16:10:31Z"
 }
 }
 }
