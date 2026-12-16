@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T18:20:53Z",
+ "updated_at": "2026-12-16T18:30:15Z",
  "items": {
   "ce7301e63cdb": {
    "title": "American College of Lifestyle Medicine announces Stanford physician, researcher and chef Dr. Michelle Hauser as president",
@@ -212,7 +212,7 @@
   },
   "cea1de9312e0": {
    "title": "Xenon soars on late-stage depression win despite high dropout rate",
-   "title_zh": "Xenon股价大涨：azetukalner抑郁症后期试验获阳性结果，但脱落率偏高",
+   "title_zh": "Xenon 因 azetukalner 晚期抑郁症试验成功而股价大涨，但脱落率较高",
    "item_type": "drug_news",
    "specialty_id": "psychiatry",
    "published_at": "2026-12-16T16:14:57Z",
@@ -222,8 +222,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
-   "evidence_value_score": 35,
-   "clarity_level": "unclear",
+   "evidence_value_score": 20,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ceae0c354ba6": {
