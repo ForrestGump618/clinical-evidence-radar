@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T12:10:41Z",
+"updated_at": "2026-12-16T12:15:18Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -4844,6 +4844,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T12:10:41Z"
+}
+},
+"cedc14afcc0d": {
+"hash": "b0a9f1f4a8158c2f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SIM0500 在 6L+ RRMM 的 I 期剂量递增数据于 2026 ASH 口头报告，显示 ORR>90%",
+"summary_zh": "先声再明（Simcere Zaiming）通过新闻稿宣布，新型三特异性 T 细胞衔接器 SIM0500 的全球首次人体（first-in-human）I 期研究剂量递增阶段初步数据，已在 2026 ASH 年会口头报告。新闻稿称，该研究针对既往多线治疗（6L+）复发/难治性多发性骨髓瘤（RRMM），客观缓解率（ORR）>90%。目前只有企业新闻稿和会议报告披露，没有提供总样本量、各剂量水平、缓解持续时间或安全性细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有企业新闻稿转述的会议摘要，ORR>90% 没有分母、剂量分层、随访时长和安全性数据，也未提供完整会议摘要或同行评议全文，属于高度概括的初步结果。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "这是全新三特异性 T 细胞衔接器的首次人体 I 期剂量递增研究，样本小、无对照，仅报告早期缓解信号；虽来自 ASH 口头报告，但未经完整同行评议全文验证，循证价值限于假设生成和早期信号。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "对 SIM0500 这一新靶点、新结构药物而言，属首次人体早期数据，提示可能有新疗效信号；但 I 期剂量递增、企业新闻稿披露、缺少安全性和持久性数据，尚不足以构成相对于现有标准治疗的可靠新增循证证据。",
+"key_points": [
+"SIM0500 是新型三特异性 T 细胞衔接器，用于 6L+ RRMM 的全球首次人体 I 期研究。",
+"企业新闻稿称剂量递增阶段 ORR>90%，该研究已在 2026 ASH 口头报告。",
+"信息仅来自新闻稿和会议摘要，缺少样本量、剂量、缓解持续时间和安全性细节。"
+],
+"limitations": [
+"来源是企业新闻稿（PR Newswire），未提供同行评议全文或完整会议摘要。",
+"I 期剂量递增设计、样本量小、无对照，无法评估持久缓解与安全性特征。",
+"6L+ 重度经治人群和单臂早期数据不能外推至更早期线数或标准治疗比较。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T12:15:18Z"
 }
 }
 }

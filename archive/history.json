@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T12:10:24Z",
+ "updated_at": "2026-12-16T12:15:09Z",
  "items": {
+  "cedc14afcc0d": {
+   "title": "SIM0500 Phase I Dose Escalation Data in 6L+ RRMM Presented in an Oral Session at 2026 ASH Annual Meeting, Demonstrating an ORR of >90%",
+   "title_zh": "SIM0500 在 6L+ RRMM 的 I 期剂量递增数据于 2026 ASH 口头报告，显示 ORR>90%",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T12:11:00Z",
+   "first_seen_at": "2026-12-16T12:15:09Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/sim0500-phase-i-dose-escalation-data-in-6l-rrmm-presented-in-an-oral-session-at-2026-ash-annual-meeting-demonstrating-an-orr-of-90-302969229.html",
+   "evidence_value_score": 38,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ceef5ff87251": {
    "title": "Alkermes says it is Phase 3-ready as orexin drug cuts sleepiness in idiopathic hypersomnia",
    "title_zh": "Alkermes称食欲素药物改善特发性嗜睡症日间嗜睡，已准备进入III期",
