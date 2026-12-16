@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T16:10:31Z",
+"updated_at": "2026-12-16T16:20:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6272,6 +6272,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T16:10:31Z"
+}
+},
+"cea1de9312e0": {
+"hash": "84bfb9715d469caf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Xenon股价大涨：azetukalner抑郁症后期试验获阳性结果，但脱落率偏高",
+"summary_zh": "Endpoints News报道，Xenon Pharmaceuticals的钾通道开放剂azetukalner在抑郁症后期（3期）试验中取得阳性顶线结果。报道称这一结果“罕见且出乎意料”，公司可能据此提交上市申请，但同时提示试验脱落率较高。报道未披露具体效应量、样本量或统计学细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该消息仅描述为“后期试验成功”，但未给出主要终点定义、效应量、样本量、p值或脱落率具体数字；且提到脱落率偏高，可能影响结果稳健性，目前无法判断临床意义的明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "这是企业公告经媒体转述的顶线结果，机制（Kv7钾通道开放剂）在抑郁症中具有新颖性，若后续完整数据证实，可能成为增量证据；但仅有新闻稿层面信息，缺乏可核验的同行评议数据，循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "潜在的新3期试验结果可能补充现有证据，但本条只是企业公告与媒体报道，不构成可评价的新增循证证据；需待完整结果发表或监管审评文件披露后才能判断。",
+"key_points": [
+"azetukalner（Kv7钾通道开放剂）在抑郁症3期试验获阳性顶线结果，属该领域少见的后期成功",
+"公司可能依据该数据直接申报，无需额外试验",
+"报道明确提示脱落率偏高，具体数据与统计学细节未公开"
+],
+"limitations": [
+"信息来源为企业公告/媒体报道，未经完整同行评议全文验证",
+"缺失主要终点、效应量、样本量、统计学显著性与脱落率具体数值",
+"高脱落率可能影响结果解释与外部可推广性，需完整数据确认"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T16:20:29Z"
 }
 }
 }

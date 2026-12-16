@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T16:10:16Z",
+ "updated_at": "2026-12-16T16:20:19Z",
  "items": {
+  "cea1de9312e0": {
+   "title": "Xenon soars on late-stage depression win despite high dropout rate",
+   "title_zh": "Xenon股价大涨：azetukalner抑郁症后期试验获阳性结果，但脱落率偏高",
+   "item_type": "drug_news",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-16T16:14:57Z",
+   "first_seen_at": "2026-12-16T16:20:19Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/xenon-soars-on-late-stage-depression-win-despite-high-dropout-rate/",
+   "evidence_value_score": 35,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ceae0c354ba6": {
    "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
    "title_zh": "Harmony以5.85亿美元预付款收购Neurelis并获商业化癫痫药物",
