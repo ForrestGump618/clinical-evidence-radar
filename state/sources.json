@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-16T09:40:13Z",
+"updated_at": "2026-12-16T09:46:28Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -10,10 +10,10 @@
 "status": "ok",
 "fetched": 18,
 "error": "",
-"duration_ms": 111,
+"duration_ms": 346,
 "count": 18,
 "retained": 18,
-"last_success_at": "2026-12-16T09:40:13Z"
+"last_success_at": "2026-12-16T09:46:28Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -24,10 +24,10 @@
 "status": "ok",
 "fetched": 10,
 "error": "",
-"duration_ms": 117,
+"duration_ms": 278,
 "count": 10,
 "retained": 10,
-"last_success_at": "2026-12-16T09:40:13Z"
+"last_success_at": "2026-12-16T09:46:28Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -38,10 +38,10 @@
 "status": "ok",
 "fetched": 18,
 "error": "",
-"duration_ms": 570,
+"duration_ms": 3083,
 "count": 18,
 "retained": 18,
-"last_success_at": "2026-12-16T09:40:13Z"
+"last_success_at": "2026-12-16T09:46:28Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -52,10 +52,10 @@
 "status": "ok",
 "fetched": 18,
 "error": "",
-"duration_ms": 2545,
+"duration_ms": 654,
 "count": 18,
 "retained": 11,
-"last_success_at": "2026-12-16T09:40:13Z"
+"last_success_at": "2026-12-16T09:46:28Z"
 },
 {
 "id": "ctis_trials",
@@ -66,10 +66,10 @@
 "status": "ok",
 "fetched": 10,
 "error": "",
-"duration_ms": 1328,
+"duration_ms": 2184,
 "count": 10,
 "retained": 10,
-"last_success_at": "2026-12-16T09:40:13Z"
+"last_success_at": "2026-12-16T09:46:28Z"
 },
 {
 "id": "ctgov_china",
@@ -80,10 +80,10 @@
 "status": "ok",
 "fetched": 10,
 "error": "",
-"duration_ms": 108,
+"duration_ms": 268,
 "count": 10,
 "retained": 7,
-"last_success_at": "2026-12-16T09:40:13Z"
+"last_success_at": "2026-12-16T09:46:28Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -94,10 +94,10 @@
 "status": "ok",
 "fetched": 10,
 "error": "",
-"duration_ms": 2369,
+"duration_ms": 2590,
 "count": 10,
 "retained": 7,
-"last_success_at": "2026-12-16T09:40:13Z"
+"last_success_at": "2026-12-16T09:46:28Z"
 },
 {
 "id": "asco_post_conferences",
@@ -108,10 +108,66 @@
 "status": "ok",
 "fetched": 21,
 "error": "",
-"duration_ms": 73,
+"duration_ms": 318,
 "count": 21,
 "retained": 21,
-"last_success_at": "2026-12-16T09:40:13Z"
+"last_success_at": "2026-12-16T09:46:28Z"
+},
+{
+"id": "pharma_news",
+"name": "药企与产业资讯",
+"kind": "industry_news",
+"homepage": "https://www.astrazeneca.com/media-centre.html",
+"method": "公开 RSS：AstraZeneca 官方新闻中心、PR Newswire Health、Endpoints News、BioPharma Dive、GEN、Labiotech、PharmaTimes、Pharmaceutical Business Review；聚焦药企临床进展、新药管线与合作",
+"status": "ok",
+"fetched": 23,
+"error": "",
+"duration_ms": 544,
+"count": 23,
+"retained": 23,
+"last_success_at": "2026-12-16T09:46:28Z"
+},
+{
+"id": "drug_regulators",
+"name": "新药审评与监管动态",
+"kind": "regulator_news",
+"homepage": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
+"method": "公开 RSS/Atom：英国 MHRA 药品监管新闻、美国 CDC Newsroom；按药物、疫苗、审批与临床试验关键词筛选",
+"status": "ok",
+"fetched": 8,
+"error": "",
+"duration_ms": 300,
+"count": 8,
+"retained": 8,
+"last_success_at": "2026-12-16T09:46:28Z"
+},
+{
+"id": "tech_blogs",
+"name": "技术博客 · 临床与医学 AI",
+"kind": "tech_blog",
+"homepage": "https://deepmind.google/discover/blog/",
+"method": "公开 RSS/Atom：Google DeepMind、Google Research、Microsoft Research、Hugging Face、NVIDIA、AWS ML、GitHub AI、BAIR、Simon Willison、Latent Space、MIT Technology Review（Biotech/AI）；按临床、药物、患者、医学等关键词筛选",
+"status": "ok",
+"fetched": 13,
+"error": "",
+"duration_ms": 1327,
+"count": 13,
+"retained": 13,
+"last_success_at": "2026-12-16T09:46:28Z"
+},
+{
+"id": "wechat_clinical",
+"name": "微信公众号 · 临床研究解读",
+"kind": "wechat_media",
+"homepage": "https://wechat2rss.xlab.app/list/all/",
+"method": "公开 Wechat2RSS 镜像：上海器审、阿司匹林42195米、胡大一谈医说病及机器之心、量子位、新智元、PaperWeekly、集智俱乐部、腾讯/字节/阿里/小米技术、Datawhale；仅保留与临床试验、新药、审批和疗效相关的解读",
+"status": "ok",
+"fetched": 9,
+"error": "",
+"duration_ms": 545,
+"count": 9,
+"retained": 9,
+"last_success_at": "2026-12-16T09:46:28Z"
 }
 ]
 }

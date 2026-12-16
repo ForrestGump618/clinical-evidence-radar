@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T08:19:12Z",
+"updated_at": "2026-12-16T09:47:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -2859,6 +2859,679 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T08:19:12Z"
+}
+},
+"cee46598d845": {
+"hash": "925996cb765f22d6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "约翰斯·霍普金斯医学中心就其采用 Micropos Medical 的 Raypilot® 系统作出说明",
+"summary_zh": "该报道是约翰斯·霍普金斯医学中心在2026年11月25日宣布订购 Raypilot 系统后，由副教授 Kai Ding 说明其采用理由的企业/机构新闻稿。摘要只涉及采购决定与使用视角，未提供任何临床结果、影像精度或患者结局数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有采购公告与专家表态片段，无疗效、安全性或流程指标，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "这是单一机构的设备采购新闻，无对照数据、无临床终点；采购决定本身不能作为循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何新增的临床研究数据，仅反映一家医院的采用选择。",
+"key_points": [
+"约翰斯·霍普金斯医学中心于2026年11月25日宣布订购 Raypilot 系统",
+"Kai Ding 副教授以专家身份说明采用理由",
+"摘要不含任何疗效、安全性或流程终点数据"
+],
+"limitations": [
+"这是企业与机构新闻稿，不是同行评议研究",
+"仅有采购与观点信息，无临床数据可评估",
+"无对照组、样本量、随访或终点定义"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:38Z"
+}
+},
+"ce8a275d9dac": {
+"hash": "a30343f1abe91df4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "拜耳加强心血管研发，与瑞博（Ribo）达成多项目 siRNA 合作",
+"summary_zh": "拜耳与瑞博签订多项目 siRNA 合作，交易聚焦临床前心血管研发，报道指出，这是拜耳两个月内在中国的第二项合作。摘要未披露靶点细节、临床阶段、金额或任何疗效数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道只说明合作框架与研发方向，未给出具体分子、适应症、阶段或研究终点。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属于临床前商务合作资讯，不构成任何临床证据，对当前治疗实践无直接影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为交易公告与管线布局描述，未新增临床研究证据。",
+"key_points": [
+"这是拜耳与瑞博的多项目 siRNA 合作协议",
+"该合作聚焦临床前心血管领域研发",
+"这是拜耳约两个月内第二项中国合作"
+],
+"limitations": [
+"这是临床前阶段，无临床安全性或疗效数据",
+"摘要信息极少，没有公开靶点、剂量或终点",
+"这是企业新闻资讯，需等待原始研究发表才能评估"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:38Z"
+}
+},
+"cebb6f188038": {
+"hash": "4370bec3063d3539",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BC Platforms 与 Lifen Research 联手推进肺癌研究",
+"summary_zh": "该新闻稿宣布 BC Platforms 与 Lifen Research 在肺癌研究领域开展合作，但摘要仅有“PRNewswire”字样，无任何研究设计、数据规模或结果信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要实质内容缺失，无法判断合作内容或产出。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "信息量近乎为零，属于数据/平台合作公告，不产生临床证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若合作将产出真实世界数据研究，可能有潜在价值，但目前无可核实的公开数据。",
+"key_points": [
+"这是 BC Platforms 与 Lifen Research 的肺癌研究合作公告",
+"摘要未包含研究细节或任何结果",
+"属于数据平台类协作资讯"
+],
+"limitations": [
+"摘要几乎无实质内容，无法评估",
+"未说明研究设计、数据来源或终点",
+"新闻稿不是同行评议研究，需等待实际发表"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:38Z"
+}
+},
+"ce6fc94b5589": {
+"hash": "4a88b72226e5d7d3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CARB-X 向 BioVersys 提供106万美元，用于评估临床阶段抗生素组合对新型细菌靶点的作用",
+"summary_zh": "CARB-X 向 BioVersys 提供106万美元资助，支持临床前研究评估 BV100-B 组合对其他高度耐药菌的活性。摘要显示，该研究仍属临床前阶段，尚无临床结果。",
+"clarity_level": "clear",
+"clarity_reason_zh": "报道明确说明这是临床前研究资助及其研究目标：评估 BV100-B 对多重耐药菌的活性，因此可清楚了解该项目的性质。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属于抗感染药物研发资助公告，尚处临床前，无安全性或疗效数据，对标准治疗无影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅提供研发资助与研究计划，尚未产出可用于循证评估的结果。",
+"key_points": [
+"CARB-X 资助106万美元，用于临床前抗生素组合研究",
+"该研究评估 BV100-B 对高度耐药菌的新型靶点活性",
+"目前没有临床疗效或安全性数据"
+],
+"limitations": [
+"这是临床前研究，距离临床决策尚远",
+"这是企业新闻稿，缺乏方法学与数据细节",
+"抗耐药菌领域的临床价值需待后续临床试验验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:38Z"
+}
+},
+"ce7f554d5032": {
+"hash": "939d9137c9247171",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "KIND在ASH 2026公布AND017新数据：通过增强线粒体清除治疗镰状细胞病",
+"summary_zh": "KIND公司新闻稿称，AND017通过促进红系成熟和线粒体清除，改善红细胞质量与寿命，并在镰状细胞病小鼠中显著延长生存，且不依赖胎儿血红蛋白诱导。相关人红系细胞研究也显示成熟改善。目前信息来自企业新闻稿和会议数据，尚无同行评议全文及临床终点结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有企业新闻稿和会议报告摘要，缺少样本量、效应量、统计结果和安全性数据，且核心证据为小鼠及体外细胞实验，无法判断临床获益明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于早期临床前机制验证，提出不依赖胎儿血红蛋白诱导的新思路，但尚未进入人体疗效验证，对当前镰状细胞病标准治疗和指南影响有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能新增机制性线索，但为临床前和会议层面信息，尚不构成相对于现有标准治疗的新增临床循证证据。",
+"key_points": [
+"AND017被描述为通过增强红系成熟和线粒体清除改善红细胞质量与寿命",
+"镰状细胞病小鼠中延长生存且不依赖胎儿血红蛋白诱导",
+"证据来自小鼠和体外红系细胞研究，会议新闻稿发布"
+],
+"limitations": [
+"仅有企业新闻稿和会议摘要，未经完整同行评议全文验证",
+"缺乏人体药代、疗效和安全性数据",
+"动物与体外结果不能直接外推至镰状细胞病患者",
+"未提供具体样本量、效应量和统计显著性"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:46Z"
+}
+},
+"ceaecfc99900": {
+"hash": "04343a5df55c8892",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Evon Medics报告居家COAT治疗改善痴呆严重程度评分",
+"summary_zh": "Evon Medics新闻稿称，居家COAT治疗与痴呆严重程度评分改善相关。但公开摘要仅标注“PRNewswire”，未提供试验设计、样本量、对照或具体评分变化。该信息属于企业公告，不能作为疗效结论或处方依据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "新闻稿未披露研究设计、样本量、对照组、效应量和统计结果，无法判断改善是否具有临床意义或是否优于对照。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "公开信息不足以评估研究质量与结果，仅有企业公告性描述，未提供可核查的临床数据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无原始试验数据或同行评议报告可供判断是否新增证据。",
+"key_points": [
+"企业称居家COAT治疗改善痴呆严重程度评分",
+"公开摘要缺乏试验设计、样本量和统计结果",
+"属于企业新闻稿信息，非同行评议原始数据"
+],
+"limitations": [
+"摘要信息极少，无法评估偏倚风险和对照组设置",
+"未提供具体评分变化、样本量及安全性数据",
+"企业公告不能替代同行评议临床试验报告"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:46Z"
+}
+},
+"ce701bd30786": {
+"hash": "5bc913dad4f477cd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Verismo宣布CELESTIAL-301 1期试验扩展至中枢神经系统淋巴瘤患者",
+"summary_zh": "Verismo Therapeutics宣布其SynKIR™-310多链KIR-CAR的CELESTIAL-301 1期临床试验扩展入组中枢神经系统淋巴瘤患者。该信息属于试验入组范围扩展公告，未披露疗效或安全性结果。不能据此判断该CAR-T产品对中枢神经系统淋巴瘤的临床获益。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅宣布1期试验适应症扩展，未提供入组人数、缓解率、安全性或药代数据，结果明确性不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属于早期1期试验范围扩展公告，尚无结果数据，循证价值不足以支持实践或指南改变。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为试验设计或入组范围扩展的公告，未新增疗效或安全性证据。",
+"key_points": [
+"SynKIR™-310多链KIR-CAR的CELESTIAL-301 1期试验扩展至中枢神经系统淋巴瘤",
+"公告未披露任何疗效或安全性结果",
+"属于早期试验入组范围扩展信息"
+],
+"limitations": [
+"无结果数据，无法评估疗效与安全性",
+"1期试验样本量通常有限，证据强度低",
+"企业公告未经同行评议验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:46Z"
+}
+},
+"cece99531ec0": {
+"hash": "fecb95376974eddf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Nidra™疗法获更多临床认可用于不宁腿综合征治疗",
+"summary_zh": "新闻稿称Nidra™疗法在不宁腿综合征治疗方面获得“更多临床认可”。但公开摘要未说明认可来源、研究设计、样本量或具体疗效数据。该信息属于企业宣传性公告，不能作为新增循证证据或处方依据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "“额外临床认可”表述模糊，未说明是监管批准、指南推荐、临床试验结果还是专家意见，缺乏可核查数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "仅有宣传性表述，缺少试验设计、样本量、对照和效应量，无法判断循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "未提供原始研究或监管审评文件，无法判断是否新增证据。",
+"key_points": [
+"新闻稿称Nidra™疗法获更多不宁腿综合征临床认可",
+"未披露认可来源、试验设计或疗效数据",
+"属于企业宣传性公告"
+],
+"limitations": [
+"“临床认可”缺乏明确定义和来源",
+"无样本量、对照和统计结果",
+"不能替代同行评议证据或监管审评文件"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:46Z"
+}
+},
+"ce0ea57be636": {
+"hash": "d010594613017928",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA高层谈CDER新设的临床试验现代化办公室运作方式",
+"summary_zh": "Endpoints News报道，FDA一位高级官员首次披露CDER新设临床试验现代化办公室的运作框架与“成功标准”，背景是FDA整体推动加快临床试验的改革。文中仅有原则性表述，未给出具体监管要求、时间表或评价指标数据。属监管政策动态，不含任何疗效或安全性结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道仅限于官员表态与方向性描述，尚无具体监管路径、量化目标或生效时间，无法形成可操作的明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "政策/机构动向类新闻，不含研究设计、样本、终点或结局数据，不具备循证医学证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为监管机构内部组织与流程调整的报道，未提供任何新的临床或方法学数据。",
+"key_points": [
+"FDA官员首次公开介绍CDER临床试验现代化办公室的职能设想",
+"核心目标是推动试验改革、加快临床研究进程",
+"未披露具体规则文本、实施时间或考核指标"
+],
+"limitations": [
+"无具体监管细节与量化指标，无法据此判断实际影响",
+"非同行评议文献，仅为媒体转述的官员表态",
+"不构成任何处方或试验设计的依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:57Z"
+}
+},
+"ced4c7bcb67d": {
+"hash": "4f36a1eea1434acf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA拒绝Praxis的罕见癫痫药物申请，公司称审评理由“不准确”",
+"summary_zh": "Endpoints News报道，FDA意外拒绝了Praxis Precision Medicines针对某种罕见癫痫的药物申请，争议集中于其名为EMBOLD的研究。Praxis通过新闻稿称FDA的推理“不准确”，公司此前一年曾公布该药“显示希望”的数据。目前无完整审评文件或试验数据披露，仅为企业单方面陈述。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "“收到完整回复函/被拒”这一监管事实较明确，但拒绝的具体缺陷（研究设计、终点、统计或数据充分性）未公开，且企业与FDA说法相互对立，临床定位不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "监管否决属于对现有证据充分性的否定性判断，可提示该适应症证据链存在缺口，但缺乏完整审评意见与试验原始数据，无法评价其确证性程度。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "EMBOLD数据为公司既往已公布内容，本次新闻未新增试验数据或同行评议报告，仅新增一项监管决定信息。",
+"key_points": [
+"FDA对Praxis罕见癫痫药物申请作出否定性决定，争议聚焦EMBOLD研究",
+"公司公开质疑审评理由，属企业单方声明，尚无第三方核实",
+"未公布完整回复函内容与原始数据"
+],
+"limitations": [
+"信息源为企业新闻稿，存在选择性披露与立场偏倚",
+"缺少完整回复函与EMBOLD试验设计/结果细节，无法独立评判是非",
+"不能据此推断同类药物或同类试验的疗效结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:57Z"
+}
+},
+"ced0d6a5de60": {
+"hash": "afe28cd6c33977e2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "阿斯利康以至多112亿美元收购Rhythm Pharmaceuticals，拓展罕见肥胖管线",
+"summary_zh": "GEN报道，阿斯利康同意以至多112亿美元收购Rhythm，获得以MC4R通路为靶点的罕见肥胖治疗资产，核心产品为已在美国、欧盟、日本等地获批的Imcivree（setmelanotide）。文中援引公司营收数据：前三季度Imcivree净产品收入2.235亿美元（同比增长62.5%），第三季度0.921亿美元（同比增长近80%）。全篇为并购与商业信息，不含新临床试验结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "交易金额、资产归属与销售数字等商业事实明确，但未涉及任何新的疗效、安全性或适应症拓展证据，临床含义不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "企业并购与营收报道属商业资讯，不提供研究设计、对照或终点信息；Imcivree的获批状态属既往已确立信息，非本次新增证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "收购公告与企业销售数据不是临床证据；该药在MC4R通路相关罕见肥胖中的获批早于本次交易。",
+"key_points": [
+"阿斯利康以至多112亿美元收购Rhythm，并入Alexion罕见病平台",
+"核心资产为已获批的setmelanotide（Imcivree），用于MC4R通路相关罕见肥胖",
+"营收增长数据来自企业财报口径，非疗效证据"
+],
+"limitations": [
+"新闻稿/商业报道性质，未经同行评议",
+"销售增长受定价、准入与患者数驱动，不可等同于临床获益大小",
+"交易尚需监管与股东批准，存在不确定性"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:57Z"
+}
+},
+"ce38fa42d5f4": {
+"hash": "fde0b9fff4fdfe02",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "糖尿病相关肠道菌群失调经LPS-TLR4削弱小鼠肺泡巨噬细胞抗流感能力",
+"summary_zh": "GEN报道，佐治亚州立大学团队在《Immunity》发表小鼠研究：糖尿病相关肠道菌群失调可导致肺损伤加重、肺泡巨噬细胞数量减少且线粒体功能障碍、吞噬能力下降与细胞死亡增加。将糖尿病小鼠菌群移植给无菌小鼠后，受体同样出现巨噬细胞功能障碍并更易感甲型流感；机制被追溯至细菌脂多糖（LPS）-TLR4信号。研究为动物模型机制探索，未提供人体数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "小鼠多模型与菌群移植实验的方向性结论较一致，机制链条（LPS-TLR4）有一定因果验证，但均为动物层面，向人类糖尿病患者的推断程度未定。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属同行评议的临床前机制研究，可为“糖尿病—肠—肺免疫轴”假说提供支持，但无人体样本、无干预试验、无临床终点，距离改变实践较远。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "为动物机制层面新知识，相对既往人体标准治疗证据不构成新的临床证据；其临床价值有待人体研究验证。",
+"key_points": [
+"多个糖尿病小鼠模型显示肺损伤更重、肺泡巨噬细胞减少且抗病毒防御减弱",
+"菌群移植给无菌小鼠可传递该易感表型，支持肠道菌群的因果作用",
+"机制指向LPS-TLR4诱导的氧化应激与线粒体功能障碍"
+],
+"limitations": [
+"纯小鼠模型，不能直接外推至人类糖尿病患者",
+"未测试针对菌群或TLR4通路的干预是否降低流感重症风险",
+"会议/新闻层面对论文的转述，缺乏效应量与统计细节"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:46:57Z"
+}
+},
+"ce93f374143d": {
+"hash": "b9a44bf92a0fc52d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA批准诺华靶向药物治疗干燥综合征（ianalumab，商品名Khondaya）",
+"summary_zh": "据Endpoints News报道，FDA批准诺华ianalumab用于干燥综合征（Sjögren’s disease），为该系统自身免疫病首个获批的靶向治疗；该药为每月一次注射、靶向B细胞。该资讯仅披露监管批准与给药方式，未提供关键试验的疗效、安全性数据、适用人群或说明书细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管批准与“首个靶向治疗”属于明确事实，但摘要未给出疗效幅度、终点、安全性或获批适应人群限定，因此临床意义清晰度有限。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "干燥综合征长期缺乏获批的靶向改善病情药物，首个靶向治疗获批原则上具有较高实践影响潜力；但本条为二手新闻，支撑获批的关键试验数据未在信息中呈现，无法核验效应量与安全性。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "监管部门批准本身意味着已有支持性试验数据被审评机构接受，构成相对既往“无获批靶向治疗”格局的新增证据节点；但该资讯未展开原始数据，新增证据的完整内容需查阅审评文件/说明书/原始论文。",
+"key_points": [
+"FDA批准ianalumab用于干燥综合征，为该系统自身免疫病首个获批靶向治疗",
+"每月一次注射，靶向B细胞",
+"本条为行业媒体报道，未包含关键试验疗效与安全性数据"
+],
+"limitations": [
+"news/企业资讯属二手线索，未提供关键试验设计、样本量、主要终点与效应量",
+"未说明获批的具体适应人群与一线/后线定位",
+"无同行评议全文验证，不足以作为处方或指南依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:07Z"
+}
+},
+"ce6b5568d6ba": {
+"hash": "495f164d129adc5c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "免疫细胞三联体与胶质瘤病毒疗法临床反应的关联",
+"summary_zh": "MD Anderson团队在胶质瘤临床前模型中发现，Delta-24-RGD溶瘤病毒治疗后迅速形成由三种免疫细胞组成的“三联体”结构，与更强的抗肿瘤反应和更长生存相关。作者认为这为预测性生物标志物和联合策略提供线索，但明确指出结果尚需进一步验证。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅为临床前模型中的机制观察，未给出人体临床反应数据、效应量或可用的生物标志物阈值，临床适用性尚不清晰。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属早期临床前机制研究，可产生假设并为生物标志物开发提供方向，但距临床决策证据尚有距离。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供新的临床（人体）疗效或安全性证据，仅为实验室机制层面的补充，不改变当前胶质瘤治疗证据格局。",
+"key_points": [
+"溶瘤病毒Delta-24-RGD治疗后出现三类免疫细胞组成的三联体结构",
+"该结构与更强抗肿瘤反应和更长生存相关（临床前模型）",
+"作者自述需进一步验证，定位为生物标志物与联合治疗研究线索"
+],
+"limitations": [
+"仅临床前胶质瘤模型，不能直接外推至患者",
+"未报告人体样本量、终点或统计效应量",
+"来源为机构/行业报道，未经完整同行评议全文核验"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:07Z"
+}
+},
+"cef5a114a74a": {
+"hash": "6abc080c738b778c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "辉瑞专利悬崖加剧：至2028年预计收入损失125亿美元",
+"summary_zh": "据Endpoints News报道，辉瑞预计未来两年因多款药物独占权到期将损失约125亿美元收入，并披露在恢复增长前的财务压力规模。该信息为企业财务指引，不涉及任何临床疗效或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属公司财务预期表述，虽数字明确但无临床终点、研究设计或患者相关结果，无法据此判断任何临床意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "专利到期与收入预测属商业财务信息，不构成临床证据，对诊疗实践与指南无直接证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "不涉及任何研究数据或临床结果，仅为公司财务指引与市场分析。",
+"key_points": [
+"辉瑞预计未来两年因独占权丧失损失约125亿美元收入",
+"属企业财务指引，非临床研究结果",
+"可能间接影响相关药物可及性与研发管线，但不构成临床证据"
+],
+"limitations": [
+"无任何临床疗效或安全性数据",
+"企业前瞻性财务预测存在不确定性",
+"来源为行业新闻，非监管或同行评议文献"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:07Z"
+}
+},
+"ce42e219c5ec": {
+"hash": "d052e226df703b60",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "阿斯利康100亿美元收购Rhythm，加码罕见病领域",
+"summary_zh": "据BioPharma Dive报道，阿斯利康以100亿美元收购Rhythm，获得与其2020年收购Alexion相衔接的罕见病药物组合；管理层在电话会中称该组合年销售额有望超过50亿美元。信息为公司并购与商业预期，不含临床研究结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "并购交易与销售预期表述明确，但未提供任何临床终点、试验数据或适应症疗效信息，临床层面无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "为并购与商业前景资讯，不提供疗效/安全性证据，对临床实践与指南无直接证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业并购和销售预测不构成新增循证医学证据。",
+"key_points": [
+"阿斯利康以100亿美元收购Rhythm，扩展罕见病布局",
+"管理层称相关产品组合年销售额有望超50亿美元",
+"属企业公告/商业资讯，未涉及临床研究数据"
+],
+"limitations": [
+"无临床疗效或安全性数据",
+"销售预期为企业高管在电话会中的前瞻性表述",
+"属二手行业报道，非监管文件或同行评议研究"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:07Z"
+}
+},
+"ce0c6e186584": {
+"hash": "cf6c49f4cded2efe",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Merck 下一代免疫药物 tulisokibart 在溃疡性结肠炎 III 期研究中“表现欠佳”",
+"summary_zh": "BioPharma Dive 报道称，Merck 的 tulisokibart 在 III 期溃疡性结肠炎试验中达到主要终点，但分析师质疑其疗效幅度，以及它与已上市和在研 IBD 药物的竞争力。该报道属于产业媒体对取得阳性结果的解读，文中未披露具体疗效数据和安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报道明确承认试验成功，但“effect size 受质疑”属于分析师观点，关键疗效数据、对照组及样本量都未给出，因此方向清楚而结论幅度不明确。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 50,
+"evidence_value_reason_zh": "III 期取得阳性结果具有一定级别，但此处仅为新闻稿式转述，缺少同行评议全文、效应量与安全性细节，属于初步证据且尚待验证。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该项试验成功对 IBD 领域本身可能构成新证据，但仅凭新闻稿转述无法判断相对于现有先进疗法（如 IL-23 抑制剂）的实际增益，需等待完整数据与头对头或间接比较。",
+"key_points": [
+"III 期达到主要终点，但分析师质疑效应量",
+"竞争定位存疑，涉及已上市及在研 IBD 药物",
+"仅有新闻转述，关键数据未披露"
+],
+"limitations": [
+"来源为药企与产业媒体新闻，非同行评议报告",
+"未提供效应量、置信区间、对照组与安全性数据",
+"分析师评论属于观点，不构成循证证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:16Z"
+}
+},
+"ce5316de75b2": {
+"hash": "1ed7ac66d667df76",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA 批准 Grail 的多癌种检测",
+"summary_zh": "Endpoints News 报道称，Grail 的多癌种早期检测检测获得 FDA 批准，为其纳入 Medicare 覆盖与更广泛使用铺路，是 FDA 首次批准可同时筛查多个癌种的检测。报道未提供支撑批准的临床性能数据或结局研究数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管批准事实明确，但证据基础（敏感性、特异性、阳性预测值及是否改善死亡率等结局）在报道中完全没有呈现，临床使用价值仍不明确。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "首次获批的多癌种筛查检测具有监管与公共卫生意义，但批准本身不等于已证实降低癌症死亡率的结局获益；具体证据强度取决于未公开的审评资料。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "审批文件与关键验证研究数据未见于本报道，无法判断该检测相对现有单癌种筛查是否构成新增的高质量循证证据；也可能主要改变支付准入与可及性。",
+"key_points": [
+"FDA 首次批准多癌种筛查检测",
+"可能推动 Medicare 覆盖与临床普及",
+"报道未提供性能与结局数据"
+],
+"limitations": [
+"仅为产业媒体报道，非审评文件或同行评议论文",
+"缺少敏感性、特异性、分期分布与过度诊断风险数据",
+"无随机对照或死亡率的硬终点数据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:16Z"
+}
+},
+"ce6b7e125552": {
+"hash": "ff8f570dd2bd6029",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Absci 脱发早期结果公布后股价先涨后暴跌",
+"summary_zh": "Endpoints News 报道称，Absci 公布了其与 AI 设计相关的脱发项目早期试验结果；报道聚焦股价剧烈波动，而非临床数据本身。报道未给出终点、样本量、疗效或安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "报道只反映市场反应，未说明试验阶段、终点定义与结果数值，因此研究对象与干预的效果方向均无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "属于极早期探索性线索，且本报道未呈现任何可评估的方法学与结果信息，不能作为疗效证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅有股价异动与笼统的“早期结果”描述，不构成可引用的新增循证证据。",
+"key_points": [
+"涉及脱发与 AI 药物设计题材",
+"报道以股价波动为主，未披露终点数据",
+"无任何可评估的方法学信息"
+],
+"limitations": [
+"信息严重不足，仅有二手新闻线索",
+"缺乏试验阶段、样本量、终点与统计结果",
+"市场反应不等于临床证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:16Z"
+}
+},
+"ced27f7652c0": {
+"hash": "678961fe1c3ce8af",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Kodiak 眼科疾病后期试验再获成功，但低剂量优于高剂量",
+"summary_zh": "Endpoints News 报道称，Kodiak Sciences 的 IL-6×VEGF 双特异性抗体在后期试验中改善了患者视力，但未出现预期剂量反应，低剂量反而优于高剂量。报道未给出具体视力获益幅度与安全性细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "试验取得改善视力的结果为正面信号，且已有初步剂量；但剂量-反应倒置需解释，且具体效应量与安全性细节缺失。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "后期试验取得阳性结果是重要的增量证据，但缺乏完整数据、剂量反应关系异常以及未说明与现有抗 VEGF 治疗的相对疗效，尚属早期探索性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能为视网膜疾病治疗新增机制证据，但在缺乏效应量、对照比较与安全性数据前，无法判断是否相对于现有标准抗 VEGF 治疗带来实质新增证据。",
+"key_points": [
+"IL-6×VEGF 双特异性抗体在后期试验中改善视力",
+"剂量反应异常：低剂量优于高剂量",
+"具体疗效幅度与安全性未公布"
+],
+"limitations": [
+"仅为产业媒体对初步结果的转述，非同行评议论文",
+"未提供视力字母数变化、置信区间与注射频率",
+"无与现有抗 VEGF 标准治疗的比较信息"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:16Z"
+}
+},
+"ce8f0d1680e7": {
+"hash": "887884c9159be492",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Cabaletta 在主导 CAR-T 候选药治疗后一名患者死亡，暂停 RESET 临床项目",
+"summary_zh": "Cabaletta Bio 自愿暂停其涉及五项试验的 RESET 项目（针对自身免疫病的 CAR-T 候选药 resecabtagene autoleucel，rese-cel），原因是 RESET-Myositis（NCT06154252）I/II 期试验中一名成人抗合成酶综合征患者，在预处理后输注出现 1 级 CRS，继而于输注后 9 天发生 ICANS，尽管加强治疗仍迅速进展并死亡。公司称正进行临床与转化研究以明确死因与风险因素，并已撤回原定成人注册性顶线数据发布的指引。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "“患者死亡”“五试验自愿暂停”“撤回顶线数据指引”等事实性表述明确，但死因、风险因素、是否与预处理/基础疾病/合并症相关，以及对整个项目和同类别 CAR-T 的影响均未明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属企业单方发布的安全性事件通报，不是同行评议的完整试验报告，且仅单一病例，无暴露人群规模、发生率或对照信息；其价值在于早期安全信号提示，而非疗效或风险-获益的定量证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了 rese-cel 在自身免疫病适应证中的新安全信号（严重 ICANS 致死），但来源为企业公告、缺乏病例细节与系统安全性数据，尚不能视为可改变实践的循证证据，需等待完整调查与监管/学术报告。",
+"key_points": [
+"RESET-Myositis（NCT06154252）中一名抗合成酶综合征成人患者输注 rese-cel 后先出现 1 级 CRS，9 天后发生 ICANS 并快速进展死亡",
+"公司暂停包含五项试验的 RESET 项目，并撤回成人注册性顶线数据发布指引",
+"公司表示正在开展临床与转化研究以明确根本原因和潜在风险因素"
+],
+"limitations": [
+"仅为药企公告，未经同行评议，患者年龄、性别及详细病程未披露",
+"单一病例，无法估计发生率，也无法确定与预处理方案、基础疾病（抗合成酶综合征、化脓性汗腺炎）或合并用药的因果关联",
+"不能外推到其他 CAR-T 产品或自身免疫病适应证；需等待监管机构与申办方的完整安全性评估"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:34Z"
+}
+},
+"ce83467a612e": {
+"hash": "475bb5ccbedbc575",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Treprostinil（Atybry）获批准用于治疗间质性肺病相关肺动脉高压",
+"summary_zh": "英国 MHRA 批准吸入型 Atybry（treprostinil）用于治疗间质性肺病相关肺动脉高压（PH-ILD），适应证描述为帮助患者改善运动能力。该条目仅提供批准信息，未给出关键试验数据、终点或样本量。",
+"clarity_level": "clear",
+"clarity_reason_zh": "监管批准及目标适应证、药物名称（treprostinil，Atybry，吸入给药）和预期获益（改善运动能力）表述明确，属于正式监管决定而非推测性报道。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "PH-ILD 治疗选择有限，新增吸入型 treprostinil 属监管审评后的正式治疗选项，具有一定实践影响；但本条为监管新闻摘要，未呈现关键试验设计、人群、主要终点与安全性数据，无法独立判断效应量，故为中等而非高价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "监管批准意味着审评机构已接受既有证据，但本条本身未提供任何新的试验数据；相对于既往证据，它是监管落地与可及性变化，而非新增疗效证据，需查阅 MHRA 评估报告与关键试验原文核实。",
+"key_points": [
+"MHRA 批准吸入型 Atybry（treprostinil）用于间质性肺病相关肺动脉高压",
+"适应证定位为改善患者运动能力，属有限治疗选择领域的新增选项",
+"本条仅为监管批准公告，未包含关键试验数据"
+],
+"limitations": [
+"无关键试验名称、样本量、主要终点或效应量信息",
+"未提供安全性、给药装置/吸入系统差异及与现有 PH-ILD 治疗（如吸入曲前列尼尔其他制剂）的比较",
+"属二手监管新闻摘要，正式使用需参照 MHRA 产品信息与关键试验全文"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:34Z"
+}
+},
+"cec5178ae659": {
+"hash": "0cb2e0c9a8ce89bd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "神经类器官揭示罕见遗传性帕金森综合征（DHDDS 相关）新机制",
+"summary_zh": "研究者在 Brain 发表工作，用患者来源细胞构建神经类器官模型，发现 DHDDS 相关肌阵挛癫痫与共济失调/青少年帕金森综合征涉及能量产生、脂代谢与蛋白加工（糖基化）等多环节异常，星形胶质细胞似起重要作用，且烟酰胺可改善脂质与糖基化缺陷。该机制提示的干预方向目前正进入 I 期临床试验。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "研究为体外/前临床机制发现，核心结论（星形胶质细胞参与、烟酰胺体外挽救缺陷）表述明确，但对患者的临床获益、剂量、疗程与适用人群均未确定，相关干预尚处 I 期阶段，临床层面结论不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属罕见病的患者来源类器官前临床机制研究，为疾病理解和靶点验证提供增量信息，但无临床终点、无对照组临床数据，距离改变诊断或治疗实践尚远。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在同行评议期刊（Brain）发表了新的疾病机制与体外干预证据，扩展了 DHDDS 相关疾病的病理生理认识；但限于前临床层面，不构成新增的临床疗效证据。",
+"key_points": [
+"患者来源神经类器官模型揭示 DHDDS 相关疾病涉及能量代谢、脂代谢与蛋白糖基化等多通路异常",
+"星形胶质细胞被认为在发病中起重要作用，提示非神经元靶点价值",
+"烟酰胺在模型中被报道可挽救脂质与糖基化缺陷，相关治疗方向正进行 I 期试验"
+],
+"limitations": [
+"前临床类器官研究，不能直接推断人体疗效或安全性",
+"罕见病样本量有限，模型可能无法完全反映脑内复杂微环境",
+"烟酰胺为已有廉价药物，但本条未提供临床剂量、暴露或终点数据，不能据此形成处方依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:34Z"
+}
+},
+"ce71207db2b4": {
+"hash": "2529891b68d43be8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Vertex 的管线策略：持续在囊性纤维化核心之外扩张",
+"summary_zh": "Labiotech 的产业分析文章概述 Vertex 在囊性纤维化以外多适应证领域的管线扩张策略。该条目为行业评论/企业策略报道，未提供具体试验数据、终点或监管决定信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属于管线战略综述性评论，无临床结果、无具体试验设计，也没有可评估的推荐或疗效结论，因此无法形成明确的结果性判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "内容为产业资讯/评论视角，缺乏原始试验数据、样本量、终点或监管文件，不能作为循证依据，仅可作为了解企业研发方向的线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何新的试验结果或系统证据，仅为管线策略的二次解读与观点性描述，不构成相对于既有标准治疗的新增循证证据。",
+"key_points": [
+"讨论 Vertex 从囊性纤维化向其他适应证扩展的管线布局",
+"内容为产业媒体分析评论，未附具体试验数据",
+"可作为跟踪研发方向的背景线索，但不能作为疗效或实践依据"
+],
+"limitations": [
+"无原始数据、样本量、终点或统计信息",
+"属二手产业评论，可能受企业宣传口径与媒体解读影响",
+"引用前需回溯对应注册号、会议摘要或期刊全文核实"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:47:34Z"
 }
 }
 }
