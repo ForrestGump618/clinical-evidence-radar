@@ -255,10 +255,11 @@
     const previousView = state.list.view; const nextView = computeViewKey();
     const needsFetch = nextView && (nextView !== previousView || state.list.version !== (state.meta.site?.data_version || '') || state.list.page === 0);
     if (needsFetch) {
-      const token = ++state.routeToken; state.routeLoading = true; render();
+      const token = ++state.routeToken;
+      const view = $('#view'); if (view) { view.classList.add('is-refreshing'); view.setAttribute('aria-busy', 'true'); }
       try { await ensureRouteData(true); } catch (_) {}
       if (token !== state.routeToken) return;
-      state.routeLoading = false; render(); scrollInstant(0);
+      state.routeLoading = false; render(); view?.classList.remove('is-refreshing'); scrollInstant(0);
     } else {
       render({ silent: true });
       if (scrollTop) scrollInstant(Math.min(window.scrollY, 240));
@@ -607,6 +608,7 @@
     view.innerHTML = html;
     if (silent) { $$('.view-enter', view).forEach((n) => n.classList.remove('view-enter')); scrollInstant(scrollY); requestAnimationFrame(() => document.documentElement.classList.remove('silent-render')); }
     view.setAttribute('aria-busy', 'false');
+    view.classList.remove('is-refreshing');
     updateChrome(); initRails(view); setupComments(view);
     if (!silent) scrollInstant(0);
   }
