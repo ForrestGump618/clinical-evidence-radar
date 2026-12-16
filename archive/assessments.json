@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T15:20:24Z",
+"updated_at": "2026-12-16T15:50:21Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6188,6 +6188,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T15:20:24Z"
+}
+},
+"ce317087c0ba": {
+"hash": "097361fc1bea8b0a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Menarini集团与Ryvu Therapeutics在2026年ASH年会公布JASPIS-01 II期试验首批结果：针对复发/难治、重度经治的侵袭性B细胞非霍奇金淋巴瘤",
+"summary_zh": "该条为企业新闻稿，仅宣布Menarini集团与Ryvu Therapeutics将在2026年ASH年会上报告JASPIS-01 II期试验在复发/难治、重度经治侵袭性B细胞非霍奇金淋巴瘤患者中的首批结果。输入信息中没有可评估的疗效或安全性数据（如ORR、CR、DOR、PFS、不良事件），也未提供具体药物机制、样本量或随访时间。因此只能视为线索性信息，不能据此形成任何疗效或安全性结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有会议报告预告与企业新闻稿，无任何量化结果、样本量或终点定义，结果方向与明确性均无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "II期研究本身属早期探索性证据；且当前仅有新闻稿层面的会议预告，缺乏可核查的数据与完整方法学信息，循证价值无法评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "如后续报告显示在重度经治侵袭性B细胞淋巴瘤中具有可重复的缓解信号，可能构成增量证据；但现有信息未包含任何结果数据，无法判断是否相对既有治疗新增证据。",
+"key_points": [
+"JASPIS-01为II期试验，人群为复发/难治、重度经治的侵袭性B细胞非霍奇金淋巴瘤",
+"信息仅为2026年ASH年会报告预告，未披露疗效/安全性数值",
+"需等待会议摘要或完整数据后方可评估证据价值"
+],
+"limitations": [
+"企业新闻稿属二手线索，非原始试验数据报告",
+"会议摘要未经完整同行评议全文验证，不能作为处方或实践依据",
+"缺少样本量、终点定义、随访时间及对照组等关键方法学信息"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T15:50:21Z"
 }
 }
 }
