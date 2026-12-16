@@ -253,7 +253,7 @@
   function guidelinesPage() { return listPage('临床指南', '追踪 PubMed 收录的最新临床实践指南与共识，重点关注 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC 等权威机构。', 'CLINICAL GUIDELINES', 'guidelines'); }
   function specialtiesPage() {
     const specs = (state.meta.specialties || []).slice().sort((a, b) => (b.count || 0) - (a.count || 0));
-    return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">SPECIALTIES</span><h1 class="page-title">医学学科</h1><p class="page-subtitle">按临床学科浏览最新临床试验与指南；每条记录归入一个主学科，覆盖肿瘤、心血管、神经、感染、呼吸、内分泌、消化、肾脏、血液、免疫、妇产、儿科、眼科、皮肤、骨科、外科重症、全科公卫等。</p></header><div class="specialties-grid">${specs.map((s, i) => `<a class="spec-tile" href="#/specialty/${encodeURIComponent(s.id)}" style="--sc:${esc(s.color)}"><div class="spec-tile-top"><span class="spec-tile-icon">${specIcon(s.id)}</span><span class="spec-tile-index">${pad2(i + 1)}</span></div><h3>${esc(s.name)}</h3><div class="spec-tile-stats"><span><b>${num(s.trials)}</b> 项试验</span><span><b>${num(s.guidelines)}</b> 份指南</span><span><b>${num(s.high_value)}</b> 高价值</span></div><p class="spec-tile-latest">${s.latest_title ? `最新 · ${esc(s.latest_title)}` : '暂无记录，持续追踪中'}</p></a>`).join('')}</div></div>`;
+    return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">SPECIALTIES</span><h1 class="page-title">医学学科</h1><p class="page-subtitle">按临床学科浏览最新临床试验与指南；每条记录归入一个主学科，覆盖肿瘤、心血管、神经、感染、呼吸、内分泌、消化、肾脏、血液、免疫、妇产、儿科、眼科、皮肤、骨科、外科重症、全科公卫等。</p></header><div class="specialties-grid">${specs.map((s, i) => `<a class="spec-tile" href="#/specialty/${encodeURIComponent(s.id)}" style="--sc:${esc(s.color)}"><div class="spec-tile-top"><span class="spec-tile-icon">${specIcon(s.id)}</span><span class="spec-tile-index">${pad2(i + 1)}</span></div><h2>${esc(s.name)}</h2><div class="spec-tile-stats"><span><b>${num(s.trials)}</b> 项试验</span><span><b>${num(s.guidelines)}</b> 份指南</span><span><b>${num(s.high_value)}</b> 高价值</span></div><p class="spec-tile-latest">${s.latest_title ? `最新 · ${esc(s.latest_title)}` : '暂无记录，持续追踪中'}</p></a>`).join('')}</div></div>`;
   }
   function specialtyPage() {
     const s = specialtyOf(state.route.id);
@@ -285,7 +285,7 @@
       return `<div class="outcome-card"><div class="outcome-title">${esc(o.title || '主要结局')}</div>${o.description ? `<p class="outcome-desc">${esc(o.description)}</p>` : ''}${vals ? `<div class="outcome-values">${vals}</div>` : ''}${stats ? `<div class="outcome-stat">${stats}</div>` : ''}${o.time_frame ? `<div class="outcome-desc" style="margin-top:6px">随访时点：${esc(o.time_frame)}</div>` : ''}</div>`;
     }).join('');
     const assessmentHtml = `<section class="ai-card" aria-label="AI 循证评估">
-      <div class="ai-card-head"><span class="ai-card-title">${icon('sparkles', 16)}AI 循证评估</span>${aiBadge(a)}</div>
+      <div class="ai-card-head"><h2 class="ai-card-title">${icon('sparkles', 16)}AI 循证评估</h2>${aiBadge(a)}</div>
       <p class="ai-summary" lang="${a.title_zh ? 'zh-CN' : 'en'}">${esc(a.summary_zh || summaryOf(item))}</p>
       <div class="ai-grid ai-panels-3">
         <div class="ai-panel"><small>${isTrial ? '结论明确性' : '推荐明确性'}</small><strong><span class="assess-chip clarity-${esc(a.clarity_level || 'pending')}">${CLARITY[a.clarity_level] || '待评估'}</span></strong><p>${esc(a.clarity_reason_zh || '等待 AI 进一步评估。')}</p></div>
