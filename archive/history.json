@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T15:50:14Z",
+ "updated_at": "2026-12-16T16:00:19Z",
  "items": {
+  "ceae0c354ba6": {
+   "title": "Harmony to buy Neurelis and commercial epilepsy drug for $585M upfront",
+   "title_zh": "Harmony以5.85亿美元预付款收购Neurelis并获商业化癫痫药物",
+   "item_type": "drug_news",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-16T15:52:46Z",
+   "first_seen_at": "2026-12-16T16:00:19Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/harmony-to-buy-neurelis-and-commercial-epilepsy-drug-for-585m-upfront/",
+   "evidence_value_score": 10,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce317087c0ba": {
    "title": "Le Groupe Menarini et Ryvu Therapeutics présentent les premiers résultats de l'essai de phase II JASPIS-01 chez des patients atteints d'un lymphome non hodgkinien à cellules B agressif, en récidive ou réfractaire, fortement prétraités, lors du congrès annuel 2026 de l'American Society of Hematology (ASH).",
    "title_zh": "Menarini集团与Ryvu Therapeutics在2026年ASH年会公布JASPIS-01 II期试验首批结果：针对复发/难治、重度经治的侵袭性B细胞非霍奇金淋巴瘤",

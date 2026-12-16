@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T15:50:21Z",
+"updated_at": "2026-12-16T16:00:30Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6216,6 +6216,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T15:50:21Z"
+}
+},
+"ceae0c354ba6": {
+"hash": "c4f672915bf14df6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Harmony以5.85亿美元预付款收购Neurelis并获商业化癫痫药物",
+"summary_zh": "Harmony Biosciences宣布以5.85亿美元预付款现金收购Neurelis，从而获得一款已商业化癫痫药物的控制权。该报道为产业并购资讯，未提供该药物的疗效、安全性或监管审评细节。不能将其视为新增临床证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有并购交易和金额信息，未报告临床结果、适应证细节、监管状态或疗效安全性数据，无法判断临床结果或推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属于药企/产业新闻，不是试验报告、系统评价或指南更新，无法提供可评价的循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业并购公告不构成相对于既有标准治疗的新增临床证据，且未披露原始试验数据或监管批准文件。",
+"key_points": [
+"Harmony Biosciences以5.85亿美元预付款收购Neurelis。",
+"交易使Harmony获得一款已商业化癫痫药物的控制权。",
+"报道未提供该药物的疗效、安全性或监管审评信息。"
+],
+"limitations": [
+"仅为产业新闻稿/媒体报道，未经同行评议临床全文验证。",
+"缺少药物名称、适应证、试验数据及监管状态等关键信息。",
+"并购交易本身不能作为疗效或安全性结论的依据。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T16:00:30Z"
 }
 }
 }
