@@ -13,6 +13,7 @@ from .assess import assess_and_attach
 from .config import (BEIJING, SITE_DESCRIPTION, SITE_NAME, SITE_SUBTITLE, SITE_TITLE, SITE_URL, VERSION,
                      iso, local_dt, parse_iso, read_json, write_json)
 from .conferences import CONFERENCES, CONFERENCE_MAP
+from .news_sources import collect_drug_regulators, collect_pharma_news, collect_tech_blogs, collect_wechat_trials
 from .sources import (collect_asco_post_conferences, collect_china_guidelines, collect_ctgov_china, collect_ctis_trials,
                       collect_guidelines_authoritative, collect_guidelines_broad, collect_trial_ongoing,
                       collect_trial_results, make_session)
@@ -35,6 +36,14 @@ SOURCE_DEFS: list[dict[str, Any]] = [
      "method": "PubMed E-utilities：近 180 天与中国机构/全国指南相关的 guideline、practice guideline、consensus", "fetcher": collect_china_guidelines},
     {"id": "asco_post_conferences", "name": "The ASCO Post · 会议代表性成果", "kind": "conference_news", "homepage": "https://ascopost.com/",
      "method": "The ASCO Post RSS：ASH、SABCS、ASCO、ESMO 等主要肿瘤学会议的代表性研究报告", "fetcher": collect_asco_post_conferences},
+    {"id": "pharma_news", "name": "药企与产业资讯", "kind": "industry_news", "homepage": "https://www.astrazeneca.com/media-centre.html",
+     "method": "公开 RSS：AstraZeneca 官方新闻中心、PR Newswire Health、Endpoints News、BioPharma Dive、GEN、Labiotech、PharmaTimes、Pharmaceutical Business Review；聚焦药企临床进展、新药管线与合作", "fetcher": collect_pharma_news},
+    {"id": "drug_regulators", "name": "新药审评与监管动态", "kind": "regulator_news", "homepage": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
+     "method": "公开 RSS/Atom：英国 MHRA 药品监管新闻、美国 CDC Newsroom；按药物、疫苗、审批与临床试验关键词筛选", "fetcher": collect_drug_regulators},
+    {"id": "tech_blogs", "name": "技术博客 · 临床与医学 AI", "kind": "tech_blog", "homepage": "https://deepmind.google/discover/blog/",
+     "method": "公开 RSS/Atom：Google DeepMind、Google Research、Microsoft Research、Hugging Face、NVIDIA、AWS ML、GitHub AI、BAIR、Simon Willison、Latent Space、MIT Technology Review（Biotech/AI）；按临床、药物、患者、医学等关键词筛选", "fetcher": collect_tech_blogs},
+    {"id": "wechat_clinical", "name": "微信公众号 · 临床研究解读", "kind": "wechat_media", "homepage": "https://wechat2rss.xlab.app/list/all/",
+     "method": "公开 Wechat2RSS 镜像：上海器审、阿司匹林42195米、胡大一谈医说病及机器之心、量子位、新智元、PaperWeekly、集智俱乐部、腾讯/字节/阿里/小米技术、Datawhale；仅保留与临床试验、新药、审批和疗效相关的解读", "fetcher": collect_wechat_trials},
 ]
 
 
@@ -56,7 +65,7 @@ def fetch_all(now: datetime, verbose: bool = True) -> tuple[list[dict[str, Any]]
             msg = f"{type(exc).__name__}: {str(exc)[:180]}"
             return defn["id"], [], {"status": "error", "fetched": 0, "error": msg, "duration_ms": int((time.monotonic() - started) * 1000)}
     results: dict[str, tuple[list[dict[str, Any]], dict[str, Any]]] = {}
-    with ThreadPoolExecutor(max_workers=4) as ex:
+    with ThreadPoolExecutor(max_workers=6) as ex:
         futures = [ex.submit(run, d) for d in SOURCE_DEFS]
         for f in as_completed(futures):
             sid, rows, info = f.result()
@@ -161,6 +170,10 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
     trials = sum(1 for x in items if x.get("item_type") == "trial")
     guidelines = sum(1 for x in items if x.get("item_type") == "guideline")
     conferences = sum(1 for x in items if x.get("item_type") == "conference")
+    drug_news = sum(1 for x in items if x.get("item_type") == "drug_news")
+    commentary = sum(1 for x in items if x.get("item_type") == "commentary")
+    tech_blog_count = sum(1 for x in items if x.get("commentary_group") == "tech_blog")
+    wechat_count = sum(1 for x in items if x.get("commentary_group") == "wechat")
     with_results = sum(1 for x in items if x.get("item_type") == "trial" and (x.get("trial_results") or {}).get("has_results"))
     ai_items = [x for x in items if (x.get("assessment") or {}).get("status") == "ai"]
     high = sum(1 for x in ai_items if (x.get("assessment") or {}).get("evidence_value_level") in ("practice_changing", "high"))
@@ -169,6 +182,7 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
     stats = {
         "total": len(items), "trials": trials, "guidelines": guidelines, "with_results": with_results,
         "conferences": conferences, "conference_meetings": len(CONFERENCES),
+        "drug_news": drug_news, "commentary": commentary, "tech_blogs": tech_blog_count, "wechat_interpretations": wechat_count,
         "ongoing": sum(1 for x in items if (x.get("trial_results") or {}).get("ongoing")),
         "specialties_total": len(all_specs), "specialties_covered": covered,
         "ai_assessed": len(ai_items), "rule_preassessed": sum(1 for x in items if (x.get("assessment") or {}).get("status") == "rule"),
@@ -196,7 +210,7 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
         "latest_run": {"status": status, "errors": errors, "started_at": now_s, "duration_ms": 0, "ai_counts": assess_counts},
         "conferences": conferences_meta,
         "methodology": {
-            "evidence": "临床试验来自 ClinicalTrials.gov API v2（全球结果/在研 + 中国地区关键试验）与 EU CTIS 欧盟临床试验信息系统；指南/共识来自 PubMed 近 120–180 天 guideline / practice guideline / consensus 文献，并优先纳入 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构及中国指南。会议代表性成果来自 The ASCO Post RSS。",
+            "evidence": "临床试验来自 ClinicalTrials.gov API v2（全球结果/在研 + 中国地区关键试验）与 EU CTIS 欧盟临床试验信息系统；指南/共识来自 PubMed 近 120–180 天 guideline / practice guideline / consensus 文献，并优先纳入 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构及中国指南。会议代表性成果来自 The ASCO Post RSS。药企动态、新药资讯与监管审批来自 AstraZeneca、PR Newswire Health、MHRA、CDC 及公开产业媒体 RSS；技术博客与微信公众号文章按临床、药物、试验关键词筛选，作为解读线索而非原始证据。",
             "ai": "AI 评估使用 DeepSeek 对公开登记/摘要与主要结局做结构化判断；仅作研究辅助，不替代系统评价、临床判断或正式指南解读。",
             "clarity": "结论明确性（clear/moderate/unclear/pending）评估现有结果是否足以回答预设问题；证据价值（practice_changing/high/moderate/low/insufficient）评估可能影响实践或指南的程度；新增证据（yes/no/uncertain）评估相对既有证据的增量。",
             "disclaimer": "本页面为临床研究信息追踪工具，不构成医疗建议；试验登记与会议/AI 评估不等同于同行评议全文或正式临床决策。",

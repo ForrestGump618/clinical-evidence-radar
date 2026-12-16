@@ -26,6 +26,8 @@
     moon: '<path d="M20 15.2A8.2 8.2 0 0 1 8.8 4 8.2 8.2 0 1 0 20 15.2Z"/>',
     refresh: '<path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.3 8.3A7.2 7.2 0 0 1 19.5 11M5 13a7.2 7.2 0 0 0 12.7 3.7"/>',
     calendar: '<rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/>',
+    capsule: '<path d="m8.4 4.5 11.1 11.1M5.1 7.8l11.1 11.1a3.8 3.8 0 0 0 5.4-5.4L10.5 2.4a3.8 3.8 0 0 0-5.4 5.4Z"/><path d="m10.3 2.6-3 3M14 13.7l-3 3"/>',
+    comment: '<path d="M4.5 5h15a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-5 3.6V17H4.5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Z"/><path d="M8 9h8M8 12.5h5"/>',
   };
   function icon(name, size = 16) {
     return `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name] || ICONS.sparkles}</svg>`;
@@ -55,7 +57,7 @@
 
   const state = {
     meta: null, items: [], itemMap: new Map(), specMap: {}, loading: true, error: '',
-    route: { name: 'home' }, filters: { type: 'all', spec: 'all', value: 'all', sort: 'latest', limit: 14 },
+    route: { name: 'home' }, filters: { type: 'all', spec: 'all', value: 'all', sort: 'latest', insight: 'all', limit: 14 },
     bookmarks: new Set(), bookmarkOrder: [], searchOpen: false, searchQuery: '', pollTimer: 0, rafResize: 0, hasRendered: false,
   };
   function loadBookmarks() {
@@ -75,7 +77,7 @@
     const parts = raw.split('/').filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch (_) { return x; } });
     if (!parts.length) return { name: 'home' };
     if (parts[0] === 'item' && parts[1]) return { name: 'detail', id: parts[1] };
-    if (['all', 'trials', 'guidelines', 'conferences', 'specialties', 'bookmarks', 'about'].includes(parts[0])) return { name: parts[0] };
+    if (['all', 'trials', 'guidelines', 'conferences', 'insights', 'specialties', 'bookmarks', 'about'].includes(parts[0])) return { name: parts[0] };
     if (parts[0] === 'specialty' && parts[1]) return { name: 'specialty', id: parts[1] };
     return { name: 'notfound' };
   }
@@ -134,8 +136,8 @@
     if (item.item_type === 'trial' && (item.trial_results?.outcome_line || '')) return item.trial_results.outcome_line;
     return String(item.abstract || '').slice(0, fallbackLimit);
   }
-  function typeLabel(item) { return item.item_type === 'trial' ? '临床试验' : item.item_type === 'conference' ? '会议报告' : '临床指南'; }
-  function badgeType(item) { return item.item_type === 'trial' ? `<span class="badge badge-trial">${icon('trial', 11)}${(item.trial_results?.ongoing) ? '在研关键试验' : '临床试验结果'}</span>` : item.item_type === 'conference' ? `<span class="badge badge-conference">${icon('calendar', 11)}${esc((item.conference || {}).abbr || '会议')} ${esc((item.conference || {}).year || '')}</span>` : `<span class="badge badge-guideline">${icon('guideline', 11)}${esc(item.guideline?.guideline_type || '临床指南')}</span>`; }
+  function typeLabel(item) { return item.item_type === 'trial' ? '临床试验' : item.item_type === 'conference' ? '会议报告' : item.item_type === 'drug_news' ? '新药资讯' : item.item_type === 'commentary' ? '临床解读' : '临床指南'; }
+  function badgeType(item) { return item.item_type === 'trial' ? `<span class="badge badge-trial">${icon('trial', 11)}${(item.trial_results?.ongoing) ? '在研关键试验' : '临床试验结果'}</span>` : item.item_type === 'conference' ? `<span class="badge badge-conference">${icon('calendar', 11)}${esc((item.conference || {}).abbr || '会议')} ${esc((item.conference || {}).year || '')}</span>` : item.item_type === 'drug_news' ? `<span class="badge badge-drug">${icon('capsule', 11)}${esc(item.news_label || '新药资讯')}</span>` : item.item_type === 'commentary' ? `<span class="badge badge-commentary">${icon('comment', 11)}${esc(item.commentary_label || '临床解读')}</span>` : `<span class="badge badge-guideline">${icon('guideline', 11)}${esc(item.guideline?.guideline_type || '临床指南')}</span>`; }
   function clarityChip(a) { return `<span class="assess-chip clarity-${esc(a.clarity_level || 'pending')}">${icon('check', 10)}结论明确性：${CLARITY[a.clarity_level] || '待评估'}</span>`; }
   function valueChip(a) { return `<span class="assess-chip value-${esc(a.evidence_value_level || 'insufficient')}">${icon('sparkles', 10)}证据价值：${VALUE[a.evidence_value_level] || '待评估'}${a.status === 'ai' ? ` ${a.evidence_value_score ?? '—'}/100` : ''}</span>`; }
   function newChip(a) { return `<span class="assess-chip new-${esc(a.adds_new_evidence || 'uncertain')}">${icon('layers', 10)}${NEWEV[a.adds_new_evidence] || '不确定'}</span>`; }
@@ -205,13 +207,14 @@
           <div class="metric"><span class="metric-value num">${num(stats.ai_assessed)}</span><span class="metric-label">AI 已评估</span></div>
           <div class="metric"><span class="metric-value num">${num(stats.high_value)}</span><span class="metric-label">高价值 / 改变实践</span></div>
         </div>
-        <div class="hero-foot"><span>${metaIcon('clock')}更新于 ${esc(m.site?.generated_at_local || '—')}（北京时间）</span><span class="dot-sep">·</span><span>${metaIcon('layers')}覆盖 ${num(stats.specialties_covered)} / ${num(totalSpecs)} 个学科</span><span class="dot-sep">·</span><span>${metaIcon('trial')}${num(stats.with_results)} 项试验已公开结果</span><span class="dot-sep">·</span><span>${metaIcon('calendar')}${num(stats.conferences)} 篇会议报告</span></div>
+        <div class="hero-foot"><span>${metaIcon('clock')}更新于 ${esc(m.site?.generated_at_local || '—')}（北京时间）</span><span class="dot-sep">·</span><span>${metaIcon('layers')}覆盖 ${num(stats.specialties_covered)} / ${num(totalSpecs)} 个学科</span><span class="dot-sep">·</span><span>${metaIcon('trial')}${num(stats.with_results)} 项试验已公开结果</span><span class="dot-sep">·</span><span>${metaIcon('calendar')}${num(stats.conferences)} 篇会议报告</span><span class="dot-sep">·</span><span>${metaIcon('capsule')}${num(stats.drug_news)} 新药资讯 · ${num(stats.commentary)} 篇解读</span></div>
       </section>
       ${priorities.length ? `<section class="section"><div class="section-head"><div><h2 class="section-title">${hasHigh ? '高价值证据' : '最新证据'}</h2><p class="section-sub">${hasHigh ? 'AI 评估为高价值或可能改变实践的近期更新' : '最新收录的试验结果与指南；AI 评估正在后台队列中补充'}</p></div><a class="section-link" href="#/all">查看全部${icon('arrowRight', 13)}</a></div><div class="priority-grid">${priorities.map(priorityCard).join('')}</div></section>` : ''}
       <section class="section"><div class="section-head"><div><h2 class="section-title">按学科浏览</h2><p class="section-sub">覆盖 ${num(allSpecs.length)} 个有内容的医学学科</p></div><a class="section-link" href="#/specialties">完整学科列表${icon('arrowRight', 13)}</a></div>
         <div class="rail-shell"><button class="rail-control rail-prev" data-action="rail-scroll" data-value="-1" type="button" aria-label="向左查看更多学科" disabled>${icon('chevronRight', 15)}</button><div class="specialty-rail" data-edge-scroll>${allSpecs.map(specCard).join('')}</div><button class="rail-control rail-next" data-action="rail-scroll" data-value="1" type="button" aria-label="向右查看更多学科" disabled>${icon('chevronRight', 15)}</button></div>
       </section>
       ${(() => { const confItems = state.items.filter((x) => x.item_type === 'conference').sort((a, b) => String(b.published_at || '').localeCompare(String(a.published_at || ''))).slice(0, 3); return confItems.length ? `<section class="section"><div class="section-head"><div><h2 class="section-title">会议代表性成果</h2><p class="section-sub">来自 ASH、SABCS 等国际学术会议的最新研究报告</p></div><a class="section-link" href="#/conferences">全部会议与成果${icon('arrowRight', 13)}</a></div><div class="evidence-list">${confItems.map(itemCard).join('')}</div></section>` : ''; })()}
+      ${(() => { const insightItems = state.items.filter((x) => x.item_type === 'drug_news' || x.item_type === 'commentary').sort((a, b) => String(b.published_at || '').localeCompare(String(a.published_at || ''))).slice(0, 4); return insightItems.length ? `<section class="section"><div class="section-head"><div><h2 class="section-title">新药资讯与临床解读</h2><p class="section-sub">药企管线、新药审批，以及技术博客与微信公众号的临床解读</p></div><a class="section-link" href="#/insights">全部资讯与解读${icon('arrowRight', 13)}</a></div><div class="priority-grid">${insightItems.map(priorityCard).join('')}</div></section>` : ''; })()}
       <section class="section"><div class="section-head"><div><h2 class="section-title">最新更新</h2><p class="section-sub">按发表日期与结果公开时间倒序</p></div><a class="section-link" href="#/all">全部动态${icon('arrowRight', 13)}</a></div><div class="evidence-list">${latest.map(itemCard).join('')}</div><div class="load-more"><a class="btn btn-sm" href="#/all">查看全部 ${num(state.items.length)} 条记录${icon('arrowRight', 12)}</a></div></section>
     </div>`;
   }
@@ -237,7 +240,7 @@
   }
   function toolbar(pageType) {
     const f = state.filters; const forced = ['trials', 'guidelines'].includes(pageType); const hideSpec = pageType !== 'all';
-    const typeSeg = forced ? '' : `<div class="segmented" role="group" aria-label="内容类型">${[['all', '全部'], ['trial', '临床试验'], ['guideline', '临床指南'], ['conference', '会议成果']].map(([v, l]) => `<button class="seg-btn${f.type === v ? ' active' : ''}" type="button" data-action="set-type" data-value="${v}" aria-pressed="${f.type === v}">${l}</button>`).join('')}</div>`;
+    const typeSeg = forced ? '' : `<div class="segmented" role="group" aria-label="内容类型">${[['all', '全部'], ['trial', '临床试验'], ['guideline', '临床指南'], ['conference', '会议成果'], ['drug_news', '新药资讯'], ['commentary', '临床解读']].map(([v, l]) => `<button class="seg-btn${f.type === v ? ' active' : ''}" type="button" data-action="set-type" data-value="${v}" aria-pressed="${f.type === v}">${l}</button>`).join('')}</div>`;
     const sortSeg = `<div class="segmented" role="group" aria-label="排序方式">${[['latest', '最新'], ['score', '证据价值']].map(([v, l]) => `<button class="seg-btn${f.sort === v ? ' active' : ''}" type="button" data-action="set-sort" data-value="${v}" aria-pressed="${f.sort === v}">${l}</button>`).join('')}</div>`;
     const values = [['all', '全部价值'], ['practice_changing', '可能改变实践'], ['high', '高价值及以上'], ['moderate', '中等价值'], ['low', '有限 / 信息不足']];
     const valChips = values.map(([v, l]) => `<button class="chip${f.value === v ? ' active' : ''}" type="button" data-action="set-value" data-value="${v}" aria-pressed="${f.value === v}">${l}</button>`).join('');
@@ -250,7 +253,7 @@
     const empty = `<div class="empty-state"><strong>没有符合条件的记录</strong><p>可以切换筛选条件，或查看全部学科。</p><button class="btn btn-sm" type="button" data-action="reset-filters">${icon('refresh', 13)}重置筛选</button></div>`;
     return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">${esc(eyebrow)}</span><h1 class="page-title">${esc(title)}</h1><p class="page-subtitle">${esc(subtitle)}</p></header>${toolbar(pageType)}<div class="result-line"><span>当前显示 ${visible.length} / ${num(pool.length)} 条</span><span>${state.filters.sort === 'score' ? '按 AI 证据价值评分排序' : '按发表日期 / 结果公开时间倒序'}</span></div>${visible.length ? `<div class="evidence-list">${visible.map(itemCard).join('')}</div>` : empty}${more}</div>`;
   }
-  function allPage() { return listPage('全部证据', '汇集关键临床试验结果、权威临床指南与专家共识，按学科分类并用 AI 整理结果明确性与循证价值。', 'EVIDENCE LIBRARY', 'all'); }
+  function allPage() { return listPage('全部证据', '汇集关键临床试验结果、权威临床指南与专家共识、新药审批与药企动态，以及技术博客和微信公众号的临床解读；按学科与证据价值整理。', 'EVIDENCE LIBRARY', 'all'); }
   function trialsPage() { return listPage('关键临床试验', '追踪 II/III 期临床试验的近期结果公开与关键在研试验；优先展示已公开主要结局的注册记录。', 'KEY TRIALS', 'trials'); }
   function guidelinesPage() { return listPage('临床指南', '追踪 PubMed 收录的最新临床实践指南与共识，重点关注 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC 等权威机构。', 'CLINICAL GUIDELINES', 'guidelines'); }
   function conferencesPage() {
@@ -263,6 +266,25 @@
       <div class="section-head"><div><h2 class="section-title">会议日历</h2><p class="section-sub">${confs.length} 个国际关键会议 · ${items.length} 篇代表性报告</p></div></div>
       <div class="conf-grid">${tiles}</div>
       <section class="section"><div class="section-head"><div><h2 class="section-title">代表性成果</h2><p class="section-sub">会议报告 ≠ 同行评议全文；AI 评估会标明摘要边界与证据成熟度</p></div><a class="section-link" href="#/all">全部证据${icon('arrowRight', 13)}</a></div>${items.length ? `<div class="evidence-list">${items.map(itemCard).join('')}</div>` : `<div class="empty-state"><strong>暂无会议代表性报告</strong><p>公开会议报道正在持续采集，稍后再来查看。</p></div>`}</section></div>`;
+  }
+  function insightsPage() {
+    const f = state.filters;
+    const groups = [['all', '全部'], ['drug_news', '药企与新药'], ['tech_blog', '技术博客'], ['wechat', '微信解读']];
+    const basePool = state.items.filter((x) => x.item_type === 'drug_news' || x.item_type === 'commentary');
+    const totalInsight = basePool.length; let pool = basePool;
+    if (f.insight === 'drug_news') pool = pool.filter((x) => x.item_type === 'drug_news');
+    else if (f.insight === 'tech_blog') pool = pool.filter((x) => x.commentary_group === 'tech_blog');
+    else if (f.insight === 'wechat') pool = pool.filter((x) => x.commentary_group === 'wechat');
+    pool.sort(f.sort === 'score' ? (a, b) => (assessmentOf(b).evidence_value_score || 0) - (assessmentOf(a).evidence_value_score || 0) || String(b.published_at || '').localeCompare(String(a.published_at || '')) : (a, b) => String(b.published_at || '').localeCompare(String(a.published_at || '')));
+    const visible = pool.slice(0, f.limit);
+    const tabs = groups.map(([v, l]) => `<button class="seg-btn${f.insight === v ? ' active' : ''}" type="button" data-action="set-insight" data-value="${v}" aria-pressed="${f.insight === v}">${l}${v === 'all' ? ` <span class="chip-count">${totalInsight}</span>` : ''}</button>`).join('');
+    const sortSeg = `<div class="segmented" role="group" aria-label="排序方式">${[['latest', '最新'], ['score', '证据价值']].map(([v, l]) => `<button class="seg-btn${f.sort === v ? ' active' : ''}" type="button" data-action="set-sort" data-value="${v}" aria-pressed="${f.sort === v}">${l}</button>`).join('')}</div>`;
+    const more = visible.length < pool.length ? `<div class="load-more"><button class="btn btn-sm" type="button" data-action="load-more">再看 ${Math.min(10, pool.length - visible.length)} 条${icon('chevronDown', 13)}</button></div>` : '';
+    return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">INDUSTRY & INTERPRETATION</span><h1 class="page-title">新药与解读</h1><p class="page-subtitle">追踪药企管线、新药审批与产业动态，汇集技术博客和微信公众号对临床试验、药物与医学 AI 的解读。资讯和观点是发现线索，不替代原始试验数据、监管文件或同行评议全文；AI 会标注证据属性与局限。</p></header>
+      <div class="toolbar"><div class="toolbar-row"><div class="segmented" role="group" aria-label="资讯类型">${tabs}</div>${sortSeg}</div></div>
+      <div class="result-line"><span>当前显示 ${visible.length} / ${num(pool.length)} 条 · 药企/新药 ${num((state.meta.stats || {}).drug_news)} · 解读 ${num((state.meta.stats || {}).commentary)}</span><span>${f.sort === 'score' ? '按 AI 证据价值评分排序' : '按发布时间倒序'}</span></div>
+      ${visible.length ? `<div class="evidence-list">${visible.map(itemCard).join('')}</div>` : `<div class="empty-state"><strong>暂时没有符合条件的资讯</strong><p>切换分类查看其他新药资讯与临床解读。</p><button class="btn btn-sm" type="button" data-action="reset-filters">${icon('refresh', 13)}重置筛选</button></div>`}${more}
+    </div>`;
   }
   function specialtiesPage() {
     const specs = (state.meta.specialties || []).slice().sort((a, b) => (b.count || 0) - (a.count || 0));
@@ -289,9 +311,11 @@
       kv.push(['登记号', item.nct_id || '—'], ['登记状态', statusText(item.status)], ['研究分期', item.phase_label ? item.phase_label + ' 期' : '—'], ['计划入组', item.enrollment ? num(item.enrollment) + ' 人' : '—'], ['申办方', item.organization || '—'], ['疾病 / 条件', (item.conditions || []).join('；') || '—'], ['干预措施', (item.interventions || []).join('；') || '—'], ['结果首次公开', item.trial_results?.results_first_post_date ? dateText(item.trial_results.results_first_post_date) : '尚未公开'], ['收录日期', dateText(item.published_at)]);
     } else if (isGuideline) {
       kv.push(['发布机构 / 学会', item.organization || '—'], ['期刊', item.venue || '—'], ['文献类型', item.guideline?.guideline_type || '临床指南'], ['发表日期', dateText(item.published_at)], ['PMID', item.pmid || '—'], ['DOI', item.doi || '—']);
-    } else {
+    } else if (item.item_type === 'conference') {
       const c = item.conference || {};
       kv.push(['会议', `${c.name || ''} ${c.year || ''}`.trim() || item.venue || '—'], ['主办机构', c.org || item.organization || '—'], ['代表性报告', c.headline || item.title || '—'], ['报告日期', dateText(item.published_at)], ['来源', item.source_name || '会议公开报道']);
+    } else {
+      kv.push(['发布机构 / 来源', item.organization || item.source_name || '—'], ['来源栏目', item.venue || item.source_name || '—'], ['内容类型', item.news_label || item.commentary_label || '资讯 / 解读'], ['发布日期', dateText(item.published_at)], ['内容属性', item.item_type === 'commentary' ? '二手解读，非原始证据' : '企业 / 媒体资讯，需核对一手数据'], ['线索方向', item.commentary_group === 'wechat' ? '微信公众号' : item.commentary_group === 'tech_blog' ? '技术博客' : item.news_group === 'regulator' ? '监管机构' : '药企 / 产业媒体']);
     }
     const kvHtml = kv.map(([k, v]) => `<div class="kv"><small>${esc(k)}</small><p>${esc(v)}</p></div>`).join('');
     const outcomes = (item.trial_results?.primary_outcomes || []);
@@ -317,9 +341,9 @@
       <div class="detail-meta"><span>${metaIcon('building')}${esc(item.organization || item.source_name || '—')}</span><span>${metaIcon('guideline')}${esc(item.venue || '—')}</span><span>${metaIcon('clock')}${esc(dateText(item.published_at))}</span>${isTrial && item.phase_label ? `<span>${metaIcon('trial')}${esc(item.phase_label)} 期 · ${esc(statusText(item.status))}</span>` : ''}</div></header>
       ${assessmentHtml}
       ${isTrial ? `<section class="detail-section"><h2 class="detail-section-title">关键结果<small>ClinicalTrials.gov 公开主要结局</small></h2>${outcomesHtml || `<p class="abstract-text">${item.trial_results?.ongoing ? '这是一项正在追踪的关键在研试验，尚未公开可解析的主要结局。' : '登记记录未提供可解析的主要结局测量值；请查看原始登记与论文。'}</p>`}${item.trial_results?.limitations ? `<p class="abstract-text" style="margin-top:8px"><strong>登记方限制说明：</strong>${esc(item.trial_results.limitations)}</p>` : ''}</section>` : ''}
-      <section class="detail-section"><h2 class="detail-section-title">${isTrial ? '研究与登记信息' : isGuideline ? '指南信息' : '会议信息'}</h2><div class="kv-grid">${kvHtml}</div></section>
-      <section class="detail-section"><h2 class="detail-section-title">${isTrial ? '研究摘要（原文）' : isGuideline ? '指南摘要（原文）' : '会议报道摘要（原文）'}</h2><div class="abstract-text abstract-collapsed" id="detail-abstract" lang="en">${esc(item.abstract || '源记录未提供摘要。')}</div><button class="abstract-toggle" type="button" data-action="toggle-abstract">展开完整摘要</button></section>
-      <div class="detail-actions"><a class="btn btn-primary" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">${icon('external', 14)}${isTrial ? '查看 ClinicalTrials.gov 登记' : isGuideline ? '查看 PubMed 记录' : '查看会议报告原文'}${icon('arrowUpRight', 13)}</a><span class="spacer"></span><span class="fineprint">AI 评估与中文摘要仅作辅助；以原始公开记录和正式发表版本为准</span></div></article>
+      <section class="detail-section"><h2 class="detail-section-title">${isTrial ? '研究与登记信息' : isGuideline ? '指南信息' : item.item_type === 'conference' ? '会议信息' : '资讯与来源信息'}</h2><div class="kv-grid">${kvHtml}</div></section>
+      <section class="detail-section"><h2 class="detail-section-title">${isTrial ? '研究摘要（原文）' : isGuideline ? '指南摘要（原文）' : item.item_type === 'conference' ? '会议报道摘要（原文）' : '报道 / 文章摘要（原文）'}</h2><div class="abstract-text abstract-collapsed" id="detail-abstract" lang="en">${esc(item.abstract || '源记录未提供摘要。')}</div><button class="abstract-toggle" type="button" data-action="toggle-abstract">展开完整摘要</button></section>
+      <div class="detail-actions"><a class="btn btn-primary" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">${icon('external', 14)}${isTrial ? '查看 ClinicalTrials.gov 登记' : isGuideline ? '查看 PubMed 记录' : item.item_type === 'conference' ? '查看会议报告原文' : '查看原文全文'}${icon('arrowUpRight', 13)}</a><span class="spacer"></span><span class="fineprint">AI 评估与中文摘要仅作辅助；以原始公开记录和正式发表版本为准</span></div></article>
       ${commentsHtml(item)}${relatedHtml(item)}</div>`;
   }
   function commentsHtml(item) {
@@ -334,7 +358,7 @@
     const sources = health.map((s) => `<div class="source-card"><span class="source-dot${s.status !== 'ok' ? ' err' : ''}"></span><div class="source-main"><div class="source-name">${esc(s.name)}<a href="${esc(safeUrl(s.homepage))}" target="_blank" rel="noopener noreferrer" aria-label="打开 ${esc(s.name)} 官网">${icon('arrowUpRight', 12)}</a></div><p>${esc(s.method || '')}${s.status === 'ok' ? ` · 本次抓取 ${s.fetched} 条 · 保留 ${s.retained ?? s.count} 条` : ` · 本次异常：${esc(s.error || '未知错误')}`}${s.last_success_at ? ` · 最近成功 ${dateText(s.last_success_at)}` : ''}</p></div><div class="source-count"><b>${s.status === 'ok' ? num(s.retained ?? s.count) : '—'}</b>${s.status === 'ok' ? '条保留' : '待恢复'}</div></div>`).join('');
     return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">METHODOLOGY & SOURCES</span><h1 class="page-title">方法与信源</h1><p class="page-subtitle">本追踪站只汇总公开的临床试验登记与指南文献元数据，再用 AI 对公开信息做结构化预评；它不是系统综述，也不替代同行评议全文、正式指南或临床决策。</p></header>
       <div class="about-grid"><div>
-        <section class="prose-card"><h2>${icon('target', 17)}追踪范围</h2><p>临床试验覆盖 ClinicalTrials.gov 全球近期结果与关键在研 III 期试验、ClinicalTrials.gov 含中国地区研究中心的 III 期关键试验、以及 EU CTIS 欧盟临床试验信息系统。指南/共识来自 PubMed 近期 guideline、practice guideline、consensus 文献，单独定向检索 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等国际机构，并增加中国指南与共识检索。会议代表性成果来自 The ASCO Post RSS，会议日历涵盖 ASCO、ESMO、AACR、ASH、SABCS、ACC、AHA、ESC、EASD、ADA、ATS、ERS、EASL、AASLD、ASN、EULAR、ACR、AAN、SGO、ESICM、ESTRO、IDWeek 等。</p><div class="about-stats"><span class="about-stat"><b>${num(stats.total)}</b>条记录</span><span class="about-stat"><b>${num(stats.trials)}</b>项试验</span><span class="about-stat"><b>${num(stats.guidelines)}</b>份指南</span><span class="about-stat"><b>${num(stats.conferences)}</b>篇会议报告</span><span class="about-stat"><b>${num(stats.ai_assessed)}</b>条 AI 已评估</span><span class="about-stat"><b>${num(stats.specialties_covered)}/${num(stats.specialties_total)}</b>学科覆盖</span></div></section>
+        <section class="prose-card"><h2>${icon('target', 17)}追踪范围</h2><p>临床试验覆盖 ClinicalTrials.gov 全球近期结果与关键在研 III 期试验、ClinicalTrials.gov 含中国地区研究中心的 III 期关键试验、以及 EU CTIS 欧盟临床试验信息系统。指南/共识来自 PubMed 近期 guideline、practice guideline、consensus 文献，单独定向检索 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等国际机构，并增加中国指南与共识检索。会议代表性成果来自 The ASCO Post RSS。药企与新药资讯来自 AstraZeneca 官方新闻中心、PR Newswire Health、Endpoints News、BioPharma Dive、GEN、Labiotech、PharmaTimes、Pharmaceutical Business Review，以及英国 MHRA、美国 CDC 监管动态。技术博客覆盖 Google DeepMind、Google Research、Microsoft Research、Hugging Face、NVIDIA、AWS、GitHub、BAIR、Simon Willison、Latent Space、MIT Technology Review；微信公众号通过公开 Wechat2RSS 镜像纳入上海器审、阿司匹林42195米、胡大一谈医说病及机器之心、量子位、新智元、PaperWeekly、集智俱乐部与多家科技公司技术团队。所有资讯与解读按临床、药物、试验关键词筛选，并明确标注为二手线索。</p><div class="about-stats"><span class="about-stat"><b>${num(stats.total)}</b>条记录</span><span class="about-stat"><b>${num(stats.trials)}</b>项试验</span><span class="about-stat"><b>${num(stats.guidelines)}</b>份指南</span><span class="about-stat"><b>${num(stats.conferences)}</b>篇会议报告</span><span class="about-stat"><b>${num(stats.drug_news)}</b>条新药资讯</span><span class="about-stat"><b>${num(stats.commentary)}</b>篇解读</span><span class="about-stat"><b>${num(stats.tech_blogs)}</b>技术博客 · <b>${num(stats.wechat_interpretations)}</b>微信</span><span class="about-stat"><b>${num(stats.ai_assessed)}</b>条 AI 已评估</span><span class="about-stat"><b>${num(stats.specialties_covered)}/${num(stats.specialties_total)}</b>学科覆盖</span></div></section>
         <section class="prose-card"><h2>${icon('layers', 17)}AI 评估框架</h2><p>每条记录独立评估三个维度，卡片和详情页显示同一套原始结果；AI 未完成时保留规则预评并明确标识，不用规则分数冒充 AI 结论。</p><div class="rubric-grid"><div class="rubric"><strong>结论 / 推荐明确性</strong><p>明确 clear · 部分明确 moderate · 不明确 unclear · 待结果 pending。判断现有公开信息是否足以回答预设的临床问题。</p></div><div class="rubric"><strong>证据价值（0–100）</strong><p>可能改变实践 85–100 · 高价值 70–84 · 中等价值 50–69 · 有限价值 25–49 · 信息不足 0–24。</p></div><div class="rubric"><strong>是否新增循证证据</strong><p>新增 yes · 非新增 no · 不确定 uncertain。评估相对于既有标准治疗或既往证据的增量，而非单看发表期刊。</p></div><div class="rubric"><strong>边界与纠错</strong><p>AI 只能读取登记摘要、主要结局数值与指南摘要；无法完整判断偏倚风险或替代系统评价。保留笔记/纠错空间与原始链接。</p></div></div></section>
         <section class="prose-card"><h2>${icon('refresh', 17)}更新方式</h2><ul><li>GitHub Actions 定时重新采集，生成新的数据版本；页面浏览器每分钟检查版本并静默切换，不需要发信或其他后端。</li><li>每个来源独立失败隔离；上游短暂失败时保留当前公开快照并继续重试。</li><li>AI 评估按内容哈希缓存，每轮只评估有限的新记录，未完成 AI 的记录会显示规则预评与排队状态。</li><li>翻译式中文标题与速读摘要来自同一 AI 评估；评论由 GitHub Issues 托管，按文章标题映射，不受浏览量影响。</li></ul></section>
       </div><div>
@@ -352,7 +376,7 @@
     const r = state.route, meta = state.meta; if (!r) return;
     const navKey = r.name === 'detail' ? 'all' : r.name === 'specialty' ? 'specialties' : r.name;
     $$('[data-nav]').forEach((el) => { const active = el.dataset.nav === navKey || (el.dataset.nav === 'all' && r.name === 'detail'); el.classList.toggle('active', active); if (active) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current'); });
-    const titles = { home: '临床指南与关键临床试验追踪', all: '全部证据', trials: '关键临床试验', guidelines: '临床指南', conferences: '关键临床会议', specialties: '医学学科', specialty: '医学学科', bookmarks: '我的收藏', about: '方法与信源', detail: '证据详情' };
+    const titles = { home: '临床指南与关键临床试验追踪', all: '全部证据', trials: '关键临床试验', guidelines: '临床指南', conferences: '关键临床会议', insights: '新药与临床解读', specialties: '医学学科', specialty: '医学学科', bookmarks: '我的收藏', about: '方法与信源', detail: '证据详情' };
     const top = $('#topbar-title'); if (top) top.textContent = titles[r.name] || '临床证据雷达';
     let pageTitle = `${titles[r.name] || '临床证据雷达'} · 临床证据雷达`;
     if (r.name === 'home') pageTitle = '临床证据雷达 · 临床指南与关键临床试验追踪';
@@ -382,6 +406,7 @@
       case 'trials': html = trialsPage(); break;
       case 'guidelines': html = guidelinesPage(); break;
       case 'conferences': html = conferencesPage(); break;
+      case 'insights': html = insightsPage(); break;
       case 'specialties': html = specialtiesPage(); break;
       case 'specialty': html = specialtyPage(); break;
       case 'bookmarks': html = bookmarksPage(); break;
@@ -504,7 +529,7 @@
     overlay.hidden = false; overlay.setAttribute('aria-hidden', 'false'); document.body.classList.add('search-open'); input.value = state.searchQuery; renderSearchResults(); setTimeout(() => input.focus(), 30);
   }
   function closeSearch() { state.searchOpen = false; const overlay = $('#search-overlay'); if (overlay) { overlay.hidden = true; overlay.setAttribute('aria-hidden', 'true'); } document.body.classList.remove('search-open'); }
-  function resetFilters() { state.filters = { type: 'all', spec: 'all', value: 'all', sort: 'latest', limit: 14 }; }
+  function resetFilters() { state.filters = { type: 'all', spec: 'all', value: 'all', sort: 'latest', insight: 'all', limit: 14 }; }
 
   /* ---------- events ---------- */
   document.addEventListener('click', (event) => {
@@ -514,7 +539,8 @@
     if (actionEl) {
       const action = actionEl.dataset.action, value = actionEl.dataset.value;
       if (action === 'bookmark') { event.preventDefault(); event.stopPropagation(); const id = actionEl.dataset.id; if (state.bookmarks.has(id)) { state.bookmarks.delete(id); state.bookmarkOrder = state.bookmarkOrder.filter((x) => x !== id); } else { state.bookmarks.add(id); state.bookmarkOrder.unshift(id); } saveBookmarks(); if (state.route.name === 'bookmarks' || state.route.name === 'detail') render({ silent: true }); else { $$(`[data-action="bookmark"][data-id="${CSS.escape(id)}"]`).forEach((b) => { const on = state.bookmarks.has(id); b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', (on ? '取消收藏' : '收藏') + '：'); }); } updateBookmarkCount(); toast(state.bookmarks.has(id) ? '已加入收藏' : '已取消收藏'); return; }
-      if (action === 'set-type' && ['all', 'trial', 'guideline', 'conference'].includes(value)) { state.filters.type = value; state.filters.limit = 14; render({ silent: true }); window.scrollTo(0, Math.min(window.scrollY, 240)); return; }
+      if (action === 'set-type' && ['all', 'trial', 'guideline', 'conference', 'drug_news', 'commentary'].includes(value)) { state.filters.type = value; state.filters.limit = 14; render({ silent: true }); window.scrollTo(0, Math.min(window.scrollY, 240)); return; }
+      if (action === 'set-insight' && ['all', 'drug_news', 'tech_blog', 'wechat'].includes(value)) { state.filters.insight = value; state.filters.limit = 14; render({ silent: true }); window.scrollTo(0, Math.min(window.scrollY, 240)); return; }
       if (action === 'set-spec') { state.filters.spec = value === 'all' || state.specMap[value] ? value : 'all'; state.filters.limit = 14; render({ silent: true }); return; }
       if (action === 'set-value' && ['all', 'practice_changing', 'high', 'moderate', 'low'].includes(value)) { state.filters.value = value; state.filters.limit = 14; render({ silent: true }); return; }
       if (action === 'set-sort' && ['latest', 'score'].includes(value)) { state.filters.sort = value; render({ silent: true }); return; }
@@ -545,7 +571,7 @@
     $('#search-clear')?.addEventListener('click', () => { state.searchQuery = ''; const i = $('#search-input'); if (i) { i.value = ''; i.focus(); } renderSearchResults(); });
     $('#search-input')?.addEventListener('input', (e) => { state.searchQuery = e.target.value; renderSearchResults(); });
     $('#search-overlay')?.addEventListener('click', (e) => { if (e.target === e.currentTarget) closeSearch(); });
-    window.addEventListener('hashchange', () => { closeSearch(); state.route = parseHash(); state.filters.limit = 14; if (state.route.name === 'all') { state.filters.type = 'all'; state.filters.value = 'all'; state.filters.spec = 'all'; } if (state.meta) { render(); } });
+    window.addEventListener('hashchange', () => { closeSearch(); state.route = parseHash(); state.filters.limit = 14; if (state.route.name === 'all') { state.filters.type = 'all'; state.filters.value = 'all'; state.filters.spec = 'all'; } if (state.route.name === 'insights') { state.filters.insight = 'all'; state.filters.sort = 'latest'; } if (state.meta) { render(); } });
     window.addEventListener('resize', () => { clearTimeout(state.rafResize); state.rafResize = setTimeout(() => railUpdaters.forEach((f) => { try { f(); } catch (_) {} }), 120); });
   }
   document.addEventListener('pointerdown', (event) => {

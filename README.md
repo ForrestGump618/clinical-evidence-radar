@@ -9,6 +9,7 @@ https://forrestgump618.github.io/clinical-evidence-radar/
 - **临床试验**：ClinicalTrials.gov API v2 的 II/III 期近期公开结果 + 关键 III 期在研试验 + 含中国地区研究中心的 III 期关键试验；并接入 **EU CTIS 欧盟临床试验信息系统**公开 API。
 - **临床指南**：PubMed E-utilities 最新 guideline / practice guideline / consensus 文献 + WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构指南检索 + 中国指南与共识检索。
 - **关键临床会议**：维护 33 个国际关键会议日历（ASCO、ESMO、AACR、ASH、SABCS、ACC、AHA、ESC、EASD、ADA、ATS、ERS、EASL、AASLD、ASN、EULAR、ACR、AAN、SGO、ESGO、ESICM、ESTRO、IDWeek 等）；从 The ASCO Post RSS 采集 ASH 2026、SABCS 2026 等代表性会议成果，并做 AI 证据预评与中文摘要。
+- **新药与临床解读**：新增「新药与解读」栏目。药企/产业资讯来自 AstraZeneca 官方新闻中心、PR Newswire Health、Endpoints News、BioPharma Dive、GEN、Labiotech、PharmaTimes、Pharmaceutical Business Review；监管动态来自英国 MHRA、美国 CDC；技术博客来自 Google DeepMind、Google Research、Microsoft Research、Hugging Face、NVIDIA、AWS ML、GitHub AI、BAIR、Simon Willison、Latent Space、MIT Technology Review；微信公众号通过公开 Wechat2RSS 镜像纳入上海器审、阿司匹林42195米、胡大一谈医说病以及机器之心、量子位、新智元、PaperWeekly、集智俱乐部及多家科技公司技术团队。所有资讯/解读均按临床、药物、试验关键词筛选，并明确标注为二手线索。
 - **医学学科**：19 个学科（含综合/其他），自动规则分类并在首页、全部记录、学科页、会议页展示；可按学科、内容和证据价值筛选。
 - **结果明确性**：AI 判断 clear / moderate / unclear / pending 并给出理由。
 - **证据价值**：AI 给出 practice_changing / high / moderate / low / insufficient 与 0–100 分及理由。

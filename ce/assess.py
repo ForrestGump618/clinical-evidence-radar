@@ -84,6 +84,19 @@ def rule_assessment(item: dict[str, Any]) -> dict[str, Any]:
             "key_points": [f"会议：{c.get('name') or ''} {c.get('year') or ''}", c.get("headline") or item.get("title") or ""],
             "limitations": ["会议报告摘要可能缺少完整方法、统计与安全性数据；尚未完成 AI 评估。"], "model": "", "assessed_at": now,
         }
+    if itype in ("drug_news", "commentary"):
+        is_commentary = itype == "commentary"
+        label = item.get("commentary_label") or item.get("news_label") or ("临床解读" if is_commentary else "新药资讯")
+        return {
+            "status": "rule", "title_zh": "", "summary_zh": (f"已收录一篇{label}，AI 正在整理其核心观点与证据边界。" if is_commentary else f"已收录一条{label}，AI 正在整理其临床与监管含义。"),
+            "clarity_level": "moderate", "clarity_label": "",
+            "clarity_reason_zh": "规则预评：资讯/解读不是原始临床研究，需结合监管文件、试验结果或同行评议全文判断结论是否明确。",
+            "evidence_value_level": "low" if is_commentary else "moderate", "evidence_value_score": 35 if is_commentary else 50,
+            "evidence_value_reason_zh": "规则预评：技术博客、微信解读等二手内容仅作线索；药企与产业资讯需核对一手数据。",
+            "adds_new_evidence": "uncertain", "new_evidence_reason_zh": "二手报道或观点本身通常不构成新增循证证据；需追溯原始研究或监管决定。",
+            "key_points": [f"来源：{item.get('source_name') or item.get('organization') or '公开资讯'}", f"内容类型：{label}"],
+            "limitations": ["尚未完成 AI 评估；观点/报道不等同于同行评议证据或临床决策依据。"], "model": "", "assessed_at": now,
+        }
     # guideline
     g = item.get("guideline") or {}
     is_practice = g.get("guideline_type") == "临床实践指南"
@@ -104,6 +117,7 @@ def _system_prompt() -> str:
         "你需要区分三件事：1）结果/推荐明确性；2）研究或指南的循证价值；3）是否新增了循证医学证据（相对于既有标准治疗/既往证据）。"
         "如果只有注册信息、无结果或信息不足，应使用 pending/insufficient/unclear，并写入 limitations。"
         "会议报告（type=conference）来自学术会议报道，需明确其未经完整同行评议全文验证的边界，不能把会议摘要当成最终处方依据。"
+        "药企/产业资讯（type=drug_news）与博客/微信解读（type=commentary）属于二手线索，需区分企业公告、监管批准、原始试验数据与评论观点；不要把新闻稿或公众号观点当成新增循证证据。"
         "只输出一个 JSON 对象，不要 Markdown。格式："
         '{"items":[{"id":"原样返回","title_zh":"中文标题（保留药名/基因/机构缩写）","summary_zh":"2-3句中文要点",'
         '"clarity_level":"clear|moderate|unclear|pending","clarity_reason_zh":"判断理由",'
