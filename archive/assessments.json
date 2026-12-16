@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T15:10:25Z",
+"updated_at": "2026-12-16T15:20:24Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6160,6 +6160,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T15:10:25Z"
+}
+},
+"cea297abcd17": {
+"hash": "ffed45cdf2a87ea1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Absci因“噪声较大”的脱发数据下跌；Capricor首席执行官辞职",
+"summary_zh": "BioPharma Dive报道称，一款AI设计的药物在模式性脱发中显示“概念验证”，但投资者对数据质量存疑，Absci股价下跌；同一报道还提到Capricor首席执行官辞职及诺华一项较预期更窄的批准。该信息属于产业新闻摘要，未提供试验设计、样本量、终点或统计学结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻性概述和“proof-of-concept”“noisy”等定性表述，缺少具体疗效数据、终点定义及统计结果，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "来源为药企/产业资讯，属于二手线索；未提供同行评议全文或可核验的原始试验数据，不能作为疗效或安全性证据，也不足以评估其相对于现有治疗的新增循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "“AI设计药物概念验证”可能提示早期探索性数据，但当前仅有新闻描述且数据被称“噪声较大”，无法确认是否构成可评价的新增循证证据；CEO辞职和审批宽度信息不构成疗效证据。",
+"key_points": [
+"Absci相关AI设计药物在模式性脱发中被称为“概念验证”，但投资者对数据噪声存疑。",
+"报道同时提及Capricor CEO辞职及诺华一项较预期更窄的批准，均属产业动态。",
+"缺乏样本量、终点、统计显著性和安全性细节，不能据此形成临床结论。"
+],
+"limitations": [
+"仅为产业新闻摘要，非同行评议原始研究报告。",
+"未提供试验设计、样本量、主要终点、效应量及置信区间等关键数据。",
+"投资者反应和公司人事变动不能替代疗效与安全性证据。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T15:20:24Z"
 }
 }
 }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T15:10:16Z",
+ "updated_at": "2026-12-16T15:20:14Z",
  "items": {
+  "cea297abcd17": {
+   "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
+   "title_zh": "Absci因“噪声较大”的脱发数据下跌；Capricor首席执行官辞职",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T15:13:00Z",
+   "first_seen_at": "2026-12-16T15:20:14Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ce00ace1f6c0": {
    "title": "First Commercial Patients Treated with SonoMotion's Anesthesia-Free Kidney Stone Technology at UCI Health",
    "title_zh": "SonoMotion 无麻醉肾结石技术首批商业患者在 UCI Health 接受治疗",
