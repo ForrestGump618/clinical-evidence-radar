@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T16:20:19Z",
+ "updated_at": "2026-12-16T16:30:13Z",
  "items": {
+  "ce267235dd01": {
+   "title": "Adicet cuts staff, gives up on autoimmune cell therapy",
+   "title_zh": "Adicet裁员并放弃自身免疫细胞疗法",
+   "item_type": "drug_news",
+   "specialty_id": "immunology",
+   "published_at": "2026-12-16T16:27:35Z",
+   "first_seen_at": "2026-12-16T16:30:13Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/adicet-suspend-autoimmune-layoffs-in-vivo-cart/886019/",
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cea1de9312e0": {
    "title": "Xenon soars on late-stage depression win despite high dropout rate",
    "title_zh": "Xenon股价大涨：azetukalner抑郁症后期试验获阳性结果，但脱落率偏高",
@@ -1040,6 +1056,22 @@
    "url": "https://clinicaltrials.gov/study/NCT07797231",
    "evidence_value_score": 14,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce199d11d68c": {
+   "title": "ASH 2026: Long-Term Results of A041702 Trial Showcase Ibrutinib Benefit in CLL",
+   "title_zh": "ASH 2026：A041702试验长期结果显示伊布替尼（ibrutinib）在CLL中的获益",
+   "item_type": "conference",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-16T16:30:13Z",
+   "organization": "American Society of Hematology",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://ascopost.com/articles/2026/12-december/long-term-results-of-a041702-trial-showcase-ibrutinib-benefit-in-cll/",
+   "evidence_value_score": 58,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce38fa42d5f4": {

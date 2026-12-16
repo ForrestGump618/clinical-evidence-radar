@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T16:20:29Z",
+"updated_at": "2026-12-16T16:30:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6300,6 +6300,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T16:20:29Z"
+}
+},
+"ce267235dd01": {
+"hash": "82f9a685530bd1f6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Adicet裁员并放弃自身免疫细胞疗法",
+"summary_zh": "BioPharma Dive报道，Adicet因融资环境困难裁减人员，并搁置其自身免疫细胞疗法项目，尽管此前在狼疮的早期研究结果被认为有前景。公司转而聚焦尚未进入临床的“体内（in vivo）”肿瘤细胞疗法。该报道属于产业动态，未提供疗效或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道只说明企业裁撤人员、调整研发管线及融资环境，未给出试验设计、样本量、终点或疗效/安全性数值，因此无法判断临床结果的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "这是产业新闻等二手线索，不含同行评议的原始数据；企业战略调整不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "研发管线调整与融资决策不增加关于治疗效果的证据，且文中未提供此前狼疮早期结果的具体数据。",
+"key_points": [
+"Adicet以融资环境充满挑战为由裁减人员，并搁置自身免疫细胞疗法项目。",
+"公司转向尚未进入临床的体内（in vivo）肿瘤细胞疗法。",
+"报道提及早期狼疮研究结果有前景，但未披露具体疗效或安全性数据。"
+],
+"limitations": [
+"属于产业资讯等二手线索，并非原始研究或监管文件。",
+"无样本量、终点定义、统计结果或安全性细节。",
+"该决策受资金环境影响，不能据此推断疗效或安全性不佳。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T16:30:33Z"
+}
+},
+"ce199d11d68c": {
+"hash": "14084c3a5259a6f8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：A041702试验长期结果显示伊布替尼（ibrutinib）在CLL中的获益",
+"summary_zh": "ASH 2026会议报告了III期Alliance A041702试验的10年随访结果：主要终点未达到，但在老年慢性淋巴细胞白血病（CLL）患者中，伊布替尼仍显示长期获益。会议摘要未展开具体终点、效应量及安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "“主要终点未达到”这一表述方向明确，但“长期获益”具体指PFS、OS还是其他终点及效应量均未在摘要中说明，且仅有会议报告，细节尚不完整。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "III期随机试验的10年长期随访具有参考价值，但主要终点为阴性，且仅有会议摘要，属于增量或验证性证据，尚不足以改变实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "伊布替尼在CLL中已是成熟的标准治疗，本研究主要终点未达到；长期随访可能补充耐久性与安全性信息，但会议摘要不足以确立其作为新增证据。",
+"key_points": [
+"Alliance A041702为III期试验，本次报告10年长期随访结果。",
+"主要终点未达到。",
+"在老年CLL患者中，伊布替尼仍显示长期获益，但具体终点与数据未详。"
+],
+"limitations": [
+"仅为会议摘要，未经完整同行评议全文验证，不能作为最终处方依据。",
+"主要终点未达到，长期获益的定义与统计显著性需查阅全文确认。",
+"研究人群为老年CLL患者，外推至其他人群需谨慎。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T16:30:33Z"
 }
 }
 }
