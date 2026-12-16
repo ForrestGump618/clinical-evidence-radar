@@ -72,6 +72,18 @@ def rule_assessment(item: dict[str, Any]) -> dict[str, Any]:
             "key_points": [f"分期：{item.get('phase_label') or '未标注'}", f"登记状态：{item.get('status') or '未知'}"] + ([f"主要结局：{prim[0].get('title')}"] if prim else []),
             "limitations": ["规则预评尚未完成 AI 评估；不替代系统评价或临床决策。"], "model": "", "assessed_at": now,
         }
+    if itype == "conference":
+        c = item.get("conference") or {}
+        return {
+            "status": "rule", "title_zh": "", "summary_zh": "已收录会议代表性报告，AI 正在整理研究结果与证据增量。",
+            "clarity_level": "moderate", "clarity_label": "",
+            "clarity_reason_zh": "规则预评：来自会议报道的摘要通常不包含完整方法学与统计细节，需结合原始报告或后续全文判断结论是否明确。",
+            "evidence_value_level": "moderate", "evidence_value_score": 55,
+            "evidence_value_reason_zh": "规则预评：会议代表性报告计中等基础价值；是否改变实践需等待 AI 评估与后续证据。",
+            "adds_new_evidence": "uncertain", "new_evidence_reason_zh": "尚未完成 AI 评估，无法判断是否新增循证证据。",
+            "key_points": [f"会议：{c.get('name') or ''} {c.get('year') or ''}", c.get("headline") or item.get("title") or ""],
+            "limitations": ["会议报告摘要可能缺少完整方法、统计与安全性数据；尚未完成 AI 评估。"], "model": "", "assessed_at": now,
+        }
     # guideline
     g = item.get("guideline") or {}
     is_practice = g.get("guideline_type") == "临床实践指南"
@@ -91,6 +103,7 @@ def _system_prompt() -> str:
         "你是接受过循证医学训练的临床证据评估助手。只依据输入的公开登记/摘要信息评估，不补造数据，不夸大结论，不提供个体化诊疗建议。"
         "你需要区分三件事：1）结果/推荐明确性；2）研究或指南的循证价值；3）是否新增了循证医学证据（相对于既有标准治疗/既往证据）。"
         "如果只有注册信息、无结果或信息不足，应使用 pending/insufficient/unclear，并写入 limitations。"
+        "会议报告（type=conference）来自学术会议报道，需明确其未经完整同行评议全文验证的边界，不能把会议摘要当成最终处方依据。"
         "只输出一个 JSON 对象，不要 Markdown。格式："
         '{"items":[{"id":"原样返回","title_zh":"中文标题（保留药名/基因/机构缩写）","summary_zh":"2-3句中文要点",'
         '"clarity_level":"clear|moderate|unclear|pending","clarity_reason_zh":"判断理由",'

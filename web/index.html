@@ -7,7 +7,7 @@
   <meta name="description" content="追踪关键临床试验结果与权威机构最新临床指南，按医学学科分类，用 AI 辅助判断结果明确性、证据价值与是否新增循证医学证据。">
   <meta name="theme-color" content="#f6f7f9">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/app.css?v=20261216a">
+  <link rel="stylesheet" href="./assets/app.css?v=20261216b">
   <script>
     (function(){try{var t=localStorage.getItem('ce-theme');if(t==='dark')document.documentElement.dataset.theme='dark';}catch(e){}})();
   </script>
@@ -27,6 +27,7 @@
         <a class="side-link" href="#/all" data-nav="all"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span>全部证据</a>
         <a class="side-link" href="#/trials" data-nav="trials"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.5h6M10 3.5v5.2L5.3 17a2.3 2.3 0 0 0 2 3.5h9.4a2.3 2.3 0 0 0 2-3.5L14 8.7V3.5"/><path d="M7.3 15h9.4"/></svg></span>关键试验</a>
         <a class="side-link" href="#/guidelines" data-nav="guidelines"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.8h9a2.4 2.4 0 0 1 2.4 2.4v14H8.4A2.4 2.4 0 0 1 6 17.8V3.8Z"/><path d="M6 17.8a2.4 2.4 0 0 1 2.4-2.4h9"/><path d="M9 7.8h5.2M9 11.2h4"/></svg></span>临床指南</a>
+        <a class="side-link" href="#/conferences" data-nav="conferences"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="M8.5 14h3M8.5 17h6"/></svg></span>临床会议</a>
         <a class="side-link" href="#/specialties" data-nav="specialties"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.8" y="3.8" width="7" height="7" rx="2"/><rect x="13.2" y="3.8" width="7" height="7" rx="2"/><rect x="3.8" y="13.2" width="7" height="7" rx="2"/><rect x="13.2" y="13.2" width="7" height="7" rx="2"/></svg></span>学科分类</a>
         <span class="nav-caption">我的</span>
         <a class="side-link" href="#/bookmarks" data-nav="bookmarks"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-4-6 4V5.5a1 1 0 0 1 1-1Z"/></svg></span>我的收藏 <span class="nav-count" id="bookmark-count">0</span></a>
@@ -52,7 +53,7 @@
   </div>
 
   <nav class="tabbar" aria-label="移动端导航">
-    <a class="tab-link" href="#/" data-nav="home"><span>总览</span></a><a class="tab-link" href="#/trials" data-nav="trials"><span>试验</span></a><a class="tab-link" href="#/guidelines" data-nav="guidelines"><span>指南</span></a><a class="tab-link" href="#/specialties" data-nav="specialties"><span>学科</span></a><a class="tab-link" href="#/about" data-nav="about"><span>方法</span></a>
+    <a class="tab-link" href="#/" data-nav="home"><span>总览</span></a><a class="tab-link" href="#/trials" data-nav="trials"><span>试验</span></a><a class="tab-link" href="#/guidelines" data-nav="guidelines"><span>指南</span></a><a class="tab-link" href="#/conferences" data-nav="conferences"><span>会议</span></a><a class="tab-link" href="#/specialties" data-nav="specialties"><span>学科</span></a><a class="tab-link" href="#/about" data-nav="about"><span>方法</span></a>
   </nav>
 
   <div class="search-overlay" id="search-overlay" hidden aria-hidden="true">
@@ -64,6 +65,6 @@
   </div>
   <div class="toast-region" id="toast-region" aria-live="polite"></div>
   <noscript><div class="noscript-card">需要启用 JavaScript 才能浏览临床证据雷达。</div></noscript>
-  <script src="./assets/app.js?v=20261216a" defer></script>
+  <script src="./assets/app.js?v=20261216b" defer></script>
 </body>
 </html>

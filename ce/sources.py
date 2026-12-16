@@ -1,13 +1,17 @@
 from __future__ import annotations
 
 import re
+import html as html_mod
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from typing import Any
 
 import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
+
+from .conferences import conference_for
 
 CT_BASE = "https://clinicaltrials.gov/api/v2/studies"
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
@@ -297,3 +301,122 @@ def collect_guidelines_authoritative(session: requests.Session, now: datetime) -
     for r in rows:
         r["source"], r["source_name"] = "pubmed_authoritative_guidelines", "PubMed · 权威机构指南"
     return rows[:18]
+
+
+def collect_ctis_trials(session: requests.Session, now: datetime) -> list[dict[str, Any]]:
+    """EU Clinical Trials Information System — public read-only search API."""
+    body = {"pagination": {"page": 1, "size": 60}, "searchCriteria": {"containAll": "phase III"}}
+    r = session.post("https://euclinicaltrials.eu/ctis-public-api/search", json=body, timeout=(10, 35))
+    r.raise_for_status()
+    rows = []
+    for rec in (r.json().get("data") or []):
+        title = _clean(rec.get("ctTitle") or rec.get("shortTitle"), 400)
+        ct = _clean(rec.get("ctNumber"), 50)
+        if not title or not ct:
+            continue
+        phase_raw = str(rec.get("trialPhase") or "")
+        if "III" not in phase_raw:
+            continue
+        try:
+            updated = datetime.strptime(str(rec.get("lastUpdated") or ""), "%d/%m/%Y").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if now - updated > timedelta(days=300) or updated > now + timedelta(days=3):
+            continue
+        status_code = int(rec.get("ctStatus") or 0)
+        status = "已获授权" if status_code in (2, 3, 4, 5) else "评估中" if status_code == 1 else f"状态 {status_code}"
+        conditions = [x.strip() for x in str(rec.get("conditions") or "").split(",") if x.strip()]
+        countries = [str(x).split(":")[0].strip() for x in (rec.get("trialCountries") or []) if str(x).strip()]
+        try:
+            enrollment = int(str(rec.get("totalNumberEnrolled") or "0").replace(",", ""))
+        except ValueError:
+            enrollment = 0
+        product = _clean(rec.get("product"), 180)
+        abstract = _clean(" ".join(x for x in [
+            f"Sponsor: {rec.get('sponsor') or ''}", f"Product: {product}" if product else "",
+            f"Conditions: {rec.get('conditions') or ''}", f"Trial phase: {phase_raw}",
+            f"Endpoint: {rec.get('endPoint') or ''}", f"Primary endpoint: {rec.get('primaryEndPoint') or ''}",
+            f"Countries: {', '.join(countries)}" if countries else "",
+        ] if x), 1800)
+        rows.append({
+            "source": "ctis_trials", "source_name": "EU CTIS · 欧盟临床试验信息系统", "source_kind": "trial_registry",
+            "external_id": f"ctis:{ct}", "item_type": "trial", "title": title, "abstract": abstract, "summary_en": abstract,
+            "authors": [], "venue": "EU CTIS", "organization": _clean(rec.get("sponsor") or "EU CTIS 申办方", 200),
+            "published_at": f"{updated.strftime('%Y-%m-%d')}T00:00:00Z", "updated_at": f"{updated.strftime('%Y-%m-%d')}T00:00:00Z",
+            "url": f"https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber={ct}", "nct_id": None, "doi": None, "pmid": None,
+            "conditions": conditions[:6], "interventions": [product] if product else [], "status": status, "phase_label": "III",
+            "enrollment": enrollment, "trial_results": {"has_results": False, "ongoing": True, "primary_outcomes": [], "limitations": "", "outcome_line": ""},
+            "guideline": None, "meta": {"ct_number": ct, "countries": countries, "phase": phase_raw, "status": status},
+        })
+    rows.sort(key=lambda x: x["updated_at"], reverse=True)
+    return rows[:10]
+
+
+def collect_ctgov_china(session: requests.Session, now: datetime) -> list[dict[str, Any]]:
+    fields = "NCTId,BriefTitle,OverallStatus,Phase,StudyType,LeadSponsorName,Condition,InterventionName,EnrollmentCount,StartDate,PrimaryCompletionDate,CompletionDate,LastUpdatePostDate,ResultsFirstPostDate,HasResults,BriefSummary,DetailedDescription,LocationCountry"
+    params = {"filter.advanced": "AREA[Phase]PHASE3 AND AREA[LocationCountry]China AND AREA[OverallStatus](RECRUITING OR ACTIVE_NOT_RECRUITING OR COMPLETED)",
+              "sort": "LastUpdatePostDate:desc", "pageSize": 60, "fields": fields}
+    r = session.get(CT_BASE, params=params, timeout=(10, 55))
+    r.raise_for_status()
+    out = []
+    for raw in r.json().get("studies") or []:
+        design = ((raw.get("protocolSection") or {}).get("designModule") or {})
+        if str(design.get("studyType") or "") != "INTERVENTIONAL":
+            continue
+        item = _parse_trial(raw, "ctgov_china", "ClinicalTrials.gov · 中国地区关键试验", ongoing=True)
+        if item and (item.get("enrollment") or 0) >= 100:
+            item["meta"]["country"] = "China"
+            item["meta"]["region"] = "中国"
+            item["trial_results"]["ongoing"] = not bool(item["trial_results"].get("has_results"))
+            out.append(item)
+    out.sort(key=lambda x: (x.get("updated_at") or "", x.get("enrollment") or 0), reverse=True)
+    return out[:10]
+
+
+def collect_china_guidelines(session: requests.Session, now: datetime) -> list[dict[str, Any]]:
+    start = (now.date() - timedelta(days=180)).strftime("%Y/%m/%d")
+    end = now.date().strftime("%Y/%m/%d")
+    term = f'(guideline[pt] OR practice guideline[pt] OR consensus development conference[pt] OR consensus statement[pt]) AND (China[tiab] OR Chinese[tiab] OR "Chinese Medical Association"[tiab] OR "National Health Commission"[tiab]) AND ("{start}"[dp] : "{end}"[dp])'
+    rows = _fetch_pubmed(term, retmax=30)
+    for r in rows:
+        r["source"], r["source_name"] = "pubmed_china_guidelines", "PubMed · 中国指南与共识"
+    return rows[:10]
+
+
+def collect_asco_post_conferences(session: requests.Session, now: datetime) -> list[dict[str, Any]]:
+    """Conference results reported by The ASCO Post, including ASH/SABCS/ASCO/ESMO."""
+    r = session.get("https://ascopost.com/rss/", timeout=(10, 35), headers={"Accept": "application/rss+xml, application/xml, text/xml, */*"})
+    r.raise_for_status()
+    root = ET.fromstring(r.content)
+    out = []
+    for item in root.findall(".//item"):
+        title = html_mod.unescape(_clean(item.findtext("title"), 420))
+        link = _clean(item.findtext("link"), 500)
+        if not title or not link:
+            continue
+        conf = conference_for(title)
+        if not conf:
+            continue
+        desc = _clean(html_mod.unescape(re.sub(r"<[^>]+>", " ", item.findtext("description") or item.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or "")), 1800)
+        date_raw = _clean(item.findtext("pubDate"), 80)
+        try:
+            dt = parsedate_to_datetime(date_raw).astimezone(timezone.utc)
+        except (TypeError, ValueError):
+            continue
+        if dt > now + timedelta(days=2) or now - dt > timedelta(days=240):
+            continue
+        headline = re.sub(r"^\s*[A-Za-z][A-Za-z0-9 /-]{1,24}?\s+20\d\d\s*[:：\-–]\s*", "", title).strip()
+        venue = f"{conf['name']} {conf['year']}"
+        abstract = desc or title
+        out.append({
+            "source": "asco_post_conferences", "source_name": "The ASCO Post · 会议代表性成果", "source_kind": "conference_news",
+            "external_id": f"conf:{link}", "item_type": "conference", "title": title, "abstract": abstract, "summary_en": abstract,
+            "authors": [], "venue": venue, "organization": conf["org"],
+            "published_at": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "updated_at": dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "url": link, "nct_id": None, "doi": None, "pmid": None, "conditions": [], "interventions": [],
+            "status": "会议报告", "phase_label": "", "enrollment": 0, "trial_results": None, "guideline": None,
+            "conference": {**conf, "headline": headline},
+            "meta": {"conference_id": conf["id"], "abbr": conf["abbr"], "year": conf["year"], "headline": headline},
+        })
+    out.sort(key=lambda x: x["published_at"], reverse=True)
+    return out[:24]

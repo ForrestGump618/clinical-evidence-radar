@@ -12,9 +12,11 @@ from typing import Any, Callable
 from .assess import assess_and_attach
 from .config import (BEIJING, SITE_DESCRIPTION, SITE_NAME, SITE_SUBTITLE, SITE_TITLE, SITE_URL, VERSION,
                      iso, local_dt, parse_iso, read_json, write_json)
-from .sources import (collect_guidelines_authoritative, collect_guidelines_broad, collect_trial_ongoing,
+from .conferences import CONFERENCES, CONFERENCE_MAP
+from .sources import (collect_asco_post_conferences, collect_china_guidelines, collect_ctgov_china, collect_ctis_trials,
+                      collect_guidelines_authoritative, collect_guidelines_broad, collect_trial_ongoing,
                       collect_trial_results, make_session)
-from .taxonomy import SPECIALTIES, classify_specialty, specialty_meta
+from .taxonomy import SPECIALTIES, SPECIALTY_MAP, classify_specialty, specialty_meta
 
 SOURCE_DEFS: list[dict[str, Any]] = [
     {"id": "ctgov_results", "name": "ClinicalTrials.gov · 近期结果", "kind": "trial_registry", "homepage": "https://clinicaltrials.gov/",
@@ -25,6 +27,14 @@ SOURCE_DEFS: list[dict[str, Any]] = [
      "method": "PubMed E-utilities：近 120 天 guideline / practice guideline / consensus 文献", "fetcher": collect_guidelines_broad},
     {"id": "pubmed_authoritative_guidelines", "name": "PubMed · 权威机构指南", "kind": "guideline_index", "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
      "method": "PubMed E-utilities：WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等机构近 150 天指南/共识", "fetcher": collect_guidelines_authoritative},
+    {"id": "ctis_trials", "name": "EU CTIS · 欧盟临床试验信息系统", "kind": "trial_registry", "homepage": "https://euclinicaltrials.eu/",
+     "method": "EU CTIS 公开只读检索 API：III 期、近 300 天更新、已授权/评估中的欧盟试验", "fetcher": collect_ctis_trials},
+    {"id": "ctgov_china", "name": "ClinicalTrials.gov · 中国地区关键试验", "kind": "trial_registry", "homepage": "https://clinicaltrials.gov/",
+     "method": "ClinicalTrials.gov API v2：III 期、含中国地区研究中心、入组≥100 的关键试验", "fetcher": collect_ctgov_china},
+    {"id": "pubmed_china_guidelines", "name": "PubMed · 中国指南与共识", "kind": "guideline_index", "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
+     "method": "PubMed E-utilities：近 180 天与中国机构/全国指南相关的 guideline、practice guideline、consensus", "fetcher": collect_china_guidelines},
+    {"id": "asco_post_conferences", "name": "The ASCO Post · 会议代表性成果", "kind": "conference_news", "homepage": "https://ascopost.com/",
+     "method": "The ASCO Post RSS：ASH、SABCS、ASCO、ESMO 等主要肿瘤学会议的代表性研究报告", "fetcher": collect_asco_post_conferences},
 ]
 
 
@@ -95,10 +105,13 @@ def normalize_and_merge(raw: list[dict[str, Any]], *, seen_prev: dict[str, Any],
         item["first_seen_at"] = (old_seen or {}).get("first_seen") or iso(now)
         # one logical record, may be indexed by multiple databases; retain one primary provenance.
         item["sources"] = item.get("sources") or [{"source": item.get("source"), "source_name": item.get("source_name"), "url": item.get("url")}]
-        text = "\n".join([item.get("title") or "", item.get("summary_en") or "", item.get("abstract") or "",
+        text = "\n".join([item.get("title") or "", item.get("title") or "", item.get("summary_en") or "", item.get("abstract") or "",
                           " ".join(item.get("conditions") or []), " ".join(item.get("interventions") or []),
                           item.get("venue") or "", item.get("organization") or ""])
-        sid, conf = classify_specialty(text)
+        if item.get("item_type") == "conference" and (item.get("conference") or {}).get("field") in SPECIALTY_MAP:
+            sid, conf = (item.get("conference") or {})["field"], 0.95
+        else:
+            sid, conf = classify_specialty(text)
         item["specialty_id"] = sid
         item["specialty_confidence"] = conf
         item.update({k: v for k, v in specialty_meta(sid).items() if k in ("name", "short", "color")})
@@ -147,6 +160,7 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
     covered = sum(1 for s in spec_meta if s["count"] > 0)
     trials = sum(1 for x in items if x.get("item_type") == "trial")
     guidelines = sum(1 for x in items if x.get("item_type") == "guideline")
+    conferences = sum(1 for x in items if x.get("item_type") == "conference")
     with_results = sum(1 for x in items if x.get("item_type") == "trial" and (x.get("trial_results") or {}).get("has_results"))
     ai_items = [x for x in items if (x.get("assessment") or {}).get("status") == "ai"]
     high = sum(1 for x in ai_items if (x.get("assessment") or {}).get("evidence_value_level") in ("practice_changing", "high"))
@@ -154,6 +168,7 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
     new_yes = sum(1 for x in ai_items if (x.get("assessment") or {}).get("adds_new_evidence") == "yes")
     stats = {
         "total": len(items), "trials": trials, "guidelines": guidelines, "with_results": with_results,
+        "conferences": conferences, "conference_meetings": len(CONFERENCES),
         "ongoing": sum(1 for x in items if (x.get("trial_results") or {}).get("ongoing")),
         "specialties_total": len(all_specs), "specialties_covered": covered,
         "ai_assessed": len(ai_items), "rule_preassessed": sum(1 for x in items if (x.get("assessment") or {}).get("status") == "rule"),
@@ -167,14 +182,21 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
         "stats": stats,
     }, ensure_ascii=False, sort_keys=True)
     data_version = now.strftime("%Y%m%d") + "-" + hashlib.sha1(material.encode("utf-8")).hexdigest()[:10]
+    conferences_meta = []
+    for conf in CONFERENCES:
+        pool = [x for x in items if x.get("item_type") == "conference" and (x.get("conference") or {}).get("id") == conf["id"]]
+        pool.sort(key=lambda x: x.get("published_at") or "", reverse=True)
+        conferences_meta.append({**conf, "count": len(pool), "latest_title": ((pool[0].get("assessment") or {}).get("title_zh") or pool[0].get("title")) if pool else "",
+                                 "latest_id": pool[0].get("id") if pool else ""})
     meta = {
         "site": {"name": SITE_NAME, "title": SITE_TITLE, "subtitle": SITE_SUBTITLE, "description": SITE_DESCRIPTION,
                  "version": VERSION, "data_version": data_version, "site_url": SITE_URL, "generated_at": now_s,
                  "generated_at_local": local_dt(now).strftime("%Y-%m-%d %H:%M"), "day": local_dt(now).strftime("%Y-%m-%d")},
         "stats": stats, "specialties": spec_meta, "source_health": health,
         "latest_run": {"status": status, "errors": errors, "started_at": now_s, "duration_ms": 0, "ai_counts": assess_counts},
+        "conferences": conferences_meta,
         "methodology": {
-            "evidence": "临床试验来自 ClinicalTrials.gov API v2；指南/共识来自 PubMed 近 120–150 天 guideline / practice guideline / consensus 文献，并优先纳入 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构的指南。",
+            "evidence": "临床试验来自 ClinicalTrials.gov API v2（全球结果/在研 + 中国地区关键试验）与 EU CTIS 欧盟临床试验信息系统；指南/共识来自 PubMed 近 120–180 天 guideline / practice guideline / consensus 文献，并优先纳入 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构及中国指南。会议代表性成果来自 The ASCO Post RSS。",
             "ai": "AI 评估使用 DeepSeek 对公开登记/摘要与主要结局做结构化判断；仅作研究辅助，不替代系统评价、临床判断或正式指南解读。",
             "clarity": "结论明确性（clear/moderate/unclear/pending）评估现有结果是否足以回答预设问题；证据价值（practice_changing/high/moderate/low/insufficient）评估可能影响实践或指南的程度；新增证据（yes/no/uncertain）评估相对既有证据的增量。",
             "disclaimer": "本页面为临床研究信息追踪工具，不构成医疗建议；试验登记与会议/AI 评估不等同于同行评议全文或正式临床决策。",

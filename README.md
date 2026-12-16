@@ -6,9 +6,10 @@ https://forrestgump618.github.io/clinical-evidence-radar/
 
 ## 功能
 
-- **临床试验**：ClinicalTrials.gov API v2 的 II/III 期近期公开结果（18 条）+ 关键 III 期在研试验（10 条）。
-- **临床指南**：PubMed E-utilities 最新 guideline / practice guideline / consensus 文献 + WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构指南检索。
-- **医学学科**：19 个学科（含综合/其他），自动规则分类并在首页、全部记录、学科页展示；可按学科和证据价值筛选。
+- **临床试验**：ClinicalTrials.gov API v2 的 II/III 期近期公开结果 + 关键 III 期在研试验 + 含中国地区研究中心的 III 期关键试验；并接入 **EU CTIS 欧盟临床试验信息系统**公开 API。
+- **临床指南**：PubMed E-utilities 最新 guideline / practice guideline / consensus 文献 + WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构指南检索 + 中国指南与共识检索。
+- **关键临床会议**：维护 33 个国际关键会议日历（ASCO、ESMO、AACR、ASH、SABCS、ACC、AHA、ESC、EASD、ADA、ATS、ERS、EASL、AASLD、ASN、EULAR、ACR、AAN、SGO、ESGO、ESICM、ESTRO、IDWeek 等）；从 The ASCO Post RSS 采集 ASH 2026、SABCS 2026 等代表性会议成果，并做 AI 证据预评与中文摘要。
+- **医学学科**：19 个学科（含综合/其他），自动规则分类并在首页、全部记录、学科页、会议页展示；可按学科、内容和证据价值筛选。
 - **结果明确性**：AI 判断 clear / moderate / unclear / pending 并给出理由。
 - **证据价值**：AI 给出 practice_changing / high / moderate / low / insufficient 与 0–100 分及理由。
 - **是否新增证据**：yes / no / uncertain 及对照既有证据的理由。
@@ -31,4 +32,3 @@ pip install -r requirements.txt
 python scripts/refresh.py --dist dist --state state --archive archive
 python -m http.server 8790 --directory dist
 ```
-
