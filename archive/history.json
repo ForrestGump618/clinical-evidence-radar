@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T21:00:14Z",
+ "updated_at": "2026-12-16T21:10:12Z",
  "items": {
+  "ce9936604cbb": {
+   "title": "GSK signs $1.4B deal for COPD, asthma biotech Clement in 4th acquisition of 2026",
+   "title_zh": "GSK 以最高 14 亿美元收购 COPD/哮喘生物技术公司 Clement，为其 2026 年第四笔并购",
+   "item_type": "drug_news",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-16T21:05:16Z",
+   "first_seen_at": "2026-12-16T21:10:12Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/gsk-signs-1-4b-deal-for-copd-asthma-biotech-clement-in-4th-acquisition-of-2026/",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ceec123d60d7": {
+   "title": "GSK gains COPD drug in buyout of stealthy startup",
+   "title_zh": "GSK 通过收购隐形式初创公司获得 COPD 在研药物",
+   "item_type": "drug_news",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-16T21:00:00Z",
+   "first_seen_at": "2026-12-16T21:10:12Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312/",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce6eed4f35dd": {
    "title": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
    "title_zh": "肺炎球菌基因发现揭示提高抗生素敏感性与疗效的新途径",

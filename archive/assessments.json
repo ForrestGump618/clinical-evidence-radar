@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T20:50:42Z",
+"updated_at": "2026-12-16T21:10:23Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6832,6 +6832,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T20:50:42Z"
+}
+},
+"ce9936604cbb": {
+"hash": "f562b43b7dfc5aa1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "GSK 以最高 14 亿美元收购 COPD/哮喘生物技术公司 Clement，为其 2026 年第四笔并购",
+"summary_zh": "Endpoints News 报道 GSK 以最高约 14 亿美元收购 Clement Therapeutics，标的是其长效抗体类呼吸系统药物管线，瞄准哮喘与慢阻肺（COPD）。该报道属于企业并购/产业资讯，未披露任何临床疗效或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "报道仅确认交易金额（最高约 14 亿美元，含里程碑付款）与交易对象，未给出候选药物的临床结果、适应症细节或开发阶段，无法判断治疗学意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "并购新闻不等于疗效证据：无研究设计、样本量、终点或统计结果，无法进入循证证据分级；对现有 COPD/哮喘标准治疗实践无直接证据增量。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "交易公告属于资本与管线布局信息，不构成新的对照试验或系统评价证据，也未改变既有治疗推荐。",
+"key_points": [
+"GSK 宣布收购 Clement Therapeutics，交易金额最高约 14 亿美元",
+"标的口径为长效抗体类药物，针对哮喘与 COPD 两个呼吸领域靶点",
+"信息来自产业媒体报道，未附临床数据或监管里程碑细节"
+],
+"limitations": [
+"仅为新闻稿/媒体报道（drug_news），未经同行评议的完整数据验证",
+"摘要被截断，缺少药物代号、开发阶段、临床终点与时间表",
+"未区分企业公告、里程碑条款与真实临床价值，不能作为处方或指南依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T21:10:23Z"
+}
+},
+"ceec123d60d7": {
+"hash": "d4d965586a6ea7ec",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "GSK 通过收购隐形式初创公司获得 COPD 在研药物",
+"summary_zh": "BioPharma Dive 报道 GSK 以潜在总额约 14 亿美元收购 Clement Therapeutics，获得一款同时靶向两个热门肺部疾病靶点的“双管”抗体药物。该信息属产业并购资讯，而非临床试验结果报告。",
+"clarity_level": "pending",
+"clarity_reason_zh": "报道对交易结构与药物形式（双靶点抗体）有描述，但未提供临床前/临床数据、适应症人群或研发阶段，治疗学结论仍待结果公布。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "仅有管线与交易信息，无任何可评估的研究设计或结局数据；循证价值不足以构成新增证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报道是二手产业线索，既非监管批准，也非原始试验数据发表，不改变当前 COPD/哮喘的循证实践。",
+"key_points": [
+"收购标的 Clement Therapeutics 为秘密运营的初创公司，潜在总额约 14 亿美元",
+"其核心资产被描述为靶向两个肺部疾病靶点的双特异/双机制抗体",
+"产品针对哮喘与 COPD，目前公开数据有限"
+],
+"limitations": [
+"产业资讯（drug_news）属二手信息，不能替代同行评议的原始研究",
+"摘要被截断，缺少药物名称、靶点、给药方案与临床阶段等关键要素",
+"无疗效与安全性数据，无法评估与现有生物制剂（如抗 IL-5/IL-4R 通路药物）的比较价值"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T21:10:23Z"
 }
 }
 }
