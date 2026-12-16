@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T14:00:26Z",
+"updated_at": "2026-12-16T14:11:06Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -5880,6 +5880,174 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T14:00:26Z"
+}
+},
+"ce00ace1f6c0": {
+"hash": "cf1d77425ab4a034",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SonoMotion 无麻醉肾结石技术首批商业患者在 UCI Health 接受治疗",
+"summary_zh": "该新闻稿宣布 SonoMotion 的无麻醉肾结石治疗技术在美国 UCI Health 完成首批商业患者治疗，属于商业化落地里程碑。信息仅含企业公告，未提供患者例数、结石清除率、疼痛评分、安全性或对照研究数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题和导语，无临床结局、样本量或研究设计，无法判断疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "商业首批治疗公告不属于临床研究证据，未提供同行评议数据或监管审评细节。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅说明商业化使用，未新增相对于既有治疗的疗效或安全性证据。",
+"key_points": [
+"SonoMotion 无麻醉肾结石技术进入商业应用",
+"UCI Health 为首批商业治疗中心",
+"未披露临床结局或安全性数据"
+],
+"limitations": [
+"企业新闻稿，非同行评议研究",
+"无样本量、对照、随访及结局数据",
+"商业落地不等于临床有效性或优效性证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T14:11:02Z"
+}
+},
+"ce66e206ba2d": {
+"hash": "0e19db78ce80d6ff",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Formedics 与 AGA 推出 AGA 的 IBD Home 数字平台，聚焦 IBD 研究与临床指导",
+"summary_zh": "该公告称 Formedics 与美国胃肠病学会（AGA）合作上线 AGA's IBD Home，作为炎症性肠病（IBD）研究与临床指导的数字资源。新闻稿未提供平台内容、推荐条目、证据分级或临床影响数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅知平台上线，未给出具体临床推荐、目标人群或效果评价，无法判断其指导明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "数字教育/信息平台发布不是疗效研究或指南证据，无研究设计或结局数据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于教育传播工具，未提供新的临床研究数据或系统评价。",
+"key_points": [
+"AGA 与 Formedics 合作推出 IBD 数字平台",
+"定位为研究与临床指导资源",
+"未披露具体推荐内容或临床效果数据"
+],
+"limitations": [
+"企业/学会联合新闻稿，信息有限",
+"非同行评议研究，无临床结局",
+"平台可及性不等于改善患者结局"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T14:11:02Z"
+}
+},
+"ce68c1bc9e3e": {
+"hash": "d97247bc4b5dbba1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ACCC、AACI 与 ASTCT 发布“REFER EARLY AND OFTEN”框架，推动多发性骨髓瘤 CAR-T 早期转诊",
+"summary_zh": "三家专业组织联合发布框架，倡导对多发性骨髓瘤患者“尽早且经常”转诊以评估 CAR T 细胞治疗。新闻稿强调转诊时机，但未提供具体转诊标准、证据分级、实施工具或临床结局数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "转诊方向性推荐较明确，但缺乏具体标准、时间节点、证据分级和全文细节。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "来自专业学会的实施框架/共识性倡议，可能影响转诊流程；但当前仅见新闻稿，缺乏方法学、证据分级和结局验证，不能视为高强度新证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若框架汇总既有证据并形成转诊路径，属于证据转化而非新增原始证据；因未见全文，无法确认是否包含新的系统评价或数据。",
+"key_points": [
+"ACCC、AACI、ASTCT 联合倡议 CAR-T 早期转诊",
+"核心信息为“Refer Early and Often”",
+"面向多发性骨髓瘤，强调及时评估"
+],
+"limitations": [
+"仅新闻稿，无全文与证据分级",
+"未提供转诊标准、时间节点或实施效果",
+"学会框架不等同于前瞻性疗效证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T14:11:02Z"
+}
+},
+"ce2150a9e123": {
+"hash": "83eb7111300129bd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "2026 年生物技术行业回顾",
+"summary_zh": "Labiotech 发布 2026 年生物技术行业年度回顾，属于产业媒体综述/评论。未涉及具体临床试验、监管决定或患者结局数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容为行业年度回顾，未提出可评估的临床结果或推荐。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 2,
+"evidence_value_reason_zh": "产业媒体综述不是临床研究、系统评价或指南证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于行业评论与回顾，未新增临床疗效或安全性证据。",
+"key_points": [
+"产业媒体年度综述",
+"非临床研究或指南",
+"不提供可评价的疗效/安全性数据"
+],
+"limitations": [
+"行业媒体评论，非同行评议",
+"无具体研究数据或方法学",
+"不能作为临床实践依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T14:11:02Z"
+}
+},
+"ce1cfede5bf3": {
+"hash": "761d196360a96cc7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AtomVie Global Radiopharma 为 Actithera 的镥-177 放射治疗药物 ACT319 完成 1/2 期临床试验首例给药",
+"summary_zh": "企业新闻稿称，AtomVie 已为 Actithera 的镥-177（Lu-177）放射性治疗候选药 ACT319 的 1/2 期临床试验完成首例患者给药。信息仅涉及生产、供货和启动节点，未披露剂量、瘤种、入组规模、安全性或疗效数据。属于早期研发进展公告，不是疗效结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有首例给药这一执行层面的消息，没有可评估的临床终点、安全性数据或方案细节，无法判断结果或推荐是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "只有新闻稿中的项目进展，尚无任何同行评议或公开结果数据，不能支撑循证价值评分。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "首例给药属于试验启动事件，未提供任何新的疗效或安全性数据，相对于既有治疗证据没有新增循证内容。",
+"key_points": [
+"Lu-177 标记的 ACT319 进入 1/2 期临床，首例患者已给药",
+"新闻稿未披露瘤种、剂量方案、样本量或任何终点数据",
+"属企业公告性质，不是试验结果报告"
+],
+"limitations": [
+"无结果数据，仅注册/启动层面信息",
+"尚未经同行评议或完整报告验证",
+"不能作为处方或临床决策依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T14:11:06Z"
+}
+},
+"ced50e904655": {
+"hash": "d5f959da7f2e686f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肿瘤生物技术新闻综述：2026年12月值得关注的关键动态",
+"summary_zh": "Labiotech 的月度综述文章汇总 ASH 会议后肿瘤领域的行业动态、交易与人事变动。内容属于二手资讯整合，未提供原始试验数据或方法学细节。仅可作为追踪线索，不构成循证证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章为行业动态和人事实务的概括性综述，无明确临床问题、结果或推荐，无法提取可评估的结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "二手新闻汇总，含会议亮点与商业交易，缺少可核查的原始数据和对照研究信息。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于会议新闻与产业动态的二手汇编，没有新增经同行评议的试验证据；其中引用的 ASH 摘要本身也尚未完整发表。",
+"key_points": [
+"内容为 ASH 后肿瘤领域会议亮点、交易与人事动态汇编",
+"不含原始试验数据或系统评价信息",
+"仅用于线索检索，不作为证据来源"
+],
+"limitations": [
+"二手报道，未标注可核查的原始文献出处",
+"会议摘要未经完整同行评议全文验证",
+"存在商业资讯选择性，易夸大正面进展"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T14:11:06Z"
 }
 }
 }
