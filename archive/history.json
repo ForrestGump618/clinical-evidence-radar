@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T21:50:16Z",
+ "updated_at": "2026-12-16T22:00:13Z",
  "items": {
+  "ce1b6e7ba3e2": {
+   "title": "Building planetary resilience against disease outbreaks",
+   "title_zh": "构建抵御疾病暴发的全球韧性（Google Research 技术与研究博客）",
+   "item_type": "commentary",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T21:50:44Z",
+   "first_seen_at": "2026-12-16T22:00:13Z",
+   "organization": "Google Research",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce61b364033e": {
    "title": "Episteme Prognostics Announces $5.4 Million Financing to Advance Commercialization of PancEpistemeDx™",
    "title_zh": "Episteme Prognostics 宣布融资 540 万美元以推进 PancEpistemeDx™ 商业化",

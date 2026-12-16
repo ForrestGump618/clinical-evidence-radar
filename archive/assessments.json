@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T21:30:25Z",
+"updated_at": "2026-12-16T22:00:24Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6916,6 +6916,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T21:30:25Z"
+}
+},
+"ce1b6e7ba3e2": {
+"hash": "b7f43f3573c6acd4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "构建抵御疾病暴发的全球韧性（Google Research 技术与研究博客）",
+"summary_zh": "该条目为 Google Research 技术与研究博客的一篇评论/介绍性文章，主题围绕利用“Earth AI”类地球观测与人工智能技术提升对疾病暴发的行星级韧性。输入仅有标题与极短摘要（“Earth AI”），未提供研究设计、数据来源、模型性能或任何定量结果。属于二手观点线索，而非同行评议的原始研究或指南更新。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与一词摘要，无可评估的结局指标、方法学细节或结论表述，无法判断其推荐或结果是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "博客/评论类二手信息，未提供可核查的原始数据、对照设计或同行评议全文，不构成循证医学证据体中的可引用证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业研究博客的叙述性内容通常为技术展望或产品/方法介绍，本条目未呈现任何新试验、新队列或新验证数据，不能视为相对于既有防控与监测标准的循证证据增量。",
+"key_points": [
+"来源为企业技术研究博客（commentary），非同行评议研究或临床指南。",
+"主题为利用 Earth AI/地球观测与 AI 提升疾病暴发监测与韧性，但无方法学与结果细节。",
+"仅可作为探索性线索用于后续检索原始论文或数据发布。"
+],
+"limitations": [
+"条目信息极度稀疏：仅标题与“Earth AI”一词，无摘要、无研究设计、无结局数据。",
+"企业博客存在发布方立场，未经完整同行评议验证，不可作为处方或公共卫生决策依据。",
+"未说明数据来源、模型验证方式、可推广性与潜在偏倚。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T22:00:24Z"
 }
 }
 }
