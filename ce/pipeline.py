@@ -245,6 +245,49 @@ def save_state(data: dict[str, Any], *, state_dir: Path) -> None:
     }, indent=2)
 
 
+def _bucket(item_id: str) -> str:
+    return (item_id[-2:] if len(item_id) >= 2 else "00").lower()
+
+
+def _compact_item(x: dict[str, Any]) -> dict[str, Any]:
+    """Card/list projection. Full abstracts live in the dedicated abstracts
+    shards (and search index); detailed assessment/trial tables live in the
+    per-bucket detail shards."""
+    a = x.get("assessment") or {}
+    tr = x.get("trial_results") or {}
+    out: dict[str, Any] = {
+        "id": x.get("id"), "item_type": x.get("item_type"), "title": x.get("title") or "",
+        "published_at": x.get("published_at") or "", "organization": x.get("organization") or "",
+        "venue": x.get("venue") or "", "source_name": x.get("source_name") or "",
+        "specialty_id": x.get("specialty_id") or "general", "specialty_name": x.get("specialty_name") or "",
+        "specialty_short": x.get("specialty_short") or "", "specialty_color": x.get("specialty_color") or "",
+        "assessment": {
+            "status": a.get("status") or "rule", "title_zh": a.get("title_zh") or "",
+            "summary_zh": (a.get("summary_zh") or "")[:320],
+            "clarity_level": a.get("clarity_level") or "pending",
+            "evidence_value_level": a.get("evidence_value_level") or "insufficient",
+            "evidence_value_score": a.get("evidence_value_score") or 0,
+            "adds_new_evidence": a.get("adds_new_evidence") or "uncertain",
+            "model": a.get("model") or "", "assessed_at": a.get("assessed_at") or "",
+        },
+        "summary_fallback": ((tr.get("outcome_line") or "") if x.get("item_type") == "trial" else (x.get("abstract") or ""))[:260],
+    }
+    itype = x.get("item_type")
+    if itype == "trial":
+        out.update({"phase_label": x.get("phase_label") or "", "status": x.get("status") or "",
+                    "trial_results": {"has_results": bool(tr.get("has_results")), "ongoing": bool(tr.get("ongoing"))}})
+    elif itype == "guideline":
+        out["guideline"] = {"guideline_type": (x.get("guideline") or {}).get("guideline_type") or "临床指南"}
+    elif itype == "conference":
+        c = x.get("conference") or {}
+        out["conference"] = {k: c.get(k) for k in ("id", "abbr", "name", "year", "org", "headline", "field") if c.get(k)}
+    elif itype == "drug_news":
+        out.update({"news_label": x.get("news_label") or "新药资讯", "news_group": x.get("news_group") or ""})
+    elif itype == "commentary":
+        out.update({"commentary_label": x.get("commentary_label") or "临床解读", "commentary_group": x.get("commentary_group") or ""})
+    return out
+
+
 def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
     data_dir = dist_dir / "data"
     dist_dir.mkdir(parents=True, exist_ok=True)
@@ -262,6 +305,106 @@ def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
         y = dict(x)
         y.pop("summary_en", None)
         items_public.append(y)
+    version = data["meta"]["site"]["data_version"]
+    compact_by_id = {x["id"]: _compact_item(x) for x in items_public}
+
+    # ---- v2 storage: versioned, paginated compact index + lazy shards ----
+    for sub in ("index", "details", "abstracts", "archive"):
+        p = data_dir / sub
+        if p.exists():
+            shutil.rmtree(p)
+    page_size = 40
+    latest = lambda x: ((x.get("published_at") or ""), x.get("id") or "")
+    score = lambda x: (float((x.get("assessment") or {}).get("evidence_value_score") or 0), x.get("published_at") or "", x.get("id") or "")
+    views: dict[str, list[dict[str, Any]]] = {}
+    all_compact = list(compact_by_id.values())
+    views["all-latest"] = sorted(all_compact, key=latest, reverse=True)
+    views["all-score"] = sorted(all_compact, key=score, reverse=True)
+    types = ("trial", "guideline", "conference", "drug_news", "commentary")
+    for t in types:
+        rows = [c for c in all_compact if c.get("item_type") == t]
+        views[f"type-{t}-latest"] = sorted(rows, key=latest, reverse=True)
+        views[f"type-{t}-score"] = sorted(rows, key=score, reverse=True)
+    spec_ids = [s["id"] for s in data["meta"].get("specialties") or []]
+    for sid in spec_ids:
+        rows = [c for c in all_compact if c.get("specialty_id") == sid]
+        views[f"specialty-{sid}-latest"] = sorted(rows, key=latest, reverse=True)
+        views[f"specialty-{sid}-score"] = sorted(rows, key=score, reverse=True)
+    insight_groups = {
+        "all": [c for c in all_compact if c.get("item_type") in ("drug_news", "commentary")],
+        "drug_news": [c for c in all_compact if c.get("item_type") == "drug_news"],
+        "tech_blog": [c for c in all_compact if c.get("commentary_group") == "tech_blog"],
+        "wechat": [c for c in all_compact if c.get("commentary_group") == "wechat"],
+    }
+    for group, rows in insight_groups.items():
+        views[f"insight-{group}-latest"] = sorted(rows, key=latest, reverse=True)
+        views[f"insight-{group}-score"] = sorted(rows, key=score, reverse=True)
+    written_views = []
+    for view, rows in views.items():
+        if not rows:
+            continue
+        pages = [rows[i:i + page_size] for i in range(0, len(rows), page_size)]
+        for index, chunk in enumerate(pages, start=1):
+            write_json(data_dir / "index" / view / f"{index}.json", {
+                "view": view, "page": index, "page_size": page_size, "total_pages": len(pages),
+                "total_items": len(rows), "generated_version": version, "items": chunk,
+            })
+        written_views.append(view)
+
+    # Details & original abstracts are sharded by a two-character id bucket.
+    details: dict[str, dict[str, Any]] = {}
+    abstracts: dict[str, dict[str, str]] = {}
+    for x in items_public:
+        b = _bucket(x["id"])
+        details.setdefault(b, {})[x["id"]] = x
+        abstracts.setdefault(b, {})[x["id"]] = x.get("abstract") or ""
+    for b, mapping in details.items():
+        write_json(data_dir / "details" / f"{b}.json", mapping)
+    for b, mapping in abstracts.items():
+        write_json(data_dir / "abstracts" / f"{b}.json", mapping)
+
+    # Search is lazy-loaded; it intentionally includes the full original
+    # abstracts so original text stays searchable outside the detail page.
+    search_docs = []
+    for x in items_public:
+        a = x.get("assessment") or {}
+        search_docs.append({
+            "id": x["id"], "item_type": x.get("item_type"), "title": x.get("title") or "",
+            "published_at": x.get("published_at") or "",
+            "title_zh": a.get("title_zh") or "", "summary_zh": a.get("summary_zh") or "",
+            "abstract": x.get("abstract") or "", "organization": x.get("organization") or "",
+            "venue": x.get("venue") or "", "conditions": x.get("conditions") or [],
+            "interventions": x.get("interventions") or [], "specialty_name": x.get("specialty_name") or "",
+            "specialty_short": x.get("specialty_short") or "", "specialty_id": x.get("specialty_id") or "general",
+            "score": a.get("evidence_value_score") or 0, "status": a.get("status") or "rule",
+        })
+    write_json(data_dir / "search.json", {"version": version, "docs": search_docs})
+    write_json(data_dir / "catalog.json", {"version": version, "items": compact_by_id})
+
+    home_high = sorted([c for c in all_compact if (c.get("assessment") or {}).get("status") == "ai"
+                        and (c.get("assessment") or {}).get("evidence_value_level") in ("practice_changing", "high")],
+                       key=score, reverse=True)
+    priorities = home_high[:4] if home_high else sorted(all_compact, key=latest, reverse=True)[:4]
+    write_json(data_dir / "home.json", {
+        "version": version, "priorities": priorities,
+        "latest": sorted(all_compact, key=latest, reverse=True)[:8],
+        "conferences": sorted([c for c in all_compact if c.get("item_type") == "conference"], key=latest, reverse=True)[:3],
+        "insights": sorted([c for c in all_compact if c.get("item_type") in ("drug_news", "commentary")], key=latest, reverse=True)[:4],
+    })
+    archives = {}
+    for x in items_public:
+        month = (x.get("published_at") or "")[:7] or "unknown"
+        archives.setdefault(month, []).append(compact_by_id[x["id"]])
+    archive_index = []
+    for month in sorted(archives, reverse=True):
+        rows = sorted(archives[month], key=latest, reverse=True)
+        write_json(data_dir / "archive" / f"{month}.json", {"month": month, "count": len(rows), "version": version, "items": rows})
+        archive_index.append({"month": month, "count": len(rows), "path": f"./data/archive/{month}.json"})
+    data["meta"]["storage"] = {
+        "format": "v2", "page_size": page_size, "views": sorted(written_views),
+        "index_base": "./data/index", "details_base": "./data/details", "abstracts_base": "./data/abstracts",
+        "search": "./data/search.json", "catalog": "./data/catalog.json", "home": "./data/home.json", "archives": archive_index,
+    }
     write_json(data_dir / "items.json", items_public)
     write_json(data_dir / "meta.json", data["meta"], indent=1)
     lines = [f"# {SITE_TITLE}（{SITE_SUBTITLE}）", "", SITE_DESCRIPTION, "", f"- 数据版本：{data['meta']['site']['data_version']}",

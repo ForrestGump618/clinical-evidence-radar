@@ -26,6 +26,20 @@ https://forrestgump618.github.io/clinical-evidence-radar/
 - 更新流程：Actions 采集 → 规则分类 → AI/规则预评 → 生成静态 `dist/` → 机器人提交状态/缓存 → GitHub Pages 发布。页面每 60 秒检查 `data/meta.json` 版本并静默切换。
 - 本页面只做研究信息追踪与 AI 预评，不构成医疗建议。
 
+## 规模化数据架构（v2）
+
+列表首屏不再下载全量 `items.json`，改为按需、分片、可缓存的静态文件：
+
+- `data/index/<view>/<page>.json`：每页 40 条的紧凑索引，按最新/评分、内容类型、学科、解读分组预生成视图；前端每次只取第一页，点击“加载更多”再请求下一页。
+- `data/details/<bucket>.json`：详情分片，只在打开文章时加载；评估理由、局限、要点、主要结局与原始元数据均在详情中。
+- `data/abstracts/<bucket>.json`：原始摘要独立分片。原始摘要不仅存在于详情页，也保留在搜索索引中；列表卡片提供「原文摘要」按钮，可直接按需展开，无需进入详情。
+- `data/search.json`：搜索索引延迟到用户打开搜索框时才加载，包含完整原始摘要用于全文检索。
+- `data/catalog.json`：收藏页按需解析历史收藏 id 的精简目录。
+- `data/archive/YYYY-MM.json`：按月归档的精简目录，供长期浏览/API 使用。
+- `data/items.json`：完整公开数据仍保留作为兼容 API；网页运行时不再加载它。
+- 所有版本化数据 URL 带 `?v=<data_version>`；`meta.json` 保持小体积并检查版本。浏览器用 IndexedDB 缓存版本化索引、详情、摘要与搜索索引；新版本到达时清理旧版本缓存。再次访问先显示本地缓存，同时后台检查新版本。
+- CI 使用 `scripts/check_budget.py` 检查首屏/分片/搜索/静态资源的 gzip 预算。
+
 ## 本地运行
 
 ```bash

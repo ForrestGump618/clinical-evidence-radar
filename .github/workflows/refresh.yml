@@ -62,6 +62,8 @@ jobs:
           assert m['stats']['total'] > 0
           assert m['latest_run']['status'] in ('ok', 'partial', 'failed')
           PY
+      - name: Check payload budgets (first screen, lazy detail and search)
+        run: python scripts/check_budget.py dist
       - name: Persist state and assessments
         id: persist
         run: |
