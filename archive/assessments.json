@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T09:52:04Z",
+"updated_at": "2026-12-16T09:53:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -4200,6 +4200,426 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T09:52:04Z"
+}
+},
+"ce123a12fd68": {
+"hash": "e0e2bd08193ae5b1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "英国MHRA提醒：警惕感冒与流感药物重复用药（成分叠加）",
+"summary_zh": "MHRA发布用药安全提示，建议公众检查家庭药箱，避免同时服用多种含相同成分（如对乙酰氨基酚等）的感冒流感药造成重复用药。该资讯为监管机构的公众安全提醒，不包含新试验数据或疗效比较。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管机构警示信息本身明确（避免重复用药），但仅有概括性表述，未给出具体成分、剂量上限或涉及产品清单，故对临床决策的指引属中等清晰。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "属药物安全沟通/公众教育类信息，未提供研究设计、人群或结局数据，不构成可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "重复用药风险与成分叠加警示属于既有常识与既有监管要求的重申，未新增疗效或安全性研究证据。",
+"key_points": [
+"MHRA提示检查家庭药箱，避免感冒流感药重复用药",
+"核心风险为多产品含有相同活性成分导致的意外过量",
+"属监管安全提醒，非研究结果发布"
+],
+"limitations": [
+"无具体成分名单、剂量阈值或数据来源",
+"未提供不良事件发生率或流行病学数据",
+"不能作为处方或剂量决策依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:12Z"
+}
+},
+"ced5234be4e7": {
+"hash": "f0671369fc2ee015",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CellGemma：Google DeepMind 提出预测细胞反应的AI模型以加速癌症研究",
+"summary_zh": "Google DeepMind 技术博客介绍 CellGemma 模型，声称可预测细胞对干预的反应以助力癌症研究。该文为企业研究博客的模型介绍，未提供同行评议数据或临床验证结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有模型名称与目标描述，缺乏任务定义、数据集、评价指标与验证方式，无法判断其性能与适用范围。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "企业博客介绍的计算模型属早期方法学线索，无基准对比、无外部验证、无临床结局，无法评估其循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业研究博客不等于同行评议原始研究；在缺乏可核验的基准测试或前瞻性验证前，未新增临床循证证据。",
+"key_points": [
+"CellGemma 定位为预测细胞反应的计算模型，面向癌症研究",
+"信息来自企业技术博客，非同行评议论文",
+"尚无临床或外部验证数据"
+],
+"limitations": [
+"无性能指标、对比基线与数据集细节",
+"未经完整同行评议验证，可能存在选择性报告",
+"应用场景为临床前研究，与患者结局无直接关联"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:12Z"
+}
+},
+"ce2565ffd43b": {
+"hash": "58c1541fd76c7605",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA批准zanidatamab（Ziihera）用于胃食管癌治疗",
+"summary_zh": "MHRA于2026年11月27日批准zanidatamab（Ziihera）现有上市许可的变更，用于成人胃食管癌治疗。所给信息为监管批准公告，未披露支撑该批准的试验设计、人群与疗效安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "批准的适应症与目标人群表述明确（成人胃食管癌），但公告未给出具体治疗线位、联合方案及获益幅度，推荐细节清晰度中等。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 56,
+"evidence_value_reason_zh": "监管批准意味着已有支撑性临床数据经过审评，对HER2阳性胃食管癌治疗格局具有增量意义；但本次为现有授权的变更，且公告未提供数据细节，循证价值需以原始试验报告核实。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "批准本身可能基于新的关键试验或既有数据扩展，但公告未说明依据来源，无法判定是否相对既有标准治疗新增了新的循证证据。",
+"key_points": [
+"MHRA批准zanidatamab（Ziihera）授权变更，用于成人胃食管癌",
+"属监管审评结论，而非原始试验数据发布",
+"具体线位、联合方案与获益幅度需查阅审评报告或原始论文"
+],
+"limitations": [
+"仅注册/批准信息，无疗效与安全性数值",
+"未说明批准依据的试验名称与设计",
+"监管批准不等同于指南推荐或标准实践变更"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:12Z"
+}
+},
+"ce6979e6a169": {
+"hash": "4cd157325b45fa2f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA批准linvoseltamab（Lynozyfic）用于成人多发性骨髓瘤",
+"summary_zh": "MHRA批准linvoseltamab（Lynozyfic）用于成人多发性骨髓瘤治疗。该药为靶向BCMA的治疗药物，但本条信息仅为批准公告，未包含缓解率、生存获益或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "获批药物与适应症（成人多发性骨髓瘤）表述清晰，但缺乏具体适用人群（既往治疗线数）、给药方案及疗效说明，故清晰度为中等。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "新药获批为多发性骨髓瘤增加治疗选择，具有一定实践影响；但公告未提供关键试验结果，且需结合既往证据（同类BCMA靶向药物）判断其增量价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "获批通常基于提交的关键试验数据，但本条未呈现这些数据，无法确认相对现有BCMA靶向治疗是否带来新的循证证据。",
+"key_points": [
+"MHRA批准linvoseltamab（Lynozyfic）用于成人多发性骨髓瘤",
+"属监管批准公告，未附关键试验结果",
+"与现有BCMA靶向治疗的关系需进一步数据核实"
+],
+"limitations": [
+"无缓解率、无进展生存等疗效数据",
+"未说明适用治疗线位与对照方案",
+"信息为批准公告，非同行评议完整报告"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:12Z"
+}
+},
+"cebefd689f41": {
+"hash": "e18a8280e2c1cb2e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "【答疑解惑】如何做好生产质量管理体系提升？器审小编带您划重点（五）",
+"summary_zh": "上海器审结合化妆品生产许可检查，归纳企业在风险隐患整改中常见的整改要素不全、整改证据不充分和整改记录不合规三类问题，并提示《化妆品检查管理办法》对整改报告要素的要求。内容属于监管检查经验解读和操作提示，不涉及临床疗效或患者结局。",
+"clarity_level": "clear",
+"clarity_reason_zh": "文章明确列举常见问题、法规条款和整改要求，监管操作指向较清楚；但属于二手解读，非临床研究或系统评价。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "主题为化妆品生产质量管理和检查整改，不涉及临床干预、患者结局或循证医学证据评价；仅有监管经验与案例提示。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供原始研究数据或新的临床证据，仅是对既有法规和检查问题的科普式解读。",
+"key_points": [
+"整改报告需包含主要问题、调查分析与风险评估、风险控制措施、整改后效果等要素",
+"常见缺陷包括整改证据不能证明闭环、无法证明措施已执行、原始记录矛盾或篡改",
+"内容为监管检查操作提示，不构成临床疗效证据"
+],
+"limitations": [
+"微信公众号二手解读，非同行评议研究",
+"无临床或流行病学数据",
+"仅适用于化妆品生产质量管理，不可外推到临床实践"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:23Z"
+}
+},
+"ce31ab98953a": {
+"hash": "d670fc9f192e1fce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MHRA批准obicetrapib联合依折麦布用于现有治疗不充分的高胆固醇成人",
+"summary_zh": "MHRA公开信息显示，已授权obicetrapib与ezetimibe联合用于当前治疗不充分的高胆固醇成人，并表示将持续监测其安全性和有效性。公开摘要仅有标题和一句监管声明，未提供关键试验数据、效应量或安全性细节。",
+"clarity_level": "pending",
+"clarity_reason_zh": "监管授权事实在标题中较明确，但缺乏适应证细节、疗效结果和安全性数据，无法判断具体临床推荐强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "仅有监管批准公告和常规监测声明，未呈现支撑批准的试验设计、样本量、主要终点或安全性结果，不能据此评价新增循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "监管授权可能基于新的临床试验证据，但输入信息未披露原始数据，无法确认是否构成可评价的新增循证证据。",
+"key_points": [
+"MHRA授权obicetrapib联合ezetimibe用于现有治疗不充分的高胆固醇成人",
+"公开信息未提供疗效、安全性或试验细节",
+"属于监管新闻，不应直接视为完整疗效证据"
+],
+"limitations": [
+"仅有标题和简短声明，信息严重不足",
+"未提供同行评议全文或关键试验结果",
+"不能据此形成个体化用药建议"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:23Z"
+}
+},
+"ce3b1269c568": {
+"hash": "2a1e5a7169b160d5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "【指南文件】医用强脉冲光与激光设备生产环节风险清单和核查指南",
+"summary_zh": "上海器审中心发布《医用强脉冲光与激光设备生产环节风险清单和核查指南》，用于指导该类产品现场核查，梳理工作原理、实现流程及研发生产质量管控中的风险关键点。文件明确不具备法规强制约束力，供核查人员和注册申请人参考。",
+"clarity_level": "clear",
+"clarity_reason_zh": "发布目的、适用范围和非强制性边界表述明确，属于监管核查指导文件而非临床诊疗指南。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "内容为医疗器械生产环节核查指导，不涉及临床疗效、患者结局或干预效果比较，不能作为循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供临床研究或系统评价数据，仅为监管核查技术指导。",
+"key_points": [
+"针对医用强脉冲光与激光设备生产环节风险清单和核查要点",
+"供核查人员和注册申请人参考",
+"明确不具备法规强制约束力"
+],
+"limitations": [
+"非临床指南，不能评价疗效或安全性",
+"无原始研究数据和患者结局",
+"属于监管技术文件转载与说明"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:23Z"
+}
+},
+"ceb64fa8f843": {
+"hash": "0811ffc8318e398e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "【器审科普小课堂】解码黑科技：脑机接口技术在临床上可以做什么",
+"summary_zh": "文章依据《植入式脑机接口临床应用路径管理中国专家共识（2026版）》和国家药监局分类界定指导原则，介绍植入式脑机接口在运动、言语交流和感知觉功能重建三类临床应用。文中指出部分运动功能代偿产品已获批，而言语交流和感知觉重建大多仍处临床研究阶段，并强调以预期用途区分医疗器械与非医疗器械。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "对脑机接口临床应用的三大方向、研究阶段和监管边界作了概括性说明，但未给出具体产品疗效数据、适用条件或推荐强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "内容基于专家共识和监管分类原则进行科普解读，可提供领域概览和监管边界信息，但不含原始试验数据或系统证据总结。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于对既有专家共识和分类指导原则的二次科普，未新增原始临床研究证据。",
+"key_points": [
+"植入式脑机接口临床应用包括运动功能、言语交流功能和感知觉功能重建",
+"部分运动功能代偿产品已获批，言语交流和感知觉重建多处于临床研究阶段",
+"医疗器械属性判断核心是预期用途，不能把所有脑机接口都视为医疗器械"
+],
+"limitations": [
+"微信公众号科普解读，非同行评议系统综述",
+"未提供具体产品的疗效、安全性或适应证数据",
+"专家共识和分类原则的引用未附完整证据链"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:23Z"
+}
+},
+"ce8f9d1fc21f": {
+"hash": "8b6dda6c72cef7c9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "利用可穿戴设备进行心血管-肾脏-代谢（CKM）风险分层以支持个性化指导",
+"summary_zh": "Google Research 博客介绍用可穿戴设备数据构建 CKM 风险画像并用于个性化健康指导的设想。文中未提供随机对照试验、样本量或临床终点数据。属企业研究博客的二手线索，不能作为疗效或临床效用证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有概念性介绍，无研究设计、人群、结局指标或统计结果，无法判断获益与适用边界。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "企业技术博客，非同行评议研究，无原始数据与临床终点，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "可穿戴设备用于心血管代谢风险监测已有大量既往研究，本文未提供新增对照数据或验证性结果。",
+"key_points": [
+"主题为可穿戴设备驱动的 CKM 风险分层与个性化指导",
+"信息来源为企业研究博客，无研究设计与结局数据",
+"不构成相对于现有标准的循证证据增量"
+],
+"limitations": [
+"无样本量、对照、随访与临床终点信息",
+"属于企业公告性质的二手线索，非同行评议全文",
+"从风险分层到改善结局之间缺乏效用验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:30Z"
+}
+},
+"ce9ef3a9187a": {
+"hash": "89ea128ac1644539",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AlphaGenome 2：解读细胞如何读取 DNA 以更好理解疾病",
+"summary_zh": "Google DeepMind 发布 AlphaGenome 2，宣称可预测 DNA 序列及其变异对特定人类细胞类型和疾病的影响。属模型能力介绍，无独立基准评测细节或临床验证。属技术博客线索，不能视为临床证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅描述模型目标与能力方向，未给出数据来源、评测指标、对照模型或独立验证结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "基因组预测工具的技术公告，尚无同行评议的独立性能验证或临床效用研究。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若后续有独立基准评测，可能为功能基因组学提供新工具，但当前信息不足以确认为新增循证证据。",
+"key_points": [
+"宣称预测 DNA 变异对细胞类型与疾病的影响",
+"企业技术博客，缺乏独立基准与临床验证",
+"属探索性工具线索，不构成诊疗证据"
+],
+"limitations": [
+"无公开的评测基准、对照与误差数据",
+"未涉及临床应用场景或患者结局",
+"公告与完整同行评议全文之间证据等级差距大"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:30Z"
+}
+},
+"ce3792d28bad": {
+"hash": "009d07ddd5ecacc5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "教皇利奥确诊肺腺癌并接受右肺下叶切除",
+"summary_zh": "微信公众号文章转述梵蒂冈医疗公报，称 71 岁教皇利奥经胸腔镜手术切除右肺下叶，术中冰冻病理证实为肺腺癌。文中掺入大量作者本人的医学解释与个案类比。属单一病例的新闻转述与科普评论，不构成新增循证证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "手术与术中病理这一事实由官方医疗公报转述，事实层面较明确；但分期、切缘、淋巴结状态及是否需要辅助治疗均待最终病理，预后判断不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "单一病例的新闻转述与公众号科普解读，无对照、无系统数据，不具循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "早期肺癌的胸腔镜肺叶/亚肺叶切除联合术中冰冻病理是既有标准做法，本文未提供新证据。",
+"key_points": [
+"单一个案：右肺下叶切除，术中冰冻证实肺腺癌",
+"分期与后续治疗需最终病理，目前无法评估",
+"文章含作者个人科普解释与个案类比，非研究证据"
+],
+"limitations": [
+"单一病例，无对照组与结局数据，不可外推",
+"公众号解读与事实转述混杂，二手线索",
+"病理分期、切缘及辅助治疗信息尚未公布"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:30Z"
+}
+},
+"ce82d5080a44": {
+"hash": "aa80309bbd2b5504",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AlphaGenome Atlas：覆盖人类基因组每位点碱基变化的预测图谱",
+"summary_zh": "Google DeepMind 博客称 AlphaGenome Atlas 绘制了覆盖全基因组约 90 亿个单碱基变异的分子效应图谱。属资源与工具发布公告，未提供独立验证或临床效用数据。可作为变异功能注释的线索性资源，但不能视为临床循证证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅说明图谱规模，缺乏数据生成方式、准确性验证、适用人群及临床关联结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "资源型技术公告，无同行评议的验证研究或临床结局关联，循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "大规模变异效应图谱可能为变异解读提供新工具，但需独立评测与临床关联研究才能确认为新增证据。",
+"key_points": [
+"宣称覆盖约 90 亿个单碱基变异的分子效应预测",
+"属资源发布公告，无独立精度验证",
+"临床效用与解读价值尚未证实"
+],
+"limitations": [
+"无独立基准测试、误差率或可用性评估",
+"未与临床表型或诊疗结局关联",
+"博客公告本身不构成同行评议证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:30Z"
+}
+},
+"cee6dd8d0320": {
+"hash": "16a69279a42f11e1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "用于代表性不足人群基因组预测的迁移学习",
+"summary_zh": "Google Research 技术博客介绍将迁移学习用于代表性不足人群的基因组预测，主题属一般科学范畴。输入仅含标题与博客栏目信息，无研究设计、样本量、队列来源或预测性能数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有博客标题与发布时间，无摘要正文、模型、数据集或性能指标，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "来源为机构技术博客（commentary），未提供同行评议结果或可核验的性能数据，不构成可评估的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "迁移学习提升多基因风险评分跨人群泛化是已有研究方向的延续；博客可能对应新预印本或论文，但当前信息无法确认是否新增证据。",
+"key_points": [
+"技术博客介绍迁移学习在多人群基因组预测中的应用思路",
+"缺少样本、阈值、AUC等关键性能数据",
+"属二手线索，需追溯原始论文或预印本"
+],
+"limitations": [
+"仅有标题与栏目信息，无任何结果数据",
+"博客属机构宣传性解读，未经同行评议验证",
+"无法确认人群定义、表型与验证方式，存在泛化性不确定"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:35Z"
+}
+},
+"ced9a2f333ed": {
+"hash": "3bdbbc78e802f5ff",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "超越 BMI：用智能手机图像估算心血管代谢风险",
+"summary_zh": "Google Research 博客介绍基于智能手机拍摄图像估算心血管代谢风险的研究方向，主张突破 BMI 单一指标的局限。输入仅含标题，缺少图片类型、训练数据、对照标准与外部验证信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "无摘要正文与具体性能指标，无法判断该方法的诊断准确性或临床可用性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "仅为技术博客层面的研究方向介绍，未提供可与标准风险评估工具对比的验证数据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "基于影像/照片预测代谢风险是活跃探索领域，是否有新增循证价值取决于是否存在独立外部验证，当前无法判断。",
+"key_points": [
+"提出用智能手机图像替代或补充 BMI 评估心血管代谢风险的构想",
+"缺少人群、金标准与准确性数据",
+"需等待同行评议的验证性研究"
+],
+"limitations": [
+"仅有标题信息，无法评估敏感度、特异度或校准度",
+"图像类数字生物标志物面临肤色、光照、设备差异等偏倚风险",
+"博客内容不能作为临床筛查依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:35Z"
+}
+},
+"ce351d2dc570": {
+"hash": "68195a9a4f00b354",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AMIE 向专家级音视频临床问诊推进",
+"summary_zh": "Google Research 健康与生物科学博客介绍 AMIE 系统在音视频临床咨询场景的进展，指向多模态问诊能力提升。输入仅为博客标题，无试验设计、评估方式（如是否采用随机对照或专家盲评）或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "缺少研究细节与评估结果，无法判断其为概念演示、离线评测还是临床验证。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "AI 问诊系统的能力宣称需依赖同行评议的前瞻性评估；当前仅有博客标题，证据不足。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若对应新发表的系统评估研究可能具增量价值，但音视频模态与既往文本对话研究不同，需原始报告确认。",
+"key_points": [
+"AMIE 被描述为向专家级音视频临床问诊推进的对话式 AI 系统",
+"缺少诊断准确性、安全性与真实世界部署数据",
+"属产业方发布的二手技术线索"
+],
+"limitations": [
+"无摘要与结果数据，无法评估评估方法学质量",
+"企业自评或演示性评测存在选择偏倚与场景局限",
+"未经同行评议全文验证，不可作为临床决策或处方依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T09:53:35Z"
 }
 }
 }

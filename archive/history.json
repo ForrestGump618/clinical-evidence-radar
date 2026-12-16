@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T09:50:44Z",
+ "updated_at": "2026-12-16T09:52:58Z",
  "items": {
   "cee46598d845": {
    "title": "Johns Hopkins Medicine comments on its decision to adopt Micropos Medical's Raypilot® System",
@@ -2020,7 +2020,7 @@
   },
   "ce123a12fd68": {
    "title": "Are you accidentally doubling up on your cold and flu medicines?",
-   "title_zh": "",
+   "title_zh": "英国MHRA提醒：警惕感冒与流感药物重复用药（成分叠加）",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-02T09:00:01Z",
@@ -2030,9 +2030,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/are-you-accidentally-doubling-up-on-your-cold-and-flu-medicines",
-   "evidence_value_score": 50,
+   "evidence_value_score": 18,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce84035a33a7": {
    "title": "Current state of knowledge on the epidemiology, aetiology, diagnosis, and management of heart involvement in eosinophilia. A Clinical Consensus Statement of the ESC Working Group on Myocardial & Pericardial Diseases.",
@@ -2052,7 +2052,7 @@
   },
   "ced5234be4e7": {
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "title_zh": "",
+   "title_zh": "CellGemma：Google DeepMind 提出预测细胞反应的AI模型以加速癌症研究",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-01T17:01:46Z",
@@ -2062,9 +2062,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce41eb3afb4a": {
    "title": "NCCN Guidelines® Insights: Neuroendocrine and Adrenal Tumors, Version 2.2026.",
@@ -2100,7 +2100,7 @@
   },
   "ce2565ffd43b": {
    "title": "MHRA approves zanidatamab (Ziihera) for the treatment of gastroesophageal cancer",
-   "title_zh": "",
+   "title_zh": "MHRA批准zanidatamab（Ziihera）用于胃食管癌治疗",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-11-27T15:41:22Z",
@@ -2110,13 +2110,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-approves-zanidatamab-ziihera-for-the-treatment-of-gastroesophageal-cancer",
-   "evidence_value_score": 50,
+   "evidence_value_score": 56,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce6979e6a169": {
    "title": "MHRA approves linvoseltamab to treat adults with multiple myeloma",
-   "title_zh": "",
+   "title_zh": "MHRA批准linvoseltamab（Lynozyfic）用于成人多发性骨髓瘤",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-11-27T14:26:03Z",
@@ -2126,13 +2126,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-approves-linvoseltamab-to-treat-adults-with-multiple-myeloma",
-   "evidence_value_score": 50,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "cebefd689f41": {
    "title": "【答疑解惑】如何做好生产质量管理体系提升？器审小编带您划重点（五）",
-   "title_zh": "",
+   "title_zh": "【答疑解惑】如何做好生产质量管理体系提升？器审小编带您划重点（五）",
    "item_type": "commentary",
    "specialty_id": "public_health",
    "published_at": "2026-11-27T02:15:00Z",
@@ -2142,9 +2142,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490820&idx=1&sn=cdf67dc5007960a851e99a9e132f2a32",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "cec2f9dbbc67": {
    "title": "PSMAcTION: A phase II/III, open-label, international, multi-center, randomized study of AAA817 versus standard of care in the treatment of adult participants with PSMA-positive metastatic castration-resistant prostate cancer who progressed on or after [177Lu]Lu-PSMA targeted therapy.",
@@ -2180,7 +2180,7 @@
   },
   "ce31ab98953a": {
    "title": "MHRA authorises obicetrapib and ezetimibe for adults with high cholesterol when current treatments are insufficient",
-   "title_zh": "",
+   "title_zh": "MHRA批准obicetrapib联合依折麦布用于现有治疗不充分的高胆固醇成人",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-11-26T12:23:39Z",
@@ -2190,13 +2190,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.gov.uk/government/news/mhra-authorises-obicetrapib-and-ezetimibe-for-adults-with-high-cholesterol-when-current-treatments-are-insufficient",
-   "evidence_value_score": 50,
-   "clarity_level": "moderate",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce3b1269c568": {
    "title": "【指南文件】医用强脉冲光与激光设备生产环节风险清单和核查指南",
-   "title_zh": "",
+   "title_zh": "【指南文件】医用强脉冲光与激光设备生产环节风险清单和核查指南",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-11-26T11:00:00Z",
@@ -2206,9 +2206,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490812&idx=1&sn=ebe3c531e059fcfc06c8b40ff5d34de1",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 10,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce17f46f5bd9": {
    "title": "A Multicenter, Randomized, Double-blind, Phase 2/3 Study of Ficerafusp Alfa (BCA101) or Placebo in Combination with Pembrolizumab for First-Line Treatment of PD-L1-positive, Recurrent or Metastatic Head and Neck Squamous Cell Carcinoma (FORTIFI-HN01).",
@@ -2292,7 +2292,7 @@
   },
   "ceb64fa8f843": {
    "title": "【器审科普小课堂】解码黑科技：脑机接口技术在临床上可以做什么",
-   "title_zh": "",
+   "title_zh": "【器审科普小课堂】解码黑科技：脑机接口技术在临床上可以做什么",
    "item_type": "commentary",
    "specialty_id": "neurology",
    "published_at": "2026-11-13T08:30:00Z",
@@ -2302,13 +2302,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490768&idx=1&sn=3d996bdeed7ecb4714c0095550abf1f8",
-   "evidence_value_score": 35,
+   "evidence_value_score": 30,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce8f9d1fc21f": {
    "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-   "title_zh": "",
+   "title_zh": "利用可穿戴设备进行心血管-肾脏-代谢（CKM）风险分层以支持个性化指导",
    "item_type": "commentary",
    "specialty_id": "nephrology",
    "published_at": "2026-11-11T19:54:00Z",
@@ -2318,13 +2318,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce9ef3a9187a": {
    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
-   "title_zh": "",
+   "title_zh": "AlphaGenome 2：解读细胞如何读取 DNA 以更好理解疾病",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-11-11T15:00:15Z",
@@ -2334,8 +2334,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
+   "evidence_value_score": 10,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce8921eac1fc": {
@@ -2436,7 +2436,7 @@
   },
   "ce3792d28bad": {
    "title": "教皇利奥确诊癌症并已切除",
-   "title_zh": "",
+   "title_zh": "教皇利奥确诊肺腺癌并接受右肺下叶切除",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-10-13T23:45:00Z",
@@ -2446,9 +2446,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzUzMzkxOTc4NA==&mid=2247489688&idx=1&sn=59e49ee4516c600d1d53288bc110bf44",
-   "evidence_value_score": 35,
+   "evidence_value_score": 6,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce15bb09dd75": {
    "title": "Clinical practice guidance for imaging selection in pulsatile tinnitus: an evidence-based expert consensus.",
@@ -2548,7 +2548,7 @@
   },
   "ce82d5080a44": {
    "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
-   "title_zh": "",
+   "title_zh": "AlphaGenome Atlas：覆盖人类基因组每位点碱基变化的预测图谱",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-09-08T14:00:15Z",
@@ -2558,13 +2558,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cee6dd8d0320": {
    "title": "Transfer learning for genomic prediction in underrepresented populations",
-   "title_zh": "",
+   "title_zh": "用于代表性不足人群基因组预测的迁移学习",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-09-03T18:20:31Z",
@@ -2574,8 +2574,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://research.google/blog/transfer-learning-for-genomic-prediction-in-underrepresented-populations/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce880b20400d": {
@@ -2612,7 +2612,7 @@
   },
   "ced9a2f333ed": {
    "title": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
-   "title_zh": "",
+   "title_zh": "超越 BMI：用智能手机图像估算心血管代谢风险",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-08-17T10:34:00Z",
@@ -2622,13 +2622,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://research.google/blog/seeing-beyond-bmi-estimating-cardiometabolic-risk-with-smartphone-imagery/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce351d2dc570": {
    "title": "Advancing AMIE towards expert-level audio-visual clinical consultations",
-   "title_zh": "",
+   "title_zh": "AMIE 向专家级音视频临床问诊推进",
    "item_type": "commentary",
    "specialty_id": "general",
    "published_at": "2026-08-11T17:04:00Z",
@@ -2638,8 +2638,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://research.google/blog/advancing-amie-towards-expert-level-audio-visual-clinical-consultations/",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   }
  }
