@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T17:00:26Z",
+"updated_at": "2026-12-16T17:10:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6496,6 +6496,90 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T17:00:26Z"
+}
+},
+"ce5ee4fd1f69": {
+"hash": "838c2dda8e79d90c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "地龙（蚯蚓）来源药物能否成药取决于生物工艺改进",
+"summary_zh": "GEN报道一项系统综述：印度研究者筛选1990年至2025年中的420条记录、纳入41项原始研究，梳理蚯蚓来源活性分子（蚓激酶/Lumbrokinase、Lysenin、Lumbricin I等）的活性谱，认为Eisenia fetida活性谱最广。41项研究中35项含体外实验、11项含动物实验、0项人体研究，作者明确称这些化合物是“心血管、感染与炎症领域的早期先导物而非已验证疗法”。主要瓶颈在于物种/饲料/环境导致的提取物化学波动及下游纯化等生物工艺问题。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "综述本身对“均为临床前早期先导物、工艺是主要瓶颈”的定性结论表述明确，但因完全缺乏人体数据，对任何临床疗效或适应证均无法给出明确判断。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于规范检索的系统综述，但纳入证据全部为体外与动物研究（35/41体外、11/41动物、0人体），仅能支持“早期探索性先导物”的定位，无法支撑临床实践或指南层面的推荐。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该综述是对既有临床前文献的汇总与再解读，未产生新的人体疗效或安全性数据，相对于现有标准治疗不构成新增循证依据；其价值在于提示生物工艺与标准化缺口。",
+"key_points": [
+"41项原始研究中无一项涉及人体，证据层级停留在体外与动物实验。",
+"蚓激酶、Lysenin、Lumbricin I等显示纤溶、膜打孔、抗菌与抗炎等多种活性，Eisenia fetida活性谱最广。",
+"作者自述为早期先导物；提取物化学随物种、饲料、环境变化，纯化与工艺放大是成药主要障碍。"
+],
+"limitations": [
+"仅有会议/新闻层面的综述摘要信息，无法核查偏倚风险评估与纳入研究质量分级。",
+"所纳入研究以体外活性筛选为主，缺乏剂量、药代、毒理与可重复性数据。",
+"属二手报道（产业媒体对综述的转述），不宜作为治疗或处方依据。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T17:10:31Z"
+}
+},
+"ce48e4ea422d": {
+"hash": "d8b068e4536468c7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "英国团队拟用可穿戴技术与AI建模生物制品生产过程",
+"summary_zh": "GEN报道英国Fourplus Immersive与细胞与基因治疗CDMO eXmoor Pharma合作，计划用可穿戴设备与AI构建“Human Process Intelligence Layer（HPIL）”，采集操作者在生物反应器装配、无菌连接、液体处理等环节的实际执行数据。目标是提升工艺一致性、减少生产偏差、加速AI驱动制造系统落地，并开发培训工具。目前仅为项目启动与合作公告，尚无验证结果或性能数据公布。",
+"clarity_level": "pending",
+"clarity_reason_zh": "条目为项目立项与目标描述，未披露任何研究设计细节、终点指标或结果数据，无法判断其效果与可行性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于产业/技术项目公告，非临床或临床转化研究，无对照、无终点、无结果，不构成可用于评估治疗或诊断干预的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为制造工艺数字化能力开发计划，未产生新的临床结局或疗效比较数据，对标准治疗与指南无新增循证影响。",
+"key_points": [
+"合作方为XR/AI软件公司Fourplus Immersive与CGT代工企业eXmoor Pharma。",
+"拟用可穿戴设备记录操作行为数据，开发可穿戴端AI辅助工具并与现有MES/质量系统对接。",
+"目标为降低工艺偏差、减轻质量审查负担、提升跨场地一致性；尚无结果公布。"
+],
+"limitations": [
+"仅为项目启动信息，缺乏验证方案、样本量、终点定义与对照。",
+"未涉及患者结局或产品质量终点的实际数据，效果不可评估。",
+"属企业/媒体二手资讯，未经同行评议研究验证。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T17:10:31Z"
+}
+},
+"cebea1671ebb": {
+"hash": "a2bd25b73f2790e0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "TCR疗法开发者Anocca称在可扩展性与可制造性之间取舍",
+"summary_zh": "GEN报道瑞典企业Anocca开发针对实体瘤的T细胞受体（TCR）疗法，采用自建GMP生产基地与非病毒基因编辑（替代慢病毒载体）策略，以降低成本、缩短周期并支持多项早期临床试验并行。公司负责人称CAR-T在血液肿瘤成功但价格高、可及性差，TCR可拓展靶点空间。全文为企业战略与工艺说明，未披露任何临床前或临床疗效、安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为企业制造策略与经营理念的表述，缺乏研究设计、患者数据或明确终点，无法对疗效或安全性作出任何明确判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "产业资讯，无临床试验或系统性临床前数据支撑，属于技术路线声明而非可评估的证据体。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为CMC/制造策略与非病毒编辑平台选择的企业公告，未提供新的疗效或安全性证据，对既有治疗标准无新增循证影响。",
+"key_points": [
+"Anocca聚焦实体瘤TCR疗法，以自建GMP设施支持小批量、多管线并行的早期临床。",
+"以非病毒基因编辑替代慢病毒载体，意在常备试剂、降低成本与周期。",
+"该报道未包含任何临床或临床前结果数据，仅为战略与工艺方向说明。"
+],
+"limitations": [
+"无任何疗效、安全性或可比性数据，无法评估TCR平台相对现有疗法的价值。",
+"非病毒编辑与自建产能的成本/可扩展性主张尚未经公开数据验证。",
+"属企业接受采访形成的产业资讯，存在选择性披露与宣传倾向，未经同行评议。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T17:10:31Z"
 }
 }
 }
