@@ -7,7 +7,7 @@
   <meta name="description" content="追踪关键临床试验结果与权威机构最新临床指南，按医学学科分类，用 AI 辅助判断结果明确性、证据价值与是否新增循证医学证据。">
   <meta name="theme-color" content="#f6f7f9">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/app.css?v=20261216e">
+  <link rel="stylesheet" href="./assets/app.css?v=20261216f">
   <script>
     (function(){try{var t=localStorage.getItem('ce-theme');if(t==='dark')document.documentElement.dataset.theme='dark';}catch(e){}})();
   </script>
@@ -48,9 +48,9 @@
         <button class="search-trigger" id="search-open" type="button" aria-label="搜索"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.6 4.6"/></svg><span>搜索指南、试验、药物…</span><kbd>⌘ K</kbd></button>
         <div class="topbar-actions">
           <div class="network-switch" data-network>
-            <button class="network-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="network-menu" aria-label="打开科研站点网络"><span class="network-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="17.5" r="2.2"/><circle cx="19" cy="17.5" r="2.2"/><path d="M10.6 6.9 6.3 15.6M13.4 6.9l4.3 8.7M7.2 17.5h9.6"/></svg></span><span class="network-toggle-label">站点网络</span><svg class="network-chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-            <div class="network-menu" id="network-menu" role="menu" aria-label="科研站点网络" hidden>
-              <div class="network-menu-head"><span class="network-eyebrow">RESEARCH NETWORK</span><strong>科研站点</strong></div>
+            <button class="network-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="network-menu" aria-label="打开站点导航"><span class="network-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="17.5" r="2.2"/><circle cx="19" cy="17.5" r="2.2"/><path d="M10.6 6.9 6.3 15.6M13.4 6.9l4.3 8.7M7.2 17.5h9.6"/></svg></span><span class="network-toggle-label">站点网络</span><svg class="network-chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="network-menu" id="network-menu" role="menu" aria-label="站点导航" hidden>
+              <div class="network-menu-head"><span class="network-eyebrow">RESEARCH NETWORK</span></div>
               <div class="network-links">
                 <a class="network-link" role="menuitem" href="https://forrestgump618.github.io/"><span class="network-icon blog" aria-hidden="true">E</span><span class="network-copy"><strong>Echo · 博客</strong><small>学习、记录与思考</small></span><span class="network-arrow" aria-hidden="true">↗</span></a>
                 <a class="network-link" role="menuitem" href="https://forrestgump618.github.io/ai4s-medicine-hot/"><span class="network-icon ai4s" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.1"/><path d="m15.2 15.2 4.3 4.3"/><path d="M7.3 11.2h1.9l1.1-2.5 1.7 4.4 1.3-2.5h1.5"/></svg></span><span class="network-copy"><strong>AI4S 雷达</strong><small>医学 AI 研究索引</small></span><span class="network-arrow" aria-hidden="true">↗</span></a>
@@ -86,8 +86,8 @@
       var btn=root.querySelector('.network-toggle'), menu=root.querySelector('.network-menu');
       var closeTimer=null, reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       function finish(){ if(!root.classList.contains('is-open')) menu.hidden=true; }
-      function open(){ clearTimeout(closeTimer); menu.hidden=false; requestAnimationFrame(function(){ requestAnimationFrame(function(){ root.classList.add('is-open'); btn.setAttribute('aria-expanded','true'); }); }); }
-      function close(focus){ root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); clearTimeout(closeTimer); closeTimer=setTimeout(finish, reduce?0:260); if(focus) btn.focus(); }
+      function open(){ clearTimeout(closeTimer); menu.hidden=false; requestAnimationFrame(function(){ root.classList.add('is-open'); btn.setAttribute('aria-expanded','true'); }); }
+      function close(focus){ root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); clearTimeout(closeTimer); closeTimer=setTimeout(finish, reduce?0:190); if(focus) btn.focus(); }
       btn.addEventListener('click',function(event){ event.stopPropagation(); if(root.classList.contains('is-open')) close(false); else open(); });
       btn.addEventListener('keydown',function(event){ if(event.key==='ArrowDown'){ event.preventDefault(); open(); setTimeout(function(){ var first=menu.querySelector('a.network-link'); if(first) first.focus(); },40); } });
       menu.addEventListener('keydown',function(event){ var items=Array.prototype.slice.call(menu.querySelectorAll('a.network-link')); if(!items.length) return; var i=items.indexOf(document.activeElement); if(event.key==='ArrowDown'){ event.preventDefault(); items[(i+1)%items.length].focus(); } else if(event.key==='ArrowUp'){ event.preventDefault(); items[(i-1+items.length)%items.length].focus(); } else if(event.key==='Home'){ event.preventDefault(); items[0].focus(); } else if(event.key==='End'){ event.preventDefault(); items[items.length-1].focus(); } });
@@ -100,6 +100,6 @@
       window.addEventListener('pageshow',function(){ closeTimer=null; root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); menu.hidden=true; });
     })();
   </script>
-  <script src="./assets/app.js?v=20261216e" defer></script>
+  <script src="./assets/app.js?v=20261216f" defer></script>
 </body>
 </html>

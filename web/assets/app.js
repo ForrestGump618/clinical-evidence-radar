@@ -58,7 +58,8 @@
   const state = {
     meta: null, items: [], itemMap: new Map(), specMap: {}, loading: true, error: '',
     route: { name: 'home' }, filters: { type: 'all', spec: 'all', value: 'all', sort: 'latest', insight: 'all', limit: 14 },
-    bookmarks: new Set(), bookmarkOrder: [], searchOpen: false, searchQuery: '', pollTimer: 0, rafResize: 0, hasRendered: false,
+    bookmarks: new Set(), bookmarkOrder: [], searchOpen: false, searchQuery: '', pollTimer: 0, rafResize: 0,
+    returnState: null,
   };
   function loadBookmarks() {
     try {
@@ -123,6 +124,25 @@
     const region = $('#toast-region'); if (!region) return;
     const el = document.createElement('div'); el.className = 'toast'; el.textContent = msg; region.append(el);
     setTimeout(() => el.remove(), 2600);
+  }
+  function scrollInstant(y) {
+    const top = Math.max(0, Number(y) || 0);
+    try { window.scrollTo({ top, left: 0, behavior: 'instant' }); } catch (_) { window.scrollTo(0, top); }
+  }
+  const RETURN_KEY = 'ce-return-v1';
+  function readReturnState() {
+    if (state.returnState) return state.returnState;
+    try { const saved = JSON.parse(sessionStorage.getItem(RETURN_KEY) || 'null'); return saved && typeof saved === 'object' ? saved : null; } catch (_) { return null; }
+  }
+  function rememberListPosition() {
+    if (state.route.name === 'detail') return;
+    const saved = { hash: location.hash || '#/', scrollY: Math.round(window.scrollY), filters: JSON.parse(JSON.stringify(state.filters)) };
+    state.returnState = saved;
+    try { sessionStorage.setItem(RETURN_KEY, JSON.stringify(saved)); } catch (_) {}
+  }
+  function clearReturnState() {
+    state.returnState = null;
+    try { sessionStorage.removeItem(RETURN_KEY); } catch (_) {}
   }
 
   /* ---------- labels / helpers ---------- */
@@ -386,16 +406,6 @@
   }
   function render(options = {}) {
     const view = $('#view'); if (!view) return;
-    const canTransition = !options.silent && !options.noTransition && state.meta && state.hasRendered
-      && typeof document.startViewTransition === 'function'
-      && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
-    if (canTransition) {
-      try {
-        const transition = document.startViewTransition(() => render({ ...options, noTransition: true }));
-        if (transition && transition.finished) transition.finished.catch(() => {});
-        return;
-      } catch (_) { /* fall back to an immediate render */ }
-    }
     document.body.dataset.route = state.route.name;
     if (!state.meta && state.loading) { view.innerHTML = loadingPage(); return; }
     if (!state.meta && state.error) { view.innerHTML = errorPage(state.error); return; }
@@ -417,11 +427,10 @@
     const silent = Boolean(options.silent); const scrollY = window.scrollY;
     if (silent) document.documentElement.classList.add('silent-render');
     view.innerHTML = html;
-    if (silent) { $$('.view-enter', view).forEach((n) => n.classList.remove('view-enter')); window.scrollTo(0, scrollY); requestAnimationFrame(() => document.documentElement.classList.remove('silent-render')); }
+    if (silent) { $$('.view-enter', view).forEach((n) => n.classList.remove('view-enter')); scrollInstant(scrollY); requestAnimationFrame(() => document.documentElement.classList.remove('silent-render')); }
     view.setAttribute('aria-busy', 'false');
     updateChrome(); initRails(view); setupComments(view);
-    if (!silent) window.scrollTo(0, 0);
-    state.hasRendered = true;
+    if (!silent) scrollInstant(0);
   }
   function go(hash) { if (location.hash === hash) { render(); } else location.hash = hash; }
 
@@ -464,8 +473,8 @@
   }
   window.addEventListener('resize', () => { clearTimeout(state.rafResize); state.rafResize = setTimeout(() => railUpdaters.forEach((f) => { try { f(); } catch (_) {} }), 120); });
   function renderMore() {
-    const scrollY = window.scrollY; render({ silent: true }); window.scrollTo(0, scrollY);
-    requestAnimationFrame(() => { const next = $('[data-action="load-more"]'); if (next) next.focus({ preventScroll: true }); window.scrollTo(0, scrollY); requestAnimationFrame(() => window.scrollTo(0, scrollY)); });
+    const scrollY = window.scrollY; render({ silent: true }); scrollInstant(scrollY);
+    requestAnimationFrame(() => { const next = $('[data-action="load-more"]'); if (next) next.focus({ preventScroll: true }); scrollInstant(scrollY); requestAnimationFrame(() => scrollInstant(scrollY)); });
   }
 
   /* ---------- comments (Utterances / GitHub Issues) ---------- */
@@ -536,17 +545,23 @@
     const target = event.target;
     const railBtn = target.closest('[data-action="rail-scroll"]'); if (railBtn) return;
     const actionEl = target.closest('[data-action]');
+    const itemNav = target.closest('a[href^="#/item/"], [data-href^="#/item/"]');
+    if (itemNav && state.route.name !== 'detail' && !(actionEl && actionEl.dataset.action === 'bookmark')) rememberListPosition();
     if (actionEl) {
       const action = actionEl.dataset.action, value = actionEl.dataset.value;
       if (action === 'bookmark') { event.preventDefault(); event.stopPropagation(); const id = actionEl.dataset.id; if (state.bookmarks.has(id)) { state.bookmarks.delete(id); state.bookmarkOrder = state.bookmarkOrder.filter((x) => x !== id); } else { state.bookmarks.add(id); state.bookmarkOrder.unshift(id); } saveBookmarks(); if (state.route.name === 'bookmarks' || state.route.name === 'detail') render({ silent: true }); else { $$(`[data-action="bookmark"][data-id="${CSS.escape(id)}"]`).forEach((b) => { const on = state.bookmarks.has(id); b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', (on ? '取消收藏' : '收藏') + '：'); }); } updateBookmarkCount(); toast(state.bookmarks.has(id) ? '已加入收藏' : '已取消收藏'); return; }
-      if (action === 'set-type' && ['all', 'trial', 'guideline', 'conference', 'drug_news', 'commentary'].includes(value)) { state.filters.type = value; state.filters.limit = 14; render({ silent: true }); window.scrollTo(0, Math.min(window.scrollY, 240)); return; }
-      if (action === 'set-insight' && ['all', 'drug_news', 'tech_blog', 'wechat'].includes(value)) { state.filters.insight = value; state.filters.limit = 14; render({ silent: true }); window.scrollTo(0, Math.min(window.scrollY, 240)); return; }
+      if (action === 'set-type' && ['all', 'trial', 'guideline', 'conference', 'drug_news', 'commentary'].includes(value)) { state.filters.type = value; state.filters.limit = 14; render({ silent: true }); scrollInstant(Math.min(window.scrollY, 240)); return; }
+      if (action === 'set-insight' && ['all', 'drug_news', 'tech_blog', 'wechat'].includes(value)) { state.filters.insight = value; state.filters.limit = 14; render({ silent: true }); scrollInstant(Math.min(window.scrollY, 240)); return; }
       if (action === 'set-spec') { state.filters.spec = value === 'all' || state.specMap[value] ? value : 'all'; state.filters.limit = 14; render({ silent: true }); return; }
       if (action === 'set-value' && ['all', 'practice_changing', 'high', 'moderate', 'low'].includes(value)) { state.filters.value = value; state.filters.limit = 14; render({ silent: true }); return; }
       if (action === 'set-sort' && ['latest', 'score'].includes(value)) { state.filters.sort = value; render({ silent: true }); return; }
       if (action === 'load-more') { state.filters.limit = Math.min(state.filters.limit + 10, 300); renderMore(); return; }
       if (action === 'reset-filters') { resetFilters(); render({ silent: true }); return; }
-      if (action === 'back') { if (state.route.name === 'detail') go('#/all'); else history.length > 1 ? history.back() : go('#/'); return; }
+      if (action === 'back') {
+        if (state.route.name === 'detail') { const saved = readReturnState(); if (saved && saved.hash) go(saved.hash); else go('#/all'); }
+        else history.length > 1 ? history.back() : go('#/');
+        return;
+      }
       if (action === 'reload-data') { reloadData(); return; }
       if (action === 'copy-link') { copyText(location.href); return; }
       if (action === 'toggle-abstract') { const el = $('#detail-abstract'); if (el) { const collapsed = el.classList.toggle('abstract-collapsed'); actionEl.textContent = collapsed ? '展开完整摘要' : '收起摘要'; } return; }
@@ -571,7 +586,30 @@
     $('#search-clear')?.addEventListener('click', () => { state.searchQuery = ''; const i = $('#search-input'); if (i) { i.value = ''; i.focus(); } renderSearchResults(); });
     $('#search-input')?.addEventListener('input', (e) => { state.searchQuery = e.target.value; renderSearchResults(); });
     $('#search-overlay')?.addEventListener('click', (e) => { if (e.target === e.currentTarget) closeSearch(); });
-    window.addEventListener('hashchange', () => { closeSearch(); state.route = parseHash(); state.filters.limit = 14; if (state.route.name === 'all') { state.filters.type = 'all'; state.filters.value = 'all'; state.filters.spec = 'all'; } if (state.route.name === 'insights') { state.filters.insight = 'all'; state.filters.sort = 'latest'; } if (state.meta) { render(); } });
+    window.addEventListener('hashchange', () => {
+      closeSearch();
+      const previous = state.route; const next = parseHash(); let restore = null;
+      if (previous.name === 'detail' && next.name !== 'detail') {
+        const saved = readReturnState();
+        if (saved && saved.hash === (location.hash || '#/')) restore = saved;
+      }
+      state.route = next;
+      if (restore) {
+        state.filters = { type: 'all', spec: 'all', value: 'all', sort: 'latest', insight: 'all', limit: 14, ...(restore.filters || {}) };
+        clearReturnState();
+      } else {
+        state.filters.limit = 14;
+        if (next.name === 'all') { state.filters.type = 'all'; state.filters.value = 'all'; state.filters.spec = 'all'; }
+        if (next.name === 'insights') { state.filters.insight = 'all'; state.filters.sort = 'latest'; }
+      }
+      if (state.meta) {
+        if (restore) {
+          render({ silent: true });
+          scrollInstant(restore.scrollY);
+          requestAnimationFrame(() => { scrollInstant(restore.scrollY); requestAnimationFrame(() => scrollInstant(restore.scrollY)); });
+        } else render();
+      }
+    });
     window.addEventListener('resize', () => { clearTimeout(state.rafResize); state.rafResize = setTimeout(() => railUpdaters.forEach((f) => { try { f(); } catch (_) {} }), 120); });
   }
   document.addEventListener('pointerdown', (event) => {
