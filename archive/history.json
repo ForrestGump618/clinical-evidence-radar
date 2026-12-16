@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T15:00:13Z",
+ "updated_at": "2026-12-16T15:10:16Z",
  "items": {
   "ce00ace1f6c0": {
    "title": "First Commercial Patients Treated with SonoMotion's Anesthesia-Free Kidney Stone Technology at UCI Health",
@@ -2463,6 +2463,22 @@
    "doi": null,
    "url": "https://www.pharmaceutical-business-review.com/public/safe-casino-play-account-protection-and-payment-features-to-check/",
    "evidence_value_score": 0,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce25f7313d73": {
+   "title": "A practical casino review: what to know before you play",
+   "title_zh": "一篇实用的赌场评测：参与前需了解的事项",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-10T10:08:52Z",
+   "first_seen_at": "2026-12-16T15:10:16Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/public/a-practical-casino-review-what-to-know-before-you-play/",
+   "evidence_value_score": 2,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
