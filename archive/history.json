@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T16:50:16Z",
+ "updated_at": "2026-12-16T17:00:16Z",
  "items": {
+  "ce00287d8d1c": {
+   "title": "Xenon bounces back with surprise win in depression study",
+   "title_zh": "Xenon 在抑郁症研究中意外获胜，重振信心",
+   "item_type": "drug_news",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-16T16:50:00Z",
+   "first_seen_at": "2026-12-16T17:00:16Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/xenon-azetukalner-depression-drug-data/886014/",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ce7c9bce9735": {
    "title": "Study Finds Therapy Dogs Improve Comfort and Satisfaction During Pediatric Echocardiograms",
    "title_zh": "研究：治疗犬可改善儿童超声心动图检查期间的舒适度与满意度",

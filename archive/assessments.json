@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T16:50:30Z",
+"updated_at": "2026-12-16T17:00:26Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6468,6 +6468,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T16:50:30Z"
+}
+},
+"ce00287d8d1c": {
+"hash": "99c0a2d6728079a0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Xenon 在抑郁症研究中意外获胜，重振信心",
+"summary_zh": "BioPharma Dive 报道称，Xenon 一个近期因安全性担忧而受阻的抑郁症药物项目在晚期试验中显示获益，并超出投资者预期。报道未给出药物名称、试验设计、主要终点、效应量或安全性数据，属于产业新闻线索而非完整试验报告。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻概述，缺少药物名称、样本量、终点结果、统计学与安全性细节，无法判断疗效和风险。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "信息仅为二手产业新闻，未提供可核验的试验数据或同行评议全文，不能据此评估循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "报道提及晚期试验获益，但未展示原始结果；无法确认其是否构成新增循证证据，且新闻本身不应视为新增证据。",
+"key_points": [
+"报道称抑郁症药物项目在晚期试验中显示获益并缓解部分安全性担忧",
+"缺少药物名称、终点、效应量和安全性数据",
+"属于产业资讯线索，不能替代同行评议试验报告"
+],
+"limitations": [
+"无具体试验数据、样本量、主要终点和统计结果",
+"未提供安全性细节，无法评估此前安全性担忧是否解决",
+"新闻可能反映投资者预期而非临床获益幅度"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T17:00:26Z"
 }
 }
 }
