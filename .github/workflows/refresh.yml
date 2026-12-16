@@ -93,6 +93,8 @@ jobs:
           echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v5
         if: steps.decide.outputs.deploy == 'true'
+        with:
+          enablement: true
       - uses: actions/upload-pages-artifact@v3
         if: steps.decide.outputs.deploy == 'true'
         with:
@@ -107,4 +109,3 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
-
