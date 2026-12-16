@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T10:00:35Z",
+"updated_at": "2026-12-16T11:50:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -3087,31 +3087,31 @@
 }
 },
 "ce0ea57be636": {
-"hash": "d010594613017928",
+"hash": "2f1229807ee8a864",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "FDA高层谈CDER新设的临床试验现代化办公室运作方式",
-"summary_zh": "Endpoints News报道，FDA一位高级官员首次披露CDER新设临床试验现代化办公室的运作框架与“成功标准”，背景是FDA整体推动加快临床试验的改革。文中仅有原则性表述，未给出具体监管要求、时间表或评价指标数据。属监管政策动态，不含任何疗效或安全性结果。",
+"title_zh": "FDA 高层谈 CDER 新设临床试验现代化办公室的运作方式",
+"summary_zh": "Endpoints News 报道称，FDA 一名高级官员首次透露 CDER 新设临床试验现代化办公室的运作思路和成功标准，背景是 FDA 推动加速临床试验的改革。该内容属于监管政策与机构动态，不包含任何临床疗效数据。",
 "clarity_level": "unclear",
-"clarity_reason_zh": "报道仅限于官员表态与方向性描述，尚无具体监管路径、量化目标或生效时间，无法形成可操作的明确结论。",
+"clarity_reason_zh": "摘要为新闻转述且内容被截断，只笼统提到“改革”“加速试验”，没有具体的政策条文、时间表或评价指标，方向性表述尚未形成可操作的明确结论。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 10,
-"evidence_value_reason_zh": "政策/机构动向类新闻，不含研究设计、样本、终点或结局数据，不具备循证医学证据价值。",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "这是监管机构人事和政策动态报道，既没有研究结果，也没有指南推荐，无法对任何治疗决策提供循证支持。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "仅为监管机构内部组织与流程调整的报道，未提供任何新的临床或方法学数据。",
+"new_evidence_reason_zh": "政策办公室的运作构想属于监管治理信息，与临床证据无关，不构成新增循证医学证据。",
 "key_points": [
-"FDA官员首次公开介绍CDER临床试验现代化办公室的职能设想",
-"核心目标是推动试验改革、加快临床研究进程",
-"未披露具体规则文本、实施时间或考核指标"
+"FDA 官员介绍 CDER 临床试验现代化办公室的初步运作蓝图。",
+"属于监管改革与机构动态报道。",
+"未涉及任何临床研究结果或疗效/安全性数据。"
 ],
 "limitations": [
-"无具体监管细节与量化指标，无法据此判断实际影响",
-"非同行评议文献，仅为媒体转述的官员表态",
-"不构成任何处方或试验设计的依据"
+"摘要截断且为二手转述，缺少官方文件原文。",
+"“成功标准”没有具体量化指标，解读空间大。",
+"不能作为临床实践或指南制定的证据依据。"
 ],
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T09:46:57Z"
+"assessed_at": "2026-12-16T11:50:32Z"
 }
 },
 "ced4c7bcb67d": {
@@ -4704,6 +4704,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T10:00:35Z"
+}
+},
+"ce2238cb069f": {
+"hash": "7b50c04cd0eb1060",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "哮喘适应症扩展：Trimbow 新增干粉吸入剂型获批",
+"summary_zh": "PharmaTimes 报道称，MHRA 批准 Trimbow（倍氯米松/福莫特罗/格隆溴铵三联制剂）新的干粉吸入剂型，用于哮喘治疗。这则报道只说明新剂型获批，没有提供疗效或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "标题与摘要明确写了“新干粉吸入剂获 MHRA 批准”，获批这一事实清楚；但摘要没有给出剂量、对照比较、适用人群和试验数据，因此临床意义不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "这属于监管批准类产业资讯，不涉及新的随机对照试验或系统评价数据；三联疗法在哮喘/慢阻肺中已有既有证据，新剂型主要改变给药装置和可及性，并不提供新的疗效证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "获批本身并不是新的循证证据；该报道没有报告新的试验结果，只是对既有证据体系下的一次剂型/监管扩展进行报道，属于二手线索。",
+"key_points": [
+"MHRA 批准 Trimbow 新干粉吸入剂型，用于哮喘。",
+"摘要没有提供任何疗效、安全性或对比数据。",
+"属于监管/产业新闻，并非同行评议的原始研究。"
+],
+"limitations": [
+"摘要信息量少，仅有一句话，缺少研究设计与结果细节。",
+"未给出与现有吸入装置的依从性或肺功能对比证据。",
+"新闻稿类来源存在选择性呈现的风险，不能作为处方依据。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T11:50:32Z"
+}
+},
+"ce0234844f59": {
+"hash": "4a77ae660a4491e4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "欧盟委员会批准 Lilly 的 Foundayo（orforglipron）：首个非肽类、每日一次口服 GLP-1 减重及 2 型糖尿病药物",
+"summary_zh": "企业新闻稿称，欧盟委员会批准 orforglipron（Foundayo）用于成人体重管理和 2 型糖尿病，并将其定位为首个非肽类、每日一次口服小分子 GLP-1 受体激动剂。该条信息只列出批准消息，没有附任何试验数据或安全性信息。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "标题明确说明了获批主体、药物和适应症，获批事实清楚；但摘要字段几乎为空，正文来自企业新闻稿，缺少所依据的关键 III 期数据、效应量和安全性细节。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "这是监管批准与企业公告，并不构成新增的同行评议证据；口服小分子 GLP-1 的 III 期数据此前已在学术会议或期刊披露，本条本身没有提供新数据，其价值更多在于提示临床可获得性和后续指南/实践评估的需求。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "本条只是欧盟批准的消息，没有新的试验结果或系统评价；有关疗效与安全性的证据来自既有的 III 期研究，并非这条新闻新增。",
+"key_points": [
+"欧盟委员会批准 orforglipron 用于减重和 2 型糖尿病。",
+"定位为非肽类、每日一次口服小分子 GLP-1 受体激动剂。",
+"信息来源为企业新闻稿，未附疗效/安全性数据。"
+],
+"limitations": [
+"摘要仅标注“PRNewswire”，没有可核查的数据内容。",
+"企业新闻稿具有选择性报告倾向，没有同行评议全文验证。",
+"获批适应症细节、禁忌与安全性警示需以监管说明书为准。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T11:50:32Z"
 }
 }
 }

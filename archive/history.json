@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T11:40:15Z",
+ "updated_at": "2026-12-16T11:50:19Z",
  "items": {
+  "ce2238cb069f": {
+   "title": "Asthma approval expands Trimbow options",
+   "title_zh": "哮喘适应症扩展：Trimbow 新增干粉吸入剂型获批",
+   "item_type": "drug_news",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-16T11:46:08Z",
+   "first_seen_at": "2026-12-16T11:50:19Z",
+   "organization": "PharmaTimes",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://pharmatimes.com/news/asthma-approval-expands-trimbow-options/",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce0234844f59": {
+   "title": "European Commission approves Lilly's Foundayo (orforglipron), the first non-peptide, once-daily GLP-1 pill for weight management and type 2 diabetes in adults",
+   "title_zh": "欧盟委员会批准 Lilly 的 Foundayo（orforglipron）：首个非肽类、每日一次口服 GLP-1 减重及 2 型糖尿病药物",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-16T11:45:00Z",
+   "first_seen_at": "2026-12-16T11:50:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/european-commission-approves-lillys-foundayo-orforglipron-the-first-non-peptide-once-daily-glp-1-pill-for-weight-management-and-type-2-diabetes-in-adults-302968518.html",
+   "evidence_value_score": 38,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "cee46598d845": {
    "title": "Johns Hopkins Medicine comments on its decision to adopt Micropos Medical's Raypilot® System",
    "title_zh": "约翰斯·霍普金斯医学中心就其采用 Micropos Medical 的 Raypilot® 系统作出说明",
@@ -131,8 +163,8 @@
    "adds_new_evidence": "uncertain"
   },
   "ce0ea57be636": {
-   "title": "How a top FDA official talks about CDER's new trials modernization office",
-   "title_zh": "FDA高层谈CDER新设的临床试验现代化办公室运作方式",
+   "title": "How a top FDA official talks about CDER's new trial modernization office",
+   "title_zh": "FDA 高层谈 CDER 新设临床试验现代化办公室的运作方式",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:07:24Z",
@@ -142,7 +174,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://endpoints.news/how-a-top-fda-official-talks-about-cders-new-trials-modernization-office/",
-   "evidence_value_score": 10,
+   "evidence_value_score": 12,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
