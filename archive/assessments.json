@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T14:30:32Z",
+"updated_at": "2026-12-16T14:40:24Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -3143,31 +3143,31 @@
 }
 },
 "ced0d6a5de60": {
-"hash": "afe28cd6c33977e2",
+"hash": "66b2bc99140818bc",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "阿斯利康以至多112亿美元收购Rhythm Pharmaceuticals，拓展罕见肥胖管线",
-"summary_zh": "GEN报道，阿斯利康同意以至多112亿美元收购Rhythm，获得以MC4R通路为靶点的罕见肥胖治疗资产，核心产品为已在美国、欧盟、日本等地获批的Imcivree（setmelanotide）。文中援引公司营收数据：前三季度Imcivree净产品收入2.235亿美元（同比增长62.5%），第三季度0.921亿美元（同比增长近80%）。全篇为并购与商业信息，不含新临床试验结果。",
+"title_zh": "阿斯利康以最高112亿美元收购Rhythm Pharmaceuticals，扩充罕见肥胖症产品线",
+"summary_zh": "阿斯利康宣布以最高112亿美元收购Rhythm Pharmaceuticals，获得以已上市药物Imcivree（setmelanotide）为核心的MC4R通路罕见肥胖症产品组合，并纳入其Alexion罕见病平台。报道引用Imcivree在2025年前三季度净销售额2.235亿美元（同比增长62.5%）等商业数据，称该药已在美、欧、日等地获批用于获得性下丘脑性肥胖和Bardet-Biedl综合征等罕见肥胖疾病的体重与饥饿控制。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "交易金额、资产归属与销售数字等商业事实明确，但未涉及任何新的疗效、安全性或适应症拓展证据，临床含义不明确。",
+"clarity_reason_zh": "并购金额、产品组合、已获批适应症和销售数据表述清晰，但均为企业公告与商业信息，未提供新的疗效或安全性数据，无法据此形成临床结论。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 12,
-"evidence_value_reason_zh": "企业并购与营收报道属商业资讯，不提供研究设计、对照或终点信息；Imcivree的获批状态属既往已确立信息，非本次新增证据。",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "该条目为药企并购与产业资讯，核心内容为商业交易与既有获批信息，属二手线索；不含原始试验数据或监管审评新增信息，不构成循证医学证据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "收购公告与企业销售数据不是临床证据；该药在MC4R通路相关罕见肥胖中的获批早于本次交易。",
+"new_evidence_reason_zh": "Imcivree（setmelanotide）的MC4R通路罕见肥胖症适应症获批为既有事实，交易本身不改变临床证据基础；销售增长不等于疗效证据。",
 "key_points": [
-"阿斯利康以至多112亿美元收购Rhythm，并入Alexion罕见病平台",
-"核心资产为已获批的setmelanotide（Imcivree），用于MC4R通路相关罕见肥胖",
-"营收增长数据来自企业财报口径，非疗效证据"
+"阿斯利康拟以最高112亿美元收购Rhythm Pharmaceuticals，纳入Alexion罕见病平台",
+"核心资产为已获批药物Imcivree（setmelanotide），针对MC4R通路相关罕见肥胖疾病",
+"Imcivree前三季度净销售额2.235亿美元，同比增长约62.5%；该数据是商业指标而非疗效指标"
 ],
 "limitations": [
-"新闻稿/商业报道性质，未经同行评议",
-"销售增长受定价、准入与患者数驱动，不可等同于临床获益大小",
-"交易尚需监管与股东批准，存在不确定性"
+"产业/并购新闻稿，未经同行评议，非原始研究",
+"未提供任何试验设计、样本量、疗效或安全性数据",
+"不能作为临床处方或治疗决策依据，适应症以监管标签为准"
 ],
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T09:46:57Z"
+"assessed_at": "2026-12-16T14:40:24Z"
 }
 },
 "ce38fa42d5f4": {
@@ -6104,6 +6104,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T14:30:32Z"
+}
+},
+"cececdefdc9b": {
+"hash": "0cab4dcb44027b9d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "三优生物（Sanyou Bio）与LH Ventures接待芝加哥大学代表团参观实验室并开展主题交流",
+"summary_zh": "这是一则企业新闻稿，内容仅为三优生物与LH Ventures在上海接待芝加哥大学代表团、参观实验室并进行主题交流。全文未涉及任何临床试验、疗效或安全性数据，属于机构合作与对外交流类资讯。",
+"clarity_level": "pending",
+"clarity_reason_zh": "信息仅为机构来访与交流活动的描述，不含任何临床问题、干预、结局或研究设计，无法从中提炼医学结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "企业公关/交流活动报道，不包含研究数据、监管信息或指南推荐，对临床实践与循证决策无参考价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条目为机构交流新闻而非研究结果或监管批准，不新增任何循证医学证据。",
+"key_points": [
+"三优生物与LH Ventures接待芝加哥大学代表团，属机构交流活动",
+"摘要无任何临床、试验或监管内容",
+"来源为企业新闻稿，非同行评议文献"
+],
+"limitations": [
+"仅为新闻稿摘要，信息高度不完整",
+"与企业业务/宣传相关，存在选择性披露可能",
+"无任何可评估的医学数据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T14:40:24Z"
 }
 }
 }

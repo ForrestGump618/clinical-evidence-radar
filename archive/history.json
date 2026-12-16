@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T14:30:22Z",
+ "updated_at": "2026-12-16T14:40:14Z",
  "items": {
   "ce00ace1f6c0": {
    "title": "First Commercial Patients Treated with SonoMotion's Anesthesia-Free Kidney Stone Technology at UCI Health",
@@ -31,6 +31,22 @@
    "doi": null,
    "url": "https://www.prnewswire.com/news-releases/formedics-and-aga-launch-agas-ibd-home-a-digital-destination-for-ibd-research-and-clinical-guidance-302968443.html",
    "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "cececdefdc9b": {
+   "title": "Sanyou Bio and LH Ventures Welcome University of Chicago Delegation for Laboratory Visit and Thematic Exchange",
+   "title_zh": "三优生物（Sanyou Bio）与LH Ventures接待芝加哥大学代表团参观实验室并开展主题交流",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T14:00:00Z",
+   "first_seen_at": "2026-12-16T14:40:14Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/sanyou-bio-and-lh-ventures-welcome-university-of-chicago-delegation-for-laboratory-visit-and-thematic-exchange-302968629.html",
+   "evidence_value_score": 3,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
@@ -564,7 +580,7 @@
   },
   "ced0d6a5de60": {
    "title": "AstraZeneca Adds Rare Obesity Franchise with Up-to-$11.2B Deal to Acquire Rhythm Pharmaceuticals",
-   "title_zh": "阿斯利康以至多112亿美元收购Rhythm Pharmaceuticals，拓展罕见肥胖管线",
+   "title_zh": "阿斯利康以最高112亿美元收购Rhythm Pharmaceuticals，扩充罕见肥胖症产品线",
    "item_type": "drug_news",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-16T00:00:42Z",
@@ -574,7 +590,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.genengnews.com/topics/drug-discovery/astrazeneca-adds-rare-obesity-franchise-with-up-to-11-2b-deal-to-acquire-rhythm-pharmaceuticals/",
-   "evidence_value_score": 12,
+   "evidence_value_score": 18,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
