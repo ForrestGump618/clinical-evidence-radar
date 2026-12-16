@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T13:10:25Z",
+"updated_at": "2026-12-16T13:22:03Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1378,31 +1378,31 @@
 }
 },
 "cead012cf6e8": {
-"hash": "0bc44b8b64822501",
+"hash": "9bbae6f2baa98c70",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Elismetrep（K-304）急性治疗偏头痛的III期研究",
-"summary_zh": "TriGemX Bio注册的III期、双盲、随机、多中心门诊试验，计划入组1500例中重度偏头痛患者，比较elismetrep与安慰剂的疗效与安全性。当前招募中，尚无结果公布。",
+"title_zh": "Elismetrep（K-304）急性治疗偏头痛的疗效与安全性III期研究",
+"summary_zh": "由TriGemX Bio申办的双盲、随机、多中心、门诊III期试验，计划纳入约1,500例偏头痛患者，比较Elismetrep与安慰剂在治疗中度或重度偏头痛中的疗效与安全性。目前处于招募阶段，尚未公布结果。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有注册信息，研究设计与人群明确，但无结果、主要终点未列出，无法给出疗效或安全性判断。",
+"clarity_reason_zh": "仅有注册摘要，状态为招募中，无结果数据和主要结局指标明细，结论方向不明确。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 12,
-"evidence_value_reason_zh": "处于招募阶段的注册信息，尚无数据产出；虽然偏头痛急性治疗领域已有成熟标准治疗，但新药价值须待结果验证。",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "无结果披露的注册信息本身不提供循证证据；偏头痛急性治疗领域已有多种标准药物，新药价值需依赖后续完整结果，且申办方规模较小、信息透明度有待观察。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "无结果公布，无法判断相较现有急性偏头痛治疗（曲普坦类、吉泮类、NSAIDs等）是否提供新增循证证据。",
+"new_evidence_reason_zh": "尚无数据可判断是否相对现有急性期治疗（曲普坦类、CGRP受体拮抗剂等）带来新增证据。",
 "key_points": [
-"III期双盲随机多中心门诊试验，计划入组1500例",
-"比较elismetrep与安慰剂治疗中重度偏头痛",
-"招募中、无结果、主要终点未在登记信息中列出"
+"双盲、随机、安慰剂对照、多中心III期设计",
+"计划纳入约1,500例，适应症为偏头痛急性期（中重度）治疗",
+"当前为招募状态，无结果发布"
 ],
 "limitations": [
-"无结果数据，不能形成疗效或安全性结论",
-"primary_outcomes为空，终点定义、观察时窗与既往治疗背景未知",
-"注册信息不能替代同行评议的完整报告"
+"无结果数据，无法评估疗效与安全性",
+"注册信息未披露主要终点（如疼痛自由/无痛时间点）与随访时长",
+"缺乏与曲普坦类/CGRP类药物的头对头信息"
 ],
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T07:34:01Z"
+"assessed_at": "2026-12-16T13:21:33Z"
 }
 },
 "ce7f47414436": {
@@ -1434,31 +1434,31 @@
 }
 },
 "ce6c017ca6a1": {
-"hash": "2ea47887223f8d67",
+"hash": "684e183039de9cb3",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ALCHEMIST 治疗试验：在非小细胞肺癌常规化疗基础上加用免疫治疗（Chemo-IO / ACCIO）",
-"summary_zh": "美国国家癌症研究所（NCI）申办的III期 ALCHEMIST 平台试验，针对手术切除后的 IIA–IIIB 期非小细胞肺癌，评估在常规含铂化疗基础上加用 pembrolizumab 能否改善生存。计划入组约1210人，招募中，尚无结果。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "摘要称比较 pembrolizumab 联合化疗与常规化疗，但登记的干预措施清单未列出 pembrolizumab、pemetrexed、paclitaxel，主要终点字段也为空，干预与对照定义在现有信息中不完整。",
+"title_zh": "ALCHEMIST 治疗试验（Chemo-IO / ACCIO）：手术切除后 II–IIIB 期 NSCLC 在常规化疗基础上加用 Pembrolizumab 的 III 期研究",
+"summary_zh": "NCI 主导的 ALCHEMIST 平台 III 期治疗试验，计划入组约 1210 例术后 IIA、IIB、IIIA、IIIB 期 NSCLC 患者，评估在常规辅助化疗基础上加用帕博利珠单抗是否改善生存。当前状态为招募中，无任何结果公开，主要终点未在注册信息中列出。该研究定位为辅助治疗阶段的验证性与确认性证据，与已报告的围手术期免疫治疗方案（如新辅助加辅助）相关问题形成互补。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，has_results=false，primary_outcomes 为空；虽摘要描述为“可能延长生存”，但属研究假设表述而非结果。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 22,
-"evidence_value_reason_zh": "属于大样本III期辅助治疗研究，问题本身有临床意义；但当前登记信息存在干预措施与摘要不一致、无主要终点、无结果等关键缺口，无法评估其循证价值。",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "尚无数据输出；但研究规模大（约 1210 例）、由国家肿瘤研究所主导、采用标准化辅助化疗对照，若结果公布将具有较高验证价值。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "尚无结果发布，当前不新增证据；未来是否改变辅助治疗实践取决于围手术期免疫治疗现有证据格局及本研究结果。",
+"new_evidence_reason_zh": "目前未新增证据。术后辅助化疗基础上加用免疫治疗在部分围手术期试验中已有信号，本试验更偏确证或补充性定位；能否改变实践取决于最终生存数据。",
 "key_points": [
-"手术切除后 IIA–IIIB 期 NSCLC 辅助治疗中加用 pembrolizumab 的 III 期试验",
-"计划入组约1210人，招募中",
-"登记信息干预清单与摘要不一致，主要终点缺失"
+"III 期、约 1210 例，人群为术后 IIA–IIIB（AJCC v8）NSCLC。",
+"干预思路为常规辅助化疗＋帕博利珠单抗，对照组为化疗。",
+"注册状态为招募中，无结果，主要终点未列出。"
 ],
 "limitations": [
-"仅注册信息，无结果",
-"登记干预措施未包含摘要所述 pembrolizumab 等药物",
-"主要终点与分期分组细节未在提供信息中说明"
+"仅注册信息，无疗效或安全性数据；主要终点与随访时长未披露。",
+"摘要中的获益表述为假设性描述，不能作为证据引用。",
+"与既有围手术期免疫治疗试验的人群与给药时序存在差异，需等结果后再做间接比较。"
 ],
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T07:35:24Z"
+"assessed_at": "2026-12-16T13:21:45Z"
 }
 },
 "ce64be235894": {
@@ -4956,6 +4956,622 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T13:10:25Z"
+}
+},
+"cefc32179137": {
+"hash": "c06fcd194ab7b1b7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "GLPG3667口服治疗成人活动性系统性红斑狼疮的II期研究",
+"summary_zh": "这是一项已完成的多中心II期随机对照研究，186例活动性SLE成人患者随机接受两种剂量GLPG3667或安慰剂口服每日一次、共48周，主要终点为第32周SRI-4应答率。注册库虽标注“有结果”，但三个组的主要终点数值均显示为相同数字“26”，未提供组间比较或统计学分析，无法判断疗效方向与幅度。",
+"clarity_level": "pending",
+"clarity_reason_zh": "登记信息中主要终点三组数值完全相同（均为26）且无效应量、置信区间或P值，无法解读为应答率或得出任何疗效结论；仅能确认研究已完成并录入部分结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "仅有注册库摘要式结果条目，主要终点数值无组间区分度、缺少统计分析，尚不能作为疗效证据使用；虽然II期186例、48周设计本身有一定信息量，但当前可读信息不足以评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无法从当前登记数据判断是否在SLE现有治疗（如贝利尤单抗、anifrolumab等）之外提供了新增疗效证据；需等待完整结果发表或登记结果表更新。",
+"key_points": [
+"II期、随机、含安慰剂对照，186例活动性SLE成人，口服GLPG3667每日一次共48周",
+"主要终点为第32周SRI-4应答率，但登记数值三组均为26、无组间比较",
+"来源自述的局限：样本量与研究时长不足以充分刻画罕见不良事件及1年以上长期安全性"
+],
+"limitations": [
+"仅有ClinicalTrials.gov登记信息，无同行评议全文或完整结果表",
+"主要终点数值缺乏组间差异与统计分析，无法解读",
+"SLE复合终点SRI-4的临床意义需结合完整数据与既往试验背景判断"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:20:42Z"
+}
+},
+"cef8597b5e77": {
+"hash": "0e108ea5716ce6b7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ALXN1720（gefurulimab）治疗成人全身型重症肌无力的III期研究",
+"summary_zh": "该III期随机双盲安慰剂对照研究纳入261例AChR抗体阳性的全身型重症肌无力成人患者，评估ALXN1720（gefurulimab）的疗效与安全性。主要终点第26周MG-ADL评分较基线变化：gefurulimab组-4.2，安慰剂组-2.6，LS均值差-1.6（95%CI -2.4至-0.8，P<0.0001），达到优效性。",
+"clarity_level": "clear",
+"clarity_reason_zh": "随机对照III期设计、主要终点明确，效应量、置信区间与P值均完整给出且方向一致，统计学优效性明确。",
+"evidence_value_level": "high",
+"evidence_value_score": 76,
+"evidence_value_reason_zh": "III期、安慰剂对照、AChR抗体阳性人群的主要终点达到统计学与临床意义兼顾的差异（MG-ADL差1.6分，超过常用临床有意义阈值），可支持监管申报并影响补体抑制剂在gMG中的用药选择；但仅来自登记库/结果条目，未经同行评议全文验证，且为已有C5抑制剂类别内的增量，故未达practice_changing。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为ALXN1720（皮下给药C5抑制剂）在gMG中提供了首个III期随机对照阳性证据，相对既往依库珠单抗/ravulizumab/zilucoplan证据格局属新增证据。",
+"key_points": [
+"III期安慰剂对照，261例AChR抗体阳性gMG成人",
+"第26周MG-ADL较基线变化 -4.2 vs -2.6，LS均值差-1.6（95%CI -2.4~-0.8，P<0.0001）",
+"主要终点达优效性，安全性/次要终点及亚组数据需完整报告验证"
+],
+"limitations": [
+"目前仅有注册库结果条目，缺少完整同行评议论文及安全性详细数据",
+"状态为“Active Not Recruiting”，长期开放扩展期数据尚未获得",
+"人群限于AChR抗体阳性gMG，向其他亚型（MuSK阳性、血清阴性）外推性有限"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:20:42Z"
+}
+},
+"ced5f35210c5": {
+"hash": "21b3af5603e48fb3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ixazomib联合吉西他滨与多柔比星治疗转移性或不可切除尿路上皮癌的I/II期研究",
+"summary_zh": "M.D. Anderson开展的I/II期研究，58例转移性或不可切除尿路上皮癌患者接受ixazomib联合吉西他滨/多柔比星，I期主要目的为确定最大耐受剂量（MTD）与剂量限制性毒性概率。登记结果显示ixazomib MTD为5.5，联合化疗剂量分别为756与42（单位未在条目中呈现）。研究方说明原EDC系统退役、原始人员离岗，仅从存档导出与IND报告中恢复有限数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "虽给出了MTD数值，但剂量单位、剂量递增设计与DLT发生率未在条目中说明；II期疗效与生存数据未在可见主要终点中呈现，整体信息不完整。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属于早期（I/II期）小样本（58例）剂量探索研究，仅报告MTD，且数据因系统退役而残缺，不能改变尿路上皮癌一线/后线标准治疗；至多为后续联合方案设计提供假设。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "主要提供蛋白酶体抑制剂联合化疗的耐受剂量信息，未提供可改变实践的疗效对照证据；数据完整性受限。",
+"key_points": [
+"I/II期、单臂设计，58例转移性/不可切除尿路上皮癌",
+"主要终点为ixazomib联合吉西他滨/多柔比星的MTD",
+"研究方声明因EDC退役与人员变动仅能报告有限数据"
+],
+"limitations": [
+"无随机对照，无法评估联合方案相对标准化疗的疗效增量",
+"数据恢复不完整，剂量单位与DLT细节缺失",
+"样本量小、早期探索性质，结论不能外推至临床实践"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:20:42Z"
+}
+},
+"ce986a4bed5d": {
+"hash": "1c255a2d6653258c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ONO-4538（纳武利尤单抗）联合伊匹木单抗及化疗一线治疗HER2阴性晚期/复发性胃癌（含食管胃结合部癌）的III期研究",
+"summary_zh": "该III期随机对照研究纳入626例化疗初治的HER2阴性不可切除晚期或复发性胃癌患者，比较ONO-4538+伊匹木单抗+化疗与单纯化疗。主要终点总生存：15.7个月 vs 15.8个月，HR 0.90（95.8%CI 0.74-1.09，P=0.267），未达到优效性。",
+"clarity_level": "clear",
+"clarity_reason_zh": "随机对照III期、主要终点为总生存，效应量与置信区间、P值完整呈现，明确为阴性结果（置信区间跨1、P>0.05）。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "设计良好的III期确证性研究给出明确的阴性总生存结果，可直接用于排除“双免疫+化疗”作为HER2阴性胃癌一线标准选择，具有防止无效/毒性叠加的实践价值；但阴性结果不改变现有标准治疗，属确认性/排除性证据而非实践变革性证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为PD-1+CTLA-4双免疫联合化疗用于HER2阴性胃癌一线提供了新的III期随机对照证据，且方向为阴性，补充了该策略的失败性证据。",
+"key_points": [
+"III期随机对照，626例化疗初治HER2阴性晚期/复发胃癌（含EGJ癌）",
+"OS 15.7 vs 15.8个月，HR 0.90（95.8%CI 0.74-1.09），P=0.267，未达优效",
+"提示在化疗基础上加用伊匹木单抗未带来总生存获益"
+],
+"limitations": [
+"仅有注册库结果条目，无同行评议全文，次要终点（PFS、ORR、安全性）不可见",
+"登记状态为“Active Not Recruiting”却有OS结果，数据成熟度与随访完整性需核实",
+"未呈现PD-L1等生物标志物亚组，无法确定是否存在潜在获益亚群"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:20:42Z"
+}
+},
+"ce87a2647b8c": {
+"hash": "5af4bd7878600a6a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "使用胆酸盐进行定量肝功能检测（SHUNT 检测）",
+"summary_zh": "Baylor 单中心 II 期研究，纳入 70 例终末期肝病患者，利用胆酸盐类示踪的肝功能定量检测构建疾病严重度指数（DSI，0–50 分）。已登记结果：代偿期患者 DSI 均值 20.9，失代偿期 32.6，方向符合预期；但未提供统计学检验/组间比较，且研究已标记为 Terminated。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "有结果条目和两组点估计，可看出代偿与失代偿组 DSI 分离（20.9 vs 32.6），但未报告组间差异的统计检验、置信区间或诊断效能（如 AUC/阈值），且终止原因未说明，无法判断结论稳健性。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属于小样本、单中心、已终止的探索性诊断/生物标志物研究，仅有两组描述性均值，缺乏对照验证与诊断准确性分析；对临床风险分层可能提供线索，但不足以改变现有终末期肝病评估实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "胆酸盐类定量肝功能（如 SHUNT 类检测）已有较长的研究历史；本研究结果仅为两组均值差异的描述，是否在既有文献之上新增独立证据尚不明确。",
+"key_points": [
+"单中心 II 期，n=70，已终止（终止原因未说明）",
+"DSI 均值：代偿期 20.9 vs 失代偿期 32.6，方向符合预期",
+"无组间统计检验、无诊断效能分析"
+],
+"limitations": [
+"样本量小、单中心，外推性受限",
+"已终止且未报告终止原因，可能存在选择偏倚",
+"仅描述性结果，无置信区间或阈值验证，不构成疗效/诊断结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:20:55Z"
+}
+},
+"ce4f824336b4": {
+"hash": "5b2889c68c21070f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Durvalumab 联合 Tremelimumab 治疗晚期罕见实体瘤",
+"summary_zh": "单中心、开放标签、单臂 II 期研究，计划纳入 92 例晚期罕见实体瘤患者，评估 durvalumab 联合 tremelimumab 的抗肿瘤活性与安全性；因入组不佳提前终止。结果报告了 4 个反应类别数值（1、4、22、14，未标注具体类别）及 4 例治疗相关严重不良事件。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "结果数值缺乏分类标签（无法确认分别对应 CR/PR/SD/PD 的哪一项），无分母与统计比较；研究因入组不佳提前终止，样本与随访不足，无法得出抗肿瘤活性或安全性的确定性结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "单臂设计、无对照、病种混杂（多种罕见实体瘤）、提前终止且入组不足，安全性/疗效信息不完整；属于早期探索性数据，对罕见瘤种治疗实践影响有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "双免疫检查点联合策略在多种实体瘤中已有大量对照研究数据，本单臂研究的开放性、提前终止及结果标注不清，难以在既有证据之上提供新的实质性证据。",
+"key_points": [
+"单中心单臂 II 期，n=92，因入组不佳提前终止",
+"结果数值未标注反应类别，缺分母与统计比较",
+"4 例患者出现治疗相关严重不良事件"
+],
+"limitations": [
+"单臂无对照，无法区分疗效归因",
+"提前终止、入组不足，统计效能低",
+"罕见瘤种混杂使结果难以按瘤种解读；未完整同行评议全文验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:20:55Z"
+}
+},
+"ce4cd80bc04a": {
+"hash": "2dc6bc98154ee24c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "二甲双胍联合夜间延长期禁食用于早期乳腺癌女性",
+"summary_zh": "M.D. Anderson 的随机 II 期研究，120 例早期乳腺癌/DCIS 女性评估二甲双胍缓释片联合夜间延长禁食对肿瘤细胞增殖标志物的影响，状态为 Active Not Recruiting。结果显示 Ki67 标记指数变化：干预组 -3（-7 至 0）vs 对照组 -2（-4 至 1），病灶旁组织疗后 Ki67 为 3（2–8）vs 4（2–7）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点以中位数/区间呈现，两组区间大幅重叠、变化幅度接近，未提供 p 值或组间效应量，可读出“未见明确增殖抑制信号”，但不能据此给出确切的阴性/阳性定性。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "随机分组、以 Ki67 为主终点的机会窗（window-of-opportunity）II 期研究，样本量在该类设计中尚可；但为替代终点、效应量小且重叠，属于增量且偏阴性的验证性证据，不直接改变临床实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了二甲双胍联合夜间禁食对 Ki67 影响的随机比较数据，但效应微弱且未报告统计检验，尚无临床终点（如复发）支持，是否构成独立新增证据不确定。",
+"key_points": [
+"随机 II 期，n=120，状态为 Active Not Recruiting",
+"主要终点 Ki67 变化：干预 -3 vs 对照 -2，区间重叠明显",
+"为生物学替代终点，无临床结局数据"
+],
+"limitations": [
+"仅报告替代终点 Ki67，未报告 p 值/组间效应量",
+"状态未完结，结果可能非最终数据",
+"缺临床结局与长期安全性，不能指导处方"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:20:55Z"
+}
+},
+"ced71c95eb5b": {
+"hash": "7faf65babb67f200",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ATI-1777 用于 12–65 岁轻至重度特应性皮炎（IIb 期）",
+"summary_zh": "Aclaris 的随机、赋形剂对照 IIb 期研究，纳入 249 例轻至重度特应性皮炎患者，外用 ATI-1777（0.5%/1.0%/2.0% BID 及 2.0% QD）或赋形剂 4 周。第 4 周 EASI 评分自基线百分比变化：各剂量组约 -67.2% 至 -69.7%，赋形剂组约 -58.7% 至 -59.5%；两项 LS 均值差分别为 -8.48（90%CI -18.91~1.96，p=0.091）与 -8.52（90%CI -18.53~1.49，p=0.081）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "有随机的剂量-对照点估计、置信区间与 p 值，方向一致但主要比较均未达统计学显著（p≈0.08–0.09）；且分析条目与具体剂量组的对应关系、多重性控制未说明，结论止步于“未证实优于赋形剂”。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "设计规范的随机赋形剂对照 IIb 期试验（n=249，含多剂量与给药频次），为新型外用 JAK 抑制剂提供增量随机证据；但主要终点未达统计学显著、疗效差值有限（约 8 个百分点 EASI 变化），尚属中期开发阶段证据，不足以改变实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对既往该分子早期数据，本次提供了 249 例、含赋形剂对照的随机剂量探索结果，构成新的随机对照证据；但为阴性/不确定结果，不改变现有特应性皮炎治疗格局。",
+"key_points": [
+"随机赋形剂对照 IIb 期，n=249，4 周疗程",
+"各剂量组 EASI 降幅约 67%–70%，赋形剂组约 59%",
+"LS 均值差约 -8.5 个百分点，p≈0.08–0.09，未达统计学显著"
+],
+"limitations": [
+"主要比较未达统计学显著，且分析条目与剂量组对应关系未明",
+"仅 4 周短期、以 EASI 百分比变化为终点，缺长期疗效与安全性",
+"企业申办并以登记结果形式呈现，未经完整同行评议全文验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:20:55Z"
+}
+},
+"ceebcff0a5da": {
+"hash": "106afc3f8ed93ac2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "一项评估Fenebrutinib对比特立氟胺治疗复发型多发性硬化（RMS）的疗效与安全性研究",
+"summary_zh": "该III期试验登记纳入746例成人RMS患者，按1:1随机接受Fenebrutinib或特立氟胺，评估残疾进展和复发率等。当前状态为Active Not Recruiting，尚无结果。开放标签延长阶段是否启动取决于双盲期结果披露后的申办方决定。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息且无结果，主要结局字段为空，无法判断疗效或安全性差异。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "目前只有试验注册信息、无任何结果数据，不能作为疗效或安全性证据；III期设计仅提示潜在价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果发表或披露，注册信息本身不构成新增循证医学证据。",
+"key_points": [
+"III期、登记样本量746例，1:1随机Fenebrutinib对比特立氟胺。",
+"目标人群为成人复发型多发性硬化（RMS），关注残疾进展与复发率。",
+"当前无结果，开放标签延长阶段取决于双盲期结果。"
+],
+"limitations": [
+"仅ClinicalTrials.gov注册信息，无结果数据。",
+"主要结局字段未提供，无法核对具体终点定义。",
+"注册状态不能作为疗效或安全性结论。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:17Z"
+}
+},
+"ceeacc669328": {
+"hash": "799fcd33afee8862",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "一项评估Fenebrutinib对比Ocrelizumab治疗成人原发进展型多发性硬化（PPMS）的疗效与安全性研究",
+"summary_zh": "该III期试验登记纳入985例成人PPMS患者，盲法1:1随机接受每日口服Fenebrutinib或静脉Ocrelizumab，评估残疾进展。当前状态为Active Not Recruiting，尚无结果。开放标签延长阶段以主要分析显示阳性获益-风险结果为前提。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息且无结果，主要结局字段为空，无法判断两种治疗在PPMS中的相对疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "目前无结果数据，不能形成循证结论；大样本III期设计仅说明未来可能提供高质量证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果披露，注册信息不构成相对于现有标准治疗的新增证据。",
+"key_points": [
+"III期、登记样本量985例，1:1随机Fenebrutinib对比Ocrelizumab。",
+"目标人群为成人原发进展型多发性硬化（PPMS），主要关注残疾进展。",
+"当前无结果，开放标签延长阶段取决于主要分析结果。"
+],
+"limitations": [
+"仅注册信息，无疗效或安全性结果。",
+"主要结局字段未提供，无法核对终点和统计分析细节。",
+"状态为Active Not Recruiting，不能据此推断治疗优劣。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:17Z"
+}
+},
+"cedfa4f3ee4f": {
+"hash": "ded875802f673508",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "一项比较TAK-928与多西他赛治疗成人非小细胞肺癌（NSCLC）的研究",
+"summary_zh": "该III期试验登记纳入1200例免疫治疗耐药（IO Resistant）的鳞状和非鳞状NSCLC患者，比较TAK-928与对照组（多西他赛）。当前状态为Recruiting，尚无结果。输入中的简要说明被截断，且主要结局字段为空。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息、无结果，且摘要截断、主要结局未列出，无法判断疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "无结果数据且关键设计信息不完整，当前不能提供可评价的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果发表或披露，注册信息不构成新增证据。",
+"key_points": [
+"III期、登记样本量1200例，针对IO耐药鳞状和非鳞状NSCLC。",
+"干预为TAK-928，对照为多西他赛。",
+"当前为Recruiting，无结果；摘要文本不完整。"
+],
+"limitations": [
+"仅有注册信息，无结果数据。",
+"简要说明截断，主要结局字段为空。",
+"招募状态不代表疗效或安全性结论。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:17Z"
+}
+},
+"cece4e95737b": {
+"hash": "ccd240f1f0e231cb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "一项在新诊断骨肉瘤患者中评估在化疗基础上加用Cabozantinib的研究",
+"summary_zh": "该II/III期试验登记纳入1122例新诊断高级别、局限期、转移性或继发性骨肉瘤患者，评估在标准MAP化疗基础上加用Cabozantinib的安全性、剂量及疗效。当前状态为Recruiting，尚无结果。主要结局字段为空。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息且无结果，无法判断加用Cabozantinib能否改善骨肉瘤结局。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "目前无结果数据，不能作为疗效或安全性证据；II/III期大样本设计仅提示潜在证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果披露，注册信息不构成新增循证医学证据。",
+"key_points": [
+"II/III期、登记样本量1122例，新诊断骨肉瘤。",
+"在标准MAP化疗基础上加用Cabozantinib，评估安全性、最佳剂量及疗效。",
+"当前为Recruiting，无结果，主要结局未列出。"
+],
+"limitations": [
+"仅注册信息，无结果数据。",
+"主要结局字段为空，无法核对主要终点。",
+"招募状态和试验设计不能替代疗效结论。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:17Z"
+}
+},
+"ceb030d78208": {
+"hash": "93561f2fe4948076",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估流感疫苗在≥65岁成人中有效性的研究（GSK mRNA季节性流感疫苗）",
+"summary_zh": "一项招募中的III期试验，计划纳入约57,000名≥65岁成人，比较在研mRNA季节性流感疫苗与已上市流感疫苗在流感季期间预防实验室确诊流感、不良反应及免疫原性的差异。目前仅有注册信息，尚无结果公布。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有ClinicalTrials.gov注册信息，状态为Recruiting（招募中），has_results为false且未列出主要结局指标，无法对疗效或安全性作出任何方向性判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "无结果数据的注册记录不构成循证证据；但该研究规模大（约57,000例）、III期、针对老年人群且以已上市疫苗为对照，若按期报告完整结果，潜在证据等级可达高至改变实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前尚未产出结果，无法判断是否新增证据；研究设计上属于对现有流感疫苗标准的增量验证而非全新证据。",
+"key_points": [
+"III期、随机对照设计，样本量约57,000，对照为已上市流感疫苗",
+"目标人群为≥65岁老年人，主要关注实验室确诊流感预防、不良反应和免疫应答",
+"状态为招募中，无结果发布"
+],
+"limitations": [
+"仅有注册信息，无任何疗效或安全性数据",
+"注册页面未列出具体主要结局指标定义与测量时点",
+"不能将注册状态或试验规模解读为疗效证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:33Z"
+}
+},
+"cea78aff5544": {
+"hash": "fdc2a17add98bd1f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Calderasib（MK-1084）联合皮下注射帕博利珠单抗等方案治疗非小细胞肺癌的III期研究（MK-1084-007/KANDLELIT-007）",
+"summary_zh": "Merck的招募中III期试验，计划纳入约675例非小细胞肺癌患者，评估KRAS G12C抑制剂Calderasib（MK-1084）联合皮下注射帕博利珠单抗（含berahyaluronidase alfa）相比帕博利珠单抗联合化疗在无进展生存/总生存方面的获益。目前尚无结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息与试验设计描述，状态为招募中，has_results为false且未给出主要结局指标明细，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "注册阶段信息不构成新证据；但研究针对KRAS G12C突变NSCLC的一线/联合治疗，与标准化疗对照组比较，若结果阳性可能影响该类人群治疗路径，潜在价值较高。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果；是否相对“免疫联合化疗”这一现行标准带来新增证据，需待PFS/OS数据公布。",
+"key_points": [
+"III期、随机，计划入组约675例NSCLC患者",
+"试验组为Calderasib+皮下帕博利珠单抗，对照组为皮下帕博利珠单抗+含铂化疗",
+"Calderasib为KRAS G12C靶向药，当前处于招募状态"
+],
+"limitations": [
+"无疗效/安全性结果，无法验证KRAS G12C抑制剂与免疫联合的协同假设",
+"注册页未列出主要终点定义、随访时间及人群分子特征细节",
+"未披露与其他KRAS G12C抑制剂（如索托拉西布）的对比信息"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:33Z"
+}
+},
+"ce9204c45c1a": {
+"hash": "77d8771f07320311",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Balcinrenone/达格列净治疗CKD 3b和4期患者的III期研究（BalanceD-CKD）",
+"summary_zh": "AstraZeneca的招募中III期试验，计划纳入约2,800例CKD 3b–4期（eGFR 15至<45 mL/min/1.73 m²）患者，在标准治疗基础上比较balcinrenone/达格列净复方与达格列净单药（含双模拟安慰剂）的疗效、安全性与耐受性。目前无结果发布。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册摘要，状态为招募中，has_results为false，主要结局指标未列出，无法判断治疗效应方向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "无结果数据即无循证证据；但该研究针对通常被介入试验排除的高风险进展人群，采用SGLT2抑制剂为活性对照，若显示增量获益，对晚期CKD治疗有较强潜在影响。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无数据判断在达格列净基础之上加用balcinrenone是否带来额外肾心保护证据。",
+"key_points": [
+"III期、随机双模拟，计划纳入约2,800例CKD 3b–4期患者",
+"试验组为balcinrenone/达格列净复方，对照组为达格列净（含匹配安慰剂，双模拟）",
+"针对eGFR 15至<45人群，定位为高未满足需求、易被试验排除的群体"
+],
+"limitations": [
+"仅有注册信息，无疗效或安全性结果",
+"主要终点（如eGFR斜率、肾脏复合终点或高钾血症）未在摘要中明确",
+"对晚期CKD人群的耐受性/高钾风险等安全性信号尚无数据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:33Z"
+}
+},
+"ce71d2330b6c": {
+"hash": "31d7a7405448a496",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Pumitamig 对比 Pembrolizumab 一线治疗 PD-L1≥50% 晚期非小细胞肺癌的 III 期研究（ROSETTA Lung-202）",
+"summary_zh": "BMS 申办的 III 期、随机、对照注册研究，计划入组约 750 例既往未治疗、PD-L1≥50% 的晚期 NSCLC 患者，比较 Pumitamig 与帕博利珠单抗的疗效。目前状态为招募中，尚未公布任何结果，主要终点信息未在注册信息中列出。该研究若取得阳性结果，可能挑战 PD-L1 高表达人群以单药 PD-1 抑制剂为标准治疗的现有范式，但当前仅为研究设计信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，状态为招募中（Recruiting），has_results=false，primary_outcomes 为空，无法判断疗效、安全性与比较结论；标题中的“非劣/优效”方向亦未明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "研究尚未产生任何可用数据，注册信息本身不构成循证证据；仅体现了该问题的临床重要性（PD-L1≥50% 一线标准治疗为帕博利珠单抗单药）。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前未新增证据；若未来达到主要终点，可能为 PD-L1 高表达人群提供替代机制（非单纯 PD-1）的治疗选择，届时才构成新增证据。",
+"key_points": [
+"III 期随机对照，计划入组约 750 例，一线 PD-L1≥50% 晚期 NSCLC。",
+"对照组为帕博利珠单抗，提示以现行标准治疗为对照的优效或非劣设计。",
+"尚未招募完成，也无结果公开；主要终点未列出。"
+],
+"limitations": [
+"仅为 ClinicalTrials.gov 注册信息，无结果、无主要终点与统计学假设细节。",
+"Pumitamig 的机制与前期数据未在输入信息中提供，无法评估生物学合理性与前期证据强度。",
+"无同行评议全文或监管审评文件支持，不能用于处方或指南判断。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:45Z"
+}
+},
+"ce5ff5a098c9": {
+"hash": "9791a0664dc10cb1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Tulisokibart（MK-7240）治疗中重度克罗恩病的 III 期研究（MK-7240-008）",
+"summary_zh": "Merck 申办的 III 期项目，包含两项研究、合计计划入组约 1200 例中重度活动性克罗恩病患者，比较静脉和皮下 Tulisokibart 与安慰剂。主要假设包括第 12 周与第 52 周的临床缓解（按 CDAI<150 或排便频率＋腹痛评分）及内镜应答。目前招募中，无结果公开。",
+"clarity_level": "pending",
+"clarity_reason_zh": "信息来自注册记录，无结果数据；终点定义与时间点较清晰，但疗效、安全性和主要终点是否达到完全未知。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 13,
+"evidence_value_reason_zh": "尚无任何结果公布，注册状态不构成疗效证据；但针对新机制（抗 TL1A）的大样本 III 期对克罗恩病治疗格局有潜在影响。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在结果公布前不新增循证证据；若临床缓解与内镜应答双终点均达成，可能为抗 TNF 失败或不耐受人群提供新机制选择。",
+"key_points": [
+"两项 III 期研究、合计约 1200 例中重度活动性克罗恩病。",
+"主要终点含第 12 周与第 52 周临床缓解及内镜应答，给药含 IV 与 SC 两种途径。",
+"注册状态为招募中，has_results=false。"
+],
+"limitations": [
+"无结果输出，无法评估抗 TL1A 机制在 III 期中的效应量与安全性。",
+"摘要文本在末尾被截断，Study 2 的完整终点与设计信息不全。",
+"缺乏与现有生物制剂（抗 TNF、抗 IL-23 等）的头对头比较信息。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:45Z"
+}
+},
+"ce5e6180f5ef": {
+"hash": "df8e68b30e124905",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CSL300（Clazakizumab）在维持性透析的终末期肾病患者中的剂量探索与心血管结局研究（POSIBIL6ESKD）",
+"summary_zh": "CSL Behring 申办的 IIb/III 期两阶段、随机双盲安慰剂对照研究，计划入组约 3110 例伴全身炎症且合并 ASCVD 或糖尿病的透析依赖 ESKD 患者。第一部分为剂量探索，第二部分评估 CSL300 对心血管结局与安全性的影响。目前招募中，无结果公开。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，has_results=false，主要终点与随访时间未列出；心血管结局试验的结论必须依赖完整结果，不能由注册设计推断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "尚无可评疗效或安全性数据；但样本量大（约 3110 例）、采用硬终点（心血管结局）设计，若阳性可能填补透析人群抗炎治疗的证据空白。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前不新增证据；此前抗 IL-6 通路在透析人群的 CV 结局证据有限且既往研究有安全性顾虑，本试验结果将是关键。",
+"key_points": [
+"IIb/III 期合并设计，约 3110 例透析依赖 ESKD 且伴全身炎症患者。",
+"目标终点为心血管结局与安全性，含剂量探索阶段。",
+"注册状态为招募中，无结果数据。"
+],
+"limitations": [
+"仅注册信息，无主要终点定义、随访时长与统计分析计划细节。",
+"ESKD 透析人群为高风险亚组，结果向其他慢性肾病或一般人群的外推性有限。",
+"抗 IL-6 通路干预的血栓、感染等安全性信号需等待完整数据验证。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:21:45Z"
+}
+},
+"ce48cc5f84a1": {
+"hash": "5521664774ef98a7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MK-2870-033/TroFuse-033/GOG-3119/ENGOT-en29：Sacituzumab Tirumotecan（MK-2870）联合帕博利珠单抗对比帕博利珠单抗单药治疗错配修复功能完整（pMMR）子宫内膜癌的III期研究",
+"summary_zh": "这是一项由MSD登记的多中心III期随机研究，计划入组约1123例晚期或复发性pMMR子宫内膜癌患者，比较sac-TMT（TROP2 ADC）联合帕博利珠单抗与帕博利珠单抗单药对无进展生存和总生存的影响。登记信息中列出了卡铂、紫杉醇、多西他赛、顺铂等化疗药物，但该条目未列出具体主要终点定义和分析方案。当前状态为招募中，尚无任何结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅见ClinicalTrials.gov注册信息，状态为Recruiting、has_results=false，brief_summary仅描述研究目的，主要结局字段为空，没有任何可判断疗效或安全性的结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "仅有III期研究登记，无结果或同行评议报告；按照评估锚点，注册状态不能作为疗效证据，因此不足以支持任何证据等级判定。该设计的潜在价值（ADC+IO用于pMMR这类免疫治疗获益有限的人群）需待数据公布后评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "注册本身不新增循证证据；pMMR子宫内膜癌目前以化疗±帕博利珠单抗为主要系统治疗，该研究若达到PFS/OS终点，可能填补需求未满足的空白，但目前无法判断结果方向。",
+"key_points": [
+"III期、计划1123例、pMMR晚期/复发性子宫内膜癌，sac-TMT+帕博利珠单抗 vs 帕博利珠单抗单药",
+"主要关注无进展生存/总生存，但条目未给出主要终点正式定义",
+"状态Recruiting，无结果数据"
+],
+"limitations": [
+"仅注册信息，无主要终点定义、统计分析计划或中期分析安排",
+"干预字段同时列出多种化疗药，联合或分层方案细节不明，无法判断对照组的净效应",
+"尚未启动或正在招募，结果最早需数年"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:22:03Z"
+}
+},
+"ce45e24973ab": {
+"hash": "b0441fd82e186564",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Maridebart Cafraglutide（AMG 133）在合并肥胖或超重的2型糖尿病成人患者中的有效性与安全性III期研究",
+"summary_zh": "Amgen登记的一项III期随机安慰剂对照研究，计划入组约1105例合并肥胖或超重的2型糖尿病患者，主要目标为证明maridebart cafraglutide在体重百分比变化方面优于安慰剂。当前状态为Active Not Recruiting，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册条目，has_results=false，主要结局字段为空，没有可判断效应量或安全性的数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "这是尚未获得结果的III期注册记录；相对于已有的GLP-1/GIP等多靶点减重降糖药物证据基础，注册信息本身不构成新证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该分子（GIP拮抗/GLP-1激动类多肽）在T2DM合并肥胖人群中的III期结果若公布，可能提供增量证据，但当前无法判断其相对既有标准治疗的增益。",
+"key_points": [
+"III期安慰剂对照，计划n≈1105，T2DM合并肥胖/超重",
+"主要终点为体重百分比变化，属以减重为核心的结局",
+"Active Not Recruiting，无结果"
+],
+"limitations": [
+"要点中未列出具体主要终点时间点、降糖（HbA1c）关键次要终点及心血管安全性评估",
+"无结果与安全性数据，不能推断疗效或风险",
+"企业申办方登记条目，缺少同行评议全文"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:22:03Z"
+}
+},
+"ce3ca32915db": {
+"hash": "dde3e81953e789d9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "TRITON-CM：Nucresiran治疗伴心肌病的转甲状腺素蛋白淀粉样变性的III期研究",
+"summary_zh": "Alnylam登记的III期随机安慰剂对照研究，计划入组约2250例ATTR-CM患者，评估nucresiran对比生理盐水对全因死亡与心血管事件的复合终点，以及患者报告的健康状态/生活质量。当前为招募中，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅注册信息，has_results=false，主要结局字段为空；虽然样本量较大（2250例）且终点为硬终点，但尚无任何数据可判断效果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 16,
+"evidence_value_reason_zh": "无结果可评估；ATTR-CM领域已有t afamidis、acoramidis、vutrisiran等具备硬终点证据的疗法，本研究的价值需待其与既有RNAi/稳定剂证据的相对比较结果方能判定。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "属于新一代RNAi制剂在同一适应证上的确认性或优效性验证，若成功可提供增量证据，但无结果时不能视为新增循证证据。",
+"key_points": [
+"III期、计划2250例ATTR-CM，主要终点为全因死亡与心血管事件复合",
+"次要终点包括患者报告健康状态与生活质量",
+"招募中，无结果"
+],
+"limitations": [
+"仅注册信息，未给出复合终点的具体组成与统计假设",
+"对照组为生理盐水安慰剂，缺乏与已获批ATTR-CM疗法的直接比较",
+"无中期或长期安全性数据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:22:03Z"
+}
+},
+"ce31ec0d1a7c": {
+"hash": "0bf7c4c1ce3b8e07",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "TQA3605片联合核苷（酸）类似物（NAs）对比NAs单药治疗已接受治疗且病毒载量低或应答不佳的慢性乙型肝炎患者的III期研究",
+"summary_zh": "正大天晴登记的一项多中心、随机、双盲、安慰剂对照III期研究（含开放扩展），计划入组约930例已接受至少12个月NAs治疗、病毒载量低或应答不佳的慢性HBV感染者，评估TQA3605联合NAs对比NAs单药的有效性与安全性。当前状态为招募中，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅注册记录，has_results=false，主要结局字段为空；摘要仅陈述目的，未明确主要终点定义（如HBV DNA抑制率、HBsAg下降等）。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "属于无结果的III期注册信息；这类低病毒载量/应答不佳人群的治疗优化具有临床价值，但目前没有可供评估的疗效数据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "注册信息不构成新证据；若以联合策略提高低病毒载量或应答不佳人群疗效，可能与既有既有联合方案证据形成增量，但仍属不确定。",
+"key_points": [
+"III期、双盲安慰剂对照、含开放扩展，计划n≈930",
+"人群限定为已用NAs≥12个月且病毒学低水平或应答不佳者",
+"招募中，无结果"
+],
+"limitations": [
+"主要终点（如HBV DNA不可测比例、HBsAg定量或安全终点）未在条目中列明",
+"未报告与同类新型抗HBV药物（如siRNA/衣壳抑制剂）的对照比较",
+"无中期数据，疗效与耐药风险未知"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:22:03Z"
 }
 }
 }
