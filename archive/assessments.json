@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T07:34:01Z",
+"updated_at": "2026-12-16T07:35:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1403,6 +1403,202 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T07:34:01Z"
+}
+},
+"ce7f47414436": {
+"hash": "c8e017d2ad06502c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MK-8527 用于预防1型人类免疫缺陷病毒（HIV-1）感染的III期研究（MK-8527-010）",
+"summary_zh": "该研究为默沙东申办的III期、安慰剂对照双模拟试验，计划入组约4580人，比较每月一次 MK-8527 与每日一次 FTC/TDF 标准 PrEP 在预防 HIV-1 感染方面的效果与安全性。目前状态为招募中，尚未公布任何结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅见 ClinicalTrials.gov 注册信息，主要终点字段为空、无结果数据；每月一次给药对比每日口服 PrEP 的假设虽明确，但给药方式差异使盲法/对照设计细节与主要终点定义需查阅完整方案才能判断。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "样本量大（约4580人）、III期、对照为现行标准 PrEP，设计上具备潜在较高价值；但当前只有注册描述，无任何疗效或安全性数据，不能作为循证结论使用，故按早期/信息有限评分。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚未产生结果，当前不新增任何循证证据；若未来报告显示每月一次给药不劣于/优于每日 FTC/TDF 且耐受性良好，可能对 PrEP 给药策略产生影响。",
+"key_points": [
+"每月一次 MK-8527 对比每日一次 FTC/TDF 的 HIV 暴露前预防 III 期试验",
+"计划入组约4580人，含双模拟安慰剂对照",
+"招募中，尚无结果，主要终点未在登记中列出"
+],
+"limitations": [
+"仅有注册信息，无结果或同行评议报告",
+"主要终点与随访时长未在摘要中给出",
+"研究完成时间在远期，结论待定"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T07:35:24Z"
+}
+},
+"ce6c017ca6a1": {
+"hash": "2ea47887223f8d67",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ALCHEMIST 治疗试验：在非小细胞肺癌常规化疗基础上加用免疫治疗（Chemo-IO / ACCIO）",
+"summary_zh": "美国国家癌症研究所（NCI）申办的III期 ALCHEMIST 平台试验，针对手术切除后的 IIA–IIIB 期非小细胞肺癌，评估在常规含铂化疗基础上加用 pembrolizumab 能否改善生存。计划入组约1210人，招募中，尚无结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要称比较 pembrolizumab 联合化疗与常规化疗，但登记的干预措施清单未列出 pembrolizumab、pemetrexed、paclitaxel，主要终点字段也为空，干预与对照定义在现有信息中不完整。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "属于大样本III期辅助治疗研究，问题本身有临床意义；但当前登记信息存在干预措施与摘要不一致、无主要终点、无结果等关键缺口，无法评估其循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果发布，当前不新增证据；未来是否改变辅助治疗实践取决于围手术期免疫治疗现有证据格局及本研究结果。",
+"key_points": [
+"手术切除后 IIA–IIIB 期 NSCLC 辅助治疗中加用 pembrolizumab 的 III 期试验",
+"计划入组约1210人，招募中",
+"登记信息干预清单与摘要不一致，主要终点缺失"
+],
+"limitations": [
+"仅注册信息，无结果",
+"登记干预措施未包含摘要所述 pembrolizumab 等药物",
+"主要终点与分期分组细节未在提供信息中说明"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T07:35:24Z"
+}
+},
+"ce64be235894": {
+"hash": "55d85f8c4ebdae29",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Zenagamtide 低剂量水平对比司美格鲁肽低剂量水平在二甲双胍和/或 SGLT2 抑制剂治疗的2型糖尿病患者中降糖与减重效果的III期研究",
+"summary_zh": "诺和诺德申办的III期头对头研究，在已使用二甲双胍和/或 SGLT2i 的2型糖尿病患者中比较新型药物 zenagamtide 与司美格鲁肽（低剂量水平）的降糖和减重作用及安全性。计划入组约1060人，招募中，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "注册摘要明确了两种药物的头对头比较，但主要终点字段为空，具体剂量水平、给药频次与随访时长均未给出；zenagamtide 为未上市新药，仅称既往有人体试验。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "头对头对比已上市 GLP-1 类药物的设计具有潜在价值，但当前无任何疗效/安全性数据，且剂量与终点细节缺失，只能视为早期信息。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果，当前不新增循证证据；若头对头结果显示低剂量 zenagamtide 不劣于或优于司美格鲁肽，可能影响2型糖尿病药物选择。",
+"key_points": [
+"zenagamtide 对比司美格鲁肽（低剂量水平）的III期头对头研究",
+"人群为二甲双胍和/或 SGLT2i 治疗中的2型糖尿病患者",
+"计划约1060人，招募中，尚无结果"
+],
+"limitations": [
+"仅有注册信息，无疗效或安全性结果",
+"主要终点、剂量与随访时长未列出",
+"新药 zenagamtide 的既有证据未在摘要中给出"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T07:35:24Z"
+}
+},
+"ce54f536e86d": {
+"hash": "fd871251fca3d1a2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Sacituzumab govitecan-hziy 联合 pembrolizumab 对比医生选择方案治疗新辅助治疗后仍有残余浸润性病灶的三阴性乳腺癌（ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63）",
+"summary_zh": "吉利德申办的III期研究，针对三阴性乳腺癌术后仍存在残余浸润性病灶的患者，评估 sacituzumab govitecan（SG）联合 pembrolizumab 对比医生选择方案（pembrolizumab 或 pembrolizumab 加卡培他滨）的疗效与安全性。计划入组约1514人，招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "注册摘要明确给出了研究人群、试验组与对照方案，但主要终点字段为空，随访时长和终点定义未知；属于尚未产生数据的注册信息。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "样本量约1514例、III期、多合作组参与，且针对残余病灶这一未满足需求高的情形，设计上具备较高潜在价值；但目前仅注册信息，无结果，故不能视为已有循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果发布，当前不新增证据；若 SG 联合免疫治疗在残余病灶人群中优于现行医生选择方案，可能影响辅助治疗路径。",
+"key_points": [
+"SG 联合 pembrolizumab 对比医生选择方案的III期随机试验",
+"人群为新辅助治疗后仍有残余浸润性病灶的三阴性乳腺癌",
+"计划约1514人，招募中，无结果"
+],
+"limitations": [
+"仅有注册信息，无主要终点与结果数据",
+"对照方案中卡培他滨使用条件未在提供信息中说明",
+"研究结论需待远期结果发表"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T07:35:24Z"
+}
+},
+"ce4ab106b3a9": {
+"hash": "c6a09c5f070975d0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估Pegozafermin在MASH所致代偿期肝硬化参与者中疗效与安全性的研究",
+"summary_zh": "该III期随机对照试验计划纳入约1800例经活检和临床确诊的MASH代偿期肝硬化患者，比较Pegozafermin与安慰剂。目前仅登记为招募中，未公布主要终点或结果。代偿期肝硬化MASH领域仍存在未满足治疗需求，但本研究尚不能提供疗效结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有ClinicalTrials.gov注册信息，状态为招募中，has_results为false，primary_outcomes为空，无法判断疗效与安全性结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "研究规模大且针对MASH肝硬化这一高需求人群，设计潜在价值高；但当前无结果、无主要终点细节，无法评估其循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前未新增任何结果证据；若未来完成并报告组织学或临床结局，可能填补MASH肝硬化治疗证据空白，但现阶段只能视为待验证。",
+"key_points": [
+"III期、随机、安慰剂对照，计划纳入1800例MASH代偿期肝硬化患者。",
+"仅注册信息，无结果和主要终点，不能据此判断疗效或安全性。",
+"MASH肝硬化领域治疗选择有限，研究完成后可能具有较高临床意义。"
+],
+"limitations": [
+"仅有注册信息，无同行评议结果或主要终点数据。",
+"招募中状态不等于疗效或安全性结论。",
+"未提供样本代表性、终点定义和统计假设等细节。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T07:35:34Z"
+}
+},
+"ce40c3a53dde": {
+"hash": "af09a16b0d4da968",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估Molnupiravir预防高风险人群COVID-19重症的临床研究（MK-4482-023）",
+"summary_zh": "该III期安慰剂对照试验计划纳入约3082例高风险COVID-19患者，评估Molnupiravir是否能减少重症发生。研究针对部分无法获得或无法耐受其他抗病毒治疗的高风险人群。目前仅为招募中注册信息，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "注册信息显示招募中且无结果，primary_outcomes为空，无法确认主要终点、随访时长和疗效结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "Molnupiravir已有既往治疗证据且疗效存在争议，本研究聚焦高风险人群的重症预防；但当前无数据，不能评估其增量证据价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果公布，未新增循证证据；未来结果可能为特定高风险或治疗选择受限人群提供补充信息，但也可能仅为验证性或阴性结果。",
+"key_points": [
+"III期、随机、安慰剂对照，计划纳入3082例高风险COVID-19患者。",
+"研究目的是评估Molnupiravir是否较安慰剂减少重症，而非直接治愈。",
+"仅注册信息，无结果，不能据此改变现有治疗推荐。"
+],
+"limitations": [
+"无结果和主要终点信息，无法判断疗效与安全性。",
+"Molnupiravir既往证据存在异质性，本研究结论需结合完整报告解读。",
+"招募中状态不代表药物对重症预防有效。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T07:35:34Z"
+}
+},
+"ce24eaa1dbb4": {
+"hash": "2af7565ec018a1b4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估Giredestrant在ER阳性、HER2阴性早期乳腺癌患者中的治疗依从性、耐受性及患者报告结局的研究",
+"summary_zh": "该III期研究计划纳入约1500例ER阳性、HER2阴性早期乳腺癌患者，主要评估Giredestrant的治疗依从性、耐受性和患者报告结局。研究设两个队列：广泛早期人群，以及完成CDK4/6抑制剂联合内分泌治疗后换用Giredestrant单药的中高危人群。目前仅为招募中注册信息，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，状态为招募中，has_results为false，primary_outcomes为空，无法判断依从性、耐受性或患者报告结局结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "研究关注依从性、耐受性和患者报告结局，属于实施与体验层面的增量证据；但当前无结果，且未列出主要终点细节，无法评估其改变实践的能力。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前无结果，未新增证据；未来可能补充口服SERD在早期乳腺癌长期治疗中的依从性和耐受性信息，但不太可能单独改变疗效标准。",
+"key_points": [
+"III期研究，计划纳入1500例ER阳性、HER2阴性早期乳腺癌患者。",
+"重点为治疗依从性、耐受性和患者报告结局，而非直接疗效终点。",
+"队列B针对完成CDK4/6抑制剂和内分泌治疗后换用Giredestrant单药的患者。"
+],
+"limitations": [
+"无结果和主要终点定义，无法判断依从性或耐受性优劣。",
+"以患者报告结局和依从性为主要关注点，不能替代疗效终点证据。",
+"招募中注册信息不等于临床获益结论。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T07:35:34Z"
 }
 }
 }

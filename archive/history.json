@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T07:32:04Z",
+ "updated_at": "2026-12-16T07:35:09Z",
  "items": {
   "cee6c2e83638": {
    "title": "Safety and Efficacy of KRT-232 in Combination With Acalabrutinib in Subjects With R/R DLBCL or R/R CLL",
@@ -68,7 +68,7 @@
   },
   "ce7f47414436": {
    "title": "A Study of MK-8527 to Prevent Human Immunodeficiency Virus Type 1 (HIV-1) (MK-8527-010)",
-   "title_zh": "",
+   "title_zh": "MK-8527 用于预防1型人类免疫缺陷病毒（HIV-1）感染的III期研究（MK-8527-010）",
    "item_type": "trial",
    "specialty_id": "infectious",
    "published_at": "2026-12-15T00:00:00Z",
@@ -78,7 +78,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07071623",
-   "evidence_value_score": 35,
+   "evidence_value_score": 30,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -116,7 +116,7 @@
   },
   "ce6c017ca6a1": {
    "title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
-   "title_zh": "",
+   "title_zh": "ALCHEMIST 治疗试验：在非小细胞肺癌常规化疗基础上加用免疫治疗（Chemo-IO / ACCIO）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -126,8 +126,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04267848",
-   "evidence_value_score": 35,
-   "clarity_level": "pending",
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce689a8e547c": {
@@ -148,7 +148,7 @@
   },
   "ce64be235894": {
    "title": "A Research Study Investigating How Well Zenagamtide at Lower Dose Levels Lowers Blood Sugar and Body Weight Compared to Semaglutide at Lower Dose Levels in People With Type 2 Diabetes Treated With Metformin, Sodium-Glucose Cotransporter 2 Inhibitors (SGLT2i), or Both",
-   "title_zh": "",
+   "title_zh": "Zenagamtide 低剂量水平对比司美格鲁肽低剂量水平在二甲双胍和/或 SGLT2 抑制剂治疗的2型糖尿病患者中降糖与减重效果的III期研究",
    "item_type": "trial",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -158,7 +158,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07931599",
-   "evidence_value_score": 35,
+   "evidence_value_score": 28,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -180,7 +180,7 @@
   },
   "ce54f536e86d": {
    "title": "Study of Sacituzumab Govitecan-hziy and Pembrolizumab Versus Treatment of Physician's Choice in Patients With Triple Negative Breast Cancer Who Have Residual Invasive Disease After Surgery and Neoadjuvant Therapy (ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63)",
-   "title_zh": "",
+   "title_zh": "Sacituzumab govitecan-hziy 联合 pembrolizumab 对比医生选择方案治疗新辅助治疗后仍有残余浸润性病灶的三阴性乳腺癌（ASCENT-05/AFT-65 OptimICE-RD/GBG 119/NSABP B-63）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -190,13 +190,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05633654",
-   "evidence_value_score": 35,
+   "evidence_value_score": 32,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce4ab106b3a9": {
    "title": "A Study to Evaluate the Efficacy and Safety of Pegozafermin in Participants With Compensated Cirrhosis Due to MASH",
-   "title_zh": "",
+   "title_zh": "评估Pegozafermin在MASH所致代偿期肝硬化参与者中疗效与安全性的研究",
    "item_type": "trial",
    "specialty_id": "gastroenterology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -206,13 +206,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06419374",
-   "evidence_value_score": 35,
+   "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce40c3a53dde": {
    "title": "A Clinical Study of Molnupiravir to Prevent Severe Illness From Coronavirus Disease 2019 (COVID-19) in People Who Are High Risk (MK-4482-023)",
-   "title_zh": "",
+   "title_zh": "评估Molnupiravir预防高风险人群COVID-19重症的临床研究（MK-4482-023）",
    "item_type": "trial",
    "specialty_id": "public_health",
    "published_at": "2026-12-15T00:00:00Z",
@@ -222,13 +222,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06667700",
-   "evidence_value_score": 35,
+   "evidence_value_score": 18,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce24eaa1dbb4": {
    "title": "A Study to Learn How Well Participants With a Specific Type of Early Breast Cancer (ER-Positive, HER2-Negative) Tolerate and Stay on Treatment With Giredestrant and How They Feel During Treatment",
-   "title_zh": "",
+   "title_zh": "评估Giredestrant在ER阳性、HER2阴性早期乳腺癌患者中的治疗依从性、耐受性及患者报告结局的研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -238,7 +238,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07827573",
-   "evidence_value_score": 35,
+   "evidence_value_score": 22,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
