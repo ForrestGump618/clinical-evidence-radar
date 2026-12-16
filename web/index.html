@@ -7,7 +7,7 @@
   <meta name="description" content="追踪关键临床试验结果与权威机构最新临床指南，按医学学科分类，用 AI 辅助判断结果明确性、证据价值与是否新增循证医学证据。">
   <meta name="theme-color" content="#f6f7f9">
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/app.css?v=20261216c">
+  <link rel="stylesheet" href="./assets/app.css?v=20261216d">
   <script>
     (function(){try{var t=localStorage.getItem('ce-theme');if(t==='dark')document.documentElement.dataset.theme='dark';}catch(e){}})();
   </script>
@@ -49,13 +49,13 @@
           <div class="network-switch" data-network>
             <button class="network-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="network-menu" aria-label="打开科研站点网络"><span class="network-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="17.5" r="2.2"/><circle cx="19" cy="17.5" r="2.2"/><path d="M10.6 6.9 6.3 15.6M13.4 6.9l4.3 8.7M7.2 17.5h9.6"/></svg></span><span class="network-toggle-label">站点网络</span><svg class="network-chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
             <div class="network-menu" id="network-menu" role="menu" aria-label="科研站点网络" hidden>
-              <div class="network-menu-head"><span class="network-eyebrow">RESEARCH NETWORK</span><strong>我的三个科研站点</strong></div>
+              <div class="network-menu-head"><span class="network-eyebrow">RESEARCH NETWORK</span><strong>科研站点</strong></div>
               <div class="network-links">
                 <a class="network-link" role="menuitem" href="https://forrestgump618.github.io/"><span class="network-icon blog" aria-hidden="true">E</span><span class="network-copy"><strong>Echo · 博客</strong><small>学习、记录与思考</small></span><span class="network-arrow" aria-hidden="true">↗</span></a>
                 <a class="network-link" role="menuitem" href="https://forrestgump618.github.io/ai4s-medicine-hot/"><span class="network-icon ai4s" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.6" cy="10.6" r="6.1"/><path d="m15.2 15.2 4.3 4.3"/><path d="M7.3 11.2h1.9l1.1-2.5 1.7 4.4 1.3-2.5h1.5"/></svg></span><span class="network-copy"><strong>AI4S 雷达</strong><small>医学 AI 研究索引</small></span><span class="network-arrow" aria-hidden="true">↗</span></a>
                 <div class="network-link is-current" role="menuitem" aria-current="page"><span class="network-icon clinical" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v5.2a4 4 0 0 0 8 0V3.5"/><path d="M5 3.5h2.2M12.8 3.5H15"/><path d="M10 12.7v2.5a4.3 4.3 0 0 0 8.6 0v-1.4"/><circle cx="18.8" cy="12.2" r="1.6"/></svg></span><span class="network-copy"><strong>临床证据雷达</strong><small>指南与关键临床试验</small></span><span class="network-current">当前</span></div>
               </div>
-              <div class="network-menu-foot"><span>ECHO · AI4S · CLINICAL EVIDENCE</span><span>3 / 3 在线</span></div>
+              <div class="network-menu-foot"><span>ECHO · AI4S · CLINICAL EVIDENCE</span><span>继续探索 →</span></div>
             </div>
           </div>
           <button class="icon-btn" id="theme-toggle" type="button" aria-label="切换深浅色主题" title="切换深浅色主题"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15.2A8.2 8.2 0 0 1 8.8 4 8.2 8.2 0 1 0 20 15.2Z"/></svg></button><button class="icon-btn" id="reload-data" type="button" aria-label="刷新数据" title="刷新数据"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.3 8.3A7.2 7.2 0 0 1 19.5 11M5 13a7.2 7.2 0 0 0 12.7 3.7"/></svg></button>
@@ -83,13 +83,22 @@
     (function(){
       var root=document.querySelector('[data-network]'); if(!root) return;
       var btn=root.querySelector('.network-toggle'), menu=root.querySelector('.network-menu');
-      function setOpen(open){ menu.hidden=!open; btn.setAttribute('aria-expanded',String(open)); }
-      btn.addEventListener('click',function(event){ event.stopPropagation(); setOpen(menu.hidden); });
-      document.addEventListener('click',function(event){ if(!root.contains(event.target)) setOpen(false); });
-      document.addEventListener('keydown',function(event){ if(event.key==='Escape' && !menu.hidden){ setOpen(false); btn.focus(); } });
-      root.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ setOpen(false); }); });
+      var closeTimer=null, reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function finish(){ if(!root.classList.contains('is-open')) menu.hidden=true; }
+      function open(){ clearTimeout(closeTimer); menu.hidden=false; requestAnimationFrame(function(){ requestAnimationFrame(function(){ root.classList.add('is-open'); btn.setAttribute('aria-expanded','true'); }); }); }
+      function close(focus){ root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); clearTimeout(closeTimer); closeTimer=setTimeout(finish, reduce?0:260); if(focus) btn.focus(); }
+      btn.addEventListener('click',function(event){ event.stopPropagation(); if(root.classList.contains('is-open')) close(false); else open(); });
+      btn.addEventListener('keydown',function(event){ if(event.key==='ArrowDown'){ event.preventDefault(); open(); setTimeout(function(){ var first=menu.querySelector('a.network-link'); if(first) first.focus(); },40); } });
+      menu.addEventListener('keydown',function(event){ var items=Array.prototype.slice.call(menu.querySelectorAll('a.network-link')); if(!items.length) return; var i=items.indexOf(document.activeElement); if(event.key==='ArrowDown'){ event.preventDefault(); items[(i+1)%items.length].focus(); } else if(event.key==='ArrowUp'){ event.preventDefault(); items[(i-1+items.length)%items.length].focus(); } else if(event.key==='Home'){ event.preventDefault(); items[0].focus(); } else if(event.key==='End'){ event.preventDefault(); items[items.length-1].focus(); } });
+      document.addEventListener('click',function(event){ if(!root.contains(event.target)) close(false); });
+      document.addEventListener('keydown',function(event){ if(event.key==='Escape' && root.classList.contains('is-open')) close(true); });
+      var prefetched={};
+      function prefetch(href){ if(prefetched[href]) return; prefetched[href]=true; var link=document.createElement('link'); link.rel='prefetch'; link.as='document'; link.href=href; document.head.appendChild(link); }
+      root.querySelectorAll('a.network-link').forEach(function(a){ a.addEventListener('pointerenter',function(){ prefetch(a.href); }); a.addEventListener('focus',function(){ prefetch(a.href); }); a.addEventListener('click',function(){ close(false); }); });
+      btn.addEventListener('pointerenter',function(){ root.querySelectorAll('a.network-link').forEach(function(a){ prefetch(a.href); }); });
+      window.addEventListener('pageshow',function(){ closeTimer=null; root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); menu.hidden=true; });
     })();
   </script>
-  <script src="./assets/app.js?v=20261216c" defer></script>
+  <script src="./assets/app.js?v=20261216d" defer></script>
 </body>
 </html>

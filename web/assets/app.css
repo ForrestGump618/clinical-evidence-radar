@@ -473,9 +473,9 @@ svg { flex: none; }
 .network-toggle-label { font-size: 11px; font-weight: 650; white-space: nowrap; letter-spacing: .01em; }
 .network-chevron { opacity: .62; transition: transform .2s var(--ease); }
 .network-toggle[aria-expanded="true"] .network-chevron { transform: rotate(180deg); }
-.network-menu { position: absolute; z-index: 90; top: calc(100% + 12px); right: 0; width: min(340px, calc(100vw - 24px)); padding: 13px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface-solid, var(--surface)); box-shadow: 0 20px 52px -18px rgba(15, 23, 42, .3), 0 3px 10px rgba(15, 23, 42, .05); transform-origin: top right; animation: network-pop .18s var(--ease) both; }
+.network-menu { position: absolute; z-index: 90; top: calc(100% + 12px); right: 0; width: min(340px, calc(100vw - 24px)); max-height: calc(100dvh - 88px); overflow-y: auto; overscroll-behavior: contain; padding: 13px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface-solid, var(--surface)); box-shadow: 0 20px 52px -18px rgba(15, 23, 42, .3), 0 3px 10px rgba(15, 23, 42, .05); opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(-7px) scale(.975); transform-origin: top right; transition: opacity .18s ease, transform .24s var(--ease), visibility .24s; }
 .network-menu[hidden] { display: none; }
-@keyframes network-pop { from { opacity: 0; transform: translateY(-5px) scale(.97); } to { opacity: 1; transform: none; } }
+.network-switch.is-open .network-menu { opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0) scale(1); }
 .network-menu-head { display: flex; flex-direction: column; gap: 2px; padding: 2px 5px 10px; }
 .network-eyebrow { color: var(--text-3); font-size: 8.5px; font-weight: 700; letter-spacing: .14em; }
 .network-menu-head strong { color: var(--text); font-family: var(--font-serif); font-size: 16px; line-height: 1.35; font-weight: 650; letter-spacing: -.01em; }
@@ -498,5 +498,30 @@ a.network-link:hover .network-arrow { color: var(--accent-ink); transform: trans
   .network-toggle { width: 36px; padding: 0; justify-content: center; border-color: transparent; background: transparent; }
   .network-toggle:hover, .network-toggle[aria-expanded="true"] { background: var(--surface-muted); color: var(--accent-ink); }
   .network-toggle-label, .network-chevron { display: none; }
-  .network-menu { position: fixed; top: 68px; right: 12px; transform-origin: top right; }
+  .network-menu { position: fixed; top: 68px; right: 12px; width: min(340px, calc(100vw - 24px)); max-height: calc(100dvh - 88px); transform-origin: top right; }
 }
+@media (max-width: 360px) {
+  .mobile-brand-text { display: none; }
+  .topbar { gap: 6px; padding-left: 9px; }
+  .topbar-actions { gap: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .network-menu, .network-toggle, .network-chevron, .network-link, .network-arrow { transition: none; }
+}
+
+/* Route transition — crossfade on navigation inside the SPA. */
+@keyframes view-in { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+.view-enter { animation: view-in .26s var(--ease) both; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .24s; }
+@media (prefers-reduced-motion: reduce) { .view-enter { animation: none; } }
+
+/* Cross-document transitions: Echo ↔ AI4S ↔ Clinical Evidence (same origin). */
+@view-transition { navigation: auto; }
+@keyframes site-leave { to { opacity: 0; transform: translateY(-4px) scale(.997); } }
+@keyframes site-enter { from { opacity: 0; transform: translateY(6px) scale(.998); } }
+::view-transition-old(root) { animation: site-leave .2s ease both; }
+::view-transition-new(root) { animation: site-enter .32s var(--ease) both; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+}
+html.theme-anim *, html.theme-anim *::before, html.theme-anim *::after { transition: background-color .22s ease, border-color .22s ease, color .18s ease, box-shadow .22s ease, fill .18s ease, stroke .18s ease !important; }

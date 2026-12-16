@@ -56,7 +56,7 @@
   const state = {
     meta: null, items: [], itemMap: new Map(), specMap: {}, loading: true, error: '',
     route: { name: 'home' }, filters: { type: 'all', spec: 'all', value: 'all', sort: 'latest', limit: 14 },
-    bookmarks: new Set(), bookmarkOrder: [], searchOpen: false, searchQuery: '', pollTimer: 0, rafResize: 0,
+    bookmarks: new Set(), bookmarkOrder: [], searchOpen: false, searchQuery: '', pollTimer: 0, rafResize: 0, hasRendered: false,
   };
   function loadBookmarks() {
     try {
@@ -362,6 +362,16 @@
   }
   function render(options = {}) {
     const view = $('#view'); if (!view) return;
+    const canTransition = !options.silent && !options.noTransition && state.meta && state.hasRendered
+      && typeof document.startViewTransition === 'function'
+      && !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (canTransition) {
+      try {
+        const transition = document.startViewTransition(() => render({ ...options, noTransition: true }));
+        if (transition && transition.finished) transition.finished.catch(() => {});
+        return;
+      } catch (_) { /* fall back to an immediate render */ }
+    }
     document.body.dataset.route = state.route.name;
     if (!state.meta && state.loading) { view.innerHTML = loadingPage(); return; }
     if (!state.meta && state.error) { view.innerHTML = errorPage(state.error); return; }
@@ -386,6 +396,7 @@
     view.setAttribute('aria-busy', 'false');
     updateChrome(); initRails(view); setupComments(view);
     if (!silent) window.scrollTo(0, 0);
+    state.hasRendered = true;
   }
   function go(hash) { if (location.hash === hash) { render(); } else location.hash = hash; }
 
@@ -460,7 +471,13 @@
     const btn = $('#theme-toggle'); if (btn) btn.setAttribute('aria-label', theme === 'dark' ? '切换到浅色主题' : '切换到深色主题');
     syncCommentTheme();
   }
-  function toggleTheme() { const next = currentTheme() === 'dark' ? 'light' : 'dark'; try { localStorage.setItem('ce-theme', next); } catch (_) {} applyTheme(next); toast(next === 'dark' ? '已切换到深色主题' : '已切换到浅色主题'); }
+  function toggleTheme() {
+    const next = currentTheme() === 'dark' ? 'light' : 'dark';
+    const root = document.documentElement;
+    root.classList.add('theme-anim'); clearTimeout(toggleTheme._timer); toggleTheme._timer = setTimeout(() => root.classList.remove('theme-anim'), 320);
+    try { localStorage.setItem('ce-theme', next); } catch (_) {}
+    applyTheme(next); toast(next === 'dark' ? '已切换到深色主题' : '已切换到浅色主题');
+  }
   const SEARCH_CACHE = new WeakMap();
   function searchIndexFor(item) {
     if (SEARCH_CACHE.has(item)) return SEARCH_CACHE.get(item);
