@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T22:00:13Z",
+ "updated_at": "2026-12-16T22:10:13Z",
  "items": {
+  "ce7710a2a902": {
+   "title": "Nearly 3 in 10 Americans have avoided a healthcare facility over safety concerns, new Verkada study finds",
+   "title_zh": "Verkada 调查称近3成美国人因安全顾虑而回避就医场所",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T22:05:00Z",
+   "first_seen_at": "2026-12-16T22:10:13Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/nearly-3-in-10-americans-have-avoided-a-healthcare-facility-over-safety-concerns-new-verkada-study-finds-302969888.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce1b6e7ba3e2": {
    "title": "Building planetary resilience against disease outbreaks",
    "title_zh": "构建抵御疾病暴发的全球韧性（Google Research 技术与研究博客）",
