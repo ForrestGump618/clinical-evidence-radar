@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-16T07:28:59Z",
+"updated_at": "2026-12-16T07:29:50Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -10,10 +10,10 @@
 "status": "ok",
 "fetched": 18,
 "error": "",
-"duration_ms": 202,
+"duration_ms": 325,
 "count": 18,
 "retained": 18,
-"last_success_at": "2026-12-16T07:28:59Z"
+"last_success_at": "2026-12-16T07:29:50Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -24,10 +24,10 @@
 "status": "ok",
 "fetched": 10,
 "error": "",
-"duration_ms": 206,
+"duration_ms": 282,
 "count": 10,
 "retained": 10,
-"last_success_at": "2026-12-16T07:28:59Z"
+"last_success_at": "2026-12-16T07:29:50Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -38,10 +38,10 @@
 "status": "ok",
 "fetched": 18,
 "error": "",
-"duration_ms": 410,
+"duration_ms": 529,
 "count": 18,
 "retained": 18,
-"last_success_at": "2026-12-16T07:28:59Z"
+"last_success_at": "2026-12-16T07:29:50Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -52,10 +52,10 @@
 "status": "ok",
 "fetched": 18,
 "error": "",
-"duration_ms": 2562,
+"duration_ms": 2846,
 "count": 18,
 "retained": 11,
-"last_success_at": "2026-12-16T07:28:59Z"
+"last_success_at": "2026-12-16T07:29:50Z"
 }
 ]
 }
