@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T17:20:12Z",
+ "updated_at": "2026-12-16T17:30:14Z",
  "items": {
   "ce68c1bc9e3e": {
    "title": "/C O R R E C T I O N - Association of Cancer Care Centers (ACCC)/",
@@ -33,6 +33,22 @@
    "evidence_value_score": 18,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce0b1cb6307b": {
+   "title": "Alkermes pops on new data for sleep drug",
+   "title_zh": "Alkermes 睡眠药物新数据推动股价上涨",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T17:14:00Z",
+   "first_seen_at": "2026-12-16T17:30:14Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/alkermes-orexin-alixorexton-clinical-trial-data-idiopathic-hypersomnia/886057/",
+   "evidence_value_score": 16,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "cebcd5f9d2ff": {
    "title": "In HelloNation, ABA Therapy Expert Rob Shapiro Examines How Many Hours of ABA Therapy Are Typical for Children",
@@ -228,7 +244,7 @@
   },
   "cea297abcd17": {
    "title": "Absci dips on ‘noisy’ hair loss data; Capricor CEO resigns",
-   "title_zh": "Absci因“噪声较大”的脱发数据下跌；Capricor首席执行官辞职",
+   "title_zh": "Absci AI 设计药物脱发数据“杂乱”致股价下跌；Capricor CEO 离职",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T15:13:00Z",
@@ -238,7 +254,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.biopharmadive.com/news/absci-hair-loss-capricor-ceo-sjogrens-khondaya-arrowhead-voucher/877291/",
-   "evidence_value_score": 12,
+   "evidence_value_score": 14,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
