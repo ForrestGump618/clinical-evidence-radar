@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T19:50:19Z",
+ "updated_at": "2026-12-16T20:00:18Z",
  "items": {
+  "cef442098dbe": {
+   "title": "Trua Senior Living Locators Expands to Northeast Ohio",
+   "title_zh": "Trua Senior Living Locators 业务扩展至俄亥俄州东北部",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T19:50:00Z",
+   "first_seen_at": "2026-12-16T20:00:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/trua-senior-living-locators-expands-to-northeast-ohio-302969776.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce5f71d77a61": {
    "title": "Dr. Richard Berger Makes History with 20,000th Outpatient Joint Replacement Surgery",
    "title_zh": "Dr. Richard Berger 完成第20,000例门诊关节置换手术，创下里程碑",

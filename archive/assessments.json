@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T19:20:22Z",
+"updated_at": "2026-12-16T20:00:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6720,6 +6720,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T19:20:22Z"
+}
+},
+"cef442098dbe": {
+"hash": "72470bc4ad7743e8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Trua Senior Living Locators 业务扩展至俄亥俄州东北部",
+"summary_zh": "这是一则企业新闻稿，宣布 Trua Senior Living Locators 在克利夫兰地区新设服务点，向家庭提供“个性化、具临床背景”的养老居住选择咨询。全文未提供任何研究设计、样本量、结局指标或对照数据。该信息属于商业扩张公告，不构成疗效或临床结局证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "新闻稿仅宣布服务网点扩张与商业定位，未提出可评估的临床问题、干预措施或结局指标，也没有任何可用于判断效果的方向性结果，因此无法对“结果/推荐明确性”作出判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属产业/商业资讯（drug_news 类），无研究设计、人群、对照或定量结局，既非原始试验数据也非监管批准信息，循证价值极低（评分落在 insufficient 区间）。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业服务扩张公告不提供新的临床或流行病学数据，相对于既有养老照护转介实践不构成任何新增循证医学证据；“clinically informed”仅为营销措辞，无证据支撑。",
+"key_points": [
+"PR Newswire 发布的企业扩张新闻稿，非同行评议研究或指南文件",
+"宣称提供“个性化、临床知情”的养老居住匹配咨询，但未给出任何临床或服务结局数据",
+"内容涉及老年居住选址服务，属于商业服务信息而非医疗干预证据"
+],
+"limitations": [
+"仅有新闻稿摘要片段（文本被截断），缺乏完整内容与任何方法学信息",
+"无对照组、样本量、结局定义或统计分析，无法评估其宣称的服务效果",
+"企业自述性信息存在选择性与商业利益偏倚，不能作为实践或处方依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T20:00:27Z"
 }
 }
 }
