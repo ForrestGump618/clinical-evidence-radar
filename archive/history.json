@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T09:52:58Z",
+ "updated_at": "2026-12-16T10:00:25Z",
  "items": {
   "cee46598d845": {
    "title": "Johns Hopkins Medicine comments on its decision to adopt Micropos Medical's Raypilot® System",
@@ -400,6 +400,22 @@
    "url": "https://pharmatimes.com/news/dont-miss-out/",
    "evidence_value_score": 2,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "cea260440921": {
+   "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
+   "title_zh": "AstraZeneca 宣布收购 Rhythm Pharmaceuticals，将罕见病平台拓展至罕见肥胖领域",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-15T07:00:00Z",
+   "first_seen_at": "2026-12-16T10:00:25Z",
+   "organization": "AstraZeneca",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ceeb141a7d50": {
@@ -1282,6 +1298,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "cecd723ccf10": {
+   "title": "New data reinforce Calquence as the leading backbone therapy for 1st-line chronic lymphocytic leukaemia, offering durable outcomes and treatment flexibility",
+   "title_zh": "AstraZeneca 新闻稿称新数据支持 Calquence 作为慢性淋巴细胞白血病一线治疗的核心骨架疗法",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-13T10:00:00Z",
+   "first_seen_at": "2026-12-16T10:00:25Z",
+   "organization": "AstraZeneca",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/new-data-reinforce-calquence-as-the-leading-backbone-in-1st-line-cll-offering-durable-outcomes-and-treatment-flexibility.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ce15f206350a": {
    "title": "ISRS-ESTRO guidelines on dose-escalated radiotherapy for WHO grade 2 and 3 meningiomas: the SEaSTORM systematic review and meta-analysis.",
    "title_zh": "ISRS-ESTRO 关于WHO 2级和3级脑膜瘤剂量递增放疗的指南：SEaSTORM 系统评价与荟萃分析",
@@ -1841,6 +1873,22 @@
    "evidence_value_score": 65,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce7177a94ddf": {
+   "title": "AstraZeneca demonstrates breadth of innovation across haematology and cell therapy portfolio and pipeline at ASH 2026",
+   "title_zh": "AstraZeneca 在 ASH 2026 展示血液学与细胞治疗管线及组合创新",
+   "item_type": "drug_news",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-08T01:30:00Z",
+   "first_seen_at": "2026-12-16T10:00:25Z",
+   "organization": "AstraZeneca",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ced8e72d082b": {
    "title": "[Expert consensus on percutaneous coronary intervention in patients with coronary artery disease complicated by platelet abnormalities (2026 edition)].",

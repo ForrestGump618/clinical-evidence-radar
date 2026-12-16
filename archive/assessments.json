@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T09:53:35Z",
+"updated_at": "2026-12-16T10:00:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -4620,6 +4620,90 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T09:53:35Z"
+}
+},
+"cea260440921": {
+"hash": "d539b2bf41e5bac8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AstraZeneca 宣布收购 Rhythm Pharmaceuticals，将罕见病平台拓展至罕见肥胖领域",
+"summary_zh": "AstraZeneca 通过新闻中心宣布收购 Rhythm Pharmaceuticals，意在将罕见病业务拓展至罕见肥胖领域。该新闻仅为公司并购公告，未提供任何临床试验数据、疗效或安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有企业并购公告标题，无交易金额、管线资产、适应症数据或监管状态细节，无法判断对临床实践的任何具体影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "企业并购属于商业行为信息，不构成临床疗效或安全性证据，不改变任何诊疗推荐。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "并购公告本身不是新增循证证据；相关药物证据需待具体试验数据或监管审评文件发布后才能评估。",
+"key_points": [
+"AstraZeneca 宣布收购 Rhythm Pharmaceuticals",
+"目标为将罕见病平台扩展至罕见肥胖领域",
+"公告未包含疗效、安全性或监管审评数据"
+],
+"limitations": [
+"仅为公司新闻稿，非同行评议研究",
+"无临床终点、样本量或统计结果信息",
+"并购完成时间与管线整合情况未披露"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T10:00:35Z"
+}
+},
+"cecd723ccf10": {
+"hash": "f4d2c43c058d5c95",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AstraZeneca 新闻稿称新数据支持 Calquence 作为慢性淋巴细胞白血病一线治疗的核心骨架疗法",
+"summary_zh": "AstraZeneca 新闻稿宣称新数据进一步支持 Calquence（acalabrutinib）作为慢性淋巴细胞白血病一线治疗的“领先骨架疗法”，并强调持久疗效与治疗灵活性。摘要未给出具体试验名称、疗效数据或随访时间，属于企业宣传性表述。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有结论性宣称而无具体试验、终点、数值或统计学结果，无法核实“leading backbone”“durable outcomes”等表述是否成立。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "新闻稿的营销性结论不能替代原始试验报告；缺少关键数据，无法评估其循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能对应 ASH 2026 摘要或更新随访数据，但当前信息不足以判断是否相对既往 ELEVATE 系列证据构成新增证据。",
+"key_points": [
+"宣称 Calquence 为 CLL 一线“领先骨架疗法”",
+"提及持久疗效与治疗灵活性",
+"摘要未披露具体试验与数值结果"
+],
+"limitations": [
+"企业新闻稿，属二手宣传线索而非同行评议全文",
+"无试验设计、样本量、随访时长及统计学信息",
+"不能作为处方或指南调整依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T10:00:35Z"
+}
+},
+"ce7177a94ddf": {
+"hash": "e0567a05531f0082",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AstraZeneca 在 ASH 2026 展示血液学与细胞治疗管线及组合创新",
+"summary_zh": "AstraZeneca 宣布将在 ASH 2026 展示其在血液学与细胞治疗领域的多项管线与研究进展。该信息为会议展示预告式新闻稿，未包含任何具体研究结果或数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为会议参与与管线展示的企业公告，缺乏研究名称、研究阶段、终点与结果，无法判断具体临床影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "管线展示预告属于企业沟通信息，不构成可评估的临床证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "当前无任何数据披露；会议摘要即便发布也需完整同行评议报告后另行评估。",
+"key_points": [
+"ASH 2026 将展示血液学与细胞治疗组合",
+"涵盖管线与在研项目",
+"未披露具体研究数据"
+],
+"limitations": [
+"仅为会议预告新闻稿，无结果数据",
+"会议摘要未经完整同行评议全文验证",
+"不能据此推断疗效或改变临床实践"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T10:00:35Z"
 }
 }
 }
