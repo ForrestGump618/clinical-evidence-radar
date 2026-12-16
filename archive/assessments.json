@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T13:30:25Z",
+"updated_at": "2026-12-16T13:40:26Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -5656,6 +5656,90 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T13:30:25Z"
+}
+},
+"ce4e12642437": {
+"hash": "c18bb2d9c9fc5228",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Vera Health 平台纳入美国临床肿瘤学会（ASCO）指南内容",
+"summary_zh": "这是一则企业新闻稿，宣布 Vera Health 的数字平台收录了 ASCO 指南，用于辅助临床决策支持。这条消息属于产品与内容整合信息，未提供任何新的临床研究数据、指南推荐变更或疗效比较结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "只有平台内容整合的公告，未说明收录了哪些指南、版本或循证分级方法，也没有任何临床结局或推荐强度信息。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "这只是信息平台与指南内容的对接新闻，不构成原始研究或指南更新，对实践无新增循证影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "ASCO 指南本身是既有证据的整合，收录到第三方平台不会产生新的循证医学证据。",
+"key_points": [
+"这是企业新闻稿：Vera Health 平台收录了 ASCO 指南内容",
+"没有提供任何新的试验数据、指南版本或推荐变更细节",
+"属于医疗信息技术与内容整合信息，不属于临床证据"
+],
+"limitations": [
+"只有新闻稿摘要（PRNewswire），没有全文或监管、学术文件可以核验",
+"未说明指南范围、更新日期与证据分级方法",
+"不能作为任何治疗决策或指南解读的依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:40:26Z"
+}
+},
+"ce43c3659c8c": {
+"hash": "6e209f0fa1a88519",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MetaVia 宣布 DA-1726 的 1 期 Part 3B 补充数据入选 MASH-TAG 2027 口头报告，称其可能减少肝脂肪，效果超出体重下降本身",
+"summary_zh": "这是一则企业新闻稿，仅宣布 DA-1726（GLP-1/胰高血糖素受体双激动剂）1 期 Part 3B 数据入选 MASH-TAG 2027 会议口头报告。新闻稿摘要称该药具有减少肝脂肪、且效果可能超出体重下降本身的潜力，但摘要本身未呈现任何具体数值或统计结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要只说明入选会议和口头报告，没有具体肝脂肪分数变化、体重变化或统计学结果，疗效方向还不能算已确认。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "这只是会议宣发：1 期研究、样本量小、采用替代终点（肝脂肪含量），并且还没有可核查的数据。会议摘要也尚未经过完整的同行评议和全文验证。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "早期 1 期机制或生物标志物层面的信息可能对后续研发有提示价值，但就标准的代谢性脂肪性肝炎（MASH）治疗实践而言，还谈不上新增证据；而且现在缺少数据，无法判断。",
+"key_points": [
+"新闻稿宣布 DA-1726 的 1 期研究 Part 3B 数据入选 MASH-TAG 2027 口头报告",
+"宣称的亮点是肝脂肪降低，且效果可能超出体重下降本身，但没有给出具体数值",
+"目前只是早期临床和替代终点信息"
+],
+"limitations": [
+"只有企业新闻稿，没有会议摘要全文、样本量、效应量和统计检验结果",
+"1 期研究、替代终点（肝脂肪含量）与 MASH 组织学或临床结局之间仍有距离",
+"会议报道未经完整的同行评议验证，不能作为处方或实践依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:40:26Z"
+}
+},
+"cef96cbfc142": {
+"hash": "86a9415f409c10a7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Neurocrine 发布专家视频：关于 Prader-Willi 综合征患者在 VYKAT XR（diazoxide choline）治疗前后水肿与液体潴留的评估与管理",
+"summary_zh": "这是一则企业新闻稿，公告资助并发布了专家视频，讨论 Prader-Willi 综合征（PWS）患者在治疗贪食症（hyperphagia）所用 VYKAT XR（diazoxide choline）期间水肿和液体潴留的识别与管理。这是面向临床的教育性材料，而不是新的试验报告或指南更新。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "新闻稿说明了主题是安全性监测与管理，但摘要中没有给出具体监测阈值、处理路径或发生率数据，因此临床指导的明确程度有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属于企业主导的专家教育内容，通常基于已知不良反应的临床经验和已有标签信息，对现有实践有提示和规范作用，但不提供新的比较性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "水肿和液体潴留是 diazoxide choline 已知的、需要关注的不良反应；本内容是对已有认知的教育传播，没有新增试验数据或系统评价。",
+"key_points": [
+"PWS 患者使用 VYKAT XR（diazoxide choline）治疗贪食症期间需要关注水肿和液体潴留",
+"内容以专家视频和患者教育为主，旨在规范识别与管理",
+"不包含新的研究数据，属于企业资助的教育材料"
+],
+"limitations": [
+"只有企业新闻稿，未提供发生率、监测方案或具体处理流程",
+"企业资助并主导的专家内容可能存在利益相关偏倚",
+"教育性材料未经同行评议的原始研究支持，不能作为独立证据来源"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:40:26Z"
 }
 }
 }
