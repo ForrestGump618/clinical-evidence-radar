@@ -464,3 +464,39 @@ svg { flex: none; }
 .conf-site:hover { background: var(--surface-muted); color: var(--accent-ink); }
 @media (max-width: 1100px) { .conf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .conf-grid { grid-template-columns: 1fr; } .tab-link { font-size: 10px; } }
+
+/* Research network switcher — shared interaction across Echo, AI4S and Clinical Evidence */
+.network-switch { position: relative; display: inline-flex; align-items: center; }
+.network-toggle { display: inline-flex; align-items: center; gap: 7px; height: 36px; padding: 0 9px 0 7px; border: 1px solid var(--line); border-radius: 11px; background: var(--surface-muted); color: var(--text-2); transition: background .18s, color .18s, border-color .18s; }
+.network-toggle:hover, .network-toggle[aria-expanded="true"] { background: var(--accent-soft); color: var(--accent-ink); border-color: transparent; }
+.network-mark { width: 23px; height: 23px; flex: none; display: grid; place-items: center; border-radius: 7px; background: var(--surface); color: var(--accent-ink); box-shadow: var(--shadow); }
+.network-toggle-label { font-size: 11px; font-weight: 650; white-space: nowrap; letter-spacing: .01em; }
+.network-chevron { opacity: .62; transition: transform .2s var(--ease); }
+.network-toggle[aria-expanded="true"] .network-chevron { transform: rotate(180deg); }
+.network-menu { position: absolute; z-index: 90; top: calc(100% + 12px); right: 0; width: min(340px, calc(100vw - 24px)); padding: 13px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface-solid, var(--surface)); box-shadow: 0 20px 52px -18px rgba(15, 23, 42, .3), 0 3px 10px rgba(15, 23, 42, .05); transform-origin: top right; animation: network-pop .18s var(--ease) both; }
+.network-menu[hidden] { display: none; }
+@keyframes network-pop { from { opacity: 0; transform: translateY(-5px) scale(.97); } to { opacity: 1; transform: none; } }
+.network-menu-head { display: flex; flex-direction: column; gap: 2px; padding: 2px 5px 10px; }
+.network-eyebrow { color: var(--text-3); font-size: 8.5px; font-weight: 700; letter-spacing: .14em; }
+.network-menu-head strong { color: var(--text); font-family: var(--font-serif); font-size: 16px; line-height: 1.35; font-weight: 650; letter-spacing: -.01em; }
+.network-links { display: flex; flex-direction: column; gap: 3px; }
+.network-link { display: flex; align-items: center; gap: 10px; min-height: 50px; padding: 7px 9px; border-radius: 12px; color: var(--text); transition: background .16s, transform .18s var(--ease); }
+a.network-link:hover { background: var(--surface-muted); transform: translateX(2px); }
+.network-link.is-current { background: var(--accent-soft); }
+.network-icon { width: 34px; height: 34px; flex: none; display: grid; place-items: center; border-radius: 10px; color: #fff; font-family: var(--font-serif); font-size: 16px; font-weight: 700; line-height: 1; }
+.network-icon.blog { background: #3f5bd8; }
+.network-icon.ai4s { background: #1f6feb; }
+.network-icon.clinical { background: #0f766e; }
+.network-copy { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 1px; }
+.network-copy strong { color: var(--text); font-size: 12.5px; line-height: 1.45; font-weight: 680; }
+.network-copy small { color: var(--text-3); font-size: 10.5px; line-height: 1.5; }
+.network-arrow { flex: none; color: var(--text-3); font-size: 13px; line-height: 1; transition: transform .18s var(--ease), color .18s; }
+a.network-link:hover .network-arrow { color: var(--accent-ink); transform: translate(2px, -2px); }
+.network-current { flex: none; padding: 2px 7px; border-radius: 99px; border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent); background: var(--surface); color: var(--accent-ink); font-size: 9.5px; font-weight: 700; white-space: nowrap; }
+.network-menu-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 8px; padding: 8px 5px 1px; border-top: 1px solid var(--line); color: var(--text-3); font-size: 8.5px; font-weight: 600; letter-spacing: .05em; }
+@media (max-width: 860px) {
+  .network-toggle { width: 36px; padding: 0; justify-content: center; border-color: transparent; background: transparent; }
+  .network-toggle:hover, .network-toggle[aria-expanded="true"] { background: var(--surface-muted); color: var(--accent-ink); }
+  .network-toggle-label, .network-chevron { display: none; }
+  .network-menu { position: fixed; top: 68px; right: 12px; transform-origin: top right; }
+}
