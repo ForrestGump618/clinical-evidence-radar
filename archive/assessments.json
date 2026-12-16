@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T13:40:26Z",
+"updated_at": "2026-12-16T13:50:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -5740,6 +5740,90 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T13:40:26Z"
+}
+},
+"ce9cfc482ac1": {
+"hash": "f78b5761dbc2d562",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "欧盟委员会批准礼来 Foundayo（orforglipron）：首个用于成人减重及2型糖尿病的非肽类每日一次口服GLP-1药物",
+"summary_zh": "礼来新闻稿宣布，欧盟委员会已批准 orforglipron（Foundayo）用于成人肥胖/体重管理及2型糖尿病，这是首个非肽类、每日一次口服的小分子GLP-1药物。该资讯仅为企业公告，未提供关键III期疗效与安全性数据、具体适应人群限定或上市时间。属监管里程碑消息，而非原始研究数据发布。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "欧盟委员会批准这一监管事件本身表述明确，但缺乏支撑批准的具体试验数据、效应量、安全性和适应人群细节，疗效与临床定位仍不清晰。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "新增一种给药途径（非肽类口服小分子GLP-1），可能影响部分患者的用药选择与可及性，但批准所依据的证据已在既往试验中公开，本条资讯本身不构成新的高质量证据，且未披露任何数据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "监管批准改变的是可及性与处方选项，而非新增疗效证据；所依据的关键试验数据此前已公布，本条未提供新的研究结果。",
+"key_points": [
+"欧盟委员会批准 orforglipron 用于成人减重及2型糖尿病",
+"首个非肽类、每日一次口服小分子GLP-1，区别于现有肽类注射/口服制剂",
+"为药企新闻稿，无疗效与安全性数据"
+],
+"limitations": [
+"仅为监管批准新闻稿，未提供试验设计、主要终点或效应量",
+"未经同行评议的完整数据验证，不能作为最终处方依据",
+"未说明适应人群限定、剂量方案、安全警示与上市时间"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:50:29Z"
+}
+},
+"ce5a59ff4d60": {
+"hash": "3a9a2a582f23b67e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Metropolitan Dermatology 在新泽西Manahawkin新设诊所并扩展皮肤癌诊疗服务",
+"summary_zh": "该条为医疗机构扩张新闻稿，介绍其在Ocean County新设Manahawkin诊所并提供皮肤癌相关诊疗服务。内容不含任何临床研究、疗效或安全性数据，也不涉及指南或循证推荐。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属于机构商业扩张公告，不涉及任何临床问题或临床结果，无法评估明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 4,
+"evidence_value_reason_zh": "纯机构/商业资讯，无研究设计、人群、结局或数据，对应循证医学证据价值基本为零。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "不涉及任何原始研究或新的临床数据，不构成新增循证证据。",
+"key_points": [
+"皮肤科诊所扩张与皮肤癌服务宣传",
+"无临床数据或研究信息",
+"属商业新闻稿"
+],
+"limitations": [
+"非研究性内容，无法提取任何循证信息",
+"宣传性质，含潜在商业利益",
+"不适用于临床或指南决策参考"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:50:29Z"
+}
+},
+"ce074cba8947": {
+"hash": "77af400197f248f2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Promise Bio 公布AI蛋白质功能智能平台在精准医学中的新临床证据（ERA、ASN Kidney Week、ACR Convergence 2026）",
+"summary_zh": "企业新闻稿称，三项在ERA、ASN Kidney Week与ACR Convergence 2026会议上报告的研究显示，蛋白质变体（proteoforms）可从尿液追踪肾脏疾病，并在首次给药前区分类风湿关节炎患者的治疗应答。内容为企业自述的会议摘要，未给出样本量、效应量或统计结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有企业公告性描述与会议名称，缺少研究设计、样本量、主要终点与效应量，结果方向虽被描述为阳性但无法核实，结论待完整报告明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "生物标志物探索性研究，仅以会议摘要和公司新闻稿形式披露，无完整同行评议全文、无量化结果，尚属早期概念验证阶段。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若会议摘要数据成立，属早期探索性生物标志物证据，可提示尿蛋白变体与RA疗效预测方向，但尚未形成可验证的增量证据，需等待全文与独立验证。",
+"key_points": [
+"三项会议报告涉及尿液蛋白变体追踪肾病、以及RA治疗应答的给药前预测",
+"仅为企业新闻稿描述的阳性方向，无具体数据",
+"针对精准医学/伴随诊断方向的概念验证"
+],
+"limitations": [
+"会议摘要未经完整同行评议全文验证，不能作为临床决策依据",
+"企业自述来源，存在选择性报告与商业利益偏倚",
+"缺样本量、统计结果与独立队列验证，尚无临床应用路径"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-16T13:50:29Z"
 }
 }
 }
