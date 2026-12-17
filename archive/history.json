@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T22:30:42Z",
+ "updated_at": "2026-12-17T22:35:59Z",
  "items": {
+  "ce36dd7f5c51": {
+   "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
+   "title_zh": "问答：随着并购活动升温，生物制药企业如何确保做出正确的交易？",
+   "item_type": "drug_news",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-17T22:23:22Z",
+   "first_seen_at": "2026-12-17T22:35:59Z",
+   "organization": "GEN",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce9458ea782f": {
    "title": "HHS cracks down on clinics' 340B eligibility",
    "title_zh": "HHS收紧性病/结核诊所参与340B药品采购项目的资格",
@@ -67,10 +83,10 @@
    "adds_new_evidence": "no"
   },
   "ce798abad1e1": {
-   "title": "Merck and Moderna’s vaccine is working. The next hurdle is making enough of it",
-   "title_zh": "Merck与Moderna的疫苗有效，下一个难关是扩大产能",
+   "title": "Merck and Moderna’s cancer vaccine is working. The next hurdle is making enough of it",
+   "title_zh": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
    "item_type": "drug_news",
-   "specialty_id": "infectious",
+   "specialty_id": "oncology",
    "published_at": "2026-12-17T20:14:15Z",
    "first_seen_at": "2026-12-17T20:20:20Z",
    "organization": "Endpoints News",
@@ -78,7 +94,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
-   "evidence_value_score": 15,
+   "evidence_value_score": 20,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },

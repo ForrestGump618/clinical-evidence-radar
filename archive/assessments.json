@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T22:30:59Z",
+"updated_at": "2026-12-17T22:36:16Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -18892,58 +18892,58 @@
 }
 },
 "ce798abad1e1": {
-"hash": "83189cba9f247c0c",
+"hash": "6861ef23a1ab21c9",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Merck与Moderna的疫苗有效，下一个难关是扩大产能",
-"summary_zh": "Endpoints News 报道称，该疫苗“正在发挥作用”，但核心内容描述的是 Moderna 位于 Marlborough 约20万平方英尺生产基地的 mRNA 生产设施布局与产能问题。文中没有给出临床试验终点、疗效数据或监管审批细节，属于产业/制造端的二手资讯。",
+"title_zh": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
+"summary_zh": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
 "clarity_level": "unclear",
-"clarity_reason_zh": "标题中的“is working”没有具体研究或数据支撑；摘要只描述生产基地的物理空间与设备，没有说明疗效指标、人群、随访或产能数字，因此无法判断任何临床结论的明确性。",
+"clarity_reason_zh": "标题与导语以“working”作疗效暗示，但摘要无试验设计、终点或量化结果，无法判断其结论明确性与来源（是否基于 III 期数据或此前发布的 IIb 期数据）。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 15,
-"evidence_value_reason_zh": "材料为药企/产业新闻，内容是产能与厂房描述，并非同行评议的临床研究报告；既没有原始数据，也没有设计信息，因此不构成可用于评估疗效的循证证据。",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "企业新闻/制造现场报道，属二手线索；摘要未含原始试验数据，且产能信息不属于循证医学证据范畴，不能据此评估疗效或安全性。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "该条目提供的是生产与供应链信息，相对于既有标准治疗或既往疗效证据，没有新增任何临床证据；其“疫苗有效”的说法既没有与原始试验数据关联起来，也没有与已公开的III期数据对照，因此不应视为新增证据。",
+"new_evidence_reason_zh": "文章仅报道生产设施与产能规划并转述“有效”这一说法；未提供新的试验数据或分析，因此不新增相对于既有个体化新抗原疫苗+PD-1 联合治疗证据的新疗效证据。",
 "key_points": [
-"该条目为 Endpoints News 的产业报道，重点是 mRNA 疫苗的产能扩建与生产布局",
-"摘要没有提供任何疗效、安全性数据或监管审批状态",
-"不能把“is working”这一新闻表述当作疗效结论或处方依据"
+"报道重点是 mRNA 癌症疫苗的商业化产能与生产供应链，非新的临床结果",
+"摘要中“working”的表述缺少试验名称、样本量、终点和数值支持",
+"个体化肿瘤疫苗的疗效判断需依赖完整同行评议报告，不能以产业报道为准"
 ],
 "limitations": [
-"仅有新闻与厂房描述，摘要被截断，没有试验设计、样本或终点",
-"没有说明所指疫苗的适应症、对照与统计结果",
-"属于二手线索，需要回溯原始注册号/同行评议全文后才可评估"
+"产业媒体二手报道，信息可获取范围有限；非研究性文章",
+"摘要未标注任何临床试验注册号、分期或主要终点结果",
+"产能与商业化信息不能替代疗效与安全性证据，也不构成处方或指南依据"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "不适用：该条目不是研究报告，未描述任何研究设计与方法"
+"reason": "非研究性报道，未呈现研究设计、随机化、盲法或统计分析方案"
 },
 "certainty_of_evidence": {
-"score": 10.0,
-"reason": "没有任何数值结果或统计信息，疗效主张停留在转述层面"
+"score": 15.0,
+"reason": "疗效表述仅一句概括，无数据支撑，证据确定性极低"
 },
 "clinical_impact": {
-"score": 10.0,
-"reason": "产能议题可能影响可及性，但不改变疗效判断或临床决策依据"
+"score": 15.0,
+"reason": "若将来产能落地可能影响可及性，但当前不改变任何临床决策"
 },
 "incremental_value": {
-"score": 15.0,
-"reason": "仅提供制造扩张的产业信息，对临床证据链没有增量"
+"score": 10.0,
+"reason": "相对既有已发表的个体化新抗原疫苗联合治疗证据，未提供新增数据"
 },
 "applicability": {
 "score": null,
-"reason": "未知：未指明适应症、目标人群或 Supply 覆盖范围"
+"reason": "摘要未说明适应证人群、瘤种、治疗线次，适用性无法判断"
 },
 "benefit_risk": {
 "score": null,
-"reason": "未知：没有安全性或风险数据可供权衡"
+"reason": "无疗效与安全性数据，获益风险无法评估"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T20:20:36Z"
+"assessed_at": "2026-12-17T22:36:16Z"
 }
 },
 "ce76d565a75d": {
@@ -19384,6 +19384,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T22:30:59Z"
+}
+},
+"ce36dd7f5c51": {
+"hash": "326f71baac63e87c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "问答：随着并购活动升温，生物制药企业如何确保做出正确的交易？",
+"summary_zh": "GEN 的访谈文章，讨论 2026 年生物医药并购（M&A）回暖：据 EY-Parthenon 数据，2026 年 1—11 月共宣布 108 笔交易、总额 2536 亿美元，金额同比增长 67%、交易数增长 38.5%。受访者为知识产权诉讼律师 Merri C. Moken，内容聚焦并购中的专利与知识产权尽职调查策略。全文为法律/商业咨询视角，不涉及任何临床疗效或患者结局数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章主题是并购交易与知识产权尽职调查，不含临床问题、疗效指标或患者相关结论，无法就临床结果或推荐形成明确判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属产业法律评论类二手资讯，非原始研究、非系统评价、非指南，无临床终点、样本量或方法学信息，对临床实践与循证决策无证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为并购统计数据与律师访谈观点，不构成任何相对于现有标准治疗或既往证据的新增循证医学证据。",
+"key_points": [
+"2026 年生物医药 M&A 金额与交易数显著回升，驱动因素为专利到期与管线补充需求",
+"内容核心是并购中的知识产权/专利尽职调查与风险防控建议",
+"不包含任何临床研究数据或治疗相关结论"
+],
+"limitations": [
+"产业资讯/访谈，属二手评论线索，非同行评议研究",
+"无临床终点、无疗效或安全性数据",
+"并购统计口径与数据来源未在文中完整呈现，不可外推至临床实践"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文章，无研究设计、样本或统计方法可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提出可验证的临床假设或结论，确定性无从判断"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "主题为并购与知识产权，对患者诊疗决策无直接影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不涉及治疗证据，无证据增量"
+},
+"applicability": {
+"score": null,
+"reason": "适用对象为企业交易与法务团队，非临床人群"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无健康相关获益/风险评估可讨论"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T22:36:16Z"
 }
 }
 }
