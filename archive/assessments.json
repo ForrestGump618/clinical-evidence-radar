@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T06:20:54Z",
+"updated_at": "2026-12-17T06:30:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -12622,6 +12622,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T06:20:54Z"
+}
+},
+"cefb8f074ed3": {
+"hash": "99bab9dcb318a4b8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CordenPharma 加入法国 FAR-M100 联盟，推进 mRNA 疫苗所需的脂质供应",
+"summary_zh": "这是一则企业公关稿，仅宣布 CordenPharma 加入法国 FAR-M100 联盟，以扩大用于加速 mRNA 疫苗开发的脂质（如脂质纳米颗粒组分）供应能力。文中未提供任何临床试验设计、样本量、疗效或安全性数据，属于产能与供应链层面的产业动态。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有企业公告性质的合作/产能信息，无研究问题、结局指标或任何定量结果，无法形成可判断的临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属于供应链与产业合作资讯，不涉及患者结局或对照研究设计，对临床实践与指南无直接循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告任何新的试验结果或已有证据的综合分析，仅为产能与联盟成员信息，不构成新增循证医学证据。",
+"key_points": [
+"CordenPharma 宣布加入法国 FAR-M100 联盟，聚焦 mRNA 疫苗用脂质供应",
+"无临床前/临床数据、无疗效或安全性结果",
+"属于产能与供应链层面的产业公告"
+],
+"limitations": [
+"为企业新闻稿（二手线索），未经同行评议或监管审评验证",
+"缺乏任何研究设计、样本量与结局数据",
+"不能据此推断 mRNA 疫苗的疗效、安全性或可及性改变"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T06:30:34Z"
+}
+},
+"ce029435c8c4": {
+"hash": "823bef54df72184a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MindMaze Therapeutics 公布 2027 年商业化目标",
+"summary_zh": "企业新闻稿披露董事会批准的 2027 年目标，包括营收超过 1000 万瑞士法郎、年底实现经营现金流转正，并通过多中心部署与战略合作扩大商业化规模。同时提到 MindMotion Lite 的市场推广启动，首批部署计划于 2027 年 2 月。全文为公司经营目标，未涉及临床疗效或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容为财务与商业化目标（营收、现金流、部署计划），并非临床研究问题，无法按临床证据维度判定明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "纯企业经营目标与财务指引，与患者结局、诊疗路径或指南推荐无关，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告任何研究数据或证据综合，仅为企业经营目标陈述，不构成新增循证医学证据。",
+"key_points": [
+"董事会批准 2027 年营收超 1000 万瑞士法郎、年底经营现金流打平的目标",
+"依赖多站点部署与战略合作扩大商业化；MindMotion Lite 首批部署计划于 2027 年 2 月",
+"无任何临床疗效或安全性结果报告"
+],
+"limitations": [
+"企业新闻稿/前瞻性经营目标，非同行评议研究，亦非监管批准文件",
+"MindMotion Lite 的临床有效性未在本信息中提供任何数据支持",
+"财务目标具有不确定性，不能作为临床或处方依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T06:30:34Z"
 }
 }
 }
