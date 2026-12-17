@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T05:13:02Z",
+ "updated_at": "2026-12-17T05:20:18Z",
  "items": {
   "cec0e455b474": {
    "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
@@ -783,6 +783,22 @@
    "doi": null,
    "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014936",
    "evidence_value_score": 30,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce273dee17fa": {
+   "title": "Risk-based screening is the future of cervical cancer prevention",
+   "title_zh": "基于风险的筛查是宫颈癌预防的未来",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-16T14:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005321",
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
@@ -1826,6 +1842,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce83e7529e95": {
+   "title": "ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling",
+   "title_zh": "ALS/FTD相关TIA1通过去抑制cGAS翻译增强先天免疫信号",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41556-026-02150-0",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce7c8d867200": {
    "title": "Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer",
    "title_zh": "空间分辨的上皮–免疫异质性识别出具有子宫内膜异位症相关卵巢癌分子特征的子宫内膜异位症亚型",
@@ -2130,6 +2162,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "ce1cd554f53d": {
+   "title": "Breaking News: Cancer Blood Test Galleri Is Approved by the FDA",
+   "title_zh": "快讯：癌症血液检测Galleri获FDA批准",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-15T20:07:07Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "AACR",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.aacr.org/blog/2026/12/15/breaking-news-cancer-blood-test-galleri-is-approved-by-the-fda/",
+   "evidence_value_score": 34,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ce93f374143d": {
    "title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
    "title_zh": "FDA批准诺华靶向药物治疗干燥综合征（ianalumab，商品名Khondaya）",
@@ -2338,6 +2386,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "yes"
   },
+  "ced1e8b720a7": {
+   "title": "Low-dose computed tomography in individuals who have never smoked and those who have smoked: A retrospective cohort study in the Republic of Korea",
+   "title_zh": "从未吸烟者与吸烟者低剂量CT筛查：韩国回顾性队列研究",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-15T14:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005316",
+   "evidence_value_score": 58,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "cecfee79ae8a": {
    "title": "Is the over-conservation of charismatic species fact or misconception?",
    "title_zh": "对“魅力物种被过度保护”的判断是事实还是误解？（PLOS Biology 正式评论）",
@@ -2434,6 +2498,38 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ced3dabafd5a": {
+   "title": "Biomarkers and diagnosing asthma",
+   "title_zh": "生物标志物与哮喘诊断：FeNO和血嗜酸性粒细胞计数的证据述评",
+   "item_type": "research",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-15T08:45:40Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://adc.bmj.com/cgi/content/short/112/1/2?rss=1",
+   "evidence_value_score": 40,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce24a9d595c0": {
+   "title": "Home truths: why housing matters for child health and development",
+   "title_zh": "住房质量对儿童健康与发育的影响：观察性证据系统评价述评",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-15T08:45:40Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://adc.bmj.com/cgi/content/short/112/1/6?rss=1",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cea260440921": {
    "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
    "title_zh": "AstraZeneca 宣布收购 Rhythm Pharmaceuticals，将罕见病平台拓展至罕见肥胖领域",
@@ -2449,6 +2545,54 @@
    "evidence_value_score": 5,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce561ad72a78": {
+   "title": "Preimplantation genetic testing in myotonic dystrophy type 1: outcomes in a nationwide Dutch cohort",
+   "title_zh": "1型强直性肌营养不良的胚胎植入前遗传学检测：荷兰全国队列结局",
+   "item_type": "research",
+   "specialty_id": "obgyn",
+   "published_at": "2026-12-15T05:45:31Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jnnp.bmj.com/cgi/content/short/98/1/22?rss=1",
+   "evidence_value_score": 60,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
+  },
+  "ce439ae5a77f": {
+   "title": "LRSAM1-related sensory-predominant axonal neuropathy: a nationwide Japanese cohort study",
+   "title_zh": "LRSAM1相关感觉为主型轴索性神经病：日本全国队列研究",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-15T05:45:31Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jnnp.bmj.com/cgi/content/short/98/1/12?rss=1",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cea6fb642df1": {
+   "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
+   "title_zh": "Elranatamab 用于抗 CD38 治疗后复发或难治性多发性骨髓瘤",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-15T01:30:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "NEJM",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613294?af=R&rss=currentIssue",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ceefd0a773c4": {
    "title": "The livebearers platyfish and swordtails partially regenerate their hearts with persistent scarring",
@@ -2530,6 +2674,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cec6f5a0e103": {
+   "title": "REFLEX: massively scalable single-cell immune repertoire and multiomic profiling",
+   "title_zh": "REFLEX：大规模可扩展的单细胞免疫组库与多组学分析",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41592-026-03326-0",
+   "evidence_value_score": 32,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cec29aec1d97": {
    "title": "ASH 2026: Elranatamab Improves Outcomes Over Triplet Therapy in Relapsed or Refractory Multiple Myeloma",
    "title_zh": "ASH 2026：Elranatamab单药在复发/难治多发性骨髓瘤中优于三联方案（MagnetisMM-5）",
@@ -2544,6 +2704,22 @@
    "url": "https://ascopost.com/articles/2026/12-december/elranatamab-improves-outcomes-over-triplet-therapy-in-relapsed-or-refractory-multiple-myeloma/",
    "evidence_value_score": 62,
    "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
+  "ceb26d6ef0c5": {
+   "title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+   "title_zh": "Exagamglogene autotemcel CRISPR 基因编辑治疗重型镰状细胞病：3 期 CLIMB SCD-121 试验最终结果",
+   "item_type": "research",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41591-026-04802-y",
+   "evidence_value_score": 78,
+   "clarity_level": "clear",
    "adds_new_evidence": "yes"
   },
   "cea86f28dbaf": {
@@ -2625,6 +2801,22 @@
    "evidence_value_score": 45,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
+  },
+  "ce83aab4dcdc": {
+   "title": "Author Correction: LIMIT is an immunogenic lncRNA in cancer immunity and immunotherapy",
+   "title_zh": "作者更正：LIMIT 是肿瘤免疫与免疫治疗中的免疫原性 lncRNA",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41556-026-02192-4",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce7f47414436": {
    "title": "A Study of MK-8527 to Prevent Human Immunodeficiency Virus Type 1 (HIV-1) (MK-8527-010)",
@@ -2769,6 +2961,22 @@
    "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce476456fc8e": {
+   "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+   "title_zh": "Exagamglogene autotemcel（CRISPR 基因编辑）治疗输血依赖型 β-地中海贫血：3 期 CLIMB THAL-111 试验最终结果",
+   "item_type": "research",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41591-026-04801-z",
+   "evidence_value_score": 72,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ce40c3a53dde": {
    "title": "A Clinical Study of Molnupiravir to Prevent Severe Illness From Coronavirus Disease 2019 (COVID-19) in People Who Are High Risk (MK-4482-023)",
@@ -3041,6 +3249,22 @@
    "evidence_value_score": 35,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
+  },
+  "ce54706f46ad": {
+   "title": "What We Actually Know About GLP-1 Drugs and Cancer",
+   "title_zh": "关于 GLP-1 药物与癌症，我们目前实际知道什么",
+   "item_type": "research",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-14T11:04:46Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "AACR",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.aacr.org/blog/2026/12/14/what-we-actually-know-about-glp-1-drugs-and-cancer/",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce1ec78e50dc": {
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
@@ -3522,6 +3746,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "ce40e3d4edaa": {
+   "title": "Accelerating Early-Phase Clinical Trials — Lessons from Australia for U.S. Regulatory Reform",
+   "title_zh": "加速早期临床试验——澳大利亚经验对美国监管改革的启示",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-12T12:30:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "NEJM",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMp2608888?af=R&rss=currentIssue",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce804755a746": {
    "title": "Nature一作在线解读：全球医学知识来源的不平等性｜集智读书会特别活动",
    "title_zh": "Nature 一作解读：全球临床试验参与的不平等性（集智读书会特别活动）",
@@ -3552,6 +3792,22 @@
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02309-3/fulltext?rss=yes",
    "evidence_value_score": 32,
    "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "cec63ca49771": {
+   "title": "Navigating GLP-1 use: health, costs, and policy",
+   "title_zh": "导航 GLP-1 的使用：健康、成本与政策",
+   "item_type": "research",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-12T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s44401-026-00174-0",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "cebaec639518": {
@@ -3810,6 +4066,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
+  "ce676390a59b": {
+   "title": "Latest weekly winter virus surveillance data",
+   "title_zh": "英国冬季呼吸道病毒最新周度监测数据",
+   "item_type": "research",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-10T14:00:04Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "UK Government",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce0dfdca2325": {
    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
    "title_zh": "AlphaFold Kinome：绘制细胞内部信号传导的“线路图”",
@@ -3938,6 +4210,38 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cee2ef057271": {
+   "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
+   "title_zh": "胶质瘤代谢重编程重塑神经元-肿瘤通讯以促进肿瘤生长",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-10T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01336-X?rss=yes",
+   "evidence_value_score": 28,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ceddd08b3ff8": {
+   "title": "Gaming disorder",
+   "title_zh": "游戏障碍（Nature Reviews Disease Primers 综述）",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-10T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41572-026-00761-3",
+   "evidence_value_score": 52,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ced48722809c": {
    "title": "Wolbachia : a lasting buzzkill for dengue",
    "title_zh": "Wolbachia：对登革热的持久抑制",
@@ -3951,6 +4255,22 @@
    "doi": null,
    "url": "https://www.nature.com/articles/s41579-026-01406-8",
    "evidence_value_score": 58,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cebbc1255566": {
+   "title": "Gaming disorder",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-10T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41572-026-00767-x",
+   "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -4130,6 +4450,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ceee5b7867a9": {
+   "title": "Lipid uptake by fibroblasts supports antitumor immunity in pancreatic cancer",
+   "title_zh": "胰腺癌中成纤维细胞摄取脂质支持抗肿瘤免疫",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-09T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00440-5?rss=yes",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ceec42819151": {
    "title": "2026 ESAIC consensus document: end of life care, palliative medicine, and the anaesthetist. Paper 1: an ethical overview: In collaboration with the European Geriatric Medicine Society.",
    "title_zh": "2026 ESAIC共识文件：终末期照护、姑息医学与麻醉医师 第1篇：伦理概述",
@@ -4178,6 +4514,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "ceaea643e94d": {
+   "title": "RNA methylation sustains inflammatory macrophage states in sepsis",
+   "title_zh": "RNA 甲基化维持脓毒症中炎症性巨噬细胞状态",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-09T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00435-1?rss=yes",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ceaa159a3fa3": {
    "title": "Turning spatial omics networks into patient-level predictions",
    "title_zh": "将空间组学网络转化为患者层面预测：SPIN 框架",
@@ -4193,6 +4545,22 @@
    "evidence_value_score": 35,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
+  },
+  "ce9f3c1b34a4": {
+   "title": "Telomerase-style immunity in bacteria",
+   "title_zh": "细菌中类端粒酶式免疫机制",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-09T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00476-2?rss=yes",
+   "evidence_value_score": 20,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce83ac1fc806": {
    "title": "First plasmid DNA immunotherapy gets FDA nod",
@@ -4224,6 +4592,22 @@
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-can-anthracycline-based-chemoimmunotherapy-be-omitted-for-some-patients-with-triple-negative-breast-cancer/",
    "evidence_value_score": 38,
    "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce58d9867e5e": {
+   "title": "Electrifying the gut",
+   "title_zh": "经迷走神经刺激“电击”肠道",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-09T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-host-microbe/fulltext/S1931-3128(26)00477-4?rss=yes",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce4c5591cb40": {
@@ -4498,6 +4882,22 @@
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
   },
+  "ce2e9cf79148": {
+   "title": "Evaluating ChatGPT for decision-making in multimodal clinical cases: accuracy, influencing factors, and human-AI voting ensemble",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-07T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s44401-026-00175-z",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce17de163a74": {
    "title": "Cross-organ communication in bone regeneration and homeostasis",
    "title_zh": "骨再生与骨稳态中的跨器官通讯",
@@ -4577,6 +4977,22 @@
    "evidence_value_score": 26,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce4b29640946": {
+   "title": "Record number of hepatitis B diagnoses in 2025",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-03T16:15:47Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "UK Government",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.gov.uk/government/news/record-number-of-hepatitis-b-diagnoses-in-2025",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "cec163dd7506": {
    "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
@@ -4674,6 +5090,38 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "cee65bdd6381": {
+   "title": "One-pot CRISPR diagnostics: comparative analysis and clinical translation readiness",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-01T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41596-026-01456-5",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ceb620ef4a27": {
+   "title": "Rapid immunostaining and high-resolution three-dimensional light-sheet microscopy of intact calcified tissues",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-01T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41596-026-01474-3",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce41eb3afb4a": {
    "title": "NCCN Guidelines® Insights: Neuroendocrine and Adrenal Tumors, Version 2.2026.",
    "title_zh": "NCCN指南共识：神经内分泌肿瘤与肾上腺肿瘤 2026年第2版",
@@ -4703,6 +5151,22 @@
    "doi": "10.6004/jnccn.2026.0055",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43165961/",
    "evidence_value_score": 66,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce6b705ff55f": {
+   "title": "IgA: guardian of both the microbiota and the epithelium",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-30T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41577-026-01381-4",
+   "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -4801,6 +5265,22 @@
    "evidence_value_score": 15,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce374dd90aeb": {
+   "title": "The immune system reads and remembers the nutritional environment",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "immunology",
+   "published_at": "2026-11-27T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41577-026-01383-2",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce1f7668a4dc": {
    "title": "An open label, multicenter roll-over extension program (REP) to characterize the long-term safety and tolerability of iptacopan (LNP023) in patients with Paroxysmal Nocturnal Hemoglobinuria (PNH) who have completed PNH Phase 2 and Phase 3 studies with iptacopan.",
@@ -5058,6 +5538,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "cee03cc97730": {
+   "title": "[Correspondence] Humoral immunity after mRNA SARS-CoV-2 XFG vaccination",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-11-05T23:30:02Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00569-4/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cea2e3d87365": {
    "title": "A Phase Ib/III, Open-label, Randomised Study of Capivasertib plus CDK4/6 Inhibitors and Fulvestrant versus CDK4/6 Inhibitors and Fulvestrant in Hormone Receptor-Positive and Human Epidermal Growth Factor Receptor 2-Negative Locally Advanced, Unresectable or Metastatic Breast Cancer (CAPItello-292)",
    "title_zh": "Capivasertib联合CDK4/6抑制剂及氟维司群对比CDK4/6抑制剂及氟维司群治疗HR阳性、HER2阴性局部晚期不可切除或转移性乳腺癌的Ib/III期开放标签随机研究（CAPItello-292）",
@@ -5072,6 +5568,22 @@
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2023-504997-39-00",
    "evidence_value_score": 12,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "cee39de71f15": {
+   "title": "[Comment] Andes virus management—balancing infection control with patient safety and autonomy",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-11-03T23:30:01Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00581-5/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce9d317a9866": {
@@ -5169,6 +5681,38 @@
    "evidence_value_score": 6,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce4a04f01777": {
+   "title": "Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-10-13T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01064-0?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce85e6fd76cf": {
+   "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-10-10T07:49:45Z",
+   "first_seen_at": "2026-12-17T05:20:18Z",
+   "organization": "WHO",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce15bb09dd75": {
    "title": "Clinical practice guidance for imaging selection in pulsatile tinnitus: an evidence-based expert consensus.",
