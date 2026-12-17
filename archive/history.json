@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T05:30:28Z",
+ "updated_at": "2026-12-17T05:40:11Z",
  "items": {
   "cec0e455b474": {
    "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
@@ -1794,6 +1794,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "cebbfdce1c80": {
+   "title": "Attention maps as a window into allostery",
+   "title_zh": "注意力图作为观察变构效应的窗口",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-systems/fulltext/S2405-4712(26)00294-2?rss=yes",
+   "evidence_value_score": 45,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ceb235e1d0b0": {
    "title": "AI platform designs dual-target peptides",
    "title_zh": "AI平台设计双靶点肽类分子",
@@ -2546,6 +2562,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "ce8e9d747256": {
+   "title": "Collateral consequences of oxidative stress responses result in mitomycin C sensitivity",
+   "title_zh": "氧化应激反应的附带后果导致对丝裂霉素C敏感",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-15T14:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012399",
+   "evidence_value_score": 48,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce71207db2b4": {
    "title": "Vertex’s pipeline strategy: Continuing to expand beyond its cystic fibrosis stronghold",
    "title_zh": "Vertex 的管线策略：持续在囊性纤维化核心之外扩张",
@@ -2800,6 +2832,22 @@
    "url": "https://clinicaltrials.gov/study/NCT04502394",
    "evidence_value_score": 34,
    "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "cee62b7ea0ce": {
+   "title": "Building resilience in adults: a systematic review and network meta-analysis of comparative efficacy of resilience interventions",
+   "title_zh": "成人心理韧性构建：心理韧性干预比较疗效的系统综述与网络荟萃分析",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s44184-026-00262-x",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cee1e737dcbd": {
@@ -3954,6 +4002,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce256903b5c8": {
+   "title": "Longitudinal real-world treatment and hospitalisation dynamics in relation to genetic liability across primary psychotic disorders and bipolar disorder",
+   "title_zh": "原发性精神病性障碍与双相障碍中遗传易感性与真实世界治疗和住院动态的纵向关联",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-13T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s44184-026-00265-8",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ce15f206350a": {
    "title": "ISRS-ESTRO guidelines on dose-escalated radiotherapy for WHO grade 2 and 3 meningiomas: the SEaSTORM systematic review and meta-analysis.",
    "title_zh": "ISRS-ESTRO 关于WHO 2级和3级脑膜瘤剂量递增放疗的指南：SEaSTORM 系统评价与荟萃分析",
@@ -4113,6 +4177,22 @@
    "evidence_value_score": 22,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
+  },
+  "ce20de411bab": {
+   "title": "Genetic partitioning of cardiometabolic disease",
+   "title_zh": "cardiometabolic disease 的遗传学分型",
+   "item_type": "research",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-11T14:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1012387",
+   "evidence_value_score": 62,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ce22da9fb1fc": {
    "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
@@ -4431,6 +4511,38 @@
    "doi": null,
    "url": "https://pharmatimes.com/news/genfit-advances-gns561-after-positive-trial-data/",
    "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce0038476dad": {
+   "title": "A tumor-to-brainstem circuit drives sympathetic outflow and myelopoiesis in BAP1-deficient cancers",
+   "title_zh": "BAP1缺陷型癌症中肿瘤到脑干的回路驱动交感流出和髓系造血",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-10T08:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "AAAS / Science",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.science.org/doi/abs/10.1126/science.aed1271?af=R",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "cecf011112f2": {
+   "title": "Early-life conditions shape lifetime reproductive outcomes in a wild mammal",
+   "title_zh": "早期生活条件塑造野生哺乳动物的终生繁殖结局",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-10T07:00:11Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "AAAS / Science",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.science.org/doi/abs/10.1126/science.aed6509?af=R",
+   "evidence_value_score": 8,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -4930,6 +5042,38 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "ce688074dc27": {
+   "title": "Self-harm surveillance: an analysis of ICD-10-CM code R45.88, non-suicidal self-harm, with no co-occurring injury code",
+   "title_zh": "自伤监测：ICD-10-CM代码R45.88（非自杀性自伤）且无共病损伤代码的分析",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-08T04:51:37Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://injuryprevention.bmj.com/cgi/content/short/32/6/1031?rss=1",
+   "evidence_value_score": 20,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce6301eeb981": {
+   "title": "Knowledge, mobility and the built environment: assessing risk factors for road traffic incidents during childrens school journeys in urban Blantyre, Malawi - an observational study",
+   "title_zh": "知识、出行方式与建成环境：评估马拉维布兰太尔城市儿童上学途中道路交通伤害风险因素的观察性研究",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-08T04:51:37Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://injuryprevention.bmj.com/cgi/content/short/32/6/1016?rss=1",
+   "evidence_value_score": 60,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
+  },
   "ce7177a94ddf": {
    "title": "AstraZeneca demonstrates breadth of innovation across haematology and cell therapy portfolio and pipeline at ASH 2026",
    "title_zh": "AstraZeneca 在 ASH 2026 展示血液学与细胞治疗管线及组合创新",
@@ -5026,6 +5170,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "ce24235c0cf3": {
+   "title": "Five-year data from lecanemab trial",
+   "title_zh": "lecanemab试验的五年数据",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-08T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41582-026-01306-8",
+   "evidence_value_score": 45,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce1c9d265a26": {
    "title": "Body–brain communication across the microbiota–gut–brain axis",
    "title_zh": "微生物群–肠–脑轴中的身体–脑通讯",
@@ -5057,6 +5217,22 @@
    "evidence_value_score": 45,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce0d2481944b": {
+   "title": "Potential biomarker for chronic traumatic encephalopathy",
+   "title_zh": "慢性创伤性脑病（CTE）的潜在生物标志物",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-08T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41582-026-01304-w",
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ce408098bfd9": {
    "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
@@ -5346,6 +5522,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "ce3daebb7523": {
+   "title": "Single-cell morpho-molecular foundation modeling from histopathology with PAST",
+   "title_zh": "基于组织病理学的单细胞形态-分子基础模型PAST",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-02T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-systems/fulltext/S2405-4712(26)00268-1?rss=yes",
+   "evidence_value_score": 40,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ced5234be4e7": {
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "title_zh": "CellGemma：Google DeepMind 提出预测细胞反应的AI模型以加速癌症研究",
@@ -5556,7 +5748,7 @@
   },
   "ce374dd90aeb": {
    "title": "The immune system reads and remembers the nutritional environment",
-   "title_zh": "",
+   "title_zh": "免疫系统“读取并记住”营养环境",
    "item_type": "research",
    "specialty_id": "immunology",
    "published_at": "2026-11-27T00:00:00Z",
@@ -5566,9 +5758,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.nature.com/articles/s41577-026-01383-2",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce1f7668a4dc": {
    "title": "An open label, multicenter roll-over extension program (REP) to characterize the long-term safety and tolerability of iptacopan (LNP023) in patients with Paroxysmal Nocturnal Hemoglobinuria (PNH) who have completed PNH Phase 2 and Phase 3 studies with iptacopan.",
@@ -5636,7 +5828,7 @@
   },
   "cede1e904dcd": {
    "title": "Collecting contemporary, population-based evidence on sexual and reproductive health: methods of Britains fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4)",
-   "title_zh": "",
+   "title_zh": "英国第四次全国性态度与生活方式调查（Natsal-4）的方法学：采集当代人群层面的性与生殖健康证据",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-11-24T23:30:25Z",
@@ -5646,13 +5838,13 @@
    "pmid": null,
    "doi": null,
    "url": "http://sti.bmj.com/cgi/content/short/102/8/493?rss=1",
-   "evidence_value_score": 55,
+   "evidence_value_score": 42,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce788101dd37": {
    "title": "Early signs, late action: missed HIV testing opportunities in routine clinical practice",
-   "title_zh": "",
+   "title_zh": "早期信号、迟滞行动：常规临床实践中被错过的 HIV 检测机会",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-11-24T23:30:25Z",
@@ -5664,7 +5856,7 @@
    "url": "http://sti.bmj.com/cgi/content/short/102/8/502?rss=1",
    "evidence_value_score": 55,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "cec22e70d57e": {
    "title": "A randomised, multi-center, double-blind, sham-controlled, parallel-group, phase III clinical study to evaluate the efficacy and safety of intrathecally administered rugonersen in pediatric and adult participants with Angelman syndrome.",
@@ -5730,6 +5922,38 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "cef155b13d95": {
+   "title": "[News] PAHO region-wide access agreements for HPV testing",
+   "title_zh": "[资讯] PAHO 与两家厂商达成区域 HPV 检测可及性协议",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-19T23:30:01Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00632-7/fulltext?rss=yes",
+   "evidence_value_score": 14,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce568df16a0e": {
+   "title": "[News] ACS updates prostate cancer screening guidelines",
+   "title_zh": "ACS更新前列腺癌筛查指南",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-19T23:30:01Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00633-9/fulltext?rss=yes",
+   "evidence_value_score": 62,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ced83dcf00ce": {
    "title": "Non-hormonal management of menopause symptoms-the statement of the European Society of Gynecology.",
    "title_zh": "绝经症状的非激素治疗——欧洲妇科学会声明",
@@ -5762,6 +5986,38 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce6aca5296f0": {
+   "title": "Sex differences in cancer prevention and patient perceptions among people aging with HIV",
+   "title_zh": "HIV感染老龄化人群癌症预防与患者感知的性别差异",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-11-17T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s44294-026-00170-7",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce1f9efbaa21": {
+   "title": "Innate immune memory of past hepatic injury promotes ischemic cardiac inflammation",
+   "title_zh": "既往肝损伤的先天免疫记忆促进缺血性心脏炎症",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-11-17T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00449-3?rss=yes",
+   "evidence_value_score": 32,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ceb64fa8f843": {
    "title": "【器审科普小课堂】解码黑科技：脑机接口技术在临床上可以做什么",
    "title_zh": "【器审科普小课堂】解码黑科技：脑机接口技术在临床上可以做什么",
@@ -5776,6 +6032,54 @@
    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490768&idx=1&sn=3d996bdeed7ecb4714c0095550abf1f8",
    "evidence_value_score": 30,
    "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce189165411e": {
+   "title": "MRI-based mathematical modeling to predict the response of cervical cancer patients to chemoradiation",
+   "title_zh": "基于MRI数学建模预测宫颈癌患者放化疗反应",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-13T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s44294-026-00169-0",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "cef6064b87c7": {
+   "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
+   "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-11-12T23:30:01Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00330-9/fulltext?rss=yes",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce2f87d59b61": {
+   "title": "[Comment] Ending the global neglect of pneumonia: from awareness to accountability",
+   "title_zh": "[评论] 终结全球对肺炎的忽视：从意识提升到问责落实",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-11-11T23:30:01Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00229-8/fulltext?rss=yes",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "ce8f9d1fc21f": {
@@ -5812,7 +6116,7 @@
   },
   "cebc0af838ff": {
    "title": "High resolution structures of rat brain V-ATPase with concanamycin",
-   "title_zh": "",
+   "title_zh": "大鼠脑V-ATPase与concanamycin的高分辨率结构",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-11-11T00:00:00Z",
@@ -5822,8 +6126,24 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.cell.com/structure/fulltext/S0969-2126(26)00326-6?rss=yes",
-   "evidence_value_score": 55,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
+  "ce98d8e30bed": {
+   "title": "16-h fasting optimizes cancer immunotherapy in mice and humans",
+   "title_zh": "16小时禁食优化小鼠与人类的肿瘤免疫治疗",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-11T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00490-0?rss=yes",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce8921eac1fc": {

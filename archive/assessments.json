@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T05:31:41Z",
+"updated_at": "2026-12-17T05:41:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -10691,6 +10691,678 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T05:31:41Z"
+}
+},
+"cebbfdce1c80": {
+"hash": "33984185d3ab799a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "注意力图作为观察变构效应的窗口",
+"summary_zh": "该研究报道蛋白语言模型的注意力图可从单一序列中提取与变构偶联相关的信号，无需序列比对或输入结构。作者用这些评分指导两个人类酶中的靶向实验，属于计算预测与实验验证相结合的方法学研究。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要清楚说明方法概念和两个人类酶中的实验验证，但未提供样本量、预测性能、效应量或具体酶名，结果明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "属于早期方法学概念验证，仅有少量实验验证，无临床终点或独立队列性能数据，尚不能改变临床或药物开发实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了变构位点预测的新方法学线索，但不是直接临床疗效或标准治疗证据。",
+"key_points": [
+"蛋白语言模型注意力图可能携带变构偶联信号",
+"无需比对或结构输入，可评分指导实验",
+"在两个人类酶中做了靶向实验验证"
+],
+"limitations": [
+"摘要未报告定量预测性能或样本量",
+"仅两个酶的概念验证，外推性有限",
+"未涉及临床或药物开发终点"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:31Z"
+}
+},
+"ce8e9d747256": {
+"hash": "d85e3895989dfc1d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "氧化应激反应的附带后果导致对丝裂霉素C敏感",
+"summary_zh": "在Caulobacter crescentus中，OxyR激活过氧化氢解毒基因KatG，同时诱导AhpCF还原酶系统，反而使细胞对还原性活化的基因毒素丝裂霉素C（mitomycin C）敏感。纯化组分实验显示AhpF可还原MMC，单独过表达ahpF足以致敏，短暂氧化应激也可诱导该脆弱性。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对机制方向和关键实验结论描述较清楚，但未给出定量效应、菌株细节或统计信息。",
+"evidence_value_level": "low",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "为细菌遗传与生化机制研究，可提示耐药/致敏机制，但尚无人类临床或治疗性干预数据，证据价值限于临床前机制层面。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "增加了抗氧化信号附带致敏的机制证据，但并非直接临床实践证据。",
+"key_points": [
+"OxyR激活KatG并诱导AhpCF，后者使细胞对MMC敏感",
+"AhpF被鉴定为还原MMC的酶，过表达足以致敏",
+"短暂氧化应激可诱导该附带脆弱性，可能不限于Caulobacter"
+],
+"limitations": [
+"主要为细菌模型与纯化组分实验",
+"摘要无定量效应量和统计细节",
+"是否可外推至临床感染或化疗仍需验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:31Z"
+}
+},
+"cee62b7ea0ce": {
+"hash": "202f97f71a6109a8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "成人心理韧性构建：心理韧性干预比较疗效的系统综述与网络荟萃分析",
+"summary_zh": "该条目仅提供系统综述与网络荟萃分析的题名和期刊元数据，未提供摘要结果。无法评估纳入研究、干预比较、效应量或证据确定性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名和出版信息，无摘要、结果或结论，无法判断疗效比较的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "系统综述/网络荟萃分析设计本身可能具有较高证据等级，但缺少结果信息，无法评估其方法学质量、效应量和确定性。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无结果数据，不能判断是否较既往证据提供新增疗效证据。",
+"key_points": [
+"设计为系统综述与网络荟萃分析",
+"主题为成人心理韧性干预的比较疗效",
+"当前仅有题名，无结果摘要"
+],
+"limitations": [
+"无摘要和结果数据",
+"无法评估纳入研究质量与网状关系",
+"不能据此形成疗效或指南结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:31Z"
+}
+},
+"ce256903b5c8": {
+"hash": "b721465b60ff24f0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "原发性精神病性障碍与双相障碍中遗传易感性与真实世界治疗和住院动态的纵向关联",
+"summary_zh": "该条目仅提供纵向真实世界研究的题名和期刊元数据，未提供摘要结果。无法评估样本来源、遗传易感性指标、治疗与住院结局或关联效应。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名和出版信息，无摘要、样本量或结果，无法判断研究结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "纵向真实世界设计可能提供观察性证据，但缺少结果与关键方法信息，无法评估偏倚风险和证据强度。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无结果数据，不能判断是否新增遗传易感性与真实世界结局关联的证据。",
+"key_points": [
+"纵向真实世界治疗与住院动态研究",
+"涉及原发性精神病性障碍和双相障碍的遗传易感性",
+"当前仅有题名，无结果信息"
+],
+"limitations": [
+"无摘要和结果数据",
+"无法评估混杂控制与遗传指标定义",
+"不能据此推断临床治疗或住院风险"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:31Z"
+}
+},
+"ce20de411bab": {
+"hash": "a2e038dae577f66c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "cardiometabolic disease 的遗传学分型",
+"summary_zh": "该研究将2型糖尿病（T2D）与冠状动脉疾病（CAD）视为同一 cardiometabolic 连续谱，利用贝叶斯非负矩阵分解对885个相关变异和68个 cardiometabolic 性状进行聚类，识别出10个具有不同基因、组织和细胞类型特征的生物学聚类。研究在UK Biobank中显示聚类分区多基因评分（cPGS）对T2D、CAD及二者共病具有不同关联模式，并在非洲、东亚、南亚 ancestry 及 All of Us 中部分复制。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要中报告了聚类数量、组织细胞富集及主要OR和置信区间，但摘要末尾被截断，且未提供临床效用或推荐，结果清晰度受限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "提供了T2D-CAD共享遗传结构的分型框架和多 ancestry 复制，属于增量机制与风险分层证据；但为观察性遗传关联研究，尚未证明可改变临床实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对于将T2D和CAD分开研究的既有做法，新增了连续谱聚类及cPGS分型证据，但属于探索性增量证据。",
+"key_points": [
+"将T2D与CAD作为连续谱，识别10个生物学聚类。",
+"cPGS在不同疾病及共病中呈现不同关联，血压-身高cPGS与共病关联最强。",
+"结果在多个 ancestry 和 All of Us 中部分复制。"
+],
+"limitations": [
+"仅依据摘要，全文数据与模型细节不可见。",
+"观察性遗传关联不能证明因果关系或临床效用。",
+"摘要截断，部分结论和局限性无法完整评估。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:43Z"
+}
+},
+"ce0038476dad": {
+"hash": "afdf8249b197cb2b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BAP1缺陷型癌症中肿瘤到脑干的回路驱动交感流出和髓系造血",
+"summary_zh": "该条目仅提供 Science 期刊的标题和卷期信息，未见研究摘要或结果数据。无法评估该肿瘤-脑干回路研究的样本、设计、主要终点或临床意义。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名和期刊卷期，无摘要、结果或结论信息，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "缺乏研究设计、样本量、结果和统计信息，不能形成可评估的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示可能为新的机制研究，但无摘要或结果，无法确认是否新增可靠证据。",
+"key_points": [
+"仅见标题和期刊卷期信息。",
+"研究涉及BAP1缺陷型癌症、肿瘤-脑干回路、交感流出与髓系造血。",
+"无结果数据可供评估。"
+],
+"limitations": [
+"无摘要，无法评估研究设计与结果。",
+"不能判断样本量、终点和统计可靠性。",
+"不能作为临床实践或指南依据。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:43Z"
+}
+},
+"cecf011112f2": {
+"hash": "eab8d3351d24aa93",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "早期生活条件塑造野生哺乳动物的终生繁殖结局",
+"summary_zh": "该条目仅为 Science 期刊的标题和页码信息，无摘要或结果数据。研究主题为野生哺乳动物早期生活条件与终生繁殖结局，不属于直接的人类临床干预证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名和期刊页码，无摘要、研究结果或结论，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "信息不足以评估研究设计、样本和结果，且为野生动物生态学研究，对人类临床实践的直接循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无摘要和结果，无法确认其新增证据内容；与人类标准治疗也无直接对应关系。",
+"key_points": [
+"仅见标题和期刊页码信息。",
+"研究对象为野生哺乳动物，主题为早期生活条件与终生繁殖。",
+"无结果数据可供评估。"
+],
+"limitations": [
+"无摘要，无法评估研究设计与结果。",
+"动物生态学发现不能直接外推至人类临床实践。",
+"不能作为诊疗或指南推荐依据。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:43Z"
+}
+},
+"ce688074dc27": {
+"hash": "54eb467a2532231c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "自伤监测：ICD-10-CM代码R45.88（非自杀性自伤）且无共病损伤代码的分析",
+"summary_zh": "该研究关注ICD-10-CM新增的非自杀性自伤代码R45.88，以及仅有该代码而无共病损伤代码的病例是否会被现行自伤伤害指标排除。摘要说明了研究背景和潜在政策意义，但未给出具体分析结果、样本量或效应估计。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要仅陈述研究问题和意义，缺少主要结果、样本量和统计估计，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "主题对自伤监测编码标准有潜在价值，但当前摘要无结果数据，无法评估准确性和影响。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能提示R45.88编码纳入监测标准的必要性，但无结果数据，尚不能确认是否形成新增证据。",
+"key_points": [
+"评估ICD-10-CM代码R45.88及无共病损伤代码病例的自伤监测纳入问题。",
+"摘要强调现行CDC自伤伤害指标依赖损伤代码，可能漏检部分病例。",
+"未报告具体研究结果或统计量。"
+],
+"limitations": [
+"摘要缺少主要结果和样本量。",
+"监测编码分析不能直接等同于临床结局或干预效果。",
+"需全文验证病例定义、数据来源和偏倚控制。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:43Z"
+}
+},
+"ce6301eeb981": {
+"hash": "30fcbdc777c1e9be",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "知识、出行方式与建成环境：评估马拉维布兰太尔城市儿童上学途中道路交通伤害风险因素的观察性研究",
+"summary_zh": "该观察性研究发表于Injury Prevention，调查布兰太尔学龄儿童上学通勤中的道路交通伤害情况，报告超过5%的儿童曾遭遇道路交通事故、近30%经历过险情（near-miss），而单纯的道路安全教育与事故减少无关联。现场观测显示学校附近超过60%的车辆超过安全限速，道路环境星级评估中存在仅获2星的明显基础设施缺陷。结果提示，仅靠教育不够，应优先采取交通静化、改善步行设施和加强执法等综合措施。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出了主要结局方向（事故>5%、险情~30%、超速>60%、星级低至2星）及“仅教育无关联”的结论，方向一致且陈述明确；但摘要未提供样本量、抽样方式和效应量，因此仅达到“结果方向明确”的程度。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "研究属于本地、观察性流行病学数据，直接测量了超速与道路环境缺陷等客观指标，可为中低收入国家的道路安全政策提供依据；但因单城市横断面设计和缺乏混杂因素控制，无法验证因果关系，也不能直接改变全球临床或公共卫生标准实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "补充了马拉维布兰太尔儿童通勤道路交通伤害事件、险情，以及超速与道路基础设施的具体本地量化数据，属于此前该地区相对缺乏的现场证据。",
+"key_points": [
+"儿童上学通勤中事故发生率>5%、险情近30%，提示暴露水平高",
+"仅道路安全教育与事故减少无关联，需综合干预（交通静化、步行设施与执法）",
+"学校周边>60%车辆超速，道路环境星级评估低至2星"
+],
+"limitations": [
+"摘要未提供样本量、抽样方法、回忆偏倚控制等设计细节",
+"横断面观察性设计无法确立因果关系",
+"单一城市（布兰太尔）结果外推至其他国家或城市需谨慎"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:57Z"
+}
+},
+"ce24235c0cf3": {
+"hash": "a6f4f2f481a71a55",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "lecanemab试验的五年数据",
+"summary_zh": "Nature Reviews Neurology的研究动态称，CLARITY AD试验开放标签扩展期显示lecanemab治疗5年后仍有持续临床获益。该条目为编辑性研究简报，摘要未提供任何效应量、安全性结局或对照比较数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向性表述（5年后继续存在临床获益）明确，但无具体数值、无置信区间、无ARIA等安全性信息，且为开放标签无同期对照，故明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "来自期刊研究亮点的二手概述，并非完整原始研究报告；开放标签扩展缺乏对照，存在随访衰减、失访、安慰剂对照缺失及选择偏倚等问题，仅可能支持长期耐受性/持续性价值的背景论证，不足以改变处方或指南推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "属于CLARITY AD开放标签扩展的长期随访数据更新，对已确立的抗淀粉样蛋白治疗证据属于增量而非质变；且本条目为二次转述，未见原始数据与统计分析细节，故判定为不确定。",
+"key_points": [
+"CLARITY AD开放标签扩展显示5年持续临床获益（方向性描述）",
+"条目为Nature Reviews Neurology研究简报，而非原始全文",
+"未报告效应量、生物标志物与ARIA安全性数据"
+],
+"limitations": [
+"开放标签扩展无安慰剂对照，无法排除自然病程与期望效应",
+"摘要缺失全部定量结果与安全性数据",
+"二次报道未经原始数据的统计核查，不能作为处方依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:57Z"
+}
+},
+"ce0d2481944b": {
+"hash": "fc8db371a07ff545",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "慢性创伤性脑病（CTE）的潜在生物标志物",
+"summary_zh": "该Nature Reviews Neurology研究动态称，在Clinical Trials on Alzheimer's Disease（CTAD）会议上报告的新进展可能使慢性创伤性脑病在生前得到诊断。条目为会议报道的再转述，摘要未提供队列规模、诊断准确性（敏感度/特异度）或验证方式。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有“可能迈向生前诊断”的方向性表述（step closer），关键结果如敏感度、特异度、金标准对照和可重复性均缺失，无法判断结果的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "信息仅为会议报道的编辑转述，无样本量、无对照、无诊断准确性数据，也无同行评议全文可供评估。不符合可评价的有效临床证据标准。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新诊断标志物若成立来可能构成新增证据，但目前仅停留在学术会议报告层面，无同行评议全文与独立验证，不能确认为已确立的新增循证证据。",
+"key_points": [
+"主题为CTE的生前诊断生物标志物，来源为CTAD会议报告",
+"无诊断准确性、样本量或金标准对照信息",
+"属于期刊研究亮点转述，非原始研究全文"
+],
+"limitations": [
+"会议报告未经完整同行评议全文验证",
+"无任何定量诊断性能数据，无法评估临床可用性",
+"二次编辑转述可能放大原始结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:57Z"
+}
+},
+"ce3daebb7523": {
+"hash": "a97e3d1e7bb19ee6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于组织病理学的单细胞形态-分子基础模型PAST",
+"summary_zh": "Yang等在Cell Systems提出PAST，一种基于配对组织病理图像和单细胞转录组训练的泛癌种形态-分子基础模型。该模型可学习可迁移的单细胞表征，支持基因表达预测、虚拟免疫组化（virtual IHC）和跨癌种生存建模。该研究属于方法学/技术框架工作，摘要未报告外部验证队列与临床效用结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "模型构建思路与所支持任务（基因表达预测、虚拟IHC、生存建模）描述清楚，但缺少性能指标、验证方式与临床终点，技术效用的结论明确性受限。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属于计算方法学探索性研究，可能为后续转化研究提供工具，但未展示前瞻性或多中心外部验证，亦无临床决策或患者结局改善的证据，目前不构成实践改变的循证依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在方法学层面提供了“病理形态-分子状态”连接的新框架，可能属于技术增量；但在临床循证层面，尚无患者结局改善或诊断准确性验证数据，故是否为新增循证证据不确定。",
+"key_points": [
+"PAST为泛癌种组织病理-单细胞转录组配对训练的基础模型",
+"可支持基因表达预测、虚拟IHC与生存建模",
+"目前为技术框架报告，缺少临床结局与外部验证结果"
+],
+"limitations": [
+"摘要未提供训练/验证队列规模、数据来源与外部验证方案",
+"无诊断准确性或临床效用（患者结局）证据",
+"AI基础模型的泛化性、可重复性与临床可部署性尚未验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:40:57Z"
+}
+},
+"ce374dd90aeb": {
+"hash": "8b566883d8db9535",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "免疫系统“读取并记住”营养环境",
+"summary_zh": "这是一篇发表于《Nature Reviews Immunology》的综述性文章，指出营养状况不仅影响当下的免疫应答，还可在营养条件改变后影响机体对后续挑战的反应。文章强调需明确哪些膳食暴露具有持久效应及其建立与维持机制，从而拓展对“营养史塑造后续免疫”的认识。摘要仅为概念性阐述，未提供原始研究数据、样本量或具体效应估计。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有综述性摘要文字，未说明系统检索策略、纳入研究范围或任何定量结果，无法判断具体结论的确定性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "摘要为概念性/观点性概述，既非原始研究也非系统评价，无数据、无设计细节，不能作为疗效或干预证据使用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属叙述性综述框架，未报告新的一手数据或系统汇总结果，相对于既有免疫营养学知识不构成新增循证证据。",
+"key_points": [
+"提出营养暴露可对免疫应答产生持久“记忆”效应的概念框架",
+"强调需研究哪些膳食暴露具有长期影响及其机制",
+"摘要无原始数据与定量结果"
+],
+"limitations": [
+"仅有摘要，无法评估检索与纳入方法",
+"无样本量、效应量或统计结果",
+"综述/评论类文章，不作为临床干预证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:09Z"
+}
+},
+"cede1e904dcd": {
+"hash": "493441588ca09ed4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "英国第四次全国性态度与生活方式调查（Natsal-4）的方法学：采集当代人群层面的性与生殖健康证据",
+"summary_zh": "该文描述 Natsal-4 为应对应答率下降与 COVID-19 影响，采用概率与非概率样本结合的多模式、多样本设计方案，采集包括生物样本与数据链接知情同意在内的详细性与生殖健康数据。作者指出该务实方案在严谨性与可行性间取得平衡，但设计更复杂，偏倚可能大于既往 Natsal 调查。文章定位为方法学报告，可指导未来人群调查设计。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "作为方法学论文，其设计描述与偏倚评估结论较清晰，但结论限于方法可行性与偏倚风险，不涉及临床效果比较。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "对流行病学调查方法学有价值（多模式/多样本设计的可行性证据），但不直接改变临床诊疗实践，且作者自述偏倚可能大于既往调查。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在人方法学层面提供了新的可行性与偏倚评估信息，但并非关于疾病负担或干预效果的新增临床循证证据；后续结果性数据尚未在此文中呈现。",
+"key_points": [
+"采用概率与非概率样本结合的多模式调查设计",
+"可采集生物样本与数据链接同意，扩展证据维度",
+"作者承认设计复杂、偏倚风险高于既往 Natsal"
+],
+"limitations": [
+"方法学报告，未报告性与生殖健康指标的实质结果",
+"自述偏倚大于既往调查，外推需谨慎",
+"仅见摘要，缺乏具体应答率与加权细节"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:09Z"
+}
+},
+"ce788101dd37": {
+"hash": "e1e060374ce13fa5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "早期信号、迟滞行动：常规临床实践中被错过的 HIV 检测机会",
+"summary_zh": "该研究在土耳其开展，发现约四分之一新诊断 HIV 感染者在确诊前曾存在被错过的检测机会，且多数虽已有明确的行为或临床提示指征。年龄较大、失业及更低 CD4 计数与错过检测显著相关。作者据此呼吁强化医务人员主动发起的检测（PITC）、采用基于指示性疾病（indicator condition）的检测流程并改善医患沟通。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要发现（约 1/4 错过机会、相关因素）表述明确，但摘要未给出样本量、研究设计细节、关联强度估计与混杂控制情况。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "提供了特定国家常规实践中的观察性流行病学证据，量化了错失检测的比例并识别相关因素，支持已有 PITC/指示性疾病检测推荐；但属观察性、单国数据，且方向与既有指南一致，属增量/验证性证据而非改变实践的新证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "新增了土耳其本地化的定量流行病学证据，补充既往以其他国家为主的错失检测数据；但结论与现有检测推荐一致，属增量支持性证据。",
+"key_points": [
+"约 1/4 新诊断患者此前存在 HIV 检测被错过的机会",
+"多数错失发生在已有行为或临床提示指征的情况下",
+"年龄较大、失业、较低 CD4 与错失检测相关"
+],
+"limitations": [
+"摘要未提供设计细节、样本量与效应估计值",
+"观察性设计，关联不等于因果，残余混杂可能",
+"单国（土耳其）卫生系统背景，外推性有限"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:09Z"
+}
+},
+"cef155b13d95": {
+"hash": "69e9ce80d2290609",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "[资讯] PAHO 与两家厂商达成区域 HPV 检测可及性协议",
+"summary_zh": "《柳叶刀·肿瘤学》报道，泛美卫生组织（PAHO）于 2026 年 11 月 11 日宣布与两家分子 HPV 检测试剂厂商达成分区域可及性协议，检测将通过 PAHO 循环基金（Revolving Fund）提供，厂商亦承诺支持 HPV 检测项目。PAHO 官员称该协议可能改善拉美和加勒比地区宫颈癌防治前景。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "作为政策/采购协议新闻，事件本身及采购渠道表述清晰；但未涉及检测性能、覆盖率或临床结局等可量化结果，临床层面的确定性不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "该文为期刊资讯栏目报道的政策事件，无原始研究设计、样本或结局数据，不构成疗效或诊断准确性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于采购与卫生政策新闻，未报告检测准确性、筛查覆盖率或宫颈癌结局数据，不新增循证医学证据；仅提示未来可及性可能变化的线索。",
+"key_points": [
+"PAHO 与两家分子 HPV 检测厂商达成区域可及性协议",
+"检测将通过 PAHO 循环基金提供",
+"厂商承诺支持 HPV 检测项目"
+],
+"limitations": [
+"资讯/新闻类内容，非同行评议的原始研究数据",
+"无检测性能、覆盖率或临床结局指标",
+"政策落地与价格、供应细节尚未披露，长期影响未评估"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:09Z"
+}
+},
+"ce568df16a0e": {
+"hash": "11a4c9ad3c7f1338",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ACS更新前列腺癌筛查指南",
+"summary_zh": "美国癌症学会（ACS）自2010年以来首次更新前列腺癌筛查指南：一般风险、无症状男性50至69岁每2年检测一次PSA；黑人男性及有强家族史的非黑人男性45至69岁每年检测一次。该信息为期刊新闻摘要，未提供证据等级、完整推荐及共同决策细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "推荐年龄和筛查频率表述明确，但仅为新闻摘要，缺少证据分级、获益与伤害评估以及完整指南内容。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "ACS指南更新具有较强实践影响力，但当前仅为新闻转述，未呈现系统证据评价或GRADE分级，不能替代完整指南。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能反映基于新证据的推荐变化，但条目未提供原始研究或证据评价，无法确认是否新增了循证证据。",
+"key_points": [
+"一般风险男性50至69岁每2年PSA筛查",
+"黑人及强家族史非黑人男性45至69岁每年PSA筛查",
+"为ACS自2010年以来首次更新"
+],
+"limitations": [
+"仅为新闻摘要，非完整指南",
+"未提供证据等级和危害评估",
+"未说明共同决策及筛查中止标准"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:25Z"
+}
+},
+"ce6aca5296f0": {
+"hash": "d28e28da3814dbbc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HIV感染老龄化人群癌症预防与患者感知的性别差异",
+"summary_zh": "该条目仅提供论文题名与发表信息，主题为HIV感染老龄化人群中癌症预防及患者感知的性别差异。无摘要，无法获知研究设计、样本量、结局和结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名和发表信息，无摘要或结果，无法判断研究结果和推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "信息不足以评估研究设计、样本和临床结局，无法形成循证价值判断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "仅有题名，无法判断是否提供新的临床证据。",
+"key_points": [
+"主题涉及HIV老龄化人群癌症预防的性别差异",
+"仅有题名，无摘要",
+"研究设计与结果不可得"
+],
+"limitations": [
+"无摘要和结果信息",
+"无法评估样本、设计及结局",
+"不能判断临床实践影响"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:25Z"
+}
+},
+"ce1f9efbaa21": {
+"hash": "aad7fe1f83ebcdb2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "既往肝损伤的先天免疫记忆促进缺血性心脏炎症",
+"summary_zh": "该临床前机制研究提出，肝损伤诱导的先天免疫记忆可通过肝源性棕榈酸和AP-1依赖的表观遗传重编程促进心肌梗死后的心脏炎症。靶向该炎症记忆可能改善MI后恢复，但尚无人体临床数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确给出机制假说和潜在干预靶点，但未提供模型、样本量、效应量或临床结局数据。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属于早期基础机制研究，可提供生物学线索，但尚未转化为临床循证证据或实践推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增了基础机制层面的证据，但并非相对于现有标准治疗的临床证据，临床价值尚不明确。",
+"key_points": [
+"肝损伤相关免疫记忆可能增加MI后心脏炎症",
+"机制涉及肝源性棕榈酸和AP-1表观重编程",
+"靶向该通路可能改善MI后恢复"
+],
+"limitations": [
+"临床前机制研究，无人体数据",
+"摘要未提供样本量和效应量",
+"尚不能推断临床获益或实践改变"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:25Z"
+}
+},
+"ce189165411e": {
+"hash": "090d1d0f75e52be4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于MRI数学建模预测宫颈癌患者放化疗反应",
+"summary_zh": "该条目仅提供论文题名与发表信息，主题为利用MRI数学建模预测宫颈癌患者对放化疗的反应。无摘要，无法获知研究设计、样本量、模型性能和验证结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名，无摘要或结果，无法判断预测模型的明确性和临床可用性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "信息不足以评估模型构建、验证和临床结局，无法判断循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "仅有题名，无法判断是否提供新的预测证据或临床验证。",
+"key_points": [
+"主题为MRI数学建模预测宫颈癌放化疗反应",
+"仅有题名，无摘要",
+"研究设计、模型性能和验证结果不可得"
+],
+"limitations": [
+"无摘要和结果信息",
+"无法评估样本、模型验证及结局",
+"不能判断临床实践影响"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:25Z"
+}
+},
+"cef6064b87c7": {
+"hash": "e11bb485e6cc5ccf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
+"summary_zh": "该文为《柳叶刀呼吸医学》新闻/报道类内容，仅提供WHO估计的RSV流行病学背景（每年约360万例5岁以下儿童住院、约10万例死亡，≥97%死亡发生在中低收入国家）。摘要未提供任何RSV多剂次疫苗的试验设计、样本量、免疫原性或保护效力数据。仅为疾病负担背景与议题倡导，不构成疗效证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有疾病负担背景描述，未报告疫苗干预的任何结局数据，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "新闻/报道体裁，无原始研究设计、人群、终点与效应量信息，不能作为疫苗有效性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为已知流行病学数据的复述与议题报道，未新增相对于既有证据的试验结果。",
+"key_points": [
+"仅为WHO RSV疾病负担估计的背景性报道",
+"未提供多剂次RSV疫苗的任何疗效或安全性数据",
+"中低收入国家承担约97%的RSV死亡负担"
+],
+"limitations": [
+"无研究设计、样本量与终点信息",
+"新闻报道/会议或期刊新闻栏目，未经原始数据核验",
+"不能据此推断疫苗效力或形成处方/接种建议"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:34Z"
+}
+},
+"ce2f87d59b61": {
+"hash": "ac6f70fd13183ea7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "[评论] 终结全球对肺炎的忽视：从意识提升到问责落实",
+"summary_zh": "该文为评论文章，指低下呼吸道感染（含肺炎）仍是全球首位感染性死因，每年逾200万人死亡，主要累及幼儿与老年人。作者认为多数死亡可预防，瓶颈在于实施、投入与问责不足，而非科学进展不足。全文为观点论述，未提供新研究数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属观点/评论，结论为倡导性主张，无系统检索、效应量或可验证终点。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "评论观点可提示政策议题，但本身不构成循证证据层级中的研究证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告新试验或新合成证据，仅复述既有死亡率估计并提出问责倡导。",
+"key_points": [
+"肺炎仍是全球主要感染性死因，每年逾200万例死亡",
+"作者强调实施、资金与问责缺口而非科学缺口",
+"无新增原始数据"
+],
+"limitations": [
+"评论/观点体裁，未经系统证据整合",
+"引用的死亡率估计未在摘要中给出方法与不确定性",
+"不构成诊疗或政策的具体可执行推荐"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:34Z"
+}
+},
+"cebc0af838ff": {
+"hash": "896c80bdb01c504f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "大鼠脑V-ATPase与concanamycin的高分辨率结构",
+"summary_zh": "该结构生物学研究报道了大环内酯类抑制剂concanamycin阻断V-ATPase的机制：抑制剂楔入质子泵的运动与静止组分之间。研究显示膜环境可改变抑制剂的占据情况，提示原位结构生物学对药物设计的价值。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确给出机制性结论（结合位点与膜环境影响），但缺少分辨率数值、样本细节与定量结合数据。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "为基础机制/结构生物学研究（大鼠脑组织、原生膜），属早期探索性证据，距离临床应用尚远。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了V-ATPase抑制剂结合与膜环境调控的新结构机制信息，属新增机制性证据，但非临床证据。",
+"key_points": [
+"concanamycin通过楔入运动/静止组分阻断V-ATPase质子泵",
+"膜环境可影响抑制剂占据，强调原位结构解析价值",
+"纯基础机制证据，无临床终点"
+],
+"limitations": [
+"动物（大鼠脑）原生膜体系，外推至人体需谨慎",
+"摘要未给出分辨率、重复性与定量亲和力数据",
+"机制发现不直接产生治疗推荐"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:34Z"
+}
+},
+"ce98d8e30bed": {
+"hash": "76850fc4488098b1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "16小时禁食优化小鼠与人类的肿瘤免疫治疗",
+"summary_zh": "标题提示16小时禁食可优化小鼠与人类的肿瘤免疫治疗应答，但所提供摘要仅为一条《Cell Metabolism》卷期页码的引用/更正标注，不含研究设计、样本量与结果数据。目前无法依据该摘要素评估结论强度。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要仅有引文信息，无任何研究设计、样本量或终点结果，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "缺少可核验的研究内容，且形式更接近更正/引文标注，不足以评估证据价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若为原始研究则可能涉及禁食联合免疫治疗的干预证据，但现有信息不足以确认其内容、方向或是否为更正声明。",
+"key_points": [
+"标题涉及16小时禁食联合肿瘤免疫治疗",
+"摘要仅含卷期页码引文信息，无结果数据",
+"无法确认是否为更正/勘误公告"
+],
+"limitations": [
+"摘要缺失，无法评估研究设计、样本与效应量",
+"可能存在更正/勘误背景，结论方向不明",
+"不应据此给出禁食干预建议"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:41:34Z"
 }
 }
 }
