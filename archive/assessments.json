@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T13:32:45Z",
+"updated_at": "2026-12-17T13:41:22Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -15897,6 +15897,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T13:32:45Z"
+}
+},
+"ce541ef64f04": {
+"hash": "c78cf5e68000ecd4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Caris GPSai 在三阴性乳腺癌病例研究中识别出 70 例被误诊的肿瘤",
+"summary_zh": "这是一条 PR Newswire 发布的产业新闻稿，仅称 Caris 的 GPSai 工具在一项针对三阴性乳腺癌病例的研究中识别出 70 例被误诊的肿瘤。稿件未提供研究设计、样本量、对照设置、误诊判定标准或任何统计数据，也未提示是否经过同行评议。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题与“PRNewswire”占位摘要，缺少研究设计、样本量、金标准、灵敏度/特异度等关键信息，无法对结论的确定性作任何判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "来源为企业新闻稿（二手线索），无原始试验数据、无方法学细节、无全文或同行评议支持，不能作为循证证据使用；仅可视为待验证的线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无法判断是否对应已发表或注册的研究；若确有原始研究需查看全文与对照设计，本条目本身不构成相对于现有三阴性乳腺癌诊断路径的新增循证证据。",
+"key_points": [
+"产业新闻稿称 GPSai 在三阴性乳腺癌病例中识别出 70 例被误诊肿瘤",
+"未披露研究设计、样本量、判定金标准或统计数据",
+"尚无同行评议全文或注册信息可核实"
+],
+"limitations": [
+"仅有标题级信息，摘要为题名占位，无法评估研究质量",
+"新闻稿属企业/产业二手传播，可能存在选择性报告与宣传偏倚",
+"“误诊”这一结果需以病理复核等金标准定义，本材料未说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "材料未提供任何研究设计、样本来源、对照或统计方法信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与置信区间可用，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明该工具结果如何改变诊断流程或患者结局，临床影响无法判断。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法确认是否存在对应原始研究及既往同类证据，增量价值未知。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群限定为三阴性乳腺癌病例，但入组标准、机构与场景未描述，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提及假阳性/假阴性、额外检查负担或过度诊断风险，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:41:22Z"
 }
 }
 }
