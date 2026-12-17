@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T09:04:15Z",
+"updated_at": "2026-12-17T10:00:56Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -12901,6 +12901,391 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T09:04:15Z"
+}
+},
+"ce92a25d9039": {
+"hash": "2e66bc24baa26fdc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：纠错还是抹黑？专家认为AI学术打假中存在“猎巫”现象",
+"summary_zh": "STAT News报道：Blacklight Science与The Metascience Observatory等机构用AI筛查出数百篇疑似使用随机数生成器伪造数据的论文，并公布名单。被点名研究者（如Mount Sinai的Alexander Tsankov）称其被指数据来自补充材料中仅作示意图的模拟数据，与论文结论无关，认为属于“点击诱饵式科学”；事件已引发学界、媒体乃至国会议员关注。本文属新闻报道/评论，非原始研究，无可提取的研究设计或定量结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章为新闻评论性报道，未提供可核查的筛查方法、假阳性率、被点名论文数量与核实结论等关键数据，无法判断AI打假结论的可靠性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属媒体报道与多方观点陈述，既非原始研究亦非系统评价，不含可评估的方法学、样本或效应量，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "讨论的是科研诚信与AI筛查工具的争议，不提供临床干预或诊断相关的疗效/安全性证据，对临床标准治疗无新增循证价值。",
+"key_points": [
+"AI工具被用于批量筛查疑似含伪造数据的已发表论文，并公开名单",
+"被点名研究者反驳称涉事图表为补充材料中示意性模拟数据，与主要结论无关",
+"争议核心在于筛查方法的透明度、验证流程与名誉风险，而非临床证据"
+],
+"limitations": [
+"新闻报道，未披露AI筛查算法的敏感度/特异度与人工复核结果",
+"仅呈现个别被点名者的单方陈述，未见期刊或机构正式调查结论",
+"与临床实践或指南推荐无直接关联"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无研究设计、样本或统计方法可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无可核查的结果数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "内容涉及科研诚信与学术出版，不涉及患者结局或临床决策"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "属学术治理话题，未提供任何新的临床或方法学证据"
+},
+"applicability": {
+"score": null,
+"reason": "适用对象为科研管理者与期刊编辑，与临床适用人群无关，无法评分"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何干预的风险-获益数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T10:00:39Z"
+}
+},
+"ce2beb819ae6": {
+"hash": "485aca3a42f99e38",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "观点：家庭医学是一种注重生活方式的专科，为何医学院不这样看待？",
+"summary_zh": "STAT News“重塑医学院”系列的一篇观点文章，作者主张医学生普遍追求有意义的工作、经济保障、灵活性与职业满足感，而家庭医学恰能满足这些诉求。文章呼吁医学院重新审视对家庭医学的定位与引导。全文为个人意见表达，无数据、无研究设计。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属观点评论，主张明确但缺乏支撑数据（如学生选择家庭医学的意愿调查、匹配率或收入数据），无法形成可验证的结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "个人观点/评论文章，非原始研究或系统评价，无方法学与结果可评估，不构成循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为作者对医学教育定位的意见表达，未提供新的研究数据或实践经验，不新增循证医学证据。",
+"key_points": [
+"观点：医学生的职业诉求与家庭医学的特点高度契合",
+"呼吁医学院改变对家庭医学的偏见与定位",
+"文章无原始数据或对照研究支撑"
+],
+"limitations": [
+"纯观点文章，无研究设计、样本或结果",
+"摘要为节选（原文标注“Read the rest…”），关键论证不可见",
+"涉及医学教育政策，与临床疗效证据无关"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "评论文章，无研究方法可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "观点陈述，无数据支撑，确定性无法判断"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "涉及医学教育定位，不直接影响患者诊疗结局"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供新的定量或对照证据，属意见增量"
+},
+"applicability": {
+"score": null,
+"reason": "面向医学教育者与政策制定者，临床适用性无法评分"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及任何干预的获益-风险评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T10:00:39Z"
+}
+},
+"ce9e4a31d3b7": {
+"hash": "ce2cd327ea496cd4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "美国人均预期寿命再创历史新高",
+"summary_zh": "NPR报道称，经历新冠疫情期间的下降后，美国人均预期寿命持续回升，据最新联邦统计数据已达到历史最高水平。报道未给出具体数值、年份区间、死亡原因构成或分人群（年龄、种族、性别）明细。属对常规生命统计资料的新闻转述。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向性结论清楚（预期寿命回升至历史新高），但摘要缺少具体数值、数据来源年份与人群分层，无法核查幅度与驱动因素。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "基于常规联邦生命统计的描述性流行病学数据，对人群健康趋势监测有意义，但新闻摘要无方法学与数值细节，且不涉及干预效果，循证价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属对既有全国生命统计定期更新的新闻报道，并非相对于现有证据的新干预或新对照数据，不改变临床或公共卫生标准实践。",
+"key_points": [
+"美国人均预期寿命在新冠疫情期间下降后持续回升",
+"据联邦统计已达历史最高水平",
+"摘要未披露具体数值、统计年份及死因构成"
+],
+"limitations": [
+"新闻稿式摘要，无具体数据与统计方法（如年龄标化、临时数据修正）",
+"未按年龄、种族、性别等分层，无法判断健康不平等变化",
+"预期寿命为人群水平指标，不能推断个体风险或干预效果"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "依赖国家生命统计体系属可靠数据源，但报道未说明统计方法、数据完整性与临时数据修正情况"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "生命统计为全覆盖登记数据，方向可信，但摘要无具体数值与不确定性区间"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "人群趋势信息，对个体临床决策无直接影响，可作公共卫生背景参考"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "生命统计年度例行更新，属监测性信息而非新增干预证据"
+},
+"applicability": {
+"score": 45.0,
+"reason": "适用于美国人群健康监测与政策讨论，不可外推至其他地区或个体"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无任何干预措施，无法进行获益-风险评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T10:00:39Z"
+}
+},
+"ce765e2f4594": {
+"hash": "9fb75a05957fbaca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "陈氏读者来信：关于《18FDG摄取度与免疫抑制对特发性及遗传性心肌病的影响》一文",
+"summary_zh": "Circulation: Cardiovascular Imaging 刊载的一封通讯类读者来信（Ahead of Print），针对已发表的关于18FDG-PET摄取度与免疫抑制在特发性及遗传性心肌病中作用的论文提出评议。输入信息仅有题名与栏目信息，摘要正文缺失，无法获知评议的具体观点、是否附作者回复及论证依据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与“Ahead of Print”标记，无正文内容，无法判断信件是方法学质疑、数据质疑还是补充讨论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "读者来信属学术评议，未经系统方法设计且内容不可见，不能作为疗效或诊断证据来源。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "原则上通讯/来信多属对既有研究的评论，本身不新增原始证据；但因内容缺失，无法排除其包含再分析或补充数据。",
+"key_points": [
+"为针对已发表心肌病影像学论文的读者来信",
+"涉及18FDG-PET摄取度与免疫抑制相关主题",
+"正文内容不可见，评议要点未知"
+],
+"limitations": [
+"摘要文本缺失，仅有题名与刊载信息",
+"读者来信通常未经同行评议式方法学审查，且可能含作者利益冲突",
+"无法确定是否有原作者回应或数据更正"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "来信类文章，正文与论证方法不可见，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无内容可核查，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅题名可见，无法确认是否影响心肌病影像或免疫抑制相关临床实践"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "评议性通讯本身通常不新增原始数据，但内容缺失无法排除补充分析"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群（特发性/遗传性心肌病患者）仅由题名推断，无法判断适用性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预或结局数据，无法评估获益与风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T10:00:39Z"
+}
+},
+"ce63b31f6c9c": {
+"hash": "ea4aed88408c5965",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "关于《18FDG摄取程度与免疫抑制对特发性及遗传性心肌病的影响》一文的读者来信回复",
+"summary_zh": "这是一篇针对已发表文章（18FDG摄取与免疫抑制在特发性及遗传性心肌病中的作用）的读者来信回复（Response to Letter），属于学术通信而非原始研究。登记信息仅提供刊名与“Ahead of Print”，无摘要与具体内容。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名与期刊信息，无摘要、无数据、无结论，无法判断回复所涉及的争议点与作者立场。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属通信类文章（letter/reply），不提供新的一手研究数据，仅是对既有论文方法或解读的澄清，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "读者来信回复属于对既有证据的解释或讨论，不构成新的循证证据。",
+"key_points": [
+"文章类型为读者来信的回复（correspondence/reply），非原始研究。",
+"主题涉及18F-FDG摄取程度与免疫抑制在特发性及遗传性心肌病中的影像学解读争议。",
+"登记信息无摘要，无法核实具体论点。"
+],
+"limitations": [
+"仅有题名与刊期信息，无摘要与全文内容。",
+"通信类文献未经系统方法学设计，不能作为治疗或诊断依据。",
+"无法判断其是否影响原论文结论的解释方向。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "通信类文章，无研究设计可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无摘要和结果信息，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无法从题名判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅为围绕已发表论文的讨论回复，对既有证据的增量极低。"
+},
+"applicability": {
+"score": null,
+"reason": "无患者人群、机构或场景信息可供判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非干预性研究，无获益风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T10:00:56Z"
+}
+},
+"cee15c0e649a": {
+"hash": "daba13d386a75353",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "非奈利酮（Finerenone）在无糖尿病的慢性肾脏病患者中的应用",
+"summary_zh": "NEJM 第395卷第24期第2486-2488页的文章，标题为非奈利酮在无糖尿病慢性肾脏病患者中的应用。篇幅仅3页，提示该文更可能是通信、评论而非完整原始研究论文，但登记信息未提供摘要或研究类型。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名与页码，无摘要、无研究设计（随机对照、亚组分析或通信）与结果数据，无法判断结论方向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "仅有题名与刊期页码，缺乏摘要、样本量、终点与效应量，无法评估对既往非奈利酮证据（FIDELIO-DKD/FIGARO-DKD 等）的增量；页码区间仅3页高度提示为书信/评述类文章。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "非奈利酮在糖尿病肾病中已有3期证据，无糖尿病患者人群属新适应人群方向；但因无摘要无法确认本文是否报告新试验数据或仅为通信/评论。",
+"key_points": [
+"题目指向非奈利酮在无糖尿病慢性肾脏病人群中的应用，属现有适应症之外的人群拓展方向。",
+"出版版式（3页、期刊通信栏目常驻页段）更符合书信或短篇报道，需核对文献类型。",
+"无摘要与结果数据，不能据此得出疗效或安全性结论。"
+],
+"limitations": [
+"缺少摘要、研究类型、样本量与终点，无法评估方法学质量。",
+"无糖尿病CKD人群中非奈利酮的适用性尚无完整公开数据支撑。",
+"不能将标题或刊出事实等同于疗效结论。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计信息，无法评估随机化、盲法、样本量等方法学要素。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性不可评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无法确认是原始试验、亚组分析还是通信，临床影响未知。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "若为非糖尿病CKD人群的随机证据则增量显著，但当前信息无法区分其与既有FIDELIO-DKD/FIGARO-DKD证据的关系。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群纳入标准、地域或合并用药信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无高钾血症、肾功能变化等安全性数据可供权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T10:00:56Z"
+}
+},
+"ce8d8166086a": {
+"hash": "f7e86ecd391c3f3a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Sevabertinib 与 HER2 突变非小细胞肺癌的获得性耐药",
+"summary_zh": "NEJM 第395卷第24期第2424-2435页（12页）的原始研究型论文，题目围绕 sevabertinib 治疗 HER2 突变非小细胞肺癌中出现的获得性耐药机制。登记信息未提供摘要、样本量或具体耐药突变谱与疗效数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名、刊期与页码，无摘要与结果；无法确认是单臂试验的耐药分析、配对活检队列还是临床前研究，也无法判断结论强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "主题（HER2 突变 NSCLC 靶向治疗后的获得性耐药）具有临床意义，且发表于高影响力期刊、篇幅符合原始研究；但缺乏摘要、样本量、检测方法与结果，无法验证方法学与结论，故循证价值暂评为有限/早期。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "sevabertinib 为较新的口服 HER2 酪氨酸激酶抑制剂，耐药谱分析在原则上可能属新增证据；但因无摘要，无法确认是否报告了首次耐药机制数据或仅为既有数据的延伸。",
+"key_points": [
+"研究对象为 HER2 突变非小细胞肺癌及其经 sevabertinib 治疗后的获得性耐药。",
+"发表于 NEJM 正文页段（2424-2435，共12页），版式符合原始研究论文而非通信。",
+"耐药机制分析可用于后续序贯治疗与联合策略的研究设计，但需完整全文核对。"
+],
+"limitations": [
+"缺乏摘要、样本量、耐药检测方法与效应量，无法评估内部真实性。",
+"题名未说明研究设计（前瞻队列/回顾性配对活检/转化研究），外部适用性未知。",
+"仅据登记信息不能作为药物疗效或耐药处理建议的依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本量、耐药检测平台（NGS/ctDNA/组织）与统计方法信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与置信区间，证据确定性无法评分。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "耐药机制类研究通常影响后续治疗选择，但当前无数据可判断其是否改变实践。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "填补 HER2 突变 NSCLC 中新药的获得性耐药图谱，属该领域增量方向，具体增量大小未知。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供入组人群、治疗线数与地域信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或获益数据供权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T10:00:56Z"
 }
 }
 }
