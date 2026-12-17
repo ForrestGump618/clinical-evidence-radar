@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T14:50:32Z",
+ "updated_at": "2026-12-17T15:10:19Z",
  "items": {
+  "cee907cccd6e": {
+   "title": "Children's Hospital Colorado Advances CAR T Cancer Research with Three First-in-Human Clinical Trials",
+   "title_zh": "Children's Hospital Colorado 通过三项首次人体临床试验推进 CAR T 癌症研究",
+   "item_type": "drug_news",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-17T15:00:00Z",
+   "first_seen_at": "2026-12-17T15:10:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/childrens-hospital-colorado-advances-car-t-cancer-research-with-three-first-in-human-clinical-trials-302970884.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ced4bdf8919c": {
    "title": "UrgentIQ Acquires Cowork Health to Expand Its Occupational Medicine Offering",
    "title_zh": "UrgentIQ 收购 Cowork Health 以扩展其职业医学服务",

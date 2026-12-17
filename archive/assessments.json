@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T14:51:23Z",
+"updated_at": "2026-12-17T15:11:24Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -16337,6 +16337,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T14:51:23Z"
+}
+},
+"cee907cccd6e": {
+"hash": "502898afb2361af5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Children's Hospital Colorado 通过三项首次人体临床试验推进 CAR T 癌症研究",
+"summary_zh": "这是一则来自 PR Newswire 的企业/机构新闻稿，内容称 Children's Hospital Colorado 通过启动三项首次人体（first-in-human）CAR T 细胞临床试验推进肿瘤研究。摘要字段仅有“PRNewswire”，未见具体研究设计、靶点、样本量、适应证或任何疗效/安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题与发布渠道，摘要无研究设计、入组人群、终点或结果数据；无法判断任何临床结论，属于“试验启动公告”，结论待结果公布。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "新闻稿披露的是试验启动/机构动态，未提供原始数据或同行评议全文，不能作为疗效或安全性的证据来源；按证据分级应视为最低价值线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "首次人体试验启动不等于新增循证证据；在结果发表前，对现有标准治疗或既往 CAR T 证据体系没有增量贡献，仅提供“有试验在进行”的线索。",
+"key_points": [
+"机构宣布启动三项 first-in-human CAR T 临床试验，属研究进展公告而非结果报告。",
+"摘要无靶点、瘤种、样本量、终点及任何疗效/安全性数据。",
+"首次人体试验阶段通常以剂量探索与安全性为主要目的，尚不能推断疗效。"
+],
+"limitations": [
+"摘要字段仅有“PRNewswire”，无实质内容，信息严重不足。",
+"新闻稿属二手线索，未经同行评议，不能替代完整试验报告或注册结果。",
+"未提供临床试验注册号（如 NCT 号），无法核对设计、状态与终点。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计信息（分期、剂量递增方式、入组标准等），无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断；仅知处于首次人体试验阶段。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性结局数据，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "试验启动公告相对既有 CAR T 证据无实质增量，结果尚待公布。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明瘤种、人群、年龄范围与机构可及性，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/不良事件数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T15:11:24Z"
 }
 }
 }
