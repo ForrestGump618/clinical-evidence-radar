@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T17:51:38Z",
+"updated_at": "2026-12-17T18:01:07Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17572,6 +17572,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T17:51:38Z"
+}
+},
+"ce497272347a": {
+"hash": "a5fd3d70ad483f03",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CAR-DC1疗法在小鼠中触发针对实体瘤的广泛免疫应答",
+"summary_zh": "GEN报道华盛顿大学团队设计的CAR工程化1型常规树突状细胞（CAR-DC1）疗法，在人类肿瘤细胞与小鼠实体瘤模型中可清除肉瘤并防止复发，并观察到对结肠癌、黑色素瘤的疗效。研究者称该策略把DC1“诱骗”为将癌细胞当作受感染细胞处理，从而教会T细胞识别并杀伤肿瘤，且可能规避CAR-T的炎症毒性与耐药问题。相关论文发表于Nature（题为“CAR-DC1s drive polyclonal neoantigen-specific immunity”），但本条为新闻稿式报道，未提供人体疗效或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "新闻对动物模型中的结果方向（清除肉瘤、防复发、扩展至结肠癌/黑色素瘤、减轻炎症副作用）描述较明确，但均为小鼠/体外数据，缺乏样本量、对照设计与效应量，且对人体适用性未作界定，故临床层面的结果明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属临床前（人体肿瘤细胞+小鼠模型）机制性研究，虽发表于同行评议期刊Nature，但尚无任何人体药代、疗效或安全性数据，处于证据链最早阶段；对当前临床实践不构成可执行的循证依据，仅提供转化研究方向。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对现有以CAR-T为主的血液肿瘤证据，本研究在“CAR髓系/树突细胞治疗实体瘤”概念上确属新增科学信息，但新增的是临床前机制证据而非人体临床证据，尚不能视为可影响诊疗决策的新增循证医学证据。",
+"key_points": [
+"CAR-DC1为CAR工程化1型常规树突状细胞疗法，旨在通过多克隆新抗原特异性T细胞应答攻击实体瘤。",
+"小鼠模型中肉瘤被清除并抑制复发，结肠癌、黑色素瘤亦显示疗效，且报告可能减少炎症副作用与耐药。",
+"研究由Washington University in St. Louis的Carl J. DeSelm团队完成，论文发表于Nature，本条为GEN新闻报道。"
+],
+"limitations": [
+"仅临床前研究（小鼠模型与人类肿瘤细胞），无人体剂量、疗效、安全性或免疫原性数据。",
+"本条为产业/学术新闻稿式报道，未披露样本量、对照设置、统计方法与效应量，无法独立评估方法学质量。",
+"从鼠源模型到人体实体瘤（尤其转移性肿瘤）的转化可行性、CAR-DC1细胞制备可及性与成本均未知。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 38.0,
+"reason": "可确认为同行评议期刊发表的体内动物实验（含人类肿瘤细胞），但新闻未提供样本量、随机/对照、盲法与统计细节，方法学质量无法实质核查。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "证据仅来自小鼠与体外模型，单一团队、单一报道来源，尚无重复验证或人体数据，结论确定性低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "距离临床应用仍处早期转化阶段，对当前实体瘤治疗选择与指南无直接影响。"
+},
+"incremental_value": {
+"score": 42.0,
+"reason": "在CAR-T难以攻克的实体瘤领域提出CAR-DC1新思路，并对炎症毒性与耐药等已知局限给出可能的解决路径，具概念增量但属早期探索。"
+},
+"applicability": {
+"score": 12.0,
+"reason": "适用人群尚不明确；鼠源模型的疗效与安全性外推到晚期/转移性实体瘤患者存在显著不确定性，细胞产品制备与可及性亦未评估。"
+},
+"benefit_risk": {
+"score": 22.0,
+"reason": "小鼠数据提示疗效且可能降低炎症副作用，但人体获益未证实，抗CAR免疫原性、脱靶与细胞因子毒性等人体风险尚不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T18:01:07Z"
 }
 }
 }
