@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T16:20:16Z",
+ "updated_at": "2026-12-17T16:40:15Z",
  "items": {
   "ce306e3a9d07": {
    "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
@@ -944,6 +944,22 @@
    "url": "https://clinicaltrials.gov/study/NCT07037459",
    "evidence_value_score": 24,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ced1f950c17c": {
+   "title": "ASH 2026: Financial Toxicity Noted Among Substantial Portion of Patients With Lymphoma and Multiple Myeloma on Immunotherapies",
+   "title_zh": "ASH 2026 会议报告：接受免疫治疗的淋巴瘤和多发性骨髓瘤患者中相当比例存在经济毒性",
+   "item_type": "conference",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-17T16:40:15Z",
+   "organization": "American Society of Hematology",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://ascopost.com/articles/2026/12-december/financial-toxicity-noted-among-substantial-portion-of-patients-with-lymphoma-and-multiple-myeloma-on-immunotherapies/",
+   "evidence_value_score": 36,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ced19e8ac778": {
@@ -6934,7 +6950,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "immunology",
+   "specialty_id": "nephrology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
