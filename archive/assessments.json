@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T12:50:23Z",
+"updated_at": "2026-12-17T13:10:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -14386,6 +14386,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T12:50:23Z"
+}
+},
+"ce4f0426c2ae": {
+"hash": "d53e084a773aa15b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "DIAGENS发布iMed-6.0 Horus，宣称“人体世界模型”在三大国际AI基准测试中全球第一",
+"summary_zh": "企业新闻稿宣称其医疗原生基础模型系列在通用视觉识别与推理、临床多模态医疗AI及专科数字病理三项国际评测中排名第一。摘要未提供具体基准名称、评测数据、样本、对照或任何临床结局，属于企业产品宣传而非同行评议研究。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有“全球第一”的宣称，缺少原始评测数据、基准细节、对照设置和临床终点，无法判断结果真实性及临床意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "来源为企业新闻稿，无同行评议全文、无研究设计或临床结果，AI基准排名不能等同于临床有效性或安全性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供可核验的原始数据或临床研究结果，不构成新增临床循证证据；仅属技术/产品宣传线索。",
+"key_points": [
+"企业宣称iMed-6.0 Horus在三项国际AI基准中排名第一。",
+"摘要未给出基准名称、具体分数、数据集、对照或复现信息。",
+"无临床终点、监管批准或患者结局数据。"
+],
+"limitations": [
+"未提供原始评测数据与方法学细节。",
+"未经同行评议全文验证，企业宣称可能存在选择性报告。",
+"AI基准表现不能推导临床获益或安全性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、数据集、对照或统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅有企业宣称，缺少可核验结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无临床终点、患者人群或实践影响数据，无法判断临床影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "不构成临床循证证据增量，仅为产品与技术宣传信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用临床场景、人群或使用条件。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:10:35Z"
+}
+},
+"cef84e8dfa23": {
+"hash": "f8d7bb9049514e3a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Astrocyte Pharmaceuticals扩大临床顾问委员会，任命国际知名脑损伤专家",
+"summary_zh": "公司公告任命四位脑损伤领域临床专家加入临床顾问委员会，支持其脑保护治疗研发。公告未披露任何试验数据、药物疗效或安全性结果，属于企业人事与治理信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "公告仅说明顾问任命，没有临床研究结果或疗效结论可供判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "企业人事公告不包含研究设计、样本、终点或结果，不能作为疗效或安全性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未新增任何临床研究数据或指南相关证据，仅反映公司临床开发治理安排。",
+"key_points": [
+"公司宣布任命四位脑损伤临床专家进入顾问委员会。",
+"未披露临床试验数据、药物疗效或安全性信息。",
+"属于企业公告，不构成循证医学证据。"
+],
+"limitations": [
+"无研究数据或临床结局。",
+"无法评估候选药物的有效性与安全性。",
+"企业公告可能存在宣传倾向。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无人事公告之外的研究设计或方法学信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供临床终点或实践影响数据。"
+},
+"incremental_value": {
+"score": 3.0,
+"reason": "不构成临床证据增量，仅为公司治理与研发能力信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用患者人群或临床场景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:10:35Z"
+}
+},
+"ce4943358b9f": {
+"hash": "9b7a424fcbc82123",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Nuvation Bio宣布两款下一代药物-药物偶联物候选药物向临床推进",
+"summary_zh": "公司公告称两款下一代药物-药物偶联物（DDC）候选药物正在向临床阶段推进。摘要未提供靶点、分子设计、临床前数据、试验设计或任何疗效安全性结果，属于早期管线公告。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅说明候选药物向临床推进，尚无临床试验结果或可评估的疗效安全性数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "管线阶段公告无研究设计、样本、终点或结果，不能形成临床循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供临床前或临床数据，不构成新增循证医学证据，仅提示研发管线进展。",
+"key_points": [
+"公司宣布两款下一代DDC候选药物向临床推进。",
+"未披露靶点、临床前数据、试验设计或结果。",
+"属于早期研发管线公告，非临床证据。"
+],
+"limitations": [
+"无临床前或临床数据可供评价。",
+"未说明适应症、患者人群和试验方案。",
+"企业公告未经同行评议，不能作为疗效或安全性依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、数据或方法学信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无临床终点或实践影响数据。"
+},
+"incremental_value": {
+"score": 3.0,
+"reason": "不构成临床证据增量，仅为早期管线进展信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适应症、人群或使用场景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:10:35Z"
 }
 }
 }
