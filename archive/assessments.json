@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T22:50:47Z",
+"updated_at": "2026-12-17T23:20:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -19497,58 +19497,58 @@
 }
 },
 "ce09f2d249d3": {
-"hash": "171cf354703bb2b7",
+"hash": "1f4c24d75fa13a5b",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Novo 的 CagriSema 获 FDA 批准，成为新型减重药物类别首个产品（商品名 Glemway）",
-"summary_zh": "Endpoints News 报道称，FDA 已批准 Novo 的减重药 CagriSema（商品名 Glemway）；该药在 semaglutide 基础上增加了新的作用机制，并被称为“新类别首款”减重药。该条目为产业/媒体资讯，仅含标题与截断摘要，未提供任何试验设计、样本量、减重幅度或安全性数据。",
+"title_zh": "Novo 的 CagriSema 获批准，成为新型减重药类别中的首个药物",
+"summary_zh": "Endpoints News 报道称，FDA 已批准 Novo Nordisk 的 CagriSema，商品名为 Glemway。报道强调，该药在 semaglutide 之外增加了新的作用机制（cagrilintide 为胰淀素类似物组分）。该摘要为产业新闻片段，未提供任何试验设计、样本量、减重幅度、对照或安全性数据。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "“获 FDA 批准”这一监管事件本身表述明确，但适应症范围、具体作用机制细节、疗效与安全性数值均未呈现；“新类别首个”属于媒体/企业表述，未经独立核实。",
+"clarity_reason_zh": "“获 FDA 批准”这一监管事件本身表述明确，但摘要被截断，缺少适应人群、剂量、对照方案、疗效与安全性量化结果，因此对临床意义层面的判断仍不清晰。",
 "evidence_value_level": "low",
-"evidence_value_score": 42,
-"evidence_value_reason_zh": "这是药企新闻稿转述的监管批准消息，属于二手线索；批准本身意味着监管机构审阅过提交的有效性与安全性数据，但本条目不展示任何原始结果，不能作为疗效或安全性证据来源。",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "该条目为产业新闻转述企业新闻稿和监管批准决定，并非同行评议原始研究或完整结果报告；在缺少试验数据和安全性信息时，其循证价值有限，仅能提示存在一项新获批药物。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "对临床实践而言，新机制减重药获批可能带来新的治疗选项；但本条目未提供任何此前未公开的试验数据，其“新增证据”价值完全依赖于未被呈现的注册研究，故无法判定为新增循证证据。",
+"new_evidence_reason_zh": "新作用机制药物的获批可能意味着后续证据格局发生变化，但本条材料自身未呈现任何新增试验数据或对照结果，无法判断其相对现有 semaglutide/tirzepatide 是否带来增量循证证据。",
 "key_points": [
-"FDA 批准 CagriSema（商品名 Glemway）用于减重，被描述为在 semaglutide 基础上叠加新作用机制的新类别首款药物。",
-"本条为产业媒体对药企新闻稿的转述，无试验设计、人群、减重幅度或不良事件数据。",
-"批准不代表已发表同行评议全文，也不等同于指南推荐。"
+"FDA 批准 CagriSema（商品名 Glemway），属新增作用机制的减重药物。",
+"该药在 semaglutide 基础上联合第二组分（cagrilintide/胰淀素通路），报道称其为“新类别”首个药物。",
+"摘要未提供关键疗效终点、对照、样本量或安全性数据，属二手线索。"
 ],
 "limitations": [
-"摘要截断，未包含适应症人群、给药方案、关键注册试验名称与结果。",
-"未提供安全性信号（如胃肠道反应、停药率、胰腺/甲状腺相关风险等）信息。",
-"未核实“first in new class”这一表述的监管与学术依据，也未涉及价格、可及性与地区范围。"
+"仅为产业新闻摘要，非同行评议全文或原始试验报告，且正文被截断。",
+"缺少研究设计、样本量、体重变化百分比、心血管代谢终点与不良事件等关键数据。",
+"未说明适用人群与标签限定，发布日期显示为 2026-12，需核对时效与信息完整性。"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "条目为新闻资讯，没有呈现任何研究设计、对照、盲法或统计分析信息，无法评估方法学质量。"
+"reason": "摘要未描述任何研究设计、随机化、对照或统计分析，故无法评估方法学质量。"
 },
 "certainty_of_evidence": {
-"score": 35.0,
-"reason": "证据确定性仅来自“监管批准”这一事实性信息，缺乏效应量与置信区间等可核查数据，确定性有限。"
+"score": null,
+"reason": "材料只陈述监管批准事实，未提供疗效/安全性结果，证据确定性无法评估。"
 },
 "clinical_impact": {
-"score": 55.0,
-"reason": "若如报道所述为新作用机制减重药并获批准，可能为肥胖治疗提供新选项，但缺乏与现有 GLP-1 类药物的头对头比较数据支撑具体临床定位。"
+"score": 45.0,
+"reason": "新机制减重药获批，原则上可能影响减重治疗选择；但无减重幅度、心血管获益和安全性数据，实际实践影响尚不明确。"
 },
 "incremental_value": {
 "score": 40.0,
-"reason": "相对于现有 semaglutide 等标准治疗，新增机制具有潜在增量价值，但本条目本身未带来新的可评估证据。"
+"reason": "相对已上市的 semaglutide 及同类肠促胰素药物，其增量疗效需依靠完整试验数据，本条新闻未提供。"
 },
 "applicability": {
-"score": 30.0,
-"reason": "仅涉及美国监管批准，缺少适应症人群定义、可及性、费用及中国等地区上市状态信息，适用性不明。"
+"score": null,
+"reason": "未描述适应人群、给药方式、剂量与禁忌，适用性无法判断。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "未提供任何疗效或安全性数据，无法进行获益-风险评估。"
+"reason": "无安全性/不良事件信息，获益-风险比无法评估。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T22:50:47Z"
+"assessed_at": "2026-12-17T23:20:35Z"
 }
 }
 }

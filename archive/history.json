@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T22:50:36Z",
+ "updated_at": "2026-12-17T23:20:17Z",
  "items": {
   "ce09f2d249d3": {
-   "title": "Novo wins approval for CagriSema, first in new class of weight-loss drugs",
-   "title_zh": "Novo 的 CagriSema 获 FDA 批准，成为新型减重药物类别首个产品（商品名 Glemway）",
+   "title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
+   "title_zh": "Novo 的 CagriSema 获批准，成为新型减重药类别中的首个药物",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-17T22:48:45Z",
@@ -14,7 +14,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
-   "evidence_value_score": 42,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
