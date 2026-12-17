@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T16:51:11Z",
+"updated_at": "2026-12-17T17:21:17Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17132,6 +17132,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T16:41:11Z"
+}
+},
+"ce961bdb2473": {
+"hash": "7456eb8cf0f2e84c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Moderna 与 Merck 的 intismeran 疫苗在膀胱癌中显示“早期活性信号”",
+"summary_zh": "BioPharma Dive 报道称，Moderna 与 Merck 的个体化新抗原疫苗 intismeran（mRNA-4157）在一项膀胱癌研究中通过或满足了期中分析阈值，被投资者解读为除黑色素瘤外可能存在潜在用途，并推动两家公司股价上涨。该报道未提供研究设计、样本量、终点或任何疗效数值。整体信息属于产业与资本市场导向的二手线索，不构成可用于实践的疗效证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道仅有“早期信号”和“通过期中阈值”的定性描述，未说明研究阶段、样本量、主要终点、具体疗效或安全性数据，结论方向无法核实。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "信息源为产业新闻（drug_news），报道焦点是股价反应，缺少研究设计、样本与结果数据，不能作为循证判断依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "报道所称“通过期中分析阈值”可能反映了监管方或数据监查委员会对某项在研试验的里程碑式决定，但未公布数据内容，无法判断是否新增疗效或安全性证据；股价反应本身不是证据。",
+"key_points": [
+"报道称 intismeran（mRNA-4157）在膀胱癌相关研究中达到或通过期中阈值，但未公布任何疗效或安全性数值。",
+"市场反应使两家公司市值大幅上升，说明这是资本市场导向的产业报道，并非临床数据披露。",
+"该消息不能改变膀胱癌现有治疗标准，也不能用于处方或患者沟通。"
+],
+"limitations": [
+"新闻稿或产业资讯只是二手线索，未经同行评议全文验证。",
+"缺失研究名称、期别、样本量、主要终点与统计阈值定义。",
+"股价与分析师预期不能替代临床终点证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "材料未提供研究设计、随机化方式、盲法、样本量或统计分析计划，无法评估。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "仅有“早期信号”的定性描述与期中阈值被通过的说法，无数据支持，证据确定性极低。"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "目前没有任何终点数据可外推到临床决策，对膀胱癌实践影响尚未成立。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "相较已有的黑色素瘤证据，该消息或提示研究方向扩展，但尚无可计入的证据增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明入组人群、疾病分期、既往治疗线数或生物标志物选择，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告疗效与不良事件数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T17:21:17Z"
+}
+},
+"cea746622629": {
+"hash": "40026f3ffa13fa4c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MedStar Health 在马里兰州中部扩展先进癌症治疗：MedStar Franklin Square 医学中心完成首例 HIPEC",
+"summary_zh": "该条目为 PR Newswire 发布的医院新闻稿摘要（摘要正文仅为“PRNewswire”），称 MedStar Franklin Square 医学中心完成其首例 HIPEC（腹腔热灌注化疗）手术，以扩展马里兰州中部的先进癌症治疗服务。无研究设计、病例数、适应证或结局数据。这属于机构服务能力或新闻公告，不构成循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要缺失，仅有题名提示首例 HIPEC 手术已完成；适应证、患者选择标准、术式细节与结局均不可知。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "仅是一条医院公关稿，提示可及性或服务扩展，无对照、无终点、无数据，循证价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "HIPEC 在特定瘤种（如腹膜转移、部分卵巢癌或结直肠癌）中已有较长期的证据积累；某一机构完成首例手术这类服务公告不会新增疗效或安全性证据。",
+"key_points": [
+"仅为医院的 PR Newswire 公告，未提供研究或病例结局信息。",
+"首次开展的术式反映机构服务可及性变化，不代表疗效证据。",
+"不能据此推断 HIPEC 在特定瘤种中的适应证或获益。"
+],
+"limitations": [
+"摘要正文缺失（仅“PRNewswire”），无法评估内容。",
+"无患者数量、瘤种、适应证、并发症或生存数据。",
+"新闻稿属二手线索，未经同行评议。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或数据呈现方式，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "仅表明某中心开展了首例手术，不产生任何可评价的确定性结论。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "对具体患者治疗决策没有可推断的影响，仅可能影响区域转诊路径。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "HIPEC 已有既往证据基础，此条目未提出新的疗效或安全性信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明瘤种、分期、患者选择标准及术者经验，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性或并发症数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T17:21:17Z"
+}
+},
+"cedb3be7a86b": {
+"hash": "7082a33dd82f4a27",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "洛杉矶县与 Vaccine Vets 通过 2027 年 15 场社区活动扩大免费预防性宠物护理可及性",
+"summary_zh": "该条目为 PR Newswire 健康频道的公告摘要，内容由洛杉矶县与 Vaccine Vets 合作，在 2027 年通过 15 场社区活动扩大免费预防性宠物护理的可及性。该话题属于兽医、公共卫生服务，与人类肿瘤或临床证据评估没有直接关系。无任何研究数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "题名为公共卫生服务公告，摘要正文缺失，且内容与人类临床证据主题无关，无法形成可评估的临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "该条目为民用兽医预防保健的服务公告，不属于人类临床研究或指南，循证价值为零或不适用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为兽医公共卫生服务活动的可及性安排，不涉及人类疾病诊断治疗，无法新增循证医学证据。",
+"key_points": [
+"内容为宠物预防性护理的社区服务安排，与人类临床证据无关。",
+"摘要正文缺失，仅有标题信息。",
+"对临床实践或指南没有参考价值。"
+],
+"limitations": [
+"摘要正文缺失（仅“PRNewswire”），无法核实具体内容。",
+"主题不属于人类临床研究或指南领域，与评估主题不相关。",
+"新闻稿属二手信息，未经同行评议。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无任何研究设计信息，且主题非人类临床研究，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "不涉及临床结局或疗效假设，证据确定性不适用。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "涉及宠物预防性护理服务，与人类临床实践无直接关系。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不构成任何人类疾病的循证证据增量。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群为宠物而非患者，临床适用性不适用。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及人类治疗的获益或风险数据，不适用。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T17:21:17Z"
 }
 }
 }
