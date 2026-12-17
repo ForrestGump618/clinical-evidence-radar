@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T12:01:32Z",
+"updated_at": "2026-12-17T12:10:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -14056,6 +14056,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T12:01:32Z"
+}
+},
+"cea05b8fa435": {
+"hash": "3493dbb461269603",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Field Medical 在 VERITAS Scar VT 关键性研究中完成 FieldForce™ 脉冲电场消融系统治疗室性心动过速的首例患者入组",
+"summary_zh": "Field Medical 通过新闻稿宣布其 FieldForce™ 脉冲电场消融（PFA）系统用于瘢痕相关性室性心动过速（VT）的关键性研究 VERITAS 已完成首例患者入组。该条目仅为研究启动与入组进展公告，未提供研究设计细节（样本量、对照、终点）或任何疗效与安全性结果。属于企业/产业资讯，不构成新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "信息仅为首例患者入组这一研究进度节点，无任何结果数据、终点定义或统计分析计划，疗效与安全性结论完全待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅有试验启动信息而无结果；采用脉冲电场消融治疗瘢痕 VT 属新兴探索方向，验证需依赖完整关键性研究结果发表后方可判断，当前对实践无直接影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "试验入组公告本身不产生新的疗效/安全性数据，不构成相对于现有 VT 消融（导管射频消融、室速基质消融）标准的增量循证证据。",
+"key_points": [
+"VERITAS Scar VT 为 FieldForce™ PFA 系统用于瘢痕相关室性心动过速的关键性研究",
+"新闻仅报告首例患者入组，无样本量、终点或结果信息",
+"PFA 在 VT 领域的应用尚处于临床研究阶段，证据链未成型"
+],
+"limitations": [
+"条目来源为 PR Newswire 企业新闻稿（type=drug_news），属二手线索，未经同行评议",
+"无摘要与研究方案信息，无法评估设计质量、对照设置或终点合理性",
+"仅入组进展，不能作为疗效或安全性依据，亦不能支持任何处方/治疗决策"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本量、对照、盲法、终点与随访等任何方法学信息，无法判断。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "若未来成功，PFA 或可为难治性瘢痕 VT 提供新器械选择，但当前无数据，对现行实践影响近乎为零。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅为试验启动信息，相较现有 VT 消融证据无实质增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明入组人群标准、中心分布或器械可及性，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益-风险不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:10:27Z"
+}
+},
+"ce03ed031003": {
+"hash": "9659429d47233f7b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Perceptive Advisors 募集 19 亿美元信贷基金以推动药物上市",
+"summary_zh": "Endpoints News 报道 Perceptive Advisors 为第五期信贷机会基金募集 19 亿美元，超出目标 4 亿美元，反映投资者对债务与特许权融资的需求。该条目为资本市场/产业融资资讯，与临床证据、疗效或指南推荐无关。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道内容为基金募集规模与投资偏好，不涉及任何临床问题、研究结果或推荐意见，无法从临床证据角度判定明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 2,
+"evidence_value_reason_zh": "纯产业融资新闻，无研究设计、受试者、干预或结局信息，对临床实践与循证决策无证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "资本募集信息不提供任何原始试验数据、监管决定或指南推荐，不构成新增循证医学证据。",
+"key_points": [
+"Perceptive Advisors 第五期信贷机会基金募集 19 亿美元，超目标 4 亿美元",
+"资金用于债务与特许权融资以支持药物商业化推进",
+"与临床疗效、安全性或指南推荐无直接关联"
+],
+"limitations": [
+"属产业/融资类二手资讯（type=drug_news），非原始研究或监管文件",
+"无任何临床或方法学信息可评估",
+"不能作为疗效、安全性或治疗决策依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无方法学可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "不涉及临床证据，无法评估确定性。"
+},
+"clinical_impact": {
+"score": 2.0,
+"reason": "融资活动不直接改变临床实践或患者结局。"
+},
+"incremental_value": {
+"score": 1.0,
+"reason": "无临床证据增量。"
+},
+"applicability": {
+"score": null,
+"reason": "与患者人群或诊疗场景无关。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及医疗干预，获益-风险维度不适用。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:10:27Z"
 }
 }
 }
