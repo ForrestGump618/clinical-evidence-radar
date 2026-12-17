@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T06:01:51Z",
+"updated_at": "2026-12-17T06:10:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -12454,6 +12454,118 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T06:01:51Z"
+}
+},
+"ce389943468d": {
+"hash": "aefb46033e76b889",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "解析扩张型与肥厚型心肌病共有及相反的遗传机制",
+"summary_zh": "该研究将扩张型心肌病（DCM）与肥厚型心肌病（HCM）建模为遗传效应相反的疾病，开展全基因组分析，识别出新的风险位点。共享效应分析还发现 CASQ2 错义变异可同时增加两种心肌病的风险。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "公开摘要片段明确交代了分析设计和两个主要结论（新风险位点、CASQ2 共享变异），但未给出样本量、效应量、置信区间和统计学阈值，因此对结果的确定程度只能作中等判断。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "这是大型全基因组关联分析，支持“相反遗传效应”模型，并发现共享风险位点，属于扎实的遗传学增量证据；但它只是遗传关联和机制提示，尚无基因型分层治疗或临床效用验证，不足以直接改变实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对既往分别研究 DCM 和 HCM 的工作，该研究新增了“把两者作为相反遗传实体联合建模”的框架，以及 CASQ2 共享风险变异的新证据。",
+"key_points": [
+"把 DCM 与 HCM 建模为遗传效应相反的实体，进行全基因组分析",
+"识别出新的心肌病风险位点",
+"CASQ2 错义变异同时增加 DCM 与 HCM 的患病风险"
+],
+"limitations": [
+"仅有期刊摘要，缺少样本量、队列来源和统计阈值等关键细节",
+"未提供效应量、外显率或人群可迁移性数据",
+"属于遗传关联证据，尚无临床效用或干预验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T06:10:34Z"
+}
+},
+"ceeca5733155": {
+"hash": "9fdc90f5d42b9a36",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "心肌片层（sheetlet）异常：HCM 致病性肉瘤基因变异携带者在出现表型前的微结构特征",
+"summary_zh": "前瞻性入组 25 例 HCM 致病肉瘤基因变异携带者（G+LVH−，室壁厚度 <13 mm）和 20 例健康对照，用扩散张量心血管磁共振（DT-CMR）评估。尽管携带者的左室解剖、功能和应变相似，其收缩期与舒张期心肌片层角（E2A）及双相平均 E2A 均显著升高（双相均值 44° 对 40°，P=0.0003）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要给出了明确的设计（前瞻性病例对照）、样本量、主要影像生物标志物和组间差异的具体数值与 P 值，结论指向性清晰。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "这是单中心、小样本横断面对比研究（25 例对 20 例），只证明了一个与概率相关的相关性，说明表型前已有微结构异常，尚不能证明该指标可预测表型转化，也不能指导预防性治疗，属于早期探索性生物标志物证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对“基因阳性、表型阴性（G+LVH−）携带者缺乏疾病特异性标志物”的空白，首次用 DT-CMR 片层角指标提示亚临床微结构异常，属于概念性新证据，但需外部验证。",
+"key_points": [
+"G+LVH− 携带者在常规形态、功能和应变相似时，已存在心肌片层方向异常",
+"收缩期、舒张期及双相平均 E2A 均显著高于健康对照",
+"提示 E2A 可能作为表型转化前的早期微结构生物标志物"
+],
+"limitations": [
+"样本量小（25 例对 20 例），单中心，属于横断面设计",
+"未进行纵向随访，无法判断 E2A 异常能否预测表型转化",
+"DT-CMR 片层角测量依赖设备和后处理，可重复性与阈值尚未标准化"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T06:10:34Z"
+}
+},
+"ce81b7e85154": {
+"hash": "2823fa7c6da78d4a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "心脏 PET 测得的左室射血分数储备：从预后信号到临床行动",
+"summary_zh": "仅检索到期刊卷期和页码信息（Circulation: Cardiovascular Imaging, 2026 年 12 月，e020654），没有摘要内容。从标题看，该文讨论心脏 PET 左室射血分数储备的预后意义与临床转化，可能属于述评或观点类文章，但无法确认其设计和结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "缺少摘要和研究设计信息，无法判断结果为阴性还是阳性，也无法判断结论指向何种临床行动，因此只能标为待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "没有摘要、设计、样本量或数据，无法评估证据强度；从题名看，更可能是综述或评论性文章而非原始研究，不能作为新增循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示它是在既有预后信号基础上讨论临床转化，可能是观点性或综述性文章；由于没有原始数据，无法判断是否新增证据。",
+"key_points": [
+"仅有期刊卷期和页码，无摘要和结果数据",
+"题名指向 PET 左室射血分数储备的预后价值与临床应用",
+"文章类型更可能是述评或综述，此处不宜列为证据来源"
+],
+"limitations": [
+"仅有题录信息，没有摘要，无法评估设计与结果",
+"无法区分是原创研究、综述还是述评",
+"不能据此形成任何临床推荐或证据等级判断"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T06:10:34Z"
+}
+},
+"ced2948a9998": {
+"hash": "1ca6ba1e6253e69c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "利用 LeafCutter2 对无功能剪接（unproductive splicing）进行遗传与功能分析",
+"summary_zh": "LeafCutter2 可识别并定量可触发无义介导 mRNA 降解（NMD）的可变剪接事件。该研究描绘了人类多组织以及非人物种中的无功能剪接图谱，并将其与基因表达调控及阿尔茨海默病风险关联。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要片段说明了工具用途、分析范围和主要发现方向，但未列出具体效应量、队列来源和验证实验细节。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "该研究属于基因组学方法学和非编码调控图谱研究，对本心血管等临床实践的直接影响有限；虽提出与疾病风险的联系，但仍是假设生成型证据，无临床效用验证。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "就方法学与调控图谱（NMD 相关无功能剪接的跨物种、跨组织定量）而言属于新增证据；但其临床转化价值尚未确立。",
+"key_points": [
+"LeafCutter2 可识别并定量触发 NMD 的无功能可变剪接",
+"构建跨人体组织和跨物种的无功能剪接图谱",
+"将无功能剪接与基因表达调控及阿尔茨海默病风险相关联"
+],
+"limitations": [
+"摘要未提供样本量、队列及统计细节",
+"疾病关联属于观察性、假设生成性结果，未验证因果",
+"方法学论文，未提供临床效用或干预价值证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T06:10:34Z"
 }
 }
 }
