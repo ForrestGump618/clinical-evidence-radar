@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T18:10:23Z",
+ "updated_at": "2026-12-17T18:20:15Z",
  "items": {
+  "ce026aa924d4": {
+   "title": "Mice Share Some Genes That Axolotls Use to Regenerate Limbs",
+   "title_zh": "小鼠与美西螈共享部分肢体再生相关基因",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T18:03:40Z",
+   "first_seen_at": "2026-12-17T18:20:15Z",
+   "organization": "GEN",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.genengnews.com/topics/translational-medicine/mice-share-some-genes-that-axolotls-use-to-regenerate-limbs/",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce758f6b5f0d": {
    "title": "Essence Healthcare and BJC HealthCare Announce New Value-Based Care Partnership to Simplify Administration and Strengthen Patient Care",
    "title_zh": "Essence Healthcare与BJC HealthCare宣布建立价值医疗合作协议，旨在简化行政管理并加强患者照护",
@@ -1264,6 +1280,22 @@
    "url": "https://clinicaltrials.gov/study/NCT05980949",
    "evidence_value_score": 12,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce7cf75c5536": {
+   "title": "ASH 2026: Financial Toxicity Tied to Novel Immunotherapies in Patients With Lymphoma and Multiple Myeloma",
+   "title_zh": "ASH 2026：淋巴瘤和多发性骨髓瘤患者接受新型免疫治疗与财务毒性相关",
+   "item_type": "conference",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-17T18:20:15Z",
+   "organization": "American Society of Hematology",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://ascopost.com/articles/2026/12-december/financial-toxicity-tied-to-novel-immunotherapies-in-patients-with-lymphoma-and-multiple-myeloma/",
+   "evidence_value_score": 40,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce72c310208b": {
@@ -7110,7 +7142,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "immunology",
+   "specialty_id": "nephrology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",

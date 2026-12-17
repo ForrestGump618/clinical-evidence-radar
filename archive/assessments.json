@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T18:11:14Z",
+"updated_at": "2026-12-17T18:21:13Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17682,6 +17682,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T18:11:14Z"
+}
+},
+"ce026aa924d4": {
+"hash": "6f372bc03d3e4cc3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "小鼠与美西螈共享部分肢体再生相关基因",
+"summary_zh": "Whitehead Institute 等机构的研究者构建了成年小鼠与美西螈肢体的基因活性图谱，发现两者在肢体对应区域有许多相同基因活跃，并且发育完成后仍保留细胞位置信息。研究提示哺乳动物可能保留部分与再生相关的分子程序，但该发现属于动物基础研究，尚不能说明人类肢体再生或临床治疗获益。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该内容为产业/科研新闻对基础研究的二手转述，仅描述“存在相似性”和“保留位置信息”，未提供样本量、定量结果、统计方法或全文数据，因此无法判断效应大小和可重复性。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于动物比较基因组/表达图谱的基础研究新闻，可为再生医学提供机制假设，但无临床终点，也不涉及疗效或安全性比较，不能作为临床实践证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该发现新增的是基础生物学认识，而非相对于现有标准治疗的临床循证医学证据；新闻稿本身也不构成同行评议的完整研究报告。",
+"key_points": [
+"小鼠与美西螈肢体对应区域存在较多共享的活跃基因。",
+"两种动物成年后仍保留肢体细胞位置相关的分子信息。",
+"提示哺乳动物可能保留部分再生相关程序，但尚属基础研究。"
+],
+"limitations": [
+"仅为新闻/二手报道，缺少研究全文、样本量、统计和定量数据。",
+"为动物基础研究，不能直接外推至人类肢体再生或临床治疗。",
+"未涉及任何干预、临床终点或获益风险评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻未提供研究设计、样本量、测序/成像方法及统计细节，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅有描述性新闻转述，动物表达图谱结果尚无全文和定量验证支持，证据确定性低。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "未报告任何临床终点或患者结局，对当前临床实践没有直接影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "相较既有再生生物学知识可能提供新线索，但相对于临床标准治疗证据没有增量。"
+},
+"applicability": {
+"score": 5.0,
+"reason": "研究对象为小鼠与美西螈，距人类临床应用尚远。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预措施和临床结局，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T18:21:13Z"
+}
+},
+"ce7cf75c5536": {
+"hash": "0f47d7c5f2c06cf0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：淋巴瘤和多发性骨髓瘤患者接受新型免疫治疗与财务毒性相关",
+"summary_zh": "ASH 2026 会议报道一项前瞻性研究，接受新型免疫治疗药物的淋巴瘤和多发性骨髓瘤患者中约40%报告财务毒性。该信息仅为会议摘要层面的报道，未提供样本量、具体药物、财务毒性测量工具及统计细节，需待全文验证。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "会议摘要明确给出了“约40%报告财务毒性”的方向和比例，但缺少样本量、药物种类、测量量表和统计不确定性，结果清晰度有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "该研究关注患者报告的经济负担，具有一定健康服务研究价值，但会议摘要信息有限、未经完整同行评议全文验证，且不涉及新型免疫治疗的疗效或安全性结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该报道可能补充新型免疫治疗时代财务毒性的初步数据，但因缺少样本量、对照组和与既往研究的比较，尚不能判断其是否构成实质性新增证据。",
+"key_points": [
+"约40%接受新型免疫治疗的淋巴瘤和多发性骨髓瘤患者报告财务毒性。",
+"研究为前瞻性设计，但以ASH会议摘要形式呈现。",
+"该结果提示需关注患者经济负担，但不能据此评估治疗获益或风险。"
+],
+"limitations": [
+"会议摘要未经完整同行评议全文验证，不能作为最终处方或指南依据。",
+"缺少样本量、具体免疫治疗药物、财务毒性定义与测量工具。",
+"未提供对照、统计不确定性和人群代表性信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "标注为前瞻性研究，但摘要未提供样本量、抽样方式、测量工具和统计方法，方法学质量无法充分判断。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "单一会议摘要报告约40%的比例，缺少置信区间和全文验证，证据确定性有限。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "财务毒性信息可支持患者经济负担识别和支持性照护讨论，但不直接改变抗肿瘤治疗选择。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "可能补充新型免疫治疗相关财务毒性数据，但缺少与既往研究的系统比较，增量价值不确定。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "研究对象为淋巴瘤和多发性骨髓瘤患者，但会议摘要未说明国家、医疗体制和人群代表性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "该研究未比较干预措施的疗效与安全性，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T18:21:13Z"
 }
 }
 }
