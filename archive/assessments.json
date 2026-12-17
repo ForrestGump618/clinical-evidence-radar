@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T18:31:03Z",
+"updated_at": "2026-12-17T19:11:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17847,6 +17847,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T18:31:03Z"
+}
+},
+"ce361b643687": {
+"hash": "81129e5c45eb20d8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：Tec/Tal 与 Tal/Pom 方案治疗复发/难治性多发性骨髓瘤",
+"summary_zh": "该条目为 ASH 2026 会议报道，介绍 III 期 MonumenTAL-6 试验，比较双特异性抗体双药方案 teclistamab 联合 talquetamab（Tec/Tal）及 talquetamab 联合泊马度胺（Tal/Pom）与标准化疗在复发/难治性多发性骨髓瘤中的疗效。摘要仅提及两种双特异性抗体已于 2026 年 12 月 10 日（ASH 前）获 FDA 批准，但作为各自独立的治疗方案，未提供任何疗效、安全性、样本量或终点数据。本条目属于会议层面的信息更新，不能据此判断方案优劣或改变临床实践。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有会议摘要级的试验设计与监管批准提示，无主要终点、风险比、缓解率或安全性数据，无法对结果方向或推荐强度作出任何判断，故标注为 pending。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "试验本身为 III 期随机对照设计，循证层级潜力较高，且 FDA 批准提示存在已递交的完整数据；但本条材料未呈现任何结果数据、样本量、终点定义或统计学信息，会议摘要亦未经完整同行评议全文验证，因此作为证据来源价值有限，不能等同疗效结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "FDA 批准暗示已有可支持注册的疗效/安全性数据，但本条会议条目未展示这些数据，无法核实其相对于现有 RRMM 标准治疗（既往双特异性抗体单药或含泊马度胺方案）的增量；仅凭批准状态不能断定新增循证证据的方向与幅度。",
+"key_points": [
+"MonumenTAL-6 为 III 期试验，评估 Tec/Tal 与 Tal/Pom 两种双药方案对比标准化疗用于复发/难治性多发性骨髓瘤。",
+"两种双特异性抗体在 ASH 2026 前获批，但批准针对的是各自独立的治疗方案，不能直接等同于本试验联合方案的获批。",
+"条目中无任何疗效或安全性结果数据，会议摘要不得作为处方或指南推荐依据。"
+],
+"limitations": [
+"仅有会议摘要级描述，缺样本量、随机化与盲法细节、主要终点及具体结果数据。",
+"会议报告未经完整同行评议全文验证，结果数值可能与最终发表不一致。",
+"FDA 批准与本次联合方案数据之间的关系表述含糊，需核对官方批准文件与完整试验报告后再评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅知为 III 期试验，未提供随机化方法、盲法、样本量估算、主要终点定义或统计分析计划，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何效应量与置信区间数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺乏缓解率、PFS/OS 及安全性数据，对临床实践的影响无法评估。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未呈现与现有标准治疗或既往双特异性抗体方案的头对头数值比较，增量价值未知。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "研究人群为复发/难治性多发性骨髓瘤，与临床常见场景相关，但入组标准、既往治疗线数、既往是否暴露于 BCMA/GPRC5D 靶向药物等关键信息缺失。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告不良事件、感染、细胞因子释放综合征或神经毒性等风险数据，获益风险无法平衡评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:11:35Z"
 }
 }
 }

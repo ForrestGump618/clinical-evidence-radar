@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T18:30:13Z",
+ "updated_at": "2026-12-17T19:10:19Z",
  "items": {
   "ce757bb20a4b": {
    "title": "Immunai, Crohn’s & Colitis Foundation Partner to Create Single-Cell IBD Map",
@@ -5727,6 +5727,22 @@
    "doi": null,
    "url": "https://www.nature.com/articles/s41571-026-01244-w",
    "evidence_value_score": 18,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce361b643687": {
+   "title": "ASH 2026: Tec/Tal and Tal/Pom in Relapsed or Refractory Multiple Myeloma",
+   "title_zh": "ASH 2026：Tec/Tal 与 Tal/Pom 方案治疗复发/难治性多发性骨髓瘤",
+   "item_type": "conference",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-17T19:10:19Z",
+   "organization": "American Society of Hematology",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://ascopost.com/articles/2026/12-december/tectal-and-talpom-in-relapsed-or-refractory-multiple-myeloma/",
+   "evidence_value_score": 32,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
