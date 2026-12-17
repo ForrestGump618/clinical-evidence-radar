@@ -187,14 +187,27 @@
   }
   async function ensureDetail(id) {
     if (state.details.has(id)) return state.details.get(id);
+    state.detailPromises = state.detailPromises || new Map();
+    if (state.detailPromises.has(id)) return state.detailPromises.get(id);
     const bucket = (String(id).slice(-2) || '00').toLowerCase();
-    if (!state.detailBuckets.has(bucket)) {
-      const data = await fetchVersioned(`${state.meta?.storage?.details_base || './data/details'}/${bucket}.json`);
-      state.detailBuckets.set(bucket, data);
-      for (const [key, value] of Object.entries(data || {})) state.details.set(key, value);
-    }
-    return state.details.get(id) || null;
+    const promise = (async () => {
+      if (!state.detailBuckets.has(bucket)) {
+        const data = await fetchVersioned(`${state.meta?.storage?.details_base || './data/details'}/${bucket}.json`);
+        state.detailBuckets.set(bucket, data);
+        for (const [key, value] of Object.entries(data || {})) state.details.set(key, value);
+      }
+      return state.details.get(id) || null;
+    })();
+    state.detailPromises.set(id, promise);
+    try { return await promise; } finally { state.detailPromises.delete(id); }
   }
+  function detailIdFromTarget(target) {
+    const el = target && target.closest && target.closest('a[href^="#/item/"], [data-href^="#/item/"]'); if (!el) return '';
+    const raw = el.getAttribute('href') || el.dataset.href || ''; const m = raw.match(/#\/item\/([^/?#]+)/); if (!m) return '';
+    try { return decodeURIComponent(m[1]); } catch (_) { return m[1]; }
+  }
+  let clinicalPrefetchTimer = 0;
+  function prefetchClinicalDetail(id) { if (!id || state.details.has(id)) return; ensureDetail(id).catch(() => {}); }
   async function ensureAbstract(id) {
     if (state.abstracts.has(id)) return state.abstracts.get(id);
     const bucket = (String(id).slice(-2) || '00').toLowerCase();
@@ -522,7 +535,7 @@ function evidenceDimensionsHtml(a) {
     return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">收藏保存在当前浏览器，不收集账号信息和邮箱。已收藏 ${items.length} 条。</p></header>${items.length ? `<div class="evidence-list">${items.map(itemCard).join('')}</div>` : `<div class="empty-state"><strong>还没有收藏</strong><p>在证据卡片或详情页点击书签即可保存到本地阅读清单。</p><a class="btn btn-primary btn-sm" href="#/all">浏览全部证据</a></div>`}</div>`;
   }
   function detailPage(id) {
-    const item = state.details.get(id);
+    const item = state.details.get(id) || state.itemMap.get(id) || (state.catalogMap && state.catalogMap[id]);
     if (!item) return notFoundPage('这条记录可能已被新的快照替换，或链接有误。');
     const a = assessmentOf(item), s = specialtyOf(item.specialty_id), zh = a.title_zh || '';
     const isTrial = item.item_type === 'trial'; const isGuideline = item.item_type === 'guideline';
@@ -899,12 +912,29 @@ function evidenceDimensionsHtml(a) {
         requestAnimationFrame(() => { scrollInstant(restore.scrollY); requestAnimationFrame(() => scrollInstant(restore.scrollY)); });
         return;
       }
-      const token = ++state.routeToken; state.routeLoading = true; render();
+      const token = ++state.routeToken;
+      if (next.name === 'detail') {
+        const quick = state.details.get(next.id) || state.itemMap.get(next.id) || (state.catalogMap && state.catalogMap[next.id]);
+        if (quick) {
+          // Paint the clicked article immediately from the loaded list/catalog item; hydrate the full record in place.
+          state.routeLoading = false; render();
+          if (!state.details.has(next.id)) {
+            prefetchClinicalDetail(next.id);
+            ensureDetail(next.id).then((full) => { if (full && token === state.routeToken && state.route.name === 'detail' && state.route.id === next.id) render({ silent: true }); }).catch(() => {});
+          }
+          return;
+        }
+      }
+      state.routeLoading = true; render();
       try { await ensureRouteData(true); } catch (_) {}
       if (token !== state.routeToken) return;
       state.routeLoading = false; render();
       if (pendingScroll !== null) { scrollInstant(pendingScroll); requestAnimationFrame(() => scrollInstant(pendingScroll)); }
     });
+    document.addEventListener('pointerover', (event) => { const id = detailIdFromTarget(event.target); if (!id || event.pointerType === 'touch') return; clearTimeout(clinicalPrefetchTimer); clinicalPrefetchTimer = setTimeout(() => prefetchClinicalDetail(id), 45); }, { passive: true });
+    document.addEventListener('pointerdown', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchClinicalDetail(id); }, { passive: true });
+    document.addEventListener('touchstart', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchClinicalDetail(id); }, { passive: true });
+    document.addEventListener('focusin', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchClinicalDetail(id); });
     window.addEventListener('resize', () => { clearTimeout(state.rafResize); state.rafResize = setTimeout(() => railUpdaters.forEach((f) => { try { f(); } catch (_) {} }), 120); });
   }
   document.addEventListener('pointerdown', (event) => {
