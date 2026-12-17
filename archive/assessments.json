@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T13:10:35Z",
+"updated_at": "2026-12-17T13:23:57Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1434,31 +1434,58 @@
 }
 },
 "ce6c017ca6a1": {
-"hash": "684e183039de9cb3",
+"hash": "380aa8e82bdafd7f",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ALCHEMIST 治疗试验（Chemo-IO / ACCIO）：手术切除后 II–IIIB 期 NSCLC 在常规化疗基础上加用 Pembrolizumab 的 III 期研究",
-"summary_zh": "NCI 主导的 ALCHEMIST 平台 III 期治疗试验，计划入组约 1210 例术后 IIA、IIB、IIIA、IIIB 期 NSCLC 患者，评估在常规辅助化疗基础上加用帕博利珠单抗是否改善生存。当前状态为招募中，无任何结果公开，主要终点未在注册信息中列出。该研究定位为辅助治疗阶段的验证性与确认性证据，与已报告的围手术期免疫治疗方案（如新辅助加辅助）相关问题形成互补。",
+"title_zh": "ALCHEMIST 治疗试验（Chemo-IO [ACCIO]）：在非小细胞肺癌常规化疗基础上联合免疫治疗（pembrolizumab）",
+"summary_zh": "NCI 登记的 III 期 ALCHEMIST 治疗试验，计划入组 1210 例术后（IIA、IIB、IIIA、IIIB 期）非小细胞肺癌患者，测试在常规化疗基础上加用 pembrolizumab 是否能提高生存。条目仅有注册信息，无结果；登记干预字段未逐一列明 pembrolizumab 与具体化疗方案组合。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有注册信息，has_results=false，primary_outcomes 为空；虽摘要描述为“可能延长生存”，但属研究假设表述而非结果。",
+"clarity_reason_zh": "为注册记录，处于招募状态，无结果与主要终点条目，无法判断该联合策略的疗效与安全性。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 14,
-"evidence_value_reason_zh": "尚无数据输出；但研究规模大（约 1210 例）、由国家肿瘤研究所主导、采用标准化辅助化疗对照，若结果公布将具有较高验证价值。",
+"evidence_value_score": 16,
+"evidence_value_reason_zh": "无结果数据；虽为 NCI 主导、大样本、随机 III 期研究，设计价值较高，但当前不能作为疗效或指南证据。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "目前未新增证据。术后辅助化疗基础上加用免疫治疗在部分围手术期试验中已有信号，本试验更偏确证或补充性定位；能否改变实践取决于最终生存数据。",
+"new_evidence_reason_zh": "术后辅助阶段化疗联合免疫检查点抑制剂在 II–III 期 NSCLC 属尚有争议的证据空白，本试验有潜在增量，但无结果无法确认。",
 "key_points": [
-"III 期、约 1210 例，人群为术后 IIA–IIIB（AJCC v8）NSCLC。",
-"干预思路为常规辅助化疗＋帕博利珠单抗，对照组为化疗。",
-"注册状态为招募中，无结果，主要终点未列出。"
+"III 期、随机、NCI 主导的 ALCHEMIST 平台治疗试验，计划入组 1210 例。",
+"人群为术后 IIA/IIB/IIIA/IIIB 期非小细胞肺癌（含鳞癌与非鳞癌）。",
+"评价常规化疗加用 pembrolizumab 是否改善生存；当前无结果。"
 ],
 "limitations": [
-"仅注册信息，无疗效或安全性数据；主要终点与随访时长未披露。",
-"摘要中的获益表述为假设性描述，不能作为证据引用。",
-"与既有围手术期免疫治疗试验的人群与给药时序存在差异，需等结果后再做间接比较。"
+"仅注册信息，无主要终点定义、事件数与随访时长。",
+"登记干预字段列出的是化疗药与检查项目，未见 pembrolizumab 条目，分组细节需以完整方案核验。",
+"无结果数据，无法判断疗效、毒性与适用亚组。"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "注册信息未体现随机化方式、分层因素（分期/PD-L1/组织学）、终点定义与中期分析计划，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "辅助免疫治疗在术后 NSCLC 的增益尚待结果确认，对实践影响未知。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "围手术期免疫治疗在 II–III 期 NSCLC 存在证据空白且已有其他随机试验布局，本试验为大型平台式 III 期，潜在增量较高但未验证。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "III 期随机研究与社区/学术临床常见人群接轨（IIA–IIIB 期术后、鳞癌与非鳞癌均纳入），但纳入排除标准与全球中心分布未列出。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无免疫相关不良事件与化疗毒性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T13:21:45Z"
+"assessed_at": "2026-12-17T13:23:38Z"
 }
 },
 "ce64be235894": {
@@ -14551,6 +14578,830 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T13:10:35Z"
+}
+},
+"ce043fa6e5eb": {
+"hash": "1bab174eb68414cc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估含佐剂H5N8和/或H5N6流感疫苗不同初免与加强免疫程序在成人中安全性和免疫原性的研究",
+"summary_zh": "这是一项Ⅱ期、随机、观察者盲法研究，纳入约479名18岁及以上健康成人（按18-64岁/≥65岁分层，18-64岁组再按是否为禽类从业者分层），于第1天和第22天初免、第202天加强接种MF59佐剂细胞培养来源的aH5N8c和/或aH5N6c疫苗，并随访至加强后约6个月。登记结果显示，H5N8血凝抑制（HI）抗体GMT基线约5.1-7.3，初免后第22天升至约7.3-35.5，第43天Arm A达66.0-71.7，而Arm B为14.7-19.8、Arm C为24.2-40.7（仅汇总数值，未见组间统计学比较）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "登记平台已挂出主要免疫原性结果（各臂、各时点HI GMT及95%CI），研究方向明确；但材料未描述Arm A/B/C对应的具体疫苗配方与程序，未提供组间比较、统计学检验或血清阳转率/血清保护率，安全性结果亦未呈现，故结果只部分明确。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "作为评价大流行前储备用禽流感疫苗的Ⅱ期随机观察者盲法试验，剂量/程序-免疫原性数据具增量价值；但属免疫原性替代终点、样本量约480且为描述性汇总，缺组间统计推断与安全性数据，尚不足以改变现有流感疫苗使用实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "对H5N8/H5N6佐剂疫苗初免-加强程序的HI抗体数据可补充既有禽流感疫苗免疫原性文献；但材料仅显示登记摘要式GMT汇总，无法判断相对于已有H5疫苗（含MF59佐剂）证据是否带来实质增量，且未见同行评议全文。",
+"key_points": [
+"Ⅱ期随机观察者盲法，479名健康成人，第1/22天初免、第202天加强，MF59佐剂细胞培养H5N8/H5N6疫苗",
+"H5N8 HI GMT在Arm A第43天达66.0-71.7，明显高于Arm B（14.7-19.8）与Arm C（24.2-40.7），但组间差异无统计检验信息",
+"随访至加强后约6个月，覆盖老年人与禽类从业者分层，属大流行前疫苗储备证据链早期环节"
+],
+"limitations": [
+"登记结果仅为描述性GMT汇总，缺组间比较、置信区间（仅个体臂CI）、血清阳转/保护率与安全性结果",
+"材料未说明三臂具体疫苗配方与接种程序，无法判断哪一策略更优",
+"未见同行评议全文；HI抗体为免疫原性替代终点，Ⅱ期样本量不足以评估罕见不良事件或临床保护"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "设计为随机、观察者盲法、按年龄与职业分层，方法学框架合理；但登记材料缺随机化/盲法细节、样本量依据与统计分析方案，仅见汇总数值。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "已有初步HI GMT数据，但无组间统计比较、无多重性控制信息，且三臂定义缺失，证据确定性有限。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "为大流行前储备疫苗提供程序选择线索，但以免疫原性替代终点为主，短期不直接影响常规流感免疫实践。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "补充H5N8/H5N6佐剂细胞培养疫苗初免-加强的免疫原性数据，但相对既有H5疫苗同类研究增量属中等。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "人群为健康成人（含≥65岁及禽类从业者），适用于大流行准备与高风险职业人群，外推至免疫抑制人群或真实流行株仍需验证。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "仅显示免疫原性，未见系统安全性/不良事件数据，获益-风险无法从本材料评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:22:14Z"
+}
+},
+"ceba2872016c": {
+"hash": "1c0291681a0a7212",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "法国DETECSEPS脓毒症项目启用Volition的Nu.Q® NETs检测并开放首批患者入组中心",
+"summary_zh": "该企业新闻稿宣布，法国一项由政府资助630万欧元的DETECSEPS项目在急诊科启动首批入组中心，拟用Nu.Q® NETs检测以H3.1作为单一生物标志物评估脓毒症早期识别；新闻称其前期研究已在Critical Care Medicine发表。",
+"clarity_level": "pending",
+"clarity_reason_zh": "信息为项目启动与中心开放公告，无研究设计细节、样本量估计、主要终点或任何结果数据，无法判断检测的临床效能。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "仅为企业新闻稿披露的项目启动进度，属二手线索，无原始试验数据或监管批准信息，不构成循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "项目刚开始入组，未产生结果；提及的既往同行评议发表未提供数据细节，不能作为新增循证证据。",
+"key_points": [
+"法国政府资助630万欧元的DETECSEPS项目启动首批入组中心，拟评估Nu.Q® NETs（H3.1）作为急诊脓毒症早期检测标志物",
+"新闻提及前期研究已发表于Critical Care Medicine，但未提供数据",
+"属企业通稿披露的进度信息，无临床结果"
+],
+"limitations": [
+"仅为新闻稿，无研究方案、样本量、终点或结果数据",
+"涉及企业自有产品，存在宣传性表述风险",
+"未提供既往发表的原文与效应量，无法核查"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿未提供研究设计、对照设置或统计方法，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无任何结果数据，证据确定性未知。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "若未来验证成功可能影响急诊脓毒症分流，但目前处于项目启动阶段，无实践影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅项目进度信息，未新增可评估的数据。"
+},
+"applicability": {
+"score": null,
+"reason": "人群定义、入组标准与急诊场景细节未报告，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告效能或安全性数据，获益-风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:22:14Z"
+}
+},
+"cea114b2097f": {
+"hash": "02170f35f469add6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Electrome非热电磁方案在体外使高达96.8%的莱姆病螺旋体失活（同行评议研究）",
+"summary_zh": "企业新闻稿称，一项经同行评议的研究显示Electrome的非热电磁方案在体外（in vitro）可使高达96.8%的莱姆病螺旋体失活，并称其符合ICNIRP与FDA安全参考水平；同期提及美国行政令推动蜱传疾病研究。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有企业通稿对体外结果的摘要式陈述，缺研究设计、菌株/培养条件、重复次数、对照设置、失活判定标准与统计学分析，无法判断结果稳健性与可重复性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属企业新闻稿承载的体外（in vitro）发现，无临床数据、无同行评议原文数据可核查，不能作为诊疗或公共卫生决策的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "体外物理灭活现象不构成临床证据；材料未提供与现有莱姆病防治标准证据的关联，不新增可用于实践的循证证据。",
+"key_points": [
+"企业通稿称非热电磁方案在体外使最高96.8%的莱姆病螺旋体失活",
+"宣称符合ICNIRP与FDA安全参考水平，但未提供剂量学与临床安全性数据",
+"仅为体外结果，无动物或人体疗效证据"
+],
+"limitations": [
+"仅为新闻稿，非同行评议原文，缺方法学与数据细节",
+"体外培养结果不能外推至人体感染、组织内螺旋体或临床结局",
+"涉及企业自有技术，存在利益相关与选择性报告风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 10.0,
+"reason": "仅称体外研究，无对照、重复、盲法、菌株与终点定义等信息，方法学无法评估。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "单一企业通稿的体外结果，无独立重复或原文数据核查。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "离体效应，与临床症状结局与抗生素标准治疗无可比数据，短期无实践影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "提出非药物物理灭活概念，但尚属探索性线索，增量有限。"
+},
+"applicability": {
+"score": 5.0,
+"reason": "体外系统与人体感染环境差异大，适用性未验证。"
+},
+"benefit_risk": {
+"score": 5.0,
+"reason": "宣称符合安全参考水平但无人体安全性/有效性数据，风险-获益无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:22:14Z"
+}
+},
+"ceb23bfa6258": {
+"hash": "067011c15f3756f9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Cytonics入选2026年药物发现与开发十佳名单",
+"summary_zh": "该企业通稿仅宣布Cytonics入选某2026年“药物发现与开发十佳”榜单，未提供任何研究设计、试验数据、监管批准或产品疗效信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "内容为排名/荣誉类公告，无科学数据或研究信息，无结果可判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "纯企业荣誉性通稿，不含研究数据、监管信息或临床结果，不构成循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "榜单与荣誉属商业宣传信息，未新增任何科学或临床证据。",
+"key_points": [
+"仅为企业入选榜单的公关公告",
+"未含试验数据、监管批准或疗效安全性信息",
+"不构成循证证据"
+],
+"limitations": [
+"内容极简，无任何研究信息",
+"属商业宣传性质，不可用于评估产品价值"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究内容，无法评估方法学。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据，证据确定性未知。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "无临床或科学内容，无实践影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "商业荣誉信息，不提供任何增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "无人群或干预信息，无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无数据，获益-风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:22:14Z"
+}
+},
+"cefce4ab9e25": {
+"hash": "c369387a598cbaf3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "EYE201/MK-8748 治疗黄斑变性的临床试验（MK-8748-003）",
+"summary_zh": "一项 EyeBiotech 申办的 II/III 期注册研究，计划入组 960 例新生血管性年龄相关性黄斑变性（NVAMD）患者，头对头比较在研药物 tiespectus（MK-8748/EYE201）与阿柏西普（aflibercept）的疗效。登记信息仅说明研究目的为“不劣于/相当于阿柏西普”，未列出具体主要终点、随访时长与给药方案，且尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，状态为招募中，has_results=false，primary_outcomes 为空，无法判断疗效与安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "注册信息不构成疗效证据；尚无任何结果数据或同行评议报告，对现行抗 VEGF 标准治疗不产生证据增量。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究若完成，可能为 NVAMD 提供新的抗 VEGF 类药物证据，但当前仅处于招募阶段，尚不能认定新增循证证据。",
+"key_points": [
+"II/III 期、960 例、以阿柏西普为活性对照的头对头设计",
+"研究药物为 tiespectus（MK-8748/EYE201），属在研新分子",
+"截至登记信息发布时无结果，主要终点未在摘要中列出"
+],
+"limitations": [
+"仅有 ClinicalTrials.gov 注册摘要，无结果数据",
+"未列出主要终点定义、非劣效界值与随访时长",
+"招募中，预计完成时间与入组地区未在材料中体现"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "登记显示为随机、活性对照的 II/III 期大样本（960 例）设计，但缺少盲法、主要终点、非劣效界值等关键方法学细节，无法充分评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无疗效/安全性数据，对临床实践的影响未知。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "抗 VEGF 领域已有多个成熟药物与给药间隔优化方案，新增同机制在研药物的增量价值取决于其疗效持久性与给药频率，目前未知。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "NVAMD 为目标人群，适用面广，但入组地区、既往治疗史要求与真实世界可及性未在摘要中说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益风险比无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:22:46Z"
+}
+},
+"cee1629ce7c1": {
+"hash": "3c09e6b98bd1b64d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "氨甲环酸预防高危产妇产后大出血（I'M WOMAN 试验）",
+"summary_zh": "伦敦卫生与热带医学院申办的 III 期随机安慰剂对照研究，计划入组 40,000 例高危产妇，评估在分娩前给予氨甲环酸（肌内或静脉给药）能否预防产后出血（PPH）并改善母体结局。现有证据主要支持将 TXA 用于已发生 PPH 时的治疗，本研究把干预时点前移到分娩前预防，关键在于平衡出血减少与血栓等不良事件。",
+"clarity_level": "pending",
+"clarity_reason_zh": "注册状态为招募中、无结果，且 primary_outcomes 字段为空，无法判断预防性用药的获益与风险。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 24,
+"evidence_value_reason_zh": "仅有注册信息，无疗效或安全性结果；虽然样本量极大且问题重要，但证据价值须待结果公布后方能评定。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "分娩前预防性使用 TXA 属于对既有“治疗性用药”证据的延伸，但当前无数据，无法判断是否新增证据。",
+"key_points": [
+"III 期、40,000 例、招募中，评估分娩前肌内或静脉给予氨甲环酸",
+"目标为降低 PPH 发生率，同时监测不良反应及其他母体健康结局",
+"与既往“已发生 PPH 后治疗”的证据定位不同，本研究聚焦高危人群的一级预防"
+],
+"limitations": [
+"仅有注册摘要，未列出主要终点的具体定义与统计假设",
+"无任何中期或最终结果，安全性（血栓栓塞事件）信息缺失",
+"招募中，随访完成时间与实施地区未在材料中说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 75.0,
+"reason": "III 期随机安慰剂对照、样本量 40,000 例，设计统计学效能充足，且同时评估 IM/IV 给药路径；但主要终点定义与盲法细节未在摘要中呈现。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺少结果，对产科预防性用药实践的影响未知。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "若结果为阳性，可将 TXA 应用从 PPH 治疗前移至高危产妇预防，且肌内给药路径对资源有限地区具有增量价值；但分娩前预防已有部分探索性/中等规模研究，增量性质尚需结果验证。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "产后出血为高负担且可预防的孕产妇死亡原因，肌内给药便于低资源环境推广；但高危人群定义与入组地区需看全文确认。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "预防性用药的获益风险比（出血减少 vs 血栓风险）无法在无结果时判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:22:46Z"
+}
+},
+"cedd9af0f016": {
+"hash": "0bd9a820387085b7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Maridebart cafraglutide 在射血分数保留或轻度降低的心衰合并肥胖患者中的 III 期研究",
+"summary_zh": "Amgen 申办的 III 期、全球多中心、事件驱动试验，计划入组 5,056 例 HFpEF/HFmrEF 合并肥胖患者，在标准治疗基础上加用 maridebart cafraglutide 或安慰剂，评估心衰住院、紧急心衰就诊、心血管死亡及症状改善。研究设双盲期与开放标签延长期，Part 1 以约 850 个主要终点事件为结束条件。",
+"clarity_level": "pending",
+"clarity_reason_zh": "注册信息为招募中、无结果，主要终点仅以文字描述，缺少完整定义与统计检验假设，无法给出结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 24,
+"evidence_value_reason_zh": "仅有注册摘要，尚无任何结果；证据价值须待双盲期结果公布后评定。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "现有报告显示，incretin 类药物在 HFpEF 合并肥胖人群已有临床终点层面的部分证据；该试验使用一个新的抗体-肽偶联激动剂，可能补充长期结局证据，但当前无数据。",
+"key_points": [
+"III 期、5,056 例、事件驱动设计（约 850 个主要终点事件），含开放标签延长期",
+"人群为 HFpEF/HFmrEF 合并肥胖，干预为 maridebart cafraglutide 加标准治疗",
+"主要评估心衰事件、心血管死亡与心衰症状改善"
+],
+"limitations": [
+"仅有注册信息，无结果与主要终点完整定义",
+"约 850 例终点事件的事件驱动设计可能使主要结果读出时间较长且效率受限",
+"筛选标准、基线治疗（含 SGLT2 抑制剂）使用要求及地区分布未在材料中说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "III 期、双盲安慰剂对照、事件驱动、样本量 5,056 例，设计较为严谨，并设开放标签延长期；但注册摘要未给出主要终点的统计学检验层级与定义细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无结果，对 HFpEF 合并肥胖治疗路径的影响未知。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "在已有 incretin 类药物（肠促胰素类药物）用于 HFpEF 合并肥胖的证据基础上，本研究以心血管死亡/心衰事件等硬终点做验证性补充，增量偏“确证性”而非填补空白；同时新分子可能带来不同的给药间隔与耐受性特征。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "目标人群为常见的 HFpEF/HFmrEF 合并肥胖，但全球入组的具体比例、可及性与成本问题需另行评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与耐受性数据，获益风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:22:46Z"
+}
+},
+"ceaef8d56d62": {
+"hash": "4676b882d61d4bdb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASKB589 联合 CAPOX 与 PD-1 抑制剂一线治疗晚期或转移性胃/胃食管结合部腺癌",
+"summary_zh": "AskGene 在中国开展的多中心、随机、双盲、标准治疗对照的 III 期研究（805 例），在一线 CAPOX 化疗 + 替雷利珠单抗基础上加用 ASKB589 或安慰剂，入组 CLDN18.2 阳性（≥40% 肿瘤细胞 2+ 及以上膜染色）、HER2 阴性的不可切除局部晚期或转移性胃/胃食管结合部腺癌。主要终点为 IRC 评估的无进展生存期（PFS），分别在 CLDN18.2 高表达（≥70%）人群与总体阳性人群评价，总生存（OS）为关键次要终点。",
+"clarity_level": "pending",
+"clarity_reason_zh": "状态为“Active Not Recruiting”、无结果，primary_outcomes 字段为空，疗效与安全性尚不可知。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "注册信息显示设计严谨，但没有结果数据，不能作为疗效证据使用。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "CLDN18.2 靶向治疗已在胃癌一线（如 zolbetuximab 联合化疗）有 III 期证据，ASKB589 属于同类在研药物，并联合 PD-1 抑制剂；是否新增证据须待 PFS/OS 结果确定。",
+"key_points": [
+"III 期、805 例、中国多中心、随机双盲安慰剂对照",
+"入组人群为 CLDN18.2 阳性（≥40%）、HER2 阴性的转移性胃/GEJ 腺癌，一线治疗",
+"主要终点为双人群的 IRC-PFS，OS 为关键次要终点"
+],
+"limitations": [
+"仅注册信息，无结果数据",
+"仅在中国开展，结论外推至其他人群需谨慎",
+"CLDN18.2 免疫组化检测标准与伴随诊断尚未在材料中说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 75.0,
+"reason": "随机双盲安慰剂对照、按肿瘤类型/既往胃切除/PD-L1 分层、以独立影像评审 PFS 为主要终点并设 OS 关键次要终点，方法学骨架清晰；但摘要未给出样本量假设、非劣/优效界值与分层检验策略。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无结果，对胃癌一线治疗格局的影响未知。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "CLDN18.2 靶向已在胃癌一线获得验证，本研究的增量在于新分子与 PD-1+CX 方案的三联组合及不同表达阈值人群定义；因此增量性质偏确证/竞争性。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "仅限中国开展且严格限定 CLDN18.2 高表达筛选人群，需要可靠 IHC 检测，跨地区适用性受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，叠加多药治疗的不良反应风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:22:46Z"
+}
+},
+"ceaec9856281": {
+"hash": "3f7a3a82f0cf289d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Elecoglipron 对比安慰剂治疗合并肾功能受损的 2 型糖尿病成人（背景使用达格列净）的 III 期研究",
+"summary_zh": "AstraZeneca 登记的 III 期随机、安慰剂对照研究，计划入组 900 例合并肾功能受损（CKD）的 2 型糖尿病成人，在指南导向治疗（GDMT）背景下使用达格列净 10 mg 及其他降糖药，评估 Elecoglipron 的有效性、安全性与耐受性。该条目仅有注册信息，尚无结果，未列出主要终点。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有 ClinicalTrials.gov 注册记录，处于招募状态，has_results=false 且 primary_outcomes 为空，无法判断疗效与安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "无任何结果数据，注册信息本身不构成疗效证据；仅能提示该研究方向与企业赞助的大型 III 期设计。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在 SGLT2i 基础上联合新型降糖药用于 CKD 合并 T2DM 属有价值问题，但尚无结果，无法判断是否新增循证证据。",
+"key_points": [
+"III 期、随机、安慰剂对照，计划样本量 900 例。",
+"目标人群为合并肾功能受损的 T2DM，且背景使用达格列净 10 mg 及其他降糖治疗。",
+"当前无结果，主要终点未在注册记录中列出。"
+],
+"limitations": [
+"仅有注册信息，无结果与统计分析计划，无法评估疗效与安全性。",
+"主要终点、关键次要终点、随访时长与盲法实施细节未在材料中给出。",
+"企业赞助研究的方案细节与发表偏倚风险需待完整报告核验。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅有注册条目，随机化方法、盲法实施、终点定义与统计分析计划均未提供，无法评估实施质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性结果，对临床实践的影响未知。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "在 SGLT2i+其他降糖药背景下针对 CKD 人群的联合治疗具有潜在空白价值，但仅为设计假设，未经结果验证。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群（T2DM 合并肾功能受损、GDMT 背景治疗）在临床中常见且定义较明确，但纳入排除标准、中心分布与肾功能分层未列出。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/耐受性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:23:38Z"
+}
+},
+"cea0e1dc288f": {
+"hash": "5f655b5b9137b912",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "IBI354 对比 T-DM1 用于新辅助治疗后残留浸润性病灶的 HER2 阳性乳腺癌术后辅助治疗的临床研究",
+"summary_zh": "Innovent 登记的随机、对照、多中心、开放标签 III 期研究，计划入组 1200 例新辅助治疗后仍有残留浸润性病灶的 HER2 阳性乳腺癌患者，术后辅助阶段比较 IBI354 与 T-DM1。条目仅有注册信息，尚无结果，未列出主要终点。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，处于招募状态，无结果与主要终点列表，无法形成任何疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "注册记录不构成疗效证据；虽为以 T-DM1 为阳性对照的大样本 III 期设计，但尚无数据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "以 T-DM1 为对照在残留病灶辅助治疗阶段验证新型 ADC，属于潜在增量方向，但无结果无法确认是否新增证据。",
+"key_points": [
+"III 期、随机、对照、多中心、开放标签，计划入组 1200 例。",
+"人群为新辅助治疗后仍有残留浸润性病灶的 HER2 阳性乳腺癌术后辅助治疗。",
+"对照为 T-DM1（当前该适应症的标准辅助方案之一）。"
+],
+"limitations": [
+"无结果数据、无主要终点信息，无法评估疗效与安全性。",
+"开放标签设计可能影响部分终点的客观性（如安全性报告与部分生存终点判定）。",
+"无 IBI354 的既往剂量/安全性数据可在本材料中核验。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅有注册信息，随机化、分层因素、终点定义与统计假设未提供，无法评分实施质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚不知 IBI354 是否不劣于或优于 T-DM1，对辅助治疗路径的影响未知。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "以 T-DM1 为阳性对照在术后残留病灶人群中验证新 ADC，若成功可能改变辅助治疗选择，但目前仅为设计层面潜在增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "目标人群定义清晰（新辅助后残留病灶的 HER2 阳性乳腺癌），与临床常见决策场景一致；但纳入排除标准与中心分布未列出。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无 IBI354 的安全性/耐受性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:23:38Z"
+}
+},
+"ce855c0cd4fe": {
+"hash": "33b294c0089b741a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "KarXT 治疗阿尔茨海默病相关精神病性症状的开放标签长期安全性与耐受性延伸研究（ADEPT-3）",
+"summary_zh": "Karuna/Bristol Myers Squibb 登记的全球多中心、52 周、开放标签延伸（OLE）研究，计划入组 1000 例完成前置 CN012-0026/0027/0056 研究的受试者，主要目的为评估 KarXT 在阿尔茨海默病相关精神病性症状（妄想、偏执观念、幻觉）中的长期安全性与耐受性。条目仅有注册信息，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为注册记录，处于招募状态，无结果与主要终点细节，无法形成安全性或疗效结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "无结果数据；且为单臂开放标签延伸研究，设计上仅支持长期安全性的描述性证据，不构成疗效对照证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "长期安全性数据对 KarXT 在该人群的应用有潜在价值，但当前无结果，无法判断是否新增证据。",
+"key_points": [
+"III 期、全球多中心、52 周开放标签延伸研究，计划入组 1000 例。",
+"受试者来自三项前置研究（CN012-0026/0027/0056）的完成者，含随机与非随机入组者。",
+"主要目标为长期安全性与耐受性，非疗效对照比较。"
+],
+"limitations": [
+"单臂开放标签设计，无对照组，无法用于疗效推断且易受选择偏倚影响（仅纳入前置研究完成者）。",
+"无结果数据，安全性概况未知。",
+"前置研究人群与排除标准未在本材料中呈现，外推性受限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "注册信息未提供剂量方案、安全性监测计划、样本量依据与脱落处理，实施质量无法评估；设计上单臂开放标签本身对因果推断力弱。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "长期安全性结果尚未知，对临床处方与监测策略的影响未知。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "阿尔茨海默病相关精神病性症状的长期用药安全性是临床关注点，但本条目仅为注册信息，增量尚不可确认。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "目标人群明确为 AD 相关精神病性症状，但仅纳入前置试验完成者，与真实世界一般患者存在差异；中心与标准未列出。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无长期安全性/耐受性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:23:38Z"
+}
+},
+"ce6016b8608c": {
+"hash": "ebb1e927486ad087",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "在II-III期乳腺癌标准化疗（紫杉醇、环磷酰胺、多柔比星）基础上加用免疫治疗药物MEDI4736（Durvalumab）",
+"summary_zh": "NCI注册的III期研究，拟入组3680例MammaPrint High 2风险、激素受体阳性/HER2阴性II-III期乳腺癌患者，比较标准化疗联合或不联合durvalumab。目前状态为招募中，尚未公布结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息且has_results=false，主要终点字段为空；研究问题明确，但无疗效或安全性数据，无法判断结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "处于注册和招募阶段，尚无结果可供评估；对当前实践没有直接新增证据，循证价值需等结果发表后判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为研究计划登记，未产生可评估的结果，因此目前不新增循证证据；未来若报告阳性结果，可能补充证据。",
+"key_points": [
+"III期研究，计划入组3680例，针对MP2高风险、HR阳性/HER2阴性II-III期乳腺癌。",
+"比较标准化疗联合或不联合durvalumab，目标是降低复发。",
+"目前招募中，尚无结果。"
+],
+"limitations": [
+"仅有注册信息，缺少主要终点、随机化与盲法、统计分析计划等细节。",
+"无疗效及安全性数据，无法评估获益风险。",
+"不能作为处方或指南推荐依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "设计为III期、大样本并设对照，但注册信息未给出随机化、盲法、主要终点及分析细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性数据，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "若获得阳性结果，可为MP2高风险HR阳性/HER2阴性早期乳腺癌的免疫联合治疗提供增量证据，但目前尚未提供。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "目标人群定义较明确（MP2、II-III期、HR阳性/HER2阴性），但入排细节和地区分布未提供。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:23:57Z"
+}
+},
+"ce5dea5fc779": {
+"hash": "afd8e71fdfdab034",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Cenvacibart（REGN7508）对比阿哌沙班用于成人实体瘤和血液肿瘤患者静脉血栓栓塞（VTE）的治疗及二级预防",
+"summary_zh": "Regeneron注册的III期研究分两部分，在伴或不伴癌症的深静脉血栓患者以及癌症相关DVT/PE患者中，评估在研药cenvacibart对比阿哌沙班治疗和预防血栓复发的疗效与安全性，计划入组1600例。目前为招募中，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册摘要且无结果，主要终点和具体设计细节未列出；无法判断疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "处于早期注册阶段，尚无任何结果；对当前VTE治疗实践无直接新增证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为在研药物的III期研究登记，未报告数据，不构成新增循证证据。",
+"key_points": [
+"III期、计划1600例，分伴/不伴癌症及癌症相关VTE两部分。",
+"实验药cenvacibart（REGN7508）对比阿哌沙班，评估治疗与二级预防。",
+"目前招募中，尚无结果。"
+],
+"limitations": [
+"仅有注册摘要，主要终点、随机化和盲法等细节未知。",
+"cenvacibart为在研药，安全性和有效性均未报告。",
+"肿瘤相关VTE人群的出血风险需等待数据评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "设为III期对照研究并分两部分，但注册信息未提供随机化、盲法、终点定义和统计分析细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性数据，无法评估对VTE治疗实践的影响。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "肿瘤相关VTE的治疗与二级预防存在未满足需求，若结果良好可能有增量价值，但目前未提供数据。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "研究覆盖伴或不伴癌症的DVT及癌症相关DVT/PE，但入排标准和地区分布未提供。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:23:57Z"
+}
+},
+"ce4b8c160263": {
+"hash": "40ccd681e97dd408",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Precemtabart tocentecan联合或不联合贝伐珠单抗对比三氟尿苷/替匹嘧啶联合贝伐珠单抗治疗经治转移性结直肠癌（PROCEADE-CRC-03）",
+"summary_zh": "EMD Serono注册的III期研究，计划入组1020例既往接受过伊立替康、奥沙利铂、氟嘧啶和贝伐珠单抗治疗的转移性结直肠癌患者，比较precemtabart tocentecan单药或联合贝伐珠单抗与三氟尿苷/替匹嘧啶联合贝伐珠单抗的总生存获益。目前招募中，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息且无结果，主要终点和详细设计未展示；无法判断是否延长总生存。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "注册阶段研究，尚无结果；对经治mCRC当前实践无直接新增证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚未产生可评估结果，仅为研究登记；未来结果可能为后线治疗提供证据。",
+"key_points": [
+"III期、计划1020例经治转移性结直肠癌患者。",
+"比较precemtabart tocentecan±贝伐珠单抗与三氟尿苷/替匹嘧啶+贝伐珠单抗。",
+"以总生存为主要研究目标，目前无结果。"
+],
+"limitations": [
+"仅有注册摘要，主要终点、随机化和盲法、统计分析细节未提供。",
+"无疗效或安全性数据。",
+"precemtabart tocentecan为在研药物，不能作为治疗选择依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "III期、样本量较大、对照明确且设两个实验组，但注册信息缺少随机化、盲法及分析计划细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无总生存或安全性数据，无法评估对后线治疗实践的影响。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "针对经治mCRC的后线治疗未满足需求，若达到总生存获益可能具有较高增量价值，但目前尚未提供。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "目标人群为既往接受过伊立替康、奥沙利铂、氟嘧啶和贝伐珠单抗的mCRC患者，人群定义较明确，但入排和地区分布未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:23:57Z"
+}
+},
+"ce3cd6783f01": {
+"hash": "71e38fddc13f9ef3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "儿童流感患者对巴洛沙韦玛波西（Baloxavir Marboxil）敏感性及家庭接触者传播的监测研究",
+"summary_zh": "Roche注册的监测研究分两部分：A部分评估<12岁流感患儿接受巴洛沙韦玛波西治疗前后氨基酸替换的流行率；B部分评估<5岁及5-<12岁患儿向家庭接触者的传播。B部分按方案第3版已停止入组，目前无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册摘要且无结果，研究以监测和传播为主要目的，而非疗效对照；无法判断耐药和传播风险的具体结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属于监测和传播研究，尚未报告结果；对临床实践和指南决策无直接新增证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅有研究登记，无结果报告，不构成新增循证证据。",
+"key_points": [
+"评估儿童流感患者使用巴洛沙韦玛波西后的氨基酸替换流行率。",
+"B部分评估患儿向家庭接触者的流感传播，按方案第3版已停止入组。",
+"目前招募中/部分停止入组，无结果。"
+],
+"limitations": [
+"为监测和传播研究，非疗效或安全性对照试验。",
+"仅有注册信息，缺少主要终点、检测方法和统计分析细节。",
+"B部分已停止入组，可能影响传播部分的样本量和结论。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "监测和传播设计适合耐药监测，但注册信息未提供抽样、检测方法和分析细节；B部分停止入组也影响执行。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无耐药或传播数据，无法评估对儿科流感用药实践的影响。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "儿童耐药监测和家庭传播数据具有公共卫生价值，但不直接等同于疗效证据，且目前尚未提供。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "目标人群为<12岁流感患儿及家庭接触者，但入排标准、地区和流行季分布未提供。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或耐药结果，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:23:57Z"
 }
 }
 }
