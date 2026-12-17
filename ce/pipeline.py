@@ -190,12 +190,17 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
         "today": sum(1 for x in items if (parse_iso(x.get("first_seen_at")) or now).astimezone(BEIJING).date() == local_dt(now).date()),
     }
     material = json.dumps({
-        "items": [[x["id"], x.get("title"), (x.get("assessment") or {}).get("status"), (x.get("assessment") or {}).get("evidence_value_score"),
-                   (x.get("assessment") or {}).get("clarity_level"), (x.get("assessment") or {}).get("adds_new_evidence"),
-                   (x.get("assessment") or {}).get("title_zh"), (x.get("assessment") or {}).get("summary_zh")] for x in items],
-        "stats": stats,
+        "items": [[x["id"], x.get("title"), hashlib.sha1((x.get("abstract") or "").encode("utf-8")).hexdigest()[:8],
+                   hashlib.sha1(json.dumps(x.get("trial_results") or {}, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:8],
+                   (x.get("assessment") or {}).get("status"), (x.get("assessment") or {}).get("evidence_value_level"),
+                   (x.get("assessment") or {}).get("evidence_value_score"), (x.get("assessment") or {}).get("clarity_level"),
+                   (x.get("assessment") or {}).get("adds_new_evidence"), (x.get("assessment") or {}).get("title_zh"),
+                   (x.get("assessment") or {}).get("summary_zh")] for x in items],
+        # Exclude the calendar-day bucket ("today") so a quiet day rollover
+        # never changes the content version or triggers a pointless deploy.
+        "stats": {k: v for k, v in stats.items() if k != "today"},
     }, ensure_ascii=False, sort_keys=True)
-    data_version = now.strftime("%Y%m%d") + "-" + hashlib.sha1(material.encode("utf-8")).hexdigest()[:10]
+    data_version = "v2-" + hashlib.sha1(material.encode("utf-8")).hexdigest()[:12]
     conferences_meta = []
     for conf in CONFERENCES:
         pool = [x for x in items if x.get("item_type") == "conference" and (x.get("conference") or {}).get("id") == conf["id"]]

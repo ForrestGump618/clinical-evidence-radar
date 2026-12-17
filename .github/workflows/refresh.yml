@@ -42,6 +42,7 @@ jobs:
         env:
           PYTHONIOENCODING: utf-8
       - name: Refresh sources and AI assessments
+        id: refresh
         run: python scripts/refresh.py --dist dist --state state --archive archive
         env:
           PYTHONIOENCODING: utf-8
@@ -68,10 +69,15 @@ jobs:
         id: persist
         run: |
           set -e
+          if [ "${{ steps.refresh.outputs.data_changed }}" != "true" ]; then
+            echo "material=false" >> "$GITHUB_OUTPUT"
+            echo "No material data change; skipping state commit and Pages deploy"
+            exit 0
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -f state/seen.json state/sources.json state/heartbeat.json archive
-          if git diff --cached --quiet; then material=false; else material=true; fi
+          material=true
           echo "material=$material" >> "$GITHUB_OUTPUT"
           rm -rf /tmp/ce-state && mkdir -p /tmp/ce-state
           cp -a state /tmp/ce-state/state
@@ -91,8 +97,9 @@ jobs:
       - name: Decide whether to deploy
         id: decide
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then deploy="${{ steps.persist.outputs.material }}"; else deploy="true"; fi
+          if [ "${{ github.event_name }}" = "push" ]; then deploy="true"; else deploy="${{ steps.refresh.outputs.data_changed }}"; fi
           echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
+          echo "Deploy Pages: $deploy (data_changed=${{ steps.refresh.outputs.data_changed }})"
       - uses: actions/configure-pages@v5
         if: steps.decide.outputs.deploy == 'true'
         with:

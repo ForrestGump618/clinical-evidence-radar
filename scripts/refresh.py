@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import sys
 import time
 from pathlib import Path
@@ -30,7 +31,11 @@ def main() -> int:
     # Carry forward the currently published snapshot so a transient upstream
     # failure never empties the page. Deduplication keeps newest content.
     carry = []
+    previous_version = None
     try:
+        mr = requests.get(SITE_URL + "data/meta.json", params={"t": int(time.time())}, timeout=15, headers={"User-Agent": "ClinicalEvidenceRadar/1.0"})
+        if mr.ok:
+            previous_version = ((mr.json().get("site") or {}).get("data_version") or "") or None
         r = requests.get(SITE_URL + "data/items.json", params={"t": int(time.time())}, timeout=18, headers={"User-Agent": "ClinicalEvidenceRadar/1.0"})
         if r.ok and isinstance(r.json(), list):
             carry = r.json()
@@ -50,6 +55,18 @@ def main() -> int:
     write_json(state_dir / "sources.json", {"updated_at": data["meta"]["site"]["generated_at"], "sources": health})
     stats = data["meta"]["stats"]
     print(f"[ce] done in {time.monotonic() - t0:.1f}s: status={data['meta']['latest_run']['status']} total={stats['total']} trials={stats['trials']} guidelines={stats['guidelines']} ai={stats['ai_assessed']} rule={stats['rule_preassessed']}", flush=True)
+    new_version = str(data["meta"]["site"].get("data_version") or "")
+    data_changed = bool(new_version and new_version != previous_version)
+    print(f"[ce] data_changed={'true' if data_changed else 'false'} previous_version={previous_version or ''} version={new_version}", flush=True)
+    github_output = os.environ.get("GITHUB_OUTPUT")
+    if github_output:
+        try:
+            with open(github_output, "a", encoding="utf-8") as fh:
+                fh.write(f"data_changed={'true' if data_changed else 'false'}\n")
+                fh.write(f"version={new_version}\n")
+                fh.write(f"previous_version={previous_version or ''}\n")
+        except OSError:
+            pass
     for e in data["meta"]["latest_run"]["errors"]:
         print(f"[ce] source issue {e['source']}: {e['error']}", flush=True)
     return 0 if data["items"] else 1
