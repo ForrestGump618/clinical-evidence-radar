@@ -577,10 +577,14 @@
       return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">STORY HEAT · MULTI-CHANNEL</span><h1 class="page-title">热点聚合</h1></header>${state.hotError ? `<div class="empty-state"><strong>热点数据暂时没有抵达</strong><p>${esc(state.hotError)}</p><button class="btn btn-sm" type="button" data-action="reload">${icon('refresh', 13)}重试</button></div>` : '<div class="empty-state"><strong>正在聚合多渠道事件…</strong></div>'}</div>`;
     }
     const stats = h.stats || {}; const clusters = h.clusters || [];
+    const mix = Object.entries(h.channel_mix || {}).map(([k, v]) => `<span class="hot-channel">${esc(k)} · ${num(v)}</span>`).join('');
+    const pulse = (h.top_items || []).map((it) => `<div class="hot-pulse-row"><span class="hot-pulse-score">${esc(it.heat)}</span><div class="hot-pulse-main"><a href="#/item/${encodeURIComponent(it.id || '')}"${it.title !== it.original_title ? ` title="${esc(it.original_title)}"` : ''}>${esc(it.title)}</a><span class="hot-item-meta">${esc(it.source_name || '')} · ${esc(it.channel || '')} · ${esc(timeText(it.published_at))}</span></div></div>`).join('');
     return `<div class="page view-enter">
       <header class="page-header"><span class="eyebrow">STORY HEAT · MULTI-CHANNEL AGGREGATION</span><h1 class="page-title">热点聚合</h1><p class="page-subtitle">同一个临床事件，可能同时出现在期刊、监管机构、产业媒体、技术博客与微信公众号。这里跨来源合并为事件，按独立参与来源与时间衰减计算热度，而不是按单篇流量或抓取次数累加。</p></header>
       <div class="result-line"><span>48 小时证据窗口 · 24 小时半衰期 · 至少 2 个独立来源</span><span>候选 ${num(stats.candidate_items)} 条 · 聚合事件 ${num(stats.clusters)} 个 · 多渠道事件 ${num(stats.multi_channel_clusters)} 个</span></div>
-      ${clusters.length ? `<div class="hot-list">${clusters.map(hotClusterCard).join('')}</div>` : '<div class="empty-state"><strong>当前窗口暂无跨来源事件</strong><p>单个来源的独立报道仍会出现在全部记录中；至少两个独立来源参与时才进入热点聚合。</p></div>'}
+      ${mix ? `<div class="hot-channel-mix"><span class="hot-mix-label">本窗口渠道构成</span>${mix}</div>` : ''}
+      ${clusters.length ? `<div class="hot-list">${clusters.map(hotClusterCard).join('')}</div>` : '<div class="empty-state"><strong>当前窗口没有多来源重复事件</strong><p>这很常见：多数研究是单一来源首发。下面保留近 48 小时单条热度速递；至少两个独立来源参与同一事件时才进入上面的聚合榜。</p></div>'}
+      ${pulse ? `<section class="hot-pulse"><div class="section-head"><div><h2 class="section-title">近 48 小时单条热度速递</h2><p class="section-sub">单条记录同样使用 24 小时半衰期衰减；每个来源只对应其自身条目，不等同于多来源事件聚合。</p></div></div><div class="hot-pulse-list">${pulse}</div></section>` : ''}
       <section class="prose-card hot-method"><h2>${icon('sparkles', 17)}热度如何计算</h2><p>参考 AIHOT 开源引擎的热度原则：只统计最近 48 小时内的来源时间；每个独立来源/账号在窗口内只计一次，重复采集不加热度；每个来源的贡献为 <code>0.5 ^ (距今天数 / 24)</code>，即 24 小时半衰期；页面热度按 10 倍刻度显示。至少两个独立来源参与才进入榜单。</p><p>“新事件”= 最早证据出现在 6 小时内；“快速升温”= 最近 6 小时至少 3 个新参与来源且占全部参与来源的一半；“升温中”= 与 6 小时前相比，可比来源的热度增长超过 15%。</p></section>
     </div>`;
   }

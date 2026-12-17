@@ -160,6 +160,7 @@ def build_hot_ranking(items: list[dict[str, Any]], now: datetime, source_meta: d
     source_meta = source_meta or {}
     cutoff = now - timedelta(hours=WINDOW_HOURS)
     future_limit = now + timedelta(hours=6)
+    six_hours_ago = now - timedelta(hours=6)
     recent: list[dict[str, Any]] = []
     for item in items:
         dt = _parse_dt(item.get("published_at")) or _parse_dt(item.get("first_seen_at")) or _parse_dt(item.get("first_seen"))
@@ -218,7 +219,6 @@ def build_hot_ranking(items: list[dict[str, Any]], now: datetime, source_meta: d
     for i, row in enumerate(recent):
         groups[find(i)].append(row)
     clusters: list[dict[str, Any]] = []
-    six_hours_ago = now - timedelta(hours=6)
     prev = six_hours_ago
     prev_from = prev - timedelta(hours=WINDOW_HOURS)
     for members in groups.values():
@@ -309,11 +309,35 @@ def build_hot_ranking(items: list[dict[str, Any]], now: datetime, source_meta: d
             "representative_url": rep_item.get("url") or "",
         })
     clusters.sort(key=lambda c: (c["heat_raw"], c["latest_at"]), reverse=True)
+    # Even when no single event is duplicated across two outlets, the window
+    # still has a readable single-item pulse and a channel mix. These are
+    # explicitly labeled as single-item heat (AIHOT decay, without the >=2
+    # participant story threshold), never passed off as multi-source events.
+    channel_mix: dict[str, int] = defaultdict(int)
+    for row in recent:
+        channel_mix[_channel_label(row["skind"])] += 1
+    top_items: list[dict[str, Any]] = []
+    for row in sorted(recent, key=lambda r: r["dt"], reverse=True)[:160]:
+        age_h = max(0.0, (now - row["dt"]).total_seconds() / 3600)
+        contribution = 0.5 ** (age_h / HALF_LIFE_HOURS)
+        item = row["item"]
+        top_items.append({
+            "id": item.get("id"), "title": str(item.get("title_zh") or (item.get("assessment") or {}).get("title_zh") or row["title"]),
+            "original_title": row["title"], "url": item.get("url") or "", "source_name": row["sname"],
+            "source": row["sid"], "channel": _channel_label(row["skind"]), "published_at": _iso(row["dt"]),
+            "heat": round(contribution * 100) / 10, "heat_raw": round(contribution, 3),
+            "badges": ["new"] if row["dt"] >= six_hours_ago else [],
+        })
+    top_items.sort(key=lambda x: (x["heat_raw"], x["published_at"]), reverse=True)
+    top_items = top_items[:24]
     return {
         "generated_at": _iso(now), "rule_version": RULE_VERSION, "window_hours": WINDOW_HOURS,
         "half_life_hours": HALF_LIFE_HOURS, "min_participants": MIN_PARTICIPANTS,
         "methodology": "跨来源事件聚合：共享 DOI/试验编号或题名显著词相似度归入同一事件；每个独立来源在 48 小时窗口内只计一次；热度为 0.5^(距今天数)，24 小时半衰期，按 AIHOT 同款 10 倍刻度显示；至少两个独立来源参与。",
         "clusters": clusters[:max_clusters],
+        "top_items": top_items,
+        "channel_mix": dict(sorted(channel_mix.items(), key=lambda kv: (-kv[1], kv[0]))),
         "stats": {"candidate_items": len(recent), "clusters": len(clusters), "shown": min(len(clusters), max_clusters),
-                  "multi_channel_clusters": sum(1 for c in clusters if len(c["channels"]) >= 2)},
+                  "multi_channel_clusters": sum(1 for c in clusters if len(c["channels"]) >= 2),
+                  "channels_active": len(channel_mix), "top_items": len(top_items)},
     }
