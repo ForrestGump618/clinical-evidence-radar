@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T19:11:35Z",
+"updated_at": "2026-12-17T19:41:06Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17902,6 +17902,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T19:11:35Z"
+}
+},
+"ce8bb5f5592f": {
+"hash": "06af41a48193faed",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Made Scientific 在普林斯顿建立园区，扩建45,000平方英尺以支持商业化细胞治疗",
+"summary_zh": "这是一则企业新闻稿：Made Scientific 宣布在普林斯顿设立园区并扩建约45,000平方英尺场地，用于商业化细胞治疗生产。内容仅涉及产能与设施布局，不含任何临床研究设计、患者数据或疗效/安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有企业设施扩建公告，未提供任何研究问题、终点或临床结果，无法判断任何临床结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "产业新闻稿属于二手线索，不包含原始试验数据或监管审评结论，不能作为疗效或安全性的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "产能扩建不改变现有标准治疗或指南推荐，未新增任何临床循证证据，仅可能间接影响未来细胞治疗的可及性与供应。",
+"key_points": [
+"Made Scientific 宣布普林斯顿园区扩建约45,000平方英尺，定位商业级细胞治疗生产。",
+"信息性质为企业新闻稿（PR Newswire），非同行评议研究或监管批准文件。",
+"无患者人群、疗效或安全性数据，无法支持或改变临床实践。"
+],
+"limitations": [
+"仅有企业公告内容，无研究设计、样本量或结果数据。",
+"未经同行评议全文验证，也非监管机构的正式批准或审评结论。",
+"产能扩张不等于临床获益或可及性改善的实证证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿不涉及研究设计、随机化、盲法或统计分析，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何临床终点或数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "纯产能/设施信息，对当前临床决策和标准治疗无直接影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相较既有临床证据无增量；仅对未来产能与可及性可能有间接意义。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用疾病、人群或产品，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:41:06Z"
 }
 }
 }

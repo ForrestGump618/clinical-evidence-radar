@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T19:10:19Z",
+ "updated_at": "2026-12-17T19:40:16Z",
  "items": {
+  "ce8bb5f5592f": {
+   "title": "Made Scientific Establishes Princeton Campus with 45,000 Sq. Ft. Expansion for Commercial Cell Therapy",
+   "title_zh": "Made Scientific 在普林斯顿建立园区，扩建45,000平方英尺以支持商业化细胞治疗",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T19:36:00Z",
+   "first_seen_at": "2026-12-17T19:40:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/made-scientific-establishes-princeton-campus-with-45-000-sq-ft-expansion-for-commercial-cell-therapy-302971178.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce757bb20a4b": {
    "title": "Immunai, Crohn’s & Colitis Foundation Partner to Create Single-Cell IBD Map",
    "title_zh": "Immunai 与克罗恩病与结肠炎基金会合作构建单细胞 IBD 图谱",
