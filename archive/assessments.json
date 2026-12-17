@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T18:01:07Z",
+"updated_at": "2026-12-17T18:11:14Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17627,6 +17627,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T18:01:07Z"
+}
+},
+"ce758f6b5f0d": {
+"hash": "e57df8198fe8f068",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Essence Healthcare与BJC HealthCare宣布建立价值医疗合作协议，旨在简化行政管理并加强患者照护",
+"summary_zh": "这是一则企业新闻稿，宣布Essence Healthcare（面向Medicare Advantage的保险/服务方）与BJC HealthCare（医疗系统）达成新的价值医疗（value-based care）合作协议，宣称目标是简化行政管理流程、提升患者照护质量。文中未提供任何研究设计、覆盖人群规模、支付模式细节或可量化的临床/经济结局数据，仅有公告性表述。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有合作协议公告，无结果指标、无样本量、无时间框架与可验证的终点，无法判断其临床或经济效果，属信息不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "产业新闻稿属于二手线索，不含原始研究数据或同行评议结果；对循证实践的证据贡献极低，不能作为疗效或医疗模式有效性的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新闻稿仅陈述合作意向与目标性表述，未提供相较于既有价值医疗模式的新增对照数据或结局，不能视为新增循证医学证据。",
+"key_points": [
+"Essence Healthcare与BJC HealthCare宣布达成价值医疗合作协议。",
+"公告目标为简化行政管理与加强患者照护，但未给出任何量化指标或结局数据。",
+"信息性质为企业/机构新闻稿，非同行评议研究或监管批准文件。"
+],
+"limitations": [
+"无研究设计、样本量、对照与结局数据，无法评估临床或经济效益。",
+"未说明支付模式、风险分担机制、覆盖人群与实施时间等关键细节。",
+"新闻稿属企业/机构单方面发布，未经同行评议或独立数据验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息可供评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或结果，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告患者结局、就诊或费用指标，临床影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "仅为合作公告，未提供相对于现有价值医疗模式的增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "公告未说明地理范围、保险产品类型或目标人群细节，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据，无法进行获益风险权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T18:11:14Z"
 }
 }
 }
