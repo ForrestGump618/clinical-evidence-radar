@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T06:30:34Z",
+"updated_at": "2026-12-17T06:38:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -12678,6 +12678,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T06:30:34Z"
+}
+},
+"ce172016b3c7": {
+"hash": "e1a77a625f23cede",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BH Cellular Medicine在比佛利山开设诊所，提供基于患者自身细胞的自体再生医学服务",
+"summary_zh": "这是一则企业新闻稿，宣布BH Cellular Medicine在加州比佛利山新开诊所，宣传以患者自身细胞开展再生医学治疗。全文未提供任何临床试验设计、样本量、疗效或安全性数据，也无监管批准信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "只是开业公告和商业宣传，未说明具体适应症、细胞制备方式或任何临床结果，无法判断结果或推荐是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属于企业新闻稿或产业资讯，无原始研究数据、无同行评议、无监管批准细节，不能作为疗效或安全性的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何新的研究数据或临床证据，仅是服务可及性信息，相对于既有证据没有新增。",
+"key_points": [
+"企业新闻稿，宣布新诊所在比佛利山开业",
+"宣传以患者自身细胞提供再生医学服务",
+"无临床数据支持疗效或安全性"
+],
+"limitations": [
+"仅为商业公告，未经同行评议验证",
+"未列出适应症、细胞制备标准及不良事件信息",
+"不能替代监管批准文件与原始试验数据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T06:38:28Z"
+}
+},
+"ce2b715f69e3": {
+"hash": "f0135f02456c69fb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "生殖经历可独立于生长激素促使机体发生永久性生长（eLife 小鼠及人类队列研究）",
+"summary_zh": "eLife 的动物实验显示，经产小鼠较同龄未产小鼠瘦体重和纵向生长显著增加，且该效应在 GH 缺乏、GHRHR 缺陷及 ghrelin/雌激素通路受扰时仍保留，提示其不依赖 GH 作用。研究还纳入 IGHD（GHRHR 失活突变）女性队列，发现未产女性比有一次或以上妊娠者矮约 7 cm。作者认为妊娠可对母体产生持久性改变，并呼吁进一步研究其长期后果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对小鼠表型描述较明确，但人类部分仅为一个罕见突变队列的观察性描述，未给出样本量、统计效应量和混杂控制，结论方向初步。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "以小鼠模型为主的机制性研究，人类证据仅为小样本 IGHD 队列的横断面观察，无法排除社会经济、营养等混杂因素；对临床实践（如孕期营养、身高评估或女性内分泌管理）影响有限，属于早期探索性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "补充了“生殖经历促生长不依赖 GH”的新机制假说，属于基础科学新知，但尚不构成可改变临床处方或指南的循证依据。",
+"key_points": [
+"小鼠：首次妊娠期间瘦体重与纵向生长明显增加，第二次妊娠以脂肪增加为主",
+"GH 信号通路受扰（GHRHR 缺陷、GH 缺乏）时该生长效应仍存在",
+"GHRHR 突变所致 IGHD 女性中，未产者比经产者矮约 7 cm"
+],
+"limitations": [
+"以动物模型为主，外推至一般人群有限",
+"人类队列为罕见遗传病观察性数据，样本量与混杂控制信息缺失",
+"摘要未报告统计效应量与多变量调整，且预印本/期刊全文之外的信息不可见"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T06:38:28Z"
 }
 }
 }

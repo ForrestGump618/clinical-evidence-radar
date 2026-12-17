@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T06:30:24Z",
+ "updated_at": "2026-12-17T06:38:17Z",
  "items": {
+  "ce172016b3c7": {
+   "title": "BH Cellular Medicine abre en Beverly Hills y ofrece medicina regenerativa con las propias células de los pacientes",
+   "title_zh": "BH Cellular Medicine在比佛利山开设诊所，提供基于患者自身细胞的自体再生医学服务",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T06:34:00Z",
+   "first_seen_at": "2026-12-17T06:38:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/bh-cellular-medicine-abre-en-beverly-hills-y-ofrece-medicina-regenerativa-con-las-propias-celulas-de-los-pacientes-858949483.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cefb8f074ed3": {
    "title": "CordenPharma Joins FAR-M100 French Consortium to Advance Lipid Supply for Accelerated mRNA Vaccine Development",
    "title_zh": "CordenPharma 加入法国 FAR-M100 联盟，推进 mRNA 疫苗所需的脂质供应",
@@ -3506,6 +3522,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce2b715f69e3": {
+   "title": "Reproductive experience promotes permanent body growth independently of growth hormone",
+   "title_zh": "生殖经历可独立于生长激素促使机体发生永久性生长（eLife 小鼠及人类队列研究）",
+   "item_type": "research",
+   "specialty_id": "obgyn",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:38:17Z",
+   "organization": "eLife",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://elifesciences.org/articles/111456",
+   "evidence_value_score": 34,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce24eaa1dbb4": {
    "title": "A Study to Learn How Well Participants With a Specific Type of Early Breast Cancer (ER-Positive, HER2-Negative) Tolerate and Stay on Treatment With Giredestrant and How They Feel During Treatment",
    "title_zh": "评估Giredestrant在ER阳性、HER2阴性早期乳腺癌患者中的治疗依从性、耐受性及患者报告结局的研究",
@@ -5590,7 +5622,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "nephrology",
+   "specialty_id": "immunology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
