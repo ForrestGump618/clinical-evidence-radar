@@ -56,3 +56,13 @@ python -m http.server 8790 --directory dist
 - 开放期刊目录按 **2 小时节奏交错轮询**，只保留临床研究相关的最新摘要；新增「期刊研究 / 预印本研究」类型并进入同一套 AI 证据评估队列。
 - 新增 `data/hot.json` 与「热点聚合」页面：算法借鉴 AIHOT 开源引擎（MIT）：48 小时窗口、24 小时半衰期、`heat = Σ 0.5^(age_hours/24)`、每个独立来源/账号最多计一次、至少两个独立来源参与；提供新事件/快速升温/升温中徽章、6 小时趋势、渠道构成与单条热度速递。
 - 归组为确定性本地算法（共享 DOI/PMID/NCT/arXiv 标识或题名显著词相似度），不依赖模型、向量库或付费抓取；详见 `ce/hotscore.py`。
+
+
+## V2 audit branch (`v2-audit-upgrade`)
+
+- Add-only protocol v2 (`ce/protocol_v2.py`): `schema_version=2`, `content_id/canonical_id/event_id`, topics/entities, optional `evidence_dimensions`, `source_urls`; legacy fields unchanged.
+- Identity-first event/hot v2 (`ce/hotscore.py`): DOI/PMID/NCT/arXiv/GitHub priority → exact title → high-threshold significant-token similarity; source dedupe; `importance` separated from propagation `heat`; `version_history/update_count`; `rank_score = .55*importance + .45*propagation`.
+- AI assessment prompt/parser now requests 6 explainable `evidence_dimensions` (score or null + reason); old cached assessments remain and are shown as “dimension not yet provided” in MedNote.
+- RSS news collectors extract only feed-declared image URLs (`media:content/enclosure/media:thumbnail`) with credit/source metadata.
+- Tests: `python -m unittest discover -s tests -p "test_*.py"` → 14 passing locally (5 original + 7 hotscore v2 + 2 protocol v2).
+- Local build validated into `qa/v2branch-dist`; not merged/pushed/deployed. Rollback/deploy notes in workspace `deliverables/v2/05-migration-deployment-rollback.md`.
