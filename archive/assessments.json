@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T08:10:21Z",
+"updated_at": "2026-12-17T08:30:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -12818,6 +12818,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T08:10:21Z"
+}
+},
+"ce35b4ef77e8": {
+"hash": "454d8c043230ba5e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "空间多组学揭示驱动PDAC免疫治疗耐药的肿瘤–免疫生态系统",
+"summary_zh": "这是发表在《npj Precision Oncology》（Nature Portfolio）的一篇研究论文，仅提供标题与DOI/上线日期，未提供摘要正文、研究设计、样本量或任何结果数据。该研究主题包括空间多组学与胰腺导管腺癌（PDAC）免疫治疗耐药相关的肿瘤–免疫微环境。目前无法评估其方法学质量与结论强度。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名和出版信息，无摘要、无研究设计、无样本量与结果描述，无法判断结论方向或明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "缺乏可供评估的研究设计、样本量、终点与效应量信息；仅凭标题无法判断是新机制发现、验证性研究还是描述性图谱，无法给出循证价值等级。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "空间多组学用于PDAC免疫耐药机制属活跃探索方向，但未见本研究具体数据，无法判断其相对既往证据是否构成新增证据。",
+"key_points": [
+"期刊论文（npj Precision Oncology），上线日期为2026-12-17，DOI: 10.1038/s41698-026-01801-7。",
+"主题为PDAC中驱动免疫治疗耐药的空间肿瘤–免疫生态系统，推测涉及空间转录组/蛋白组等多组学方法，但摘要未确认。",
+"当前仅有题名信息，无法提取任何疗效或机制结论。"
+],
+"limitations": [
+"摘要缺失，仅有标题，无法评估研究设计、样本来源（人源组织/动物模型）、样本量与统计方法。",
+"空间多组学多为关联性/描述性发现，若无可独立验证的队列，其临床转化价值有限，需等待全文。",
+"无结果数据，本条目不能作为任何临床决策或指南推荐依据，亦不应被引用为疗效证据。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T08:30:29Z"
 }
 }
 }

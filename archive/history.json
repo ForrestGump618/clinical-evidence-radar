@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T08:10:11Z",
+ "updated_at": "2026-12-17T08:30:21Z",
  "items": {
   "ce0b4f35afa6": {
    "title": "Vivici ouvre la voie à plus de 5 000 tonnes par an de protéines Vivitein™ grâce à un partenariat de fabrication de dix ans avec Symbiotec",
@@ -209,6 +209,22 @@
    "evidence_value_score": 8,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce35b4ef77e8": {
+   "title": "Spatial multi-omics reveals tumor–immune ecosystems driving immunotherapy resistance in PDAC",
+   "title_zh": "空间多组学揭示驱动PDAC免疫治疗耐药的肿瘤–免疫生态系统",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-17T08:30:21Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41698-026-01801-7",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ce29da9c1ae8": {
    "title": "A lysosome–NLRP3 axis restrains cGAS–STING signaling under chemotherapy",
@@ -5670,7 +5686,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "nephrology",
+   "specialty_id": "immunology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
