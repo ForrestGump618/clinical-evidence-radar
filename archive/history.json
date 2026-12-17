@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T02:30:12Z",
+ "updated_at": "2026-12-17T04:30:36Z",
  "items": {
+  "ce29d23ebce5": {
+   "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
+   "title_zh": "",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T04:17:00Z",
+   "first_seen_at": "2026-12-17T04:30:36Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/lotte-biologics-to-participate-in-the-2027-jp-morgan-healthcare-conference-302970147.html",
+   "evidence_value_score": 50,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ced4b519e3a3": {
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
    "title_zh": "🔬 为生物学打造的 GPU——Dyno Therapeutics 的 Adrian Veres 与 Sam Sinai（AI for Science 播客）",
