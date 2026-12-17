@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T14:20:20Z",
+ "updated_at": "2026-12-17T14:50:32Z",
  "items": {
+  "ced4bdf8919c": {
+   "title": "UrgentIQ Acquires Cowork Health to Expand Its Occupational Medicine Offering",
+   "title_zh": "UrgentIQ 收购 Cowork Health 以扩展其职业医学服务",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T14:47:00Z",
+   "first_seen_at": "2026-12-17T14:50:32Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/urgentiq-acquires-cowork-health-to-expand-its-occupational-medicine-offering-302970896.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce8805d50206": {
    "title": "Cures Collective Launches National Campaign to Get Treatments to People with Neurodegenerative Diseases Faster as the Science Advances",
    "title_zh": "Cures Collective 发起全国性运动，推动神经退行性疾病疗法随科学进展更快惠及患者",
@@ -6742,7 +6758,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "immunology",
+   "specialty_id": "nephrology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",

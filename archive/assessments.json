@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T14:21:15Z",
+"updated_at": "2026-12-17T14:51:23Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -16282,6 +16282,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T14:21:15Z"
+}
+},
+"ced4bdf8919c": {
+"hash": "d5f6df3ffae4a9f0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "UrgentIQ 收购 Cowork Health 以扩展其职业医学服务",
+"summary_zh": "这是一则企业并购类新闻稿，称 UrgentIQ 收购 Cowork Health，以扩大其职业医学（occupational medicine）服务布局。内容属于商业与产业动态，未提供任何患者人群、研究设计、疗效或安全性数据。因此不能作为临床治疗或指南推荐的证据来源。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该信息本身是明确的商业交易公告，但就临床证据而言，没有可用的结果或推荐信息：既无干预措施、结局指标，也无数据来源，因此无法判断任何临床结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "来源为产业新闻稿（drug_news），属于二手商业线索，不含原始研究数据、样本量、终点或统计结果，不构成循证医学证据；这里的服务扩张也不能等同于临床获益。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "并购公告不会新增任何关于诊断、治疗或预防效果的新证据，也未相对于既有标准治疗或既往证据提供增量信息。",
+"key_points": [
+"UrgentIQ 宣布收购 Cowork Health，目的是扩大其在职业医学领域的服务能力。",
+"信息来源为 PR Newswire 发布的新闻稿，未包含临床研究设计或结局数据。",
+"此类产业资讯只能作为了解行业动态的线索，不能作为处方或指南依据。"
+],
+"limitations": [
+"无任何临床或流行病学数据，无法评估获益与风险。",
+"尚未经同行评议或独立验证，内容属于企业公告性质的二手信息。",
+"未明确目标人群、服务内容细节或监管相关状态，这些均需查证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "并非研究性材料，没有研究设计、方法学或统计分析可供评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有与临床结局相关的证据，因此无法判断证据的确定程度。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅涉及职业医学服务业务扩张，对现有临床实践决策几乎没有直接影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相对于既往标准治疗和证据，没有增量临床信息。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、服务范围、地区与支付背景均未描述，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何疗效或安全性数据，获益与风险的对比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T14:51:23Z"
 }
 }
 }
