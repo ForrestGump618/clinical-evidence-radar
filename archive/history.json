@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T22:40:24Z",
+ "updated_at": "2026-12-17T22:50:36Z",
  "items": {
+  "ce09f2d249d3": {
+   "title": "Novo wins approval for CagriSema, first in new class of weight-loss drugs",
+   "title_zh": "Novo 的 CagriSema 获 FDA 批准，成为新型减重药物类别首个产品（商品名 Glemway）",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T22:48:45Z",
+   "first_seen_at": "2026-12-17T22:50:36Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce36dd7f5c51": {
    "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
    "title_zh": "问答：随着并购活动升温，生物制药企业如何确保做出正确的交易？",
