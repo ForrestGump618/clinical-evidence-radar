@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T18:21:13Z",
+"updated_at": "2026-12-17T18:31:03Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17792,6 +17792,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T18:21:13Z"
+}
+},
+"ce757bb20a4b": {
+"hash": "dcf72067c9f5a9bc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Immunai 与克罗恩病与结肠炎基金会合作构建单细胞 IBD 图谱",
+"summary_zh": "Immunai 与克罗恩病与结肠炎基金会宣布合作，拟利用 IBD Plexus 登记库中成人 IBD 患者的肠道组织，进行单核基因表达谱分析，并与去标识化的疾病、治疗及结局记录关联。目标是比较治疗应答者与非应答者的肠道细胞状态，寻找生物标志物与治疗假设，并可能支持更个体化的药物开发。目前仅为合作公告，尚无研究结果或验证性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "该条目为产业合作公告，仅描述研究计划与数据来源，未报告样本量、分析方案、终点或任何结果，无法判断其结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属于企业/基金会合作新闻，不提供原始试验数据或同行评议结果，不能作为疗效或临床实践证据；其潜在价值在于未来产生的研究数据集。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未新增可评价的循证医学证据；仅宣布将开展单细胞图谱研究，尚无结果发表，也未改变现有 IBD 诊疗标准治疗证据基础。",
+"key_points": [
+"合作拟将 IBD Plexus 成人肠道组织的单核基因表达数据与去标识化临床结局关联，比较治疗应答者与非应答者。",
+"目标是发现生物标志物和治疗假设，支持炎症性肠病治疗反应的机制研究。",
+"目前无研究结果、样本规模或验证计划细节，不能据此判断临床价值。"
+],
+"limitations": [
+"仅为合作公告，无结果、样本量、终点或统计分析计划。",
+"属于二手产业资讯，未经同行评议全文验证，不能作为处方或指南依据。",
+"数据来源为登记库的部分成人患者，未来外推性、选择偏倚及隐私合规细节未知。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未披露研究方案、样本量、单核测序质控、统计方法或验证策略，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "目前仅为研究计划，未提供任何临床结局或干预效果，短期对临床实践影响很小。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "可能生成新的单细胞 IBD 数据集与机制线索，但相较现有循证证据尚无增量结果。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群为美国 IBD Plexus 登记库中的成人患者，但入组标准、代表性及检测平台细节未知，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及具体干预或临床风险数据，获益与风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T18:31:03Z"
 }
 }
 }

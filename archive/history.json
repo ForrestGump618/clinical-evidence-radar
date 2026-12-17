@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T18:20:15Z",
+ "updated_at": "2026-12-17T18:30:13Z",
  "items": {
+  "ce757bb20a4b": {
+   "title": "Immunai, Crohn’s & Colitis Foundation Partner to Create Single-Cell IBD Map",
+   "title_zh": "Immunai 与克罗恩病与结肠炎基金会合作构建单细胞 IBD 图谱",
+   "item_type": "drug_news",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-17T18:12:33Z",
+   "first_seen_at": "2026-12-17T18:30:13Z",
+   "organization": "GEN",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.genengnews.com/topics/omics/immunai-crohns-colitis-foundation-partner-to-create-single-cell-ibd-map/",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce026aa924d4": {
    "title": "Mice Share Some Genes That Axolotls Use to Regenerate Limbs",
    "title_zh": "小鼠与美西螈共享部分肢体再生相关基因",
