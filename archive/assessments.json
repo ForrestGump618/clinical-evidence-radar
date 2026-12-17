@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T17:21:17Z",
+"updated_at": "2026-12-17T17:41:06Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17297,6 +17297,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T17:21:17Z"
+}
+},
+"ce15a63ab9c7": {
+"hash": "81105da1b45f3bce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "美国、欧洲与日本心力衰竭学会联合发布关于肥胖与心力衰竭的立场声明",
+"summary_zh": "该条目仅为新闻稿标题，提示美国、欧洲和日本的心衰学会联合发布了一份关于肥胖与心力衰竭的立场声明。除发布消息外，未提供声明内容、推荐意见、证据基础或制定方法。作为二手产业/媒体线索，不能据此判断其具体临床推荐或对现有证据的增量。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与发布来源，摘要仅为“PRNewswire”，没有声明全文、推荐条目或证据分级信息，无法判断其明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "仅为学会联合立场声明的发布新闻，缺少声明内容、制定方法、证据检索与推荐强度，不能作为循证依据；需等待原始声明全文或官方发布文件。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "立场声明通常整合既有证据而非新增试验证据，但在无全文的情况下无法判断其是否提出新的实践建议或证据评价。",
+"key_points": [
+"美国、欧洲、日本心衰学会联合发布肥胖与心衰立场声明（仅见标题）。",
+"无摘要内容、推荐意见或证据基础可供评估。",
+"属新闻稿/二手线索，不能替代同行评议全文或指南原文。"
+],
+"limitations": [
+"仅有标题和来源，摘要内容缺失。",
+"未提供声明制定方法、证据等级或具体推荐。",
+"新闻稿不等于同行评议全文，不能作为处方或实践改变依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供声明制定方法、证据检索策略或专家共识流程，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无证据引用或推荐强度信息，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无具体推荐内容与适用人群，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断该声明相对现有肥胖与心衰证据是否具有增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群、地区差异或实施条件。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预措施或获益风险信息，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T17:41:06Z"
 }
 }
 }

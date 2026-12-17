@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T17:20:22Z",
+ "updated_at": "2026-12-17T17:40:16Z",
  "items": {
+  "ce15a63ab9c7": {
+   "title": "Heart Failure Societies from the U.S., Europe and Japan Release Joint Position Statement on Obesity and Heart Failure",
+   "title_zh": "美国、欧洲与日本心力衰竭学会联合发布关于肥胖与心力衰竭的立场声明",
+   "item_type": "drug_news",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-17T17:34:00Z",
+   "first_seen_at": "2026-12-17T17:40:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/heart-failure-societies-from-the-us-europe-and-japan-release-joint-position-statement-on-obesity-and-heart-failure-302971078.html",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ce961bdb2473": {
    "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
    "title_zh": "Moderna 与 Merck 的 intismeran 疫苗在膀胱癌中显示“早期活性信号”",
