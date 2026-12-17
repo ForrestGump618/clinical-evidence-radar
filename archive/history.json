@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T01:40:25Z",
+ "updated_at": "2026-12-17T02:10:14Z",
  "items": {
+  "ce19ece2c3c9": {
+   "title": "GHIT Fund Invests Approximately USD 11.7 Million in R&D for Pediatric Tuberculosis Treatment and Diagnostics for Malaria and Ebola Virus Disease",
+   "title_zh": "GHIT Fund 投入约1170万美元资助儿童结核病治疗及疟疾、埃博拉诊断研发",
+   "item_type": "drug_news",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-17T02:00:00Z",
+   "first_seen_at": "2026-12-17T02:10:14Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/ghit-fund-invests-approximately-usd-11-7-million-in-rd-for-pediatric-tuberculosis-treatment-and-diagnostics-for-malaria-and-ebola-virus-disease-302969957.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ceea38118f49": {
    "title": "First-in-Class ITGB4-Targeting ADC CS5006 Achieves Dual Milestones: First Patient Enrollment in Australia and IND Approval in China",
    "title_zh": "首创ITGB4靶向ADC CS5006达成双重里程碑：澳大利亚首例患者入组、中国IND获批",
