@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T21:50:43Z",
+"updated_at": "2026-12-17T22:30:59Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -19274,6 +19274,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T21:50:43Z"
+}
+},
+"ce9458ea782f": {
+"hash": "ba6c35cf84e4af62",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HHS收紧性病/结核诊所参与340B药品采购项目的资格",
+"summary_zh": "Endpoints News报道，特朗普政府宣布收紧为性传播疾病或结核病患者提供诊疗的诊所参与340B药品折扣采购项目的资格门槛。该报道属政策/产业资讯，仅说明规则方向，未给出具体认定标准、生效时间或对患者用药可及性的量化影响。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "政策决定本身被明确报道（收紧特定诊所的340B资格），但摘要截断、缺少规则文本、实施时间、受影响机构数量与对药品可及性影响的明确说明，故结果清晰度中等。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属监管/支付政策新闻，不含任何临床研究设计、人群、终点或疗效安全性数据，不能作为临床证据；对循证实践的价值仅限提示药品可及性与采购政策环境的可能变化。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条目提供的是政策变动信息而非新增临床证据，也未相对既有标准治疗或既往证据提供任何比较性数据。",
+"key_points": [
+"HHS宣布收紧性病/结核病诊疗诊所的340B参与资格",
+"信息源为行业媒体报道，未附规则全文或影响评估数据",
+"与临床疗效/安全性证据无关，属可及性与支付政策层面"
+],
+"limitations": [
+"仅有新闻摘要且原文被截断，缺少规则细节与时间表",
+"无患者结局、用药可及性或机构层面的量化数据",
+"二手资讯，非监管原文或同行评议报告"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性政策报道，无研究设计、样本或分析方法可评估。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "政策决定被直接报道，但规则范围、生效时间与实施细节不明，确定性受限。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "可能通过340B资格影响诊所运营与患者用药可及性，但无任何临床转归数据支持具体影响幅度。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "属政策环境更新，不构成对现有临床证据体系的增量。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "仅涉及美国特定类型诊所（性病/结核）的采购政策，适用场景狭窄且细节未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无法从政策新闻判断患者层面的获益与风险，缺少可及性变化的量化信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T22:30:59Z"
+}
+},
+"ce4b8b42d455": {
+"hash": "7961147191de82a3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA批准诺和诺德Glemway®：首个GLP-1 RA与胰淀素类似物复方制剂用于成人肥胖",
+"summary_zh": "PR Newswire Health发布企业新闻稿，称FDA批准诺和诺德的Glemway®（GLP-1受体激动剂与胰淀素类似物复方）用于成人肥胖，为该机制组合的首个获批产品。摘要仅有新闻稿标识，未提供关键试验设计、体重降幅、安全性、剂量或适用人群细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅见标题与“PRNewswire”字样，无摘要正文；批准本身为清晰的监管事件，但疗效幅度、安全性、适应人群限定与对照数据全缺，无法判断结果的确定性与临床含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "属企业新闻稿式二手资讯，无原始试验数据或监管审评文件支撑，无法评估方法学质量与证据确定性；批准事件本身并不等同于新增的同行评议证据，需回溯关键Ⅲ期试验全文与审评报告后再行评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "获批提示存在支持性试验证据，但本条未展示任何数据；是否为新增循证证据取决于其关键试验是否已完整发表及对照结果，目前无法判定。",
+"key_points": [
+"企业新闻稿称FDA批准GLP-1 RA与胰淀素类似物复方Glemway用于成人肥胖",
+"宣称是同类机制组合的首个获批产品",
+"未提供任何疗效、安全性、剂量或试验设计信息"
+],
+"limitations": [
+"仅有标题与通讯社标识，无摘要内容与试验数据",
+"企业新闻稿属二手线索，不能替代审评文件或同行评议全文",
+"获批信息不能直接推演为疗效幅度、 comparator 优劣或指南推荐地位"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本量、随机化或统计方法信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "缺少疗效与安全性数据及置信区间等，证据确定性无法估计。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "虽涉及肥胖治疗的新机制组合，但无减重幅度、代谢终点或安全信号数据，无法判断对实践的影响程度。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "作为首个GLP-1 RA与胰淀素类似物复方获批，机制层面可能带来结构性增量，但缺乏数据验证其相对现有治疗的额外获益。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "标题提示用于成人肥胖人群，但无BMI阈值、合并症、禁忌与特殊人群信息，适用边界不清。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未披露不良事件、停药率或长期安全性信息，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T22:30:59Z"
 }
 }
 }
