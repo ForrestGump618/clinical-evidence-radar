@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T15:31:02Z",
+"updated_at": "2026-12-17T15:51:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -9907,31 +9907,58 @@
 }
 },
 "ce676390a59b": {
-"hash": "453023808ae8466d",
+"hash": "fdb7009d3cb32d60",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "英国冬季呼吸道病毒最新周度监测数据",
-"summary_zh": "英国卫生安全局（UKHSA）发布 2026-2027 季呼吸道病毒监测报告的条目说明，但摘要中没有提供任何具体监测数据或结论。该条目只是政府机构常规监测信息的发布，并非针对某一临床问题的对照研究或系统评价。",
-"clarity_level": "pending",
-"clarity_reason_zh": "摘要只说明这是 2026-2027 季呼吸道病毒监测报告，未报告阳性率、就诊率、住院率或任何数值结果，因此无法判断其结论的明确性。",
-"evidence_value_level": "insufficient",
-"evidence_value_score": 15,
-"evidence_value_reason_zh": "这是常规公共卫生监测信息的条目，没有研究设计、样本、对照或效应量信息，不构成可评估的循证依据，只能作为流行病学背景参考。",
+"title_zh": "英国UKHSA发布最新每周冬季呼吸道病毒监测数据",
+"summary_zh": "英国卫生安全局（UKHSA）发布2026至2027季节的呼吸道病毒监测周报，用于持续监测冬季呼吸道病毒流行态势。条目摘要仅有一句“报告2026至2027季节呼吸道病毒监测”，未列出具体病毒种类、阳性率或住院数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要极简，未给出任何监测指标、数值或时间趋势，无法判断本周期流行态势的具体变化。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "常规公共卫生监测周报具有标准化的数据采集体系，属于真实世界监测信息，但非对照研究或系统评价，通常不改变既有临床或免疫实践，仅提供流行病学态势参考。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "季节性监测是对既往监测的周期性更新，不新增关于干预或诊断效能的比较性证据，不改变标准实践。",
+"new_evidence_reason_zh": "属于例行季节性监测数据的周期性更新，不构成相对于既往证据的新增循证医学证据（非新干预或新人群研究）。",
 "key_points": [
-"UKHSA 2026-2027 季冬季呼吸道病毒周度监测报告条目",
-"摘要中没有具体监测数值或结论",
-"属于常规公共卫生监测信息，并非临床研究"
+"UKHSA发布2026至2027季节每周呼吸道病毒监测报告",
+"属例行公共卫生监测，可用于了解冬季病毒活动态势",
+"摘要未包含具体病毒阳性率、住院或重症数据"
 ],
 "limitations": [
-"仅有条目说明，无可提取结果数据",
-"未说明监测的病毒种类、覆盖范围与指标定义",
-"监测数据为描述性，不能推断因果关系或干预效果"
+"摘要仅一句，未提供任何可评估指标",
+"监测数据为描述性，无对照、无因果推断能力",
+"未说明覆盖地区、实验室口径与报告延迟情况"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "基于常规监测系统，采集与报告流程相对标准化，但属描述性监测，无研究设计与偏倚控制信息"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "监测数据反映流行概况，缺乏具体数值与置信区间，确定性有限"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "可为公共卫生与门急诊负荷预警提供参考，但通常不直接改变个体诊疗决策"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "属于周期性数据更新，非新研究或新证据体系"
+},
+"applicability": {
+"score": 40.0,
+"reason": "适用于英国公共卫生与临床防控参考，其他地区外推需谨慎"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未涉及任何干预的获益或风险信息"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T05:21:26Z"
+"assessed_at": "2026-12-17T15:51:17Z"
 }
 },
 "cee2ef057271": {
@@ -16501,6 +16528,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T15:31:02Z"
+}
+},
+"ceba2d7b89f0": {
+"hash": "38d8b99f9369fa2e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CommonSpirit Health与BAMF Health达成全国合作，扩大美国治疗诊疗一体化（theranostics）可及性",
+"summary_zh": "这是PR Newswire发布的企业合作公告：美国大型非营利医疗系统CommonSpirit Health与专注诊疗一体化（theranostics）和精准医学的BAMF Health宣布全国性合作，旨在扩大该新兴诊疗模式的可及性。公告摘要未提供任何患者数据、临床终点或研究设计信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "公告本身对“建立合作、扩大可及性”的表述是清晰的，但作为临床证据层面的“结果/推荐”并不明确：无疗效、安全性、适应证范围或实施路径信息。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "这是产业/机构合作新闻稿（type=drug_news），属二手线索，不含原始试验数据、监管批准文件或临床结局，不能作为循证证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "合作扩大服务网络属于医疗资源可及性信息，不构成相对于现有标准治疗或既往证据的新增循证医学证据。",
+"key_points": [
+"CommonSpirit Health与BAMF Health宣布全国性合作，目标是扩大诊疗一体化（theranostics）在美国的可及性",
+"内容为服务网络与可及性布局，非临床试验或疗效报告",
+"公告未披露适应证、治疗药物种类、患者数量或结局指标"
+],
+"limitations": [
+"企业新闻稿性质，未经同行评议或独立验证",
+"无任何患者数据、疗效或安全性结果",
+"未说明具体诊疗一体化项目涉及的放射性配体药物、适应证或临床路径"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、样本量、对照或统计方法可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": 18.0,
+"reason": "可能在长期影响患者对诊疗一体化服务的可及性，但无临床结局依据，短期对实践影响有限"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅为服务网络扩展信息，不构成对现有证据体系的增量"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用对象为美国相关医疗系统覆盖人群，与本材料之外的读者适用性有限且细则未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何获益或风险数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T15:51:17Z"
+}
+},
+"ce6b2e0d6199": {
+"hash": "e1eb32dc0cca1c9a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT：CDC在麻疹防控中支持疫苗接种（新闻通讯节选）",
+"summary_zh": "该条目为STAT News的政策类新闻通讯（D.C. Diagnosis）的网页版节选，标题提及CDC在麻疹防控中支持疫苗，但正文被付费墙截断，仅提及参议院对一揽子卫生法案的阻力，无可及的研究数据或具体防控措施内容。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "标题给出方向性信息，但摘要正文为通讯开场与付费墙提示，缺乏具体推荐内容、数据来源或适用范围，无法判断其实质表述。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "虽标记为type=research，实为新闻通讯/政策评论节选，无研究设计、样本或结果，属二手报道线索而非研究证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为政策与新闻背景（立法进展、付费墙片段），不包含原始数据或系统评价，不构成新增循证证据。",
+"key_points": [
+"标题提及CDC在麻疹防控中支持疫苗，但未见具体措施、疫苗种类或数据",
+"摘要主体为新闻通讯导语与立法动态，非研究结果",
+"全文被付费墙截断，关键内容不可获取"
+],
+"limitations": [
+"新闻通讯节选，非同行评议研究",
+"摘要被付费墙截断，无法评估依据",
+"未提供麻疹发病率、接种覆盖率或疫苗有效性数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文本，无方法学信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果与数据，无法评估确定性"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "属公共卫生政策报道，对具体临床决策无直接可操作信息"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅为新闻与立法动态，不构成增量证据"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群、地区或防控场景，无法判断适用性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益与风险数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T15:51:17Z"
+}
+},
+"cea1fa185e12": {
+"hash": "8701c7f074f2ac6d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT：GSK与RA Capital的中国“NewCo”押注竞争性肺病分子；Merck/Moderna mRNA癌症疫苗在膀胱癌显示初步疗效信号",
+"summary_zh": "该条目是STAT生物科技新闻通讯节选，提及GSK与RA Capital在中国设立“NewCo”布局肺病领域竞争性分子，并报道Merck与Moderna的mRNA癌症疫苗intismeran autogene在某种膀胱癌中显示初步疗效。摘要未提供研究阶段、样本量、终点定义或具体数值，全文被付费墙截断。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有“显示初步疗效信号”的转述性表述，无研究设计、病例数、疗效指标与统计结果，无法判断结果的明确性与可靠性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 16,
+"evidence_value_reason_zh": "为二手新闻通讯摘录（type标注为research但形态为commentary/newsletter），不构成可评估的原始研究证据；所引“初步疗效”无法核实来源与数据质量。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若其所述确为针对膀胱癌的肿瘤疫苗人体数据，方向上可能具有增量探索价值，但材料中无设计、样本或数据，无法确认为新增循证证据。",
+"key_points": [
+"STAT通讯员摘录提及Merck/Moderna的mRNA癌症疫苗intismeran autogene在膀胱癌中显示初步疗效信号",
+"同时提及GSK与RA Capital在中国设立“NewCo”布局肺病竞争性分子，属产业动态",
+"无可及的研究设计、样本量、终点定义或具体疗效数值"
+],
+"limitations": [
+"新闻通讯/付费墙截断，关键数据不可获取，非同行评议完整报告",
+"“初步疗效”表述来源与数据质量无法核实",
+"未说明膀胱癌的具体分期、既往治疗线数或联合用药方案"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本量、对照或统计方法，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据与终点定义，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "若后续数据得到验证，可能影响膀胱癌治疗方向，但当前信息不足以影响实践"
+},
+"incremental_value": {
+"score": 22.0,
+"reason": "mRNA癌症疫苗在膀胱癌的早期信号具有探索性增量价值，但本材料未提供可评估数据"
+},
+"applicability": {
+"score": null,
+"reason": "未说明患者人群、疾病阶段与治疗线数，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告不良事件或获益幅度，获益风险未知"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T15:51:17Z"
+}
+},
+"ce9733642e7d": {
+"hash": "fd94418a9e9abc48",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "RBM33 通过增强子 RNA 去甲基化重塑白血病染色质",
+"summary_zh": "该文为 Molecular Cell「In this issue」栏目对 Yu 等人的研究介绍，指出 RBM33 招募 ALKBH5 去除 SEMA3B/3F 增强子 RNA(eRNA)上的 m6A，使 eRNA 不稳定，削弱 SND1/PRMT5 依赖的增强子-启动子互作，抑制抑癌基因 SEMA3B/SEMA3F 表达，从而促进急性髓系白血病（AML）。属机制性、临床前表观转录组学研究线索，未提供样本量、效应量或临床结局数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅为本期导读式概述，陈述了分子通路的因果方向，但没有可见的研究设计细节、样本量、定量效应值或统计结果，无法判断结论的强度与稳健性。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属于机制发现（m6A 去甲基化调控 eRNA 稳定性与染色质互作），为 AML 生物学提供新线索，但为临床前体外/动物层面证据，且本条目是他人研究的导读而非原始数据全文，无法评估方法学质量与可重复性。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相较既往 AML 表观转录组学认识，该机制具有新颖性，但未涉及治疗干预或患者结局，相对于现有标准治疗的循证证据增量不确定。",
+"key_points": [
+"RBM33 招募 ALKBH5，去除 SEMA3B/SEMA3F eRNA 上的 m6A",
+"eRNA 去稳定导致 SND1/PRMT5 依赖的增强子-启动子互作减弱，SEMA3B/3F 抑癌基因被抑制",
+"提示表观转录组-染色质轴可能成为 AML 的潜在机制靶点"
+],
+"limitations": [
+"仅为栏目导读文本，非原始研究全文，缺少方法、样本与定量结果",
+"属临床前机制研究，无人体或临床终点数据",
+"尚未见独立重复或转化验证信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "导读中未呈现实验设计、样本量、对照与统计方法，无法判断"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅分子机制层面的方向性结论，无定量数据与重复验证信息"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "无任何治疗干预或患者结局数据，短期不改变临床实践"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "提供了 RBM33-ALKBH5-eRNA 这一较新机制线索，对基础研究有增量价值"
+},
+"applicability": {
+"score": 10.0,
+"reason": "仅限 AML 生物学与实验室研究场景，尚不具临床可操作性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及具体干预或人群，获益-风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T15:51:33Z"
+}
+},
+"ce909dceab5f": {
+"hash": "4f1f82b1cf4d004b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "超越剪接：SMA 治疗中的反义寡核苷酸新机制",
+"summary_zh": "该文为 Molecular Cell「In this issue」栏目对 Stigliano 等人研究的介绍，报告用于纠正脊髓性肌萎缩症（SMA）剪接的 nusinersen 还可促进基因成环与转录激活，揭示 RNA 靶向治疗具有三维染色质调控作用。属机制层面的新发现，未提供临床结局或定量疗效信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅见导读性描述，虽机制方向表述清晰，但缺少模型系统、样本量、定量效应与统计学信息，无法判断该染色质调控作用的普适性与强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "nusinersen 为已获批药物，本条将其作用机制由「剪接纠正」扩展至「基因成环/转录激活」，对理解药物作用与开发 RNA 靶向疗法有机制价值；但本条目是他人研究的导读，无患者层面的疗效或安全性结局，属早期机制证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该机制发现扩展了对已上市 ASO 药物作用方式的认识，可能影响未来 RNA 靶向药物设计，但相对于 SMA 现有标准治疗而言未提供新的临床疗效或安全性证据。",
+"key_points": [
+"nusinersen 除纠正 SMN2 剪接外，还可促进基因成环并激活转录",
+"提示反义寡核苷酸具有三维染色质调控的新作用维度",
+"对理解 RNA 靶向治疗的机制与设计有潜在意义"
+],
+"limitations": [
+"仅为栏目导读，缺少原始实验设计与定量数据",
+"无临床疗效或安全性终点，不能据此调整 SMA 治疗实践",
+"机制的普适性（是否适用于其他 ASO/基因）未在本条信息中体现"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "导读未展示实验体系、对照、样本量与统计方法，无法评估"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "机制性发现，缺少定量与重复验证信息，仅能视为方向性证据"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "nusinersen 已用于 SMA，本条未提供改变用药决策的疗效/安全性数据"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "补充已上市 ASO 的新作用机制，对机制研究与药物设计有增量价值"
+},
+"applicability": {
+"score": 30.0,
+"reason": "机制与已获批药物的适用人群相关，但无临床转化或剂量层面信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告新的安全性或获益数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T15:51:33Z"
 }
 }
 }
