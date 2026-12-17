@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T08:30:29Z",
+"updated_at": "2026-12-17T09:04:15Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -12846,6 +12846,61 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T08:30:29Z"
+}
+},
+"ce3c24970a79": {
+"hash": "3af21786fc065dca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "康霖生物（Kanglin Biotec）KL003基因治疗入选ASH 2026教育项目，为中国大陆医疗机构首次",
+"summary_zh": "这是一则企业新闻稿，称康霖生物的KL003基因治疗项目入选2026年美国血液学会（ASH）教育项目（Education Program），并强调这是中国大陆医疗机构首次获此安排。稿件未提供任何研究设计、样本量、疗效或安全性数据，也未说明是否附带原始试验结果。该信息属于会议曝光度与机构认可度的宣传，不构成新的临床证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有入选教育项目的声明，无研究结果、患者数据或疗效/安全性结论，无法判断临床结局或推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "来源为企业新闻稿（drug_news，二手线索），无摘要、无研究设计、无数据；即使后续在ASH有报告，也仅为会议摘要层级且未经完整同行评议全文验证，目前证据价值不足以支撑任何实践判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报道内容为会议日程/教育项目入选事实，未呈现任何新的疗效、安全性或对照比较数据，相对于KL003既往报道及血液病基因治疗既有证据未新增循证证据。",
+"key_points": [
+"KL003（基因治疗）被列为ASH 2026教育项目内容，被宣传为中国大陆医疗机构首次。",
+"稿件未提供任何试验设计、样本、终点或结果数据。",
+"属于企业公关/会议曝光信息，不能视为疗效或安全性证据。"
+],
+"limitations": [
+"仅有注册/宣传性声明，无摘要或研究结果，无法评估方法学质量。",
+"新闻稿属企业公告性质，存在选择性与正面偏倚。",
+"会议教育项目入选不等于同行评议通过，也不等同于监管批准或指南推荐。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未报告研究设计、样本量、对照或统计学方法，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据可供判断证据确定性。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "现阶段仅为会议教育项目入选消息，对临床处方行为几乎无直接影响，需待具体数据发布。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "相对于既有基因治疗证据无新增数据，增量价值仅限学术曝光。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标疾病、患者人群、给药方式或可及性，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T09:04:15Z"
 }
 }
 }
