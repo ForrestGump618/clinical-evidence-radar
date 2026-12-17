@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T04:43:27Z",
+ "updated_at": "2026-12-17T04:47:19Z",
  "items": {
   "cec0e455b474": {
    "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
@@ -1654,7 +1654,7 @@
    "title": "JPM, Vol. 16, Pages 635: Personalized Approach to Managing People with Early-Onset Type 2 Diabetes in Practice",
    "title_zh": "早发2型糖尿病（EOT2D）个体化管理实践路径综述",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "endocrinology",
    "published_at": "2026-12-16T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "mdpi",
@@ -1686,7 +1686,7 @@
    "title": "Metadata-driven analysis for skin cancer classification using machine learning",
    "title_zh": "基于临床元数据的皮肤癌机器学习分类分析（ISIC 2019 与 PAD-UFES-20）",
    "item_type": "research",
-   "specialty_id": "oncology",
+   "specialty_id": "dermatology",
    "published_at": "2026-12-16T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "frontiers",
@@ -1828,7 +1828,7 @@
   },
   "ce4546b89eb7": {
    "title": "Dermatopathology, Vol. 13, Pages 64: SMO Gene Mutations in Basal Cell Carcinoma: A Narrative Review of Mutational Profiles, Molecular Mechanisms and Clinical Implications",
-   "title_zh": "",
+   "title_zh": "基底细胞癌中的SMO基因突变：突变谱、分子机制与临床意义的叙述性综述",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -1838,13 +1838,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2296-3529/13/4/64",
-   "evidence_value_score": 55,
+   "evidence_value_score": 40,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce41b8db5576": {
    "title": "BioMedInformatics, Vol. 6, Pages 131: Performance-Efficiency Trade-Offs of Compact CNNs Trained with Knowledge Distillation for Tissue Classification in Immunohistochemistry Images",
-   "title_zh": "",
+   "title_zh": "用知识蒸馏训练紧凑CNN在免疫组化图像组织分类中的性能与效率权衡",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -1854,9 +1854,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2673-7426/6/6/131",
-   "evidence_value_score": 55,
+   "evidence_value_score": 28,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce3ca32915db": {
    "title": "TRITON-CM: A Study to Evaluate Nucresiran in Patients With Transthyretin Amyloidosis With Cardiomyopathy",
@@ -1908,7 +1908,7 @@
   },
   "ce267ff11af2": {
    "title": "A data-driven framework for sensitivity-optimized DTI tractography of structural connectivity alterations in preclinical mouse models of Alzheimer’s disease",
-   "title_zh": "",
+   "title_zh": "面向阿尔茨海默病小鼠模型结构连接改变的敏感性优化DTI纤维束成像数据驱动框架",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -1918,13 +1918,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fnins.2026.2014470",
-   "evidence_value_score": 55,
+   "evidence_value_score": 26,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce231fb59966": {
    "title": "Large language models approach clinician-level agreement in coding inpatient otolaryngology notes",
-   "title_zh": "",
+   "title_zh": "大语言模型对住院耳鼻咽喉科病历的编码一致性可接近临床医生水平",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -1934,13 +1934,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fdgth.2026.2020930",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce2034775ea1": {
    "title": "Biomedicines, Vol. 14, Pages 2994: Identification of Clinical–Genetic Phenotypes for Therapeutic Response to Metformin Monotherapy Using Unsupervised Machine Learning: A Proof-of-Concept Study",
-   "title_zh": "",
+   "title_zh": "利用无监督机器学习识别二甲双胍单药治疗反应的临床-遗传表型：一项概念验证研究（Biomedicines）",
    "item_type": "research",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -1950,13 +1950,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2227-9059/14/12/2994",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 30,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce1d01364eeb": {
    "title": "Melanotic neuroectodermal tumor of infancy with a high Ki-67 proliferation index (50%–60%) and early recurrence in a 2-month-old infant: a case report",
-   "title_zh": "",
+   "title_zh": "2月龄婴儿高Ki-67增殖指数（50%–60%）色素性神经外胚层肿瘤并早期复发：一例病例报告",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -1966,8 +1966,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fsurg.2026.1947170",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 20,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce199d11d68c": {
@@ -1988,7 +1988,7 @@
   },
   "ce185283fcba": {
    "title": "A surviving beta cell subpopulation enriched in patients with T1D",
-   "title_zh": "",
+   "title_zh": "1型糖尿病患者中存活β细胞亚群富集（eLife）",
    "item_type": "research",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2000,11 +2000,11 @@
    "url": "https://elifesciences.org/articles/112006",
    "evidence_value_score": 55,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce17cc392ff6": {
    "title": "Two-year outcomes after decompression alone, short-segment fusion, and long-segment fusion for degenerative lumbar scoliosis with spinal stenosis: a descriptive retrospective cohort study",
-   "title_zh": "",
+   "title_zh": "退变性腰椎侧凸合并腰椎管狭窄单纯减压、短节段融合与长节段融合术后2年结局：描述性回顾性队列研究",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2014,13 +2014,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fsurg.2026.1991100",
-   "evidence_value_score": 55,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce0700777f24": {
    "title": "Micrograft expansion using a human plasma-based scaffold in the PLATE method",
-   "title_zh": "",
+   "title_zh": "基于人血浆支架的PLATE法微移植扩增",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2030,13 +2030,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fbioe.2026.1953358",
-   "evidence_value_score": 55,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce06209ca59b": {
    "title": "Rational design of targeted lipid nanoparticles for in vivo cell engineering in next-generation cell therapies",
-   "title_zh": "",
+   "title_zh": "靶向脂质纳米颗粒用于体内细胞工程的理性设计",
    "item_type": "research",
    "specialty_id": "hematology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2046,13 +2046,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fbioe.2026.1985750",
-   "evidence_value_score": 55,
+   "evidence_value_score": 30,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce05fc8610c9": {
    "title": "Post-rehabilitation readiness: a conceptual framework for the transition from rehabilitation to community wellness",
-   "title_zh": "",
+   "title_zh": "康复后准备度：从康复向社区健康过渡的概念框架",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2062,9 +2062,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fresc.2026.2029736",
-   "evidence_value_score": 55,
+   "evidence_value_score": 28,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce38fa42d5f4": {
    "title": "Diabetes-Associated Microbiota Blunt Alveolar Macrophage Influenza Defense in Mice",
@@ -2308,7 +2308,7 @@
   },
   "ceefd0a773c4": {
    "title": "The livebearers platyfish and swordtails partially regenerate their hearts with persistent scarring",
-   "title_zh": "",
+   "title_zh": "胎鳉与剑尾鱼心脏部分再生并持续瘢痕形成",
    "item_type": "research",
    "specialty_id": "cardiology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -2318,9 +2318,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://elifesciences.org/articles/109441",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 42,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ceeb141a7d50": {
    "title": "ASH 2026: Loncastuximab Tesirine-lpyl Plus Rituximab as Second-Line Therapy for DLBCL",
@@ -2500,7 +2500,7 @@
   },
   "ce79109a18a7": {
    "title": "Longitudinal liver enzyme changes during Korean medicine–based weight management in patients with elevated liver enzymes: a multicenter retrospective study",
-   "title_zh": "",
+   "title_zh": "以韩医为基础、含麻黄的体重管理方案中肝酶升高的纵向变化：一项多中心回顾性研究",
    "item_type": "research",
    "specialty_id": "gastroenterology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -2510,7 +2510,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/ftox.2026.2026012",
-   "evidence_value_score": 55,
+   "evidence_value_score": 48,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -2596,7 +2596,7 @@
   },
   "ce5395ee3b77": {
    "title": "TropicalMed, Vol. 11, Pages 371: Effect of Differentiated Antiretroviral Therapy Delivery Models on Adherence, Retention and Viral Suppression Among People Living with HIV: A Systematic Review and Meta-Analysis",
-   "title_zh": "",
+   "title_zh": "不同抗逆转录病毒治疗（ART）配送模式对HIV感染者依从性、保持率与病毒抑制的影响：系统评价与Meta分析",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-12-15T00:00:00Z",
@@ -2606,9 +2606,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2414-6366/11/12/371",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce5308da7ede": {
    "title": "Study of TDXd, Chemotherapy, Pembrolizumab, and Trastuzumab in First-Line Metastatic HER2-Positive Gastric or Gastroesophageal Junction Cancer",
@@ -2628,7 +2628,7 @@
   },
   "ce5146b6b7b0": {
    "title": "JPM, Vol. 16, Pages 634: Specializing Large Language Models for Low-Evidence Clinical Domains: A Comparative Evaluation of AI Agent CASSIE in Chronic Pelvic Pain",
-   "title_zh": "",
+   "title_zh": "面向低证据临床领域的大语言模型特化：AI代理CASSIE在慢性盆腔痛中的对比评估",
    "item_type": "research",
    "specialty_id": "obgyn",
    "published_at": "2026-12-15T00:00:00Z",
@@ -2638,9 +2638,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2075-4426/16/12/634",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 27,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce4ab106b3a9": {
    "title": "A Study to Evaluate the Efficacy and Safety of Pegozafermin in Participants With Compensated Cirrhosis Due to MASH",
@@ -2660,7 +2660,7 @@
   },
   "ce46cb276cc7": {
    "title": "J. Imaging, Vol. 12, Pages 648: Coexisting Bifid Median Nerve and Persistent Median Artery: A Systematic Review of Imaging Findings and Anatomical Configurations",
-   "title_zh": "",
+   "title_zh": "双分正中神经合并永存正中动脉的共存：影像学表现与解剖构型的系统评价",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2026-12-15T00:00:00Z",
@@ -2670,7 +2670,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2313-433X/12/12/648",
-   "evidence_value_score": 55,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -2740,7 +2740,7 @@
   },
   "ce27bbf74bfb": {
    "title": "Epidemiologia, Vol. 7, Pages 175: Longitudinal SARS-CoV-2 Sero-Surveillance of Healthcare Workers in a Rural-Serving Cancer Care Network, 2020–2024",
-   "title_zh": "",
+   "title_zh": "2020–2024年农村服务型肿瘤照护网络医务人员SARS-CoV-2血清学纵向监测（Epidemiologia）",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2026-12-15T00:00:00Z",
@@ -2750,7 +2750,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2673-3986/7/6/175",
-   "evidence_value_score": 55,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -2836,7 +2836,7 @@
   },
   "ce097c0d74c8": {
    "title": "Sustained bromfenac delivery from extended-release contact lenses enhances ocular tissue exposure: a pharmacokinetic modeling analysis",
-   "title_zh": "",
+   "title_zh": "缓释隐形眼镜持续递送溴芬酸的房水暴露：基于兔数据的药代动力学建模分析",
    "item_type": "research",
    "specialty_id": "ophthalmology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -2846,13 +2846,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fddev.2026.1982435",
-   "evidence_value_score": 55,
+   "evidence_value_score": 28,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce064f28d14d": {
    "title": "Emergency Care and Medicine, Vol. 3, Pages 44: External Validation of the Simplified Florence Hemoptysis Assessment Score 2 (sFLHASc2) for In-Hospital Adverse Outcomes in Emergency Department Patients with Hemoptysis",
-   "title_zh": "",
+   "title_zh": "简化Florence咯血评估评分2（sFLHASc2）对急诊咯血患者院内不良结局的外部验证",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-15T00:00:00Z",
@@ -2862,9 +2862,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2813-7914/3/4/44",
-   "evidence_value_score": 55,
+   "evidence_value_score": 56,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce0213a6c887": {
    "title": "Study of ALXN2220 Versus Placebo in Adults With ATTR-CM",
@@ -3236,7 +3236,7 @@
   },
   "ce5569f78954": {
    "title": "New perspectives on kidney fibrosis: mechanosensing, interorgan crosstalk and immune memory",
-   "title_zh": "",
+   "title_zh": "肾纤维化新视角：机械感应、器官间交互与免疫记忆（Nature Reviews Nephrology）",
    "item_type": "research",
    "specialty_id": "nephrology",
    "published_at": "2026-12-14T00:00:00Z",
@@ -3246,9 +3246,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.nature.com/articles/s41581-026-01163-0",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce3a613c427e": {
    "title": "ASH 2026: Epcoritamab Plus Lenalidomide vs Standard Chemoimmunotherapy for Hard-to-Treat DLBCL",
@@ -3268,7 +3268,7 @@
   },
   "ce2b786464b9": {
    "title": "Post-knee arthroplasty: a narrative review of full-cycle rehabilitation",
-   "title_zh": "",
+   "title_zh": "膝关节置换术后：全周期康复的叙述性综述",
    "item_type": "research",
    "specialty_id": "orthopedics",
    "published_at": "2026-12-14T00:00:00Z",
@@ -3278,9 +3278,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fresc.2026.1951230",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce27381e5538": {
    "title": "ASH 2026: Iberdomide Triplet Improves Responses in Patients With Relapsed/Refractory Multiple Myeloma",
@@ -3332,7 +3332,7 @@
   },
   "ce1426ef08d5": {
    "title": "Integration of in vitro and in silico methods for safety evaluation of local respiratory effects following inhalation exposure to acetic acid",
-   "title_zh": "",
+   "title_zh": "体外与计算机模拟整合方法评估吸入暴露乙酸后的局部呼吸道安全性",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2026-12-14T00:00:00Z",
@@ -3342,8 +3342,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/ftox.2026.1818540",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 30,
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
   "ce13bd11709c": {
@@ -3364,7 +3364,7 @@
   },
   "ce0f66d92ac4": {
    "title": "Biophysically-informed EEG generation for abnormality detection via multi-objective optimized feature mode decomposition and differential transformer: a Hodgkin–Huxley modeling approach",
-   "title_zh": "",
+   "title_zh": "基于Hodgkin–Huxley建模的生物物理信息EEG生成与多目标优化特征模态分解-差分Transformer异常检测",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-14T00:00:00Z",
@@ -3374,9 +3374,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.frontiersin.org/articles/10.3389/fninf.2026.1938894",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 25,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce0d02b9058e": {
    "title": "Study of the Safety and Neuroprotective Capacity of Scp776 in Acute Ischemic Stroke",
@@ -3396,7 +3396,7 @@
   },
   "ce0a33cc9a70": {
    "title": "Hydrobiology, Vol. 5, Pages 55: Feed Utilization, Fillet Composition and Physiological Responses of Gilthead Seabream (Sparus aurata) Fed Diets Supplemented with Microbial Muramidase",
-   "title_zh": "",
+   "title_zh": "饲料添加微生物胞壁质酶对金头鲷（Sparus aurata）饲料利用、鱼片组成及生理反应的影响",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-14T00:00:00Z",
@@ -3406,9 +3406,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2673-9917/5/4/55",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce01a24ae232": {
    "title": "Technical Update No. 473: Contemporary Devices for the Management of Postpartum Hemorrhage.",
@@ -4102,7 +4102,7 @@
    "title": "Stroke Reports, Vol. 1, Pages 5: Emerging Insights on Prognostic and Predictive Biomarkers in Ischemic Stroke: A Narrative Review",
    "title_zh": "",
    "item_type": "research",
-   "specialty_id": "hematology",
+   "specialty_id": "cardiology",
    "published_at": "2026-12-09T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "mdpi",
@@ -4262,7 +4262,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "",
    "item_type": "research",
-   "specialty_id": "immunology",
+   "specialty_id": "nephrology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
