@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T19:53:16Z",
+"updated_at": "2026-12-17T20:11:05Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -18669,6 +18669,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T19:53:16Z"
+}
+},
+"ceec8f4cab30": {
+"hash": "09ca149de67749f2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ustekinumab用于无关供者造血细胞移植后预防急性移植物抗宿主病",
+"summary_zh": "该II期随机对照试验评估乌司奴单抗（Ustekinumab）在无关供者造血细胞移植后预防II–IV级急性GVHD的作用，计划入组116例。已报告的主要终点为移植后6个月II–IV级急性GVHD-free survival，乌司奴单抗组与安慰剂组数值为30 vs 23，OR 0.64（80% CI 0.35–1.12，p=0.12），未达到统计学显著性。结果仅提供II期信号，不能支持改变现有GVHD预防实践。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "有主要终点结果，但效应方向与组间数值（30 vs 23）需结合完整数据解读，且80% CI较宽、p=0.12未达显著，结论不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "随机II期信号探索性试验，主要终点未达统计学显著，样本量有限，且作者明确提示不能外推至PTCY平台、同胞/单倍体供者或错配无关供者场景。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "虽有新的随机II期数据，但未证明乌司奴单抗优于安慰剂，不构成支持其用于GVHD预防的新增循证证据。",
+"key_points": [
+"随机II期、安慰剂对照，计划入组116例",
+"6个月II–IV级急性GVHD-free survival：OR 0.64（80% CI 0.35–1.12，p=0.12），未达显著",
+"结果为信号探索性，不能改写标准GVHD预防实践"
+],
+"limitations": [
+"主要终点未达统计学显著，80% CI较宽",
+"II期试验仅用于支持后续III期开发，不能直接外推",
+"不适用于PTCY平台、同胞/单倍体供者或错配无关供者场景"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "随机、安慰剂对照II期设计合理，但采用80% CI且主要终点未达显著，方法学强度有限。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "主要终点p=0.12，置信区间宽且跨1，结果不确定性高。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "阴性II期结果不足以影响GVHD预防临床实践。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "仅提供探索性信号，未新增支持乌司奴单抗预防GVHD的确定性证据。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "人群限定于无关供者HCT，且作者明确不能外推至PTCY、同胞/单倍体或错配无关供者。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "疗效信号未达显著，安全性数据未在摘要中充分呈现，获益风险尚不明确。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T20:11:05Z"
+}
+},
+"ced19e8ac778": {
+"hash": "04257d109ed56824",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "TEVAR术中接受纳洛酮持续输注患者使用氯胺酮的II期研究",
+"summary_zh": "该II期试验在21例接受胸主动脉腔内修复（TEVAR）并接受纳洛酮持续输注（NCI）的患者中，评估低剂量亚解离性氯胺酮减少阿片类用药及镇痛的效果。已报告的主要终点为48小时累积阿片剂量，标准治疗组为33 mg口服吗啡当量（26.9–39.1），氯胺酮组为14.7 mg（8.6–20.8）。结果提示氯胺酮可能减少阿片用量，但样本量小且缺乏正式统计分析。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点数值已报告，方向提示氯胺酮减少阿片用量，但无p值或组间分析，统计不确定性和临床意义仍需完整结果确认。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "单中心、小样本（21例）II期探索性试验，主要终点虽有数值差异但缺乏正式统计检验，仅能作为假设生成。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了TEVAR+NCI场景下氯胺酮减少阿片用量的早期线索，但样本小、无正式分析，尚不能视为新增确定性证据。",
+"key_points": [
+"21例TEVAR接受NCI患者，II期探索性研究",
+"48小时累积阿片剂量：氯胺酮组14.7 vs 标准治疗组33 mg口服吗啡当量",
+"数值差异提示阿片节省效应，但无正式统计检验"
+],
+"limitations": [
+"样本量仅21例，统计效能有限",
+"未报告组间p值或正式分析结果",
+"单中心、特定TEVAR+NCI场景，外推性受限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "II期小样本试验，虽有随机分组但缺乏正式组间统计分析，方法学强度有限。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "无p值和置信区间，无法判断差异是否由随机误差造成。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "若确认可减少阿片用量有临床价值，但当前证据不足以改变实践。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提供特定手术场景的早期线索，增量有限。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "仅适用于TEVAR并接受NCI的特定人群，外推性窄。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "数值上阿片用量降低，低剂量氯胺酮安全性总体可接受，但需完整安全性数据确认。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T20:11:05Z"
+}
+},
+"ce6c2fb7b14e": {
+"hash": "59fdb2d726f531cd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Eliglustat联合或不联合Imiglucerase治疗儿童1型和3型戈谢病的III期研究（ELIKIDS）",
+"summary_zh": "该III期研究在57例2至<18岁1型或3型戈谢病患儿中评估 eliglustat 的安全性与药代动力学，并次要评估疗效和生活质量。已报告结果包括治疗中出现严重不良事件（TESAEs）例数、抗 imiglucerase 抗体及 CYP2D6 快代谢者 eliglustat Cmax。研究填补了儿童人群的安全性与PK数据空白，但样本量小且以描述性结果为主。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要安全性/PK终点已有具体数值，但属于小样本描述性结果，缺乏对照疗效比较和正式统计推断，结论明确性有限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "III期儿童研究填补了 eliglustat 在儿科戈谢病中的安全性与PK证据空白，可能支持儿科用药信息，但样本量小、以描述性终点为主。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了儿童戈谢病患者 eliglustat 安全性与PK数据，属于既往证据较少的儿科人群增量证据。",
+"key_points": [
+"57例2至<18岁1型或3型戈谢病患儿",
+"主要终点为安全性与药代动力学，报告TESAEs及CYP2D6快代谢者Cmax",
+"未检测到抗 imiglucerase IgE/IgG 抗体；为儿科用药提供增量安全性数据"
+],
+"limitations": [
+"样本量小（57例），结果以描述性为主",
+"缺乏与标准酶替代治疗的对照疗效比较",
+"主要终点为安全性与PK，不能直接证明临床疗效优势"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "III期标签但样本量小，队列设计以安全性和PK描述为主，方法学强度中等。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "有具体安全性和PK数值，但缺乏正式统计比较，确定性中等。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "可为儿童戈谢病 eliglustat 用药提供安全性/PK参考，但不足以改变主要治疗选择。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "补充了儿科人群数据，属于增量证据。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "直接针对2至<18岁1型/3型戈谢病患儿，适用人群明确。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "报告了TESAEs且未检测到抗 imiglucerase 抗体，但样本小，长期获益风险仍需更多数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T20:11:05Z"
+}
+},
+"ce69690adff6": {
+"hash": "f9fa6f8bc9db254e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "口服Deucrictibant软胶囊用于遗传性血管性水肿青少年和成人急性发作按需治疗的III期研究",
+"summary_zh": "该III期、多中心、随机、双盲、安慰剂对照、两周期交叉研究在134例≥12至≤75岁1型、2型或3型遗传性血管性水肿患者中，评估口服 deucrictibant 按需治疗急性发作的疗效与安全性。主要终点为12小时内患者总体印象变化（PGI-C）评估的症状缓解起始时间，deucrictibant 20 mg组为1.28小时，安慰剂组为5.82小时，p<0.0001。结果支持口服 deucrictibant 作为按需治疗选择，但完整安全性和长期数据仍需全文确认。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点结果具体、方向明确且p<0.0001，随机双盲安慰剂对照交叉设计支持症状缓解起始时间显著缩短。",
+"evidence_value_level": "high",
+"evidence_value_score": 80,
+"evidence_value_reason_zh": "III期随机双盲安慰剂对照交叉研究，样本量134例，主要终点高度显著，可能影响遗传性血管性水肿急性发作的按需治疗选择；但尚需完整安全性和长期数据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了口服 deucrictibant 按需治疗遗传性血管性水肿急性发作的III期随机对照证据，属于新增循证证据。",
+"key_points": [
+"III期随机双盲安慰剂对照交叉研究，134例遗传性血管性水肿患者",
+"症状缓解起始时间：deucrictibant 20 mg组1.28小时 vs 安慰剂组5.82小时，p<0.0001",
+"口服按需治疗可能成为现有注射类按需治疗的新选择"
+],
+"limitations": [
+"交叉设计可能引入周期效应，需完整结果确认",
+"摘要未充分呈现安全性、亚组及长期随访数据",
+"部分患者使用长期预防用药，需评估与预防治疗的交互影响"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "III期随机双盲安慰剂对照交叉设计，样本量134例，主要终点客观且统计学显著。"
+},
+"certainty_of_evidence": {
+"score": 80.0,
+"reason": "主要终点p<0.0001，组间差异大，证据确定性较高。"
+},
+"clinical_impact": {
+"score": 80.0,
+"reason": "口服按需治疗若获批可能改变遗传性血管性水肿急性发作的治疗选择。"
+},
+"incremental_value": {
+"score": 80.0,
+"reason": "新增III期随机对照证据，支持口服 deucrictibant 的按需治疗定位。"
+},
+"applicability": {
+"score": 75.0,
+"reason": "覆盖≥12至≤75岁1型、2型或3型患者，适用人群较广，但需真实世界数据验证。"
+},
+"benefit_risk": {
+"score": 70.0,
+"reason": "疗效显著，但完整安全性数据和长期风险尚未在摘要中充分呈现。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T20:11:05Z"
 }
 }
 }
