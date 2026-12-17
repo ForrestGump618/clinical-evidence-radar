@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T23:20:35Z",
+"updated_at": "2026-12-17T23:41:08Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -19549,6 +19549,391 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T23:20:35Z"
+}
+},
+"ce9e5661f029": {
+"hash": "fd939d3f86955bc4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "【评论】2026年 Wakley 奖：学会归属感",
+"summary_zh": "这是《柳叶刀》Wakley 奖征文活动的一则评论/征稿说明，主题为医学生涯中的一次成长性学习经历，即面临哪些挑战、谁提供了帮助、如何获得智慧。全文未包含任何研究设计、样本数据或临床结局，属于叙事性人文栏目内容。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该条目为征文公告与人文评论，无临床研究问题、无结果或推荐，也不存在可供判断的结论，因此无法给出明确的临床结果或推荐。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "不属于临床研究或循证证据类型（非试验、非系统评价、非指南），对疾病诊疗决策无直接证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "为医学人文征文说明，未提供任何新的临床或流行病学数据。",
+"key_points": [
+"《柳叶刀》Wakley 奖征文评论，主题为医学生涯中的成长性学习经历。",
+"无研究设计、无数据、无临床结论。",
+"属于期刊人文栏目，不是循证证据来源。"
+],
+"limitations": [
+"非临床研究，不含任何可评估的疗效/安全性数据。",
+"仅有栏目说明性文字，无摘要、方法或结果信息。",
+"不可作为任何诊疗或指南推荐的依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文本，无方法学可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无证据产出，无法评估确定性。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅涉及医学教育与职业成长话题，对临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "未新增任何循证医学证据。"
+},
+"applicability": {
+"score": null,
+"reason": "不涉及具体人群或干预，适用性不适用。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T23:40:56Z"
+}
+},
+"ce500acd1766": {
+"hash": "b3487ad373943105",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "减重过程中保留肌肉量：肥胖药物治疗的新时代？",
+"summary_zh": "该条目为《柳叶刀》评论文章，题名为减重期间肌肉量保留与新型肥胖药物治疗的关系。可见摘要仅有一段背景性表述，指出肥胖是需要个体化行为干预、药物和手术联合并逐步升级治疗的慢性病。文中未呈现具体研究数据、比较结果或推荐意见。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "所给文本仅为评论的开篇背景句，未包含可据以判断的结果、效应量或明确主张，结论与推荐不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "评论观点类文章，且可获取文本未含任何原始数据或系统评价结果，无法构成新的循证证据；其潜在价值在于提示身体成分（肌肉量）作为减重治疗结局的重要性，但目前无可量化信息支撑。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文本中未提供新试验或汇总数据，仅提出问题与讨论框架，不构成新增循证证据。",
+"key_points": [
+"评论文章，讨论肥胖药物治疗时代减重过程中肌肉量保留的问题。",
+"可见文本仅有一段背景陈述，无数据、无结论、无推荐。",
+"提示身体成分可能应作为减重治疗的关注终点，但需原始研究支持。"
+],
+"limitations": [
+"仅有评论性开篇文字，无研究设计、样本量或结果。",
+"评论观点不等同于同行评议的原始研究证据或指南推荐。",
+"无法评估对具体人群（如老年人、肌少症风险者）的适用性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "叙述性评论，无系统检索或方法学描述，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据支撑，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "仅提出减重中肌肉量保留这一关注点，未提供可改变实践的量化依据。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "作为学术讨论提示研究方向，但未提供相较既有证据的增量数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未指明人群、干预或场景，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及具体干预与安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T23:40:56Z"
+}
+},
+"ce941f209e75": {
+"hash": "672723094e3b5b25",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "为何军队医疗体系拒绝提供肝肿瘤新疗法 histotripsy",
+"summary_zh": "NPR 报道称，FDA 已批准一种用高频声波液化肝肿瘤的无创操作 histotripsy，但一名希望接受该治疗的患者被军队医疗项目拒绝。报道以个案与支付/覆盖政策为主线，未提供组织碎化术的疗效、安全性数据或与既有局部治疗的头对头比较。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报道所陈述的事实（FDA 已批准、某患者被拒付）本身较明确，但涉及的是覆盖与可及性问题；并非疗效与推荐结论，因此临床意义上的明确性有限。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属媒体新闻报道（且平台被标注为非研究类型），以单一个案与支付方决策为主，未呈现原始试验数据、对照或结局指标，不能作为疗效评估或指南推荐依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文中无新增临床数据；FDA 批准属既有监管事实，拒绝支付为政策个案，均不构成新的循证医学证据。",
+"key_points": [
+"报道称 FDA 已批准 histotripsy，一种用高频声波液化肝肿瘤的无创操作。",
+"军队医疗项目对该患者拒绝提供该治疗；报道重点在于可及性与支付政策。",
+"全文未提供疗效、安全性或与其他局部治疗的比较数据。"
+],
+"limitations": [
+"新闻报道与个案叙述，非同行评议研究，缺乏疗效与安全性数据。",
+"未说明被拒付的具体标准与证据依据，覆盖决策背景信息有限。",
+"结论仅适用于美国特定医疗支付体系，外推性受限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 10.0,
+"reason": "新闻个案报道，无研究设计、样本或对照。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅有监管批准与个案经历的事实陈述，无结局数据支撑确定性。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "可能影响对支付可及性议题的关注，但不直接影响临床疗效决策。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "未提供新数据，仅转述批准与覆盖事件。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "仅针对美国军队医疗项目的覆盖情形，对其他体系外推性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效或不良反应数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T23:40:56Z"
+}
+},
+"ce4ef7b57b80": {
+"hash": "b14f717356193eca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：FDA 批准诺和诺德下一代减重药物 CagriSema（Glemway）",
+"summary_zh": "STAT 报道称，诺和诺德的每周注射药物 CagriSema（司美格鲁肽 + 卡格列肽，靶向 amylin 通路）获美国 FDA 批准，商品名 Glemway，将于一月初上市。报道强调其在肥胖市场中竞争定位，属于产业新闻；可见文本未披露支撑批准的关键试验设计、减重幅度或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管批准这一事件本身明确（药物、适应症方向、剂型、商品名与上市时间），但文中对实际疗效与安全性结果没有说明，故临床层面的结果明确性只有中等。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "作为产业新闻，可确认一项新的治疗选择已获监管批准，具有一定临床可及性意义；但文本未呈现任何原始试验数据，且批准通常已在此前会议与期刊中报道，因此本次报道本身的证据增量有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "监管批准反映审评机构已审阅试验数据，但本条报道未列出任何数据、对照组或效应量，无法据此判断是否为新增循证证据；其价值更偏向可及性与监管信息，而非新增证据本身。",
+"key_points": [
+"CagriSema 为司美格鲁肽（GLP-1）与卡格列肽（amylin 通路）的每周一次组合注射剂，商品名 Glemway。",
+"据称是首个靶向 amylin 激素的已上市肥胖药物，计划一月初上市。",
+"报道未列出关键试验设计、减重效应量或安全性数据。"
+],
+"limitations": [
+"产业/新闻资讯（药企竞争视角），非同行评议原始研究报告。",
+"摘要中无具体疗效与安全性数据，无法评估临床获益幅度与风险谱。",
+"支付方覆盖、长期结局与停药后体重反弹等信息缺失。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 15.0,
+"reason": "新闻报道，无研究方法或数据来源描述。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "FDA 批准为高可信度的监管事实，但效果不确定性与证据细节未呈现。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "新型组合疗法可及可能影响肥胖治疗选择，但缺数据难以判断其相对位置。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "提供了新获批组合作为治疗选项的信息，但未带来相比已报道试验的增量数据。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "适用于美国市场的肥胖成人治疗场景；具体人群与医保准入未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与不良反应数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T23:40:56Z"
+}
+},
+"cea49a4d7eea": {
+"hash": "833415a0638e1882",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：特朗普政府将收紧服务性传播疾病与结核病患者的诊所的340B资格",
+"summary_zh": "STAT News 报道，特朗普政府计划收紧联邦340B药品折扣项目对部分性传播疾病（STD）和结核病诊所的资格，依据是HRSA审计发现部分机构采购了与STD/结核病无关的大量药品，或未实际提供相关预防/治疗。报道引用HRSA管理员的表态，强调防止欺诈、浪费和滥用，但未提供审计数据、受影响机构数量或政策实施细节。该内容属于政策新闻，不是临床研究结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "政策方向和审计发现的性质较明确，但缺少具体审计数据、资格收紧标准、生效时间及对患者用药可及性的量化影响，尚不足以形成可操作的实践结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "这是政策新闻而非同行评议研究，未报告研究设计、样本、结局或统计结果，不能作为疗效或临床实践证据；仅能作为政策环境线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报道不提供新的临床或流行病学证据，也未相对于既有标准治疗或指南新增证据；其价值在于提示支付/准入政策变化风险，而非循证医学证据增量。",
+"key_points": [
+"HRSA审计认为部分STD/结核病诊所在340B项目中使用与适应症无关的采购，构成政策收紧依据。",
+"报道未给出审计样本量、涉及机构数、节省金额或患者可及性影响。",
+"属于政策/监管新闻，不能当作临床疗效或安全性证据。"
+],
+"limitations": [
+"仅有新闻摘要，缺少HRSA审计报告原文、数据与统计方法。",
+"未提供政策实施细则、生效时间及对患者药品可及性的量化评估。",
+"媒体报道非同行评议来源，不能替代正式政策文本或研究证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性新闻报道，无研究设计、样本或统计方法可供评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "政策事实方向可辨，但审计证据与政策细节未披露，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "可能影响部分诊所的340B采购与患者用药可及性，但报道未量化临床影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "不增加临床疗效或安全性证据，仅提示政策环境变化。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "仅适用于美国340B项目相关诊所与支付政策场景，外推性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供患者结局或风险-获益数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T23:41:08Z"
+}
+},
+"ce85d359f8c7": {
+"hash": "8df381ce1c8e22e8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "REFLEX实现靶向mRNA捕获并大规模解析细胞状态",
+"summary_zh": "Nature Methods 在线发表的方法学论文介绍 REFLEX，可在多组学细胞状态分析的同时，对靶mRNA序列（包括配对链T细胞受体、体细胞突变和剪接异构体）进行定性评估。摘要称其规模显著高于现有金标准方法，但未给出具体通量、准确性或临床验证数据。属于技术方法学进展，尚非临床实践证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方法的目标与优势表述清楚，但摘要未提供具体性能数据、对照方法、样本类型或验证结果，读者无法判断其实际性能边界。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属于Nature Methods方法学论文，可能推动免疫学与单细胞多组学研究，但摘要无临床结局或诊断准确性数据，对临床实践的直接证据价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究新增了方法学能力证据，可能改变研究工具选择；但相对于临床标准治疗或指南证据，尚无增量临床证据。",
+"key_points": [
+"REFLEX将靶mRNA序列定性评估与细胞状态多组学分析结合。",
+"摘要称其通量显著高于现有金标准，但未提供具体量化指标。",
+"属于方法学/技术进展，临床转化与验证尚待完成。"
+],
+"limitations": [
+"仅有摘要，缺少完整方法、对照设置、性能参数与复现性信息。",
+"未报告临床样本验证或对诊断/治疗决策的影响。",
+"方法学论文不能直接等同于临床有效性或指南推荐证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "摘要提示方法设计有新意且对照金标准，但缺少具体实验设计、样本量与统计细节，难以完整评估。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "仅有摘要层面的性能主张，缺少数值化结果与独立验证，证据确定性有限。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "目前主要影响基础/转化研究工具，尚无临床结局或诊疗路径影响数据。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "在靶mRNA捕获与多组学整合方面具有方法学增量，但临床增量未确立。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用于免疫学研究和细胞状态解析，临床实验室普及性与可及性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及患者干预或临床风险-获益评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T23:41:08Z"
+}
+},
+"ce534bad753c": {
+"hash": "be96512b5a10e4ab",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "合理设计的嵌合HIV-1包膜三聚体可同时激活不同广谱中和抗体谱系",
+"summary_zh": "Cell Reports 论文报告，Zhang、Singh等采用结构导向方法设计嵌合HIV-1 Env三聚体，在体外和体内均可同时结合并激活不同的广谱中和抗体（bNAb）前体。作者认为这些嵌合体可能作为HIV-1疫苗的有效启动免疫原，但目前仍属早期临床前免疫原设计研究。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究目标、设计策略和主要体外/体内活性表述较清楚，但摘要未给出具体免疫原性滴度、动物模型细节、保护性结局或人体数据。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属于早期临床前疫苗免疫原设计研究，可支持后续研发假设，但尚无人体免疫原性、保护效力或安全性数据，对临床实践影响有限。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在HIV疫苗免疫原设计领域提供了新的结构导向候选分子及体外/体内激活bNAb前体的证据，属于早期新增研究证据；但未达到改变临床实践或指南的证据层级。",
+"key_points": [
+"结构导向设计的嵌合Env三聚体可同时激活不同bNAb前体谱系。",
+"研究在体外和体内展示活性，提示其可能作为HIV疫苗启动免疫原。",
+"尚属临床前探索，缺少人体免疫原性与保护效力数据。"
+],
+"limitations": [
+"仅有摘要，缺少动物模型种类、样本量、免疫原性滴度和统计结果。",
+"未报告安全性、持久性、交叉反应性或攻毒保护数据。",
+"临床前候选免疫原不能直接推导为人体有效性或临床推荐。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "摘要显示结构导向设计与体外/体内验证，但缺少完整实验设计、样本量与对照细节，无法充分评估。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "早期临床前数据且仅有摘要，结果可重复性与人体相关性不确定。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "目前无人体数据，对临床疫苗实践尚无直接影晌。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "为HIV疫苗启动免疫原设计提供新的候选策略，但距离临床证据仍有较大距离。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "仅适用于HIV疫苗研发场景，且人体适用性、剂量与安全性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供人体安全性或风险-获益数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T23:41:08Z"
 }
 }
 }
