@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T16:01:49Z",
+"updated_at": "2026-12-17T16:21:09Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17022,6 +17022,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T16:01:39Z"
+}
+},
+"ce306e3a9d07": {
+"hash": "d2f44655003aa1d4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "获J&J支持的Airfield以2.85亿美元启动，并引进来自中国的肺病药物",
+"summary_zh": "这是一则产业融资资讯：Airfield获得2.85亿美元融资（J&J参与支持），并从中国引进一款肺病在研药物，瞄准COPD治疗赛道。该报道未提供任何临床前或临床疗效、安全性数据，也未说明药物具体机制、研发阶段或试验设计。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有融资规模、投资方与管线来源的新闻性描述，缺乏药物身份、研发阶段和任何疗效/安全性结果，无法判断其临床结果或推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属药企/产业资讯（drug_news），内容为融资与管线引进，不含研究设计、样本量或结果数据，不能作为循证医学证据；循证价值仅为提示值得关注的早期研发线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "融资事件与管线引进本身不构成相对于现有COPD标准治疗的新增循证证据，未报道任何试验数据或监管批准。",
+"key_points": [
+"Airfield完成2.85亿美元融资，J&J参与支持",
+"从中国引进一款肺病在研药物，方向为COPD",
+"报道无任何临床或临床前数据、无药物机制与研发阶段细节"
+],
+"limitations": [
+"仅有新闻摘要，缺少药物名称、靶点、研发阶段与试验设计信息",
+"无疗效或安全性结果，无法评估获益风险",
+"产业融资新闻属二手线索，不等同于同行评议数据或监管批准文件"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "不存在可评估的研究设计、样本量或统计方法信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "无临床终点或安全性数据，对当前COPD临床实践几乎没有直接影响，仅为早期管线信号。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "融资与许可引进不构成相对于现有标准治疗的增量循证证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露药物机制、适应人群与研发阶段，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T16:21:09Z"
 }
 }
 }
