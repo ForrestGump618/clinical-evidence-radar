@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T19:41:06Z",
+"updated_at": "2026-12-17T19:53:16Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17957,6 +17957,718 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T19:41:06Z"
+}
+},
+"cee144f5a256": {
+"hash": "0e47af6f56b62d05",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "PETIL：预测膀胱癌过继细胞免疫治疗中肿瘤浸润淋巴细胞（TIL）扩增的机器学习模型",
+"summary_zh": "该研究基于Moffitt癌症中心回顾性膀胱癌患者数据，开发PETIL机器学习模型（随机森林筛选特征+SVM分类+MCC调整不平衡数据阈值），用人口学、临床和标本相关特征预测切除标本能否成功扩增TIL。测试队列AUC为0.740，作者认为对中等样本量数据性能良好。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出明确的主要指标（测试队列AUC=0.740）和建模流程，但未报告训练/测试样本量、事件率、校准度、置信区间及外部验证，结果可理解但不完整。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属单中心回顾性预测模型开发，仅有内部训练/测试拆分，AUC 0.74为中等区分度，缺乏前瞻性或外部队列验证，也未证明基于该模型筛选能改善ACT-TIL的临床结局。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了TIL扩增预测的新计算工具线索，但尚未在独立人群验证，也未与既有临床筛选流程比较，不能视为已确立的新循证证据。",
+"key_points": [
+"单中心回顾性数据，随机森林筛选最小特征集+SVM分类，AUC=0.740",
+"目标是提前识别TIL无法扩增的标本，以减少无效的放疗/费用负担",
+"缺少样本量、校准度与外部验证信息"
+],
+"limitations": [
+"仅单中心、回顾性、内部拆分，无外部或前瞻性验证",
+"摘要未报告样本量、事件率、AUC置信区间与决策曲线等临床效用指标",
+"摘要信息有限，未经完整全文核验前不能作为患者筛选依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "建模流程（特征筛选、超参数优化、不平衡阈值调整）报告较规范，但为单中心回顾性数据、无外部验证、样本量未披露。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "仅有内部测试AUC一项指标，无校准与置信区间，确定性有限。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "潜在用途为患者选择，但未证明可改变治疗决策或改善结局。"
+},
+"incremental_value": {
+"score": 42.0,
+"reason": "TIL扩增预测工具较少见具新意，但相较现有经验性筛选的增量价值未验证。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "依赖特定中心标本处理与TIL扩增流程，能否外推到其他实验室未知。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "假阴性可能使本可获益患者被错误排除，摘要未评估误分类的临床后果。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:52:08Z"
+}
+},
+"cedcc59d99bd": {
+"hash": "6f91101d8a3ec757",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "赞比亚预测流产、死产和新生儿死亡的机器学习算法",
+"summary_zh": "基于PREEMI前瞻性研究（n=10,596，赞比亚卢萨卡）的妊娠与分娩数据，使用TabPFN表格数据模型，以低资源环境下常规产前和分娩期临床变量预测流产、死产和新生儿死亡。摘要仅描述目的与数据来源，未给出任何模型性能或预测因子结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要被截断，仅有研究设计与数据来源，缺少任何效能指标（AUC、校准度、敏感度等）与预测因子结果，无法判断结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "研究设计（前瞻性队列、样本量约1万）具备基础，但公开信息中无结果数据，无法评估模型性能、验证方式与临床可用性，当前证据价值不足。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在撒哈拉以南非洲地区基于常规临床数据构建此类预测模型可能有增量价值，但在结果未发布前无法判断是否新增证据。",
+"key_points": [
+"前瞻性队列来源（PREEMI，n=10,596），数据来自赞比亚单一城市",
+"使用TabPFN表格模型，预测流产、死产与新生儿死亡",
+"摘要未报告任何模型性能结果"
+],
+"limitations": [
+"公开摘要无结果数据，无法评价判别度与校准度",
+"单一国家/城市人群，与其他低资源地区的外推性未知",
+"仅依据注册摘要评估，未见同行评议全文的完整验证细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "前瞻性数据、样本量较大，但摘要未说明缺失值处理、类别不平衡、训练/验证划分或校准评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何效能结果，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果与临床效用数据，无法判断对围产期风险管理的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "结果未知，无法与既有低资源地区围产期风险预测工具比较增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "使用低资源环境下常规产前与分娩临床变量，若模型可用则落地门槛较低。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无阈值与假阳性/假阴性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:52:08Z"
+}
+},
+"ced6fac43db6": {
+"hash": "fa1be8c52a0e0b7b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "烟草烟雾通过改变体细胞选择与上位性影响肺腺癌演化轨迹",
+"summary_zh": "该计算研究估计了吸烟者与不吸烟者肺腺癌（ES-/NS-LUAD）21个驱动基因的背景突变率、体细胞选择及选择性上位性。结果显示突变率升高不能单独解释变异频率差异：KRAS、KEAP1、STK11在ES-LUAD中选择更强，EGFR、PIK3CA、SMAD4在NS-LUAD中选择更强，EGFR突变在NS-LUAD中伴EMT上调，并首次系统量化高于成对的高阶上位性。",
+"clarity_level": "clear",
+"clarity_reason_zh": "结论性表述明确（哪些基因在吸烟/不吸烟者中选择更强、上位性呈暴露背景依赖），但属计算推断，无临床终点或治疗结局验证。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属肿瘤演化建模的基础研究，提出了可检验的机制假说与治疗反应预测方向，但无患者临床结局、无前瞻验证，不构成改变临床实践的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "提供了新的机制性/进化生物学认识，但未产生可改变现行诊疗或筛查策略的临床循证证据。",
+"key_points": [
+"分离了烟草的致突变效应与选择效应，二者共同塑造驱动基因谱",
+"EGFR突变在从不吸烟者中伴随EMT上调，为暴露史依赖的功能后果",
+"首次系统量化高阶（超成对）上位性，提示基因互作具背景依赖性"
+],
+"limitations": [
+"纯计算/统计学推断，依赖模型假设与输入突变谱的准确性",
+"无独立临床队列验证其对靶向治疗疗效的预测能力",
+"摘要未说明样本来源与规模，机制结论需实验验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 58.0,
+"reason": "对突变率、选择和上位性进行量化建模并区分致突变与选择效应，方法有创新，但摘要未提供样本规模、数据来源与模型稳健性检验。"
+},
+"certainty_of_evidence": {
+"score": 38.0,
+"reason": "为统计推断与模型结果，缺乏实验或临床数据的独立验证。"
+},
+"clinical_impact": {
+"score": 22.0,
+"reason": "目前仅为机制解释，距离影响治疗选择或指南推荐尚远。"
+},
+"incremental_value": {
+"score": 48.0,
+"reason": "对烟草暴露相关选择压力和上位性的量化具有概念新意，但未直接增量于既有临床证据体系。"
+},
+"applicability": {
+"score": 28.0,
+"reason": "尚不能转化为可直接使用的患者分层或用药决策工具。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预，无获益风险相关数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:52:08Z"
+}
+},
+"cec88258c4b4": {
+"hash": "dcffc361a471be5c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "结核分枝杆菌感染的M2样巨噬细胞MHC-II膜定位受限，限制CD4+ T细胞活化",
+"summary_zh": "该体外机制研究显示，Mtb感染的M2样人单核来源及肺泡巨噬细胞富集IL-10与I型IFN信号基因（IL10RA、HERC5），新合成MHC-II向质膜的补充受损；中和IL-10或敲低HERC5可恢复表面MHC-II并显著增强MHC-II依赖的记忆CD4+ T细胞活化。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要实验结果与干预效应表述清晰，但摘要末尾被截断，最终结论与应用方向不完整。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "为体外细胞与分子机制研究（RNA-seq、显微成像、流式、IL-10/HERC5干预），揭示免疫逃逸通路，但无动物模型或临床结局数据，属早期探索性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "增加了对结核免疫逃逸机制的认识并提示宿主导向干预靶点，但尚未形成临床可用的循证证据或治疗推荐。",
+"key_points": [
+"Mtb感染M2样巨噬细胞中IL-10与I型IFN信号富集，并伴随MHC-II膜补充受阻",
+"中和IL-10或敲低HERC5可恢复表面MHC-II并增强记忆CD4+ T细胞活化",
+"为宿主导向治疗或疫苗策略提供了潜在分子靶点"
+],
+"limitations": [
+"仅体外细胞模型，未报告动物模型或人体验证",
+"摘要末尾截断，关键结论与定量数据不完整",
+"机制尚未证明与临床结核感染结局或治疗反应相关"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "结合转录组、荧光显微与流式，并用IL-10中和与HERC5敲低进行功能验证，设计较完整但限于体外系统。"
+},
+"certainty_of_evidence": {
+"score": 32.0,
+"reason": "体外机制的因果链条清晰，但缺体内模型与人类队列验证，结论确定性有限。"
+},
+"clinical_impact": {
+"score": 22.0,
+"reason": "仅限于机制层面，尚无干预性研究提示可改变结核治疗或疫苗策略。"
+},
+"incremental_value": {
+"score": 48.0,
+"reason": "对M2样巨噬细胞MHC-II转运受阻的分子解释及HERC5/IL-10靶点属新机制增量，但非临床证据增量。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "离临床处方或人群筛查应用距离较远，需更多转化研究。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及人体干预，无获益风险可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:52:08Z"
+}
+},
+"cec4b5b7d98b": {
+"hash": "dd117aab8df1da22",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "腰围和腰高比与体重指数对比及78种疾病和多病共存风险：一项带重复验证的队列研究",
+"summary_zh": "基于UK Biobank 495,911名成人（平均随访13.7年），采用校正多因素的Cox模型比较BMI、腰围（WC）与腰高比（WHtR）定义的肥胖与78种新发疾病、多病共存和死亡的关系，并在Whitehall队列（7,973人，随访28.6年）中重复验证。WHtR定义的肥胖关联通常最强，但按人群归因分值（PAF）比较，WC和WHtR相较BMI对死亡的PAF仅高0.18和0.19个百分点，且PAF的明显增益仅见于BMI 25–29.9人群。作者结论倾向于在人群层面BMI并未被明显超越。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要比较方向、效应量（PAF差0.18–0.19个百分点）及外部重复验证表述清楚，但摘要在观察性设计局限性句处被截断，缺少完整的统计学细节（如PAF置信区间、多重比较处理）。",
+"evidence_value_level": "high",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "超大样本前瞻性队列、78个结局、多因素校正并外部队列重复，对“是否应以WC/WHtR替代BMI”这一政策性问题提供了较稳健的人群层面比较证据；但为观察性设计，不能推及因果，且增量表现为百分比点位级差异。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "既往指南多基于WC/WHtR优于BMI的假设性论证，本研究首次在近50万人、78种结局及重复队列中以PAF量化比较，提示BMI在人群层面的差距很小、增益限于超重区间，属于对既有争议的新增直接比较证据。",
+"key_points": [
+"WHtR定义的肥胖与多数结局的关联强度最高，WC次之，BMI相对最弱（骨关节炎等例外）",
+"人群层面PAF差异极小：WC与WHtR对死亡的PAF仅比BMI高0.18/0.19个百分点",
+"PAF的实质增益主要集中于BMI 25–29.9人群，结果在Whitehall队列重复"
+],
+"limitations": [
+"观察性设计，残留混杂与反向因果无法排除，摘要中的局限性说明被截断",
+"暴露为基线单次测量，未反映体重/腰围长期变化",
+"两队列均为英国人群，对亚洲等高BMI风险不同体脂分布人群的外推性未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 78.0,
+"reason": "大型前瞻性队列、多因素校正、78个结局系统评估并含外部队列重复，方法学在观察性研究中属较强，但缺少摘要中完整的敏感性分析与PAF不确定性描述。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "关联估计精确度高且可重复，但观察性设计决定因果确定性有限，且摘要未报告PAF的置信区间。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "结果更可能用于修正“WHtR必然优于BMI”的宣教与筛查建议，对个体化风险分层的直接影响有限。"
+},
+"incremental_value": {
+"score": 68.0,
+"reason": "直接比较三种肥胖测量指标在人群归因层面的差异，填补了既往多依赖单一指标研究的空白。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "英国大型队列与重复队列支持在中高收入人群筛查场景应用；亚洲及其他体脂分布不同人群适用性未验证。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "三项指标均为无创、低成本测量，实施风险极低；主要风险在于用WC/WHtR替代BMI可能带来额外操作负担而收益微小。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:52:26Z"
+}
+},
+"ceb1706bd8d0": {
+"hash": "356e5df68ca739f0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "中低收入国家AI辅助即时检测技术的开发与评估：一个适应性健康需求评估框架",
+"summary_zh": "由于全球约47%人口缺乏优质诊断服务，作者提出面向中低收入国家（LMIC）的适应性健康需求评估（HNA）框架，用于AI/机器学习等数字即时检测（POCT）工具的研发与部署。框架将产品周期划分为设计、审批、部署三大目标下的七个阶段，HNA作为贯穿各阶段的持续活动，并提供阶段特异性清单。文中以营养、感染、肿瘤作为优先示例，属方法学/框架性论述，未报告实施效果数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "框架结构（三目标、七阶段、清单）描述清楚，但摘要末尾被截断，且未提供框架有效性或应用的任何定量结果，可执行细节需查阅全文。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于概念性框架与清单建议，未报告前瞻性评估或对照数据，不能作为疗效或诊断准确性证据；其价值在于为LMIC的POCT/AI开发提供流程规范，循证层级低于实证研究。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供新的临床或诊断效能数据，也未与既有框架做头对头比较；属方法学建议，不构成相对于现有标准诊疗的新增循证证据。",
+"key_points": [
+"提出面向LMIC的适应性HNA框架，覆盖设计、审批、部署三目标下的七阶段",
+"强调HNA应贯穿产品全生命周期并配套阶段特异性清单",
+"以营养、感染、肿瘤为优先应用示例"
+],
+"limitations": [
+"框架未经实证检验，缺少信度、效度或落地效果的量化数据",
+"摘要被截断，清单内容与实施细节无法核实",
+"未报告与既有需求评估框架的比较或成本效果信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "为概念性框架论文，缺少研究设计、样本、对照或评估方案的可核查描述。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "未提供任何需验证的实证结果，结论为规范性主张而非数据支持的推断。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "可能影响POCT研发与实施的流程设计，但不直接改变任何诊疗决策。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "针对AI/ML时代更新了既有HNA思路，具方法学增量，但未证明优于现存框架。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "面向LMIC诊断可及性问题，场景贴切；缺少在不同国家卫生体系中的可行性验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，无法评估获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:52:26Z"
+}
+},
+"cea9b41f99ae": {
+"hash": "91c775abeb8a6744",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "从诱变因素到机制：肝内及其他胆管癌突变来源与选择压力的图谱构建",
+"summary_zh": "研究对1,205例肝内、肝门部及远端胆管癌肿瘤进行测序分析，在变异、基因及通路基因集层面估计体细胞突变率并建模选择压力。结果显示经典驱动基因（KRAS、BRAF、IDH1）的高效应突变与罕见强选择变异共存，识别出HMCN1–SYNE1协同突变基因对，并发现含PIK3CA、TP53、KRAS信号通路的预后网络。外源暴露相关突变特征在高致癌效应变异中富集，如黄曲霉毒素与TP53 R249S、化疗与KRAS G12R、卤代烷与SOS1 N233Y。",
+"clarity_level": "clear",
+"clarity_reason_zh": "研究样本量、分析方法（突变率估计、选择模型、突变特征归因）与主要发现表述明确，无结果截断。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "属于大样本肿瘤基因组学机制研究，方法学扎实并提示患者分层的潜在框架，但未报告与治疗决策或生存获益相关的临床验证，仍属探索性转化证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在胆管癌突变选择图谱与病因相关突变特征方面新增生物学证据，但尚无临床终点验证，能否转化为诊疗改变尚不确定。",
+"key_points": [
+"1,205例胆管癌的突变率与选择压力建模，识别经典驱动与罕见强选择变异的共存",
+"发现HMCN1–SYNE1协同基因对及PIK3CA/TP53/KRAS预后网络",
+"外源暴露相关突变特征与高致癌效应变异富集（黄曲霉毒素–TP53 R249S、化疗–KRAS G12R等）"
+],
+"limitations": [
+"无临床结局或治疗反应的前瞻性验证，预后网络需独立队列确认",
+"摘要未说明测序平台、样本来源构成及潜在的选择偏倚控制",
+"属机制/生物信息学推断，不能直接用于个体化治疗选择"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "大样本多为外显子组水平分析，采用突变率估计与选择模型，方法框架合理；摘要未报告质控、批次校正与验证策略细节。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "统计建模提示的选择信号和关联可信但为推断性，缺乏功能实验或临床验证。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "短期内不改变诊治路径，仅提出潜在分层靶点与机制假说。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "相对已有胆管癌测序研究，新增了跨变异/基因/通路的层面化选择分析和病因–突变特征对应关系。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "距临床转化较远，病因暴露分布在不同地区差异大，人群适用性未评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究不涉及治疗干预，无法评估获益-风险；相关靶向治疗尚在假说阶段。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:52:26Z"
+}
+},
+"ce7ea73e72a1": {
+"hash": "18e065d734107ac4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肯尼亚Kilifi郡麻风反应模式及WHO 2级残疾相关因素：15年监测数据回顾性分析",
+"summary_zh": "回顾肯尼亚Kilifi郡2010–2025年TIBU麻风监测数据中428例患者，描述反应类型分布并分析WHO 2级残疾的相关因素。68.0%无反应，15.4%为1型逆转反应，13.8%为2型麻风结节性红斑，2.8%反应状态未记录；病例集中于Kaloleni、Malindi、Kilifi North和Ganze。多因素logistic回归仅纳入416例反应状态有记录者，但摘要在此处被截断，未见具体校正变量与效应量。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "描述性分布与样本构成清晰，但残疾相关因素的多因素分析结果被截断，无法判断关键结论方向与效应大小。",
+"evidence_value_level": "low",
+"evidence_value_score": 33,
+"evidence_value_reason_zh": "单郡县回顾性监测数据分析、样本428例、结局记录有缺失（2.8%未记录），且核心多因素分析结果不可见；可提供地方性流行病学参考，但不足以支撑普适性临床推荐。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为肯尼亚特定郡县15年间的麻风反应模式与2级残疾提供了原先稀缺的本地监测数据，可支持区域防控与临床监测，但属本地描述性证据。",
+"key_points": [
+"428例中68.0%无反应，15.4%为1型逆转反应，13.8%为ENL",
+"病例地理分布不均，Kaloleni、Malindi等四个地区占主要份额",
+"2.8%反应状态未记录，提示监测数据完整性不足"
+],
+"limitations": [
+"回顾性监测数据，存在记录缺失与分类偏倚（反应状态2.8%未记录）",
+"摘要截断，WHO 2级残疾的多因素分析结果与置信区间不可见",
+"单郡县、样本量有限，且麻风已宣布消除背景下就诊与检测偏倚难以排除"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 38.0,
+"reason": "回顾性监测数据二次分析，采用趋势评估与logistic回归，但依赖常规登记质量、缺失数据处理与协变量选择未在摘要中说明。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "单中心地区性回顾数据且关键多因素结果缺失，估计的不确定性与外推性均有限。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "可能帮助当地改进反应监测与残疾预防路径，但不构成对全球诊疗标准的改变。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "补充了肯尼亚长期反应模式与残疾相关因素的本地证据，此前同类数据有限。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "仅适用于类似流行地区的麻风防治项目，跨地区卫生系统与病例发现方式差异会限制推广。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究为观察性描述，未评估具体干预的获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:52:26Z"
+}
+},
+"ce63974a6aa1": {
+"hash": "0256501d1d175dfc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "贝宁北部蛇咬伤中毒疾病负担：Tchaourou地区回顾性横断面研究",
+"summary_zh": "该研究依托ENABLE 1.0队列，在34个村庄对262户（3,716人）进行长达5年的回顾式家庭调查，估计回顾性蛇咬伤年发生率为398/10万人年（95%CI 278–550）。74名受害者均符合可能的蛇咬伤中毒定义（严格定义72名），其中27人（36%）有全身症状，且多数受害者在医疗机构之外；该研究还描述了受害者的求医路径及与并发症相关的因素。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "患病率和构成比等描述性结果较为明确，并给出了置信区间和聚类校正；但求医路径、并发症相关因素部分属于探索性分析，且摘要结果显示被截断，因果推断不能成立。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "在贝宁农村地区，绝大多数蛇咬伤不就医，社区人群基线数据稀缺；该研究提供了此前缺失的发生率和临床谱估计，对公共卫生和抗蛇毒血清配置有中等价值，但属于描述性流行病学研究，不能改变临床诊疗方案。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "研究提供了贝宁北部社区层面的蛇咬伤发生率与临床特征数据，填补了此前仅依赖医院就诊数据的空白，属于新增流行病学证据（并非治疗性证据）。",
+"key_points": [
+"估算年发生率为398/10万人年（95%CI 278–550），全部受害者均符合可能的蛇咬伤中毒定义，36%有全身症状。",
+"受害者中位年龄26岁、男性占55%，42%在特定活动中被咬；该研究描述了社区研究和求医路径。",
+"调查入户率99.2%，研究使用聚类校正的置信区间和Firth惩罚回归处理稀疏事件。"
+],
+"limitations": [
+"回顾性、依赖5年回忆的横断面设计，存在回忆偏倚和分母人群迁移偏倚。",
+"病例定义基于自报的局部和全身症状，缺乏抗蛇毒血清、实验室或临床记录确认。",
+"单地区（Tchaourou）农村样本，外推至贝宁其他地区或城市人群受限；摘要结果被截断。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 58.0,
+"reason": "设计规范（入户率99.2%、聚类校正CI、Firth惩罚回归处理稀疏事件），但为回顾性5年回忆调查，暴露与结局的测量误差难以避免。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "自报症状定义的病例缺乏生物学确认，且并发症相关因素为探索性分析，效应估计的确定性有限。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "不影响个体临床处置方案，但可为抗蛇毒血清储备、培训和就医障碍干预提供区域规划依据。"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "该地区缺乏社区层面负担数据，本研究填补了以医院为基础监测的盲区。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "适用于西非农村、医疗可及性差的相似人群；对城市或高就医率地区外推性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "本研究是负担描述性研究，未评估任何干预措施的获益或风险，因此不适用。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:53:03Z"
+}
+},
+"ce52d01cea8d": {
+"hash": "b458da36468cc504",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "观察过程特征与脓毒症死亡率预测的更大域偏移相关：基于MIMIC-IV与eICU-CRD的跨数据库评估",
+"summary_zh": "研究在MIMIC-IV（n=30,218）和eICU-CRD（n=31,403）中，构建符合Sepsis-3标准的成人ICU患者院内死亡预测模型，并考察测量频次等“观察过程特征”对跨中心性能下降的贡献。内部各生理变量策略的判别力优于聚合严重度评分，加入测量计数后AUROC进一步升高（0.821→0.836）；但在外部验证中，越复杂的生理表征性能下降越多，加入测量计数反而放大域偏移（ΔAUROC −0.039 vs −0.059）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "研究设计（回顾性队列、预设7种建模策略、外部验证）与关键定量结果（AUROC及外部性能变化）在摘要中明确可读；但摘要中校准斜率部分被截断。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "该研究为脓毒症预测模型跨中心泛化失败提供了可解释的机制性证据（观察过程特征属于站点特异的“捷径”），对模型开发与外部验证方法学有直接指导意义，但本研究不提供临床干预效果证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "首次在两项大型公开ICU数据库中量化测量频次等观察过程特征对跨站点性能衰减的贡献，属于方法学新增证据，而非新增疗效或治疗证据。",
+"key_points": [
+"内部验证中，使用个体化生理变量与测量计数的模型表现最好（AUROC最高0.836）。",
+"外部验证中，表征越复杂，性能下降越多；加入测量计数使域偏移加大（−0.039→−0.059）。",
+"提示可预测性中的“观察过程”是站点特异的，因此需要谨慎将其作为特征使用。"
+],
+"limitations": [
+"回顾性、基于两个公开的欧美ICU数据库，人群与记录习惯不同于其他医疗体系（包括中国）；摘要结果被截断，校准细节无法评估。",
+"未报告缺失数据处理流程、按站点分层和临床部署验证，模型尚未经前瞻性验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 72.0,
+"reason": "设计与模型规格事先设定、样本量大、包含严格外部验证；但摘要未给出缺失值处理、站点分层和校准细节，且结果被截断。"
+},
+"certainty_of_evidence": {
+"score": 62.0,
+"reason": "两项大数据库的多策略比较结果一致，支持“观察过程特征带来域偏移”的结论，但属于观察性模型研究，且仅限两个数据库。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "对开发脓毒症AI模型的机构有重要方法学影响，但暂无证据显示改用不同特征可直接改善患者结局。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "回答了此前未量化的方法学问题，会改变外部验证和特征选择实践。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "方法学结论对ICU预测模型开发具有普适性，具体数值依赖MIMIC和eICU的观测习惯，其他医疗系统需要重新评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及临床干预，模型部署层面的获益与风险未被评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:53:03Z"
+}
+},
+"ce034d5da1d5": {
+"hash": "9f48fdb0fb51f14d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "隐式运动适应与扰动检测期间运动误差解析的差异化计算机制",
+"summary_zh": "通过被试内实验和计算建模，比较隐式运动适应与显式扰动检测：参与者能对1°的外源误差（EGE）产生稳健的适应，但直到误差约4°才能可靠地报告已检测到扰动。建模显示，这种感知解离源于感觉运动系统在适应与显式检测任务中使用了不同的计算策略。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "行为学层面的结论表述清晰（1°适应 vs ~4°检测阈值），但摘要未提供样本量、效应量，也缺少模型比较的量化指标，且结果文本被截断。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "研究设计规范（被试内、结合计算建模）并支持机制性结论，但属于认知神经科学基础研究，尚无患者群体或临床终点数据，对临床实践无直接影响，可作为运动康复理论线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究属于基础机制研究，新增的是运动控制理论证据，并非相对于标准治疗或临床指南的新增循证医学证据。",
+"key_points": [
+"研究采用被试内设计与计算建模，在方法上直接对比适应和显式检测，避免了跨研究比较的混杂。",
+"研究结果显示，存在明显的感知-动作解离：1°的EGE可驱动适应，但需要约4°才能被可靠检测。",
+"建模提示适应与检测使用不同的误差解析计算策略。"
+],
+"limitations": [
+"摘要未提供样本量、统计效应量及模型拟合指标，结果被截断，无法评估稳健性。",
+"仅纳入神经典型成人的实验室伸手实验，生态学效度和临床人群（如卒中、共济失调）外推性未知。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 68.0,
+"reason": "被试内设计和显式建模结合，能够直接检验跨研究推断；但摘要缺乏样本量和模型比较细节。"
+},
+"certainty_of_evidence": {
+"score": 58.0,
+"reason": "行为学差异显著且与模型一致，但证据来自单一实验室小样本实验的可能性无法排除。"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "无患者结局或治疗相关终点，对临床决策无直接作用。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "对运动适应与扰动感知解离提供机制性新证据，属于基础科学增量。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "适用对象为实验室神经典型人群，不能直接迁移到神经康复或临床评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预性和治疗性暴露，因此不评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:53:03Z"
+}
+},
+"cec343fc6be1": {
+"hash": "cd5770fe2937941b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "疟疾细胞因子诱导记忆样NK细胞分化增强抗体依赖性功能并实现治疗性靶向",
+"summary_zh": "Dick等报告，疟疾诱导的细胞因子诱导记忆样（CIML）NK细胞中Siglec-7表达缺失，与其抗体依赖性细胞毒性和IFN-γ产生增强相关，且这一表型不同于CMV诱导的适应性NK细胞。体外培养可再现部分表型，Siglec-7阻断可增强功能，提示NK细胞治疗性应用的可能路径。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有类似研究亮点的简述性摘要，缺乏样本量、实验体系、效应量、统计结果和模型系统细节，证据无法据以判断稳健性。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于体外与机制层面的早期发现，为潜在治疗靶点提供假设，但无动物模型或人体干预数据，不能视为相对于现有疟疾治疗标准的临床证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在基础免疫学层面提出了Siglec-7作为疟疾CIML NK细胞表型及治疗靶点的新机制线索，但尚未形成可改变临床实践的循证医学证据。",
+"key_points": [
+"疟疾相关CIML NK细胞表现为Siglec-7缺失，并伴随ADCC和IFN-γ产生增强。",
+"该表型与CMV驱动的适应性NK细胞不同；体外培养可再现部分特征。",
+"Siglec-7阻断可在体外增强功能，提示潜在治疗策略。"
+],
+"limitations": [
+"仅有概述形式，缺少样本量、体外或体内实验细节以及统计信息。",
+"为体外机制研究，尚缺乏动物模型和人体临床试验验证安全性及疗效。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "摘要未报告实验设计、对照设置、样本量与统计方法，无法评估方法学强度。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "结论主要依赖体外实验，缺乏独立重复验证和体内证据。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "距离临床干预尚远，仅提供潜在靶点线索。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "基于疟疾的CIML NK细胞表型与Siglec-7轴为新的机制线索，或为基础研究增量而非临床证据增量。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适用人群尚不明确，无人体剂量、安全性和可行性数据。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及人体或体内干预，无法评估获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:53:03Z"
+}
+},
+"ceb2735fd30a": {
+"hash": "2e319cf2ffccd390",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "LTE4激活半胱氨酰白三烯受体1（CysLT1R）的分子基础",
+"summary_zh": "该文（Li等，Cell Reports）报告LTE4结合CysLT1R的正构主口袋，而LTC4/LTD4在CysLT2R上为别构结合；并提示H256^6.58位点决定激动剂与拮抗剂的效应走向。属于受体结构与信号转导的机制研究，摘要为期刊亮点式简述，未提供临床终点或治疗性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "分子层面的结论表述明确（配体结合位点与关键组氨酸残基决定激动/拮抗），但仅为一句亮点式摘要，无样本量、方法学、定量数据及临床意义说明，故结果明确性评为中等。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "基础结构药理学研究，可为CysLT1R靶向药物设计（激动/拮抗选择性）提供机制线索，但不含患者人群、临床终点或与现有哮喘标准治疗（如孟鲁司特等白三烯受体拮抗剂）的直接比较，对临床实践的即时证据价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "相对于既有哮喘标准治疗的临床证据体系，该研究未新增疗效或安全性证据；其贡献是机制层面的新知识（LTE4正构结合模式及H256^6.58对激动/拮抗结局的决定作用），可能间接影响未来药物研发，而非改写当前临床证据。",
+"key_points": [
+"LTE4以正构方式结合CysLT1R主口袋，与CysLT2R上LTC4/LTD4的别构结合模式不同。",
+"H256^6.58位点被提出为决定激动剂/拮抗剂功能结局的关键残基，提示可据此设计偏向性配体。",
+"研究定位为分子机制解析，未报告临床或体内疾病终点。"
+],
+"limitations": [
+"仅有亮点式摘要，缺少研究设计、结构解析方法（如分辨率）、样本与定量结果，难以评估方法学质量。",
+"属于基础实验研究，不能推断对哮喘患者症状、肺功能或急性发作的临床获益。",
+"未提供全文/同行评议版本细节，摘要结论需以完整论文核实；不作为处方或治疗决策依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供实验方法、结构解析技术细节、分辨率或验证实验，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "单一机制的体外/结构学研究，结论方向具体，但缺乏独立重复与定量数据（摘要中不可见），确定性有限。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "为受体-配体相互作用的基础机制，距离临床终点与处方决策较远，仅可能通过未来药物研发间接影响实践。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提出LTE4正构结合与H256^6.58功能开关的新机制知识，但属于机制增量，而非临床证据增量。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适用对象为CysLT1R/CysLT2R靶向配体的研发与药理学研究，非直接适用于哮喘等患者人群的诊疗选择。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及人体干预、疗效或不良事件数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T19:53:16Z"
 }
 }
 }
