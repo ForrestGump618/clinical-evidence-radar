@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T13:51:39Z",
+"updated_at": "2026-12-17T14:11:10Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -16062,6 +16062,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T13:51:39Z"
+}
+},
+"ce8805d50206": {
+"hash": "e868c30fa70aa4ce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Cures Collective 发起全国性运动，推动神经退行性疾病疗法随科学进展更快惠及患者",
+"summary_zh": "这是一则企业/机构新闻稿，宣布 Cures Collective 启动全国宣传倡导活动，呼吁加快神经退行性疾病治疗的研发与患者可及性。摘要仅为“PRNewswire”，未提供任何研究设计、样本量、疗效或安全性数据。属于倡导与政策传播信息，而非新增临床证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有活动宣布，未说明具体政策诉求、时间表、监管路径或任何可衡量的目标，结果与推荐完全不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "无原始试验数据、无系统评价、无监管决定引用，属倡导性公告，对临床实践的循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告任何新的临床研究结果或监管批准，只是宣布宣传活动的启动，不构成相对于现有标准治疗的新增证据。",
+"key_points": [
+"倡导组织宣布发起全国性运动，推动神经退行性疾病疗法更快速惠及患者",
+"稿件未包含任何临床研究设计、样本或疗效和安全性结果",
+"属于政策倡导与公众传播信息，而非同行评议证据"
+],
+"limitations": [
+"摘要仅标注来源通讯社，无实质内容可供评估",
+"无数据、无研究设计、无结果，无法判断任何证据效力",
+"企业或机构新闻稿属二手线索，不等同于同行评议研究报告"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究方法或研究设计，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或结果，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "宣传倡导活动本身不改变临床实践或治疗决策"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未报告新数据或监管进展，增量价值几乎为零"
+},
+"applicability": {
+"score": null,
+"reason": "未界定具体疾病亚型、人群或干预措施，适用性无法判断"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性信息，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T14:11:10Z"
+}
+},
+"ce38c969b91f": {
+"hash": "3d6ffc63d59a6cbe",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Encompass Health 与 Memorial Health 宣布在伊利诺伊州斯普林菲尔德建设 60 张床位住院康复医院",
+"summary_zh": "这是一则机构合作与设施建设公告，拟在斯普林菲尔德新建一所 60 张床位的住院康复医院。内容仅涉及服务供给与投资规划，未提供任何患者结局、康复模式比较或研究数据。属于医疗服务供给新闻，不构成循证医学证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "公告仅说明建设意向与床位规模，未披露开放时间、服务范围、人员配置或任何可评估的结局信息。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "纯属医疗设施投资与建设消息，无研究设计、无患者数据、无临床结局，对循证决策无价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未涉及任何干预效果或比较性研究结果，与现有标准治疗证据链无关，不构成新增证据。",
+"key_points": [
+"Encompass Health 与 Memorial Health 公布在伊利诺伊州斯普林菲尔德新建 60 张床位住院康复医院的计划",
+"公告未包含患者结局、康复方案比较或任何研究数据",
+"属医疗服务供给侧投资新闻，与临床证据无关"
+],
+"limitations": [
+"无研究设计、样本或结果数据",
+"未说明服务人群、支付方或可及性影响，无法评估临床意义",
+"企业新闻稿未经同行评议，不应用于疗效或诊疗判断"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据支持任何临床结论"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "建设计划短期不改变任何临床实践或指南推荐"
+},
+"incremental_value": {
+"score": 3.0,
+"reason": "与治疗疗效证据无关联，增量价值极低"
+},
+"applicability": {
+"score": null,
+"reason": "未明确目标患者人群或适用场景，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床干预与安全性数据，获益风险不可评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T14:11:10Z"
+}
+},
+"ce244cd75af6": {
+"hash": "7f8ea7409348ae98",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Exact Imaging 因前列腺癌诊断成像创新获 Frost & Sullivan 2026 全球技术领导力认可",
+"summary_zh": "这是一则企业获奖公告，Exact Imaging 因其高分辨率微超声平台、AI 辅助成像获 Frost & Sullivan 认可。稿件提及“基于证据的诊断能力”，但未提供任何敏感度、特异度、活检对照或患者结局数据。属厂商营销与第三方奖项信息，不构成新增循证证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅陈述获奖与产品特点，未给出任何可核验的诊断准确性指标或研究引用，结论明确性不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "提及微超声与 AI 成像技术，但无原始诊断准确性数据、无对照研究、无同行评议引用，仅有第三方奖项背书，循证价值不足。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "微超声用于前列腺癌诊断的既有文献已存在，本稿未报告任何新研究或新数据，因此不构成新增证据；仅能作为了解产品存在的线索。",
+"key_points": [
+"Exact Imaging 的高分辨率微超声与 AI 辅助成像平台获 Frost & Sullivan 2026 技术领导力认可",
+"稿件未提供诊断准确性（如敏感度、特异度）或与 MRI、活检对照的任何数据",
+"属企业获奖公告，非原始研究或监管批准信息"
+],
+"limitations": [
+"无研究设计、样本量或诊断准确性数据可核验",
+"奖项为第三方咨询机构评定，非同行评议或监管机构基于疗效的认定",
+"企业新闻稿属二手线索，不可作为前列腺癌诊断决策或指南依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究或数据收集方法，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "仅有奖项陈述，缺乏任何可量化结果，证据确定性极低"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "可能提示前列腺成像技术方向，但无数据说明对活检决策或患者结局的影响"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "未报告新研究或新增数据，相较于前列腺癌诊断的既有影像学证据无实质增量"
+},
+"applicability": {
+"score": 20.0,
+"reason": "提及前列腺癌诊断场景，但未说明适用人群、风险分层或使用条件"
+},
+"benefit_risk": {
+"score": 10.0,
+"reason": "声称提升精度与灵活性，但无安全性或过度诊断风险评估数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T14:11:10Z"
 }
 }
 }
