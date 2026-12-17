@@ -18,6 +18,9 @@ def is_blocked_item(item: dict[str, Any]) -> bool:
     source = str(item.get("source") or "").strip().lower()
     if source.startswith(("mdpi_", "frontiers_")):
         return True
+    doi = str(item.get("doi") or "").strip().lower().removeprefix("https://doi.org/").removeprefix("http://doi.org/")
+    if doi.startswith(("10.3390/", "10.3389/")):
+        return True
     meta = item.get("meta") or {}
     parts = [item.get("source_name"), item.get("venue"), item.get("organization"), item.get("url"),
              meta.get("feed_url"), meta.get("homepage"), meta.get("platform")]
