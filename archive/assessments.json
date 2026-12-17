@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T21:40:59Z",
+"updated_at": "2026-12-17T21:50:43Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -19219,6 +19219,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T21:40:59Z"
+}
+},
+"cea4943bb4de": {
+"hash": "bc5314ec4cef6c64",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CordenPharma 加入法国 FAR-M100 联盟，以改善脂质供应、加速 mRNA 疫苗开发",
+"summary_zh": "这是 PR Newswire 发布的一则企业新闻稿，称 CordenPharma 加入法国 FAR-M100 联盟，目标是提升 mRNA 疫苗所需脂质原料的供应能力。该消息属于产业与供应链合作公告，未包含任何临床研究设计、样本量或疗效/安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿标题与来源，未提供摘要正文、合作具体内容、监管状态或任何可评价的结果信息，无法判断其实际产出与影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于供应链/产能合作的企业公告，不含原始试验数据或临床终点，不能作为疗效或安全性证据；循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "mRNA 疫苗脂质（如可电离脂质）供应与产能建设属于制造与供应链范畴，不新增相对于现有标准治疗或既往证据的临床循证证据；若能提升产能可影响可及性，但本材料未提供可验证数据。",
+"key_points": [
+"CordenPharma 加入法国 FAR-M100 联盟，聚焦 mRNA 疫苗用脂质的供应保障",
+"消息来自企业新闻稿，未附任何研究数据或监管批准信息",
+"属产能/供应链层面的产业动态，非临床证据"
+],
+"limitations": [
+"无摘要正文，仅有标题与来源，信息严重不足",
+"新闻稿属二手线索，未经同行评议或独立验证",
+"未说明脂质品种、产能规模、时间表及对临床可及性的量化影响"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计或数据来源，非研究性材料，无法评价方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供对临床终点、可及性或用药实践的可量化影响，无法判断"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅为企业供应链合作公告，相较既往证据无临床循证增量"
+},
+"applicability": {
+"score": null,
+"reason": "未明确适用人群、地区监管或具体疫苗平台范围，无法判断适用性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及疗效或安全性数据，获益与风险均无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T21:50:43Z"
 }
 }
 }
