@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T12:10:27Z",
+"updated_at": "2026-12-17T12:20:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -14166,6 +14166,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T12:10:27Z"
+}
+},
+"ce3012f352b9": {
+"hash": "597101fd9f810dc9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Merck与Moderna推进mRNA肿瘤疫苗intismeran autogene进入膀胱癌领域",
+"summary_zh": "据Endpoints News报道，Merck与Moderna宣布其mRNA肿瘤疫苗intismeran autogene在一项中期（II期）膀胱癌试验中已达到无病生存期（DFS）主要终点的期中疗效界值。该消息来自企业公告并经媒体报道，未披露效应量、样本量、对照组设置或安全性数据。属于早期疗效信号，尚不能等同于完整同行评议结果或临床实践依据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向性结论明确（“达到期中疗效界值”），但缺少效应量、置信区间、随访时长与安全性数据，实际获益幅度不确定。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "仅为药企公告经二手媒体报道，无原始数据、无样本量与设计细节，且为II期期中分析，无法评估内部有效性；只能作为待验证线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "mRNA肿瘤疫苗用于膀胱癌属相对新颖方向，若III期确证可能构成增量证据；但当前仅有“界值达标”的公告性描述，未提供可引用的疗效数据，尚不能判定为新增循证证据。",
+"key_points": [
+"intismeran autogene（mRNA肿瘤疫苗）在II期膀胱癌试验中达到DFS主要终点的期中疗效界值",
+"信息来源于企业公告与媒体报道，未披露效应量、样本量与安全性",
+"需等待完整数据与III期确证后方可评估临床价值"
+],
+"limitations": [
+"无原始试验数据，仅有企业公告经媒体报道，属于二手线索",
+"II期期中分析样本与随访通常有限，易高估效应",
+"未说明患者人群（分期/治疗线/是否辅助治疗），适用性不明确"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供随机化、盲法、对照组与统计分析细节，无法判断方法学质量"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅为公告层面“达到界值”的表述，无效应量与不确定性区间，证据确定性很低"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "若后续III期确证，可能影响膀胱癌围手术期/辅助治疗格局，但目前仅属早期信号"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "mRNA肿瘤疫苗在膀胱癌为探索性方向，潜在增量较大但尚无可用数据支撑"
+},
+"applicability": {
+"score": null,
+"reason": "未说明入组人群分期、既往治疗与治疗线，无法评估适用人群"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未披露任何安全性/耐受性数据，无法进行获益风险权衡"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:20:35Z"
+}
+},
+"cedf812c5c60": {
+"hash": "211fa81515e56fec",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Racura Oncology宣布RC220治疗复发/难治性急性髓系白血病IIb/III期无缝设计EMILI试验获最终伦理批准并选定PSI为全球CRO",
+"summary_zh": "Racura Oncology（ASX: RAC）公告称，其RC220在复发/难治性急性髓系白血病（AML）的IIb/III期无缝设计EMILI试验获得最终伦理批准，并选定PSI为全球CRO，启动全球启动工作，首例患者给药预计在2027年第一季度。该信息仅为试验运营与监管进度公告，未报告任何疗效或安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为伦理批准、CRO选定与启动时间表等运营信息，无任何疗效/安全性结果或研究假设细节可评估。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "纯属企业运营与监管进度公告，不含研究结果，不构成循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "无任何数据产出，仅提示试验即将开始，不改变现有AML治疗证据基础。",
+"key_points": [
+"RC220治疗复发/难治性AML的IIb/III期无缝设计EMILI试验获最终伦理批准",
+"选定PSI为全球CRO，首例患者给药预计2027年Q1",
+"公告未披露任何有效性或安全性数据"
+],
+"limitations": [
+"仅为注册/伦理与运营进度信息，无结果数据",
+"无试验设计细节（对照、主要终点、样本量）可评估",
+"企业公告属二手线索，不能作为疗效或推荐依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供试验设计、对照设置与终点定义，无法评价"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "尚无任何数据产出，不存在可评估的证据确定性"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "试验尚未开始给药，短期对临床实践无影响"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅提示未来可能产生证据，当前无增量"
+},
+"applicability": {
+"score": null,
+"reason": "未披露入选标准与人群特征，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:20:35Z"
+}
+},
+"ceafbf8bd981": {
+"hash": "232ca4321d4c4dca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "双层级对抗学习用于锂离子电池安全状态可靠评估（Cell Reports Physical Science）",
+"summary_zh": "该研究利用充电电压与电流曲线评估反复过充导致的电池安全退化，通过对抗学习抑制正常老化的干扰，并以相对排序实现无需绝对安全标签的监督。实验基于部分充电曲线，显示诊断区间选择会显著影响模型性能。该文属电池工程/机器学习领域，不涉及任何临床或人群健康结局。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要对方法学描述较清晰，但无临床结局、无人群数据，对临床证据问题不产生明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "非临床、非人群研究，属电池安全检测工程方法学，不能为任何医疗或指南问题提供循证支持。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "超出临床证据范畴，不改变任何疾病诊疗的现有证据基础。",
+"key_points": [
+"基于充电电压/电流曲线的对抗学习模型用于评估过充导致的安全退化",
+"以相对排序替代绝对安全标签进行监督，减少对标注的依赖",
+"诊断区间选择影响模型性能；与临床医学无关"
+],
+"limitations": [
+"主题为锂离子电池安全，与疾病诊疗无关，不能用于医学证据判断",
+"仅摘要，无完整方法与外部验证细节",
+"若未来用于医疗器械相关算法，仍需独立外部验证与监管评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "摘要提供了对抗学习与相对排序监督的基本设计，但缺样本规模、基线对比与消融细节，无法充分判断"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "单篇工程类研究、摘要层面，结论确定性有限"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "无任何临床或健康结局，短期对临床实践无影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "对临床循证体系无增量，仅在电池工程领域有增量"
+},
+"applicability": {
+"score": 0.0,
+"reason": "不涉及患者人群，临床适用性不成立"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床安全性/获益数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:20:35Z"
 }
 }
 }
