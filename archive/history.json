@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T06:10:17Z",
+ "updated_at": "2026-12-17T06:20:14Z",
  "items": {
+  "cee5409d0759": {
+   "title": "A Christmas miracle? Estimating discretionary attendances at emergency departments in England",
+   "title_zh": "“圣诞奇迹”？评估英格兰急诊科的可自由裁量就诊量",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-17T05:12:03Z",
+   "first_seen_at": "2026-12-17T06:20:14Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://emj.bmj.com/cgi/content/short/44/1/4?rss=1",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ceaa59eeb99a": {
+   "title": "Hospital variation in emergency admission rates from English emergency departments",
+   "title_zh": "英格兰急诊科急诊入院率的医院间差异",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-17T05:12:03Z",
+   "first_seen_at": "2026-12-17T06:20:14Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://emj.bmj.com/cgi/content/short/44/1/13?rss=1",
+   "evidence_value_score": 58,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cec0e455b474": {
    "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
    "title_zh": "LOTTE Biologics将参加2027年J.P. Morgan医疗健康大会",
