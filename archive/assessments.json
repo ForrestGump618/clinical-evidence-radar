@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T08:00:37Z",
+"updated_at": "2026-12-17T08:10:21Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -12790,6 +12790,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T08:00:37Z"
+}
+},
+"ce0b4f35afa6": {
+"hash": "8730724dfc66fcb5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Vivici 通过与 Symbiotec 的十年制造合作，为实现年产逾 5,000 吨 Vivitein™ 蛋白铺路",
+"summary_zh": "荷兰 Vivici 宣布与 Symbiotec 达成为期十年的生产合作，为其精密发酵蛋白 Vivitein™ 提供商业化规模产能：2027 年从数百吨起步，2028 年起达到每年逾 1,000 吨。该信息来自企业新闻稿，只涉及产能与供应链安排，不涉及任何临床或营养干预结局。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容为企业公告中的产能规划与商业时间表，缺少研究设计、样本、终点与任何疗效/安全性数据，无法判断任何临床或人群健康相关结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于产业资讯/企业新闻稿，仅描述制造合作与产能目标，未提供原始试验数据、监管批准文件或同行评议全文，对临床实践或指南无直接循证价、不构成新的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "无临床、营养或安全性结果报告，仅产能与供应信息，相对于既有标准治疗或既往证据不新增循证医学证据。",
+"key_points": [
+"Vivici 与 Symbiotec 签署十年制造合作，聚焦 Vivitein™ 蛋白的商业化规模供应",
+"规划产能：2027 年数百吨，2028 年起每年逾 1,000 吨，长期目标逾 5,000 吨/年",
+"信息属企业公告，无临床/营养学终点或监管批准细节"
+],
+"limitations": [
+"仅为新闻稿，未提供原始试验或同行评议全文",
+"无任何健康结局、安全性或营养功效数据",
+"产能时间表为企业规划，未经独立核实，不等于可及性或疗效结论"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T08:10:21Z"
 }
 }
 }
