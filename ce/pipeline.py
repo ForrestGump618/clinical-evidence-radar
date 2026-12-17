@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import shutil
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -10,6 +11,8 @@ from pathlib import Path
 from typing import Any, Callable
 
 from .assess import assess_and_attach
+from .catalog_feeds import CATALOG_SOURCE_DEFS
+from .hotscore import build_hot_ranking
 from .config import (BEIJING, SITE_DESCRIPTION, SITE_NAME, SITE_SUBTITLE, SITE_TITLE, SITE_URL, VERSION,
                      iso, local_dt, parse_iso, read_json, write_json)
 from .conferences import CONFERENCES, CONFERENCE_MAP
@@ -45,13 +48,48 @@ SOURCE_DEFS: list[dict[str, Any]] = [
     {"id": "wechat_clinical", "name": "微信公众号 · 临床研究解读", "kind": "wechat_media", "homepage": "https://wechat2rss.xlab.app/list/all/",
      "method": "公开 Wechat2RSS 镜像：上海器审、阿司匹林42195米、胡大一谈医说病及机器之心、量子位、新智元、PaperWeekly、集智俱乐部、腾讯/字节/阿里/小米技术、Datawhale；仅保留与临床试验、新药、审批和疗效相关的解读", "fetcher": collect_wechat_trials},
 ]
+SOURCE_DEFS.extend(CATALOG_SOURCE_DEFS)
 
 
 def _source_meta(d: dict[str, Any]) -> dict[str, Any]:
     return {k: d[k] for k in ("id", "name", "kind", "homepage", "method")}
 
 
-def fetch_all(now: datetime, verbose: bool = True) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def fetch_all(now: datetime, verbose: bool = True, previous_health: list[dict[str, Any]] | None = None) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    prev_by_id = {x.get("id"): x for x in (previous_health or []) if isinstance(x, dict)}
+    due_defs: list[dict[str, Any]] = []
+    skipped: dict[str, tuple[list[dict[str, Any]], dict[str, Any]]] = {}
+    for defn in SOURCE_DEFS:
+        interval = int(defn.get("interval_minutes") or 0)
+        if not interval:
+            due_defs.append(defn)
+            continue
+        prev = prev_by_id.get(defn["id"], {})
+        until = parse_iso(prev.get("quarantine_until"))
+        if prev.get("status") in ("degraded", "error") and until and until > now:
+            skipped[defn["id"]] = ([], {"status": "degraded", "fetched": 0, "error": prev.get("error", ""), "duration_ms": 0,
+                                        "skipped": True, "last_attempt_at": prev.get("last_attempt_at") or iso(now),
+                                        "consecutive_failures": int(prev.get("consecutive_failures") or 1),
+                                        "quarantine_until": prev.get("quarantine_until")})
+            continue
+        due = True
+        if prev.get("status") not in ("degraded", "error"):
+            last = parse_iso(prev.get("last_attempt_at"))
+            if last:
+                due = (now - last).total_seconds() >= max(0, interval * 60 - 600)
+            else:
+                slots = max(1, min(8, interval // 10))
+                phase = int(hashlib.sha1(defn["id"].encode("utf-8")).hexdigest()[:8], 16) % slots
+                due = (int(now.timestamp()) // 600) % slots == phase
+        if not due:
+            status = prev.get("status") or "pending"
+            skipped[defn["id"]] = ([], {"status": status, "fetched": 0, "error": "", "duration_ms": 0, "skipped": True,
+                                        "last_attempt_at": prev.get("last_attempt_at") or "",
+                                        "consecutive_failures": int(prev.get("consecutive_failures") or 0),
+                                        "quarantine_until": prev.get("quarantine_until") or ""})
+            continue
+        due_defs.append(defn)
+
     def run(defn: dict[str, Any]) -> tuple[str, list[dict[str, Any]], dict[str, Any]]:
         started = time.monotonic()
         try:
@@ -60,13 +98,13 @@ def fetch_all(now: datetime, verbose: bool = True) -> tuple[list[dict[str, Any]]
                 rows = defn["fetcher"](s, now)
             finally:
                 s.close()
-            return defn["id"], rows, {"status": "ok", "fetched": len(rows), "error": "", "duration_ms": int((time.monotonic() - started) * 1000)}
+            return defn["id"], rows, {"status": "ok", "fetched": len(rows), "error": "", "duration_ms": int((time.monotonic() - started) * 1000), "last_attempt_at": iso(now)}
         except Exception as exc:
             msg = f"{type(exc).__name__}: {str(exc)[:180]}"
-            return defn["id"], [], {"status": "error", "fetched": 0, "error": msg, "duration_ms": int((time.monotonic() - started) * 1000)}
-    results: dict[str, tuple[list[dict[str, Any]], dict[str, Any]]] = {}
-    with ThreadPoolExecutor(max_workers=6) as ex:
-        futures = [ex.submit(run, d) for d in SOURCE_DEFS]
+            return defn["id"], [], {"status": "error", "fetched": 0, "error": msg, "duration_ms": int((time.monotonic() - started) * 1000), "last_attempt_at": iso(now)}
+    results: dict[str, tuple[list[dict[str, Any]], dict[str, Any]]] = dict(skipped)
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futures = [ex.submit(run, d) for d in due_defs]
         for f in as_completed(futures):
             sid, rows, info = f.result()
             results[sid] = (rows, info)
@@ -75,7 +113,16 @@ def fetch_all(now: datetime, verbose: bool = True) -> tuple[list[dict[str, Any]]
     all_rows: list[dict[str, Any]] = []
     health: list[dict[str, Any]] = []
     for d in SOURCE_DEFS:
-        rows, info = results.get(d["id"], ([], {"status": "error", "fetched": 0, "error": "no result", "duration_ms": 0}))
+        rows, info = results.get(d["id"], ([], {"status": "error", "fetched": 0, "error": "no result", "duration_ms": 0, "last_attempt_at": iso(now)}))
+        if d.get("interval_minutes") and info.get("status") == "error":
+            prev = prev_by_id.get(d["id"], {})
+            failures = int(prev.get("consecutive_failures") or 0) + 1
+            detail = info.get("error") or ""
+            hard = bool(re.search(r"\b(?:401|403|404|410)\b", detail)) or "Forbidden" in detail
+            info = {**info, "status": "degraded", "consecutive_failures": failures,
+                    "quarantine_until": iso(now + timedelta(hours=24 if hard else 1))}
+            if verbose:
+                print(f"[ce] {d['id']}: degraded ({detail[:120]}) retry after {info['quarantine_until']}", flush=True)
         all_rows.extend(rows)
         health.append({**_source_meta(d), **info, "count": info["fetched"]})
     return all_rows, health
@@ -144,7 +191,12 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
         s["retained"] = sum(1 for it in items if (it.get("source") == s["id"]) or any(src.get("source") == s["id"] for src in it.get("sources") or []))
         prev = prev_h.get(s["id"], {})
         s["last_success_at"] = now_s if s["status"] == "ok" else prev.get("last_success_at")
-    errors = [{"source": s["id"], "name": s["name"], "error": s["error"]} for s in health if s["status"] != "ok" and s.get("error")]
+        s["last_attempt_at"] = s.get("last_attempt_at") or (prev.get("last_attempt_at") if s.get("skipped") else now_s)
+    errors = [{"source": s["id"], "name": s["name"], "error": s["error"]} for s in health if s["status"] == "error" and s.get("error")]
+    degraded_health = [
+        {"source": s["id"], "name": s["name"], "error": s.get("error", ""), "retry_after": s.get("quarantine_until", "")}
+        for s in health if s["status"] == "degraded"
+    ]
     status = "ok" if not errors else ("partial" if items else "failed")
     # Track source provenance on merged records.
     for it in items:
@@ -172,6 +224,7 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
     conferences = sum(1 for x in items if x.get("item_type") == "conference")
     drug_news = sum(1 for x in items if x.get("item_type") == "drug_news")
     commentary = sum(1 for x in items if x.get("item_type") == "commentary")
+    research_count = sum(1 for x in items if x.get("item_type") == "research")
     tech_blog_count = sum(1 for x in items if x.get("commentary_group") == "tech_blog")
     wechat_count = sum(1 for x in items if x.get("commentary_group") == "wechat")
     with_results = sum(1 for x in items if x.get("item_type") == "trial" and (x.get("trial_results") or {}).get("has_results"))
@@ -183,6 +236,10 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
         "total": len(items), "trials": trials, "guidelines": guidelines, "with_results": with_results,
         "conferences": conferences, "conference_meetings": len(CONFERENCES),
         "drug_news": drug_news, "commentary": commentary, "tech_blogs": tech_blog_count, "wechat_interpretations": wechat_count,
+        "research": research_count, "sources_total": len(health),
+        "sources_ok": sum(1 for s in health if s.get("status") == "ok"),
+        "sources_degraded": sum(1 for s in health if s.get("status") == "degraded"),
+        "sources_pending": sum(1 for s in health if s.get("status") == "pending"),
         "ongoing": sum(1 for x in items if (x.get("trial_results") or {}).get("ongoing")),
         "specialties_total": len(all_specs), "specialties_covered": covered,
         "ai_assessed": len(ai_items), "rule_preassessed": sum(1 for x in items if (x.get("assessment") or {}).get("status") == "rule"),
@@ -198,7 +255,7 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
                    (x.get("assessment") or {}).get("summary_zh")] for x in items],
         # Exclude the calendar-day bucket ("today") so a quiet day rollover
         # never changes the content version or triggers a pointless deploy.
-        "stats": {k: v for k, v in stats.items() if k != "today"},
+        "stats": {k: v for k, v in stats.items() if k != "today" and not k.startswith("sources_")},
     }, ensure_ascii=False, sort_keys=True)
     data_version = "v2-" + hashlib.sha1(material.encode("utf-8")).hexdigest()[:12]
     conferences_meta = []
@@ -212,7 +269,7 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
                  "version": VERSION, "data_version": data_version, "site_url": SITE_URL, "generated_at": now_s,
                  "generated_at_local": local_dt(now).strftime("%Y-%m-%d %H:%M"), "day": local_dt(now).strftime("%Y-%m-%d")},
         "stats": stats, "specialties": spec_meta, "source_health": health,
-        "latest_run": {"status": status, "errors": errors, "started_at": now_s, "duration_ms": 0, "ai_counts": assess_counts},
+        "latest_run": {"status": status, "errors": errors, "degraded": degraded_health, "started_at": now_s, "duration_ms": 0, "ai_counts": assess_counts},
         "conferences": conferences_meta,
         "methodology": {
             "evidence": "临床试验来自 ClinicalTrials.gov API v2（全球结果/在研 + 中国地区关键试验）与 EU CTIS 欧盟临床试验信息系统；指南/共识来自 PubMed 近 120–180 天 guideline / practice guideline / consensus 文献，并优先纳入 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构及中国指南。会议代表性成果来自 The ASCO Post RSS。药企动态、新药资讯与监管审批来自 AstraZeneca、PR Newswire Health、MHRA、CDC 及公开产业媒体 RSS；技术博客与微信公众号文章按临床、药物、试验关键词筛选，作为解读线索而非原始证据。",
@@ -290,6 +347,9 @@ def _compact_item(x: dict[str, Any]) -> dict[str, Any]:
         out.update({"news_label": x.get("news_label") or "新药资讯", "news_group": x.get("news_group") or ""})
     elif itype == "commentary":
         out.update({"commentary_label": x.get("commentary_label") or "临床解读", "commentary_group": x.get("commentary_group") or ""})
+    elif itype == "research":
+        out.update({"research_label": x.get("research_label") or "期刊研究", "research_group": x.get("research_group") or "journal",
+                    "organization": x.get("organization") or x.get("source_name") or ""})
     return out
 
 
@@ -325,7 +385,7 @@ def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
     all_compact = list(compact_by_id.values())
     views["all-latest"] = sorted(all_compact, key=latest, reverse=True)
     views["all-score"] = sorted(all_compact, key=score, reverse=True)
-    types = ("trial", "guideline", "conference", "drug_news", "commentary")
+    types = ("trial", "guideline", "conference", "drug_news", "commentary", "research")
     for t in types:
         rows = [c for c in all_compact if c.get("item_type") == t]
         views[f"type-{t}-latest"] = sorted(rows, key=latest, reverse=True)
@@ -385,6 +445,9 @@ def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
         })
     write_json(data_dir / "search.json", {"version": version, "docs": search_docs})
     write_json(data_dir / "catalog.json", {"version": version, "items": compact_by_id})
+    hot_meta = {s.get("id"): s for s in data["meta"].get("source_health") or [] if isinstance(s, dict)}
+    hot = build_hot_ranking(items_public, data["now"], hot_meta)
+    write_json(data_dir / "hot.json", {"version": version, **hot})
 
     home_high = sorted([c for c in all_compact if (c.get("assessment") or {}).get("status") == "ai"
                         and (c.get("assessment") or {}).get("evidence_value_level") in ("practice_changing", "high")],
@@ -409,6 +472,7 @@ def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
         "format": "v2", "page_size": page_size, "views": sorted(written_views),
         "index_base": "./data/index", "details_base": "./data/details", "abstracts_base": "./data/abstracts",
         "search": "./data/search.json", "catalog": "./data/catalog.json", "home": "./data/home.json", "archives": archive_index,
+        "hot": "./data/hot.json",
     }
     write_json(data_dir / "items.json", items_public)
     write_json(data_dir / "meta.json", data["meta"], indent=1)

@@ -177,7 +177,7 @@ def _fetch_one(feed: dict[str, Any], now: datetime) -> tuple[list[dict[str, Any]
                 "published_at": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "updated_at": dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "url": link, "nct_id": None, "doi": None, "pmid": None, "conditions": [], "interventions": [],
                 "trial_results": None, "guideline": None,
-                "meta": {"feed_id": feed["id"], "feed_url": feed["url"], "homepage": feed.get("homepage", "")},
+                "meta": {"feed_id": feed["id"], "feed_url": feed["url"], "homepage": feed.get("homepage", ""), "channel_label": feed.get("label") or feed.get("group") or ""},
             }
             if item_type == "commentary":
                 row["commentary_group"] = feed.get("commentary_group", "tech_blog")

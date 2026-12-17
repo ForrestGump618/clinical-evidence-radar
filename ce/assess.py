@@ -97,6 +97,18 @@ def rule_assessment(item: dict[str, Any]) -> dict[str, Any]:
             "key_points": [f"来源：{item.get('source_name') or item.get('organization') or '公开资讯'}", f"内容类型：{label}"],
             "limitations": ["尚未完成 AI 评估；观点/报道不等同于同行评议证据或临床决策依据。"], "model": "", "assessed_at": now,
         }
+    if itype == "research":
+        label = item.get("research_label") or "期刊研究"
+        return {
+            "status": "rule", "title_zh": "", "summary_zh": f"已收录一篇{label}，AI 正在整理研究设计、主要发现与证据边界。",
+            "clarity_level": "moderate", "clarity_label": "",
+            "clarity_reason_zh": "规则预评：仅依据公开题名/摘要收录，尚未核对全文、预设终点和统计细节。",
+            "evidence_value_level": "moderate", "evidence_value_score": 55,
+            "evidence_value_reason_zh": "规则预评：期刊/预印本研究提供原始证据线索，但研究设计与偏倚风险待 AI 结合摘要内容评估。",
+            "adds_new_evidence": "uncertain", "new_evidence_reason_zh": "尚未完成 AI 评估，无法判断是否新增循证证据。",
+            "key_points": [f"来源：{item.get('venue') or item.get('source_name') or '公开期刊'}", f"内容类型：{label}"],
+            "limitations": ["尚未完成 AI 评估；预印本未经同行评议，摘要信息不等于完整研究结论。"], "model": "", "assessed_at": now,
+        }
     # guideline
     g = item.get("guideline") or {}
     is_practice = g.get("guideline_type") == "临床实践指南"
@@ -118,6 +130,7 @@ def _system_prompt() -> str:
         "如果只有注册信息、无结果或信息不足，应使用 pending/insufficient/unclear，并写入 limitations。"
         "会议报告（type=conference）来自学术会议报道，需明确其未经完整同行评议全文验证的边界，不能把会议摘要当成最终处方依据。"
         "药企/产业资讯（type=drug_news）与博客/微信解读（type=commentary）属于二手线索，需区分企业公告、监管批准、原始试验数据与评论观点；不要把新闻稿或公众号观点当成新增循证证据。"
+        "期刊/预印本研究（type=research）只依据摘要中可见的研究设计、样本与结果评估；abstract 缺失或仅有题名时降低证据价值并写明局限，预印本需标注未经同行评议，不得把摘要当成完整全文或指南推荐。"
         "只输出一个 JSON 对象，不要 Markdown。格式："
         '{"items":[{"id":"原样返回","title_zh":"中文标题（保留药名/基因/机构缩写）","summary_zh":"2-3句中文要点",'
         '"clarity_level":"clear|moderate|unclear|pending","clarity_reason_zh":"判断理由",'

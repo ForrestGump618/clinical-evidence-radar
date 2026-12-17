@@ -27,7 +27,8 @@ def main() -> int:
     now = now_utc()
     t0 = time.monotonic()
     print(f"[ce] refresh started at {now.isoformat()}", flush=True)
-    raw, health = fetch_all(now)
+    prev_sources = read_json(state_dir / "sources.json", {"sources": []}).get("sources") or []
+    raw, health = fetch_all(now, previous_health=prev_sources)
     # Carry forward the currently published snapshot so a transient upstream
     # failure never empties the page. Deduplication keeps newest content.
     carry = []
@@ -46,7 +47,6 @@ def main() -> int:
         raw = raw + carry
     prev_seen = read_json(state_dir / "seen.json", {"items": {}})
     prev_health = read_json(state_dir / "heartbeat.json", {})
-    prev_sources = read_json(state_dir / "sources.json", {"sources": []}).get("sources") or []
     data = build_snapshot(now, raw_items=raw, health=health, previous_seen=prev_seen, previous_health=prev_sources, archive_dir=archive_dir)
     data["meta"]["latest_run"]["duration_ms"] = int((time.monotonic() - t0) * 1000)
     publish(data, dist_dir=dist_dir, web_dir=ROOT / "web")
@@ -57,12 +57,23 @@ def main() -> int:
     print(f"[ce] done in {time.monotonic() - t0:.1f}s: status={data['meta']['latest_run']['status']} total={stats['total']} trials={stats['trials']} guidelines={stats['guidelines']} ai={stats['ai_assessed']} rule={stats['rule_preassessed']}", flush=True)
     new_version = str(data["meta"]["site"].get("data_version") or "")
     data_changed = bool(new_version and new_version != previous_version)
-    print(f"[ce] data_changed={'true' if data_changed else 'false'} previous_version={previous_version or ''} version={new_version}", flush=True)
+    def health_signature(sources):
+        out = {}
+        for s in (sources or []):
+            if not isinstance(s, dict):
+                continue
+            raw = s.get("status")
+            state = "degraded" if raw in ("degraded", "error") else "healthy"
+            out[str(s.get("id"))] = [state, int(s.get("consecutive_failures") or 0), s.get("quarantine_until") or ""]
+        return out
+    health_changed = health_signature(health) != health_signature(prev_sources)
+    print(f"[ce] data_changed={'true' if data_changed else 'false'} health_changed={'true' if health_changed else 'false'} previous_version={previous_version or ''} version={new_version}", flush=True)
     github_output = os.environ.get("GITHUB_OUTPUT")
     if github_output:
         try:
             with open(github_output, "a", encoding="utf-8") as fh:
                 fh.write(f"data_changed={'true' if data_changed else 'false'}\n")
+                fh.write(f"health_changed={'true' if health_changed else 'false'}\n")
                 fh.write(f"version={new_version}\n")
                 fh.write(f"previous_version={previous_version or ''}\n")
         except OSError:

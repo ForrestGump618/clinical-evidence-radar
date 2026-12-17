@@ -1,0 +1,2333 @@
+{
+ "schema": 1,
+ "feeds": [
+  {
+   "id": "mdpi_ijms",
+   "name": "International Journal of Molecular Sciences · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ijms",
+   "homepage": "https://www.mdpi.com/journal/ijms",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_sensors",
+   "name": "Sensors · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/sensors",
+   "homepage": "https://www.mdpi.com/journal/sensors",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ijerph",
+   "name": "International Journal of Environmental Research and Public Health · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ijerph",
+   "homepage": "https://www.mdpi.com/journal/ijerph",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jcm",
+   "name": "Journal of Clinical Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jcm",
+   "homepage": "https://www.mdpi.com/journal/jcm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_nutrients",
+   "name": "Nutrients · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/nutrients",
+   "homepage": "https://www.mdpi.com/journal/nutrients",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_cancers",
+   "name": "Cancers · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/cancers",
+   "homepage": "https://www.mdpi.com/journal/cancers",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_mathematics",
+   "name": "Mathematics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/mathematics",
+   "homepage": "https://www.mdpi.com/journal/mathematics",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_cells",
+   "name": "Cells · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/cells",
+   "homepage": "https://www.mdpi.com/journal/cells",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_diagnostics",
+   "name": "Diagnostics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/diagnostics",
+   "homepage": "https://www.mdpi.com/journal/diagnostics",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_healthcare",
+   "name": "Healthcare · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/healthcare",
+   "homepage": "https://www.mdpi.com/journal/healthcare",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_biomedicines",
+   "name": "Biomedicines · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/biomedicines",
+   "homepage": "https://www.mdpi.com/journal/biomedicines",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_viruses",
+   "name": "Viruses · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/viruses",
+   "homepage": "https://www.mdpi.com/journal/viruses",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_pharmaceutics",
+   "name": "Pharmaceutics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/pharmaceutics",
+   "homepage": "https://www.mdpi.com/journal/pharmaceutics",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_medicina",
+   "name": "Medicina Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/medicina",
+   "homepage": "https://www.mdpi.com/journal/medicina",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_micromachines",
+   "name": "Micromachines · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/micromachines",
+   "homepage": "https://www.mdpi.com/journal/micromachines",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_pharmaceuticals",
+   "name": "Pharmaceuticals · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/pharmaceuticals",
+   "homepage": "https://www.mdpi.com/journal/pharmaceuticals",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_brainsci",
+   "name": "Brain Sciences · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/brainsci",
+   "homepage": "https://www.mdpi.com/journal/brainsci",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_children",
+   "name": "Children · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/children",
+   "homepage": "https://www.mdpi.com/journal/children",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_biology",
+   "name": "Biology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/biology",
+   "homepage": "https://www.mdpi.com/journal/biology",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_vaccines",
+   "name": "Vaccines · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/vaccines",
+   "homepage": "https://www.mdpi.com/journal/vaccines",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jpm",
+   "name": "Journal of Personalized Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jpm",
+   "homepage": "https://www.mdpi.com/journal/jpm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_marinedrugs",
+   "name": "Marine Drugs · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/marinedrugs",
+   "homepage": "https://www.mdpi.com/journal/marinedrugs",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_bioengineering",
+   "name": "Bioengineering · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/bioengineering",
+   "homepage": "https://www.mdpi.com/journal/bioengineering",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_machines",
+   "name": "Machines · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/machines",
+   "homepage": "https://www.mdpi.com/journal/machines",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_curroncol",
+   "name": "Current Oncology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/curroncol",
+   "homepage": "https://www.mdpi.com/journal/curroncol",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_toxics",
+   "name": "Toxics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/toxics",
+   "homepage": "https://www.mdpi.com/journal/toxics",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_biosensors",
+   "name": "Biosensors · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/biosensors",
+   "homepage": "https://www.mdpi.com/journal/biosensors",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_cimb",
+   "name": "Current Issues in Molecular Biology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/cimb",
+   "homepage": "https://www.mdpi.com/journal/cimb",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_japma",
+   "name": "Journal of the American Podiatric Medical Association Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/japma",
+   "homepage": "https://www.mdpi.com/journal/japma",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jcdd",
+   "name": "Journal of Cardiovascular Development and Disease · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jcdd",
+   "homepage": "https://www.mdpi.com/journal/jcdd",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_dentistry",
+   "name": "Dentistry Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/dentistry",
+   "homepage": "https://www.mdpi.com/journal/dentistry",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_chemosensors",
+   "name": "Chemosensors · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/chemosensors",
+   "homepage": "https://www.mdpi.com/journal/chemosensors",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_sports",
+   "name": "Sports · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/sports",
+   "homepage": "https://www.mdpi.com/journal/sports",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jimaging",
+   "name": "Journal of Imaging · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jimaging",
+   "homepage": "https://www.mdpi.com/journal/jimaging",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_tropicalmed",
+   "name": "Tropical Medicine and Infectious Disease · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/tropicalmed",
+   "homepage": "https://www.mdpi.com/journal/tropicalmed",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_environments",
+   "name": "Environments · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/environments",
+   "homepage": "https://www.mdpi.com/journal/environments",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_sanpp",
+   "name": "Swiss Archives of Neurology, Psychiatry and Psychotherapy · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/sanpp",
+   "homepage": "https://www.mdpi.com/journal/sanpp",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_diseases",
+   "name": "Diseases · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/diseases",
+   "homepage": "https://www.mdpi.com/journal/diseases",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_mca",
+   "name": "Mathematical and Computational Applications · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/mca",
+   "homepage": "https://www.mdpi.com/journal/mca",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_eesp",
+   "name": "Environmental and Earth Sciences Proceedings Proceedings Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/eesp",
+   "homepage": "https://www.mdpi.com/journal/eesp",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_computation",
+   "name": "Computation · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/computation",
+   "homepage": "https://www.mdpi.com/journal/computation",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_medsci",
+   "name": "Medical Sciences · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/medsci",
+   "homepage": "https://www.mdpi.com/journal/medsci",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_pharmacy",
+   "name": "Pharmacy · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/pharmacy",
+   "homepage": "https://www.mdpi.com/journal/pharmacy",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_cardiovascmed",
+   "name": "Cardiovascular Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/cardiovascmed",
+   "homepage": "https://www.mdpi.com/journal/cardiovascmed",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_blsf",
+   "name": "Biology and Life Sciences Forum Proceedings Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/blsf",
+   "homepage": "https://www.mdpi.com/journal/blsf",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_arm",
+   "name": "Advances in Respiratory Medicine Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/arm",
+   "homepage": "https://www.mdpi.com/journal/arm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_scipharm",
+   "name": "Scientia Pharmaceutica Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/scipharm",
+   "homepage": "https://www.mdpi.com/journal/scipharm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_nursrep",
+   "name": "Nursing Reports · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/nursrep",
+   "homepage": "https://www.mdpi.com/journal/nursrep",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_data",
+   "name": "Data · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/data",
+   "homepage": "https://www.mdpi.com/journal/data",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_clinpract",
+   "name": "Clinics and Practice · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/clinpract",
+   "homepage": "https://www.mdpi.com/journal/clinpract",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_robotics",
+   "name": "Robotics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/robotics",
+   "homepage": "https://www.mdpi.com/journal/robotics",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ejihpe",
+   "name": "European Journal of Investigation in Health, Psychology and Education Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ejihpe",
+   "homepage": "https://www.mdpi.com/journal/ejihpe",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jintelligence",
+   "name": "Journal of Intelligence · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jintelligence",
+   "homepage": "https://www.mdpi.com/journal/jintelligence",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_geriatrics",
+   "name": "Geriatrics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/geriatrics",
+   "homepage": "https://www.mdpi.com/journal/geriatrics",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_microbiolres",
+   "name": "Microbiology Research · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/microbiolres",
+   "homepage": "https://www.mdpi.com/journal/microbiolres",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_neurolint",
+   "name": "Neurology International · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/neurolint",
+   "homepage": "https://www.mdpi.com/journal/neurolint",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_make",
+   "name": "Machine Learning and Knowledge Extraction · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/make",
+   "homepage": "https://www.mdpi.com/journal/make",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_informatics",
+   "name": "Informatics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/informatics",
+   "homepage": "https://www.mdpi.com/journal/informatics",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_idr",
+   "name": "Infectious Disease Reports · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/idr",
+   "homepage": "https://www.mdpi.com/journal/idr",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_pediatrrep",
+   "name": "Pediatric Reports · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/pediatrrep",
+   "homepage": "https://www.mdpi.com/journal/pediatrrep",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_msf",
+   "name": "Medical Sciences Forum Proceedings Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/msf",
+   "homepage": "https://www.mdpi.com/journal/msf",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jsan",
+   "name": "Journal of Sensor and Actuator Networks · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jsan",
+   "homepage": "https://www.mdpi.com/journal/jsan",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_futuretransp",
+   "name": "Future Transportation · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/futuretransp",
+   "homepage": "https://www.mdpi.com/journal/futuretransp",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_medicines",
+   "name": "Medicines · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/medicines",
+   "homepage": "https://www.mdpi.com/journal/medicines",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_hematolrep",
+   "name": "Hematology Reports · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/hematolrep",
+   "homepage": "https://www.mdpi.com/journal/hematolrep",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_biotech",
+   "name": "BioTech · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/biotech",
+   "homepage": "https://www.mdpi.com/journal/biotech",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ijpb",
+   "name": "International Journal of Plant Biology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ijpb",
+   "homepage": "https://www.mdpi.com/journal/ijpb",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_publications",
+   "name": "Publications · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/publications",
+   "homepage": "https://www.mdpi.com/journal/publications",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_applmicrobiol",
+   "name": "Applied Microbiology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/applmicrobiol",
+   "homepage": "https://www.mdpi.com/journal/applmicrobiol",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_psychiatryint",
+   "name": "Psychiatry International · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/psychiatryint",
+   "homepage": "https://www.mdpi.com/journal/psychiatryint",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jfbi",
+   "name": "Journal of Fiber Bioengineering and Informatics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jfbi",
+   "homepage": "https://www.mdpi.com/journal/jfbi",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_diabetology",
+   "name": "Diabetology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/diabetology",
+   "homepage": "https://www.mdpi.com/journal/diabetology",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_psycholint",
+   "name": "Psychology International · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/psycholint",
+   "homepage": "https://www.mdpi.com/journal/psycholint",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_surgeries",
+   "name": "Surgeries · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/surgeries",
+   "homepage": "https://www.mdpi.com/journal/surgeries",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_hls",
+   "name": "Healthcare in Low-Resource Settings · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/hls",
+   "homepage": "https://www.mdpi.com/journal/hls",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jmms",
+   "name": "Journal of Mind and Medical Sciences Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jmms",
+   "homepage": "https://www.mdpi.com/journal/jmms",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jdb",
+   "name": "Journal of Developmental Biology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jdb",
+   "homepage": "https://www.mdpi.com/journal/jdb",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_biomedinformatics",
+   "name": "BioMedInformatics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/biomedinformatics",
+   "homepage": "https://www.mdpi.com/journal/biomedinformatics",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_epidemiologia",
+   "name": "Epidemiologia · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/epidemiologia",
+   "homepage": "https://www.mdpi.com/journal/epidemiologia",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_clockssleep",
+   "name": "Clocks & Sleep · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/clockssleep",
+   "homepage": "https://www.mdpi.com/journal/clockssleep",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_siuj",
+   "name": "Société Internationale d’Urologie Journal Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/siuj",
+   "homepage": "https://www.mdpi.com/journal/siuj",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_neurosci",
+   "name": "NeuroSci · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/neurosci",
+   "homepage": "https://www.mdpi.com/journal/neurosci",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_gastroent",
+   "name": "Gastroenterology Insights · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/gastroent",
+   "homepage": "https://www.mdpi.com/journal/gastroent",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_gastrointestdisord",
+   "name": "Gastrointestinal Disorders · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/gastrointestdisord",
+   "homepage": "https://www.mdpi.com/journal/gastrointestdisord",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jmahp",
+   "name": "Journal of Market Access & Health Policy Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jmahp",
+   "homepage": "https://www.mdpi.com/journal/jmahp",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ijtpp",
+   "name": "International Journal of Turbomachinery, Propulsion and Power Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ijtpp",
+   "homepage": "https://www.mdpi.com/journal/ijtpp",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_csmf",
+   "name": "Computer Sciences & Mathematics Forum Proceedings Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/csmf",
+   "homepage": "https://www.mdpi.com/journal/csmf",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_epigenomes",
+   "name": "Epigenomes · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/epigenomes",
+   "homepage": "https://www.mdpi.com/journal/epigenomes",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_endocrines",
+   "name": "Endocrines · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/endocrines",
+   "homepage": "https://www.mdpi.com/journal/endocrines",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ctn",
+   "name": "Clinical and Translational Neuroscience Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ctn",
+   "homepage": "https://www.mdpi.com/journal/ctn",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_obesities",
+   "name": "Obesities · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/obesities",
+   "homepage": "https://www.mdpi.com/journal/obesities",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_futurepharmacol",
+   "name": "Future Pharmacology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/futurepharmacol",
+   "homepage": "https://www.mdpi.com/journal/futurepharmacol",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_dermatopathology",
+   "name": "Dermatopathology Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/dermatopathology",
+   "homepage": "https://www.mdpi.com/journal/dermatopathology",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_immuno",
+   "name": "Immuno · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/immuno",
+   "homepage": "https://www.mdpi.com/journal/immuno",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ime",
+   "name": "International Medical Education Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ime",
+   "homepage": "https://www.mdpi.com/journal/ime",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_digital",
+   "name": "Digital · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/digital",
+   "homepage": "https://www.mdpi.com/journal/digital",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ijtm",
+   "name": "International Journal of Translational Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ijtm",
+   "homepage": "https://www.mdpi.com/journal/ijtm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_hemato",
+   "name": "Hemato · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/hemato",
+   "homepage": "https://www.mdpi.com/journal/hemato",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_women",
+   "name": "Women · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/women",
+   "homepage": "https://www.mdpi.com/journal/women",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jgg",
+   "name": "Journal of Gerontology and Geriatrics Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jgg",
+   "homepage": "https://www.mdpi.com/journal/jgg",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_cardiogenetics",
+   "name": "Cardiogenetics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/cardiogenetics",
+   "homepage": "https://www.mdpi.com/journal/cardiogenetics",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_nutraceuticals",
+   "name": "Nutraceuticals · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/nutraceuticals",
+   "homepage": "https://www.mdpi.com/journal/nutraceuticals",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_reprodmed",
+   "name": "Reproductive Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/reprodmed",
+   "homepage": "https://www.mdpi.com/journal/reprodmed",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_std",
+   "name": "Surgical Techniques Development · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/std",
+   "homepage": "https://www.mdpi.com/journal/std",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ddc",
+   "name": "Drugs and Drug Candidates · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ddc",
+   "homepage": "https://www.mdpi.com/journal/ddc",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jmp",
+   "name": "Journal of Molecular Pathology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jmp",
+   "homepage": "https://www.mdpi.com/journal/jmp",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_onco",
+   "name": "Onco · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/onco",
+   "homepage": "https://www.mdpi.com/journal/onco",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jvd",
+   "name": "Journal of Vascular Diseases · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jvd",
+   "homepage": "https://www.mdpi.com/journal/jvd",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_neuroglia",
+   "name": "Neuroglia · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/neuroglia",
+   "homepage": "https://www.mdpi.com/journal/neuroglia",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_virtualworlds",
+   "name": "Virtual Worlds · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/virtualworlds",
+   "homepage": "https://www.mdpi.com/journal/virtualworlds",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_biomed",
+   "name": "BioMed · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/biomed",
+   "homepage": "https://www.mdpi.com/journal/biomed",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_hydrobiology",
+   "name": "Hydrobiology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/hydrobiology",
+   "homepage": "https://www.mdpi.com/journal/hydrobiology",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_zoonoticdis",
+   "name": "Zoonotic Diseases · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/zoonoticdis",
+   "homepage": "https://www.mdpi.com/journal/zoonoticdis",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_allergies",
+   "name": "Allergies · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/allergies",
+   "homepage": "https://www.mdpi.com/journal/allergies",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_psychoactives",
+   "name": "Psychoactives · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/psychoactives",
+   "homepage": "https://www.mdpi.com/journal/psychoactives",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_pharmacoepidemiology",
+   "name": "Pharmacoepidemiology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/pharmacoepidemiology",
+   "homepage": "https://www.mdpi.com/journal/pharmacoepidemiology",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ecm",
+   "name": "Emergency Care and Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ecm",
+   "homepage": "https://www.mdpi.com/journal/ecm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jor",
+   "name": "Journal of Respiration · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jor",
+   "homepage": "https://www.mdpi.com/journal/jor",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_amh",
+   "name": "Acta Microbiologica Hellenica Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/amh",
+   "homepage": "https://www.mdpi.com/journal/amh",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_dermato",
+   "name": "Dermato · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/dermato",
+   "homepage": "https://www.mdpi.com/journal/dermato",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ohbm",
+   "name": "Journal of Otorhinolaryngology, Hearing and Balance Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ohbm",
+   "homepage": "https://www.mdpi.com/journal/ohbm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jdad",
+   "name": "Journal of Dementia and Alzheimer's Disease · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jdad",
+   "homepage": "https://www.mdpi.com/journal/jdad",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_cdr",
+   "name": "Chest Disease Reports · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/cdr",
+   "homepage": "https://www.mdpi.com/journal/cdr",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_anesthres",
+   "name": "Anesthesia Research · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/anesthres",
+   "homepage": "https://www.mdpi.com/journal/anesthres",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_gucdd",
+   "name": "Gout, Urate, and Crystal Deposition Disease Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/gucdd",
+   "homepage": "https://www.mdpi.com/journal/gucdd",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jcto",
+   "name": "Journal of Clinical & Translational Ophthalmology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jcto",
+   "homepage": "https://www.mdpi.com/journal/jcto",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_gastronomy",
+   "name": "Gastronomy · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/gastronomy",
+   "homepage": "https://www.mdpi.com/journal/gastronomy",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jdream",
+   "name": "Journal of Interdisciplinary Research Applied to Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jdream",
+   "homepage": "https://www.mdpi.com/journal/jdream",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_rsee",
+   "name": "Regional Science and Environmental Economics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/rsee",
+   "homepage": "https://www.mdpi.com/journal/rsee",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_joma",
+   "name": "Journal of the Oman Medical Association Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/joma",
+   "homepage": "https://www.mdpi.com/journal/joma",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jpbi",
+   "name": "Journal of Pharmaceutical and BioTech Industry · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jpbi",
+   "homepage": "https://www.mdpi.com/journal/jpbi",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_occuphealth",
+   "name": "Occupational Health · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/occuphealth",
+   "homepage": "https://www.mdpi.com/journal/occuphealth",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_aerobiology",
+   "name": "Aerobiology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/aerobiology",
+   "homepage": "https://www.mdpi.com/journal/aerobiology",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_greenhealth",
+   "name": "Green Health · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/greenhealth",
+   "homepage": "https://www.mdpi.com/journal/greenhealth",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_rjpm",
+   "name": "Romanian Journal of Preventive Medicine Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/rjpm",
+   "homepage": "https://www.mdpi.com/journal/rjpm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_idhm",
+   "name": "Infectious Diseases and Herbal Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/idhm",
+   "homepage": "https://www.mdpi.com/journal/idhm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_aimed",
+   "name": "AI in Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/aimed",
+   "homepage": "https://www.mdpi.com/journal/aimed",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jaestheticmed",
+   "name": "Journal of Aesthetic Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jaestheticmed",
+   "homepage": "https://www.mdpi.com/journal/jaestheticmed",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_clinbioenerg",
+   "name": "Clinical Bioenergetics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/clinbioenerg",
+   "homepage": "https://www.mdpi.com/journal/clinbioenerg",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_aisens",
+   "name": "AI Sensors · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/aisens",
+   "homepage": "https://www.mdpi.com/journal/aisens",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_tph",
+   "name": "Trends in Public Health · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/tph",
+   "homepage": "https://www.mdpi.com/journal/tph",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_mmphys",
+   "name": "Modern Mathematical Physics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/mmphys",
+   "homepage": "https://www.mdpi.com/journal/mmphys",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jgbg",
+   "name": "Journal of Genome Biotechnology and Genetics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jgbg",
+   "homepage": "https://www.mdpi.com/journal/jgbg",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_neuroimaging",
+   "name": "Neuroimaging · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/neuroimaging",
+   "homepage": "https://www.mdpi.com/journal/neuroimaging",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jcrm",
+   "name": "Journal of CardioRenal Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jcrm",
+   "homepage": "https://www.mdpi.com/journal/jcrm",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ijem",
+   "name": "International Journal of Environmental Medicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ijem",
+   "homepage": "https://www.mdpi.com/journal/ijem",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_precisoncol",
+   "name": "Precision Oncology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/precisoncol",
+   "homepage": "https://www.mdpi.com/journal/precisoncol",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jphytomed",
+   "name": "Journal of Phytomedicine · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jphytomed",
+   "homepage": "https://www.mdpi.com/journal/jphytomed",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_hep",
+   "name": "Health Economics and Policy · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/hep",
+   "homepage": "https://www.mdpi.com/journal/hep",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_dhi",
+   "name": "Digital Health and Innovation · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/dhi",
+   "homepage": "https://www.mdpi.com/journal/dhi",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_superintelligence",
+   "name": "Journal of Superintelligence · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/superintelligence",
+   "homepage": "https://www.mdpi.com/journal/superintelligence",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_ijmd",
+   "name": "International Journal of Medical Devices · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/ijmd",
+   "homepage": "https://www.mdpi.com/journal/ijmd",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_environremediat",
+   "name": "Environmental Remediation · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/environremediat",
+   "homepage": "https://www.mdpi.com/journal/environremediat",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_meb",
+   "name": "Medical Ethics and Bioethics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/meb",
+   "homepage": "https://www.mdpi.com/journal/meb",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_bcrc",
+   "name": "Breast Cancer Research and Care · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/bcrc",
+   "homepage": "https://www.mdpi.com/journal/bcrc",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_mcb",
+   "name": "Mathematical and Computational Biology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/mcb",
+   "homepage": "https://www.mdpi.com/journal/mcb",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_rdt",
+   "name": "Rare Diseases and Therapeutics · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/rdt",
+   "homepage": "https://www.mdpi.com/journal/rdt",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_strokerep",
+   "name": "Stroke Reports · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/strokerep",
+   "homepage": "https://www.mdpi.com/journal/strokerep",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_gynecolcancer",
+   "name": "Gynecologic Cancer · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/gynecolcancer",
+   "homepage": "https://www.mdpi.com/journal/gynecolcancer",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_sustainpackag",
+   "name": "Sustainable Packaging · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/sustainpackag",
+   "homepage": "https://www.mdpi.com/journal/sustainpackag",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_aibiol",
+   "name": "AI Biology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/aibiol",
+   "homepage": "https://www.mdpi.com/journal/aibiol",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_healthcmater",
+   "name": "Healthcare Materials · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/healthcmater",
+   "homepage": "https://www.mdpi.com/journal/healthcmater",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_jfth",
+   "name": "Journal of Fast-Track Health Society Journal · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/jfth",
+   "homepage": "https://www.mdpi.com/journal/jfth",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_sti",
+   "name": "Spatio-Temporal Intelligence · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/sti",
+   "homepage": "https://www.mdpi.com/journal/sti",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_bse",
+   "name": "Biomedical Science and Engineering · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/bse",
+   "homepage": "https://www.mdpi.com/journal/bse",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_robots",
+   "name": "Robots · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/robots",
+   "homepage": "https://www.mdpi.com/journal/robots",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_breastdis",
+   "name": "Breast Disease · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/breastdis",
+   "homepage": "https://www.mdpi.com/journal/breastdis",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "mdpi_silicobiol",
+   "name": "In Silico Biology · MDPI",
+   "url": "https://www.mdpi.com/rss/journal/silicobiol",
+   "homepage": "https://www.mdpi.com/journal/silicobiol",
+   "kind": "journal_feed",
+   "platform": "mdpi"
+  },
+  {
+   "id": "frontiers_aging_neuroscience",
+   "name": "Frontiers in Aging Neuroscience · Frontiers",
+   "url": "https://www.frontiersin.org/journals/aging-neuroscience/rss",
+   "homepage": "https://www.frontiersin.org/journals/aging-neuroscience",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_allergy",
+   "name": "Frontiers in Allergy · Frontiers",
+   "url": "https://www.frontiersin.org/journals/allergy/rss",
+   "homepage": "https://www.frontiersin.org/journals/allergy",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_analytical_science",
+   "name": "Frontiers in Analytical Science · Frontiers",
+   "url": "https://www.frontiersin.org/journals/analytical-science/rss",
+   "homepage": "https://www.frontiersin.org/journals/analytical-science",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_artificial_intelligence",
+   "name": "Frontiers in Artificial Intelligence · Frontiers",
+   "url": "https://www.frontiersin.org/journals/artificial-intelligence/rss",
+   "homepage": "https://www.frontiersin.org/journals/artificial-intelligence",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_bioengineering_and_biotechnology",
+   "name": "Frontiers in Bioengineering and Biotechnology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/rss",
+   "homepage": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_bioinformatics",
+   "name": "Frontiers in Bioinformatics · Frontiers",
+   "url": "https://www.frontiersin.org/journals/bioinformatics/rss",
+   "homepage": "https://www.frontiersin.org/journals/bioinformatics",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_cardiovascular_medicine",
+   "name": "Frontiers in Cardiovascular Medicine · Frontiers",
+   "url": "https://www.frontiersin.org/journals/cardiovascular-medicine/rss",
+   "homepage": "https://www.frontiersin.org/journals/cardiovascular-medicine",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_cell_and_developmental_biology",
+   "name": "Frontiers in Cell and Developmental Biology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/cell-and-developmental-biology/rss",
+   "homepage": "https://www.frontiersin.org/journals/cell-and-developmental-biology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_cellular_and_infection_microbiology",
+   "name": "Frontiers in Cellular and Infection Microbiology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/rss",
+   "homepage": "https://www.frontiersin.org/journals/cellular-and-infection-microbiology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_clinical_diabetes_and_healthcare",
+   "name": "Frontiers in Clinical Diabetes and Healthcare · Frontiers",
+   "url": "https://www.frontiersin.org/journals/clinical-diabetes-and-healthcare/rss",
+   "homepage": "https://www.frontiersin.org/journals/clinical-diabetes-and-healthcare",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_digital_health",
+   "name": "Frontiers in Digital Health · Frontiers",
+   "url": "https://www.frontiersin.org/journals/digital-health/rss",
+   "homepage": "https://www.frontiersin.org/journals/digital-health",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_drug_delivery",
+   "name": "Frontiers in Drug Delivery · Frontiers",
+   "url": "https://www.frontiersin.org/journals/drug-delivery/rss",
+   "homepage": "https://www.frontiersin.org/journals/drug-delivery",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_endocrinology",
+   "name": "Frontiers in Endocrinology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/endocrinology/rss",
+   "homepage": "https://www.frontiersin.org/journals/endocrinology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_epidemiology",
+   "name": "Frontiers in Epidemiology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/epidemiology/rss",
+   "homepage": "https://www.frontiersin.org/journals/epidemiology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_genetics",
+   "name": "Frontiers in Genetics · Frontiers",
+   "url": "https://www.frontiersin.org/journals/genetics/rss",
+   "homepage": "https://www.frontiersin.org/journals/genetics",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_human_neuroscience",
+   "name": "Frontiers in Human Neuroscience · Frontiers",
+   "url": "https://www.frontiersin.org/journals/human-neuroscience/rss",
+   "homepage": "https://www.frontiersin.org/journals/human-neuroscience",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_immunology",
+   "name": "Frontiers in Immunology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/immunology/rss",
+   "homepage": "https://www.frontiersin.org/journals/immunology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_medicine",
+   "name": "Frontiers in Medicine · Frontiers",
+   "url": "https://www.frontiersin.org/journals/medicine/rss",
+   "homepage": "https://www.frontiersin.org/journals/medicine",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_microbiology",
+   "name": "Frontiers in Microbiology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/microbiology/rss",
+   "homepage": "https://www.frontiersin.org/journals/microbiology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_molecular_biosciences",
+   "name": "Frontiers in Molecular Biosciences · Frontiers",
+   "url": "https://www.frontiersin.org/journals/molecular-biosciences/rss",
+   "homepage": "https://www.frontiersin.org/journals/molecular-biosciences",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_molecular_medicine",
+   "name": "Frontiers in Molecular Medicine · Frontiers",
+   "url": "https://www.frontiersin.org/journals/molecular-medicine/rss",
+   "homepage": "https://www.frontiersin.org/journals/molecular-medicine",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_neuroinformatics",
+   "name": "Frontiers in Neuroinformatics · Frontiers",
+   "url": "https://www.frontiersin.org/journals/neuroinformatics/rss",
+   "homepage": "https://www.frontiersin.org/journals/neuroinformatics",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_neuroscience",
+   "name": "Frontiers in Neuroscience · Frontiers",
+   "url": "https://www.frontiersin.org/journals/neuroscience/rss",
+   "homepage": "https://www.frontiersin.org/journals/neuroscience",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_nuclear_medicine",
+   "name": "Frontiers in Nuclear Medicine · Frontiers",
+   "url": "https://www.frontiersin.org/journals/nuclear-medicine/rss",
+   "homepage": "https://www.frontiersin.org/journals/nuclear-medicine",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_nutrition",
+   "name": "Frontiers in Nutrition · Frontiers",
+   "url": "https://www.frontiersin.org/journals/nutrition/rss",
+   "homepage": "https://www.frontiersin.org/journals/nutrition",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_oncology",
+   "name": "Frontiers in Oncology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/oncology/rss",
+   "homepage": "https://www.frontiersin.org/journals/oncology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_oral_health",
+   "name": "Frontiers in Oral Health · Frontiers",
+   "url": "https://www.frontiersin.org/journals/oral-health/rss",
+   "homepage": "https://www.frontiersin.org/journals/oral-health",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_pain_research",
+   "name": "Frontiers in Pain Research · Frontiers",
+   "url": "https://www.frontiersin.org/journals/pain-research/rss",
+   "homepage": "https://www.frontiersin.org/journals/pain-research",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_pediatrics",
+   "name": "Frontiers in Pediatrics · Frontiers",
+   "url": "https://www.frontiersin.org/journals/pediatrics/rss",
+   "homepage": "https://www.frontiersin.org/journals/pediatrics",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_pharmacology",
+   "name": "Frontiers in Pharmacology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/pharmacology/rss",
+   "homepage": "https://www.frontiersin.org/journals/pharmacology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_physiology",
+   "name": "Frontiers in Physiology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/physiology/rss",
+   "homepage": "https://www.frontiersin.org/journals/physiology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_psychiatry",
+   "name": "Frontiers in Psychiatry · Frontiers",
+   "url": "https://www.frontiersin.org/journals/psychiatry/rss",
+   "homepage": "https://www.frontiersin.org/journals/psychiatry",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_public_health",
+   "name": "Frontiers in Public Health · Frontiers",
+   "url": "https://www.frontiersin.org/journals/public-health/rss",
+   "homepage": "https://www.frontiersin.org/journals/public-health",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_radiology",
+   "name": "Frontiers in Radiology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/radiology/rss",
+   "homepage": "https://www.frontiersin.org/journals/radiology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_rehabilitation_sciences",
+   "name": "Frontiers in Rehabilitation Sciences · Frontiers",
+   "url": "https://www.frontiersin.org/journals/rehabilitation-sciences/rss",
+   "homepage": "https://www.frontiersin.org/journals/rehabilitation-sciences",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_surgery",
+   "name": "Frontiers in Surgery · Frontiers",
+   "url": "https://www.frontiersin.org/journals/surgery/rss",
+   "homepage": "https://www.frontiersin.org/journals/surgery",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_systems_biology",
+   "name": "Frontiers in Systems Biology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/systems-biology/rss",
+   "homepage": "https://www.frontiersin.org/journals/systems-biology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_toxicology",
+   "name": "Frontiers in Toxicology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/toxicology/rss",
+   "homepage": "https://www.frontiersin.org/journals/toxicology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_virology",
+   "name": "Frontiers in Virology · Frontiers",
+   "url": "https://www.frontiersin.org/journals/virology/rss",
+   "homepage": "https://www.frontiersin.org/journals/virology",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_virtual_reality",
+   "name": "Frontiers in Virtual Reality · Frontiers",
+   "url": "https://www.frontiersin.org/journals/virtual-reality/rss",
+   "homepage": "https://www.frontiersin.org/journals/virtual-reality",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_big_data",
+   "name": "Frontiers in Big Data · Frontiers",
+   "url": "https://www.frontiersin.org/journals/big-data/rss",
+   "homepage": "https://www.frontiersin.org/journals/big-data",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_cancer_control_and_society",
+   "name": "Frontiers in Cancer Control and Society · Frontiers",
+   "url": "https://www.frontiersin.org/journals/cancer-control-and-society/rss",
+   "homepage": "https://www.frontiersin.org/journals/cancer-control-and-society",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "frontiers_digital_humanities",
+   "name": "Frontiers in Digital Humanities · Frontiers",
+   "url": "https://www.frontiersin.org/journals/digital-humanities/rss",
+   "homepage": "https://www.frontiersin.org/journals/digital-humanities",
+   "kind": "journal_feed",
+   "platform": "frontiers"
+  },
+  {
+   "id": "nature_nm",
+   "name": "Nature Medicine · Nature Portfolio",
+   "url": "https://www.nature.com/nm.rss",
+   "homepage": "https://www.nature.com/nm",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nbt",
+   "name": "Nature Biotechnology · Nature Portfolio",
+   "url": "https://www.nature.com/nbt.rss",
+   "homepage": "https://www.nature.com/nbt",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nrcardio",
+   "name": "Nature Reviews Cardiology · Nature Portfolio",
+   "url": "https://www.nature.com/nrcardio.rss",
+   "homepage": "https://www.nature.com/nrcardio",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nrclinonc",
+   "name": "Nature Reviews Clinical Oncology · Nature Portfolio",
+   "url": "https://www.nature.com/nrclinonc.rss",
+   "homepage": "https://www.nature.com/nrclinonc",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nrgastro",
+   "name": "Nature Reviews Gastroenterology & Hepatology · Nature Portfolio",
+   "url": "https://www.nature.com/nrgastro.rss",
+   "homepage": "https://www.nature.com/nrgastro",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nrrheum",
+   "name": "Nature Reviews Rheumatology · Nature Portfolio",
+   "url": "https://www.nature.com/nrrheum.rss",
+   "homepage": "https://www.nature.com/nrrheum",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nrendo",
+   "name": "Nature Reviews Endocrinology · Nature Portfolio",
+   "url": "https://www.nature.com/nrendo.rss",
+   "homepage": "https://www.nature.com/nrendo",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nrneph",
+   "name": "Nature Reviews Nephrology · Nature Portfolio",
+   "url": "https://www.nature.com/nrneph.rss",
+   "homepage": "https://www.nature.com/nrneph",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nrneurol",
+   "name": "Nature Reviews Neurology · Nature Portfolio",
+   "url": "https://www.nature.com/nrneurol.rss",
+   "homepage": "https://www.nature.com/nrneurol",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nrmp",
+   "name": "Nature Reviews Methods Primers · Nature Portfolio",
+   "url": "https://www.nature.com/nrmp.rss",
+   "homepage": "https://www.nature.com/nrmp",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_npjdigitalmed",
+   "name": "npj Digital Medicine · Nature Portfolio",
+   "url": "https://www.nature.com/npjdigitalmed.rss",
+   "homepage": "https://www.nature.com/npjdigitalmed",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_npjvaccines",
+   "name": "npj Vaccines · Nature Portfolio",
+   "url": "https://www.nature.com/npjvaccines.rss",
+   "homepage": "https://www.nature.com/npjvaccines",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_npjprecisiononcology",
+   "name": "npj Precision Oncology · Nature Portfolio",
+   "url": "https://www.nature.com/npjprecisiononcology.rss",
+   "homepage": "https://www.nature.com/npjprecisiononcology",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_npjmentalhealth",
+   "name": "npj Mental Health Research · Nature Portfolio",
+   "url": "https://www.nature.com/npjmentalhealth.rss",
+   "homepage": "https://www.nature.com/npjmentalhealth",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_npjwomenshealth",
+   "name": "npj Women's Health · Nature Portfolio",
+   "url": "https://www.nature.com/npjwomenshealth.rss",
+   "homepage": "https://www.nature.com/npjwomenshealth",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_ni",
+   "name": "Nature Immunology · Nature Portfolio",
+   "url": "https://www.nature.com/ni.rss",
+   "homepage": "https://www.nature.com/ni",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nmicrobiol",
+   "name": "Nature Microbiology · Nature Portfolio",
+   "url": "https://www.nature.com/nmicrobiol.rss",
+   "homepage": "https://www.nature.com/nmicrobiol",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_nchembio",
+   "name": "Nature Chemical Biology · Nature Portfolio",
+   "url": "https://www.nature.com/nchembio.rss",
+   "homepage": "https://www.nature.com/nchembio",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_ncb",
+   "name": "Nature Cell Biology · Nature Portfolio",
+   "url": "https://www.nature.com/ncb.rss",
+   "homepage": "https://www.nature.com/ncb",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "nature_ncomms",
+   "name": "Nature Communications · Nature Portfolio",
+   "url": "https://www.nature.com/ncomms.rss",
+   "homepage": "https://www.nature.com/ncomms",
+   "kind": "journal_feed",
+   "platform": "nature"
+  },
+  {
+   "id": "arxiv_rss_cs_ai",
+   "name": "arXiv cs.AI",
+   "url": "https://rss.arxiv.org/rss/cs.AI",
+   "homepage": "https://arxiv.org/list/cs.AI/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_lg",
+   "name": "arXiv cs.LG",
+   "url": "https://rss.arxiv.org/rss/cs.LG",
+   "homepage": "https://arxiv.org/list/cs.LG/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_cl",
+   "name": "arXiv cs.CL",
+   "url": "https://rss.arxiv.org/rss/cs.CL",
+   "homepage": "https://arxiv.org/list/cs.CL/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_cv",
+   "name": "arXiv cs.CV",
+   "url": "https://rss.arxiv.org/rss/cs.CV",
+   "homepage": "https://arxiv.org/list/cs.CV/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_ne",
+   "name": "arXiv cs.NE",
+   "url": "https://rss.arxiv.org/rss/cs.NE",
+   "homepage": "https://arxiv.org/list/cs.NE/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_ro",
+   "name": "arXiv cs.RO",
+   "url": "https://rss.arxiv.org/rss/cs.RO",
+   "homepage": "https://arxiv.org/list/cs.RO/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_stat_ml",
+   "name": "arXiv stat.ML",
+   "url": "https://rss.arxiv.org/rss/stat.ML",
+   "homepage": "https://arxiv.org/list/stat.ML/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_eess_iv",
+   "name": "arXiv eess.IV",
+   "url": "https://rss.arxiv.org/rss/eess.IV",
+   "homepage": "https://arxiv.org/list/eess.IV/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_eess_sp",
+   "name": "arXiv eess.SP",
+   "url": "https://rss.arxiv.org/rss/eess.SP",
+   "homepage": "https://arxiv.org/list/eess.SP/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_q-bio_bm",
+   "name": "arXiv q-bio.BM",
+   "url": "https://rss.arxiv.org/rss/q-bio.BM",
+   "homepage": "https://arxiv.org/list/q-bio.BM/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_q-bio_gn",
+   "name": "arXiv q-bio.GN",
+   "url": "https://rss.arxiv.org/rss/q-bio.GN",
+   "homepage": "https://arxiv.org/list/q-bio.GN/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_q-bio_mn",
+   "name": "arXiv q-bio.MN",
+   "url": "https://rss.arxiv.org/rss/q-bio.MN",
+   "homepage": "https://arxiv.org/list/q-bio.MN/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_q-bio_qm",
+   "name": "arXiv q-bio.QM",
+   "url": "https://rss.arxiv.org/rss/q-bio.QM",
+   "homepage": "https://arxiv.org/list/q-bio.QM/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_q-bio_to",
+   "name": "arXiv q-bio.TO",
+   "url": "https://rss.arxiv.org/rss/q-bio.TO",
+   "homepage": "https://arxiv.org/list/q-bio.TO/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_q-bio_br",
+   "name": "arXiv q-bio.BR",
+   "url": "https://rss.arxiv.org/rss/q-bio.BR",
+   "homepage": "https://arxiv.org/list/q-bio.BR/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_q-bio_cb",
+   "name": "arXiv q-bio.CB",
+   "url": "https://rss.arxiv.org/rss/q-bio.CB",
+   "homepage": "https://arxiv.org/list/q-bio.CB/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_q-bio_pe",
+   "name": "arXiv q-bio.PE",
+   "url": "https://rss.arxiv.org/rss/q-bio.PE",
+   "homepage": "https://arxiv.org/list/q-bio.PE/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_q-bio_sc",
+   "name": "arXiv q-bio.SC",
+   "url": "https://rss.arxiv.org/rss/q-bio.SC",
+   "homepage": "https://arxiv.org/list/q-bio.SC/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_physics_med-ph",
+   "name": "arXiv physics.med-ph",
+   "url": "https://rss.arxiv.org/rss/physics.med-ph",
+   "homepage": "https://arxiv.org/list/physics.med-ph/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_physics_bio-ph",
+   "name": "arXiv physics.bio-ph",
+   "url": "https://rss.arxiv.org/rss/physics.bio-ph",
+   "homepage": "https://arxiv.org/list/physics.bio-ph/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cond-mat_soft",
+   "name": "arXiv cond-mat.soft",
+   "url": "https://rss.arxiv.org/rss/cond-mat.soft",
+   "homepage": "https://arxiv.org/list/cond-mat.soft/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_cy",
+   "name": "arXiv cs.CY",
+   "url": "https://rss.arxiv.org/rss/cs.CY",
+   "homepage": "https://arxiv.org/list/cs.CY/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_db",
+   "name": "arXiv cs.DB",
+   "url": "https://rss.arxiv.org/rss/cs.DB",
+   "homepage": "https://arxiv.org/list/cs.DB/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_dc",
+   "name": "arXiv cs.DC",
+   "url": "https://rss.arxiv.org/rss/cs.DC",
+   "homepage": "https://arxiv.org/list/cs.DC/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_hc",
+   "name": "arXiv cs.HC",
+   "url": "https://rss.arxiv.org/rss/cs.HC",
+   "homepage": "https://arxiv.org/list/cs.HC/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_ir",
+   "name": "arXiv cs.IR",
+   "url": "https://rss.arxiv.org/rss/cs.IR",
+   "homepage": "https://arxiv.org/list/cs.IR/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_se",
+   "name": "arXiv cs.SE",
+   "url": "https://rss.arxiv.org/rss/cs.SE",
+   "homepage": "https://arxiv.org/list/cs.SE/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_cr",
+   "name": "arXiv cs.CR",
+   "url": "https://rss.arxiv.org/rss/cs.CR",
+   "homepage": "https://arxiv.org/list/cs.CR/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_econ_em",
+   "name": "arXiv econ.EM",
+   "url": "https://rss.arxiv.org/rss/econ.EM",
+   "homepage": "https://arxiv.org/list/econ.EM/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_stat_ap",
+   "name": "arXiv stat.AP",
+   "url": "https://rss.arxiv.org/rss/stat.AP",
+   "homepage": "https://arxiv.org/list/stat.AP/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_stat_me",
+   "name": "arXiv stat.ME",
+   "url": "https://rss.arxiv.org/rss/stat.ME",
+   "homepage": "https://arxiv.org/list/stat.ME/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_math_oc",
+   "name": "arXiv math.OC",
+   "url": "https://rss.arxiv.org/rss/math.OC",
+   "homepage": "https://arxiv.org/list/math.OC/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_ma",
+   "name": "arXiv cs.MA",
+   "url": "https://rss.arxiv.org/rss/cs.MA",
+   "homepage": "https://arxiv.org/list/cs.MA/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "arxiv_rss_cs_ni",
+   "name": "arXiv cs.NI",
+   "url": "https://rss.arxiv.org/rss/cs.NI",
+   "homepage": "https://arxiv.org/list/cs.NI/recent",
+   "kind": "preprint_feed",
+   "platform": "arxiv"
+  },
+  {
+   "id": "plos_medicine",
+   "name": "PLOS Medicine",
+   "url": "https://journals.plos.org/plosmedicine/feed/atom",
+   "homepage": "https://journals.plos.org/plosmedicine/",
+   "kind": "journal_feed",
+   "platform": "PLOS"
+  },
+  {
+   "id": "plos_one",
+   "name": "PLOS One",
+   "url": "https://journals.plos.org/plosone/feed/atom",
+   "homepage": "https://journals.plos.org/plosone/",
+   "kind": "journal_feed",
+   "platform": "PLOS"
+  },
+  {
+   "id": "plos_genetics",
+   "name": "PLOS Genetics",
+   "url": "https://journals.plos.org/plosgenetics/feed/atom",
+   "homepage": "https://journals.plos.org/plosgenetics/",
+   "kind": "journal_feed",
+   "platform": "PLOS"
+  },
+  {
+   "id": "plos_biology",
+   "name": "PLOS Biology",
+   "url": "https://journals.plos.org/plosbiology/feed/atom",
+   "homepage": "https://journals.plos.org/plosbiology/",
+   "kind": "journal_feed",
+   "platform": "PLOS"
+  },
+  {
+   "id": "plos_compbiol",
+   "name": "PLOS Computational Biology",
+   "url": "https://journals.plos.org/ploscompbiol/feed/atom",
+   "homepage": "https://journals.plos.org/ploscompbiol/",
+   "kind": "journal_feed",
+   "platform": "PLOS"
+  },
+  {
+   "id": "plos_pathogens",
+   "name": "PLOS Pathogens",
+   "url": "https://journals.plos.org/plospathogens/feed/atom",
+   "homepage": "https://journals.plos.org/plospathogens/",
+   "kind": "journal_feed",
+   "platform": "PLOS"
+  },
+  {
+   "id": "plos_ntds",
+   "name": "PLOS Neglected Tropical Diseases",
+   "url": "https://journals.plos.org/plosntds/feed/atom",
+   "homepage": "https://journals.plos.org/plosntds/",
+   "kind": "journal_feed",
+   "platform": "PLOS"
+  },
+  {
+   "id": "plos_digital_health",
+   "name": "PLOS Digital Health",
+   "url": "https://journals.plos.org/digitalhealth/feed/atom",
+   "homepage": "https://journals.plos.org/digitalhealth/",
+   "kind": "journal_feed",
+   "platform": "PLOS"
+  },
+  {
+   "id": "elife_recent",
+   "name": "eLife",
+   "url": "https://elifesciences.org/rss/recent.xml",
+   "homepage": "https://elifesciences.org/",
+   "kind": "journal_feed",
+   "platform": "eLife"
+  },
+  {
+   "id": "bmj_recent",
+   "name": "BMJ · Recent Articles",
+   "url": "https://www.bmj.com/rss/recent.xml",
+   "homepage": "https://www.bmj.com/",
+   "kind": "journal_feed",
+   "platform": "BMJ"
+  },
+  {
+   "id": "lancet_current",
+   "name": "The Lancet",
+   "url": "https://www.thelancet.com/rssfeed/lancet_current.xml",
+   "homepage": "https://www.thelancet.com/",
+   "kind": "journal_feed",
+   "platform": "The Lancet"
+  },
+  {
+   "id": "nejm_toc",
+   "name": "New England Journal of Medicine",
+   "url": "https://www.nejm.org/action/showFeed?type=etoc&feed=rss&jc=nejm",
+   "homepage": "https://www.nejm.org/",
+   "kind": "journal_feed",
+   "platform": "NEJM"
+  },
+  {
+   "id": "nature_biomedical_engineering",
+   "name": "Nature Biomedical Engineering",
+   "url": "https://www.nature.com/natbiomedeng.rss",
+   "homepage": "https://www.nature.com/natbiomedeng/",
+   "kind": "journal_feed",
+   "platform": "Nature Portfolio"
+  },
+  {
+   "id": "nature_machine_intelligence",
+   "name": "Nature Machine Intelligence",
+   "url": "https://www.nature.com/natmachintell.rss",
+   "homepage": "https://www.nature.com/natmachintell/",
+   "kind": "journal_feed",
+   "platform": "Nature Portfolio"
+  },
+  {
+   "id": "nature_reviews_drug_discovery",
+   "name": "Nature Reviews Drug Discovery",
+   "url": "https://www.nature.com/nrd.rss",
+   "homepage": "https://www.nature.com/nrd/",
+   "kind": "journal_feed",
+   "platform": "Nature Portfolio"
+  },
+  {
+   "id": "who_news",
+   "name": "World Health Organization · 新闻",
+   "url": "https://www.who.int/rss-feeds/news-english.xml",
+   "homepage": "https://www.who.int/news-room",
+   "kind": "news_feed",
+   "platform": "WHO"
+  },
+  {
+   "id": "lancet_oncology",
+   "name": "The Lancet Oncology",
+   "url": "https://www.thelancet.com/rssfeed/lanonc_current.xml",
+   "homepage": "https://www.thelancet.com/journals/lanonc/home",
+   "kind": "journal_feed",
+   "platform": "The Lancet"
+  },
+  {
+   "id": "lancet_infectious",
+   "name": "The Lancet Infectious Diseases",
+   "url": "https://www.thelancet.com/rssfeed/laninf_current.xml",
+   "homepage": "https://www.thelancet.com/journals/laninf/home",
+   "kind": "journal_feed",
+   "platform": "The Lancet"
+  },
+  {
+   "id": "lancet_haematology",
+   "name": "The Lancet Haematology",
+   "url": "https://www.thelancet.com/rssfeed/lanhae_current.xml",
+   "homepage": "https://www.thelancet.com/journals/lanhae/home",
+   "kind": "journal_feed",
+   "platform": "The Lancet"
+  },
+  {
+   "id": "lancet_diabetes",
+   "name": "The Lancet Diabetes & Endocrinology",
+   "url": "https://www.thelancet.com/rssfeed/landia_current.xml",
+   "homepage": "https://www.thelancet.com/journals/landia/home",
+   "kind": "journal_feed",
+   "platform": "The Lancet"
+  },
+  {
+   "id": "lancet_respiratory",
+   "name": "The Lancet Respiratory Medicine",
+   "url": "https://www.thelancet.com/rssfeed/lanres_current.xml",
+   "homepage": "https://www.thelancet.com/journals/lanres/home",
+   "kind": "journal_feed",
+   "platform": "The Lancet"
+  },
+  {
+   "id": "catalog_medicalxpress",
+   "name": "Medical Xpress",
+   "url": "https://medicalxpress.com/rss-feed/",
+   "homepage": "https://medicalxpress.com/",
+   "kind": "news_feed",
+   "platform": "Medical Xpress"
+  },
+  {
+   "id": "catalog_statnews",
+   "name": "STAT News",
+   "url": "https://www.statnews.com/feed/",
+   "homepage": "https://www.statnews.com/",
+   "kind": "news_feed",
+   "platform": "STAT News"
+  },
+  {
+   "id": "catalog_sciencedaily_health",
+   "name": "ScienceDaily · Health & Medicine",
+   "url": "https://www.sciencedaily.com/rss/health_medicine.xml",
+   "homepage": "https://www.sciencedaily.com/news/health_medicine/",
+   "kind": "news_feed",
+   "platform": "ScienceDaily"
+  },
+  {
+   "id": "catalog_sciencedaily_pharma",
+   "name": "ScienceDaily · Pharmacology",
+   "url": "https://www.sciencedaily.com/rss/health_medicine/pharmacology.xml",
+   "homepage": "https://www.sciencedaily.com/news/health_medicine/pharmacology/",
+   "kind": "news_feed",
+   "platform": "ScienceDaily"
+  },
+  {
+   "id": "catalog_sciencedaily_mindbrain",
+   "name": "ScienceDaily · Mind & Brain",
+   "url": "https://www.sciencedaily.com/rss/mind_brain.xml",
+   "homepage": "https://www.sciencedaily.com/news/mind_brain/",
+   "kind": "news_feed",
+   "platform": "ScienceDaily"
+  }
+ ]
+}

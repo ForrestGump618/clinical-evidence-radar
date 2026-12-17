@@ -69,15 +69,16 @@ jobs:
         id: persist
         run: |
           set -e
-          if [ "${{ steps.refresh.outputs.data_changed }}" != "true" ]; then
+          data_changed="${{ steps.refresh.outputs.data_changed }}"
+          health_changed="${{ steps.refresh.outputs.health_changed }}"
+          if [ "$data_changed" != "true" ] && [ "$health_changed" != "true" ]; then
             echo "material=false" >> "$GITHUB_OUTPUT"
-            echo "No material data change; skipping state commit and Pages deploy"
+            echo "No material data or source-health change; skipping state commit"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f state/seen.json state/sources.json state/heartbeat.json archive
-          material=true
+          material="$data_changed"
           echo "material=$material" >> "$GITHUB_OUTPUT"
           rm -rf /tmp/ce-state && mkdir -p /tmp/ce-state
           cp -a state /tmp/ce-state/state
@@ -85,14 +86,18 @@ jobs:
           git fetch origin main
           git reset --hard origin/main
           rm -rf state archive && cp -a /tmp/ce-state/state state && cp -a /tmp/ce-state/archive archive
-          git add -f state/seen.json state/sources.json state/heartbeat.json archive
-          if [ "$material" = "true" ]; then
+          if [ "$data_changed" = "true" ]; then
+            git add -f state/seen.json state/sources.json state/heartbeat.json archive
             if ! git diff --cached --quiet; then
               git commit -m "chore(data): update clinical evidence snapshot"
               git push origin HEAD:main
             fi
-          else
-            echo "No material data change"
+          elif [ "$health_changed" = "true" ]; then
+            git add -f state/sources.json
+            if ! git diff --cached --quiet; then
+              git commit -m "chore(state): record clinical source health"
+              git push origin HEAD:main
+            fi
           fi
       - name: Decide whether to deploy
         id: decide
