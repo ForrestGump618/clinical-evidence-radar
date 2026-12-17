@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T16:40:15Z",
+ "updated_at": "2026-12-17T16:50:23Z",
  "items": {
   "ce306e3a9d07": {
    "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
@@ -84,7 +84,7 @@
   },
   "ce1e67e78bae": {
    "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
-   "title_zh": "Zealand 暂停一项肥胖试验；Tenaya 终止基因疗法项目；抗菌药交易简讯",
+   "title_zh": "Zealand 暂停一项肥胖症试验；Tenaya 终止基因疗法；抗菌药交易动态",
    "item_type": "drug_news",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-17T15:21:05Z",
@@ -95,7 +95,7 @@
    "doi": null,
    "url": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/",
    "evidence_value_score": 12,
-   "clarity_level": "pending",
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce6b2e0d6199": {
