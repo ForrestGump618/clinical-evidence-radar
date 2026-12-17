@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-16T22:10:24Z",
+"updated_at": "2026-12-17T00:20:23Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -6972,6 +6972,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-16T22:10:24Z"
+}
+},
+"ceea38118f49": {
+"hash": "c97ed5892f82dcce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "首创ITGB4靶向ADC CS5006达成双重里程碑：澳大利亚首例患者入组、中国IND获批",
+"summary_zh": "基石药业（CStone，HKEX:2616）通过企业新闻稿宣布，其自主研发的ITGB4靶向抗体偶联药物（ADC）CS5006在澳大利亚完成首例患者入组，并在中国获得IND批准。该消息属于公司公告和管线进展通报，未披露任何疗效、安全性、剂量或入组人数的临床数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“首例患者入组”和“IND获批”两个操作性里程碑，无任何研究设计细节（剂量爬坡/扩展、样本量、终点）或结果数据，无法对疗效或安全性作出任何明确判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于企业新闻稿层次的管线进展信息，既非同行评议的完整试验报告，也无原始数据，不构成可评价的循证证据；仅提示该靶点/产品进入早期临床阶段。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "启动首例入组和获得IND批准是监管与运营事件，相对于现有标准治疗并未新增任何疗效或安全性证据；ITGB4-ADC的临床价值仍需后续I期数据验证。",
+"key_points": [
+"CS5006为ITGB4靶向ADC，澳大利亚首例患者入组、中国IND获批",
+"信息来源为PR Newswire发布的企业新闻稿，未提供试验设计或结果数据",
+"属于早期临床启动信息，不能作为疗效或安全性的依据"
+],
+"limitations": [
+"仅有注册/启动信息，无结果数据，无法评估有效性与安全性",
+"新闻稿为企业单方发布，未经同行评议或监管审评文件验证",
+"未说明适应症、剂量方案、终点设置及样本量，结论外推性不明"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T00:20:23Z"
 }
 }
 }

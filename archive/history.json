@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T00:10:15Z",
+ "updated_at": "2026-12-17T00:20:12Z",
  "items": {
+  "ceea38118f49": {
+   "title": "First-in-Class ITGB4-Targeting ADC CS5006 Achieves Dual Milestones: First Patient Enrollment in Australia and IND Approval in China",
+   "title_zh": "首创ITGB4靶向ADC CS5006达成双重里程碑：澳大利亚首例患者入组、中国IND获批",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-17T00:15:00Z",
+   "first_seen_at": "2026-12-17T00:20:12Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/first-in-class-itgb4-targeting-adc-cs5006-achieves-dual-milestones-first-patient-enrollment-in-australia-and-ind-approval-in-china-302969092.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce7710a2a902": {
    "title": "Nearly 3 in 10 Americans have avoided a healthcare facility over safety concerns, new Verkada study finds",
    "title_zh": "Verkada 调查称近3成美国人因安全顾虑而回避就医场所",
