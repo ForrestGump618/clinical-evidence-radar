@@ -330,6 +330,18 @@
   function specialtyOf(id) { return state.specMap[id] || state.specMap.general || { id: 'general', name: '综合 / 其他', short: '综合', color: '#64748b' }; }
   function specVars(sid) { const s = specialtyOf(sid); return `--sc:${esc(s.color || '#64748b')};--tc:${esc(s.color || '#64748b')};`; }
   function assessmentOf(item) { return item.assessment || { status: 'rule', clarity_level: 'pending', evidence_value_level: 'insufficient', evidence_value_score: 0, adds_new_evidence: 'uncertain' }; }
+
+function evidenceDimensionsHtml(a) {
+  const dims = a && a.evidence_dimensions; if (!dims || typeof dims !== 'object') return '';
+  const labels = { methodology_quality: '方法学质量', certainty_of_evidence: '证据确定性', clinical_impact: '临床实践影响', incremental_value: '证据增量', applicability: '适用人群', benefit_risk: '获益风险' };
+  const rows = Object.entries(labels).map(([k, label]) => {
+    const v = dims[k]; if (!v || typeof v !== 'object') return '';
+    const score = v.score == null ? null : Number(v.score); if (score !== null && !Number.isFinite(score)) return '';
+    const reason = String(v.reason || '').trim(); if (score === null && !reason) return '';
+    return `<div class="ev-dim-row"><div class="ev-dim-head"><span>${esc(label)}</span><b>${score === null ? '未知' : Math.round(score)}</b></div><div class="ev-dim-track"><i style="width:${score === null ? 0 : Math.max(3, Math.min(100, score))}%"></i></div>${reason ? `<p>${esc(reason)}</p>` : ''}</div>`;
+  }).filter(Boolean);
+  return rows.length ? `<div class="ev-dimensions"><div class="ev-dim-title">分项证据评估<span>0–100 · 未知维度保留为空</span></div><div class="ev-dim-grid">${rows.join('')}</div></div>` : '';
+}
   function titleOf(item) { const a = assessmentOf(item); return a.title_zh || item.title; }
   function summaryOf(item, fallbackLimit = 240) {
     const a = assessmentOf(item);
@@ -540,6 +552,7 @@
         <div class="ai-panel"><small>证据价值</small><div class="ai-score-row"><span class="ai-score">${a.status === 'ai' ? Math.round(a.evidence_value_score || 0) : '—'}<small>/100</small></span><strong>${VALUE[a.evidence_value_level] || '待评估'}</strong></div><div class="ai-score-bar"><span style="width:${a.status === 'ai' ? Math.max(4, Math.min(100, Number(a.evidence_value_score) || 0)) : 0}%"></span></div><p>${esc(a.evidence_value_reason_zh || '等待 AI 进一步评估。')}</p></div>
         <div class="ai-panel"><small>是否新增循证证据</small><strong><span class="assess-chip new-${esc(a.adds_new_evidence || 'uncertain')}">${NEWEV[a.adds_new_evidence] || '不确定'}</span></strong><p>${esc(a.new_evidence_reason_zh || '等待 AI 进一步评估。')}</p></div>
       </div>
+      ${evidenceDimensionsHtml(a)}
       <div class="ai-bullets"><div><h3>${icon('check', 12)}关键要点</h3><ul>${(a.key_points || []).map((x) => `<li>${esc(x)}</li>`).join('') || '<li>暂无</li>'}</ul></div><div><h3>${icon('shield', 12)}局限与解读边界</h3><ul>${(a.limitations || []).map((x) => `<li>${esc(x)}</li>`).join('') || '<li>暂无</li>'}</ul></div></div>
       <p class="ai-note">${a.status === 'ai' ? `由 ${esc(a.model || 'DeepSeek')} 生成${a.assessed_at ? ' · ' + dateText(a.assessed_at) : ''} · ` : '当前为规则预评，AI 评估将在后台队列中补充 · '}AI 评估仅作研究辅助，不替代系统评价、同行评议全文或临床决策；请以原始登记/论文为准。</p>
     </section>`;
@@ -564,11 +577,14 @@
   function hotClusterCard(c) {
     const badgeNames = { new: '新事件', surge: '快速升温', rising: '升温中' };
     const badges = (c.badges || []).map((b) => `<span class="hot-badge hot-badge-${esc(b)}">${esc(badgeNames[b] || b)}</span>`).join('');
+    const imp = c.importance != null && Number.isFinite(Number(c.importance)) ? `<span class="hot-importance" title="科学重要性来自上游证据/规则质量信号，与传播热度分开"><b>${Math.round(Number(c.importance))}</b><small> /100 科学重要性</small></span>` : '';
+    const upd = Number(c.update_count) > 0 ? `<span class="hot-badge hot-badge-update">更新 ${num(c.update_count)} 次 · ${num(c.version_count)} 个版本</span>` : '';
+    const versions = Array.isArray(c.version_history) && c.version_history.length > 1 ? `<div class="hot-versions"><span class="hot-versions-label">版本</span>${c.version_history.slice(-4).map((v) => `<span class="hot-version" title="${esc(v.title || '')}">${esc(v.title_zh || v.title || '')}${v.published_at ? ' · ' + esc(timeText(v.published_at)) : ''}</span>`).join('')}</div>` : '';
     const channels = Object.entries(c.channels || {}).map(([k, v]) => `<span class="hot-channel">${esc(k)} · ${num(v)}</span>`).join('');
     const items = (c.items || []).slice(0, 5).map((it) => `<div class="hot-item"><a href="#/item/${encodeURIComponent(it.id || '')}" title="${esc(it.title || '')}">${esc(it.title_zh || it.title || '')}</a><span class="hot-item-meta">${esc(it.source_name || '')} · ${esc(it.channel || '')} · ${esc(timeText(it.published_at))}</span></div>`).join('');
     const pct = c.trend_pct == null ? '' : `<span class="hot-trend ${c.trend_pct >= 0 ? 'up' : 'down'}">${c.trend_pct >= 0 ? '+' : ''}${esc(c.trend_pct)}% / 6h</span>`;
     return `<article class="hot-card">
-      <div class="hot-card-head"><div class="hot-score" title="AIHOT 同款热度刻度：每个独立来源最多计一次，24 小时半衰期"><strong>${esc(c.heat)}</strong><small>热度</small></div><div class="hot-card-body"><div class="hot-top">${badges}<span class="hot-stat">${num(c.participant_count)} 个独立来源</span><span class="hot-stat">${num(c.recent_6h_count)} 个近 6 小时新参与</span>${pct}</div><h2 class="hot-title">${esc(c.title)}</h2>${c.summary ? `<p class="hot-summary">${esc(c.summary)}</p>` : ''}<div class="hot-channels">${channels}</div><div class="hot-items">${items}</div><div class="hot-actions"><a class="btn btn-sm btn-ghost" href="${esc(safeUrl(c.representative_url))}" target="_blank" rel="noopener noreferrer">${icon('external', 12)}打开代表来源</a></div></div></div>
+      <div class="hot-card-head"><div class="hot-score" title="传播热度：每个独立来源最多计一次，24 小时半衰期"><strong>${esc(c.heat)}</strong><small>传播热度</small></div><div class="hot-card-body"><div class="hot-top">${badges}${imp}${upd}<span class="hot-stat">${num(c.participant_count)} 个独立来源</span><span class="hot-stat">${num(c.recent_6h_count)} 个近 6 小时新参与</span>${pct}</div><h2 class="hot-title">${esc(c.title)}</h2>${c.summary ? `<p class="hot-summary">${esc(c.summary)}</p>` : ''}${versions}<div class="hot-channels">${channels}</div><div class="hot-items">${items}</div><div class="hot-actions"><a class="btn btn-sm btn-ghost" href="${esc(safeUrl(c.representative_url))}" target="_blank" rel="noopener noreferrer">${icon('external', 12)}打开代表来源</a>${c.event_id ? `<span class="hot-actions-note">${esc(c.event_id)}</span>` : ''}</div></div></div>
     </article>`;
   }
   function hotPage() {
@@ -585,7 +601,7 @@
       ${mix ? `<div class="hot-channel-mix"><span class="hot-mix-label">本窗口渠道构成</span>${mix}</div>` : ''}
       ${clusters.length ? `<div class="hot-list">${clusters.map(hotClusterCard).join('')}</div>` : '<div class="empty-state"><strong>当前窗口没有多来源重复事件</strong><p>这很常见：多数研究是单一来源首发。下面保留近 48 小时单条热度速递；至少两个独立来源参与同一事件时才进入上面的聚合榜。</p></div>'}
       ${pulse ? `<section class="hot-pulse"><div class="section-head"><div><h2 class="section-title">近 48 小时单条热度速递</h2><p class="section-sub">单条记录同样使用 24 小时半衰期衰减；每个来源只对应其自身条目，不等同于多来源事件聚合。</p></div></div><div class="hot-pulse-list">${pulse}</div></section>` : ''}
-      <section class="prose-card hot-method"><h2>${icon('sparkles', 17)}热度如何计算</h2><p>参考 AIHOT 开源引擎的热度原则：只统计最近 48 小时内的来源时间；每个独立来源/账号在窗口内只计一次，重复采集不加热度；每个来源的贡献为 <code>0.5 ^ (距今天数 / 24)</code>，即 24 小时半衰期；页面热度按 10 倍刻度显示。至少两个独立来源参与才进入榜单。</p><p>“新事件”= 最早证据出现在 6 小时内；“快速升温”= 最近 6 小时至少 3 个新参与来源且占全部参与来源的一半；“升温中”= 与 6 小时前相比，可比来源的热度增长超过 15%。</p></section>
+      <section class="prose-card hot-method"><h2>${icon('sparkles', 17)}热度如何计算</h2><p>参考 AIHOT 开源引擎的热度原则：只统计最近 48 小时内的来源时间；每个独立来源/账号在窗口内只计一次，重复采集不加热度；每个来源的贡献为 <code>0.5 ^ (距今天数 / 24)</code>，即 24 小时半衰期；页面热度按 10 倍刻度显示。至少两个独立来源参与才进入榜单。科学重要性取上游证据/规则质量信号，与传播热度分开显示；版本更新不重复计热。</p><p>“新事件”= 最早证据出现在 6 小时内；“快速升温”= 最近 6 小时至少 3 个新参与来源且占全部参与来源的一半；“升温中”= 与 6 小时前相比，可比来源的热度增长超过 15%。</p></section>
     </div>`;
   }
 

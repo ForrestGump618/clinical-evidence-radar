@@ -200,7 +200,9 @@ def build_hot_ranking(items: list[dict[str, Any]], now: datetime, source_meta: d
             continue
         sid, sname, skind = _source_info(item, source_meta)
         ids = _identifiers(item)
-        toks = _tokens(title) | set("concept:" + c for c in _concept_hints(title))
+        # Semantic concept hints are for retrieval/profile features only; they must never
+        # dilute identity matching (e.g. two unrelated "foundation model" papers).
+        toks = _tokens(title)
         recent.append({
             "item": item, "dt": dt, "title": title, "original_title": str(item.get("title") or title), "norm_title": _norm_title(item.get("title") or title),
             "tokens": toks, "ids": set(f"{k}:{v}" for k, v in ids.items()),

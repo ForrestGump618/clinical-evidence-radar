@@ -66,3 +66,5 @@ python -m http.server 8790 --directory dist
 - RSS news collectors extract only feed-declared image URLs (`media:content/enclosure/media:thumbnail`) with credit/source metadata.
 - Tests: `python -m unittest discover -s tests -p "test_*.py"` → 14 passing locally (5 original + 7 hotscore v2 + 2 protocol v2).
 - Local build validated into `qa/v2branch-dist`; not merged/pushed/deployed. Rollback/deploy notes in workspace `deliverables/v2/05-migration-deployment-rollback.md`.
+
+- Targeted upstream web V2 UI: `evidence_dimensions` bars (unknown kept as 未知), event scientific importance, update count/version labels and event id in hot cards; tests `tests/test_web_v2.py`.
