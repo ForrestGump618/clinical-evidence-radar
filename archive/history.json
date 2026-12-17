@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T12:20:16Z",
+ "updated_at": "2026-12-17T12:50:12Z",
  "items": {
+  "cee47af9d9ee": {
+   "title": "New Study: Hispanic Women Lose Sleep and Feel Stress from Hot Flashes, Yet Few Get Treatment",
+   "title_zh": "新研究：西班牙裔女性因潮热而睡眠不足并感到压力，但很少有人获得治疗",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T12:48:00Z",
+   "first_seen_at": "2026-12-17T12:50:12Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/new-study-hispanic-women-lose-sleep-and-feel-stress-from-hot-flashes-yet-few-get-treatment-302970101.html",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ce3012f352b9": {
    "title": "Merck, Moderna push mRNA vaccine further into bladder cancer",
    "title_zh": "Merck与Moderna推进mRNA肿瘤疫苗intismeran autogene进入膀胱癌领域",
@@ -6118,7 +6134,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "immunology",
+   "specialty_id": "nephrology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T12:20:35Z",
+"updated_at": "2026-12-17T12:50:23Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -14331,6 +14331,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T12:20:35Z"
+}
+},
+"cee47af9d9ee": {
+"hash": "02846f443fd79e22",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "新研究：西班牙裔女性因潮热而睡眠不足并感到压力，但很少有人获得治疗",
+"summary_zh": "这是一则来自 PR Newswire Health 的产业/媒体新闻稿，仅有标题信息，摘要字段仅含“PRNewswire”，未提供研究设计、样本量、结局数据或发表期刊。核心信息是提示西班牙裔女性潮热相关睡眠与压力负担较重而治疗率低，但这些都只是新闻稿的表述，没有可核实的数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题和新闻稿来源标识，既无结果数据也无研究设计描述，无法判断结论的强度、方向与统计支持，属于信息待补充状态。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "新闻稿并非原始研究报告：研究人群、样本量、结局指标、效应值、发表期刊和同行评议状态均未提供，无法评估偏倚风险与证据强度，不足以作为循证判断的依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "由于缺少研究设计、样本量、结局指标、效应值和发表期刊等细节，无法确认其是否提供了超越既有潮热与睡眠、情绪负担相关证据的新数据；新闻稿本身不能视为新增的循证证据。",
+"key_points": [
+"该信息来自商业媒体发布的新闻稿，并非原始研究全文",
+"主题涉及西班牙裔女性潮热导致的睡眠与压力负担及治疗不足这一现象",
+"未提供研究设计、样本量、结局数据或所要发表杂志等任何可核实细节"
+],
+"limitations": [
+"仅有标题，摘要只有来源标识，缺乏任何疗效或安全性数据",
+"新闻稿属于二手线索，未经完整同行评议全文验证，不能作为处方或指南依据",
+"未说明研究类型（横断面、队列或定性研究）和人群抽样方式，适用范围无法判断"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述研究设计、采样方式、测量工具与统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无样本量、效应值与置信区间等结果信息，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供治疗率、症状严重度等具体数据，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未说明与既往潮热/睡眠相关证据的对比关系，增量价值无法判断。"
+},
+"applicability": {
+"score": null,
+"reason": "标题提及西班牙裔女性潮热人群，但研究地点、年龄段、医疗服务背景与入组标准未知，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及任何干预措施及其获益或风险数据，无法判断获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:50:23Z"
 }
 }
 }
