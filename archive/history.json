@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T13:20:25Z",
+ "updated_at": "2026-12-17T13:30:14Z",
  "items": {
   "ceba2872016c": {
    "title": "First Sites Open for Patient Enrollment in France's DETECSEPS Sepsis Program Using Volition's Nu.Q® NETs Test",
@@ -48,6 +48,22 @@
    "url": "https://www.prnewswire.com/news-releases/cytonics-named-in-2026-top-10-for-drug-discovery-and-development-302970779.html",
    "evidence_value_score": 3,
    "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "cea0c1fdacfd": {
+   "title": "Protocol Partners with Florida Cancer Specialists & Research Institute to Expand Access to Mental Health Support for Patients",
+   "title_zh": "Protocol与Florida Cancer Specialists & Research Institute合作扩大患者心理健康支持可及性",
+   "item_type": "drug_news",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-17T13:08:00Z",
+   "first_seen_at": "2026-12-17T13:30:14Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/protocol-partners-with-florida-cancer-specialists--research-institute-to-expand-access-to-mental-health-support-for-patients-302970776.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "ce4f0426c2ae": {
@@ -932,7 +948,7 @@
   },
   "ce4534a8e17c": {
    "title": "A Study of Etavopivat in Patients With Thalassemia or Sickle Cell Disease",
-   "title_zh": "",
+   "title_zh": "Etavopivat 用于地中海贫血或镰状细胞病患者的 II 期研究",
    "item_type": "trial",
    "specialty_id": "hematology",
    "published_at": "2026-12-17T00:00:00Z",
@@ -942,9 +958,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04987489",
-   "evidence_value_score": 62,
+   "evidence_value_score": 60,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce3cd6783f01": {
    "title": "A Surveillance Study of Susceptibility to Baloxavir Marboxil in Pediatric Participants With Influenza and Transmission of Influenza to Household Contacts",
@@ -964,7 +980,7 @@
   },
   "ce39749f368d": {
    "title": "An Open-label Extension Trial to Evaluate the Long-term Safety of KVD900 (Sebetralstat) for On-Demand Treatment of Angioedema Attacks in Adolescent and Adult Patients With Hereditary Angioedema (HAE)",
-   "title_zh": "",
+   "title_zh": "Sebetralstat（KVD900）按需治疗遗传性血管性水肿急性发作的长期安全性开放标签扩展 III 期试验",
    "item_type": "trial",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-17T00:00:00Z",
@@ -974,8 +990,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05505916",
-   "evidence_value_score": 72,
-   "clarity_level": "moderate",
+   "evidence_value_score": 45,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce35b4ef77e8": {
@@ -996,7 +1012,7 @@
   },
   "ce345e3af24b": {
    "title": "Primary Progressive Multiple Sclerosis (PPMS) Study of Bruton's Tyrosine Kinase (BTK) Inhibitor Tolebrutinib (SAR442168) (PERSEUS)",
-   "title_zh": "",
+   "title_zh": "BTK 抑制剂 Tolebrutinib（SAR442168）治疗原发进展型多发性硬化（PPMS）的 III 期 PERSEUS 研究",
    "item_type": "trial",
    "specialty_id": "neurology",
    "published_at": "2026-12-17T00:00:00Z",
@@ -1006,13 +1022,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04458051",
-   "evidence_value_score": 72,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 80,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce33b81ad046": {
    "title": "Testing Whether Hormone Therapy With Ribociclib is as Effective as Chemotherapy Followed by Hormone Therapy With Ribociclib for the Treatment of High Anatomic Stage Breast Cancer With Low Recurrence Risk, The RxFINE-Low Trial",
-   "title_zh": "",
+   "title_zh": "RxFINE-Low试验：比较激素治疗联合Ribociclib与化疗后激素治疗联合Ribociclib治疗高解剖分期、低复发风险乳腺癌",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-17T00:00:00Z",
@@ -1022,13 +1038,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07391774",
-   "evidence_value_score": 35,
+   "evidence_value_score": 22,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce32d94883f1": {
    "title": "Long-Term Safety Study of Deucravacitinib Versus Ustekinumab in Participants With Psoriasis (PRAGMATYK)",
-   "title_zh": "",
+   "title_zh": "PRAGMATYK：Deucravacitinib对比Ustekinumab治疗银屑病的长期安全性研究",
    "item_type": "trial",
    "specialty_id": "dermatology",
    "published_at": "2026-12-17T00:00:00Z",
@@ -1038,13 +1054,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07116967",
-   "evidence_value_score": 35,
+   "evidence_value_score": 20,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce2d8600ba59": {
    "title": "A Study of Zanidatamab in Combination With Chemotherapy Plus or Minus Tislelizumab in Patients With HER2-positive Advanced or Metastatic Gastric and Esophageal Cancers",
-   "title_zh": "",
+   "title_zh": "Zanidatamab联合化疗±Tislelizumab治疗HER2阳性晚期或转移性胃癌和食管癌的III期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-17T00:00:00Z",
@@ -1054,9 +1070,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05152147",
-   "evidence_value_score": 35,
+   "evidence_value_score": 24,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce29da9c1ae8": {
    "title": "A lysosome–NLRP3 axis restrains cGAS–STING signaling under chemotherapy",
@@ -1076,7 +1092,7 @@
   },
   "ce18c2d04daf": {
    "title": "A Strain Change Study for SARS-CoV-2 rS Vaccines",
-   "title_zh": "",
+   "title_zh": "Novavax SARS-CoV-2 重组蛋白疫苗（NVX-CoV2705，JN.1 株）株变更 III 期研究",
    "item_type": "trial",
    "specialty_id": "infectious",
    "published_at": "2026-12-17T00:00:00Z",
@@ -1086,9 +1102,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06409663",
-   "evidence_value_score": 68,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce043fa6e5eb": {
    "title": "Study to Evaluate Safety and Immunogenicity of Different Priming and Booster Regimens With Adjuvanted H5N8 and/or H5N6 Influenza Vaccine in Adults",
@@ -1108,7 +1124,7 @@
   },
   "ce019f714bf1": {
    "title": "A Phase III Study to Investigate the Efficacy and Safety of the Combination of Elecoglipron and Dapagliflozin in Adults With Type 2 Diabetes Mellitus",
-   "title_zh": "",
+   "title_zh": "Elecoglipron 联合达格列净治疗成人 2 型糖尿病的 III 期疗效与安全性研究",
    "item_type": "trial",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-17T00:00:00Z",
@@ -1118,7 +1134,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07662109",
-   "evidence_value_score": 35,
+   "evidence_value_score": 18,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
