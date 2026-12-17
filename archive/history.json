@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T05:50:16Z",
+ "updated_at": "2026-12-17T06:00:16Z",
  "items": {
   "cec0e455b474": {
    "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
@@ -1814,7 +1814,7 @@
    "title": "Divergence between lesion reduction and M. bovis clearance in goats vaccinated with recombinant BCG derivatives",
    "title_zh": "重组BCG衍生物免疫山羊后病变缩小与M. bovis清除之间的分离现象",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "infectious",
    "published_at": "2026-12-16T00:00:00Z",
    "first_seen_at": "2026-12-17T05:50:16Z",
    "organization": "nature",
@@ -4178,6 +4178,38 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "ce9894e9380f": {
+   "title": "Trends in health inequalities across the worlds population: an analysis of mortality inequalities by country gross domestic product (GDP) between 1990 and 2022",
+   "title_zh": "1990–2022年全球健康不平等趋势：按国家人均GDP分析的死亡率不平等",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-12T08:45:25Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jech.bmj.com/cgi/content/short/81/1/3?rss=1",
+   "evidence_value_score": 58,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
+  },
+  "ce84fd501633": {
+   "title": "JECHs 80th anniversary",
+   "title_zh": "JECH创刊80周年纪念",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-12T08:45:25Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jech.bmj.com/cgi/content/short/81/1/1?rss=1",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce804755a746": {
    "title": "Nature一作在线解读：全球医学知识来源的不平等性｜集智读书会特别活动",
    "title_zh": "Nature 一作解读：全球临床试验参与的不平等性（集智读书会特别活动）",
@@ -4386,6 +4418,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "cea44a0c821a": {
+   "title": "When should ketamine be given again? Developing an evidence-base for redosing in bipolar depression",
+   "title_zh": "氯胺酮何时再次给药？为双相抑郁重复给药建立证据基础",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-11T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/med/fulltext/S2666-6340(26)00365-X?rss=yes",
+   "evidence_value_score": 25,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cea095190f90": {
    "title": "SABCS 2026: Early Study Findings Suggest Neoadjuvant T-DXd as Possible Alternative to Chemotherapy-Based Regimen for HER2-Positive Breast Cancer",
    "title_zh": "SABCS 2026：早期研究提示新辅助T-DXd或可作为HER2阳性乳腺癌化疗方案的替代",
@@ -4401,6 +4449,22 @@
    "evidence_value_score": 52,
    "clarity_level": "unclear",
    "adds_new_evidence": "yes"
+  },
+  "ce925693295e": {
+   "title": "From policy to practice: Implementing WHO’s 2026 HPV DNA genotyping recommendations",
+   "title_zh": "从政策到实践：落实WHO 2026年HPV DNA基因分型推荐",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-11T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/med/fulltext/S2666-6340(26)00368-5?rss=yes",
+   "evidence_value_score": 32,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce8317893c63": {
    "title": "SABCS 2026: Some Patients With Early-Stage, HER2-Positive Breast Cancer With No Detectable Disease After Treatment May Skip Surgery",
@@ -4738,6 +4802,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "ceb4a898acbb": {
+   "title": "A high-resolution pan-cancer dendritic cell atlas reveals diverse cDC2 states linked to checkpoint blockade resistance",
+   "title_zh": "高分辨率泛癌树突状细胞图谱揭示与免疫检查点阻断耐药相关的多样化 cDC2 状态",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-10T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00639-7?rss=yes",
+   "evidence_value_score": 45,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "cea4abd67e00": {
    "title": "[Expert consensus on the diagnosis and treatment of Kabuki syndrome (2026 Edition)].",
    "title_zh": "Kabuki综合征诊疗专家共识（2026版）",
@@ -4833,6 +4913,22 @@
    "evidence_value_score": 30,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce2b580cd823": {
+   "title": "Systematic identification and experimental validation of fusion-derived neopeptides across cancer types",
+   "title_zh": "跨癌种系统鉴定并实验验证融合基因来源的新抗原肽",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-10T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00610-5?rss=yes",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ce04b6ac60df": {
    "title": "胡大一：贯穿“心脏健康五环”，关注全面身心健康，构筑心血管疾病防治的整体防线",
@@ -5650,6 +5746,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "ce430805cf2d": {
+   "title": "Repairing circles: MMEJ sustains ecDNA in cancer",
+   "title_zh": "修复环状 DNA：MMEJ 维持肿瘤中的 ecDNA",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00781-1?rss=yes",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce1f807d862c": {
    "title": "The 2026 American Association for Thoracic Surgery/The Society of Thoracic Surgeons (AATS/STS) Expert Consensus Document: Surgical Management of the Small Aortic Root and Annulus.",
    "title_zh": "2026 AATS/STS专家共识文件：小主动脉根部与主动脉瓣环的外科管理",
@@ -5766,7 +5878,7 @@
    "title": "Updates to the American Cancer Society prostate cancer screening guidelines",
    "title_zh": "美国癌症协会前列腺癌筛查指南更新",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "oncology",
    "published_at": "2026-12-01T00:00:00Z",
    "first_seen_at": "2026-12-17T05:50:16Z",
    "organization": "Nature Portfolio",
@@ -6050,6 +6162,38 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce4d06277a13": {
+   "title": "Metabolic substrate availability regulates nephron lineage expansion in human kidney organoids",
+   "title_zh": "代谢底物可及性调控人肾类器官中的肾单位谱系扩增",
+   "item_type": "research",
+   "specialty_id": "nephrology",
+   "published_at": "2026-11-25T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00361-9?rss=yes",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce19e761a596": {
+   "title": "Neurotropic viruses derange FOXG1 and pTBK1 localization in human neural progenitors",
+   "title_zh": "嗜神经病毒破坏人神经祖细胞中 FOXG1 与 pTBK1 的定位",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-11-25T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00363-2?rss=yes",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "cede1e904dcd": {
    "title": "Collecting contemporary, population-based evidence on sexual and reproductive health: methods of Britains fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4)",
    "title_zh": "英国第四次全国性态度与生活方式调查（Natsal-4）的方法学：采集当代人群层面的性与生殖健康证据",
@@ -6177,6 +6321,22 @@
    "evidence_value_score": 50,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
+  },
+  "cee18db7c15f": {
+   "title": "Regulation of HER signalling through combinatorial receptor interactions",
+   "title_zh": "通过组合性受体相互作用调控 HER 家族信号转导",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-20T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41580-026-01042-3",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "cef155b13d95": {
    "title": "[News] PAHO region-wide access agreements for HPV testing",
@@ -6402,6 +6562,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce9fa64c55f0": {
+   "title": "[Articles] Safety, pharmacokinetics, and antiviral activity of a combination of TMB-365 and TMB-380 in people living with HIV suppressed with antiretroviral therapy in the USA: a phase 1b/2a, open-label, dose-escalation study",
+   "title_zh": "TMB-365 联合 TMB-380 在抗逆转录病毒治疗已抑制的 HIV 感染者中的安全性、药代动力学与抗病毒活性：美国 1b/2a 期开放标签剂量递增研究",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-11-10T10:15:01Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/lanhiv/article/PIIS2352-3018(26)00148-7/fulltext?rss=yes",
+   "evidence_value_score": 46,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "yes"
+  },
   "ce8921eac1fc": {
    "title": "Promoting physical, mental, and social health during adolescence: a position statement and recommendations.",
    "title_zh": "促进青少年期躯体、心理与社会健康：立场声明与建议",
@@ -6431,6 +6607,22 @@
    "doi": null,
    "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(26)01439-9?rss=yes",
    "evidence_value_score": 10,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce185948a71e": {
+   "title": "[Series] Antiretroviral therapy, adiposity, and cardiometabolic risk in people with HIV",
+   "title_zh": "HIV 感染者中的抗逆转录病毒治疗、脂肪堆积与心血管代谢风险",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-11-08T17:30:03Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/lanhiv/article/PIIS2352-3018(26)00231-6/fulltext?rss=yes",
+   "evidence_value_score": 32,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
@@ -6496,6 +6688,22 @@
    "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00581-5/fulltext?rss=yes",
    "evidence_value_score": 28,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "cea407f3aa26": {
+   "title": "Ca2+ is an intracellular danger signal promoting STING activation",
+   "title_zh": "Ca2+ 作为细胞内危险信号促进 STING 活化",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-11-03T00:00:00Z",
+   "first_seen_at": "2026-12-17T06:00:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00713-6?rss=yes",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "cec32ded2e2a": {
@@ -6676,7 +6884,7 @@
   },
   "ce85e6fd76cf": {
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
-   "title_zh": "",
+   "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-10-10T07:49:45Z",
@@ -6686,9 +6894,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.who.int/news/item/27-08-2020-new-who-technical-package-health-data-for-covid-19-response",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 26,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce15bb09dd75": {
    "title": "Clinical practice guidance for imaging selection in pulsatile tinnitus: an evidence-based expert consensus.",
@@ -6756,7 +6964,7 @@
   },
   "ce3240f5a277": {
    "title": "Reconstructing hidden GPCR conformations and ligand binding modes through integrative DEER modeling",
-   "title_zh": "",
+   "title_zh": "通过整合式 DEER 建模重建 GPCR 隐藏构象与配体结合模式",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-09-29T00:00:00Z",
@@ -6766,9 +6974,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.cell.com/structure/fulltext/S0969-2126(26)00289-3?rss=yes",
-   "evidence_value_score": 55,
+   "evidence_value_score": 36,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce49885712d0": {
    "title": "The management of type 1 diabetes in adults. The updated 2026 consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
