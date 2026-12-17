@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T06:38:28Z",
+"updated_at": "2026-12-17T08:00:37Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -12734,6 +12734,62 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T06:38:28Z"
+}
+},
+"ceebb113b2e8": {
+"hash": "43bcd00318858110",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "在《Journal of Clinical Oncology》庆祝辉煌岁月",
+"summary_zh": "这是一篇发表于《Journal of Clinical Oncology》第44卷第36期第3545-3546页的两页篇幅文章，标题和体例显示为编辑/纪念性评论，而非原始研究或系统评价。可用信息仅有卷期页码，没有研究设计、样本、结果或推荐内容。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题与卷期页码信息，没有摘要或结果描述，无法判断任何临床结论或推荐；两页篇幅通常提示为社论或纪念性文章。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 4,
+"evidence_value_reason_zh": "属于期刊评论/纪念性文字，不包含临床研究设计、数据或疗效比较，对临床实践与指南没有直接证据支持价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文不是新开展的临床试验或系统评价，不会形成相对于现有标准治疗的新增循证证据。",
+"key_points": [
+"该文属于编辑/纪念性评论体裁，不是原始研究。",
+"现有信息仅为卷期页码，没有研究设计、样本量或结果数据。",
+"对临床实践或指南推荐没有可评估的证据贡献。"
+],
+"limitations": [
+"无摘要与研究内容，无法评估研究设计、人群与终点。",
+"评论观点只能反映作者立场，不构成同行评议证据。",
+"未提供作者的证据来源或引用文献的核查信息。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T08:00:37Z"
+}
+},
+"ce54cf0077ba": {
+"hash": "d4b0e3137567888c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "撤稿声明：结直肠癌患者驱动突变与免疫微环境的相关性",
+"summary_zh": "该条目是《Journal of Clinical Oncology》“Ahead of Print”栏目发布的一则撤稿声明，撤回此前一篇关于结直肠癌驱动突变与免疫微环境相关性的论文。现有文本仅说明撤稿状态，没有说明撤稿原因、是否涉及数据问题或作者责任等细节。",
+"clarity_level": "clear",
+"clarity_reason_zh": "该论文被撤回这一事实是明确的，但撤稿理由、涉及的原始数据问题及对结论的影响，在现有摘要文本中都没有说明。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "撤稿声明属于出版伦理与学术纠错信息，本身不提供临床疗效或安全性数据；其作用是降低而非增加原研究的证据权重。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "撤稿声明只是标记原论文不再有效，属于既有证据的撤回与纠正，并未新增任何可用于临床决策的循证证据。",
+"key_points": [
+"这是一则撤稿声明，撤回关于结直肠癌驱动突变与免疫微环境相关性的原论文。",
+"现有文本没有给出撤稿原因与调查结论。",
+"原论文的可信度应被视为不可靠，不应再作为证据引用。"
+],
+"limitations": [
+"未披露撤稿的具体原因，如数据造假、分析错误、重复发表或结论不可靠。",
+"没有同步提供修订后的替代数据或作者回应，无法评估科学问题本身的答案。",
+"仅依据单条撤稿公告信息，未检索原论文全文或期刊调查说明进行核实。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T08:00:37Z"
 }
 }
 }
