@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T05:21:36Z",
+"updated_at": "2026-12-17T05:31:41Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -10019,6 +10019,678 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T05:21:36Z"
+}
+},
+"ced883775d15": {
+"hash": "0ed8384fece5a55c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "用FIFA脑震荡判读标准识别《小鬼当家》\"湿地大盗\"中被漏诊的脑震荡：横断面分析",
+"summary_zh": "该BMJ圣诞特刊风格研究以影片《小鬼当家》中两名窃贼的15次头部撞击为素材，由两名FIFA伤情观察员按FIFA 2026世界杯观察框架独立判读，识别出1个红旗征与27个黄旗征。机制令人担忧14/15（93%）、倒地不动8/15（53%）、表情呆滞或困惑5/15（33%），其中1例符合即刻永久\"退出盗窃\"标准。作者指出片中反复出现干预机会但均被忽略。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要对判读者数量、事件数、红旗/黄旗计数及比例均有明确描述，结果表述本身清晰；但摘要末尾截断，未给出结论与局限段落。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "研究对象为虚构喜剧电影角色与剧本化撞击，非真实患者、无临床结局、无真实暴露测量与随访，属于趣味性/教学示范性分析，不能产生可外推的临床循证证据，也不支持任何指南推荐。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "不针对真实人群提供新的疗效、安全性或诊断准确性数据；仅为将既有FIFA脑震荡观察标准用于影视素材的演示，不改变既有标准治疗或判读流程的证据基础。",
+"key_points": [
+"以影片中2名虚构角色的15次头部撞击为样本，两名FIFA伤情观察员独立判读并就7项分歧达成共识",
+"识别1个红旗征（撞击后跌倒时无保护性动作）与27个黄旗征，93%事件存在需警惕的撞击机制",
+"可类比说明\"场边观察–识别–移除\"流程在真实场景中被漏用的现象，但证据层级极低"
+],
+"limitations": [
+"对象为虚构电影角色，非真实患者，无法外推至任何临床或运动现场人群",
+"非同行评议的常规原创研究，属BMJ圣诞特刊娱乐/教学性内容，缺乏盲法与对照",
+"摘要截断，缺少结论、局限与利益冲突等关键信息"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:30:54Z"
+}
+},
+"ce4302961b4b": {
+"hash": "e041224eb9394438",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "大麻处方：英国政府顾问机构警告患者正被给予高强度、缺乏证据的产品",
+"summary_zh": "英国毒品滥用咨询委员会（ACMD）审查后指出，自2018年修法以来，私人处方中高效价、未获批大麻产品的使用激增，而获益证据薄弱，认为已超出立法初衷并呼吁收紧规则。报道并提及Boots Online Doctor推出的SureLeaf医用大麻服务。",
+"clarity_level": "clear",
+"clarity_reason_zh": "报道清晰传达了监管咨询机构的立场（高效价未获批产品广泛私人处方存在安全风险、应收紧规则）及背景时间线，属于政策立场类信息的明确表述。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "该文为期刊新闻报道，转述政府咨询委员会的审查意见，属政策/监管层面的证据综合与立场声明，并非新的原始对照研究；对处方实践有监管提示意义，但缺乏可核查的效应量与系统评价方法学细节。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容基于对既有证据的审查与政策判断，未提供新的临床试验或系统评价数据；其增量在于监管警示而非新的疗效/安全性证据。",
+"key_points": [
+"ACMD审查认为高效价、未获批大麻产品的私人处方自2018年立法变更后显著增长且获益证据不足",
+"委员会呼吁更严格规则，认为当前处方实践偏离立法原意",
+"背景包括商业平台（Boots的SureLeaf）上线医用大麻服务，凸显监管与商业扩张的张力"
+],
+"limitations": [
+"为二手新闻报道，未提供ACMD审查全文、纳入研究清单与证据分级方法",
+"摘要截断，缺少具体产品、处方量数据及监管回应",
+"政策意见不等于疗效结论，不能据此推断具体产品的获益-风险比"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:30:54Z"
+}
+},
+"ce8245021734": {
+"hash": "ad5aa1a9d6ba3f63",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "胸部X线计算机视觉研究中的作者归属与数据集来源：生物医学文献的科学计量学分析",
+"summary_zh": "该科学计量学研究系统检索2017–2025年PubMed、Embase、SciELO，纳入928项胸片计算机视觉研究，分析第一/资深作者机构与数据集来源的收入组分布。高收入机构占第一作者59.8%、资深作者64.4%，低收入国家第一作者仅0.2%；76.0%的收入可分类数据集提及来自高收入地区，美国占47.6%，私人数据集为最大单一类别（23.5%）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要给出检索库、时间范围、纳入研究数（928项）与关键百分比结果，方法（Dimensions API+人工提取）与结局指标明确，结果表述清晰。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "研究设计为文献计量/科学计量分析，评估的是研究生态（作者与数据来源分布），不评估任何模型在临床中的诊断性能或患者结局，因此对临床实践与治疗指南的直接循证价值有限；但对AI医疗研究的公平性与可推广性具有方法学警示意义。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新增的是关于研究文献分布与数据来源集中度的描述性计量证据，而非新的临床疗效、安全性或诊断准确性证据，不改变既有诊疗证据基础。",
+"key_points": [
+"928项胸片AI研究显示作者与数据集高度集中于高收入国家，低收入国家第一作者仅0.2%",
+"数据集来源更集中：76.0%来自高收入地区，美国占47.6%，私人数据集占23.5%",
+"提示模型开发人群代表性不足，可能影响跨人群临床适用性与外部有效性"
+],
+"limitations": [
+"横断面计量描述，只能反映分布现状，无法推断造成不平等的机制或因果",
+"数据集收入分类可能不完整（部分数据来源无法归类），依赖数据库元数据质量",
+"摘要截断，缺少与模型性能、外部验证结果相关联的分析"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:30:54Z"
+}
+},
+"ce5b870098b8": {
+"hash": "be79b498a2fde806",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "中国老年人社交媒体使用动机与智慧养老技术采纳的关系",
+"summary_zh": "该研究基于中国10,979名老年人的全国性调查横断面数据，采用广义倾向性评分双稳健方法估计关联。与社交媒体使用动机评分=2相比，评分=4与设备采纳概率升高11.0个百分点（95%CI 8.2–13.8）及在线护理服务使用意愿升高5.935分（95%CI 3.841–7.917）相关。次级分析显示电子健康素养部分解释该关联，感知情感社会支持的中介作用依结局而异。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要关联的效应量与置信区间报告明确，但作者明确限定为关联而非因果；次级/探索性异质性分析结果在摘要中被截断，整体结论边界受限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "大样本（10,979人）全国调查并采用双稳健倾向性评分方法调整社会人口学与健康状况，方法学较扎实，属于增量性的实施/公共卫生证据；但横断面设计无法确定时序与因果，动机与采纳均为主观自报，对具体养老技术产品的临床或服务决策影响有限。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了中国老年人群关于数字使用动机与智慧养老技术采纳关联的大样本新数据，并检验健康素养与社会支持的可能路径，属增量性真实世界观察证据（非临床疗效证据）。",
+"key_points": [
+"10,979名中国老年人的全国调查，采用广义倾向性评分双稳健法估计关联",
+"社交媒体使用动机越强，与智慧养老设备采纳概率（+11.0个百分点）和在线护理服务意愿升高相关",
+"电子健康素养与感知情感社会支持可能在上述关联中起部分间接作用，但结果受结局定义影响"
+],
+"limitations": [
+"横断面设计，暴露与结局同时测量，不能推断因果或方向性",
+"技术采纳与使用意愿多为主观自报，存在社会期望与回忆偏倚",
+"摘要截断，异质性分析与亚组结果不完整，且人群限于中国老年受访者，外推受限"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:30:54Z"
+}
+},
+"ced5a9f501a4": {
+"hash": "40a0a88f6481d373",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "当前验证实践削弱了外科AI的发展",
+"summary_zh": "该文指出外科人工智能的验证缺陷已阻碍临床转化，并基于共识提出基准测试、报告与转化方面的最佳实践。摘要未提供具体研究方法、共识形成过程或验证数据，因此只能视为方法学立场/共识性文章。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅笼统陈述验证陷阱与共识建议，未列出具体推荐条目、共识方法或结果数据，推荐内容不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属于外科AI验证方法学的共识/评论性文章，可能对研究设计和报告规范有参考价值，但无临床结局或前瞻性验证数据，不能直接改变诊疗实践。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供新的临床试验或系统评价结果，主要是对既有验证问题的归纳和共识建议，不构成相对于现有标准治疗的新增循证证据。",
+"key_points": [
+"指出现有外科AI验证实践存在缺陷并影响临床采用",
+"提出面向基准测试、报告和转化的共识性最佳实践",
+"摘要未展示具体方法学细节或验证结果"
+],
+"limitations": [
+"摘要信息极简，无法判断共识形成方法及证据等级",
+"未提供患者结局或外部验证数据",
+"发表于2026年，具体实践影响仍待同行评议全文验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:02Z"
+}
+},
+"ce8c8f892eba": {
+"hash": "09ee33cf36324064",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "代谢性疾病中肠道微生物组–身体–脑串扰的研究进展",
+"summary_zh": "该综述概括肠道微生物组通过神经内分泌、免疫和神经通路影响代谢轨迹与能量稳态。文章提出微生物信号调控血糖、食欲和进食行为，并可能为预测性、预防性代谢医学提供新靶点。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要为叙述性综述概述，未说明检索策略、纳入研究数量或效应量，具体因果机制和临床推荐尚不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属于机制导向的叙述性综述，可提供概念框架和靶点线索，但未报告系统评价或临床试验结果，证据等级有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "主要是对已有微生物组–肠–脑轴研究的综合解读，未提供新的原始研究数据或系统评价结果。",
+"key_points": [
+"强调肠道微生物组通过神经内分泌、免疫和神经通路影响代谢",
+"涉及血糖、食欲和进食行为的调控机制",
+"提出预测性和预防性代谢医学的潜在新靶点"
+],
+"limitations": [
+"未说明系统检索与证据分级方法",
+"无临床干预或结局数据",
+"机制推断不能直接转化为治疗推荐"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:02Z"
+}
+},
+"ced172ddf466": {
+"hash": "31ae89113edaea9f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "为何护理中的AI必须通过基本护理视角评估：缺失的框架",
+"summary_zh": "该文指出，尽管护理AI文献快速增长，但主导讨论中缺少“基本护理”这一关键框架。作者主张从满足患者核心生理、心理社会和关系需求的护理行动出发，评估护理AI的临床应用。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要为评论/框架性论述，未给出可操作的评估指标、研究设计或实证结果，具体推荐不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于概念框架和观点性文章，能提示护理AI评估应关注基本护理，但无原始数据或系统评价支持，循证价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供新的临床研究或系统评价结果，主要是对现有护理AI文献的框架性批评与补充。",
+"key_points": [
+"护理AI文献已覆盖临床决策、监测、文书和人力管理",
+"提出以“基本护理”框架评估护理AI",
+"强调生理、心理社会和关系性护理需求不应被技术评估忽视"
+],
+"limitations": [
+"摘要截断且无研究方法或实证数据",
+"属于观点/评论性文章，非同行评议原始研究",
+"未提供可量化的评估工具或实施效果"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:02Z"
+}
+},
+"ceab7e5e66db": {
+"hash": "39fe1250296ae012",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "教授“不可想象之事”：Thirlwall调查对护理教育的启示",
+"summary_zh": "该文讨论Thirlwall调查对保障患者安全、组织问责和护理教育的启示。作者指出，风险来源可能不只是家长或照护者，也可能是医疗专业人员、专业文化或医疗机构本身，因此护理教育需重新审视风险、信任与职业责任。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要为评论性论述，聚焦调查启示和教育反思，未提供研究设计、样本或可验证的结果。",
+"evidence_value_level": "low",
+"evidence_value_score": 25,
+"evidence_value_reason_zh": "属于基于调查事件的护理教育评论，可引发专业反思，但不提供原始研究证据或可推广的干预效果。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未新增临床试验、观察性研究或系统评价证据，主要是对调查事件及护理教育含义的解读。",
+"key_points": [
+"Thirlwall调查引发对患者安全、保障和组织问责的反思",
+"风险可能来自医疗专业人员、专业文化或机构本身",
+"护理教育需重新审视风险、信任和职业责任的教学"
+],
+"limitations": [
+"评论/观点性文章，无实证数据",
+"摘要截断，论证细节不完整",
+"单一调查事件的启示不能直接推广为教育干预证据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:02Z"
+}
+},
+"ce68c97604c7": {
+"hash": "f75c0e8b5fe73dd2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "REaCT-Hold BMA：乳腺癌或去势抵抗性前列腺癌骨转移患者接受骨改良药物治疗超过2年后继续治疗与降阶梯治疗的随机对照试验",
+"summary_zh": "这是一项由ASCO/JCO发布的随机对照试验（REaCT-Hold BMA）。该研究比较乳腺癌或去势抵抗性前列腺癌骨转移患者接受骨改良药物（BMA）超过2年后，继续用药与降阶梯（停药或减量）两种策略。目前仅有“Ahead of Print”出版信息，公开题录未提供摘要、样本量、终点或结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与“Ahead of Print”字样，无摘要、无结果、无样本量与终点定义，无法判断主要结论方向或确定性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "研究设计本身（BMA超2年后降阶梯的RCT）针对临床重要且证据薄弱的问题，具备潜在较高价值；但在没有任何结果数据的情况下，无法评估其内部真实性、效应量或统计学精度，只能计为信息不足。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若该RCT显示降阶梯非劣效，将直接补充现有指南中“长期BMA用药时长不确定”的证据空白；但当前仅有注册/出版信息，尚不能确认是否已新增任何循证证据。",
+"key_points": [
+"REaCT-Hold BMA为随机对照设计，评估BMA使用>2年后的继续 vs 降阶梯策略。",
+"适用人群为乳腺癌或去势抵抗性前列腺癌骨转移患者。",
+"当前仅见JCO Ahead of Print题录，无结果数据。"
+],
+"limitations": [
+"无摘要与结果，无法评估终点（如SRE、骨痛、生活质量）及非劣效界值。",
+"未见样本量、随访时长与统计方法，无法判断检验效能。",
+"出版信息不等于疗效或安全性结论，不能用于临床决策。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:11Z"
+}
+},
+"ce26d651aab8": {
+"hash": "428e62ee73b6c210",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "弥合差距：乳腺癌或去势抵抗性前列腺癌骨转移患者骨改良药物的降阶梯治疗",
+"summary_zh": "该文是JCO同期发表的配套评论或述评类文章，主题为骨改良药物在乳腺癌与去势抵抗性前列腺癌骨转移中的降阶梯治疗。公开信息中仅有“Ahead of Print”，没有摘要与正文内容。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "题名显示为针对降阶梯治疗的评述性文章，但无摘要可确认其立场、推荐强度或是否包含系统评价数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "从题名与同期的REaCT-Hold BMA主文来看，这篇文章更可能是述评或观点类文章，而非原始研究；没有摘要可证实其方法学。即使有内容，其证据层级也低于原始随机对照试验。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "述评类文章是对已有证据（如REaCT-Hold BMA主文）的解读与延伸，本身不产生新的原始循证数据。",
+"key_points": [
+"疑似为REaCT-Hold BMA的配套述评，讨论BMA降阶梯的实践转化。",
+"无摘要，无法提取任何数据或推荐。",
+"不能作为独立的疗效证据来源。"
+],
+"limitations": [
+"仅有题录信息，无法确认文章类型（述评、社论或系统评价）。",
+"无作者观点或推荐强度的可见文本。",
+"需结合同期主文全文阅读后，才能评估其解读是否恰当。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:11Z"
+}
+},
+"ce78bf7bfe7b": {
+"hash": "4048b2ebdd8e7549",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "低至中手术风险患者的经导管主动脉瓣置换：是时候重新评估了吗？",
+"summary_zh": "这是一篇Heart杂志的评述性文章，讨论TAVI（TAVR）在低至中手术风险重度主动脉瓣狭窄患者中的应用定位。文中回顾了TAVI的发展历程，以及其与外科主动脉瓣置换（SAVR）在低中风险人群中的随机对照试验争议。可见文本为引言部分，且内容被截断，未呈现作者结论。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅含背景性叙述（疾病负担、TAVI发展史、随机试验引发争议），未给出作者的具体结论或推荐强度，因此无法判断其观点的明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "这是叙述性评述或观点文章，不提供新的原始数据，也未报告系统检索方法；它对已有RCT证据（如PARTNER、Evolut Low Risk、SURTAVI等）的再解读，仅能提供观点参考，不能作为独立的疗效证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章是对现有TAVI vs SAVR随机试验证据的回顾与争论性讨论，不产生新的试验或汇总数据。",
+"key_points": [
+"讨论TAVI在低至中外科风险AS患者中的应用定位与争议。",
+"属叙述性评述，缺乏系统检索与定量合成。",
+"可见文本仅为背景段落，作者结论未呈现。"
+],
+"limitations": [
+"摘要截断，缺失结论段落，无法评价其推荐是否基于完整证据。",
+"非系统评价，可能存在选择性引用。",
+"不能替代指南推荐或用于个体化决策。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:11Z"
+}
+},
+"ce743af6b495": {
+"hash": "d7e481487047f864",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "逆境中求生存：改善急性心力衰竭的生存结局",
+"summary_zh": "这是一篇Heart杂志的评述文章，指出急性心衰（AHF）是欧洲急诊就诊的主要原因之一；指南推荐与日常实践之间的落差，以及门诊协调不足，导致病情反复和急诊负担加重。文章引用法国OFICA与OFICA2两项横断面调查，讨论了十年间患者特征、诊疗路径与结局的演变。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "可见文本为背景与问题陈述，并引出OFICA/OFICA2调查，但未呈现具体结局数据、效应量或明确的实践改进结论，因此无法判定其推荐明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "这是基于横断面调查（OFICA/OFICA2）的叙述性评述，横断面设计仅能描述趋势与关联，不能推断因果；文章也未显示系统评价方法，因此属于低层级证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "所引用数据为既往发表的横断面调查的描述性结果，本文属观点与解读性文章，未新增干预性试验或系统汇总证据。",
+"key_points": [
+"强调AHF管理中指南推荐与临床实践的实施差距。",
+"OFICA/OFICA2为横断面快照调查，可描述十年演变，但不能推断因果。",
+"提出急诊作为反复就诊节点的系统性问题。"
+],
+"limitations": [
+"摘要截断，未展示具体生存率或干预效果数据。",
+"横断面调查存在选择偏倚和报告偏倚，不能用于疗效评价。",
+"评述类文章不能作为改善AHF生存的处方依据。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:11Z"
+}
+},
+"cecb76a2e1a6": {
+"hash": "22a1e8baeed70dea",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "重温旧知：2型糖尿病管理的新启示",
+"summary_zh": "这是 Nature Reviews Endocrinology 的一篇在线文章，仅提供标题和DOI，无摘要内容。从标题看，它属于关于2型糖尿病管理既有认识的综述或评论性文章。由于没有正文或摘要，无法判断其研究类型、证据来源和结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与DOI，无摘要、无研究方法或结论描述，无法评估任何明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "综述或评论类文章，且缺少摘要与全文，无法核实证据基础，不能作为新增疗效证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "标题提示为观点或综述性回顾，通常不产生新证据；但因没有摘要，无法确认是否包含新的系统评价或汇总分析。",
+"key_points": [
+"Nature Reviews Endocrinology 在线发表，仅有题名与DOI",
+"主题为2型糖尿病管理的再认识",
+"无摘要信息，无法评估结论与证据等级"
+],
+"limitations": [
+"仅有标题信息，无摘要、无研究设计与数据",
+"属综述或评论体裁，不构成原始研究证据",
+"不能据此形成任何治疗或指南推荐判断"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:24Z"
+}
+},
+"ce7034f54e4e": {
+"hash": "3ce27cbdade19874",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "作者更正：溶瘤矿化细菌作为局部给药强效免疫治疗剂",
+"summary_zh": "这是一篇针对已发表论文《Oncolytic mineralized bacteria as potent locally administered immunotherapeutics》的作者更正声明，发表于 Nature Biomedical Engineering。更正声明通常用于修正原文的图、数据、作者信息或文字错误，它本身不是新研究，也不提供新的疗效证据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "文献类型明确，为作者更正（Author Correction），但更正的具体内容未在题录中给出，无法判断其是否影响原结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "更正声明不属于原始研究或系统评价，不提供新的临床或机制证据；其循证价值取决于更正内容，而当前信息缺失。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "更正声明只用于勘误，不会新增研究证据；也无法从题录判断原文结论是否被削弱。",
+"key_points": [
+"该文献为已发表溶瘤矿化细菌研究的作者更正",
+"未披露更正类型与具体内容",
+"不属于新增证据"
+],
+"limitations": [
+"更正的具体内容不可见",
+"无法评估其对原文结论的影响",
+"题录中无研究数据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:24Z"
+}
+},
+"cebbc1255566": {
+"hash": "b52e8d7a986dddb8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "游戏障碍（PrimeView）",
+"summary_zh": "这是 Nature Reviews Disease Primers 针对 King 等人的“游戏障碍”Primer 制作的 PrimeView 图文摘要，概述该病的流行病学、发病机制、诊断与治疗。它是对综述的可视化摘要，不是原始研究，也不含新的临床数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "文献性质明确（Primer 的配套图文摘要），但本条目本身是概述性内容，不含具体结果或推荐强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "PrimeView 是疾病综述的配套摘要，属于二次概述而非原始研究；其价值依附于原 Primer 的证据质量，本身不提供可核查的新数据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "它是对既有综述的概览，不呈现新的试验或系统评价结果。",
+"key_points": [
+"是游戏障碍 Primer 的配套 PrimeView 图文摘要",
+"覆盖流行病学、机制、诊断和治疗概览",
+"非原始研究，无具体数据"
+],
+"limitations": [
+"仅为可视化摘要，无具体研究数据与证据分级",
+"无法核对原 Primer 的检索策略与文献质量",
+"不能作为单独的证据来源"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:24Z"
+}
+},
+"ce4c9fbdd7ec": {
+"hash": "810771cb05be076d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "经改造携带高亲和力HBV特异性T细胞受体的T细胞：对抗晚期HBV相关肝细胞癌的强效武器",
+"summary_zh": "Gut 的一篇在线文章讨论了晚期肝细胞癌的系统治疗背景，即检查点抑制剂免疫治疗已成为一线治疗，并引出靶向HBV特异性TCR的工程化T细胞策略。摘要实际上是背景性引言，未提供研究设计、样本量、疗效或安全性的具体数据，因此更像是评论或述评，而不是完整研究报告。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要只描述了背景和临床需求，没有给出研究类型、入组人群、终点或结果，因此无法判断该TCR-T策略的疗效与安全性是否明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "从现有文本看，这是一篇述评或观点性文章，没有可核查的原始数据；即使它讨论的是一项早期细胞治疗研究，也属于探索性证据，难以从本条目判断其证据等级。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该文可能是在评述某项新的TCR-T研究，但现有摘要没有呈现原始试验数据，因此无法确认是否构成新增的循证证据。",
+"key_points": [
+"主题为靶向HBV的TCR工程化T细胞治疗晚期HBV相关HCC",
+"背景指出检查点抑制剂已是晚期HCC一线治疗",
+"摘要无研究设计、样本量或疗效/安全性数据"
+],
+"limitations": [
+"摘要为背景介绍性文本，无结果数据",
+"未说明研究类型；若为早期试验，仍有样本量小、随访短等问题",
+"不能据此评价该疗法的疗效或安全性，更不构成指南推荐"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:24Z"
+}
+},
+"ce3e7435ef24": {
+"hash": "d0f0025ce311a959",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FODMAPs与功能性消化不良：新现证据但仍有未解问题",
+"summary_zh": "这是发表在Gut上的一篇评论/综述性文章，讨论低FODMAP饮食在功能性消化不良（FD）中的应用前景，并指出目前针对FD排除饮食的研究很少。文章强调患者常把症状归因于食物，但避免酒精、辛辣或高脂食物的建议缺乏证据支持。该文属于观点性综述，未报告新的原始试验数据",
+"clarity_level": "unclear",
+"clarity_reason_zh": "题名与摘要开头都指向评论/综述，并非原始研究；摘要被截断，且未给出可量化的结果或明确推荐，所以无法据此判断具体结论的确定性",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "文章属于DGBI饮食管理领域的叙述性评论/观点，提示证据空白但未提供新的对照数据，只能作为研究方向与假说来源",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文汇总并评论既有认识，明确表示相关证据有限，并未新增试验或系统评价数据",
+"key_points": [
+"FD患者多见餐后症状，常自行归因于食物，但FD的排除饮食研究极少",
+"低FODMAP饮食在IBS中广泛应用，并被延伸讨论至与FD重叠的人群",
+"文章定位为‘证据新现但问题未解’，提示需开展FD专属饮食干预研究"
+],
+"limitations": [
+"摘要被截断，无法评估具体研究设计与结论强度",
+"属评论/综述性文章，未经原始数据验证，不构成指南推荐",
+"不能据此给出个体化饮食处方"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:31Z"
+}
+},
+"ceca2c5e0030": {
+"hash": "aa8e1d7c45a6bd36",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "落实《珀斯宣言》、力争2040年消除风湿热与风湿性心脏病",
+"summary_zh": "Nature Reviews Cardiology刊发的评论/政策类文章提出，将2030/2040年前消除风湿热与风湿性心脏病列为公共卫生优先事项。文章认为实现目标更多取决于可测量的照护级联、可靠监测、公平可及的服务以及院外随访维持，而非依赖新干预手段",
+"clarity_level": "moderate",
+"clarity_reason_zh": "目标与路径表述清晰（2040消除、依赖监测与照护级联），但属于政策框架，缺乏具体指标阈值与实施效果数据",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属于公共卫生政策评论/立场文章，未提供原始流行病学或干预研究结果，对临床实践的直接影响有限",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "核心内容为既有行动的倡导与框架总结，而非新增试验或系统评价证据",
+"key_points": [
+"以2040年消除风湿热与风湿性心脏病为公共卫生目标",
+"强调可测量的照护级联、监测体系与公平服务，而非新疗法",
+"提示持续随访、登记和数据质量是实现目标的关键"
+],
+"limitations": [
+"评论性文章，未报告具体实施数据或效果评估",
+"未涉及成本、可行性与各国卫生体系差异",
+"不构成具体临床或处方建议"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:31Z"
+}
+},
+"ce2e9cf79148": {
+"hash": "d3b5510bea08f94b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估ChatGPT在多模态临床病例决策中的表现：准确性、影响因素与人机投票集成",
+"summary_zh": "npj Health Systems在线发表研究，题名提示其评估ChatGPT处理多模态临床病例时的决策准确性、影响因素，以及人机投票集成策略。由于目前仅有题名与DOI，摘要与结果缺失，无法评估其设计、样本与结论",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名与出版信息，摘要内容缺失，既无研究设计细节，也无准确性数据",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "无摘要、无结果、无样本，只有题名，以题名推测研究内容，不能得出可信结论",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无法判断是否带来新的临床证据，需查阅全文与方法学设计",
+"key_points": [
+"主题为ChatGPT在多模态临床病例中的决策准确性评估",
+"题名提示纳入影响因素分析与人类-AI投票集成",
+"当前仅为书目信息，无可用结果"
+],
+"limitations": [
+"摘要缺失，无法评估设计与样本",
+"无法判断是否存在选择偏倚与外部效度问题",
+"不能作为临床决策或部署AI的依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:31Z"
+}
+},
+"ce4b29640946": {
+"hash": "d98e4ed3f253f1d1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "2025年英国乙肝诊断数创历史新高",
+"summary_zh": "英国卫生安全局（UKHSA）新报告显示，2025年乙肝诊断数量创历史新高，检测推进与婴儿保护取得进展，但仍有约半数感染者未获诊断。这是监测与公共卫生通报，不是疗效研究",
+"clarity_level": "moderate",
+"clarity_reason_zh": "新闻通报的结论方向明确：诊断增加、婴儿保护改善，仍有半数未被发现；但缺少可核实的绝对数值、人群与方法学细节",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "这是国家监测数据通报，对公共卫生筛查策略有参考意义，但未经同行评议，也不提供干预对照证据，对临床实践的直接影响有限",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于常规监测数据的年度更新，并未新增试验性或系统性证据",
+"key_points": [
+"2025年英国乙肝诊断数创纪录，主要由检测扩展推动",
+"婴儿预防性保护取得进展",
+"约半数现存感染者仍未确诊，提示筛查缺口"
+],
+"limitations": [
+"新闻通报形式，不一定经过完整同行评议，且缺少方法学细节",
+"诊断数上升可能反映检测加强，并非发病率上升",
+"数据限于单国监测体系，外推性有限"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:31Z"
+}
+},
+"cee65bdd6381": {
+"hash": "35c4cfceb7850eb1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "一锅法CRISPR诊断：比较分析与临床转化就绪度",
+"summary_zh": "这是一篇Nature Protocols综述，围绕反应构型、样本处理策略、信号读出方式和按WHO REASSURED框架评估的技术就绪度，对一锅法CRISPR诊断平台进行比较，并为其选择、优化和开发提供指导。内容为方法学层面的横向对比，未报告新的临床验证数据或诊断准确性结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确说明比较维度和评估框架（REASSURED、技术就绪度），意图清晰；但没有给出具体性能数据或推荐结论，无法判断各平台的优劣排序。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "该文属于方法学综述和技术就绪度评估，可为研发人员选择平台提供参考框架，但不提供新的原始诊断准确性或临床结局数据，不足以直接影响临床实践；引用该文时主要看其框架价值，它本身不能作为疗效或诊断效能的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章属于对现有CRISPR诊断平台的归纳比较和就绪度评述，没有新增前瞻性临床或分析性能数据，因此相对现有诊断路径不构成新增的循证医学证据。",
+"key_points": [
+"用REASSURED框架比较一锅法CRISPR平台的样本处理、反应构型与信号读出",
+"引入技术就绪度（TRL）视角评估临床、POCT与居家应用可行性",
+"定位为选择与优化平台的指导性综述，并非临床验证研究"
+],
+"limitations": [
+"摘要信息有限，未见具体平台性能参数、灵敏度、特异度或对照数据",
+"属于综述或方法学文章，未经前瞻性临床验证，不能据此确定平台可以临床使用",
+"一锅法CRISPR诊断的整体证据仍受样本前处理与定量能力限制，这些限制有待全文评估"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:41Z"
+}
+},
+"ceb620ef4a27": {
+"hash": "132924f0a6596202",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "完整矿化组织的快速免疫染色与高分辨率三维光片显微成像",
+"summary_zh": "这是一篇技术方案类文章，介绍对完整骨骼和牙齿等矿化组织进行高效透明化与免疫标记的流程，从而实现超快速、高分辨率、定量的三维光片成像。内容属于实验室技术方法，不涉及患者结局或临床诊断效能。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要清楚说明技术目标与应用对象（完整骨与牙组织），属于描述性技术方案，范围明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "该文属于基础实验方法学，能提升组织成像能力，但不对应临床干预或诊断决策，对临床实践与指南没有直接影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文提供的是实验室制样和成像技术流程；相对患者层面的标准诊疗，它不新增关于干预或诊断效能的循证证据。",
+"key_points": [
+"针对完整矿化组织的透明化与免疫标记方案",
+"实现快速、高分辨率、定量三维光片成像",
+"属前临床研究方法学，非临床疗效或诊断研究"
+],
+"limitations": [
+"摘要未提供重复性、定量指标、方案适用范围与失败率等关键数据",
+"尚未见在临床病理诊断场景中的验证",
+"方法学推广依赖设备与操作经验，存在外推性限制"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:41Z"
+}
+},
+"ce9552c69b54": {
+"hash": "78ea16c471359bc9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "心脏病学中的人工智能：与患者共同开发，而非仅为患者开发",
+"summary_zh": "这是一篇Nature Reviews Cardiology观点文章，主张AI在心脏病学中的成功不能仅用技术性能来定义，应以患者需求和多样化场景中的患者参与来决定问题选择、获益定义和人机任务分工。文章明确提出患者参与应成为AI开发的前置条件，并不只是事后补充。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "立场和主张表达明确，但属于规范性、倡导性观点，缺乏可操作的具体标准或量化指标。",
+"evidence_value_level": "low",
+"evidence_value_score": 26,
+"evidence_value_reason_zh": "该文属于观点或评论类综述，没有提供系统评价、试验数据或评价指标，可作为理念与议题设置的参考，不能作为临床决策或指南推荐的直接依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文提出患者参与的理念性论证，没有新增原始研究数据或证据合成，因此相对既往AI临床证据不构成新增的循证医学证据。",
+"key_points": [
+"技术性能不等于临床成功，需以患者需求驱动AI开发",
+"患者应参与界定问题、获益定义与人机任务分工",
+"患者参与应作为开发前置条件而非事后补救"
+],
+"limitations": [
+"只有观点与倡导，没有量化指标或实施框架细节",
+"未涉及具体AI器械的临床效能或安全性数据",
+"需要结合监管与卫生技术评估证据才能指导实际执行"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:41Z"
+}
+},
+"ce6b705ff55f": {
+"hash": "af752808ae870e76",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "IgA：微生物群与上皮的双重守护者",
+"summary_zh": "这篇Nature Reviews Immunology综述提出，IgA除了调控微生物群以外，还能通过DMBT1直接抑制肠上皮增殖，揭示了一条与结直肠癌保护相关的机制。该机制为新假说，属于基础免疫与肿瘤生物学范畴。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "核心机制表述清晰（IgA–DMBT1–上皮增殖），但摘要只覆盖机制结论，未说明证据层级（动物还是人体）与量化效应。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "该文属于机制性综述，提示新的生物学通路，但尚不提供干预性人体证据或临床终点结果，对临床实践与指南的影响有限，主要价值在于推动机制研究。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该文提出的DMBT1介导通路可能代表新机制线索；但它是综述层面的归纳，尚缺乏独立前瞻性研究或人体验证，能否转化为新增临床证据仍不确定。",
+"key_points": [
+"IgA除调控肠道微生物群外，还直接抑制肠上皮增殖",
+"机制涉及DMBT1介导的通路，与结直肠癌防护相关",
+"属基础机制层面的新假说，非临床干预证据"
+],
+"limitations": [
+"摘要未说明研究模型（动物或人体）及样本来源",
+"未提供效应量、可重复性或临床终点数据",
+"将机制假说转为干预手段（如IgA或DMBT1靶向）仍需前瞻性验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T05:31:41Z"
 }
 }
 }
