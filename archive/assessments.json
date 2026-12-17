@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T11:40:28Z",
+"updated_at": "2026-12-17T12:01:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -13396,6 +13396,666 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T11:40:28Z"
+}
+},
+"ce52a466849b": {
+"hash": "33b74e8e59b36cfd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CHMP支持Moderna流感疫苗获批（首个mRNA流感疫苗获正面意见）",
+"summary_zh": "PharmaTimes报道欧盟人用药品委员会（CHMP）对Moderna的mRNA流感疫苗给出正面意见，摘要仅提及“首个mRNA流感疫苗的利好意见”。报道未提供任何免疫原性、保护效力或安全性数据，也未列出所依据的临床试验。属于监管里程碑类产业资讯，而非同行评议结果报告。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅知监管机构给出正面意见，但缺乏疫苗株匹配、疗效/安全性数据与试验依据，无法判断获益与风险大小。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "正面意见意味着欧盟监管方审阅了完整数据包，但本条资讯没有披露任何试验数据，无法评估证据强度；属于监管状态信息，非新增证据呈现。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若后续正式批准，将代表首个mRNA流感疫苗进入欧洲市场，但支撑该结论的试验数据未在本条呈现，无法判断其相对于现行灭活/重组流感疫苗新增了多少循证证据。",
+"key_points": [
+"CHMP对Moderna mRNA流感疫苗给予正面评价意见",
+"摘要无任何疗效、免疫原性或安全性数据",
+"属企业/产业资讯，非原始研究或指南推荐"
+],
+"limitations": [
+"无试验设计、样本量、终点与效应量信息",
+"未与现行流感疫苗进行间接或直接对比",
+"正面监管意见不等同于临床疗效结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "报道未涉及任何试验设计与方法学细节，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "既有效应量也无置信区间或统计学信息，证据确定性未知"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "若最终获欧盟批准，可能影响未来流感疫苗选择与新平台应用，但仅凭正面意见尚不能改变当前接种实践"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "mRNA流感疫苗若获批属新平台，但本条未展示相对现有疫苗的增量效能或安全性优势"
+},
+"applicability": {
+"score": 50.0,
+"reason": "适用人群为欧盟流感疫苗接种人群，但年龄范围、合并症亚组等适用边界未披露"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/反应原性数据，获益风险无法判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:00:38Z"
+}
+},
+"ce35cce8d42e": {
+"hash": "44274f59e77aef89",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Subtle Medical扩增AI影像产品线：SubtleHD™(PET)与SubtleSYNTH™获巴西ANVISA批准",
+"summary_zh": "PR Newswire企业新闻稿称Subtle Medical的AI影像处理软件SubtleHD™(PET)和SubtleSYNTH™获巴西ANVISA批准上市。摘要仅为“PRNewswire”一句，无临床验证数据、诊断准确性指标或本地化验证研究。为典型企业公告与市场准入信息。",
+"clarity_level": "clear",
+"clarity_reason_zh": "获批/上市许可这一事实本身表述明确，但其临床效益与证据依据完全未披露。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "企业新闻稿式的监管准入公告，无任何原始研究数据、诊断性能指标或对照结果，对临床决策几乎不构成循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为企业公告的监管许可信息，未提供新试验数据；不构成相对于既有医学影像处理实践的循证证据增量。",
+"key_points": [
+"两款AI影像产品获巴西ANVISA批准上市",
+"新闻稿摘要无诊断准确性、临床终点或本地验证数据",
+"属企业公告/市场准入信息，非研究证据"
+],
+"limitations": [
+"无任何研究设计、样本或性能指标信息",
+"未提及本土人群验证与算法召回率/特异度等关键指标",
+"企业新闻稿属二手线索，需查阅原始验证研究与监管文件"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究或验证方法学信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何效应或诊断性能数据，证据确定性未知"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "属影像工作流软件准入，对当前临床路径影响有限且缺乏效益证据"
+},
+"incremental_value": {
+"score": 18.0,
+"reason": "仅扩展厂商与地域覆盖，未见相较既有成像方案的新增证据"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适用范围为巴西影像机构，但人群与设备适配性未披露"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性、误判风险或失败模式数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:00:38Z"
+}
+},
+"ceb6ee0f178a": {
+"hash": "0e2e96a0223c3f5a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT：Merck与Moderna的mRNA肿瘤疫苗intismeran autogene在膀胱癌显示初步疗效信号",
+"summary_zh": "STAT报道两家公司称intismeran autogene（mRNA肿瘤疫苗）联合Keytruda（帕博利珠单抗）在210例高危肌层浸润性尿路上皮癌随机研究中优于单用Keytruda，并表示达到“临床项目扩展标准”。报道未给出任何效应量、终点结果、随访时间或安全性数据。属企业口径经媒体转述的初步信号。",
+"clarity_level": "pending",
+"clarity_reason_zh": "阅读材料中未给出具体终点、效应量与统计学结果，仅称“显示初步疗效”和“达到项目扩展标准”，无法判断结果是否达到临床意义。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "研究方向（mRNA疫苗扩展至膀胱癌）有价值，且有随机对照设计框架与约210例样本量，但仅为企业公告转述、未同行评议，关键数据、终点定义与安全性均缺失，只能作为早期探索性线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若数据成立，将把该mRNA疫苗的适应症从黑色素瘤扩展至尿路上皮癌，属新增证据方向；但本条无任何可核验数据，无法确认其在高危MIBC围手术期治疗中相对标准化疗/免疫治疗的新增循证价值。",
+"key_points": [
+"intismeran autogene联合帕博利珠单抗在约210例高危肌层浸润性尿路上皮癌随机研究中优于单药免疫治疗",
+"企业称达到“临床项目扩展标准”，但未披露终点、效应量或随访数据",
+"信息源于企业声明并经媒体转述，未见全文或同行评议报告"
+],
+"limitations": [
+"未提供主要终点定义、HR/OR值、p值或随访时间等任何量化结果",
+"无安全性/毒性数据，mRNA疫苗+免疫检查点抑制剂的叠加不良反应未知",
+"企业新闻稿转述，未经同行评议全文验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "样本约210例且为随机对照框架，具备初步方法学基础，但终点设定、盲法、对照组构成与统计分析均未披露"
+},
+"certainty_of_evidence": {
+"score": 22.0,
+"reason": "仅称“优于”与“达到扩展标准”，缺乏效应量与统计学不确定性描述，确定性很低"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "若确证，可能改变高危肌层浸润性尿路上皮癌围手术期免疫治疗格局，但目前不可据此调整实践"
+},
+"incremental_value": {
+"score": 52.0,
+"reason": "在黑色素瘤阳性结果基础上向第二瘤种提供初步信号，方向性增量明确但幅度未知"
+},
+"applicability": {
+"score": 40.0,
+"reason": "目标人群为高危肌层浸润性尿路上皮癌，但入组标准、分期与围手术期治疗背景未明，外推受限"
+},
+"benefit_risk": {
+"score": 25.0,
+"reason": "缺乏任何安全性数据，联合免疫治疗的新增毒性风险无法估计"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:00:38Z"
+}
+},
+"ce20a223ee94": {
+"hash": "9841593c070938ab",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Partha Kar：医师助理（PA）执业范围协议被否决，专业学会须承担责任",
+"summary_zh": "BMJ评论文章指出，由Gillian Leng主导的国家级评审提出并获政府接受的建议，后续草案由匿名作者撰写；多个皇家医学院以患者安全防护不足为由否决该提案，BMA持反对立场，RCGP重申既有立场。作者呼吁应为在职与新入行医师助理（原称医师助理/PA）制定明确的全国性执业范围。属学术观点/政策评论，非研究性证据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "作者立场与事件进展陈述清晰：草案被多家医学院否决，理由是患者安全防护不足，呼吁明确国家层面执业范围。",
+"evidence_value_level": "low",
+"evidence_value_score": 24,
+"evidence_value_reason_zh": "该文属观点评论与政策分析，未提供任何原始数据或评价研究；其对临床实践的循证价值仅限于反映专业界的争议与治理建议，不能作为临床或人事政策的证据依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "观点性评论未提交新数据或系统评价，不构成相对于既有PA执业范围政策的循证证据增量；但可作为政策讨论与利益相关方立场的线索。",
+"key_points": [
+"多个英国皇家医学院以患者安全防护不足为由否决医师助理执业范围草案",
+"BMA反对该计划，RCGP重申既有立场",
+"作者呼吁建立清晰、全国统一的医师助理执业范围与培训过渡机制"
+],
+"limitations": [
+"观点/评论文章，无原始数据或系统评价支持",
+"未引用具体的患者安全结局研究数据",
+"属英国NHS语境下的政策议题，外推至其他医疗体系需谨慎"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性评论，不存在可评估的研究设计或方法学"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "观点陈述无定量证据支撑，证据确定性不适用/未知"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "影响PA执业范围与人力配置的政策讨论，间接涉及患者安全，但不直接改变诊疗方案"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "重申并推动既有争议，未提供新的实证数据"
+},
+"applicability": {
+"score": 40.0,
+"reason": "针对英国NHS及医学院治理体系，其他地区参考价值有限"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供患者安全事件率或服务量等量化数据，获益风险比无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:00:38Z"
+}
+},
+"ce69d333e048": {
+"hash": "ff8bdee989b16112",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "在临床实践中测量生物学年龄",
+"summary_zh": "BMJ 的临床观点文章指出，各类生物学衰老时钟各有其输入变量、预测目标与验证背景。它们针对同一衰老过程，但从不同模型角度给出互补估计，因此不能互换使用。文章强调，这些指标虽已日益商业化可得，但尚无证据支持用它们直接指导诊疗决策；临床医生应了解已发表的生物学年龄与发病率、死亡率的关联，并结合患者的具体临床风险、理解程度与心理反应来解释结果。文章还呼吁使用可重复的测量方法、跨人群验证，并开展更多前瞻性研究，把时钟估计的变化与有意义的健康结局关联起来。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "文章立场表述清晰，即生物学年龄与疾病、死亡相关，但目前指导诊疗的证据有限；但文中没有给出具体量化推荐或阈值，且因摘要不完整，可操作性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "属于叙述性临床观点或综述，不提供新的原始数据或系统检索方法，主要价值是治疗解释的框架，无法作为指南推荐层级的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未产生新的试验或队列数据，只是总结既有生物学年龄与发病、死亡关联的证据，并指出临床效用证据缺口，属于对既有证据的再解读。",
+"key_points": [
+"生物学年龄时钟的结果因模型和输入变量而不同，彼此不能互换，也缺乏标准化。",
+"已发表的是关联性证据，即与发病率、死亡率的关联，尚不足以支持用其指导治疗决策。",
+"提高临床效用需要可重复的测量、多人群验证，以及前瞻性结局研究。"
+],
+"limitations": [
+"仅基于摘要片段，未见系统检索策略或证据分级。",
+"属观点类文章，无原始数据与量化效应估计。",
+"未提供针对特定人群的具体操作建议或阈值。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "叙述性观点文章，没有系统检索、纳入标准或偏倚评估流程。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "文中自述用于指导诊疗的证据有限，且缺乏量化结论。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "可提升解释意识与沟通，但明确不足以改变诊疗路径。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "整合既有认知，提出研究议程，并非新增数据。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "面向已在商业渠道可得的检测，以及因此需要进行解释的临床医生，但无具体操作细则。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "可能需要防范过度解读检测结果、引发焦虑或造成不必要干预，但没有量化获益风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:01:20Z"
+}
+},
+"cef5b15f4e98": {
+"hash": "331ab46071e17921",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "二倍体供者特异性基因组组装提升癌症基因组体细胞结构变异检测",
+"summary_zh": "Nature Methods 报道，与 GRCh38、CHM13 等常规人类参考基因组相比，基于二倍体供者特异性组装并配合 EchoSV 工具，可改善癌症基因组中体细胞结构变异的检测。该信息来自期刊发布的简短摘要。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅一句话，未给出研究的对比设计、样本量、检测灵敏度与特异度的具体数值或验证队列，无法判断改善幅度与适用范围。",
+"evidence_value_level": "low",
+"evidence_value_score": 33,
+"evidence_value_reason_zh": "属于分析方法和工具类的技术进展，可能改进变异检出，但摘要中没有关于诊断准确性或临床结局的数据，距离临床应用较远。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在分析方法层面可能属于新工具或新高分辨率的检测能力，但无临床效用或结局证据，是否构成有临床意义的新增证据尚不明确。",
+"key_points": [
+"以二倍体供者特异性组装替代或补充通用参考基因组，可提升体细胞结构变异的检出能力。",
+"EchoSV 为配套分析工具，强调减少参考基因组偏差。",
+"仍属于技术或分析层面的报告，未见临床结局或诊断流程影响的数据。"
+],
+"limitations": [
+"摘要极简，缺少样本量、验证设计与性能指标。",
+"未与现有临床检测流程做头对头比较或成本、可及性评估。",
+"肿瘤组织异质性与二倍体组装来源组织匹配等潜在局限未见于摘要。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "经同行评议的期刊方法学论文，但摘要未提供研究设计、验证队列或对照设置细节。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "仅有定性表述“提升检测”，无量化效应或置信区间。"
+},
+"clinical_impact": {
+"score": 22.0,
+"reason": "尚无证据显示可改变诊断报告、治疗选择或患者结局。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "针对参考基因组偏差与结构变异检测难点提供方案，方法学上具增量价值。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "二倍体供者特异性组装成本和技术门槛高，短期难进入常规临床检测。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供假阳性、假阴性或临床误判风险的数据，无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:01:20Z"
+}
+},
+"ceeaf9dd21da": {
+"hash": "35d21909f35187ec",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "阿司匹林与布洛芬作为肺结核宿主导向治疗的 SMA-TB 2期随机试验",
+"summary_zh": "Nature Communications 发表的 2b 期随机试验显示，在结核治疗基础上加用阿司匹林或布洛芬耐受性良好，但未缩短症状改善时间，也未缩短细菌学清除时间。两种药物均与胸部 X 线的肺部空洞更早消退相关。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要结局为阴性且表述明确，即未缩短症状改善或细菌清除时间；次要影像学信号也被明确标注为探索性发现。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "这是一项针对临床常见问题的随机对照试验，结果明确为阴性，可抑制不符合证据的宿主导向用药，但主要结局未达标，影像学信号仅为假说生成，尚不足以改变实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究提供了随机对照层面、针对阿司匹林与布洛芬作为肺结核辅助治疗的新证据，主要为阴性结果，补足了该适应证的证据缺口；影像学获益需要进一步验证。",
+"key_points": [
+"2b 期随机试验：在标准抗结核治疗基础上加用阿司匹林或布洛芬，安全性良好。",
+"主要疗效结局为阴性：未缩短症状改善时间与细菌学清除时间。",
+"胸部 X 线肺部空洞消退更早，属于探索性的次要信号。"
+],
+"limitations": [
+"仅为 2b 期试验，样本量与随访时长有限，摘要未列具体数值。",
+"影像学空洞消退的临床意义及是否转化为更好结局尚不确定。",
+"摘要未提供剂量、HIV 或糖尿病等亚组及耐药结核人群信息，外推受限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "随机对照、设有标准治疗对照的 2b 期试验设计，但摘要缺乏随机化细节、盲法及失访情况。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "主要终点为明确的阴性结果，但仅基于摘要，且次要影像学终点存在多重比较风险。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "主要结局无效，不足以改变标准治疗；影像学信号仍需验证性试验。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为抗炎宿主导向辅助治疗在肺结核中的作用提供随机证据，多为阴性结论，具有证据纠偏价值。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "研究人群为接受标准治疗的肺结核患者，普适性尚可，但需具体入排标准与流行地区背景信息。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "阿司匹林与布洛芬耐受性良好，无显著新增安全性信号，但主要疗效未获益，获益风险比目前不具支持性。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:01:20Z"
+}
+},
+"cee87f9c87d9": {
+"hash": "7d63c50d63dd1ac9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "代谢手术：2型糖尿病管理中未被充分体现的一环",
+"summary_zh": "Nature Reviews Disease Primers 刊载一篇题为《代谢手术：2型糖尿病管理中未被充分体现的一环》的文章。当前仅有题名，没有摘要和结果信息。从标题看，该文主张代谢手术在 2 型糖尿病治疗中应用不足。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题，缺少摘要、研究设计、数据来源与具体结论，无法判断其推荐的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "仅有题名，无法评估方法学、证据整合方式与结论强度；综述型文章本身一般也不产生新增原始证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "Primer 或综述类文章整理既有证据，不提供新的试验或队列数据；当前材料也未展示任何新增结果。",
+"key_points": [
+"该文属于 Nature Reviews Disease Primers 的综述或入门类文章。",
+"主题为呼吁重视代谢手术在 2 型糖尿病管理中的地位。",
+"没有可见摘要，结论强度与推荐内容无法核实。"
+],
+"limitations": [
+"仅有题名，无摘要、无数据、无参考文献可供评估。",
+"综述性质，本身不构成新增原始证据。",
+"无法判断其针对的人群、手术方式与适用场景。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅有标题，无法得知检索策略、证据分级或撰写方法。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果或结论信息，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无法判断对实践的具体影响，仅可从题名推测为倡议性立场。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "综述类文章，且无可见内容，增量价值无法确认。"
+},
+"applicability": {
+"score": null,
+"reason": "未见适用人群、术式或医疗体系条件的信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据可供权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:01:20Z"
+}
+},
+"ceb817cd6b9d": {
+"hash": "06366d3e036907c5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "克罗恩病（Nature Reviews Disease Primers PrimeView）",
+"summary_zh": "这是 Nature Reviews Disease Primers 发表的 PrimeView（图文摘要），概述克罗恩病的发病机制，并总结其流行病学、诊断与治疗，配合 Honap 等人的 Primer 正文。该材料本身是权威综述的配套可视化摘要，不报告新的原始研究数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要只说明该 PrimeView 覆盖机制、流行病学、诊断和治疗，未给出任何具体推荐条目、分期标准或疗效数据，因此无法从现有文本判断结论的具体内容。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "内容属于权威期刊的综述性教学摘要，可作背景知识参考，但没有原始研究设计、样本量或结局数据，也不含循证分级推荐；且仅为 PrimeView 而非全文，证据可用性有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "这种配套图文摘要主要是整合并复述既有文献，相对于已发表的克罗恩病指南和系统评价没有新增原始证据。",
+"key_points": [
+"Nature Reviews Disease Primers 的配套 PrimeView，覆盖机制、流行病学、诊断与治疗",
+"属于专家综述的可视化摘要，不含新的临床试验数据",
+"可作疾病概览与教学参考，不能作为处方或指南依据"
+],
+"limitations": [
+"仅有 PrimeView 提要，缺少 Primer 全文的具体检索策略、证据等级和推荐强度",
+"无原始研究设计、样本量与终点数据",
+"发表信息显示为未来日期，需核对最终版本与正文是否一致"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "仅为综述配套图文摘要，未见系统检索或证据分级方法学描述"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要未提供任何具体结论或证据强度，无法评分"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "属教育与背景性材料，对现有诊疗实践无直接影响"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "表述为对既有知识的整合复述，无新增数据"
+},
+"applicability": {
+"score": 30.0,
+"reason": "克罗恩病为常见慢性炎症性肠病，内容适用面广，但摘要无具体人群或场景界定"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及具体干预，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:01:32Z"
+}
+},
+"ceb495530a9d": {
+"hash": "ffc1c4d1a5845c2b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "新型 CCHFV mRNA–LNP 平台中 MLD-GP38 与核蛋白显示不同保护效力",
+"summary_zh": "npj Vaccines 在线发表研究，比较 MLD-GP38 与核蛋白（nucleoprotein）在新型克里米亚-刚果出血热病毒（CCHFV）mRNA–LNP 疫苗平台中的保护效力差异。该条目只有一句题名式摘要，未提供模型、剂量、免疫原性或攻毒结果等任何数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与一句复述，无分组、动物模型、终点或效应量信息，无法判断保护效力的具体差异与统计学意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "属于临床前疫苗候选研究，且现有条目缺乏结果细节，无法评估方法学质量与效应大小，整体证据价值仅为线索级别。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "CCHFV mRNA 疫苗为早期探索方向，但现有材料无法确认其相对于既有疫苗或载体策略的增量价值，需见完整结果后方可判断。",
+"key_points": [
+"CCHFV 新型 mRNA–LNP 疫苗平台的临床前研究",
+"MLD-GP38 与核蛋白抗原被报告具有不同保护效力",
+"条目缺乏任何可量化的结果数据"
+],
+"limitations": [
+"无摘要细节，无法评估模型、剂量、对照及统计学方法",
+"属临床前研究，尚不能外推至人体保护效力或安全性",
+"尚未见同行评议全文中的完整数据表与随访信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未见研究设计、样本量和对照设置，无法评分"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "仅一句题名式信息，结果确定性极低"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "CCHFV 属高致病性病原，但该研究处于临床前早期，短期难以影响实践"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "mRNA–LNP 平台用于 CCHFV 具探索性，但增量价值无法从现有条目确认"
+},
+"applicability": {
+"score": null,
+"reason": "未说明研究动物模型与适用人群，无法判断适用性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无免疫原性、保护率或安全性数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:01:32Z"
+}
+},
+"cea9fa0e49cc": {
+"hash": "c52db8c7d5e62a50",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HIV-1 早期成熟阶段驱动 Env 成簇与融合能力获得",
+"summary_zh": "Nature Structural & Molecular Biology 研究采用整合成像方法，显示 HIV-1 中间成熟阶段促使包膜蛋白（Env）在病毒表面成簇，且融合能力在完全感染性出现之前即已具备。作者为 Carlon-Andres 等，属基础病毒学机制研究。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确陈述了主要发现（成熟中间态、Env 成簇、融合能力先于完全感染性），但未给出定量数据、成像分辨率或统计细节，结论清晰而细节有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "这是高质量的机制性研究，但属体外分子病毒学范畴，不涉及临床终点，距离改变筛查、治疗或疫苗实践尚有距离，因此循证价值限于知识层面的低级别。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该结果提供机制性认识，而非临床疗效或诊断准确性证据，未直接改变现有 HIV 领域的标准治疗或指南推荐。",
+"key_points": [
+"整合成像揭示了 HIV-1 中间成熟阶段与 Env 成簇的时序关系",
+"融合能力早于完全感染性出现",
+"属基础机制研究，不提供临床终点数据"
+],
+"limitations": [
+"摘要缺乏样本数、定量结果与统计学细节",
+"体外实验条件能否反映体内病毒颗粒行为尚不明确",
+"基础机制发现无法直接外推至治疗或疫苗应用"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "发表于机制类同行评议期刊且使用整合成像，但摘要未提供对照与量化细节，无法充分评分"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "机制结论表述明确，但缺乏定量与可重复性细节支撑"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "不涉及临床终点，短期无诊疗影响"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "对 HIV 成熟与融合时序的认识有增量，属基础科学贡献"
+},
+"applicability": {
+"score": 15.0,
+"reason": "适用对象为病毒颗粒与体外模型，与患者诊疗场景相距较远"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:01:32Z"
+}
+},
+"ce7064a3748d": {
+"hash": "599c64ea98bacf01",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "人工智能与机器学习临床试验中种族/民族代表性：与传统临床试验的比较",
+"summary_zh": "npj Digital Medicine 发表研究，比较 AI/机器学习临床试验与传统临床试验在种族和民族代表性方面的差异。条目仅提供标题，未给出研究设计、数据来源、纳入试验数量或比较结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有一句标题复述，没有任何结果、方向和效应量信息，无法判断 AI/ML 试验的代表性是更好还是更差。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "主题属于对元研究或方法学偏倚的评估，具有公平性与研究设计层面的价值，但现有条目没有方法学和结果细节，证据价值只可作线索级。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若结果确凿，可为 AI/ML 临床研究的纳入标准与监管审评提供增量依据，但现有信息无法确认其新增证据的强度与方向。",
+"key_points": [
+"主题为 AI/ML 临床试验中种族与民族代表性的比较",
+"属研究公平性与元研究性质的问题",
+"现有条目仅有标题，无任何结果细节"
+],
+"limitations": [
+"缺少研究设计、检索范围、纳入试验数量与统计方法",
+"无结果数据，无法判断差异方向与幅度",
+"不涉及治疗效应，难以直接转化为临床决策依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供检索策略、样本量与偏倚控制信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅标题，无任何结果，确定性极低"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "影响 AI/ML 研究的代表性规范，间接影响未来临床证据的适用性"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "AI 试验人群代表性是新兴议题，潜在增量明确但幅度未知"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用于所有关注 AI/ML 临床研究设计与公平性的研究者与监管者"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及具体干预，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T12:01:32Z"
 }
 }
 }
