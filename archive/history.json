@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T15:20:16Z",
+ "updated_at": "2026-12-17T15:30:13Z",
  "items": {
+  "ce1e67e78bae": {
+   "title": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial deals",
+   "title_zh": "Zealand 暂停一项肥胖试验；Tenaya 终止基因疗法项目；抗菌药交易简讯",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-17T15:21:05Z",
+   "first_seen_at": "2026-12-17T15:30:13Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "cee907cccd6e": {
    "title": "Children's Hospital Colorado Advances CAR T Cancer Research with Three First-in-Human Clinical Trials",
    "title_zh": "Children's Hospital Colorado 通过三项首次人体临床试验推进 CAR T 癌症研究",

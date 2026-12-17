@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T15:21:27Z",
+"updated_at": "2026-12-17T15:31:02Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -16446,6 +16446,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T15:11:24Z"
+}
+},
+"ce1e67e78bae": {
+"hash": "9a74bc64ea070a0d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Zealand 暂停一项肥胖试验；Tenaya 终止基因疗法项目；抗菌药交易简讯",
+"summary_zh": "Endpoints News 产业简讯合集，提及 Zealand Pharma 临时暂停一项 Phase 1 肥胖试验，Tenaya 终止基因治疗项目，以及 Eli Lilly、PeptiDream、Menarini、Beam、Editas 等多家企业的交易或管线动态。所提供摘要严重截断，未给出试验暂停原因、受试者人数、安全性信号的具体性质或任何疗效数据。全文属企业动态与交易资讯，不是同行评议的试验报告。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有一段被截断的新闻导语（以省略号结束），暂停原因、是否安全性信号、后续计划均未说明，无法判断事件性质与影响范围。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "产业新闻简讯，无研究设计、样本量、终点或统计数据；Phase 1 试验暂停的信息未附任何安全性或疗效结果，不构成循证医学证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "试验暂停可能提示早期安全性或操作性问题，但未披露据此判断的数据，且新闻稿/简讯不能替代同行评议的完整报告或监管披露，故无法确认其是否构成新增证据。",
+"key_points": [
+"Zealand Pharma 临时暂停一项 Phase 1 肥胖试验，但暂停原因未在摘要中说明",
+"Tenaya 终止基因治疗项目，摘要中也未给出原因",
+"其余内容为多家药企的项目合作、并购及管线动态汇总"
+],
+"limitations": [
+"摘要被截断，缺少暂停的具体原因、是否为安全性信号以及受试者例数",
+"来源为产业媒体简讯（type=drug_news），属于二手线索，需回溯企业公告、ClinicalTrials.gov 登记或后续完整报告来核实",
+"不包含任何疗效或安全性的定量结果，不能据此得出任何临床结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提及任何研究设计、随机化、对照或分析方法，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据、无终点、无统计结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "仅为早期（Phase 1）肥胖试验暂停与管线调整，影响局限于该企业的研发进程，短期不影响临床实践。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "较现有肥胖治疗标准或既往证据没有新增的循证增量信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述目标人群、剂量或适应证细节，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何获益或风险的量化信息，无法进行获益-风险权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T15:31:02Z"
 }
 }
 }
