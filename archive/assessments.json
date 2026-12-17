@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T15:51:33Z",
+"updated_at": "2026-12-17T16:01:49Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -2523,31 +2523,58 @@
 }
 },
 "ce8317893c63": {
-"hash": "f3f9ca4645dae4b7",
+"hash": "57fea759cfad0e5a",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "SABCS 2026：早期HER2阳性乳腺癌治疗后未见病灶者或可豁免手术",
-"summary_zh": "前瞻性III期AMATERAS-BC试验主要结果显示，经化疗联合抗HER2治疗后影像学未见病灶且未接受手术的早期HER2阳性乳腺癌女性，中位4.3年随访时98.5%无远处转移。",
+"title_zh": "SABCS 2026：部分早期 HER2 阳性乳腺癌患者治疗后无残留可检测病灶，或可免于手术",
+"summary_zh": "SABCS 2026 报道的前瞻性 III 期 AMATERAS-BC 试验主要结果显示，在化疗联合抗 HER2 治疗后影像学/检测未发现病灶的早期 HER2 阳性乳腺癌女性中，跳过手术者的中位随访 4.3 年远处转移无病比例达 98.5%。该结果对“瘤床须常规手术切除”的既有实践提出挑战。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "给出了明确的比例数值（98.5%）与随访时长（中位4.3年），但缺少患者例数、入组选择标准细节、对照组或历史对照比较及总生存数据，结论强度受限。",
+"clarity_reason_zh": "主要终点数值明确（4.3 年中位随访远处转移无事件 98.5%），但作为会议摘要未披露设计细节（是否单臂、影像评估标准、手术组对照、置信区间与缺失数据处理），故结论方向清晰但确定性受限。",
 "evidence_value_level": "high",
-"evidence_value_score": 74,
-"evidence_value_reason_zh": "若数据经完整发表验证，“对影像学完全缓解者豁免手术”属改变实践的重大降阶梯策略，前瞻性III期设计提升其价值；但仅会议报道、随访仅4.3年，尚不足以直接进入指南。",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "前瞻性 III 期设计、多中心、以远处转移为硬终点且随访约 4.3 年，具有影响部分实践（选择性免手术）的潜力；但仅为学术会议报告、未经完整同行评议全文验证，且看起来缺乏随机对照，故未达实践改变级别。",
 "adds_new_evidence": "yes",
-"new_evidence_reason_zh": "针对新辅助治疗后影像学无病灶的HER2阳性早期乳腺癌，新增“豁免手术”这一前瞻性III期临床路径证据，而非既有标准的增量优化。",
+"new_evidence_reason_zh": "针对“her2 阳性早期乳腺癌新辅助后达无可检测病灶者可否省略手术”这一既有实践空白，提供了前瞻性 III 期的主要终点数据，属新增证据方向；但需全文与对照数据确认后才能真正改写路径。",
 "key_points": [
-"前瞻性III期AMATERAS-BC试验主要结果",
-"化疗+抗HER2后无病灶且未手术者，中位4.3年98.5%无远处转移",
-"属潜在改变实践的降阶梯策略"
+"AMATERAS-BC：新辅助化疗联合抗 HER2 治疗后无可检测病灶者，跳过手术，4.3 年中位随访远处转移无事件率 98.5%",
+"为前瞻性 III 期主要结果，随访时长达约 4 年，终点为硬终点远处转移",
+"会议报告形式，未披露随机对照、影像评估与置信区间等细节"
 ],
 "limitations": [
-"会议报道，未经完整同行评议全文验证",
-"中位随访4.3年，不足以评估晚期复发与总生存",
-"摘要未说明例数、筛选失败率及单臂/对照臂结构"
+"会议摘要信息，未经完整同行评议全文验证，不能作为最终处方/流程依据",
+"患者选择依赖“无残留可检测病灶”的影像评估，存在评估标准不统一与随访偏倚风险",
+"缺乏手术组对照数据与安全性/局部复发细节，无法评估免手术的局部控制代价"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 58.0,
+"reason": "前瞻性 III 期且随访中位 4.3 年，但摘要未显示随机对照臂、影像评估标准与统计分析细节"
+},
+"certainty_of_evidence": {
+"score": 52.0,
+"reason": "硬终点与可观随访支持一定确定性，但为会议摘要、样本量与置信区间未披露，存在选择偏倚隐忧"
+},
+"clinical_impact": {
+"score": 76.0,
+"reason": "若被验证，可改变部分达到影像学完全缓解患者的首诊手术决策与降阶梯策略"
+},
+"incremental_value": {
+"score": 74.0,
+"reason": "直接回应 HER2 阳性新辅助后是否可省手术这一未满足问题，优于此前多为回顾性/外推的证据"
+},
+"applicability": {
+"score": 52.0,
+"reason": "仅适用于严格筛选的“无可检测病灶”人群，影像评估与取材条件在不同机构可执行性差异大"
+},
+"benefit_risk": {
+"score": 68.0,
+"reason": "免手术可减少手术并发症，远处转移数据令人鼓舞；但局部复发风险与安全性细节未报告"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:18:27Z"
+"assessed_at": "2026-12-17T16:01:39Z"
 }
 },
 "ce3f92ab8021": {
@@ -2691,31 +2718,58 @@
 }
 },
 "ce0d519a08e0": {
-"hash": "aa961fa7a30e030f",
+"hash": "e255bfb60257621b",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "SABCS 2026：Sacituzumab Tirumotecan 一线治疗晚期三阴性乳腺癌疗效优于化疗",
-"summary_zh": "2026年SABCS会议报道了III期OptiTROP-Breast03试验，在不可手术复发或转移性三阴性乳腺癌、PD-L1 CPS<10或早期已接受PD-1/PD-L1抑制剂的患者中，sacituzumab tirumotecan（sac-TMT）较化疗显著延长无进展生存期。该结果支持新型TROP2抗体偶联药物用于不适合免疫检查点抑制剂人群的一线治疗。目前仅有会议摘要，无具体效应量、随访时间及总生存数据。",
+"title_zh": "SABCS 2026：一线 Sacituzumab Tirumotecan 治疗晚期三阴性乳腺癌优于化疗",
+"summary_zh": "SABCS 2026 报道的 III 期 OptiTROP-Breast03 试验显示，对于不可切除复发或转移性三阴性乳腺癌，接受 sacituzumab tirumotecan 的患者相比接受化疗的患者无进展生存期显著更长；这些患者为 PD-L1 CPS<10，或早期阶段已接受过 PD-1/PD-L1 抑制剂。该报告仅有会议摘要信息，未提供样本量、缓解率、总生存和安全性数据。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "结论方向明确（III期随机对照、PFS显著获益），但仅有会议摘要，未给出HR/置信区间、中位PFS数值、OS成熟度及安全性细节，效应大小与稳健性无法判断。",
-"evidence_value_level": "high",
-"evidence_value_score": 72,
-"evidence_value_reason_zh": "III期随机对照首次报告阳性结果，针对PD-L1阴性或早期已用免疫治疗这一存在未满足需求的亚组，可能影响该人群一线治疗选择；但证据仅来自会议报告，未经完整同行评议全文验证，且无OS数据，尚不足以改变指南。",
+"clarity_reason_zh": "会议摘要明确说明 III 期随机试验且 PFS 有统计学显著获益，方向清晰；但未给出 HR、置信区间、中位 PFS 数值、总生存（OS）和安全性数据，无法判断获益幅度和统计稳健性。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "该研究是 III 期随机对照试验，针对 PD-L1 低表达或已用过 PD-1/PD-L1 抑制剂的一线 TNBC（该人群当前以化疗为主，治疗选择有限），因此具有潜在实践影响；但证据仅来自会议摘要，未经完整同行评议全文验证，且缺乏关键效应量与安全性细节，因此暂不能作为处方依据。",
 "adds_new_evidence": "yes",
-"new_evidence_reason_zh": "该人群目前标准治疗为化疗为主，sac-TMT作为新TROP2 ADC在III期随机对照中显示PFS优效，属于新增循证证据（增量但非颠覆性）。",
+"new_evidence_reason_zh": "该研究在 PD-L1 CPS<10 或曾接受过 PD-1/PD-L1 抑制剂治疗的一线晚期 TNBC 这一标准治疗证据相对薄弱的人群中，首次报告 III 期随机 PFS 阳性结果，提示 ADC 前移；但与既往 TROP2-ADC 后线证据相比，属于增量而非颠覆性证据（尚待全文和 OS 数据确认）。",
 "key_points": [
-"III期OptiTROP-Breast03：sac-TMT较化疗显著延长PFS",
-"人群限定为PD-L1 CPS<10或早期已用PD-1/PD-L1抑制剂的晚期TNBC",
-"仅会议摘要，无HR/CI、OS及完整安全性数据"
+"在 PD-L1 CPS<10 或早期阶段已用过 PD-1/PD-L1 抑制剂的一线转移性 TNBC 中，sacituzumab tirumotecan 较化疗显著延长 PFS（III 期 OptiTROP-Breast03）。",
+"研究结果未见 HR、CI、中位 PFS 数值，也无 OS、ORR、安全性数据。",
+"会议摘要报告不能替代完整同行评议全文或指南推荐。"
 ],
 "limitations": [
-"会议报道，未经完整同行评议全文验证",
-"未报告效应量、随访时长与总生存结果",
-"未提供交叉用药、后续治疗及生活质量信息，不能作为处方依据"
+"仅有会议摘要，未经完整同行评议全文验证，效应量和统计学细节缺失。",
+"未提供 OS、安全性/毒性、生活质量与交叉治疗信息，无法评估获益-风险。",
+"摘要未说明样本量、研究中心地区分布、对照组化疗方案及生物标志物检测细节，外推性未知。"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "该研究是 III 期随机对照设计，方法学起点较高；但会议摘要未描述随机化、盲法、样本量、统计分析计划与随访完整性，无法评细。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "方向性结果明确（PFS 显著获益），但仅由单次会议报道，缺 HR/CI 与 OS 数据，确定性有限，待全文确认。"
+},
+"clinical_impact": {
+"score": 65.0,
+"reason": "该人群为 PD-L1 低表达或既往 IO 暴露的一线 TNBC，当前以化疗为主、选择有限；若结果被确认，可能改变一线治疗顺序选择。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "将 TROP2-ADC 从后线前移至一线，并覆盖免疫治疗不适用或已暴露人群，属于有临床意义的增量证据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "目标人群定义清晰，但摘要未报告样本量、地区/中心分布与对照组方案，中国以外及不同生物标志物人群的外推性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "会议摘要未提供安全性、毒性、停药率和 OS 数据，因此无法评估获益-风险。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:18:49Z"
+"assessed_at": "2026-12-17T16:01:49Z"
 }
 },
 "ce084828b018": {
@@ -16803,6 +16857,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T15:51:33Z"
+}
+},
+"cebfac7db55f": {
+"hash": "af13f6cabaf9243e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Eilean Therapeutics 在 ASH 2026 展示其创投工作室模式下的五个临床阶段血液学项目",
+"summary_zh": "这是一则企业新闻稿性质的行业资讯，宣布 Eilean Therapeutics 将在 ASH 2026 展示五个处于临床阶段的血液学项目，稿件来自 PR Newswire。所给摘要字段仅有“PRNewswire”，未包含任何研究设计、样本量、疗效或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题与来源，缺少项目名称、研究分期、终点与结果，无法判断任何结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于企业宣传型新闻稿，且摘要为空，既无原始试验数据也无同行评议全文，不构成可评估的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "材料中无任何可核实结果，无法判断是否相对于现有标准治疗或既往证据带来新增证据。",
+"key_points": [
+"PR Newswire 发布的企业新闻稿，介绍 ASH 2026 上的五个临床阶段血液学项目",
+"摘要仅含来源名“PRNewswire”，无研究设计与结果信息",
+"属二手线索，不能作为疗效或安全性结论依据"
+],
+"limitations": [
+"摘要字段为空，无法评估研究设计、样本与终点",
+"企业新闻稿存在选择性披露与宣传倾向，未经同行评议",
+"未提供与现有治疗方案的对照或增量价值信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本量或统计分析信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明具体项目、适应症与终点，临床影响未知"
+},
+"incremental_value": {
+"score": null,
+"reason": "无可比数据，无法判断相对既有证据的增量"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、给药方案与入排标准均未披露"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T16:01:39Z"
+}
+},
+"ce931857fd9a": {
+"hash": "9a258472bc0535bb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Lupus LA 推出“The Lupus Roadmap”数字导航工具，帮助患者度过红斑狼疮早期关键阶段",
+"summary_zh": "该资讯为 PR Newswire 发布的公告，介绍 Lupus LA 上线名为“The Lupus Roadmap”的患者数字导航工具，旨在引导新诊断红斑狼疮患者完成早期诊疗流程。摘要仅有来源标记“PRNewswire”，未提供任何临床结局、患者队列或评估数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "可明确其为工具上线公告，但没有描述评估指标、实施范围或任何结果，无法形成可判断的临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "属于患者组织/公益项目的服务工具发布信息，非临床研究或指南推荐，且无任何数据支撑其有效性。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该公告不提供疗效、安全性或流程结局数据，不构成相对于现有诊疗标准的循证证据。",
+"key_points": [
+"Lupus LA 发布面向红斑狼疮早期患者的数字导航工具",
+"新闻稿未提供任何临床或实施研究数据",
+"属服务/公益公告，非循证证据来源"
+],
+"limitations": [
+"摘要信息极少，仅含来源名",
+"无对照、无结局指标、无评估方法",
+"工具的实际可及性与有效性未经验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或评估方案可供评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据，证据确定性不可评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告对诊疗路径或患者结局的影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "无数据支持相对于现有患者教育/导航手段的增量价值"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群界定、语言、地区与使用条件"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或风险信息，且此类工具风险本属低，但无数据支持"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T16:01:39Z"
+}
+},
+"ce3025ff9838": {
+"hash": "6b251bb6b4eaa5ba",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH26：Umoja 与 Legend 的工程化病毒在体内对抗肿瘤",
+"summary_zh": "Endpoints News 报道，Umoja Biopharma 与 Legend Biotech 在 ASH 2026 公布了体内 CAR-T（in vivo CAR-T）方向的初步临床结果。该技术通过工程化病毒在患者体内直接重编程免疫细胞。所给摘要文本在“四例/六例……”处被截断，具体缓解率、瘤种、样本量与安全性数据不可见。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要被截断，关键数字（如“Four of six…”后续结果）缺失，无法确定缓解率、随访时长与安全性，结论明确性不足。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属于会议报道性质的二手资讯，涉及早期（可能为首次人体/I期）小样本结果，缺乏完整方法与安全性数据，且未经过同行评议全文验证，仅为探索性信号。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "体内 CAR-T 属新兴平台，若数据确证可带来增量；但当前仅有被截断的会议报道片段，无法判定是否为可引用的新增循证证据。",
+"key_points": [
+"Umoja 与 Legend 在 ASH 2026 报告体内 CAR-T 初步临床结果",
+"技术路径为用工程化病毒在体内直接编程免疫细胞",
+"摘要文本截断，样本量、缓解率与安全性细节不可见"
+],
+"limitations": [
+"会议报道且摘要截断，缺少可核实的完整数据",
+"早期小样本、无对照，无法区分疗效与自然病程或选择偏倚",
+"未经同行评议全文验证，不能作为处方或指南依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "据描述为早期临床研究，样本极小且无对照；具体设计与统计方法未披露"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅有会议报道片段，随访时长与终点定义不明，确定性很低"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "体内 CAR-T 若可行可显著改善可及性，但当前数据无法支撑实践改变"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "新平台概念具备增量潜力，但单凭截断的会议报道难以量化其相对现有体外 CAR-T 的优势"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适应症、入排标准与给药条件未说明，外推性未知"
+},
+"benefit_risk": {
+"score": 20.0,
+"reason": "未见细胞因子释放综合征、神经毒性或插入突变等安全性数据，获益风险不可评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T16:01:39Z"
 }
 }
 }
