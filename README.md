@@ -48,9 +48,11 @@ python scripts/refresh.py --dist dist --state state --archive archive
 python -m http.server 8790 --directory dist
 ```
 
-## 大规模信源与热点聚合（2026-12-17）
+## 高质量信源与热点聚合（2026-12-17 修订）
 
-- 信源目录扩展到 **303 个来源定义**：原有临床试验/指南/监管/药企/技术博客/微信公众号核心采集器，加上 291 个开放期刊、预印本与医疗资讯 RSS/Atom 源（MDPI、Frontiers、Nature Portfolio、PLOS、The Lancet、NEJM、BMJ、eLife、arXiv 分类、Medical Xpress、STAT News、ScienceDaily 等）。
-- 开放期刊目录按 **2 小时节奏交错轮询**，避免每次运行同时请求数百个源；新增「期刊研究 / 预印本研究」类型，只保留临床研究相关的最新摘要，并进入同一套 AI 证据评估队列。
-- 新增 `data/hot.json` 与「热点聚合」页面：跨期刊、预印本、药企、监管、产业媒体等渠道合并同一事件。算法借鉴 AIHOT 开源引擎（MIT）：48 小时窗口、24 小时半衰期、`heat = Σ 0.5^(age_hours/24)`、每个独立来源/账号最多计一次、至少两个独立来源参与；提供新事件/快速升温/升温中徽章与 6 小时趋势。
-- 归组为确定性本地算法（共享 DOI/PMID/NCT/arXiv 标识或题名显著词相似度），不依赖模型、向量库或付费抓取；详细方法见站点「热点聚合」页与 `ce/hotscore.py`。
+- 来源目录严格收敛为 **112 个高质量来源定义**：12 个核心采集器（ClinicalTrials.gov、EU CTIS、PubMed 权威指南、ASCO Post、药企/监管/技术博客/公众号等）+ 100 个高选择性公开 RSS/Atom 来源。
+- **明确排除 MDPI 与 Frontiers**：目录加载器、采集条目、跨源转载（carry-forward）与历史归档均设置强制黑名单；旧快照与归档中的 MDPI/Frontiers 条目会被主动清除，不靠自然过期。
+- 高质量目录包括：Nature Portfolio、The Lancet 系列、NEJM、JAMA/BMJ 系列专刊、Cell Press、Science / Science Advances / Science Immunology / Science Robotics、PLOS 高选择性专刊（不含 PLOS ONE）、eLife、AHA 与 ASCO 系列期刊、Oxford/UK Government 官方卫生机构、WHO、哈佛医学院等。Markets/press aggregator 类来源（Medical Xpress、ScienceDaily）与广谱预印本不再进入临床站。
+- 开放期刊目录按 **2 小时节奏交错轮询**，只保留临床研究相关的最新摘要；新增「期刊研究 / 预印本研究」类型并进入同一套 AI 证据评估队列。
+- 新增 `data/hot.json` 与「热点聚合」页面：算法借鉴 AIHOT 开源引擎（MIT）：48 小时窗口、24 小时半衰期、`heat = Σ 0.5^(age_hours/24)`、每个独立来源/账号最多计一次、至少两个独立来源参与；提供新事件/快速升温/升温中徽章、6 小时趋势、渠道构成与单条热度速递。
+- 归组为确定性本地算法（共享 DOI/PMID/NCT/arXiv 标识或题名显著词相似度），不依赖模型、向量库或付费抓取；详见 `ce/hotscore.py`。

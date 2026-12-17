@@ -13,7 +13,8 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from ce.config import SITE_URL, now_utc, read_json
+from ce.catalog_feeds import is_blocked_item
+from ce.config import SITE_URL, now_utc, read_json, write_json
 from ce.pipeline import build_snapshot, fetch_all, publish, save_state
 
 
@@ -29,6 +30,8 @@ def main() -> int:
     print(f"[ce] refresh started at {now.isoformat()}", flush=True)
     prev_sources = read_json(state_dir / "sources.json", {"sources": []}).get("sources") or []
     raw, health = fetch_all(now, previous_health=prev_sources)
+    blocked_ids = {str(x.get("id")) for x in raw if is_blocked_item(x)}
+    raw = [x for x in raw if not is_blocked_item(x)]
     # Carry forward the currently published snapshot so a transient upstream
     # failure never empties the page. Deduplication keeps newest content.
     carry = []
@@ -39,19 +42,46 @@ def main() -> int:
             previous_version = ((mr.json().get("site") or {}).get("data_version") or "") or None
         r = requests.get(SITE_URL + "data/items.json", params={"t": int(time.time())}, timeout=18, headers={"User-Agent": "ClinicalEvidenceRadar/1.0"})
         if r.ok and isinstance(r.json(), list):
-            carry = r.json()
+            live_items = r.json()
+            blocked_ids.update(str(x.get("id")) for x in live_items if is_blocked_item(x))
+            carry = [x for x in live_items if not is_blocked_item(x)]
             print(f"[ce] carry-forward: {len(carry)} records", flush=True)
     except Exception as exc:
         print(f"[ce] carry-forward unavailable: {type(exc).__name__}", flush=True)
     if carry:
         raw = raw + carry
     prev_seen = read_json(state_dir / "seen.json", {"items": {}})
+    for iid in blocked_ids:
+        (prev_seen.get("items") or {}).pop(iid, None)
+    # Remove blocked publishers from long-lived archives as well as from the
+    # current snapshot; future runs are guarded by the adapter blocklist.
+    history_path = archive_dir / "history.json"
+    history_doc = read_json(history_path, {"version": 1, "items": {}})
+    history_items = history_doc.get("items") or {}
+    history_blocked = {k for k, v in history_items.items() if k in blocked_ids or is_blocked_item(v)}
+    blocked_ids.update(str(x) for x in history_blocked)
+    for iid in blocked_ids:
+        history_items.pop(iid, None)
+        (prev_seen.get("items") or {}).pop(iid, None)
+    if history_blocked:
+        history_doc["items"] = history_items
+        write_json(history_path, history_doc)
+    assessments_path = archive_dir / "assessments.json"
+    assessments_doc = read_json(assessments_path, {"version": 1, "items": {}})
+    assessment_items = assessments_doc.get("items") or {}
+    assessment_blocked = [iid for iid in blocked_ids if iid in assessment_items]
+    for iid in assessment_blocked:
+        assessment_items.pop(iid, None)
+    if assessment_blocked:
+        assessments_doc["items"] = assessment_items
+        write_json(assessments_path, assessments_doc)
+    if blocked_ids:
+        print(f"[ce] publisher blocklist: purged {len(blocked_ids)} MDPI/Frontiers records from current and archived data", flush=True)
     prev_health = read_json(state_dir / "heartbeat.json", {})
     data = build_snapshot(now, raw_items=raw, health=health, previous_seen=prev_seen, previous_health=prev_sources, archive_dir=archive_dir)
     data["meta"]["latest_run"]["duration_ms"] = int((time.monotonic() - t0) * 1000)
     publish(data, dist_dir=dist_dir, web_dir=ROOT / "web")
     save_state(data, state_dir=state_dir)
-    from ce.config import write_json
     write_json(state_dir / "sources.json", {"updated_at": data["meta"]["site"]["generated_at"], "sources": health})
     stats = data["meta"]["stats"]
     print(f"[ce] done in {time.monotonic() - t0:.1f}s: status={data['meta']['latest_run']['status']} total={stats['total']} trials={stats['trials']} guidelines={stats['guidelines']} ai={stats['ai_assessed']} rule={stats['rule_preassessed']}", flush=True)

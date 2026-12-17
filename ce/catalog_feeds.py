@@ -10,6 +10,25 @@ from typing import Any
 from .news_sources import _fetch_one
 
 CATALOG_PATH = Path(__file__).with_name("catalog_feeds.json")
+BLOCKED_DOMAINS = ("mdpi.com", "frontiersin.org")
+
+
+def is_blocked_item(item: dict[str, Any]) -> bool:
+    """Hard publisher blocklist applied to fresh feeds, carry-forward and history."""
+    source = str(item.get("source") or "").strip().lower()
+    if source.startswith(("mdpi_", "frontiers_")):
+        return True
+    meta = item.get("meta") or {}
+    parts = [item.get("source_name"), item.get("venue"), item.get("organization"), item.get("url"),
+             meta.get("feed_url"), meta.get("homepage"), meta.get("platform")]
+    for src in item.get("sources") or []:
+        if isinstance(src, dict):
+            parts.extend([src.get("source"), src.get("source_name"), src.get("url")])
+    blob = " ".join(str(x or "") for x in parts).lower()
+    if any(dom in blob for dom in BLOCKED_DOMAINS):
+        return True
+    source_name = str(item.get("source_name") or "").strip().lower()
+    return source_name.startswith("frontiers") or source_name.endswith("· mdpi") or str(meta.get("platform") or "").lower() in ("mdpi", "frontiers")
 
 CLINICAL_RESEARCH_RE = re.compile(
     r"(?:\bclinical\b|\btrial\b|\bphase\s*(?:1|2|3|i{1,3}|iv)\b|randomi[sz]ed|\befficacy\b|\bsafety\b|"
@@ -33,7 +52,10 @@ def _load_catalog() -> list[dict[str, Any]]:
         doc = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     except Exception:
         return []
-    return [x for x in (doc.get("feeds") or []) if isinstance(x, dict) and x.get("id") and x.get("url")]
+    return [x for x in (doc.get("feeds") or []) if isinstance(x, dict) and x.get("id") and x.get("url")
+            and str(x.get("platform") or "").lower() not in ("mdpi", "frontiers")
+            and not str(x.get("id") or "").lower().startswith(("mdpi_", "frontiers_"))
+            and not any(dom in str(x.get("url") or "").lower() for dom in BLOCKED_DOMAINS)]
 
 
 def collect_catalog_feed(session: Any, now: Any, feed: dict[str, Any]) -> list[dict[str, Any]]:

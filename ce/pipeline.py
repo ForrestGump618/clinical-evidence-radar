@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import Any, Callable
 
 from .assess import assess_and_attach
-from .catalog_feeds import CATALOG_SOURCE_DEFS
+from .catalog_feeds import CATALOG_SOURCE_DEFS, is_blocked_item
 from .hotscore import build_hot_ranking
 from .config import (BEIJING, SITE_DESCRIPTION, SITE_NAME, SITE_SUBTITLE, SITE_TITLE, SITE_URL, VERSION,
                      iso, local_dt, parse_iso, read_json, write_json)
@@ -136,6 +136,8 @@ def normalize_and_merge(raw: list[dict[str, Any]], *, seen_prev: dict[str, Any],
     # Latest record wins, while preserving first_seen and provenance.
     by_key: dict[str, dict[str, Any]] = {}
     for row in raw:
+        if is_blocked_item(row):
+            continue
         ext = str(row.get("external_id") or "").strip()
         if not ext:
             continue
