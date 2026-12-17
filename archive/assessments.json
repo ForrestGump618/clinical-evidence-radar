@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T13:41:22Z",
+"updated_at": "2026-12-17T13:51:39Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -15952,6 +15952,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T13:41:22Z"
+}
+},
+"ceb7daa867db": {
+"hash": "58f8856e55b4b22f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "流感住院人数“远超”正常水平，医院为“圣诞后第二波高峰”做准备",
+"summary_zh": "BMJ 新闻报道 NHS England 的监测数据：流感住院日均人数从创纪录的5793略降至5699，但仍为历史第二高水平；流感重症监护患者由212升至238。新冠住院日均2151例（去年同期792例的两倍多），儿童 RSV 住院由113升至130（同比增31.8%），NHS 111 呼叫量激增。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报道中的监测数字具体、表述明确，但内容为服务压力与流行病学动态描述，不包含研究问题、对照或临床推荐，无法据此判断某项诊疗措施的效果。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属基于常规监测系统的描述性报道（标注为 research，实为期刊新闻），无研究设计、人群定义、比较组或统计推断，只能反映季节性呼吸道疾病负担与医疗系统压力，不能作为疗效或实践改变的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "相对既有标准治疗与既往证据，本条目未提供新的干预性或比较性数据，仅为当期疫情监测情况的通报，不构成新增循证医学证据。",
+"key_points": [
+"流感住院日均5699例，为有记录以来第二高；ICU 流感重症患者由212升至238",
+"新冠住院日均2151例、儿童 RSV 住院130例（同比+31.8%），NHS 111 呼叫量达401727通",
+"提示医疗系统承压与圣诞后可能出现的第二波高峰，属服务预警而非疗效证据"
+],
+"limitations": [
+"为期刊新闻报道，非同行评议的原始研究，缺研究设计与方法学描述",
+"监测数据为当期截面统计，无人群定义、校正或不确定性区间",
+"不涉及任何治疗或预防措施的效果评价，不能外推至临床决策"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究论文，无研究设计、抽样与分析方法的描述，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "常规监测通报，虽数字具体但缺乏确定性与误差评估信息"
+},
+"clinical_impact": {
+"score": null,
+"reason": "涉及医疗系统负担与容量预警，对具体临床处置的影响无法从材料判断"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "仅更新当期流行强度，相对既往监测无方法学或结论上的新增证据"
+},
+"applicability": {
+"score": null,
+"reason": "报道限于英格兰 NHS 体系，是否可外推至其他地区/人群未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预措施，无获益-风险可比性"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:51:39Z"
+}
+},
+"ce2f3a5b759f": {
+"hash": "fee70eb43ad58feb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肌肉骨骼疾病照护中的就诊方式与下游阿片类药物暴露：阿片类初治患者的真实世界分析",
+"summary_zh": "npj Digital Medicine 于2026年12月17日在线发表一篇真实世界分析，题目提示比较不同照护方式（如远程/线下）与阿片类初治肌肉骨骼疾病患者后续阿片类药物暴露之间的关系。所给信息仅有题名与 DOI，未提供研究设计细节、样本量或任何结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与 DOI，无摘要与结果，无法判断研究假设、暴露/结局定义及效应方向，结果明确性待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "缺少摘要与结果，无法评估方法学质量、偏倚控制与效应量；虽题名提示为真实世界观察性研究，但'真实世界分析'不等于因果证据，信息不足以判断其循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "潜在可补充远程医疗与阿片类处方风险的关联证据，但在缺乏设计与结果的情况下无法判断是否构成相对现有证据的新增补充或仅为重复验证。",
+"key_points": [
+"研究关注肌肉骨骼疾病照护中就诊方式与阿片类初治患者后续阿片暴露的关联",
+"期刊为 npj Digital Medicine，尚需同行评议全文信息核实设计与结果",
+"目前仅有题名与 DOI，无任何效应估计或结论"
+],
+"limitations": [
+"仅有题名/DOI，缺摘要与全文，无法评估研究设计、样本量与偏倚控制",
+"真实世界观察性分析易受适应证混杂与处方行为差异影响（依题名推断，待核实）",
+"观察性关联不能等同于因果效应，不能直接推导就诊方式的处方决策建议"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与全文，设计细节、混杂控制与统计方法未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与不确定性区间，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "结局方向与效应大小未知，无法评估对处方实践的影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断该分析相对既有远程医疗-阿片处方证据的增量贡献"
+},
+"applicability": {
+"score": null,
+"reason": "题名限定为阿片类初治的肌肉骨骼疾病患者，但医疗体系、地域与就诊方式定义未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/获益数据，且研究本身为观察性关联分析，无可比风险信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T13:51:39Z"
 }
 }
 }
