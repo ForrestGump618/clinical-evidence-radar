@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T15:11:24Z",
+"updated_at": "2026-12-17T15:21:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -2133,31 +2133,58 @@
 }
 },
 "ce0a93ffe19c": {
-"hash": "138f54e0aa9441a0",
+"hash": "bbfbfe6c53b70dc9",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ASH 2026：IDH1突变AML中在强化化疗基础上加用ivosidenib",
-"summary_zh": "据第68届ASH年会报道，III期HOVON150/AMLSG29-18试验显示，在IDH1突变急性髓系白血病（AML）初始化疗中加入ivosidenib，可显著改善结局。摘要未给出完全缓解率、生存数据及安全性细节。",
+"title_zh": "ASH 2026：IDH1突变AML在强化化疗基础上加用ivosidenib",
+"summary_zh": "ASH 2026会议报告称，III期HOVON150/AMLSG29-18试验中，在IDH1突变急性髓系白血病（AML）患者初次化疗基础上加用ivosidenib，显著改善了结局。摘要未给出HR、缓解率、生存数据或毒副反应细节。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "III期随机试验、分子定义人群、方向明确（“substantially improved outcomes”），但摘要未报告效应量、随访时长、生存曲线或毒性细节，无法量化获益幅度。",
+"clarity_reason_zh": "研究为III期随机对照试验，方向性明确（加用ivosidenib显著改善结局），但会议摘要没有具体数值和安全性，获益幅度与风险不可量化。",
 "evidence_value_level": "high",
-"evidence_value_score": 74,
-"evidence_value_reason_zh": "针对IDH1突变这一明确生物标志物人群的III期随机试验，若数据稳健，可能改变该亚组的诱导治疗实践，甚至有望进入指南推荐；但受限于会议摘要未提供完整数据与同行评议全文，因此未达到“改变实践”级别。",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "针对IDH1突变这一分子定义人群的III期试验结果，若数据成立可影响一线强化化疗的联合策略；但仅以会议摘要形式呈现，关键数值与安全性缺位，需等全文发表后才能确认。",
 "adds_new_evidence": "yes",
-"new_evidence_reason_zh": "此前IDH1抑制剂在初治AML强化化疗中的联合应用多为Ib/II期或探索性证据，本项III期随机研究可提供高级别确证性增量证据。",
+"new_evidence_reason_zh": "既往证据多集中于不适合强化化疗患者或复难治情形，本试验将IDH1抑制剂前移至初治强化化疗联合，属于新的人群与治疗时序证据。",
 "key_points": [
-"III期HOVON150/AMLSG29-18试验，在ishore IDH1突变AML中评估ivosidenib联合强化化疗",
-"会议报道称，主要结局显著改善",
-"尚无效应量、生存数据、毒性及完整方法学信息"
+"III期HOVON150/AMLSG29-18：ivosidenib加入初治强化化疗",
+"目标人群为IDH1突变AML，方向性结果获显著改善",
+"具体效应量、安全性及随访时间未在摘要中呈现"
 ],
 "limitations": [
-"仅有会议摘要，未经完整同行评议全文验证",
-"未报告效应量、随访时长及安全性细节",
-"亚组、维持治疗策略与移植影响等未明确"
+"会议摘要未经完整同行评议全文验证",
+"没有HR、CR率、OS数值，无法评估获益幅度",
+"IDH1突变人群适用性依赖分子检测可及性"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "III期随机对照设计方法学基础较强，但摘要未提供随机化、盲法、样本量和分析集细节。"
+},
+"certainty_of_evidence": {
+"score": 58.0,
+"reason": "方向明确，但缺乏数值、置信区间与安全性，且仅为会议报告，确定性中等偏低。"
+},
+"clinical_impact": {
+"score": 68.0,
+"reason": "若结果成立，可能改变IDH1突变AML初治强化化疗的联合用药策略。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "将IDH1抑制剂用于初治强化化疗联合，比既往不适合强化化疗/复难治证据更进一步。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "仅适用于IDH1突变且可耐受强化化疗的患者，需分子检测支持。"
+},
+"benefit_risk": {
+"score": 52.0,
+"reason": "摘要未报告毒副反应，强化化疗上的叠加毒性无法评估。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:16:32Z"
+"assessed_at": "2026-12-17T15:21:27Z"
 }
 },
 "ce0213a6c887": {
@@ -2217,31 +2244,58 @@
 }
 },
 "cee7918f7145": {
-"hash": "966eed32581eb274",
+"hash": "4a0d683dff48f8b1",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ASH 2026：双特异性抗体二联方案用于复发/难治多发性骨髓瘤（MonumenTAL-6）",
-"summary_zh": "III 期 MonumenTAL-6 试验报告，在难治性复发/难治多发性骨髓瘤中，两种新型免疫治疗药物联合使用相比三种标准化疗药物联合使用，使死亡或疾病进展风险降低 89%。这是头对头、随机 III 期研究在无进展生存这一主要终点方向上显示出的显著获益，但其方案具体药物、对照组构成及完整安全性数据尚未在可获取信息中展开。",
+"title_zh": "ASH 2026：双特异性抗体二联方案治疗复发/难治多发性骨髓瘤（MonumenTAL-6）",
+"summary_zh": "ASH 2026报道的III期MonumenTAL-6试验中，复发/难治、难治性多发性骨髓瘤患者使用两种新型免疫治疗药物联合，较三种标准化疗药物联合，疾病进展或死亡风险降低89%。摘要未具名具体药物，也未给出生存曲线、缓解率及安全性数据。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "随机 III 期研究提供了明确的对照方向和很大的效应量（风险降低 89%），但内容来自会议报道摘要，缺少风险比置信区间、随访时长、PFS 绝对值、对照组具体方案及安全性、毒性对比。",
+"clarity_reason_zh": "方向与相对效应量明确（风险降低89%，约相当于HR≈0.11），但无绝对获益、随访时长、对照组是否代表当前标准治疗的信息，且为会议摘要。",
 "evidence_value_level": "high",
-"evidence_value_score": 82,
-"evidence_value_reason_zh": "随机对照 III 期研究显示主要终点出现很大幅度改善，属于可能直接影响复发/难治多发性骨髓瘤二线及后线选择的重要新证据；但由于仅为会议报告而未在同行评议全文中验证，按锚点归为 high 而非 practice_changing。",
+"evidence_value_score": 74,
+"evidence_value_reason_zh": "III期随机对照中双特异抗体二联相较化疗三药显示大幅PFS获益，潜在改变复发/难治骨髓瘤实践；但会议摘要形式、对照组为化疗而非抗CD38等现代方案，且缺安全性细节，尚需全文验证。",
 "adds_new_evidence": "yes",
-"new_evidence_reason_zh": "该研究以两项全免疫方案的头对头随机对照试验直接比较复发/难治骨髓瘤常用三药化疗方案，属于新增的 III 期随机对照证据，而非既往数据的再分析。",
+"new_evidence_reason_zh": "提出双特异性抗体之间联合（doublet）这一新组合策略，并以III期随机数据与化疗对照比较，属于既往单药或与抗CD38联合证据之外的新方向。",
 "key_points": [
-"III 期 MonumenTAL-6：双免疫联合 vs 三药标准化疗，头对头随机设计",
-"死亡或疾病进展风险相对下降 89%（HR 方向性获益明显）",
-"会议报告，完整疗效与安全性细节待全文公布"
+"III期MonumenTAL-6：双特异抗体二联 vs 三种标准化疗",
+"疾病进展或死亡风险降低89%",
+"具体药物名称、绝对获益与安全性未在摘要披露"
 ],
 "limitations": [
-"仅为会议报道摘要，尚未经完整同行评议全文验证",
-"缺少 HR 置信区间、随访时长、绝对 PFS/OS 及对照组具体方案细节",
-"安全性与耐受性（包括免疫相关毒性）对比信息不足"
+"会议报告未经完整同行评议全文验证",
+"对照组为三种标准化疗，可能不完全反映当前复发难治人群的现代标准治疗",
+"未报告细胞因子释放综合征、感染等关键安全性数据"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "III期随机对照是较强设计，但摘要缺失随机化细节、样本量、盲法与统计分析信息。"
+},
+"certainty_of_evidence": {
+"score": 56.0,
+"reason": "相对风险降低数值醒目，但无置信区间、绝对获益与安全性，且为会议摘要。"
+},
+"clinical_impact": {
+"score": 75.0,
+"reason": "若成立，双特异抗体二联在复发/难治骨髓瘤中相较化疗大幅改善PFS，可能影响实践。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "双特异性抗体互相联合为新的组合范式，区别于既往单药或与抗CD38单抗联合的证据。"
+},
+"applicability": {
+"score": 52.0,
+"reason": "复发/难治且“难以治疗”人群，但未说明既往暴露（如BCMA靶向）与药物获取可及性。"
+},
+"benefit_risk": {
+"score": 48.0,
+"reason": "摘要未提供双免疫联合的CRS、感染与神经毒性等风险信息，获益风险无法量化。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:16:54Z"
+"assessed_at": "2026-12-17T15:21:27Z"
 }
 },
 "ce6db0e1d39f": {
@@ -14196,58 +14250,58 @@
 }
 },
 "ce3012f352b9": {
-"hash": "597101fd9f810dc9",
+"hash": "6bf5868901400fb4",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Merck与Moderna推进mRNA肿瘤疫苗intismeran autogene进入膀胱癌领域",
-"summary_zh": "据Endpoints News报道，Merck与Moderna宣布其mRNA肿瘤疫苗intismeran autogene在一项中期（II期）膀胱癌试验中已达到无病生存期（DFS）主要终点的期中疗效界值。该消息来自企业公告并经媒体报道，未披露效应量、样本量、对照组设置或安全性数据。属于早期疗效信号，尚不能等同于完整同行评议结果或临床实践依据。",
-"clarity_level": "moderate",
-"clarity_reason_zh": "方向性结论明确（“达到期中疗效界值”），但缺少效应量、置信区间、随访时长与安全性数据，实际获益幅度不确定。",
-"evidence_value_level": "low",
-"evidence_value_score": 38,
-"evidence_value_reason_zh": "仅为药企公告经二手媒体报道，无原始数据、无样本量与设计细节，且为II期期中分析，无法评估内部有效性；只能作为待验证线索。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "mRNA肿瘤疫苗用于膀胱癌属相对新颖方向，若III期确证可能构成增量证据；但当前仅有“界值达标”的公告性描述，未提供可引用的疗效数据，尚不能判定为新增循证证据。",
+"title_zh": "默沙东与Moderna推进mRNA疫苗在膀胱癌中的应用（intismeran autogene）",
+"summary_zh": "据Endpoints News报道，默沙东与Moderna宣布其mRNA肿瘤疫苗intismeran autogene在中期膀胱癌试验中已达到中期疗效阈值，主要终点为无病生存期（DFS）。该报道来自企业公告，未披露效应量、样本量、对照组或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“达到中期疗效阈值”这一定性表述，没有DFS的HR、事件数、置信区间、绝对获益及安全性数据，无法判断临床意义的量级。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "属于企业新闻稿式转账，没有研究设计、样本量或结果数据，不能作为疗效证据；只能作为存在在研研究的线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "没有新增任何可评估的疗效或安全性数据，只是公告研究进度；相对于既有标准治疗，尚未提供可比较的证据。",
 "key_points": [
-"intismeran autogene（mRNA肿瘤疫苗）在II期膀胱癌试验中达到DFS主要终点的期中疗效界值",
-"信息来源于企业公告与媒体报道，未披露效应量、样本量与安全性",
-"需等待完整数据与III期确证后方可评估临床价值"
+"中期膀胱癌试验达到DFS主要终点的中期疗效阈值",
+"未公布HR等效应量、样本量及安全性信息",
+"属于企业公告转发，未经同行评议全文验证"
 ],
 "limitations": [
-"无原始试验数据，仅有企业公告经媒体报道，属于二手线索",
-"II期期中分析样本与随访通常有限，易高估效应",
-"未说明患者人群（分期/治疗线/是否辅助治疗），适用性不明确"
+"无具体数据，无法评估效应量和临床意义",
+"中期分析结果可能随随访成熟而变化",
+"未说明对照组与治疗线数，适用人群不明"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "未提供随机化、盲法、对照组与统计分析细节，无法判断方法学质量"
+"reason": "没有披露研究设计细节（随机、盲法、样本量），无法评估。"
 },
 "certainty_of_evidence": {
-"score": 20.0,
-"reason": "仅为公告层面“达到界值”的表述，无效应量与不确定性区间，证据确定性很低"
+"score": 15.0,
+"reason": "只有企业公告口径的定性表述，证据确定性极低。"
 },
 "clinical_impact": {
-"score": 40.0,
-"reason": "若后续III期确证，可能影响膀胱癌围手术期/辅助治疗格局，但目前仅属早期信号"
+"score": null,
+"reason": "没有效应量和安全数据，无法判断对临床实践的影响。"
 },
 "incremental_value": {
-"score": 45.0,
-"reason": "mRNA肿瘤疫苗在膀胱癌为探索性方向，潜在增量较大但尚无可用数据支撑"
+"score": 20.0,
+"reason": "目前仅提示在研阶段进展，尚未产生相对于现有证据的增量。"
 },
 "applicability": {
 "score": null,
-"reason": "未说明入组人群分期、既往治疗与治疗线，无法评估适用人群"
+"reason": "未说明疾病分期、既往治疗与入选标准，无法判断适用性。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "未披露任何安全性/耐受性数据，无法进行获益风险权衡"
+"reason": "没有报告不良事件或安全性，无法评估获益风险。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T12:20:35Z"
+"assessed_at": "2026-12-17T15:21:27Z"
 }
 },
 "cedf812c5c60": {

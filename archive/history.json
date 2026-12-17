@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T15:10:19Z",
+ "updated_at": "2026-12-17T15:20:16Z",
  "items": {
   "cee907cccd6e": {
    "title": "Children's Hospital Colorado Advances CAR T Cancer Research with Three First-in-Human Clinical Trials",
@@ -244,7 +244,7 @@
   },
   "ce3012f352b9": {
    "title": "Merck, Moderna push mRNA vaccine further into bladder cancer",
-   "title_zh": "Merck与Moderna推进mRNA肿瘤疫苗intismeran autogene进入膀胱癌领域",
+   "title_zh": "默沙东与Moderna推进mRNA疫苗在膀胱癌中的应用（intismeran autogene）",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-12-17T12:18:56Z",
@@ -254,9 +254,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://endpoints.news/merck-moderna-push-mrna-vaccine-further-into-bladder-cancer/",
-   "evidence_value_score": 38,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "cedf812c5c60": {
    "title": "Racura Oncology Receives Final Ethics Approval for Seamless Phase 2b/3 EMILI Trial of RC220 in Relapsed or Refractory Acute Myeloid Leukemia and Selects PSI as Global CRO",
@@ -4756,7 +4756,7 @@
   },
   "ce0a93ffe19c": {
    "title": "ASH 2026: Addition of Ivosidenib to Intensive Chemotherapy in IDH1 -Mutated AML",
-   "title_zh": "ASH 2026：IDH1突变AML中在强化化疗基础上加用ivosidenib",
+   "title_zh": "ASH 2026：IDH1突变AML在强化化疗基础上加用ivosidenib",
    "item_type": "conference",
    "specialty_id": "hematology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -4766,7 +4766,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/addition-of-ivosidenib-to-intensive-chemotherapy-in-idh1-mutated-aml/",
-   "evidence_value_score": 74,
+   "evidence_value_score": 72,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
@@ -5012,7 +5012,7 @@
   },
   "cee7918f7145": {
    "title": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma",
-   "title_zh": "ASH 2026：双特异性抗体二联方案用于复发/难治多发性骨髓瘤（MonumenTAL-6）",
+   "title_zh": "ASH 2026：双特异性抗体二联方案治疗复发/难治多发性骨髓瘤（MonumenTAL-6）",
    "item_type": "conference",
    "specialty_id": "hematology",
    "published_at": "2026-12-14T00:00:00Z",
@@ -5022,7 +5022,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/bispecific-antibody-doublet-in-relapsedrefractory-multiple-myeloma/",
-   "evidence_value_score": 82,
+   "evidence_value_score": 74,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
