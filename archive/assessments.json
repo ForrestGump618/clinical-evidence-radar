@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T02:30:22Z",
+"updated_at": "2026-12-17T04:40:24Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -7084,6 +7084,90 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T02:30:22Z"
+}
+},
+"cea81d591c4e": {
+"hash": "dc83bdb0de8c0cdf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "推进肌萎缩侧索硬化（ALS）姑息治疗的优先方向：美国ALS姑息治疗工作组共识报告",
+"summary_zh": "国际神经姑息治疗学会（International Neuropalliative Care Society）下的ALS姑息治疗工作组通过战略规划形成共识报告，提出未来3–5年推进ALS姑息治疗的五个优先领域：临床医生教育、临床服务扩展、研究、公众意识和政策变革。报告旨在为ALS与姑息治疗临床医生、研究者、倡导组织和资助方提供优先事项路线图。该报告属于共识与战略规划文件，并非对具体干预措施疗效的系统评价或分级推荐。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "优先领域与五部分框架表述清晰，但属于战略规划层面的方向性建议，未给出可操作的、带证据等级的具体临床推荐或疗效阈值，临床落地明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "为专家工作组共识与战略规划，输入信息中未见系统检索、证据分级或结局数据；其价值主要在于研究、教育与政策议程设定，对当前临床实践的直接证据权重有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报告未报告新的试验或观察性数据，仅整合既有认识并提出优先领域，相对于既有姑息治疗证据属于议程性/共识性文件，不构成新增疗效证据。",
+"key_points": [
+"提出教育、服务扩展、研究、公众意识、政策五方面优先方向",
+"目标人群为ALS患者及其照护伙伴，强调全程可及的姑息治疗",
+"定位为路线图与协调机制，而非分级临床推荐"
+],
+"limitations": [
+"专家共识/战略规划，非系统评价，缺乏证据分级",
+"未提供疗效、可及性或实施效果的量化数据",
+"优先领域需后续研究与实践验证"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T04:40:24Z"
+}
+},
+"cec0e455b474": {
+"hash": "02f99a30cad0d908",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "LOTTE Biologics将参加2027年J.P. Morgan医疗健康大会",
+"summary_zh": "该条为PR Newswire Health发布的药企新闻稿，仅有标题信息，内容为LOTTE Biologics将参加2027年J.P. Morgan医疗健康大会。摘要为空，未包含任何临床研究数据、监管进展或疗效安全性信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题且摘要为空，无可评估的结果或推荐内容，无法判断具体信息。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "企业参会公告属产业资讯，不含原始试验数据或同行评议结果，不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "会议参会信息不涉及新研究结果或监管决定，未新增循证证据。",
+"key_points": [
+"企业参会公告类新闻稿",
+"摘要为空，无临床或监管实质内容",
+"不构成疗效或安全性证据"
+],
+"limitations": [
+"仅有标题，缺少正文与数据",
+"产业新闻稿非同行评议来源",
+"不能作为临床决策依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T04:40:24Z"
+}
+},
+"ce29d23ebce5": {
+"hash": "d1b5f3b89487f142",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "LOTTE Biologics将参加2027年J.P. Morgan医疗健康大会",
+"summary_zh": "该条同样为PR Newswire Health发布的药企新闻稿，仅提供标题，内容为LOTTE Biologics将参加2027年J.P. Morgan医疗健康大会。摘要为空，无任何临床数据、监管批准或疗效安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题且无摘要内容，信息不足，无法评估结果或推荐。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "会议参会公告属二手产业资讯，缺乏原始试验数据与同行评议，循证价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告新研究、监管决定或临床结果，不构成新增循证证据。",
+"key_points": [
+"与上一条内容重复的企业参会公告",
+"无临床或监管实质信息",
+"不构成循证医学证据"
+],
+"limitations": [
+"仅有标题，缺少正文与数据",
+"产业新闻稿非同行评议来源",
+"不能作为临床决策依据"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T04:40:24Z"
 }
 }
 }

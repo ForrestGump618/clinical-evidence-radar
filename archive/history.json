@@ -1,10 +1,26 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T04:30:36Z",
+ "updated_at": "2026-12-17T04:40:13Z",
  "items": {
+  "cec0e455b474": {
+   "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
+   "title_zh": "LOTTE Biologics将参加2027年J.P. Morgan医疗健康大会",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T04:29:00Z",
+   "first_seen_at": "2026-12-17T04:40:13Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/lotte-biologics-to-participate-in-the-2027-jp-morgan-healthcare-conference-302970157.html",
+   "evidence_value_score": 3,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce29d23ebce5": {
    "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
-   "title_zh": "",
+   "title_zh": "LOTTE Biologics将参加2027年J.P. Morgan医疗健康大会",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-17T04:17:00Z",
@@ -14,9 +30,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.prnewswire.com/news-releases/lotte-biologics-to-participate-in-the-2027-jp-morgan-healthcare-conference-302970147.html",
-   "evidence_value_score": 50,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 3,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ced4b519e3a3": {
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -4017,6 +4033,22 @@
    "evidence_value_score": 78,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "cea81d591c4e": {
+   "title": "Priorities for Advancing Palliative Care for Amyotrophic Lateral Sclerosis: A Consensus Report From a Palliative Care for ALS Working Group in the United States.",
+   "title_zh": "推进肌萎缩侧索硬化（ALS）姑息治疗的优先方向：美国ALS姑息治疗工作组共识报告",
+   "item_type": "guideline",
+   "specialty_id": "neurology",
+   "published_at": "2026-08-28T00:00:00Z",
+   "first_seen_at": "2026-12-17T04:40:13Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "42670631",
+   "doi": "10.1002/mus.70381",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42670631/",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce6085e725b1": {
    "title": "Medical Therapy for Hormone Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Stage I to III Breast Cancer: ASCO Living Guideline, Version 2026.1.0.",
