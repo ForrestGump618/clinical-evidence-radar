@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T02:10:14Z",
+ "updated_at": "2026-12-17T02:30:12Z",
  "items": {
+  "ced4b519e3a3": {
+   "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+   "title_zh": "🔬 为生物学打造的 GPU——Dyno Therapeutics 的 Adrian Veres 与 Sam Sinai（AI for Science 播客）",
+   "item_type": "commentary",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-17T02:22:56Z",
+   "first_seen_at": "2026-12-17T02:30:12Z",
+   "organization": "Latent Space",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://latent.space/p/dyno/",
+   "evidence_value_score": 10,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce19ece2c3c9": {
    "title": "GHIT Fund Invests Approximately USD 11.7 Million in R&D for Pediatric Tuberculosis Treatment and Diagnostics for Malaria and Ebola Virus Disease",
    "title_zh": "GHIT Fund 投入约1170万美元资助儿童结核病治疗及疟疾、埃博拉诊断研发",
