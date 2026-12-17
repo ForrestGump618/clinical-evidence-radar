@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T22:35:59Z",
+ "updated_at": "2026-12-17T22:40:24Z",
  "items": {
   "ce36dd7f5c51": {
    "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
@@ -6241,6 +6241,22 @@
    "evidence_value_score": 10,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce89ffef6b3e": {
+   "title": "Management of high-risk multiple myeloma: an evidence-based clinical practice guideline.",
+   "title_zh": "高危多发性骨髓瘤的管理：一项基于证据的临床实践指南",
+   "item_type": "guideline",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-13T00:00:00Z",
+   "first_seen_at": "2026-12-17T22:40:24Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43181799",
+   "doi": "10.1200/jco.21.01045",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43181799/",
+   "evidence_value_score": 66,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ce256903b5c8": {
    "title": "Longitudinal real-world treatment and hospitalisation dynamics in relation to genetic liability across primary psychotic disorders and bipolar disorder",
