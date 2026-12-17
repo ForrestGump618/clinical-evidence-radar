@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T00:29:52Z",
+ "updated_at": "2026-12-17T01:40:25Z",
  "items": {
   "ceea38118f49": {
    "title": "First-in-Class ITGB4-Targeting ADC CS5006 Achieves Dual Milestones: First Patient Enrollment in Australia and IND Approval in China",
@@ -1185,6 +1185,22 @@
    "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce9f7aa8977c": {
+   "title": "A Randomized, Open-Label, Phase 2/3 Study of Datopotamab Deruxtecan (Dato-DXd) plus Carboplatin or Cisplatin versus Gemcitabine plus Carboplatin or Cisplatin in Participants with Locally Advanced or Metastatic Urothelial Carcinoma (la/mUC) who Progressed During or After Enfortumab Vedotin (EV) plus Pembrolizumab Combination Treatment. TROPION-Urothelial03 (TU03).",
+   "title_zh": "TROPION-Urothelial03（TU03）：Datopotamab Deruxtecan（Dato-DXd）联合卡铂或顺铂 vs 吉西他滨联合卡铂或顺铂，治疗EV联合帕博利珠单抗治疗期间或之后进展的局部晚期/转移性尿路上皮癌（la/mUC）的随机、开放标签II/III期研究",
+   "item_type": "trial",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-16T08:15:30Z",
+   "organization": "Daiichi Sankyo Inc.",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-516906-47-00",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ce986a4bed5d": {
    "title": "A Study to Evaluate the Efficacy and Safety of ONO-4538 in Combination With Ipilimumab and Chemotherapy in Chemotherapy-naïve Participants With HER2-negative Unresectable Advanced or Recurrent Gastric Cancer (Including Esophagogastric Junction Cancer)",
@@ -3586,6 +3602,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cec22e70d57e": {
+   "title": "A randomised, multi-center, double-blind, sham-controlled, parallel-group, phase III clinical study to evaluate the efficacy and safety of intrathecally administered rugonersen in pediatric and adult participants with Angelman syndrome.",
+   "title_zh": "鞘内注射Rugonersen治疗儿童和成人Angelman综合征的随机、多中心、双盲、假手术对照、平行组III期研究",
+   "item_type": "trial",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-11-24T00:00:00Z",
+   "first_seen_at": "2026-12-17T01:40:25Z",
+   "organization": "Ohb Pediatrics Limited",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2025-523729-16-00",
+   "evidence_value_score": 20,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce637fd175c4": {
    "title": "A Phase 2/3 Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Safety and Efficacy of Oral Brepocitinib in Adults with Lichen Planopilaris",
    "title_zh": "口服Brepocitinib治疗成人毛发扁平苔藓的2/3期随机、双盲、安慰剂对照研究",
@@ -3617,22 +3649,6 @@
    "evidence_value_score": 64,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
-  },
-  "ce9f7aa8977c": {
-   "title": "A Randomized, Open-Label, Phase 2/3 Study of Datopotamab Deruxtecan (Dato-DXd) plus Carboplatin or Cisplatin versus Gemcitabine plus Carboplatin or Cisplatin in Participants with Locally Advanced or Metastatic Urothelial Carcinoma (la/mUC) who Progressed During or After Enfortumab Vedotin (EV) plus Pembrolizumab Combination Treatment. TROPION-Urothelial03 (TU03).",
-   "title_zh": "Datopotamab Deruxtecan（Dato-DXd）联合卡铂或顺铂对比吉西他滨联合卡铂或顺铂治疗EV联合帕博利珠单抗治疗期间或之后进展的局部晚期或转移性尿路上皮癌的随机、开放标签2/3期研究（TROPION-Urothelial03, TU03）",
-   "item_type": "trial",
-   "specialty_id": "oncology",
-   "published_at": "2026-11-18T00:00:00Z",
-   "first_seen_at": "2026-12-16T08:15:30Z",
-   "organization": "Daiichi Sankyo Inc.",
-   "nct_id": null,
-   "pmid": null,
-   "doi": null,
-   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-516906-47-00",
-   "evidence_value_score": 46,
-   "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
   },
   "ce86a6a9eab3": {
    "title": "A Phase 2/3 Randomized, Double-Blind, Placebo-Controlled, Dose-Ranging Study to Investigate the Safety and Efficacy of Oral Brepocitinib in Adults with Cutaneous Sarcoidosis",

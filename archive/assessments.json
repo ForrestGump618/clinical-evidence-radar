@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T00:20:23Z",
+"updated_at": "2026-12-17T01:40:44Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -2778,31 +2778,31 @@
 }
 },
 "ce9f7aa8977c": {
-"hash": "8eb0bc9e2994a00c",
+"hash": "604205b734448b38",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Datopotamab Deruxtecan（Dato-DXd）联合卡铂或顺铂对比吉西他滨联合卡铂或顺铂治疗EV联合帕博利珠单抗治疗期间或之后进展的局部晚期或转移性尿路上皮癌的随机、开放标签2/3期研究（TROPION-Urothelial03, TU03）",
-"summary_zh": "这是Daiichi Sankyo发起的整合2/3期、随机、开放标签研究，计划入组343例在Enfortumab Vedotin（EV）联合帕博利珠单抗治疗期间或之后进展的局部晚期或转移性尿路上皮癌（la/mUC）患者，比较Dato-DXd联合卡铂或顺铂与吉西他滨联合卡铂或顺铂。2期终点包括研究者评估的DoR、PFS、OS和TTR（RECIST 1.1）。目前为注册信息，无结果。",
+"title_zh": "TROPION-Urothelial03（TU03）：Datopotamab Deruxtecan（Dato-DXd）联合卡铂或顺铂 vs 吉西他滨联合卡铂或顺铂，治疗EV联合帕博利珠单抗治疗期间或之后进展的局部晚期/转移性尿路上皮癌（la/mUC）的随机、开放标签II/III期研究",
+"summary_zh": "该登记为一项II/III期随机开放标签研究，入组约343例在恩伐妥单抗（EV）联合帕博利珠单抗治疗期间或之后进展的la/mUC患者，比较Dato-DXd联合铂类（卡铂或顺铂）与吉西他滨联合铂类化疗。主要评估指标包括研究者按RECIST 1.1评估的DoR、PFS、OS和TTR等，以及安全性。目前仅有欧盟CTIS登记信息，状态为已获授权，尚无结果，不能据此得出任何疗效或安全性结论。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅EU CTIS注册摘要，无结果；摘要主要列出2期终点，3期主要终点未明确列出，具体主要终点层级待方案确认。",
-"evidence_value_level": "low",
-"evidence_value_score": 46,
-"evidence_value_reason_zh": "该研究针对EV联合帕博利珠单抗之后进展这一新出现的、标准治疗尚不明确的窘境，临床问题重要，且采用随机对照、样本343例，设计合理；但为开放标签（对ORR等主观终点有偏倚风险），并且当前无任何疗效数据，现有证据价值有限，若最终阳性结果可能影响后线实践。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "试验刚获授权，尚未有结果披露，现在不能认为相对吉西他滨联合铂类的既往证据新增了循证医学证据。",
+"clarity_reason_zh": "仅有临床试验注册信息（研究设计、干预、终点、样本量），has_results为false，无任何疗效或安全性数据，无法判断结果方向或推荐强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "注册信息仅提示研究设计与研究方向，尚未产生同行评议可见的结果数据，按锚点属于信息不足区间。但该试验针对EV联合帕博利珠单抗治疗后进展这一临床需求明确的场景，且为III期随机对照设计，若能完成并报告，具有潜在较高价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "试验注册本身不构成新增循证证据；尚无结果报告，也未提供相对于现有标准治疗（含铂化疗或其它后线方案）的疗效对比数据。",
 "key_points": [
-"针对EV联合帕博利珠单抗治疗失败后的la/mUC人群，比较Dato-DXd联合铂类与吉西他滨联合铂类",
-"整合2/3期、随机、开放标签设计，计划入组343例",
-"仅在注册阶段，无结果数据"
+"II/III期随机、开放标签设计，计划入组约343例，对照组为吉西他滨联合铂类化疗。",
+"目标人群为EV联合帕博利珠单抗治疗期间或之后进展的la/mUC，属于当前未满足的临床需求场景。",
+"当前仅有EU CTIS注册信息，无结果披露。"
 ],
 "limitations": [
-"无结果；摘要未清晰列出3期主要终点",
-"开放标签设计，客观缓解率等需结合盲态独立评估审慎解读",
-"EV联合帕博利珠单抗后进展人群的预后与最佳对照方案仍无共识，可能影响外推性"
+"仅有注册信息，无结果数据，无法评价疗效与安全性。",
+"开放标签设计可能对主观性终点（如研究者评估的DoR、PFS）产生评价偏倚。",
+"预计完成日期在2026年12月之后，结果可及性存在时间不确定性。"
 ],
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:19:02Z"
+"assessed_at": "2026-12-17T01:40:44Z"
 }
 },
 "ce86a6a9eab3": {
@@ -7000,6 +7000,34 @@
 ],
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T00:20:23Z"
+}
+},
+"cec22e70d57e": {
+"hash": "ecfbefe0536a3d6e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "鞘内注射Rugonersen治疗儿童和成人Angelman综合征的随机、多中心、双盲、假手术对照、平行组III期研究",
+"summary_zh": "该登记为一项随机、多中心、双盲、假手术对照的III期研究，计划入组37例儿童和成人Angelman综合征患者，评估鞘内注射Rugonersen的疗效与安全性。主要终点为第56周Bayley-4认知和/或表达性沟通原始评分较基线的变化，此外还评估SAS-CGI-C和EEG delta波段功率、Bayley-4/Vineland-3等次要指标，以及严重不良事件和3–5级神经系统不良事件、发热的发生率。当前仅有注册信息，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有试验注册信息，无结果数据；主要终点和评估时点（第56周）定义清晰，但疗效与安全性结论尚不可知。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "尚无任何结果报告，按锚点属于信息不足；但该研究为双盲、假手术对照的III期设计，并使用标准化认知和沟通量表作为主要终点，若完成将具备较高的方法学价值，属于罕见病领域潜在的确认性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "注册信息仅说明研究方案，未提供任何疗效或安全性结果，尚未新增循证证据。",
+"key_points": [
+"III期、随机、双盲、假手术对照设计，鞘内给药，计划入组仅37例。",
+"主要终点为第56周Bayley-4认知/表达性沟通原始评分（排除照护者参与）较基线的变化。",
+"同时评估EEG delta波段功率、SAS-CGI-C等客观或临床医师评估指标，以及SAEs和3–5级神经系统AE。"
+],
+"limitations": [
+"仅有注册信息，无结果数据，无法评价疗效与安全性。",
+"样本量小（37例），罕见病研究可能存在统计效能有限和外推性受限的问题。",
+"主要终点为发育量表原始评分，且评估时点为第56周，量表敏感性、临床意义（MCID）及长程发育结局的可解释性仍需结果验证。"
+],
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T01:40:44Z"
 }
 }
 }
