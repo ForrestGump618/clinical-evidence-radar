@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T11:10:13Z",
+ "updated_at": "2026-12-17T11:40:17Z",
  "items": {
+  "ce98eabe8211": {
+   "title": "HK inno.N and Menarini Group Sign Licensing Agreement for Tegoprazan, a Novel Gastroesophageal Reflux Medicine, to be Commercialized in 47 Countries Across Europe, Turkey, and Selected CIS Countries",
+   "title_zh": "HK inno.N与Menarini集团就新型胃食管反流药物替戈拉生（Tegoprazan）签署许可协议，将在欧洲、土耳其及部分独联体国家共47国商业化",
+   "item_type": "drug_news",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-17T11:31:00Z",
+   "first_seen_at": "2026-12-17T11:40:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/hk-innon-and-menarini-group-sign-licensing-agreement-for-tegoprazan-a-novel-gastroesophageal-reflux-medicine-to-be-commercialized-in-47-countries-across-europe-turkey-and-selected-cis-countries-302970694.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce9e127217bf": {
    "title": "The Percentage of Patients with a Telehealth Claim Increased Nationally and in Every Region in Third Quarter 2026",
    "title_zh": "2026年第三季度远程医疗申报患者比例在全国及所有地区均上升",

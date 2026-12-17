@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T11:10:27Z",
+"updated_at": "2026-12-17T11:40:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -13341,6 +13341,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T11:10:27Z"
+}
+},
+"ce98eabe8211": {
+"hash": "269dfe6d799e5577",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HK inno.N与Menarini集团就新型胃食管反流药物替戈拉生（Tegoprazan）签署许可协议，将在欧洲、土耳其及部分独联体国家共47国商业化",
+"summary_zh": "该条目为PR Newswire发布的产业新闻稿，仅披露HK inno.N与Menarini集团就钾离子竞争性酸阻滞剂（P-CAB）替戈拉生达成商业化许可协议，覆盖欧洲、土耳其及部分独联体国家共47个国家。摘要字段仅为“PRNewswire”，未提供任何临床试验数据、监管批准状态、疗效或安全性结果。因此，该条目只能作为商业与可及性线索，不能作为替戈拉生疗效或安全性的循证依据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题级信息，摘要为空，未披露协议条款、监管申报或批准状态、目标人群及任何疗效/安全性数据，临床结果层面的明确性无法判断，故标记为pending。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "该条目属企业商业许可公告，非研究或指南，未提供研究设计、样本量或任何结局数据；用于评价替戈拉生临床价值的直接证据为零，仅有商业可及性方面的间接信息。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "商业化许可协议不产生新的疗效或安全性证据；替戈拉生作为P-CAB的既有临床证据来自此前已发表的试验与地区批准，本条新闻未补充任何可评价的原始数据。",
+"key_points": [
+"仅为许可协议/商业化公告，摘要无非临床或临床数据",
+"覆盖欧洲、土耳其及部分独联体国家共47国，属可及性信息而非疗效信息",
+"未经同行评议，也不构成指南推荐或处方依据"
+],
+"limitations": [
+"摘要缺失（仅“PRNewswire”），无法核实协议细节与监管阶段",
+"无研究设计、人群、终点与结果数据，无法评价证据质量与确定性",
+"企业新闻稿属二手线索，可能存在宣传倾向，不能替代原始试验报告或监管审评文件"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、对照、样本量或终点可供方法学评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何结果数据，疗效与安全性确定性无法判断。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "协议仅可能影响欧洲及周边地区药物的可及性与上市时间，对临床决策本身无直接证据支持的影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相较既有P-CAB文献与地区批准，本条未增加任何新的临床或比较性证据。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "明确了拟商业化的地域范围（47国），但未提供这些地区人群的疗效、安全性或药物相互作用数据，适用性证据不足。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未披露任何疗效或不良事件信息，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T11:40:28Z"
 }
 }
 }
