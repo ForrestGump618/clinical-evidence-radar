@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T05:40:11Z",
+ "updated_at": "2026-12-17T05:50:16Z",
  "items": {
   "cec0e455b474": {
    "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
@@ -1810,6 +1810,38 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ceb9cbb9d4e9": {
+   "title": "Divergence between lesion reduction and M. bovis clearance in goats vaccinated with recombinant BCG derivatives",
+   "title_zh": "重组BCG衍生物免疫山羊后病变缩小与M. bovis清除之间的分离现象",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41541-026-01624-4",
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ceb7b8331eb9": {
+   "title": "Twisting covalent protein modifications into neoantigen prodrugs",
+   "title_zh": "将共价蛋白修饰转化为新抗原前药（neoantigen prodrugs）",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41589-026-02414-8",
+   "evidence_value_score": 25,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ceb235e1d0b0": {
    "title": "AI platform designs dual-target peptides",
    "title_zh": "AI平台设计双靶点肽类分子",
@@ -2050,6 +2082,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce593100d76e": {
+   "title": "Mechanism-informed multimodal framework for biomarker-guided colorectal cancer regimen prioritization",
+   "title_zh": "机制导向的多模态框架用于生物标志物指导的结直肠癌方案优先级排序",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41746-026-03663-6",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ce58a2c4d7d7": {
    "title": "Mutant KRAS dosage contributes to heterogeneity in lung cancer therapeutic response",
    "title_zh": "突变型 KRAS 剂量影响肺癌治疗反应异质性",
@@ -2162,6 +2210,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce38bfc24235": {
+   "title": "Publisher Correction: Autopalmitoylation of IDH1-R132H regulates its neomorphic activity in cancer cells",
+   "title_zh": "更正声明：IDH1-R132H自身棕榈酰化调控其肿瘤细胞中的新形态活性",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41589-026-02429-1",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce34c4940431": {
    "title": "Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus",
    "title_zh": "作者勘误：稻瘟病菌外切-β-1,3-葡聚糖酶与延长因子1α抑制植物免疫",
@@ -2241,6 +2305,22 @@
    "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce10ed899249": {
+   "title": "Toward an educational firewall for AI access in clinical training programs",
+   "title_zh": "构建临床培训项目中AI访问的“教育防火墙”",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41746-026-03543-z",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ce01a0e9b47c": {
    "title": "MUC19 is a genetic factor for severe COVID-19 in individuals of East Asian ancestry",
@@ -2594,6 +2674,38 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "cea13d717072": {
+   "title": "Uses and limits of analogies in biomedical ethics",
+   "title_zh": "生物医学伦理学中类比的用途与局限",
+   "item_type": "research",
+   "specialty_id": "obgyn",
+   "published_at": "2026-12-15T11:20:50Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jme.bmj.com/cgi/content/short/53/1/1?rss=1",
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce05f3a55899": {
+   "title": "Mereologys significance: pregnancy, abortion and contragestion",
+   "title_zh": "mereology（部分-整体关系理论）的意义：妊娠、流产与 contragestion",
+   "item_type": "research",
+   "specialty_id": "obgyn",
+   "published_at": "2026-12-15T11:20:50Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jme.bmj.com/cgi/content/short/53/1/12?rss=1",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce7ea87dbc21": {
    "title": "Don’t miss out",
    "title_zh": "PharmaTimes 2027 国际临床研究者年度竞赛报名通知",
@@ -2783,6 +2895,22 @@
    "doi": null,
    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2613294?af=R&rss=currentIssue",
    "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "cef26f90c827": {
+   "title": "A single-dose recombinant VSV-based vaccine protects against lethal Guanarito virus challenge in guinea pigs",
+   "title_zh": "单剂重组VSV载体疫苗在豚鼠中抵抗致死性Guanarito病毒攻击的保护作用",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41541-026-01613-7",
+   "evidence_value_score": 28,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -4994,6 +5122,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
+  "ce543247c8cd": {
+   "title": "[Review] Diagnosis and management of migraine in children and adolescents",
+   "title_zh": "[综述] 儿童与青少年偏头痛的诊断与管理",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-08T23:30:02Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00320-0/fulltext?rss=yes",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce20d6134f39": {
    "title": "New MHRA guideline on use of real world data external control arms in clinical trials",
    "title_zh": "MHRA 发布关于在临床试验中使用真实世界数据构建外部对照臂的新指南",
@@ -5186,6 +5330,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce2118c0d368": {
+   "title": "Targeting GDF-15 to boost antitumour immunity in MIBC",
+   "title_zh": "靶向GDF-15以增强肌层浸润性膀胱癌（MIBC）的抗肿瘤免疫",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-08T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41585-026-01232-w",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ce1c9d265a26": {
    "title": "Body–brain communication across the microbiota–gut–brain axis",
    "title_zh": "微生物群–肠–脑轴中的身体–脑通讯",
@@ -5313,6 +5473,38 @@
    "evidence_value_score": 45,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ceaf5af3fa25": {
+   "title": "Publisher Correction: Recent advances in therapeutic cancer vaccines",
+   "title_zh": "出版者勘误：治疗性癌症疫苗近期进展",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-07T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41568-026-01013-y",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce64cc986a29": {
+   "title": "Decoding cancer cell states with single-cell multiomics",
+   "title_zh": "用单细胞多组学解析癌细胞状态",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-07T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41568-026-01011-0",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce60b21289dd": {
    "title": "[Update of the 2011 Clinical Practice Guidelines on prolonged pregnancy: Should induction of labour be routinely offered from 41+0 weeks of gestation?].",
@@ -5570,6 +5762,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "cec764dd9886": {
+   "title": "Updates to the American Cancer Society prostate cancer screening guidelines",
+   "title_zh": "美国癌症协会前列腺癌筛查指南更新",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-01T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41585-026-01229-5",
+   "evidence_value_score": 22,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ceb620ef4a27": {
    "title": "Rapid immunostaining and high-resolution three-dimensional light-sheet microscopy of intact calcified tissues",
    "title_zh": "完整矿化组织的快速免疫染色与高分辨率三维光片显微成像",
@@ -5680,6 +5888,22 @@
    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00251-2/fulltext?rss=yes",
    "evidence_value_score": 20,
    "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce6d870620c3": {
+   "title": "[Comment] Deep brain stimulation for Tourette's syndrome",
+   "title_zh": "[评论] 抽动秽语综合征的脑深部电刺激治疗",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-11-27T23:30:01Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00431-X/fulltext?rss=yes",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "ce2565ffd43b": {
@@ -5874,6 +6098,38 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "ceb9cc5d1484": {
+   "title": "Gene therapy for Wiskott-Aldrich syndrome: From clinical evidence to regulatory approval",
+   "title_zh": "Wiskott-Aldrich 综合征基因治疗：从临床证据到监管批准",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-11-24T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/molecular-therapy-family/molecular-therapy/fulltext/S1525-0016(26)00960-3?rss=yes",
+   "evidence_value_score": 56,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cec571393f81": {
+   "title": "Molecular therapy family highlights",
+   "title_zh": "Molecular Therapy 系列亮点",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-11-23T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/molecular-therapy-family/molecular-therapy/fulltext/S1525-0016(26)00959-7?rss=yes",
+   "evidence_value_score": 25,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce637fd175c4": {
    "title": "A Phase 2/3 Randomized, Double-Blind, Placebo-Controlled Study to Investigate the Safety and Efficacy of Oral Brepocitinib in Adults with Lichen Planopilaris",
    "title_zh": "口服Brepocitinib治疗成人毛发扁平苔藓的2/3期随机、双盲、安慰剂对照研究",
@@ -6054,7 +6310,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "pediatrics",
+   "specialty_id": "infectious",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
@@ -6196,7 +6452,7 @@
   },
   "cee03cc97730": {
    "title": "[Correspondence] Humoral immunity after mRNA SARS-CoV-2 XFG vaccination",
-   "title_zh": "",
+   "title_zh": "[通讯] mRNA SARS-CoV-2 XFG疫苗后的体液免疫",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-11-05T23:30:02Z",
@@ -6206,8 +6462,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00569-4/fulltext?rss=yes",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cea2e3d87365": {
@@ -6228,7 +6484,7 @@
   },
   "cee39de71f15": {
    "title": "[Comment] Andes virus management—balancing infection control with patient safety and autonomy",
-   "title_zh": "",
+   "title_zh": "[评论] 安第斯病毒（ANDV）管理——在感染控制与患者安全及自主性之间权衡",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-11-03T23:30:01Z",
@@ -6238,13 +6494,29 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00581-5/fulltext?rss=yes",
-   "evidence_value_score": 55,
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "cec32ded2e2a": {
+   "title": "[Articles] Effect of ethnicity on response to treatment escalation in patients with systemic lupus erythematosus from the British Isles Lupus Assessment Group Biologics Register (BILAG-BR): a longitudinal cohort study",
+   "title_zh": "种族对系统性红斑狼疮（SLE）治疗升级反应的影响：BILAG-BR纵向队列研究",
+   "item_type": "research",
+   "specialty_id": "immunology",
+   "published_at": "2026-11-02T23:30:01Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/lanrhe/article/PIIS2665-9913(26)00223-7/fulltext?rss=yes",
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce649f6b5c5e": {
    "title": "Genomics for chronic overlapping pain conditions",
-   "title_zh": "",
+   "title_zh": "慢性重叠性疼痛状况的基因组学",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-11-02T00:00:00Z",
@@ -6254,13 +6526,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.nature.com/articles/s41576-026-01029-y",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce1bf0de7479": {
    "title": "Sequencing and analysis of the human adaptive immune receptor repertoire",
-   "title_zh": "",
+   "title_zh": "人类适应性免疫受体库的测序与分析（综述）",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-11-02T00:00:00Z",
@@ -6270,9 +6542,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.nature.com/articles/s41576-026-01026-1",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 35,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce9d317a9866": {
    "title": "Rapid post-mortem human temporal bone retrieval and cochlear preservation: a standardised protocol with systematic comparison of published methodologies.",
@@ -6292,7 +6564,7 @@
   },
   "ceb157d234d5": {
    "title": "[Clinical Picture] When inflammation conceals malignancy in the urinary bladder",
-   "title_zh": "",
+   "title_zh": "炎症掩盖膀胱恶性肿瘤（临床病例图解）",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-10-30T23:30:02Z",
@@ -6302,9 +6574,25 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.thelancet.com/journals/lanhae/article/PIIS2352-3026(26)00134-1/fulltext?rss=yes",
-   "evidence_value_score": 55,
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce99646a4bfc": {
+   "title": "[Comment] Redefining long-term success in systemic sclerosis",
+   "title_zh": "重新定义系统性硬化症的长期疗效目标（评论）",
+   "item_type": "research",
+   "specialty_id": "immunology",
+   "published_at": "2026-10-29T23:30:04Z",
+   "first_seen_at": "2026-12-17T05:50:16Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/lanrhe/article/PIIS2665-9913(26)00285-7/fulltext?rss=yes",
+   "evidence_value_score": 25,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce94d9a4f972": {
    "title": "From consensus statements to clinical practice- PSOGI consensus recommendations clarifying optimal management of peritoneal malignancy.",
@@ -6372,7 +6660,7 @@
   },
   "ce4a04f01777": {
    "title": "Rare k-mers reveal centromere haplogroups underlying human diversity and cancer translocations",
-   "title_zh": "",
+   "title_zh": "罕见k-mer揭示着丝粒单倍群：人类多样性与癌症易位的基础",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-10-13T00:00:00Z",
@@ -6382,8 +6670,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01064-0?rss=yes",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce85e6fd76cf": {
