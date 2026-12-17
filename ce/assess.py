@@ -136,9 +136,13 @@ def _system_prompt() -> str:
         '"clarity_level":"clear|moderate|unclear|pending","clarity_reason_zh":"判断理由",'
         '"evidence_value_level":"practice_changing|high|moderate|low|insufficient","evidence_value_score":整数0到100,'
         '"evidence_value_reason_zh":"理由","adds_new_evidence":"yes|no|uncertain","new_evidence_reason_zh":"理由",'
-        '"key_points":["3条以内要点"],"limitations":["2-3条局限"]}]}。'
+        '"key_points":["3条以内要点"],"limitations":["2-3条局限"],'
+        '"evidence_dimensions":{"methodology_quality":{"score":null,"reason":""},"certainty_of_evidence":{"score":null,"reason":""},'
+        '"clinical_impact":{"score":null,"reason":""},"incremental_value":{"score":null,"reason":""},'
+        '"applicability":{"score":null,"reason":""},"benefit_risk":{"score":null,"reason":""}}}]}。'
         "评分锚点：practice_changing 85-100（可能改变标准实践/指南），high 70-84（有较强新证据、可能影响部分实践），moderate 50-69（增量证据或验证性证据），low 25-49（有限/早期/探索性），insufficient 0-24（信息不足）。"
         "新闻/登记信息不等于同行评议完整报告；不要把注册状态写成疗效结论。"
+        "对每个条目额外给出 evidence_dimensions：把方法学质量、证据确定性、临床实践影响、相较现有证据增量、适用人群与获益风险分开评分（0-100）并各写一句依据；无法从材料判断的维度 score 用 null，并在 reason 写明未知，禁止用总分反推或编造。"
     )
 
 
@@ -200,6 +204,20 @@ def _call(api_key: str, endpoint: str, model: str, batch: list[dict[str, Any]]) 
             score = max(0, min(100, int(round(float(row.get("evidence_value_score") or 0)))))
         except (TypeError, ValueError):
             score = 0
+        raw_dims = row.get("evidence_dimensions") if isinstance(row.get("evidence_dimensions"), dict) else {}
+        dims: dict[str, dict[str, Any]] = {}
+        for dim in ("methodology_quality", "certainty_of_evidence", "clinical_impact", "incremental_value", "applicability", "benefit_risk"):
+            entry = raw_dims.get(dim)
+            if isinstance(entry, dict):
+                try:
+                    ds = float(entry.get("score")) if entry.get("score") is not None else None
+                except (TypeError, ValueError):
+                    ds = None
+                if ds is not None and not (0 <= ds <= 100):
+                    ds = None
+                reason = str(entry.get("reason") or "").strip()[:300]
+                if ds is not None or reason:
+                    dims[dim] = {"score": round(ds, 1) if ds is not None else None, "reason": reason}
         out[iid] = {
             "status": "ai", "title_zh": str(row.get("title_zh") or "").strip()[:220],
             "summary_zh": str(row.get("summary_zh") or "").strip()[:800],
@@ -211,6 +229,8 @@ def _call(api_key: str, endpoint: str, model: str, batch: list[dict[str, Any]]) 
             "new_evidence_reason_zh": str(row.get("new_evidence_reason_zh") or "").strip()[:700],
             "key_points": [str(x).strip()[:320] for x in (row.get("key_points") or []) if str(x).strip()][:4],
             "limitations": [str(x).strip()[:320] for x in (row.get("limitations") or []) if str(x).strip()][:4],
+            "evidence_dimensions": dims,
+            "assessment_version": 2,
             "model": model, "assessed_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
     return out

@@ -179,6 +179,21 @@ def _fetch_one(feed: dict[str, Any], now: datetime) -> tuple[list[dict[str, Any]
                 "trial_results": None, "guideline": None,
                 "meta": {"feed_id": feed["id"], "feed_url": feed["url"], "homepage": feed.get("homepage", ""), "channel_label": feed.get("label") or feed.get("group") or ""},
             }
+            # Only use feed-declared media/enclosure/thumbnail URLs; never scrape article pages.
+            image_url = ""
+            for node in el.iter():
+                if _local(node.tag) not in ("content", "thumbnail", "enclosure"):
+                    continue
+                cand = str(node.attrib.get("url") or node.attrib.get("href") or "").strip()
+                mime = str(node.attrib.get("type") or "").lower()
+                medium = str(node.attrib.get("medium") or "").lower()
+                if cand.startswith("https://") and ("image" in mime or medium == "image" or cand.lower().split("?")[0].endswith((".jpg", ".jpeg", ".png", ".webp", ".gif"))):
+                    image_url = cand
+                    break
+            if image_url:
+                row["image_url"] = image_url
+                row["image_credit"] = feed.get("name") or feed.get("org") or "来源媒体"
+                row["image_source"] = "rss-feed-media"
             if item_type == "commentary":
                 row["commentary_group"] = feed.get("commentary_group", "tech_blog")
                 row["commentary_label"] = feed.get("commentary_label", "技术博客")

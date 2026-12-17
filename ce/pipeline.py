@@ -13,6 +13,7 @@ from typing import Any, Callable
 from .assess import assess_and_attach
 from .catalog_feeds import CATALOG_SOURCE_DEFS, is_blocked_item
 from .hotscore import build_hot_ranking
+from .protocol_v2 import enrich_items
 from .config import (BEIJING, SITE_DESCRIPTION, SITE_NAME, SITE_SUBTITLE, SITE_TITLE, SITE_URL, VERSION,
                      iso, local_dt, parse_iso, read_json, write_json)
 from .conferences import CONFERENCES, CONFERENCE_MAP
@@ -373,6 +374,9 @@ def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
         y.pop("summary_en", None)
         items_public.append(y)
     version = data["meta"]["site"]["data_version"]
+    hot_meta = {s.get("id"): s for s in data["meta"].get("source_health") or [] if isinstance(s, dict)}
+    hot = build_hot_ranking(items_public, data["now"], hot_meta, site="clinical")
+    items_public = enrich_items(items_public, "clinical", hot, hot_meta)
     compact_by_id = {x["id"]: _compact_item(x) for x in items_public}
 
     # ---- v2 storage: versioned, paginated compact index + lazy shards ----
@@ -447,8 +451,6 @@ def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
         })
     write_json(data_dir / "search.json", {"version": version, "docs": search_docs})
     write_json(data_dir / "catalog.json", {"version": version, "items": compact_by_id})
-    hot_meta = {s.get("id"): s for s in data["meta"].get("source_health") or [] if isinstance(s, dict)}
-    hot = build_hot_ranking(items_public, data["now"], hot_meta)
     write_json(data_dir / "hot.json", {"version": version, **hot})
 
     home_high = sorted([c for c in all_compact if (c.get("assessment") or {}).get("status") == "ai"
@@ -475,7 +477,10 @@ def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
         "index_base": "./data/index", "details_base": "./data/details", "abstracts_base": "./data/abstracts",
         "search": "./data/search.json", "catalog": "./data/catalog.json", "home": "./data/home.json", "archives": archive_index,
         "hot": "./data/hot.json",
+        "events": "./data/hot.json", "event_model": "research-event/v1", "protocol_version": "mednote-v2",
     }
+    data["meta"]["schema_version"] = 2
+    data["meta"]["protocol_version"] = "mednote-v2"
     write_json(data_dir / "items.json", items_public)
     write_json(data_dir / "meta.json", data["meta"], indent=1)
     lines = [f"# {SITE_TITLE}（{SITE_SUBTITLE}）", "", SITE_DESCRIPTION, "", f"- 数据版本：{data['meta']['site']['data_version']}",
