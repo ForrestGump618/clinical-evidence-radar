@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T14:11:10Z",
+"updated_at": "2026-12-17T14:21:15Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -16227,6 +16227,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T14:11:10Z"
+}
+},
+"ce27927d71e4": {
+"hash": "a6ef3335922e9e9f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "PIK3CA/PTEN 共改变参与肺癌对 EGFR 和 ALK 抑制剂耐药",
+"summary_zh": "这是一篇发表于 npj Precision Oncology（Nature Portfolio）的论文题录，出版日期标注为 2026-12-17；目前可获取的信息仅有标题，没有摘要、研究设计、样本量或具体结果。标题提示研究主题是 PIK3CA 与 PTEN 共改变与肺癌 EGFR/ALK 抑制剂耐药的关系，但无法据此判断其研究类型（细胞/动物/临床队列）与证据强度。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与期刊信息，无摘要、无研究设计、无样本与效应量描述，结论方向无法评估。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "缺乏摘要与任何方法学或结果信息，仅为文献题录，无法评估偏倚风险、样本量与效应大小，不足以作为循证依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示的是机制性/耐药相关发现，可能在已有 EGFR/ALK 抑制剂耐药（如 PI3K/AKT 通路激活、PTEN 缺失）证据基础上提供增量，但在缺少摘要与全文前无法判断是否真正新增证据。",
+"key_points": [
+"仅有论文题名与期刊/DOI 信息，无摘要与结果。",
+"主题为 PIK3CA/PTEN 共改变与 EGFR/ALK 抑制剂耐药的关联，属分子耐药机制方向。",
+"暂不能判断其研究设计、证据等级或对临床实践的影響。"
+],
+"limitations": [
+"无摘要：研究设计、样本来源、统计方法均未知。",
+"无法评估方法学质量、混杂控制与验证情况；期刊声誉不能替代研究质量。",
+"无法判断结果与外推性，不构成任何处方或检测策略依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与全文信息，无法评估研究设计、样本量、对照与统计方法。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据或效应量，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅提示耐药机制方向，未提供与治疗决策相关的临床终点或可操作结论。"
+},
+"incremental_value": {
+"score": null,
+"reason": "不清楚该研究是否在既有 PI3K/PTEN 通路耐药证据之外提供新发现，需摘要或全文才能判断。"
+},
+"applicability": {
+"score": null,
+"reason": "人群、瘤种亚型（EGFR/ALK 阳性 NSCLC）、检测方式与场景均未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预或疗效安全性数据，无法进行获益风险判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T14:21:15Z"
 }
 }
 }
