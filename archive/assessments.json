@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T10:00:56Z",
+"updated_at": "2026-12-17T11:10:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -13286,6 +13286,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T10:00:56Z"
+}
+},
+"ce9e127217bf": {
+"hash": "2e4c3dc0933ce106",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "2026年第三季度远程医疗申报患者比例在全国及所有地区均上升",
+"summary_zh": "这是一则来自公关通讯社的行业新闻稿，声称2026年第三季度远程医疗（telehealth）申报患者占比在全美及各个地区均有所上升。输入的摘要字段仅为“PRNewswire”，未提供具体数值、数据来源、统计方法或研究设计。该内容属于医疗服务利用度（claims）趋势资讯，而非疗效或安全性研究证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻标题与“PRNewswire”占位摘要，缺少任何可核验的数值、时间序列、数据来源或统计口径，无法判断“上升”的幅度与可信度，结果明确性不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "该条目是公关通讯社的产业资讯，并非同行评议研究或指南；既无原始数据，也无研究设计与结果，无法为任何临床决策或标准实践提供循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "远程医疗申报比例属于医保/支付与医疗服务利用趋势信息，即便数据真实，也不属于治疗有效性、安全性或指南推荐层面的新增循证证据；且本条目未提供可分析的原始数据。",
+"key_points": [
+"新闻稿称2026年第三季度远程医疗申报患者占比在全国及所有地区上升，但无具体数值",
+"摘要仅为“PRNewswire”，缺少数据来源、样本量、统计方法",
+"属于医疗服务利用/支付数据资讯，不涉及疗效或安全性结局"
+],
+"limitations": [
+"未提供原始数据、统计方法与来源，无法核验“上升”的幅度与代表性",
+"来源为公关通讯社新闻稿，不是经同行评议的研究报告",
+"申报比例（claims）不能等同于临床结局改善或医疗质量提升"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅新闻标题与占位摘要，无研究设计、样本或统计方法信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何可核验结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "内容为远程医疗申报比例的利用趋势，与具体临床结局或治疗决策无直接联系，影响无法评估。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未提供相对既往证据的比较或原始数据，无法判断增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明地区定义、人群构成与数据口径，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预措施，无获益与风险数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T11:10:27Z"
 }
 }
 }
