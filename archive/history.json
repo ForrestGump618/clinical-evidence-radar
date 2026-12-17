@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T04:50:20Z",
+ "updated_at": "2026-12-17T05:00:18Z",
  "items": {
   "cec0e455b474": {
    "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
@@ -130,6 +130,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "cea93200e636": {
+   "title": "Children, Vol. 13, Pages 1801: Calcaneal Lengthening with an Expandable Titanium Cage Without Bone Graft in Children with Cerebral Palsy: Clinical and Radiographic Outcomes",
+   "title_zh": "可撑开钛笼无植骨跟骨延长术治疗脑瘫儿童扁平外翻足：临床与影像学结果",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2227-9067/13/12/1801",
+   "evidence_value_score": 46,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cea148a04f16": {
    "title": "Effects of soybean oil and schizochytrium powder on ruminal fermentation, methane production, and microbial community: an in vitro study",
    "title_zh": "大豆油与裂壶藻粉对瘤胃发酵、甲烷生成及微生物群落的影响：一项体外研究",
@@ -182,7 +198,7 @@
    "title": "Trends in Public Health, Vol. 1, Pages 25: Integrating Tropical Environmental Health into One Health: A Science–Practice–Training Pathway",
    "title_zh": "将热带环境健康纳入One Health：科学-实践-培训路径",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "public_health",
    "published_at": "2026-12-17T00:00:00Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "mdpi",
@@ -192,6 +208,22 @@
    "url": "https://www.mdpi.com/3042-8181/1/3/25",
    "evidence_value_score": 26,
    "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce29da9c1ae8": {
+   "title": "A lysosome–NLRP3 axis restrains cGAS–STING signaling under chemotherapy",
+   "title_zh": "溶酶体–NLRP3轴在化疗背景下抑制cGAS–STING信号（Nature Communications）",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41467-026-80715-1",
+   "evidence_value_score": 20,
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "ce0d7896c633": {
@@ -1442,6 +1474,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "cea13f22c136": {
+   "title": "Scientists discover the brain’s secret weapon against cancer",
+   "title_zh": "ScienceDaily报道：抑制性神经元通过降低胶质瘤细胞内钙信号形成“脑内抗癌防御”",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T03:15:28Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "ScienceDaily",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ceaecfc99900": {
    "title": "Evon Medics Reports Improved Dementia Severity Scores with Home-Based COAT Treatment",
    "title_zh": "Evon Medics报告居家COAT治疗改善痴呆严重程度评分",
@@ -1538,6 +1586,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "cefe636b5c60": {
+   "title": "Geriatrics, Vol. 11, Pages 187: Development of a Practical Guideline to Support Participation of People with Advanced Dementia and/or Neuropsychiatric Symptoms in Research Activities Using a Mixed Participatory Study Design",
+   "title_zh": "支持晚期痴呆和/或神经精神症状患者参与研究活动的实用指南：混合参与式研究设计开发",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2308-3417/11/6/187",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cefc32179137": {
    "title": "A Study Evaluating the Effects of GLPG3667 Administered as Oral Treatment in Adult Participants With Active Systemic Lupus Erythematosus",
    "title_zh": "GLPG3667口服治疗成人活动性系统性红斑狼疮的II期研究",
@@ -1569,6 +1633,22 @@
    "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
+  },
+  "cef9feb23239": {
+   "title": "Clinics and Practice, Vol. 16, Pages 236: The Role of Google Gemini in the Detection of Malignancy in Cytology Specimens",
+   "title_zh": "Google Gemini 在细胞学标本恶性肿瘤检测中的作用",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2039-7283/16/12/236",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "cef8597b5e77": {
    "title": "Safety and Efficacy of ALXN1720 in Adults With Generalized Myasthenia Gravis",
@@ -1634,6 +1714,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "cee85227fbee": {
+   "title": "Transcatheter closure of patent ductus arteriosus at a national cardiac institute in Tanzania: a nine-year single-center experience from a resource-limited setting",
+   "title_zh": "坦桑尼亚国家心脏病研究所经导管封堵动脉导管未闭：资源有限地区九年单中心经验",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fcvm.2026.1998453",
+   "evidence_value_score": 38,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cee7b8117d15": {
    "title": "Effect of boysenberry and apple powder blend (BerriQi®) on reducing symptom severity in children with upper respiratory tract infection: a randomised, double-blind, placebo-controlled trial",
    "title_zh": "博伊森莓与苹果复合果粉（BerriQi®）减轻儿童上呼吸道感染症状严重度的随机双盲安慰剂对照试验",
@@ -1654,7 +1750,7 @@
    "title": "Obesities, Vol. 6, Pages 96: Clinical Characteristics and Direct Pharmacotherapy Costs in Paediatric Obesity: Evidence from a Bulgarian Clinical Cohort",
    "title_zh": "Obesities 第6卷96页：儿童肥胖的临床特征与直接药物治疗费用——保加利亚临床队列证据",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "pediatrics",
    "published_at": "2026-12-16T00:00:00Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "mdpi",
@@ -1794,6 +1890,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ceb01ce272be": {
+   "title": "Patient iPSC-derived 3D chondrogenic cultures reveal defective ECM deposition and altered chondrogenic trajectory in Saul-Wilson syndrome",
+   "title_zh": "患者iPSC来源3D软骨培养揭示Saul-Wilson综合征ECM沉积缺陷和软骨分化轨迹改变",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fcell.2026.2009914",
+   "evidence_value_score": 31,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
+  },
   "cead012cf6e8": {
    "title": "A Study to Assess the Efficacy and Safety of Elismetrep (K-304) in the Acute Treatment of Migraine",
    "title_zh": "Elismetrep（K-304）急性治疗偏头痛的疗效与安全性III期研究",
@@ -1874,6 +1986,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "ce9c6c00985e": {
+   "title": "Phytochemical characterization and evaluation of the antiproliferative and immunomodulatory activities of bee pollen extracts in vitro and in vivo",
+   "title_zh": "蜂花粉提取物体外和体内抗增殖与免疫调节活性及植物化学成分表征",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1950595",
+   "evidence_value_score": 27,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ce990a8eb2d0": {
    "title": "Cancers, Vol. 18, Pages 4039: An Imaging-Inferred Surgical Complexity Score for Preoperative Risk Stratification in Advanced Ovarian Cancer: A Retrospective Cohort Study",
    "title_zh": "影像推断手术复杂度评分（iSCS）用于晚期卵巢癌术前风险分层：回顾性队列研究",
@@ -1921,6 +2049,22 @@
    "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce8ffb04254b": {
+   "title": "Clinics and Practice, Vol. 16, Pages 237: Oral Complications and Dental Management in Solid Organ Transplant Candidates and Recipients: A Systematic Review with Meta-Analysis",
+   "title_zh": "实体器官移植候选者与受者的口腔并发症及牙科管理：系统评价与Meta分析",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2039-7283/16/12/237",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ce87a2647b8c": {
    "title": "Quantitative Liver Function Tests Using Cholates",
@@ -2082,6 +2226,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce6bcbea0acf": {
+   "title": "Children, Vol. 13, Pages 1800: Tobacco Smoking and Alcohol Consumption Among Adolescents in Southern Italy: Prevalence, Knowledge, and Associated Factors",
+   "title_zh": "意大利南部青少年吸烟与饮酒：患病率、认知及相关因素",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2227-9067/13/12/1800",
+   "evidence_value_score": 34,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
+  },
   "ce6b6025bae1": {
    "title": "Cancers, Vol. 18, Pages 4040: Clinicopathological and Co-Mutational Heterogeneity of PIK3CA-Mutated HR+/HER2− Breast Cancer: A Retrospective MSK-IMPACT Analysis",
    "title_zh": "PIK3CA突变型HR+/HER2−乳腺癌的临床病理与共突变异质性：MSK-IMPACT回顾性分析",
@@ -2100,7 +2260,7 @@
   },
   "ce67f363f7f1": {
    "title": "Nutrients, Vol. 18, Pages 4241: First-Trimester Urinary Iodine-to-Creatinine Ratio and Maternal Thyroid Status in Relation to Infant Developmental Screening at 2 Months",
-   "title_zh": "",
+   "title_zh": "孕早期尿碘/肌酐比与母亲甲状腺状态与2月龄婴儿发育筛查的关系",
    "item_type": "research",
    "specialty_id": "obgyn",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2110,9 +2270,25 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2072-6643/18/24/4241",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 40,
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
+  },
+  "ce660d133158": {
+   "title": "Investigating student GenAI literacy and application of discipline knowledge through student AI agent customization",
+   "title_zh": "通过学生自定义AI智能体考察GenAI素养与学科知识应用",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.2012934",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce5ff5a098c9": {
    "title": "A Study to Evaluate the Efficacy and Safety of Tulisokibart (MK-7240) in Participants With Moderate to Severe Crohn's Disease (MK-7240-008)",
@@ -2130,6 +2306,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce5f1bb16003": {
+   "title": "Pharmaceuticals, Vol. 19, Pages 2003: Polymeric Matrix Nanospheres for Targeted Cancer Drug Delivery: A Critical Review of Formulation Quality, Tumour Exposure and Clinical Benefit",
+   "title_zh": "聚合物基质纳米球用于靶向肿瘤药物递送：制剂质量、肿瘤暴露与临床获益的批判性综述",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/1424-8247/19/12/2003",
+   "evidence_value_score": 45,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce5e6180f5ef": {
    "title": "Combined Dose-Finding and CV Outcomes Study With CSL300 (Clazakizumab) in Adult Subjects With ESKD Undergoing Dialysis (POSIBIL6ESKD)",
    "title_zh": "CSL300（Clazakizumab）在维持性透析的终末期肾病患者中的剂量探索与心血管结局研究（POSIBIL6ESKD）",
@@ -2146,9 +2338,41 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce5d95728e8a": {
+   "title": "Association of a composite metabolic index with obstructive coronary artery disease in adults undergoing coronary angiography",
+   "title_zh": "复合代谢指数与接受冠状动脉造影成人阻塞性冠状动脉疾病的关联",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fcvm.2026.2050016",
+   "evidence_value_score": 43,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce5d5c49a450": {
+   "title": "Chemosensors, Vol. 14, Pages 282: Advanced Nanomaterials and Sensors: A New Era in Food Monitoring",
+   "title_zh": "先进纳米材料与传感器：食品监测的新时代",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2227-9040/14/12/282",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce58f497b690": {
    "title": "JCDD, Vol. 13, Pages 673: Circulating Citrullinated Histone H3 Independently Predicts Major Adverse Cardiovascular Events After Myocardial Infarction: A Prospective Cohort Study of Three NETosis Biomarkers",
-   "title_zh": "",
+   "title_zh": "循环瓜氨酸化组蛋白H3独立预测心肌梗死后主要不良心血管事件：三种NETosis生物标志物的前瞻性队列研究",
    "item_type": "research",
    "specialty_id": "cardiology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2160,7 +2384,7 @@
    "url": "https://www.mdpi.com/2308-3425/13/12/673",
    "evidence_value_score": 55,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce58a2c4d7d7": {
    "title": "Mutant KRAS dosage contributes to heterogeneity in lung cancer therapeutic response",
@@ -2177,6 +2401,38 @@
    "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce530ddec3ad": {
+   "title": "Review article protein states and cell-specific actions of SERPINA3/alpha-1-antichymotrypsin in cardiac remodeling",
+   "title_zh": "综述：SERPINA3/α-1-抗胰凝乳蛋白酶（AACT）在心脏重构中的蛋白状态与细胞特异性作用",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fcell.2026.2052794",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce50073db713": {
+   "title": "PATH-SYN: pathway-guided multi-omics transformer for drug combination synergy prediction",
+   "title_zh": "PATH-SYN：通路引导的多组学 Transformer 模型用于药物组合协同预测",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2031203",
+   "evidence_value_score": 32,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce4f824336b4": {
    "title": "Durvalumab in Combination With Tremelimumab in Subjects With Advanced Rare Solid Tumors",
@@ -2196,7 +2452,7 @@
   },
   "ce4e05d0d328": {
    "title": "Micromachines, Vol. 17, Pages 1452: Micro- and Nanosystems for Precision Nanomedicine in Adrenocortical Carcinoma-Smart Drug-Delivery Platforms, Microfluidic Manufacturing and Organ-on-Chip Models",
-   "title_zh": "",
+   "title_zh": "微纳系统用于肾上腺皮质癌（ACC）精准纳米医学：智能递药平台、微流控制造与器官芯片模型",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2206,9 +2462,25 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2072-666X/17/12/1452",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce4cd845d9c6": {
+   "title": "Chemosensors, Vol. 14, Pages 281: Magnetic-Gold Module for Binding, Enhanced Detection and Concentration in Lateral Flow Immunoassay of Beta-Agonist Salbutamol",
+   "title_zh": "磁性-金纳米模块用于沙丁胺醇（β-激动剂）侧向流免疫分析的结合、增敏与富集检测",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2227-9040/14/12/281",
+   "evidence_value_score": 28,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce4cd80bc04a": {
    "title": "Metformin and Nightly Fasting in Women With Early Breast Cancer",
@@ -2228,7 +2500,7 @@
   },
   "ce4aecd3227d": {
    "title": "Dentistry Journal, Vol. 14, Pages 837: Simultaneous Implant Placement and Guided Bone Regeneration Using Carbonate Apatite and Autogenous Bone for a Large Buccal Defect: A Case Report with More than 7 Years of Follow-Up",
-   "title_zh": "",
+   "title_zh": "碳酸磷灰石联合自体骨同期种植体植入与引导骨再生修复大面积颊侧骨缺损：7年以上随访病例报告",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2238,7 +2510,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2304-6767/14/12/837",
-   "evidence_value_score": 55,
+   "evidence_value_score": 27,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -2290,6 +2562,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "ce43296f2cae": {
+   "title": "Adverse postpartum mental health trajectories after anticipated vs. unanticipated severe hemorrhage or hysterectomy: a prospective cohort study",
+   "title_zh": "预期内与预期外严重产后出血或子宫切除后的产后心理健康轨迹：前瞻性队列研究",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fmed.2026.2003336",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ce41b8db5576": {
    "title": "BioMedInformatics, Vol. 6, Pages 131: Performance-Efficiency Trade-Offs of Compact CNNs Trained with Knowledge Distillation for Tissue Classification in Immunohistochemistry Images",
    "title_zh": "用知识蒸馏训练紧凑CNN在免疫组化图像组织分类中的性能与效率权衡",
@@ -2308,7 +2596,7 @@
   },
   "ce40f05ca7c1": {
    "title": "Viruses, Vol. 18, Pages 1424: Testosterone-Based Gender-Affirming Hormone Therapy, Menopause, and Menopause Hormone Therapy: Implications for Reproductive Tract Immunity and Viral Infections",
-   "title_zh": "",
+   "title_zh": "睾酮为基础的性别肯定激素治疗、绝经与绝经激素治疗：对生殖道免疫与病毒感染的影响",
    "item_type": "research",
    "specialty_id": "obgyn",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2318,13 +2606,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/1999-4915/18/12/1424",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce3fe630491a": {
    "title": "Healthcare, Vol. 14, Pages 4413: Associations of Sex, Insomnia, and Somatic Symptoms with State and Trait Anxiety Among Internal Medicine Outpatients in Romania: A Cross-Sectional Study",
-   "title_zh": "",
+   "title_zh": "罗马尼亚内科门诊患者性别、失眠与躯体症状和状态-特质焦虑的关联：横断面研究",
    "item_type": "research",
    "specialty_id": "psychiatry",
    "published_at": "2026-12-16T00:00:00Z",
@@ -2334,9 +2622,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/2227-9032/14/24/4413",
-   "evidence_value_score": 55,
+   "evidence_value_score": 28,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce3ca32915db": {
    "title": "TRITON-CM: A Study to Evaluate Nucresiran in Patients With Transthyretin Amyloidosis With Cardiomyopathy",
@@ -2352,6 +2640,22 @@
    "url": "https://clinicaltrials.gov/study/NCT07052903",
    "evidence_value_score": 16,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce34c4940431": {
+   "title": "Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41467-026-80713-3",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce33b6120e5a": {
@@ -2402,6 +2706,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce2964de60d0": {
+   "title": "Associations between infertility diagnoses and psychological symptoms among women undergoing assisted reproductive technology: a cross-sectional study",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fmed.2026.2025725",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce267ff11af2": {
    "title": "A data-driven framework for sensitivity-optimized DTI tractography of structural connectivity alterations in preclinical mouse models of Alzheimer’s disease",
    "title_zh": "面向阿尔茨海默病小鼠模型结构连接改变的敏感性优化DTI纤维束成像数据驱动框架",
@@ -2418,6 +2738,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "ce23f9606e2a": {
+   "title": "AI-guided structural modelling and dual docking: identifying potential TYLCV Rep inhibitors",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fbinf.2026.2007893",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce231fb59966": {
    "title": "Large language models approach clinician-level agreement in coding inpatient otolaryngology notes",
    "title_zh": "大语言模型对住院耳鼻咽喉科病历的编码一致性可接近临床医生水平",
@@ -2433,6 +2769,22 @@
    "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce21c248046a": {
+   "title": "Pharmaceuticals, Vol. 19, Pages 2002: Engineering Prodrug Nanoassemblies to Activate Lysosomal Ferritinophagy and Impair GPX4-GSH Defenses for Efficient Ferroptosis Therapy",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/1424-8247/19/12/2002",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce2034775ea1": {
    "title": "Biomedicines, Vol. 14, Pages 2994: Identification of Clinical–Genetic Phenotypes for Therapeutic Response to Metformin Monotherapy Using Unsupervised Machine Learning: A Proof-of-Concept Study",
@@ -2850,6 +3202,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "ce5d0ef30e6a": {
+   "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-15T10:38:55Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "ScienceDaily",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cea260440921": {
    "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
    "title_zh": "AstraZeneca 宣布收购 Rhythm Pharmaceuticals，将罕见病平台拓展至罕见肥胖领域",
@@ -2914,6 +3282,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
+  "cee4b8d4725a": {
+   "title": "Geriatrics, Vol. 11, Pages 186: Psychometric Properties and Diagnostic Performance of the Russian Version of the SARC-F Questionnaire in Hospitalised Older Adults",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2308-3417/11/6/186",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cee1e737dcbd": {
    "title": "eValuating the Efficacy and Safety of InitiatinG depemokImab earLy therApy iN Chronic Obstructive Pulmonary Disorder (COPD) With Type 2 Inflammation",
    "title_zh": "Depemokimab早期治疗伴2型炎症的中重度COPD的疗效与安全性评价（III期）",
@@ -2944,6 +3328,22 @@
    "url": "https://clinicaltrials.gov/study/NCT06318169",
    "evidence_value_score": 15,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ceccfaf6e096": {
+   "title": "Psychology International, Vol. 8, Pages 84: Measuring Direct Adoption of Generative AI Outputs in Higher Education: Development and Validation of AIDA",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2813-9844/8/4/84",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "cec29aec1d97": {
@@ -3330,6 +3730,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce2b0190f961": {
+   "title": "JGG, Vol. 74, Pages 48: Working Longer, Functioning Longer? Occupational Physical Demand and Incident Functional Limitation or Death Among Older Adults in China and the Republic of Korea: A Harmonised Two-Country Cohort Study",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2499-6564/74/4/48",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce27bbf74bfb": {
    "title": "Epidemiologia, Vol. 7, Pages 175: Longitudinal SARS-CoV-2 Sero-Surveillance of Healthcare Workers in a Rural-Serving Cancer Care Network, 2020–2024",
    "title_zh": "2020–2024年农村服务型肿瘤照护网络医务人员SARS-CoV-2血清学纵向监测（Epidemiologia）",
@@ -3458,6 +3874,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "ce04376f950a": {
+   "title": "DHI, Vol. 1, Pages 13: A Hybrid Human–AI Curation Framework for Understanding Engagement-Driven Influences on Adolescent Identity Formation, Mental Health, and Behavioral Outcomes in Digital Environments",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3042-9315/1/2/13",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce0213a6c887": {
    "title": "Study of ALXN2220 Versus Placebo in Adults With ATTR-CM",
    "title_zh": "ALXN2220对比安慰剂治疗ATTR-CM成人患者的III期研究",
@@ -3570,6 +4002,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "cee3b668a47d": {
+   "title": "Common diabetes drug fights heart-damaging inflammation in just two weeks",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-14T13:19:35Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "ScienceDaily",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.sciencedaily.com/releases/2026/12/261214013832.htm",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce1ec78e50dc": {
    "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
    "title_zh": "医生被支付 500 美元/小时以创建自身 AI 克隆体",
@@ -3650,6 +4098,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "cee77766e531": {
+   "title": "Applied Microbiology, Vol. 6, Pages 155: Efficacy of Beauveria bassiana and Cordyceps javanica Against the Potato Psyllid Bactericera cockerelli in Field-Grown Potato in Huancabamba, Peru",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2673-8007/6/12/155",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cee6b0a4e8a0": {
    "title": "A Study to Evaluate MILR1444A in the Prevention of Allergen-Induced Airway Obstruction in Adults With Mild Allergic Asthma",
    "title_zh": "MILR1444A（Lebrikizumab）预防成人轻度过敏性哮喘过敏原诱导气道阻塞的研究",
@@ -3714,6 +4178,38 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "ceb82fd1e1f6": {
+   "title": "Author Correction: Multi-cancer detection tests for gastrointestinal cancers",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41575-026-01300-x",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ceaca220ef88": {
+   "title": "JMAHP, Vol. 14, Pages 75: The Template, Not the Exception: Ojemda and the Structural Predictability of the Joint Clinical Assessment—A Perspective on the First Orphan Oncology Assessment Under Regulation (EU) 2021/2282",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2001-6689/14/4/75",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cea7f59f9cc3": {
    "title": "Subcutaneous Anifrolumab in Adult Patients With Systemic Lupus Erythematosus",
    "title_zh": "皮下注射Anifrolumab治疗成人系统性红斑狼疮的III期研究",
@@ -3729,6 +4225,38 @@
    "evidence_value_score": 75,
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
+  },
+  "ce9881cb0c9a": {
+   "title": "PIEZO channels in colonic pain: mechanosensation, afferent encoding, and sensory gain",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fpain.2026.1976123",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce8f51c3d9e0": {
+   "title": "Psychology International, Vol. 8, Pages 83: Echoes of Distress: A Longitudinal APIM-CLPM Study on Interspousal Contagion and Child Emotional Dysregulation",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "obgyn",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2813-9844/8/4/83",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce89c784ecbd": {
    "title": "A Prospective Study of Breast Cancer Patients With Abnormal Strain Imaging",
@@ -3921,6 +4449,22 @@
    "evidence_value_score": 78,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce37348a55fb": {
+   "title": "Risvutatug rezetecan effective in recurrent SCLC",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41571-026-01244-w",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce2b786464b9": {
    "title": "Post-knee arthroplasty: a narrative review of full-cycle rehabilitation",
@@ -4198,7 +4742,7 @@
    "title": "[Comment] Survodutide and the heart: cardiovascular safety established but MACE reduction unproven",
    "title_zh": "",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "cardiology",
    "published_at": "2026-12-12T00:00:00Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -4278,7 +4822,7 @@
    "title": "[Comment] Offline: How to defeat diabetes",
    "title_zh": "",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "endocrinology",
    "published_at": "2026-12-12T00:00:00Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -4402,6 +4946,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "cec8c413c029": {
+   "title": "Beyond dysbiosis: causal checkpoints in microbiome-barrier-immune-metabolite signaling across oral-gut-skin-brain axes",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "dermatology",
+   "published_at": "2026-12-11T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fmmed.2026.2008396",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cec484c43981": {
    "title": "Cardiovascular Medicine, Vol. 29, Pages 48: Acquired Coronary Artery Fistulas in Metastatic Renal Cell Carcinoma: A Case Report",
    "title_zh": "",
@@ -4510,6 +5070,22 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.nature.com/articles/s41590-026-02712-2",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce41b22e388f": {
+   "title": "Acute and chronic pain modulation by auriculotherapy: an integrated auricular–vagal–neuroimmune framework",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-11T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fpain.2026.1985405",
    "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
@@ -4738,6 +5314,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ced57b20cd16": {
+   "title": "RDT, Vol. 1, Pages 5: A Splice-Altering CDH23 Variant [c.5237G>A] Underlies a Restricted Cone–Rod Retinal Dystrophy with Variable Fundus Hypopigmentation and Foveal Hypoplasia",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "ophthalmology",
+   "published_at": "2026-12-10T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3043-1220/1/1/5",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cecd5f772e37": {
    "title": "NeuroSci, Vol. 7, Pages 132: Patient Anxiety During Radiological Imaging Procedures: A Narrative Review",
    "title_zh": "",
@@ -4866,6 +5458,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce6775a5d875": {
+   "title": "Preserving disease-adjusted healthspan in inflammatory bowel disease",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-10T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41575-026-01299-1",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce50a7b5e24e": {
    "title": "Ethical charter governing simulation training for healthcare professionals on situations involving minors at risk or in danger and their reporting.",
    "title_zh": "涉及处于风险或危险中未成年人的医疗专业人员模拟培训伦理章程及其报告",
@@ -4926,6 +5534,22 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.nature.com/articles/s41587-026-03413-9",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cef583496082": {
+   "title": "JMAHP, Vol. 14, Pages 74: Are Clinical Trials Representative of the Populations Most Burdened by Disease? A Targeted Literature Review of Real-World Observational Studies and Clinical Trials in Four Renal Disorders",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-09T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2001-6689/14/4/74",
    "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
@@ -4992,6 +5616,22 @@
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-can-anthracycline-based-chemoimmunotherapy-be-omitted-for-some-patients-with-triple-negative-breast-cancer/",
    "evidence_value_score": 38,
    "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce64ab9072cd": {
+   "title": "Applied Microbiology, Vol. 6, Pages 153: Effect of Probiotic Dosing at Early Ontogenetic Stages of African Catfish (Clarias gariepinus)",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-09T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2673-8007/6/12/153",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce50dd81bf0c": {
@@ -5105,6 +5745,22 @@
    "evidence_value_score": 5,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ceef4d64f8b5": {
+   "title": "BioTech, Vol. 15, Pages 109: 4IR Technologies in Molecular Oncology: Artificial Intelligence-Driven Structural Bioinformatics, Cancer Metabolism, and Precision Therapeutics",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-08T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2673-6284/15/5/109",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ced8e72d082b": {
    "title": "[Expert consensus on percutaneous coronary intervention in patients with coronary artery disease complicated by platelet abnormalities (2026 edition)].",
@@ -5266,6 +5922,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ced2c1bcd21e": {
+   "title": "Claudin 18.2-directed ADCs: from biomarker positivity to treatment selection",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-07T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41571-026-01241-z",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ced23ab9175d": {
    "title": "Clinical practice guideline for the management of systemic lupus erythematosus in adults in Costa Rica: Costa Rican Association of Rheumatology Consensus.",
    "title_zh": "哥斯达黎加成人系统性红斑狼疮管理临床实践指南：哥斯达黎加风湿病学会共识",
@@ -5281,6 +5953,38 @@
    "evidence_value_score": 45,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "cecd7074d45c": {
+   "title": "DHI, Vol. 1, Pages 12: Mapping the Evolution of Digital Health Innovation Using an Agentic AI-Assisted Longitudinal Horizon-Scanning Methodology",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-07T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3042-9315/1/2/12",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce7c86857a24": {
+   "title": "Mathematical and Computational Biology, Vol. 1, Pages 6: Are Conclusions from Biomedical Studies Robust Under Alteration to Parameter Estimation Methodology? The Case of Reconstructing the Natural History of Cancer",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-07T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3043-1875/1/1/6",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce60b21289dd": {
    "title": "[Update of the 2011 Clinical Practice Guidelines on prolonged pregnancy: Should induction of labour be routinely offered from 41+0 weeks of gestation?].",
@@ -5410,6 +6114,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce4559d6d11c": {
+   "title": "JOMA, Vol. 3, Pages 37: Beyond the Average Patient: Does Muscle Reserve Modify the Functional Response to GLP-1-Based Therapy in COPD?",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-04T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2813-8759/3/2/37",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce29922d2043": {
    "title": "RSEE, Vol. 3, Pages 19: Identification of Commute-Based Metropolitan Areas and Their Resilience Under a Public Health Crisis",
    "title_zh": "",
@@ -5441,6 +6161,118 @@
    "evidence_value_score": 10,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "cefe3dcb9e9f": {
+   "title": "Sci. Pharm., Vol. 94, Pages 122: Role of Cardiolipin and Staphyloxanthin in the Regulation of Membrane Interactions of AI-Prioritized Antimicrobial Peptides Against Staphylococcus aureus",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2218-0532/94/4/122",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cef65e437598": {
+   "title": "RDT, Vol. 1, Pages 4: Castleman Disease: Updated Pathophysiology, Diagnostic Approaches and Therapeutic Strategies—A Contemporary Narrative Review",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3043-1220/1/1/4",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cede41f1302b": {
+   "title": "BioTech, Vol. 15, Pages 107: Detection of the MYBL1 Gene Expression in Individual Triple-Negative Breast Subtypes Associated with Clinical Patient Samples and Cell Lines",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2673-6284/15/5/107",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ceca880d7f79": {
+   "title": "JGBG, Vol. 1, Pages 22: Recent Advances in Gene Editing Applied to Biotechnology",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3042-8424/1/3/22",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cec4c3d8d5e1": {
+   "title": "JOMA, Vol. 3, Pages 36: Physical Fitness, Self-Reported Physical Activity and School-Context Beliefs About Exercise in Schoolchildren with Type 1 Diabetes: An Exploratory Multi-Informant Cross-Sectional Study",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2813-8759/3/2/36",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cebe52b3effe": {
+   "title": "Sci. Pharm., Vol. 94, Pages 123: Dual Targeting of HDAC and FAK Suppresses Profibrotic Responses in Idiopathic Pulmonary Fibrosis",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2218-0532/94/4/123",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ceaf6085de4d": {
+   "title": "Mathematical and Computational Biology, Vol. 1, Pages 5: On the Phenomenon of Backward Bifurcations in Mathematical Models of Infectious Diseases",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3043-1875/1/1/5",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce7b1b81e9d8": {
    "title": "JSAN, Vol. 15, Pages 95: Dependable RF Energy Provisioning for Batteryless IoT Networks: A Survey and Research Outlook",
@@ -5522,6 +6354,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "cec048964a99": {
+   "title": "Allergies, Vol. 6, Pages 50: Immune Complexes of Bovine IgG with House Dust Mite Proteins Bind to Human Monocytes via CD32A but May Not Induce Trained Immunity",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "immunology",
+   "published_at": "2026-12-02T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2313-5786/6/4/50",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce95ad757a72": {
    "title": "Surgical Techniques Development, Vol. 15, Pages 49: Emergency Management of an Incarcerated Giant Inguinoscrotal Hernia: A Case Report",
    "title_zh": "",
@@ -5553,6 +6401,22 @@
    "evidence_value_score": 50,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce7c0fa5cf5c": {
+   "title": "Gastronomy, Vol. 4, Pages 28: Investigating Culinary Adequacy: Sensory Assessment and Culinary Practice in Landrace Research",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-02T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2813-513X/4/4/28",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce47744f1f49": {
    "title": "Publications, Vol. 14, Pages 87: Internal Organizational Communication in the Digital Transformation of Academic Libraries: Evidence from Kazakhstan",
@@ -5586,6 +6450,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce0e8b9a30e5": {
+   "title": "Allergies, Vol. 6, Pages 49: Excipient-Associated Hypersensitivity to Pediatric Antibiotic Formulations: Beyond the “Generic” Label—A Narrative Review",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-02T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2313-5786/6/4/49",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ced5234be4e7": {
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "title_zh": "CellGemma：Google DeepMind 提出预测细胞反应的AI模型以加速癌症研究",
@@ -5606,7 +6486,7 @@
    "title": "Journal of Respiration, Vol. 6, Pages 35: Post-Disease Sequelae in the Lungs: A Nexus Among Pulmonary Infectious Diseases",
    "title_zh": "",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "respiratory",
    "published_at": "2026-12-01T00:00:00Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "mdpi",
@@ -5734,7 +6614,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "endocrinology",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -5906,6 +6786,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cede84158435": {
+   "title": "Neuroimaging, Vol. 1, Pages 20: Neuroimaging in Unaffected Relatives of Individuals with Eating Disorders: A Critical Narrative Review of Selected Evidence from Sibling, Co-Twin, and Offspring Designs",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-11-25T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3042-8807/1/4/20",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce9474dad9b5": {
    "title": "Precision Oncology, Vol. 1, Pages 14: Durable Disease Control Using Combined HER2, MEK, and CDK4/6 Inhibition in NF1-Associated Metastatic MPNST: A Case Report",
    "title_zh": "",
@@ -5918,6 +6814,22 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/3042-7614/1/4/14",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cef19ee034c0": {
+   "title": "AI Sensors, Vol. 2, Pages 15: Unlocking the Secrets of Early Lung Cancer Screening: Advanced Insights into Electrochemical Biomarker Monitoring",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-24T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3042-5999/2/4/15",
    "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
@@ -5954,6 +6866,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce37fdf6f85a": {
+   "title": "JGG, Vol. 74, Pages 47: Development of a Combined Blood Flow Restriction and Aerobic Exercise Programme in Older Adults with Sarcopenia: A Delphi Study",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2026-11-21T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2499-6564/74/4/47",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ceecce746cb9": {
    "title": "HEP, Vol. 1, Pages 12: Study Protocol for a Cost-Effectiveness Analysis Along a Pre-Test–Post-Test Study Evaluating the Application of Metro Mapping in Clinical Care Paths of Patients with Breast Cancer, Prostate Cancer, and Melanoma in Denmark, The Netherlands, and Spain",
    "title_zh": "",
@@ -5966,6 +6894,22 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.mdpi.com/3042-898X/1/2/12",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce3f91c70813": {
+   "title": "Single nucleotide polymorphisms in glioma: from susceptibility loci to pharmacogenomic biomarkers",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-19T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "frontiers",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.frontiersin.org/articles/10.3389/fmmed.2026.2013984",
    "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
@@ -6145,6 +7089,22 @@
    "evidence_value_score": 28,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce064557a1bc": {
+   "title": "Neuroimaging, Vol. 1, Pages 18: Multimodal Structural MRI-Based Analysis of Human Dopaminergic and Serotonergic Brainstem Circuits: A Proof-of-Concept Investigation Providing Preliminary Evidence in Light of Current Knowledge Gaps and Limitations",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-11-09T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3042-8807/1/4/18",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce69fa88ffe1": {
    "title": "[Articles] Amrecibart and cenvacibart for the prevention of catheter-related thrombosis (ROXI-CATH): a double-blind, randomised, placebo-controlled, phase 2 trial",
@@ -6402,6 +7362,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "cef7cd862fe8": {
+   "title": "JGBG, Vol. 1, Pages 19: Computational Design and Structure-Guided Optimization of Anti-Osteopontin Monoclonal Antibodies at the Intersection of Obesity, Type 2 Diabetes, and Hepatocellular Carcinoma",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-10-06T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3042-8424/1/3/19",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ced63558fb86": {
    "title": "Journal of Phytomedicine, Vol. 1, Pages 12: Indigofera suffruticosa as a Source of Anti-Arboviral Phytoconstituents: Bioguided Fractionation, Isolation of 3-O-β-D-Glucosyl-β-Sitosterol, and In Vitro Evaluation Against ZIKV, CHIKV, and MAYV",
    "title_zh": "",
@@ -6433,6 +7409,38 @@
    "evidence_value_score": 86,
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
+  },
+  "cea48b72b8ed": {
+   "title": "JFBI, Vol. 19, Pages 221-236: Green Finishing Of Cotton Spunlace Nonwovens Via Bio-Functional Chitosan/L-Malic Acid Coating With Uv-Assisted Curing",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-09-29T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2617-8699/19/3/221",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce8d4ba219e9": {
+   "title": "JFBI, Vol. 19, Pages 281-302: Flame Retardancy and Textile Structures: Basics and Mechanisms",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "dermatology",
+   "published_at": "2026-09-29T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/2617-8699/19/3/281",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce49885712d0": {
    "title": "The management of type 1 diabetes in adults. The updated 2026 consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
@@ -6480,6 +7488,22 @@
    "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
    "evidence_value_score": 12,
    "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce4f9fcdfab3": {
+   "title": "AI Sensors, Vol. 2, Pages 12: AI-Assisted MOS Gas Sensors: Sensing Materials, MEMS Platforms, Dynamic Operation, and Intelligent Applications",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-09-05T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:00:18Z",
+   "organization": "mdpi",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.mdpi.com/3042-5999/2/3/12",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce76caf6e0db": {
