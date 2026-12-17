@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T20:20:36Z",
+"updated_at": "2026-12-17T21:40:59Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -18999,6 +18999,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T20:20:36Z"
+}
+},
+"cebaaeb0b80f": {
+"hash": "0c3188fc4a9a2dcf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FibroBiologics 宣布最新融资 190 万美元，公司称势头延续并在中期临床数据读出前取得进展",
+"summary_zh": "企业新闻稿称 FibroBiologics 完成约 190 万美元融资，并提及“中期临床数据读出”即将到来。内容为融资与公司进展公告，未披露任何疗效或安全性结果。属于产业资讯/二手线索，不构成新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有融资公告与“即将读出中期数据”的预期表述，无试验设计、人群、终点或结果，无法判断任何临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "企业融资新闻稿，与临床疗效/安全性证据无关；仅可作为未来数据读出的线索提示。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何研究数据，不改变也不补充既有标准治疗证据。",
+"key_points": [
+"仅为约 190 万美元融资与公司进展公告",
+"提及“中期临床数据读出”但无任何数据细节",
+"属企业新闻稿，非同行评议研究或监管批准信息"
+],
+"limitations": [
+"无研究设计、样本量、终点或结果",
+"新闻稿可能带有企业宣传取向",
+"所提“中期数据读出”时间与内容未获第三方验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性公告，无方法学可评。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "融资信息不直接影响临床实践。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "相对既有治疗证据无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露适应症人群与干预细节，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T21:40:59Z"
+}
+},
+"cee4597d49ec": {
+"hash": "4c93df1b412324ea",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "细胞外基质通过 YAP/TEAD 调控前列腺癌谱系可塑性",
+"summary_zh": "Science 期刊条目题名提示其为细胞外基质—YAP/TEAD 轴调控前列腺癌谱系可塑性的基础研究。输入仅含期刊卷期信息，未见摘要、样本或结果，无法评估具体发现。属早期机制性证据，尚需人体研究验证。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名与卷期，无摘要与结果数据，研究结论与效应方向无法判断。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "高影响力期刊上的机制/临床前研究可能具有生物学重要性，但缺乏可见数据，且为基础性发现，不能直接推论到诊疗实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示可能新增谱系可塑性机制认识，但在缺少摘要与结果的情况下无法确认其相对既有证据的增量。",
+"key_points": [
+"主题为 ECM 与 YAP/TEAD 在前列腺癌谱系可塑性中的作用",
+"仅见题名与期刊信息，无结果数据",
+"基础机制研究，尚需转化与临床验证"
+],
+"limitations": [
+"无摘要，无法获取设计、模型与关键效应量",
+"未见同行评议全文内容，仅期刊条目",
+"机制发现与临床决策之间存在较大转化距离"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、模型与对照均未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "结果未呈现，确定性无法评估。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "机制性发现短期对临床实践影响有限。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "题名提示的新机制可能具增量价值，但无法核实。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群/模型信息，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T21:40:59Z"
+}
+},
+"ceb6403d292f": {
+"hash": "3953d9eab381051b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "酪氨酸卤化将 α-防御素转化为强效免疫调节剂",
+"summary_zh": "Science 期刊题名提示通过酪氨酸卤化改造 α-防御素以获得更强免疫调节活性，属化学/免疫学临床前研究。输入仅含期刊卷期，无摘要与实验数据，无法评估活性强度与安全性。不构成临床实践层面的新增证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名，缺少研究设计、模型、活性数据与毒性信息，无法判断结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "翻译后修饰增强抗菌肽免疫调节功能属早期分子发现，离临床应用较远，且可见信息不足以评估数据质量。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示可能有新的分子修饰策略，但无数据证实其相对既有证据的增量与可靠性。",
+"key_points": [
+"主题为酪氨酸卤化增强 α-防御素免疫调节活性",
+"仅见题名与期刊卷期，无结果信息",
+"为实验室层面分子研究，非临床证据"
+],
+"limitations": [
+"无摘要，无法获取模型、剂量与效应量",
+"未见安全性/毒性数据",
+"早期转化研究，外推至人体存在重大不确定性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，实验设计与对照未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "早期分子发现，短期不太可能影响临床实践。"
+},
+"incremental_value": {
+"score": 28.0,
+"reason": "修饰策略可能有新颖性，但缺乏可核实的数据支撑。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露适用疾病与人群，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无活性与毒性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T21:40:59Z"
+}
+},
+"ce2afb21fac8": {
+"hash": "965bc9e5febcc5dc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于大语言模型的流感疫苗犹豫数字分析：通过语义归因区分延迟接种与拒绝接种",
+"summary_zh": "发表于 npj Digital Medicine 的计算/信息流行病学研究，题名提示利用 LLM 对文本进行语义归因，将疫苗犹豫区分为“延迟接种”与“拒绝接种”两类。输入仅含题名与 DOI，无样本来源、标注效度或结果指标。属方法学层面的增量探索，对疫苗推广策略有潜在参考价值但尚非临床实践证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅见题名与 DOI，未获取摘要中的样本、语料来源、模型性能或效度验证结果，无法判断结论强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "数字流行病学/信息学方法研究，可能为疫苗犹豫监测提供新工具，但输入信息不足以评估其准确性与外部效度，不直接影响临床或指南推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示在语义归因区分延迟与拒绝上可能有方法学增量，但无摘要数据证实其优于既有调查或分类方法。",
+"key_points": [
+"主题为用 LLM 语义归因区分流感疫苗延迟接种与拒绝接种",
+"属计算/信息流行病学方法学研究",
+"仅见题名与 DOI，无性能或效度数据"
+],
+"limitations": [
+"缺少摘要，模型准确性、语料来源与地域未知",
+"LLM 分类存在标注偏差与可重复性风险，需外部验证",
+"公共卫生沟通工具研究，不构成临床疗效或安全性证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、语料抽样与验证方式未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果指标，确定性无法评估。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "偏公共卫生/沟通层面，间接影响接种策略而非个体诊疗。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "区分延迟与拒绝的语义归因思路可能有方法学增量，但未经数据核实。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供语种、地区与人群信息，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T21:40:59Z"
 }
 }
 }
