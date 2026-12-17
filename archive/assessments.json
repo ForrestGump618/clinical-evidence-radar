@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T17:41:06Z",
+"updated_at": "2026-12-17T17:51:38Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -17352,6 +17352,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T17:41:06Z"
+}
+},
+"cedb56e03f84": {
+"hash": "695bf38f250a0d34",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT：Kennedy 给予卫生部门员工节假日额外休假",
+"summary_zh": "美国卫生与公众服务部（HHS）部长 Robert F. Kennedy Jr. 通过内部邮件宣布，员工在圣诞与新年期间获得额外三天假期，理由是感谢其“奉献”。该报道属于关于人事与机构福利的新闻，不含任何临床研究设计、人群或疗效结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "这是人事福利新闻，不存在可判读的临床结果或推荐方向；题干虽标为 research，但实质为政策/机构新闻。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 4,
+"evidence_value_reason_zh": "没有研究设计、样本、结局或统计分析，不对任何临床问题提供证据；作为卫生政策背景线索的参考价值也有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "人事休假安排不构成对疾病预防、治疗或指南的任何新增循证依据。",
+"key_points": [
+"HHS 员工在圣诞至新年期间获得三天额外假期",
+"该决定由 HHS 部长 Kennedy 通过内部邮件宣布",
+"仅涉及人事与机构福利，无临床或流行病学数据"
+],
+"limitations": [
+"本条目属于新闻或机构资讯，并非研究",
+"摘要截断（付费墙），无任何数据可核验",
+"不能作为任何临床或指南推荐的依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "并非研究，无研究设计、样本或分析方法可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无医学结局或假设检验，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "内容为员工休假安排，对患者结局与临床实践无直接影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "相较既有临床证据无任何增量"
+},
+"applicability": {
+"score": 0.0,
+"reason": "不涉及任何患者人群或临床场景"
+},
+"benefit_risk": {
+"score": 0.0,
+"reason": "与医疗干预的获益/风险无关"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T17:51:38Z"
+}
+},
+"ceeecb9f6491": {
+"hash": "c599ee8426597c8e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "作者更正：GPX4 表达与氧化还原平衡对肠道上皮内淋巴细胞稳态至关重要",
+"summary_zh": "Nature Immunology 发布一则作者更正（Author Correction），对应原论文关于 GPX4 表达与氧化还原平衡维持肠道上皮内（IEL）稳态的研究。更正条目本身未提供任何研究设计、结果或更正内容细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "更正通告未说明更正的具体内容（数据、图、作者名单或结论是否受影响），无法判断该更正是否影响原研究结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "更正条目本身不提供新数据；在不知道更正性质（笔误/图表/作者署名 vs 数据或结论变更）前，无法评估其对原证据可信度的影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "更正公告不是新增研究数据，且原研究为免疫学、氧化还原平衡的机制研究，不直接改变临床实践证据。",
+"key_points": [
+"Nature Immunology 发布关于 GPX4/氧化还原平衡与肠道 IEL 稳态论文的作者更正",
+"摘要中未列出更正的具体条目或影响范围",
+"该研究属于机制/基础方向，本身不构成临床指南证据"
+],
+"limitations": [
+"仅有更正标题，无更正内容与原文数据",
+"未提供原文的设计、样本量与效应量",
+"基础机制研究，需进一步转化验证才能影响临床实践"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "更正条目未提供研究设计或方法学信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无法从摘要素判断更正是否影响原结论的确定性"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "免疫学机制研究的更正，短期内对临床实践几乎无直接影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "更正本身只涉及记录准确性，不构成新增证据"
+},
+"applicability": {
+"score": null,
+"reason": "更正未描述原研究人群（多为小鼠/细胞），适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预，无法评估获益/风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T17:51:38Z"
+}
+},
+"ce72c310208b": {
+"hash": "198f06a2f5ec474a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "出版商更正：在抗体介导预防试验中预防性给予广谱中和抗体 VRC01 会筛选出感染后的罕见 HIV 逃逸突变",
+"summary_zh": "Nature Microbiology 发布一则出版商更正（Publisher Correction），对应原论文关于 Antibody-Mediated Prevention（AMP）试验中预防性使用广谱中和抗体 VRC01 后出现罕见 HIV 逃逸突变的分析。更正条目本身未提供试验数据或更正细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "出版商更正通常涉及排版或元数据，但摘要未说明更正内容，无法判断原结论（VRC01 筛选逃逸突变）是否受影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 9,
+"evidence_value_reason_zh": "本条目只是更正公告，不含原始 AMP 试验的样本、基因型/逃逸突变频率或保护效力数据；不能据此评估 VRC01 的获益风险。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "更正公告未新增任何试验数据，原 AMP 试验结果先前已发表，条目本身不改变循证证据库。",
+"key_points": [
+"Nature Microbiology 发布 AMP 试验相关 VRC01 逃逸突变论文的出版商更正",
+"摘要中未说明更正的具体内容或影响",
+"更正不等于新增疗效或安全性数据"
+],
+"limitations": [
+"仅有更正标题，无原文数据与更正细节",
+"未提供 AMP 试验人群、逃逸突变率或保护效力数值",
+"VRC01 目前不属于临床常规 HIV 预防手段，临床适用性需更多证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "更正条目未提供研究设计或统计方法信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无法判断更正是否影响原结论的确定性"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "虽涉及 HIV 预防关键试验，但更正条目本身对临床决策无直接影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅为文献记录更正，相较既有 AMP 试验证据无增量"
+},
+"applicability": {
+"score": null,
+"reason": "未描述人群或给药方案，无法评估适用人群"
+},
+"benefit_risk": {
+"score": null,
+"reason": "更正无干预与安全性数据，无法评估获益/风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T17:51:38Z"
+}
+},
+"ce079110ef41": {
+"hash": "bbdbdbf5edf586b7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "锌指蛋白 469（ZNF469）缺失减轻小鼠炎症与纤维化",
+"summary_zh": "该研究发表于 Nature Communications。作者在小鼠中显示，敲除 ZNF469 可减轻肝脏与肾脏纤维化；髓系细胞参与了 ZNF469 对炎症细胞募集和肝纤维化的调控作用。结果提示 ZNF469 是炎症-纤维化轴上的潜在机制靶点，但尚有临床转化空间。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了清晰的方向性结论（缺失 ZNF469 减轻小鼠肝/肾纤维化，髓系细胞介导），但未报告效应量、样本量或统计学细节。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属于纯临床前小鼠机制研究，样本与效应量不可见，缺乏人体数据；对临床实践和指南的直接影响有限，仅提供靶点假说。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究为纤维化领域新增了一个机制性靶点线索（ZNF469-髓系细胞轴），可能影响后续转化研究的方向，但不构成临床治疗证据的新增。",
+"key_points": [
+"小鼠模型中 ZNF469 缺失减轻肝与肾纤维化",
+"作用机制涉及髓系细胞介导的炎症细胞募集",
+"提示 ZNF469 可能成为抗纤维化的潜在靶点"
+],
+"limitations": [
+"仅基于小鼠模型，尚未在人体中验证",
+"摘要未提供样本量、效应量与统计学指标",
+"机制研究与人类纤维化疾病的因果关联尚不明确"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 38.0,
+"reason": "采用了基因敲除小鼠模型和肝/肾纤维化终点，但摘要没有给出样本量、对照设置或盲法信息"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "临床前动物实验，结论确定性受限，不能外推到人体"
+},
+"clinical_impact": {
+"score": 18.0,
+"reason": "目前只是早期靶点发现，短期内难以改变临床实践或指南"
+},
+"incremental_value": {
+"score": 32.0,
+"reason": "为纤维化机制增添新靶点假说，但尚未与现有治疗证据形成比较"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适用人群仅限于动物模型（小鼠），与患者人群的适用性较远"
+},
+"benefit_risk": {
+"score": 25.0,
+"reason": "无干预性治疗数据，缺乏人体安全性信息，获益/风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T17:51:38Z"
 }
 }
 }
