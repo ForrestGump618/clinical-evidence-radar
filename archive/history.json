@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T20:10:21Z",
+ "updated_at": "2026-12-17T20:20:20Z",
  "items": {
+  "ce798abad1e1": {
+   "title": "Merck and Moderna’s vaccine is working. The next hurdle is making enough of it",
+   "title_zh": "Merck与Moderna的疫苗有效，下一个难关是扩大产能",
+   "item_type": "drug_news",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-17T20:14:15Z",
+   "first_seen_at": "2026-12-17T20:20:20Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/",
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce8bb5f5592f": {
    "title": "Made Scientific Establishes Princeton Campus with 45,000 Sq. Ft. Expansion for Commercial Cell Therapy",
    "title_zh": "Made Scientific 在普林斯顿建立园区，扩建45,000平方英尺以支持商业化细胞治疗",
@@ -5106,6 +5122,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "ce76d565a75d": {
+   "title": "Gelsolin counteracts ER stress-driven inflammatory circuits in psoriasis-like dermatitis",
+   "title_zh": "Gelsolin 可抑制银屑病样皮炎中 ER 应激驱动的炎症回路",
+   "item_type": "research",
+   "specialty_id": "dermatology",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-17T20:20:20Z",
+   "organization": "eLife",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://elifesciences.org/articles/109970",
+   "evidence_value_score": 34,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce7619905562": {
    "title": "Co-administration Study of an Investigational Live-Attenuated Respiratory Syncytial Virus Vaccine in Infants and Toddlers",
    "title_zh": "研究性减毒活呼吸道合胞病毒（RSV）疫苗在婴幼儿中联合接种的研究（VAD00016）",
@@ -7398,7 +7430,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "immunology",
+   "specialty_id": "nephrology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",

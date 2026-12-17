@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-17T20:11:05Z",
+"updated_at": "2026-12-17T20:20:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -18889,6 +18889,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-17T20:11:05Z"
+}
+},
+"ce798abad1e1": {
+"hash": "83189cba9f247c0c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Merck与Moderna的疫苗有效，下一个难关是扩大产能",
+"summary_zh": "Endpoints News 报道称，该疫苗“正在发挥作用”，但核心内容描述的是 Moderna 位于 Marlborough 约20万平方英尺生产基地的 mRNA 生产设施布局与产能问题。文中没有给出临床试验终点、疗效数据或监管审批细节，属于产业/制造端的二手资讯。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "标题中的“is working”没有具体研究或数据支撑；摘要只描述生产基地的物理空间与设备，没有说明疗效指标、人群、随访或产能数字，因此无法判断任何临床结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "材料为药企/产业新闻，内容是产能与厂房描述，并非同行评议的临床研究报告；既没有原始数据，也没有设计信息，因此不构成可用于评估疗效的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条目提供的是生产与供应链信息，相对于既有标准治疗或既往疗效证据，没有新增任何临床证据；其“疫苗有效”的说法既没有与原始试验数据关联起来，也没有与已公开的III期数据对照，因此不应视为新增证据。",
+"key_points": [
+"该条目为 Endpoints News 的产业报道，重点是 mRNA 疫苗的产能扩建与生产布局",
+"摘要没有提供任何疗效、安全性数据或监管审批状态",
+"不能把“is working”这一新闻表述当作疗效结论或处方依据"
+],
+"limitations": [
+"仅有新闻与厂房描述，摘要被截断，没有试验设计、样本或终点",
+"没有说明所指疫苗的适应症、对照与统计结果",
+"属于二手线索，需要回溯原始注册号/同行评议全文后才可评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "不适用：该条目不是研究报告，未描述任何研究设计与方法"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "没有任何数值结果或统计信息，疗效主张停留在转述层面"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "产能议题可能影响可及性，但不改变疗效判断或临床决策依据"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅提供制造扩张的产业信息，对临床证据链没有增量"
+},
+"applicability": {
+"score": null,
+"reason": "未知：未指明适应症、目标人群或 Supply 覆盖范围"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未知：没有安全性或风险数据可供权衡"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T20:20:36Z"
+}
+},
+"ce76d565a75d": {
+"hash": "4078449f9c4682ec",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Gelsolin 可抑制银屑病样皮炎中 ER 应激驱动的炎症回路",
+"summary_zh": "eLife 的这项小鼠研究显示：咪喹莫特（IMQ）在树突状细胞中诱导 ER–线粒体接触位点（MAMs）、ER 应激与 UPR，经非依赖 TLR7/MyD88 的途径增强 IL-23；同时升高胞质 Ca²⁺、激活 NLRP3 并释放 mtDNA，与角质形成细胞来源的 mBD14 共同经 TLR9 刺激 pDC，形成正反馈炎症循环。作者鉴定 Gelsolin 为直接结合 IMQ 的蛋白，其缺失会放大 ER 应激、UPR 与氧化应激，并且它在人银屑病皮损中表达降低。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "该机制性发现在小鼠和体外模型中陈述明确、通路链条清晰；但没有临床终点、治疗干预的剂量与效果，而且 Gelsolin 作为“内在保护因子”的结论主要来自动物模型，其临床可转化性不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "这是经过同行评议的基础机制研究，方法学表述清晰，但证据来源为小鼠银屑病样模型与体外细胞（人皮损仅涉及表达水平描述），没有干预性人体数据，也没有 Gelsolin 相关治疗或生物标志物验证，因此属于早期探索性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对于银屑病的标准治疗与既有临床证据，该研究没有新增疗效证据；但它在机制层面提出 MAM–UPR 这一连接细胞器应激与细胞间炎症网络的环节，并把 Gelsolin 列为直接结合 IMQ 的蛋白，这是新的病理生理线索，其临床增量有待验证。",
+"key_points": [
+"IMQ 通过 ER–线粒体接触位点/UPR 与 TLR7-MyD88 并行汇聚来增强 IL-23，提示非经典炎症驱动路径",
+"mtDNA 与角质形成细胞 mBD14 经 TLR9 协同刺激 pDC，构成正反馈环路",
+"Gelsolin 在小鼠中作为内源性 ER 应激“刹车”，在银屑病人皮损中表达降低——属于潜在靶点或标志物线索，并非疗法证据"
+],
+"limitations": [
+"证据仅来自 IMQ 小鼠模型与体外细胞，IMQ 模型本身不能完全代表人类银屑病病理",
+"未提供治疗性干预实验（如 Gelsolin 补充、基因干预）的效应量与剂量数据",
+"人源证据仅限皮损表达差异的描述性观察，没有因果或预后关联分析"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 58.0,
+"reason": "同行评议期刊、机制链条完整，包含敲除、氧化应激与焦亡相关指标；但主要是动物与体外模型，缺乏人体因果验证"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "机制结论在小鼠模型与体外模型中可重复性未知，缺少独立队列与人体干预验证"
+},
+"clinical_impact": {
+"score": 18.0,
+"reason": "没有临床终点或治疗干预数据，短期内不改变银屑病诊疗实践"
+},
+"incremental_value": {
+"score": 48.0,
+"reason": "MAM–UPR 连接细胞器应激与 pDC 正反馈回路，且鉴定出 Gelsolin 这一新结合蛋白，对病理机制有增量价值"
+},
+"applicability": {
+"score": 15.0,
+"reason": "尚无对应药物、剂量或适用人群；Gelsolin 是否可作为标志物或靶点仍未验证"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未知：研究未评估任何治疗性干预，缺乏获益与风险数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-17T20:20:36Z"
 }
 }
 }
