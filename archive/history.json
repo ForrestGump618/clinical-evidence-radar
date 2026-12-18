@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T10:50:16Z",
+ "updated_at": "2026-12-18T11:10:34Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -33,6 +33,38 @@
    "evidence_value_score": 18,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce1522523a06": {
+   "title": "Enveda CEO on Anthropic partnership, using AI in IND filing",
+   "title_zh": "Enveda CEO谈与Anthropic合作：用AI协助撰写IND申报资料",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T11:00:02Z",
+   "first_seen_at": "2026-12-18T11:10:34Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce027f706ab2": {
+   "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
+   "title_zh": "从特许权使用费到临床收益：三项试验读出或将重塑Genmab的未来",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T11:00:00Z",
+   "first_seen_at": "2026-12-18T11:10:34Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/from-royalties-to-clinical-riches-how-3-trial-readouts-may-have-reshaped-g/886139/",
+   "evidence_value_score": 20,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ceca33fbf354": {
    "title": "Foxconn and Rakuten Medical Partner on AI-Powered 3D Treatment Planning Software for Photoimmunotherapy for Head and Neck Cancer",

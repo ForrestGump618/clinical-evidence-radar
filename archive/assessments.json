@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T10:50:36Z",
+"updated_at": "2026-12-18T11:10:47Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -21199,6 +21199,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T10:50:36Z"
+}
+},
+"ce1522523a06": {
+"hash": "038c4db7c0ef3f97",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Enveda CEO谈与Anthropic合作：用AI协助撰写IND申报资料",
+"summary_zh": "Endpoints News报道称，一家生物技术公司公开承认在申请临床试验所需的FDA监管申报（IND）关键部分中使用人工智能辅助撰写，并与Anthropic建立合作。该报道属于企业动态与人物访谈性质，未提供任何临床试验设计、疗效或安全性数据。其价值在于反映AI在监管文档撰写环节的应用趋势，而非临床证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道主题是企业在IND撰写中使用AI的流程性事实，未涉及患者结局、对照或统计结果，无法就任何临床问题给出明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属产业资讯/访谈类二手信息，无研究设计、样本量或结局数据，无法用于评估疗效或安全性，仅能作为AI应用于药政事务的线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "AI辅助撰写IND文件不构成对现有标准治疗或既往临床证据的补充；既非原始试验数据，也非监管批准结论，不产生循证医学证据增量。",
+"key_points": [
+"报道核心是企业公开承认用AI辅助撰写IND申报的关键部分，并与Anthropic合作。",
+"未披露任何临床试验数据、监管决定细节或AI使用范围与验证方式。",
+"该信息仅反映产业流程趋势，不能作为疗效或安全性证据引用。"
+],
+"limitations": [
+"来源为产业媒体访谈报道，未经同行评议，也未经独立核实。",
+"未说明AI生成内容的验证、质量控制流程或FDA的反馈意见。",
+"无任何临床或监管结局数据，无法评估对研发效率的实际影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，不存在可评估的研究设计、盲法或统计方法。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "缺少任何可量化的结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "不涉及患者结局或治疗决策，对临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "仅提供AI用于药政文档撰写这一产业线索，不属于循证证据增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述适用疾病、人群或场景，无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何获益或风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T11:10:47Z"
+}
+},
+"ce027f706ab2": {
+"hash": "dad629b9b8d6f305",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "从特许权使用费到临床收益：三项试验读出或将重塑Genmab的未来",
+"summary_zh": "BioPharma Dive报道称，以特许权使用费收入为主的Genmab，因三项被称为“里程碑式”的研究读出而可能迎来重磅转折。报道停留在公司商业前景层面，未给出试验名称、设计、主要终点或具体疗效/安全性数据。因此无法据此判断这些读出对临床实践的意义。",
+"clarity_level": "pending",
+"clarity_reason_zh": "标题与摘要仅提示存在三项试验读出，未提供任何结果数值、终点或统计学信息，结论处于待补充状态。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "属产业财经报道，摘要无试验设计、样本量和结果数据，无法评估方法学质量与临床价值；即便底层为关键试验，本篇并未承载可核验的循证信息。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "底层三项研究若为关键注册试验，可能新增证据；但本篇报道未呈现任何数据，无法确认其是否相较既有证据带来增量，故不能将本文视为新增循证证据。",
+"key_points": [
+"Genmab收入长期以特许权使用费为主，报道称三项研究读出可能带来商业模式转变。",
+"摘要未列出试验名称、适应症、主要终点及结果，仅使用“landmark”等定性措辞。",
+"在获得完整试验报告或主要终点数据前，无法评价其对临床实践的潜在影响。"
+],
+"limitations": [
+"产业媒体报道，未经同行评议，属二手转述，非原始试验数据来源。",
+"缺少试验设计、样本量、终点定义与统计结果，无法评估偏倚风险。",
+"未提及安全性信号与获益-风险信息，无法支持任何临床判断。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述研究设计、对照设置或分析方法，方法学质量无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性未知。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "若底层为关键试验可能影响相关适应症实践，但报道本身无数据支撑，影响不确定。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "提及三项读出可能构成增量，但缺乏可核验内容，增量无法确认。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适应症、人群或治疗线数，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T11:10:47Z"
 }
 }
 }
