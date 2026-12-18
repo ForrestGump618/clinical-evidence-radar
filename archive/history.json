@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T16:20:15Z",
+ "updated_at": "2026-12-18T16:40:17Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -10241,6 +10241,22 @@
    "evidence_value_score": 70,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
+  },
+  "cea1679e8885": {
+   "title": "American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline.",
+   "title_zh": "美国癫痫学会（AES）/神经外科医师大会（CNS）癫痫外科临床实践指南",
+   "item_type": "guideline",
+   "specialty_id": "neurology",
+   "published_at": "2026-10-26T00:00:00Z",
+   "first_seen_at": "2026-12-18T16:40:17Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "42929804",
+   "doi": "10.1227/neu.0000000000004254",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42929804/",
+   "evidence_value_score": 80,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ce8c14680fe7": {
    "title": "[How to support the mental health of older employees? Identification of psychosocial hazards and recommended directions for employer interventions].",

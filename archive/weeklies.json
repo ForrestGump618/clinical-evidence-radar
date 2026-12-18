@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:20:15Z",
+ "updated_at": "2026-12-18T16:40:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:20:15Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 664 条；从当前候选池保留的 664 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T16:40:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 665 条；从当前候选池保留的 665 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 664,
-    "total_items": 664,
+    "new_items": 665,
+    "total_items": 665,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
     "sources_total": 112,
-    "sources_ok": 110
+    "sources_ok": 111
    },
    "sections": [
     {
@@ -154,16 +154,16 @@
        "tags": []
       },
       {
-       "id": "ce49885712d0",
-       "title": "成人1型糖尿病管理：ADA与EASD 2026更新共识报告",
-       "original_title": "The management of type 1 diabetes in adults. The updated 2026 consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
-       "summary": "该2026版共识在2021版基础上更新，重点是将新技术（含胰岛素输注与监测技术）整合入成人1型糖尿病管理，并纳入延迟3期1型糖尿病发病的干预、长期并发症筛查以及肥胖与心血管危险因素管理。心理社会照护与糖尿病自我管理教育及支持（DSMES）仍为核心要素。报告按ACCORD规范制定，并与ADA《Standards of Care》保持一致。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/42747450/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce49885712d0",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce49885712d0.html",
-       "source_name": "PubMed · 权威机构指南",
-       "venue": "Diabetologia",
-       "published_at": "2026-09-16T00:00:00Z",
+       "id": "cea1679e8885",
+       "title": "美国癫痫学会（AES）/神经外科医师大会（CNS）癫痫外科临床实践指南",
+       "original_title": "American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline.",
+       "summary": "该指南由美国癫痫学会（AES）与神经外科医师大会（CNS）联合发布，更新2003年美国神经病学学会实践参数，聚焦成人及儿童癫痫的外科治疗。指南采用GRADE方法系统综述证据，涵盖颞叶内侧癫痫、新皮质癫痫的切除手术、下丘脑错构瘤切除/离断及发育性癫痫性脑病中的胼胝体切开，并纳入癫痫发作、生活质量、死亡、不良事件和言语记忆等关键结局。指南未涉及神经刺激治疗，摘要未列出具体推荐条目及强度。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42929804/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea1679e8885",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea1679e8885.html",
+       "source_name": "PubMed · 最新临床指南",
+       "venue": "Neurosurgery",
+       "published_at": "2026-10-26T00:00:00Z",
        "group": "临床指南与共识",
        "type": "guideline",
        "score": 88.5,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 15.1,
+     "heat": 15.0,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 10.9,
+     "heat": 10.8,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -797,6 +797,7 @@
    "cea114b2097f",
    "cea13d717072",
    "cea13f22c136",
+   "cea1679e8885",
    "cea1de9312e0",
    "cea1fa185e12",
    "cea260440921",
@@ -12316,6 +12317,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cea1679e8885",
+    "title": "美国癫痫学会（AES）/神经外科医师大会（CNS）癫痫外科临床实践指南",
+    "original_title": "American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline.",
+    "summary": "该指南由美国癫痫学会（AES）与神经外科医师大会（CNS）联合发布，更新2003年美国神经病学学会实践参数，聚焦成人及儿童癫痫的外科治疗。指南采用GRADE方法系统综述证据，涵盖颞叶内侧癫痫、新皮质癫痫的切除手术、下丘脑错构瘤切除/离断及发育性癫痫性脑病中的胼胝体切开，并纳入癫痫发作、生活质量、死亡、不良事件和言语记忆等关键结局。指南未涉及神经刺激治疗，摘要未列出具体推荐条目及强度。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42929804/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea1679e8885",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea1679e8885.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "Neurosurgery",
+    "published_at": "2026-10-26T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 88.5,
+    "score_label": "高证据价值",
     "tags": []
    }
   ]
