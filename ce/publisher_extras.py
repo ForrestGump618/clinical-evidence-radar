@@ -340,6 +340,18 @@ def _week_info(now: datetime, cfg: dict[str, Any]) -> tuple[str, datetime, datet
     return week_id, start_dt, end_dt, local_now
 
 
+def _intake_dt(item: dict[str, Any]) -> datetime | None:
+    """The week an item belongs to is determined only by when it was first collected.
+
+    A valid first_seen_at always wins, even when the publication date falls in another week;
+    published_at is only a fallback for legacy records with no collection timestamp.
+    This prevents boundary items from being counted in two weeks and prevents older items
+    from leaking into a new week.
+    """
+    first = _parse_dt(item.get("first_seen_at") or item.get("first_seen"))
+    return first if first is not None else _parse_dt(item.get("published_at"))
+
+
 def _weekly_record(site_key: str, site_url: str, item: dict[str, Any]) -> dict[str, Any]:
     app_url, static_url = _item_urls(site_url, item)
     published = _parse_dt(item.get("published_at") or item.get("first_seen_at"))
@@ -401,6 +413,52 @@ def _build_weekly(site_key: str, site_url: str, items: list[dict[str, Any]], met
     site = SITE_META[site_key]
     domain_text = "学科与证据类型" if site_key == "clinical" else "研究方向"
     overview = f"{start_date} 至 {end_date}，新增公开记录 {len(week_items)} 条；周报从 {len(period)} 条本周候选中精选 {len(records)} 条，覆盖 {len(sections)} 个{domain_text}，整理 {len(events)} 个多来源事件。"
+    return {"schema": "weekly-report-v1", "site": site_key, "site_name": site["name"], "site_en": site["en"], "week_id": week_id, "year": local_now.isocalendar().year, "week_number": local_now.isocalendar().week, "title": f"{site['weekly_title']} · {week_id}", "date_range": f"{start_date} — {end_date}", "start_date": start_date, "end_date": end_date, "generated_at": _iso(now), "overview": overview, "stats": stats, "sections": sections, "events": events, "config": {k: cfg[k] for k in WEEKLY_DEFAULTS}}
+
+
+def _report_from_pool(site_key: str, site_url: str, items: list[dict[str, Any]], meta: dict[str, Any], now: datetime, hot: dict[str, Any] | None, cfg: dict[str, Any], week_id: str, start_dt: datetime, week_end: datetime, pool: dict[str, dict[str, Any]], new_count: int) -> dict[str, Any]:
+    """Build the current week's report from the accumulated weekly pool (not only the latest snapshot)."""
+    _, _, _, local_now = _week_info(now, cfg)
+    ranked = sorted(pool.values(), key=lambda r: (float(r.get("score") or 0), r.get("published_at") or "", r.get("id") or ""), reverse=True)
+    selected: list[dict[str, Any]] = []
+    group_counts: dict[str, int] = {}
+    for rec in ranked:
+        group = str(rec.get("group") or "其他")
+        if group_counts.get(group, 0) >= int(cfg["max_per_group"]):
+            continue
+        selected.append(rec)
+        group_counts[group] = group_counts.get(group, 0) + 1
+        if len(selected) >= int(cfg["max_items"]):
+            break
+    groups: dict[str, list[dict[str, Any]]] = {}
+    for rec in selected:
+        groups.setdefault(str(rec.get("group") or "其他"), []).append(rec)
+    order = list(CLINICAL_GROUPS.values()) + ["新药、监管与解读"] if site_key == "clinical" else []
+    if site_key == "clinical":
+        group_keys = [g for g in order if g in groups] + [g for g in groups if g not in order]
+    else:
+        group_keys = sorted(groups, key=lambda g: (-len(groups[g]), g))
+    sections = [{"name": name, "items": groups[name]} for name in group_keys]
+    events = []
+    if cfg.get("include_events") and hot:
+        for c in (hot.get("clusters") or []):
+            if len(events) >= int(cfg["max_events"]):
+                break
+            first_at = _parse_dt(c.get("first_at"))
+            latest_at = _parse_dt(c.get("latest_at"))
+            # Only events observed inside this weekly window; never carry last week's hot clusters over.
+            if not ((first_at and start_dt <= first_at < week_end) or (latest_at and start_dt <= latest_at < week_end)):
+                continue
+            rep = str(c.get("representative_id") or "")
+            app_url, static_url = _item_urls(site_url, {"id": rep}) if rep else ("", "")
+            events.append({"event_id": c.get("event_id") or c.get("id") or "", "title": _clean(c.get("title") or "", 180), "summary": _clean(c.get("summary") or "", 240), "heat": c.get("heat"), "importance": c.get("importance"), "participant_count": c.get("participant_count"), "update_count": c.get("update_count") or 0, "app_url": app_url, "static_url": static_url, "url": c.get("representative_url") or ""})
+    sources = meta.get("source_health") if isinstance(meta.get("source_health"), list) else []
+    start_date = start_dt.date().isoformat()
+    end_date = (week_end - timedelta(days=1)).date().isoformat()
+    stats = {"new_items": max(int(new_count), len(pool)), "total_items": len(items), "selected_items": len(selected), "groups": len(sections), "events": len(events), "sources_total": len(sources), "sources_ok": sum(1 for s in sources if isinstance(s, dict) and s.get("status") == "ok")}
+    site = SITE_META[site_key]
+    domain_text = "学科与证据类型" if site_key == "clinical" else "研究方向"
+    overview = f"{start_date} 至 {end_date}，本周收录 {stats['new_items']} 条；周报从累计收录的 {len(pool)} 条候选中精选 {len(selected)} 条，覆盖 {len(sections)} 个{domain_text}，整理 {len(events)} 个多来源事件。"
     return {"schema": "weekly-report-v1", "site": site_key, "site_name": site["name"], "site_en": site["en"], "week_id": week_id, "year": local_now.isocalendar().year, "week_number": local_now.isocalendar().week, "title": f"{site['weekly_title']} · {week_id}", "date_range": f"{start_date} — {end_date}", "start_date": start_date, "end_date": end_date, "generated_at": _iso(now), "overview": overview, "stats": stats, "sections": sections, "events": events, "config": {k: cfg[k] for k in WEEKLY_DEFAULTS}}
 
 
@@ -485,23 +543,57 @@ def publish_extras(*, site_key: str, dist_dir: Path, site_url: str, items: list[
     # 2) Weekly report with independent config + persisted archive.
     cfg = _load_weekly_config()
     reports: dict[str, Any] = {}
+    old_state: dict[str, Any] | None = None
     archive_path = (archive_dir / "weeklies.json") if archive_dir is not None else None
     if archive_path is not None:
         try:
             old_archive = json.loads(archive_path.read_text(encoding="utf-8"))
             if isinstance(old_archive, dict) and isinstance(old_archive.get("reports"), dict):
                 reports.update(old_archive["reports"])
+            if isinstance(old_archive, dict) and isinstance(old_archive.get("state"), dict):
+                old_state = old_archive["state"]
         except (OSError, ValueError):
             pass
     weekly_summary: dict[str, Any] = {"enabled": cfg["enabled"], "generated": False}
     if cfg["enabled"]:
-        report = _build_weekly(site_key, site_url, items, meta, now, hot, cfg)
+        week_id, start_dt, _, _ = _week_info(now, cfg)
+        week_end = start_dt + timedelta(days=7)
+        pool: dict[str, dict[str, Any]] = {}
+        seen: set[str] = set()
+        baseline_new = 0
+        if isinstance(old_state, dict) and old_state.get("week_id") == week_id:
+            for rec in old_state.get("pool") or []:
+                if isinstance(rec, dict) and rec.get("id"):
+                    pool[str(rec["id"])] = rec
+            seen = {str(x) for x in (old_state.get("seen_ids") or [])}
+        elif week_id in reports:
+            # Migration from archive v1: preserve the selected snapshot before accumulating new items.
+            prev = reports[week_id]
+            for sec in prev.get("sections") or []:
+                for rec in sec.get("items") or []:
+                    if isinstance(rec, dict) and rec.get("id"):
+                        pool[str(rec["id"])] = rec
+                        seen.add(str(rec["id"]))
+            baseline_new = int((prev.get("stats") or {}).get("new_items") or 0)
+        # Cross-week boundary rule: assignment uses intake time (first_seen_at, else published_at)
+        # only. Items from another week neither leak into this week nor move out of their original week.
+        for item in items:
+            intake = _intake_dt(item)
+            if intake is None or not (start_dt <= intake < week_end):
+                continue
+            iid = str(item.get("id") or "")
+            if not iid:
+                continue
+            pool[iid] = _weekly_record(site_key, site_url, item)
+            seen.add(iid)
+        report = _report_from_pool(site_key, site_url, items, meta, now, hot, cfg, week_id, start_dt, week_end, pool, max(len(seen), baseline_new))
         reports[report["week_id"]] = report
         ordered = [reports[k] for k in sorted(reports.keys(), reverse=True)][:26]
         reports = {r["week_id"]: r for r in ordered}
         if archive_path is not None:
             archive_path.parent.mkdir(parents=True, exist_ok=True)
-            archive_path.write_text(json.dumps({"schema": "weekly-archive-v1", "updated_at": _iso(now), "reports": reports}, ensure_ascii=False, indent=1), encoding="utf-8")
+            archive_state = {"schema": "weekly-archive-v2", "updated_at": _iso(now), "reports": reports, "state": {"week_id": week_id, "seen_ids": sorted(seen), "pool": list(pool.values())}}
+            archive_path.write_text(json.dumps(archive_state, ensure_ascii=False, indent=1), encoding="utf-8")
         data_weekly = dist_dir / "data" / "weekly"
         data_weekly.mkdir(parents=True, exist_ok=True)
         for r in ordered:

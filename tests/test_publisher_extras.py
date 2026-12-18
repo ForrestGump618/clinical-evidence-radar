@@ -31,7 +31,7 @@ class PublisherExtrasTests(unittest.TestCase):
             root = Path(td)
             archive = root / "archive"
             meta = {"source_health": [{"status": "ok"}, {"status": "pending"}]}
-            hot = {"clusters": [{"event_id": "evt-test", "title": "Alpha 试验多来源更新", "summary": "多来源报道", "heat": 18.7, "importance": 86, "participant_count": 2, "update_count": 1, "representative_id": "cealpha1"}]}
+            hot = {"clusters": [{"event_id": "evt-test", "title": "Alpha 试验多来源更新", "summary": "多来源报道", "heat": 18.7, "importance": 86, "participant_count": 2, "update_count": 1, "representative_id": "cealpha1", "first_at": "2026-12-15T00:00:00Z", "latest_at": "2026-12-16T00:00:00Z"}]}
             now1 = datetime(2026, 12, 18, 4, tzinfo=timezone.utc)
             items = self._items(now1)
             out1 = root / "dist1"
@@ -83,6 +83,70 @@ class PublisherExtrasTests(unittest.TestCase):
         cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
         for key in ("enabled", "timezone_offset_hours", "lookback_days", "max_items", "max_per_group", "max_events", "include_events"):
             self.assertIn(key, cfg)
+
+    def test_cross_week_intake_uses_first_seen_and_accumulates_within_week(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            archive = root / "archive"
+            now1 = datetime(2026, 12, 18, 4, tzinfo=timezone.utc)  # 2026-12-18 12:00 +08, W51
+            w51 = "2026-12-18T02:00:00Z"
+            w50 = "2026-12-11T02:00:00Z"
+
+            def make(iid, title, first_seen, published, score=70):
+                return {"id": iid, "title": title, "url": f"https://example.org/{iid}", "item_type": "research",
+                        "source_name": "Journal", "first_seen_at": first_seen, "published_at": published,
+                        "assessment": {"status": "ai", "title_zh": title, "summary_zh": title, "evidence_value_score": score, "evidence_value_level": "moderate"}}
+
+            def run(now, items, out_name, hot=None):
+                out = root / out_name
+                (out / "data").mkdir(parents=True)
+                publish_extras(site_key="clinical", dist_dir=out, site_url="https://example.org/radar/", items=items, meta={}, now=now, hot=hot, archive_dir=archive, write_feed=True)
+                return out
+
+            # A is first collected in W51 although published in W52; B was collected in W50 although published in W51;
+            # C was first collected in W51 although published in W50. Only A and C belong to W51.
+            a = make("alpha", "Alpha W51 intake", w51, "2026-12-21T02:00:00Z", 92)
+            b = make("beta", "Beta W50 intake", w50, "2026-12-15T02:00:00Z", 95)
+            c = make("gamma", "Gamma W51 intake", w51, w50, 78)
+            old_hot = {"clusters": [{"event_id": "evt-old", "title": "Last week's event", "summary": "old", "heat": 20, "importance": 80, "participant_count": 2, "first_at": "2026-12-12T02:00:00Z", "latest_at": "2026-12-13T02:00:00Z", "representative_id": "beta"}]}
+            out1 = run(now1, [a, b, c], "dist1", old_hot)
+            r1 = json.loads((out1 / "data/weekly.json").read_text(encoding="utf-8"))["report"]
+            self.assertEqual(r1["week_id"], "2026-W51")
+            ids1 = {it["id"] for sec in r1["sections"] for it in sec["items"]}
+            self.assertEqual(ids1, {"alpha", "gamma"})
+            self.assertEqual(r1["stats"]["new_items"], 2)
+            self.assertEqual(r1["events"], [])  # W50 hot event must not leak into W51.
+
+            # Same week, next refresh: gamma disappeared from the bounded snapshot, delta is newly collected.
+            d = make("delta", "Delta W51 intake", "2026-12-18T05:00:00Z", "2026-12-18T05:00:00Z", 80)
+            out2 = run(now1 + timedelta(hours=2), [a, d], "dist2")
+            r2 = json.loads((out2 / "data/weekly.json").read_text(encoding="utf-8"))["report"]
+            ids2 = {it["id"] for sec in r2["sections"] for it in sec["items"]}
+            self.assertEqual(ids2, {"alpha", "gamma", "delta"})
+            self.assertEqual(r2["stats"]["new_items"], 3)
+            state = json.loads((archive / "weeklies.json").read_text(encoding="utf-8"))
+            self.assertEqual(state["schema"], "weekly-archive-v2")
+            self.assertEqual(state["state"]["week_id"], "2026-W51")
+            self.assertEqual({x["id"] for x in state["state"]["pool"]}, {"alpha", "gamma", "delta"})
+
+            # New week: only items first collected in W52 enter W52; old W51 archive stays frozen.
+            now2 = now1 + timedelta(days=7)
+            e = make("epsilon", "Epsilon W52 intake", "2026-12-21T03:00:00Z", "2026-12-10T02:00:00Z", 88)
+            w51_hot = {"clusters": [{"event_id": "evt-w51", "title": "W51 event on Monday window", "summary": "old", "heat": 19, "importance": 82, "participant_count": 2, "first_at": "2026-12-18T01:00:00Z", "latest_at": "2026-12-20T15:00:00Z", "representative_id": "alpha"}]}
+            out3 = run(now2, [a, b, c, d, e], "dist3", w51_hot)
+            idx = json.loads((out3 / "data/weekly/index.json").read_text(encoding="utf-8"))
+            self.assertEqual([w["week_id"] for w in idx["weeks"]], ["2026-W52", "2026-W51"])
+            r3 = json.loads((out3 / "data/weekly.json").read_text(encoding="utf-8"))["report"]
+            ids3 = {it["id"] for sec in r3["sections"] for it in sec["items"]}
+            self.assertEqual(ids3, {"epsilon"})
+            self.assertEqual(r3["stats"]["new_items"], 1)
+            self.assertEqual(r3["events"], [])
+            archived51 = json.loads((out3 / "data/weekly/2026-W51.json").read_text(encoding="utf-8"))
+            ids51 = {it["id"] for sec in archived51["sections"] for it in sec["items"]}
+            self.assertEqual(ids51, {"alpha", "gamma", "delta"})
+            state2 = json.loads((archive / "weeklies.json").read_text(encoding="utf-8"))
+            self.assertEqual(state2["state"]["week_id"], "2026-W52")
+            self.assertEqual({x["id"] for x in state2["state"]["pool"]}, {"epsilon"})
 
 
 if __name__ == "__main__":
