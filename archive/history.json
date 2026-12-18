@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T12:30:37Z",
+ "updated_at": "2026-12-18T12:40:24Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -32,6 +32,22 @@
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce87b6534348": {
+   "title": "HiRO Congratulates BPGbio on Advancing BPM31510 Toward Registrational Development in Glioblastoma",
+   "title_zh": "HiRO祝贺BPGbio推进BPM31510在胶质母细胞瘤中进入注册性开发",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T12:30:00Z",
+   "first_seen_at": "2026-12-18T12:40:24Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/hiro-congratulates-bpgbio-on-advancing-bpm31510-toward-registrational-development-in-glioblastoma-302971453.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ce4eb450c23c": {

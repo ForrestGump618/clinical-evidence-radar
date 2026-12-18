@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T12:30:46Z",
+"updated_at": "2026-12-18T12:40:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -21474,6 +21474,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T12:30:46Z"
+}
+},
+"ce87b6534348": {
+"hash": "aa990dd3fed5d296",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HiRO祝贺BPGbio推进BPM31510在胶质母细胞瘤中进入注册性开发",
+"summary_zh": "这是一则CRO（HiRO）发布的产业新闻稿，内容为祝贺BPGbio筹备BPM31510（一种线粒体靶向研究性治疗）在胶质母细胞瘤中的随机3期队列，以推进注册性开发。稿件未披露样本量、终点、时间表或任何疗效/安全性数据，仅为企业与合同研究组织的合作/进度公告。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有'准备随机3期队列'的计划性表述，没有任何结果、样本量、终点定义或时间节点，无法判断疗效与安全性结论，属于信息待定状态。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "产业新闻稿性质的二手线索，非同行评议原始报告，未提供任何可评估的数据（无样本量、对照、终点、结果），不能作为循证证据使用；仅提示未来可能有一项3期随机试验开展。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "公告本身未新增任何疗效或安全性证据，只是研发进度/组织合作信息；相对于胶质母细胞瘤既有标准治疗证据无实质增量。",
+"key_points": [
+"HiRO与BPGbio的CRO合作公告，称正筹备BPM31510在胶质母细胞瘤的随机3期（注册性）队列。",
+"BPM31510被描述为线粒体靶向的研究性治疗（非获批药物）。",
+"未披露任何疗效/安全性数据、样本量、终点或时间表。"
+],
+"limitations": [
+"企业/CRO新闻稿，无同行评议全文与原始数据支持，存在宣传性倾向。",
+"缺少试验注册号、样本量、对照组、主要终点与统计分析计划等关键要素。",
+"未提供安全性信息，无法评估获益-风险。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "稿件仅称'随机3期队列'，未提供随机化方式、盲法、对照设置、终点与样本量，方法学无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "仅为进入注册性开发的计划公告，对当前胶质母细胞瘤临床实践无即时影响。"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "相较现有胶质母细胞瘤治疗证据无新增数据，仅提示未来研究方向。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群（初治/复发、分子分型）、联合方案、给药方式与研究中心分布均未披露，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与不良事件数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T12:40:35Z"
 }
 }
 }
