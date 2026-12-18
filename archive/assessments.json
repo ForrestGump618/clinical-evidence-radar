@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T18:50:39Z",
+"updated_at": "2026-12-18T19:31:41Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -25485,6 +25485,391 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T18:50:39Z"
+}
+},
+"ced7366df977": {
+"hash": "e934480be34e7b2f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "首次抗蛇毒血清给药后住院时长的相关因素及蛇咬伤患者简易风险评分：569例回顾性队列研究",
+"summary_zh": "该单中心回顾性队列纳入2012–2024年569例蛇咬伤患者，评估入院血小板计数（连续变量）与临床变量对首次抗蛇毒血清给药后住院时间延长的影响。较低的血小板计数和蛇咬伤严重程度评分（SSS≥8）与住院时间延长独立相关；研究者构建了0–4分简易床旁评分（表观AUC 0.817），将患者分为4个风险组，住院时间延长率从2.8%升至40.7%。全模型的表观AUC为0.861，经1000次bootstrap重抽样内部验证后校正AUC为0.840，但该研究尚无外部验证。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要关联和AUC已明确报告，但研究属于单中心回顾性设计，评分仅为探索性床旁工具，且摘要结尾提示外部验证尚未完成，因此实践层面的明确性有限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "这是一项预后模型开发研究：样本量适中，使用了Gamma/惩罚最大似然回归和bootstrap内部验证，表观AUC与乐观校正AUC差距较小（0.861/0.840）；但缺少外部验证、事件定义和阈值均为事后设定，因此属于增量证据，尚未达到改变指南推荐的强度。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究新增了“入院血小板计数连续变量+SSS”作为住院时间延长的早期预测因子，以及可床旁操作的简易风险分层工具；但该证据属于预后模型开发的早期证据，需外部验证后才能影响临床实践。",
+"key_points": [
+"在569例蛇咬伤队列中，研究得出入院较低血小板计数与SSS≥8是住院时间延长的独立相关因素。",
+"简易0–4分评分表观AUC为0.817，风险组住院时间延长率从2.8%升至40.7%。",
+"全模型表观AUC为0.861，经bootstrap内部验证后为0.840；外部验证缺失。"
+],
+"limitations": [
+"单中心回顾性设计，选择偏倚与残余混杂（例如就诊延迟、抗蛇毒血清剂量和伤情分类）难以排除。",
+"无外部验证，且报告的是表观AUC；仅做了内部bootstrap校正。",
+"摘要显示以血液毒性蛇咬伤为主，血小板阈值≤200×10⁹/L来自事后数据驱动，普遍适用性未明。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "回顾性队列研究结合惩罚回归和bootstrap内部验证，方法较规范；但无外部验证、未见盲法或缺失数据处理细节，且摘要被截断。"
+},
+"certainty_of_evidence": {
+"score": 42.0,
+"reason": "观察性设计、单中心、无外部验证，对因果和预测性能的确定性有限；关联结论仅为统计学相关。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "若能外部验证，或可用于急诊资源分配与观察分层，但当前暂无指南可采纳，临床影响不确定。"
+},
+"incremental_value": {
+"score": 52.0,
+"reason": "相对依赖SSS的既有评估，增加了连续血小板计数信息和无需计算的分层工具，属中等增量。"
+},
+"applicability": {
+"score": 48.0,
+"reason": "摘要显示以血液毒性蛇咬伤的蛇种为主，其他地区和蛇种（神经毒性）是否适用待验证。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "简易评分无明显直接风险，潜在获益是优化监测与床位资源配置；风险主要是误分类导致低估高危患者。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T19:31:22Z"
+}
+},
+"ced4bb0602ce": {
+"hash": "c1590b2dcf69699f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "重新吸引男性进入HIV照护：IDEaL试验的启示",
+"summary_zh": "这是一篇由IDEaL试验研究者与他人撰写的观点（Perspective）文章，讨论抗逆转录病毒治疗（ART）在何处提供可能不如如何接待求诊男性重要。作者主张以咨询为起点、按需升级支持，并规划服务转介，可能在资金紧张时改善男性参与照护。文章本身不含新的原始数据，是对试验结果的解读与项目学建议。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "观点在方向上明确，但属于对试验的叙述性解读，缺少效应量、研究设计和人群细节，实践可操作性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "这是观点文章，不是原始研究；本文未提供IDEaL试验的设计细节、样本量和效应量，只能作为项目实施的二手线索，不能作为新增疗效证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "本文是对已发表IDEaL试验的评论与解读，本身不产生新数据；新的循证证据应来自该试验的原始报告。",
+"key_points": [
+"观点认为男性重新参与HIV照护更取决于服务接待方式，而非ART发放地点。",
+"提出以咨询起步、按需升级支持和规划服务转介的策略。",
+"文章不含原始数据，属于对试验结果的政策与项目学讨论。"
+],
+"limitations": [
+"为观点文章，非原始研究，无方法学与效应量信息。",
+"IDEaL试验本身的人群、干预细节与主要终点均未在本文呈现。",
+"结论受撒哈拉以南非洲男性HIV照护语境限制，外推需谨慎。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "观点、评论类文章，无研究设计、无对照、无统计分析。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅有作者对试验的解读与建议，缺乏可直接核验的数据。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "主要为项目设计与服务流程建议，对个体临床决策影响有限。"
+},
+"incremental_value": {
+"score": 28.0,
+"reason": "观点提示意义存在，但相对原始试验报告无独立证据增量。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用于HIV项目设计与男性求诊流程，但缺少人群与实施条件细节。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "建议以低成本咨询为主要策略、按需升级支持，潜在风险较低，但本文未评估风险与获益。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T19:31:22Z"
+}
+},
+"ce876fcf7189": {
+"hash": "3f8b77790c23254c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SARS-CoV-2 M和N蛋白的演化平衡病毒颗粒组装与免疫逃逸",
+"summary_zh": "研究使用缺失M蛋白的SARS-CoV-2复制子系统，独立于病毒RNA复制评估瞬时转染的M蛋白变异对病毒颗粒产生的影响。结果显示，M蛋白变异虽削弱颗粒组装，却增强了先天免疫拮抗功能，而组装缺陷可被演化出的N蛋白变异补救。作者认为这体现了SARS-CoV-2不同病毒蛋白间协同演化，对靶向组装环节的治疗策略具有提示意义。",
+"clarity_level": "clear",
+"clarity_reason_zh": "体外复制子体系的研究结果表述清晰，包括M变异导致组装下降、免疫拮抗增强，以及N变异补救组装；但仅反映机制，而非临床疗效结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 25,
+"evidence_value_reason_zh": "这是基础病毒学、细胞层面的机制研究，属临床前证据；对疫苗、抗病毒药物或临床决策没有直接证据支持，但对病毒演化机制有补充价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该研究新增机制性认识（M与N的演化权衡），但并非患者结局或干预效应的循证医学证据，不构成临床实践或指南层面的新增证据。",
+"key_points": [
+"M蛋白演化变异导致颗粒组装效率下降，但先天免疫拮抗能力增强。",
+"演化出的N蛋白变异可弥补M变异造成的组装缺陷。",
+"使用缺失M的复制子系统，将组装过程与RNA复制解耦评估。"
+],
+"limitations": [
+"体外复制子系统与瞬时转染体系，可能不完全反映真实感染中的蛋白表达水平与动力学。",
+"无动物模型或临床样本数据，不能直接推断人群免疫逃逸或传播力变化。",
+"对潜在治疗策略的提示属于推测，尚未验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "复制子系统设计合理，可分离组装与复制，但为体外实验，缺乏体内验证与完整的定量细节。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "机制性结论在体外条件下较一致，但向体内或人群层面外推的确定性低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "不涉及患者结局或干预效应，对临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "补充M–N协同演化机制认识，但对既有临床证据体系增量有限。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "不能直接转化为人群层面的诊断、预防或治疗措施。"
+},
+"benefit_risk": {
+"score": 20.0,
+"reason": "无临床获益或风险数据可评估；仅提示靶向组装策略的理论价值。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T19:31:22Z"
+}
+},
+"ce845774f4fe": {
+"hash": "a7e6dae78ebb4ed1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "cfDNA片段组动力学机制建模揭示其与免疫治疗进展的关联",
+"summary_zh": "研究构建机制模型，联合描述血浆cfDNA短片段（75–...）与长片段的生成、断裂与清除动力学，并拟合接受免疫治疗患者的纵向数据。模型刻画了包括治疗起始时的cfDNA峰值在内的复杂模式，显示短片段脱落速率约为长片段的7.4倍，且患者间动力学参数差异很大。基于6周数据得出的“短片段释放增强或清除减少”参数与无进展生存期显著相关（HR 1.6，95%CI 1.2–2.1，p=0.001）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "统计关联（HR及CI）和模型结论有明确报告，但模型结构细节、队列样本量与终点定义未完整呈现，属探索性生物标志物发现。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "该研究为基于既有队列的回顾性、模型驱动的生物标志物探索分析，样本量和校准信息不明，没有前瞻验证；虽有关联性HR，但不足以支持临床应用或改变治疗决策。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "研究提出了新的cfDNA片段组动力学参数，作为免疫治疗耐药的潜在无创监测指标，属新增探索性假设生成证据，但未经独立验证。",
+"key_points": [
+"机制模型能刻画cfDNA片段动力学，包括治疗起始时的cfDNA峰值。",
+"短片段脱落速率约为长片段的7.4倍，患者间动力学参数变异大。",
+"6周模型参数与PFS相关（HR 1.6，95%CI 1.2–2.1，p=0.001）。"
+],
+"limitations": [
+"回顾性、模型驱动的探索性分析，样本量与人群构成在摘要中不完整。",
+"模型参数与PFS关联为单队列观察性结果，缺乏独立外部验证与前瞻性临床试验。",
+"摘要文本存在截断（如片段长度区间定义不完整），细节不足以评估模型拟合优度与校准。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "机制建模结合纵向数据是合理方法，但为回顾性单队列分析，缺少外部验证与充分报告细节。"
+},
+"certainty_of_evidence": {
+"score": 38.0,
+"reason": "HR存在统计学显著性，但模型衍生参数、样本量与混杂控制不明，确定性有限。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "有潜力的非侵入性耐药监测方向，但当前不能用于治疗调整，需前瞻验证。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "相对于单纯cfDNA总量或片段组描述性指标，动力学参数提供了新的机制性标志物假设。"
+},
+"applicability": {
+"score": 32.0,
+"reason": "依赖特定的采样时间点（6周）、建模流程与检测平台，跨中心推广可行性尚未证明。"
+},
+"benefit_risk": {
+"score": 38.0,
+"reason": "液体活检本身风险低，潜在获益是早期识别进展风险；但假阳性或参数不稳定可能导致误判，尚未量化。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T19:31:22Z"
+}
+},
+"ce658b1b101e": {
+"hash": "4516384f993b1f72",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "用于评估黄热病疫苗免疫力的快速高通量检测：支持“消除黄热病流行（EYE）”策略",
+"summary_zh": "该研究开发了一种基于Asibi株E蛋白和5A中和抗体的竞争性ELISA（YFV-NAA），用于高通量定量YFV-17D疫苗诱导的中和抗体。在87份接种者血清中以PRNT为金标准验证，灵敏度72.4%（55/76）、特异度100%（11/11）、总体一致率75.9%，PPV 100%、NPV仅34.4%。属检测方法学开发与初步验证，尚不能替代PRNT用于个体判定。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "检测性能指标及其95%CI报告具体明确，但NPV仅34.4%、灵敏度约72%，以及“在高通量筛查中具体如何使用该检测（替代、补充还是初筛）”的定位仍需明确，摘要也被截断。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "这是小样本（n=87，其中阴性仅11份）、单一实验室的诊断准确性初步验证，对照PRNT设计合理，但阴性组样本极少导致特异度CI很宽（71.5%-100%），且无独立外部队列验证，属早期方法学证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "它新增的是检测工具学证据，而不是疫苗保护效力或标准治疗的临床证据；其能否替代PRNT或大规模筛查中的增补价值（可支持EYE策略的血清学监测）目前尚未在独立人群验证。",
+"key_points": [
+"基于E蛋白-5A抗体的竞争ELISA可实现高通量检测，弥补PRNT操作繁重、耗时的缺口。",
+"对照PRNT：灵敏度72.4%、特异度100%、一致率75.9%，PPV 100%但NPV仅34.4%。",
+"定位为辅助或初筛工具，不能据此排除易感个体。"
+],
+"limitations": [
+"样本量小、阴性例数仅11份，特异度与NPV估计极不稳定，且摘要中被截断。",
+"未报告重复性/批间差、不同疫苗批次或不同人群的外部队列验证。",
+"尚未说明如何将结果整合到免疫监测或个体免疫判定流程中。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "以PRNT为金标准做诊断准确性比较并报告95%CI，方向正确；但样本量小、阴性例数少、单中心、无外部验证，且摘要不完整。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "NPV 34.4%且特异度CI宽至71.5%-100%，提示假阴性风险与估计精度不足，尚难形成稳定结论。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "可作为血清学调查或大规模筛查的辅助工具，但灵敏度与NPV不足以支持个体免疫状态判定。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "针对PRNT通量瓶颈的未满足需求，提供了一种新方法，但相对现有金标准的比较增益仅初步。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "面向EYE策略下的大规模免疫监测场景，但适用人群、疫苗株差异与现场环境中的性能有待验证。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "仅需血清样本，无干预风险；主要风险在于假阴性可能导致对易感者的错误判定。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T19:31:41Z"
+}
+},
+"ce60662101f9": {
+"hash": "2927e7e97a6e4817",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "伪狂犬病毒UL8通过网状自噬稳定FAM134B以支持病毒复制",
+"summary_zh": "该机制研究显示，伪狂犬病毒（PRV）解旋酶-引发酶复合体组分UL8结合FAM134B的reticulon同源结构域，削弱TRIM21–FAM134B结合并减缓其蛋白酶体降解，从而增强网状自噬、促进复制；UL8 E665/P673位点突变病毒在体内外表现减弱。属基础病毒学/兽医学前临床研究，无人体临床结论。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "分子-细胞层面的机制以及小鼠模型的表型描述比较具体（如突变病毒96 hpi组织病毒载量降低、首次瘙痒时间延后），但没有临床转换结论，且48 hpi局部病毒载量组间无统计学差异。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "该研究通过在体和体外实验以及突变体对照，为PRV与ER质量控制途径的互作提供了可靠机制证据，但研究对象是猪疱疹病毒，且为实验结果，尚不能直接转化为人类诊疗或公共卫生循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "它新增的是病毒复制机制与潜在靶点知识，未涉及任何既有标准治疗的疗效比较或临床终点，因此不构成严格意义上的循证医学实践增量；对未来的抗病毒或减毒策略仅有间接提示作用。",
+"key_points": [
+"UL8结合FAM134B并抑制TRIM21介导的泛素化降解，特异性依赖K247与UL8的E665/P673残基。",
+"FAM134B缺失会削弱PRV进入细胞后的复制；LIR突变则无法充分恢复复制。",
+"UL8突变病毒在小鼠中96 hpi组织病毒载量下降、首发瘙痒延迟。"
+],
+"limitations": [
+"为动物/细胞水平的基础机制研究，不能直接外推人类疾病或临床决策。",
+"研究仅基于摘要，未提供具体效应量与统计细节，48 hpi病毒载量未见显著差异。",
+"PRV为人畜共患病原体，但本研究没有评估对人畜共患传播风险的公共卫生影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "使用多突变体（E665G/P673G、K247R、LIR突变）与在体和体内互证，逻辑链较完整；但仅有摘要，无法评估重复性、样本量与统计控制。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "机制验证较充分，但体内表型证据有限且部分时间点无统计学差异，摘要未给出定量效应。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "尚未涉及临床终点、人体试验或现有诊疗方案的比较，对当前临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为PRV利用ER网状自噬提供新机制线索，但属于知识增量而非临床循证增量。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "主要适用于兽医病毒学与抗病毒靶点研究，对人用医疗策略的适用性尚未验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究未评估任何临床干预的获益或风险，该维度未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T19:31:41Z"
+}
+},
+"ce584572019e": {
+"hash": "dceece6b80269b4f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "体力活动热量当量（PACE）标签对消费者热饮自动售货机交易的影响：一项阶梯楔形整群随机试验",
+"summary_zh": "该研究在大学校园公共建筑的热饮自动售货机上实施PACE（体力活动热量当量）标签的阶梯楔形整群随机试验，8个序列、共34周，主要终点为每笔热饮交易的平均卡路里。可见摘要未呈现主要终点的效应估计，无法判断干预是否有效。",
+"clarity_level": "pending",
+"clarity_reason_zh": "试验设计、随机化与主要终点描述清晰，但所提供摘要中止于方法学段落，未报告主要或次要结局结果，因此对结果明确性无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 24,
+"evidence_value_reason_zh": "阶梯楔形整群随机设计本身具有较高方法学等级、可支撑因果推断；但所提供材料未给出任何效应估计、置信区间或统计显著性的结果，无法据此评估其循证价值，暂按信息不足处理。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若结果完整且显示可测量的购买热量下降，将是对现有营养标签证据（已知效应较小）的重要增量；但在未见结果数据前，无法判断其是否新增证据。",
+"key_points": [
+"阶梯楔形整群随机设计，8个序列、34周，干预期最长24周，主要终点为每笔热饮交易平均卡路里。",
+"预先设定按建筑类型、售货机数量、基线摩卡交易量进行亚组分析。",
+"所提供摘要未包含结果，因此暂不能得出疗效结论。"
+],
+"limitations": [
+"可见摘要被截断，缺少主要终点的估计值与其可信区间。",
+"研究场景为校园自动售货机，向其他人群与场所的外推受限。",
+"摘要中未说明对交易量、总能量购买或替代效应的评估细节。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 78.0,
+"reason": "阶梯楔形整群随机、混合效应线性回归、预设亚组分析，设计与分析计划较为严谨（摘要可见部分以内）。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "摘要未见任何效应量与置信区间，结果确定性无法评估，需待完整全文。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告效应量，无法判断对能量摄入或公共卫生实践的影响程度。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "PACE标签可能解决传统卡路里标签“难理解”的问题，属于有意义的增量假设，但需结果验证。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "干预为标签，成本低、易实施；但研究限于大学校园售货机，适用于一般公共政策前需更多场景复制。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "信息型干预整体风险低；潜在风险包括补偿性消费或对标签的误解，摘要未提供相关数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T19:31:41Z"
 }
 }
 }
