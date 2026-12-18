@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T13:22:09Z",
+"updated_at": "2026-12-18T13:41:43Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -22739,6 +22739,440 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T13:22:09Z"
+}
+},
+"cef3632c57a2": {
+"hash": "a91d0d2b23149969",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Nipocalimab治疗活动性特发性炎症性肌病（IIM）的II期研究",
+"summary_zh": "该II期随机双盲安慰剂对照研究纳入36例活动性IIM患者，主要终点为第52周达到IMACS TIS≥20且第44–52周口服泼尼松≤5 mg/日。登记结果显示Nipocalimab组达终点比例59.1%，安慰剂组36.4%，组间差为22.7%，80% CI为−3.5至45.0，p=0.282，未达到统计学显著。结果仅有数值趋势，样本量小且置信区间较宽。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "虽有登记结果数值，但主要终点差异未达统计学显著，且仅报告80% CI、置信区间跨过0，无法据此判定有效或无效。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "随机双盲安慰剂对照设计合理，但II期仅36例、主要终点为复合终点且以糖皮质激素减量作为条件，统计效能不足；属于早期探索性证据，不足以支持实践改变。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "IIM领域针对FcRn抑制剂的证据仍很有限，本研究提供了初步信号，但因未达主要终点且样本极小，尚不能视为可改变现有治疗认知的新增确证性证据。",
+"key_points": [
+"II期、随机双盲安慰剂对照，n=36例活动性IIM",
+"第52周IMACS TIS≥20且泼尼松≤5 mg/日的达标率59.1% vs 36.4%，p=0.282，80% CI −3.5至45.0",
+"提示可能存在方向性趋势，但未达统计学显著，且与糖皮质激素减量要求相互关联"
+],
+"limitations": [
+"样本量很小（n=36），统计效能不足，置信区间宽",
+"采用80% CI而非常规95% CI，且未在登记信息中给出完整的安全性/不良事件结果",
+"摘要与登记摘要仅披露主要终点概要，缺乏次要终点与亚组数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "随机双盲安慰剂对照、核心结局采用IMACS标准指标，但样本量很小且主要终点为复合条件终点，登记信息未披露完整统计假设"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "主要终点p=0.282、80% CI跨过0，效应估计高度不确定"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "若未来被更大规模试验验证，可能影响难治性IIM的激素减量策略，但目前不具备改变实践的强度"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "为该靶点在IIM中提供早期信号，但缺乏与现有免疫抑制方案的直接比较"
+},
+"applicability": {
+"score": 45.0,
+"reason": "人群为活动性IIM且需维持低剂量激素者，可外推性受严格入组条件限制"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "登记信息未展示安全性结果，仅有部分有效性数值，获益/风险无法充分评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:40:52Z"
+}
+},
+"ceee9278ffa5": {
+"hash": "ddcd34c2d0d524c6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MOR202（Felzartamab）治疗抗PLA2R抗体阳性膜性肾病（NewPLACE）II期研究",
+"summary_zh": "该II期两臂、多中心、开放标签研究纳入24例抗PLA2R抗体阳性膜性肾病患者，比较Felzartamab 5剂与2剂方案。主要终点抗PLA2R抗体水平较基线变化：5剂组−53.21%，2剂组+9.28%。未报告组间统计分析、蛋白尿/缓解率及安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有两个剂数组的抗体变化百分比数值，无对照臂、无统计分析、无肾脏硬终点或蛋白尿数据，结论方向无法确证。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "开放标签、无安慰剂对照、仅24例、以生物标志物（抗PLA2R滴度）替代终点为主，且无统计推断；只能作为假设生成性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "抗PLA2R抗体下降是已知的机制性预期（同类CD38单抗已有报道），本研究为小样本开放标签剂量对比，尚不足以构成新增的确证性证据。",
+"key_points": [
+"II期开放标签、无安慰剂对照，n=24，比较5剂与2剂Felzartamab",
+"主要终点抗PLA2R抗体较基线变化：−53.21%（5剂）vs +9.28%（2剂），未给出统计学检验",
+"缺少蛋白尿、临床缓解及安全性结果，无法判断临床获益"
+],
+"limitations": [
+"样本量小且无安慰剂/活性对照，无法排除自然波动与回归均值",
+"仅报告替代终点，无肾功能或蛋白尿缓解等临床终点",
+"未报告不良事件、输注反应或感染等安全性信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "开放标签、两臂小样本（n=24）、无安慰剂对照，登记信息中无统计分析"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "无置信区间与p值，抗体变化数值可受基线滴度与自然波动影响"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "抗PLA2R为替代/机制标志物，距临床缓解与肾功能保护仍有距离"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提供了剂量方案（5剂 vs 2剂）的机制性比较线索，属假设生成"
+},
+"applicability": {
+"score": 35.0,
+"reason": "针对抗PLA2R阳性且需免疫抑制治疗的MN患者，亚群界定明确但样本极小"
+},
+"benefit_risk": {
+"score": 25.0,
+"reason": "登记结果未披露安全性数据，风险面未知"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:40:52Z"
+}
+},
+"ced76ce1a2e9": {
+"hash": "2e9331ca5d7e9ea7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BI 1819479改善特发性肺纤维化（IPF）肺功能的II期研究",
+"summary_zh": "该II期随机双盲安慰剂对照研究纳入321例IPF患者，比较3个剂量BI 1819479与安慰剂，主要终点为52周内FVC年下降率，并按AF/非AF分层分析。结果显示各剂量组与安慰剂组的FVC下降率差异均无统计学意义（差异−44.94，p=0.4806；差异13.40，p=0.8315），方向在不同剂量与亚层间不一致。未见支持疗效的信号。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点明确且给出了两组比较的效应量与p值，阴性结论较清楚；但分层（AF/非AF）与多剂量结果方向不一致、部分置信区间很宽，细节解释仍有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "设计规范性较好（随机、双盲、安慰剂对照、3剂量、n=321、随机斜率混合模型），但主要终点未达统计学显著且缺乏一致剂量-效应关系，属于有信息量的阴性II期结果，尚不能改变实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在IPF领域提供了一个样本量适中、方法规范的阴性结果，可纠正对该靶点疗效的过高预期，属于新增的（阴性）循证信息，但非疗效性证据。",
+"key_points": [
+"II期随机双盲安慰剂对照，321例IPF，3个剂量 vs 安慰剂，主要终点为FVC年下降率",
+"AF层：安慰剂−163.03、低剂量−207.97、中剂量−149.63、高剂量−139.07（mL/年）",
+"组间差异均无统计学意义（p=0.4806与0.8315），无一致剂量-效应关系"
+],
+"limitations": [
+"主要终点为阴性，各剂量与亚层结果方向不一致",
+"仅披露主要终点概要，缺少安全性、急性加重与生活质量等数据",
+"分层（AF/非AF）导致亚组样本进一步缩小，置信区间宽"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "随机双盲安慰剂对照、多剂量、采用随机斜率与截距混合模型分析重复FVC测量，设计较规范"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "主要终点的效应量与p值明确且为阴性，但亚组与多剂量结果不一致，精确性受限"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "未显示延缓FVC下降，短期内不会影响IPF现有抗纤维化治疗选择"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "提供了该靶点的对照性阴性证据，有助于减少无效开发方向，但非正向疗效增量"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为≥40岁IPF患者（允许稳定治疗≥3个月），与临床实践人群较接近"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "疗效未获证实，且登记概要未提供安全性结果，获益/风险平衡无法判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:40:52Z"
+}
+},
+"ceb685cadf90": {
+"hash": "7e7f8446fbb15f96",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "口服CT1812治疗干性年龄相关性黄斑变性（AMD）继发地图样萎缩（GA）的II期研究",
+"summary_zh": "该II期随机双盲安慰剂对照研究原计划104周，纳入100例干性AMD继发GA患者，因申办方战略性原因提前终止。结果仅为截至末次可用测量的GA病灶面积增长率：CT1812 200 mg组0.10、安慰剂组0.14，未提供组间统计分析。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "研究因战略性原因提前终止，暴露时间被截断，仅有数值描述而无统计检验，无法判断疗效方向与显著性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "提前终止导致随访不完整、样本量未达计划，且无组间分析、无安全性数据，现有信息不足以形成任何疗效或安全性结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "提前终止的截断数据不构成可用的新增循证证据，不能与既往GA治疗证据体系相衔接。",
+"key_points": [
+"II期随机双盲安慰剂对照，计划104周，n=100，提前终止",
+"GA病灶面积增长率：200 mg组0.10 vs 安慰剂组0.14（仅截至末次可用测量）",
+"未报告组间差异的统计分析、置信区间或安全性数据"
+],
+"limitations": [
+"研究提前终止，随访时间与样本量不完整，存在截断偏倚",
+"仅有描述性数值，无p值与置信区间",
+"登记概要未提供安全性、视力与视网膜结构等关键次要结局"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "原设计为随机双盲安慰剂对照，但提前终止导致随访不完整、分析计划未完整执行"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "无统计分析、无置信区间，且数据被提前终止截断"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "未能证明GA生长延缓，对GA目前治疗（如补体抑制剂）实践无影响"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "截断数据不构成可引用的新增证据"
+},
+"applicability": {
+"score": 30.0,
+"reason": "GA继发干性AMD人群明确，但提前终止使结果外推受阻"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未披露安全性数据且研究提前终止，获益/风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:40:52Z"
+}
+},
+"cef4bb2fd045": {
+"hash": "8a9857b105af61a3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Heart to Heart International 任命前联合国官员 Sheri Ritsema-Anderson 为总裁兼首席执行官",
+"summary_zh": "该条内容是 PR Newswire 发布的机构人事任命公告，宣布 Heart to Heart International 新任总裁兼首席执行官的人选。该公告未涉及任何临床研究、疗效或安全性结果。属于企业或机构公关信息，不构成循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "该条仅有新闻稿标题，没有临床问题、结局或推荐信息，因此无法判断任何临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 2,
+"evidence_value_reason_zh": "这是人事任命类机构公告，不包含研究设计、样本、结果或指南推荐，因此循证价值为零。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "非临床研究或监管决策信息，不新增任何诊疗证据。",
+"key_points": [
+"该条是机构人事任命新闻稿，不涉及临床数据。",
+"没有研究设计、人群或结果信息。"
+],
+"limitations": [
+"该条属于产业或机构公关资讯（drug_news），不是原始研究。",
+"没有摘要和可核查数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有可评估证据。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "与临床实践无关。"
+},
+"incremental_value": {
+"score": null,
+"reason": "不提供科学增量。"
+},
+"applicability": {
+"score": null,
+"reason": "不涉及具体人群或干预，未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益/风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:41:43Z"
+}
+},
+"ced0b1096f59": {
+"hash": "d82a7dc59b2a8f01",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Endpoints News 2026 年生物科技行业年度总结：赢家与输家榜单",
+"summary_zh": "该条是 Endpoints News 的年度评论专栏，评述 2026 年生物科技行业表现，并称市场总体繁荣。此类内容属于行业评论或观点，不是原始研究或监管文件。不能把它当作疗效或安全性证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容为行业评论性综述，没有具体研究问题、终点或可量化的临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该条是媒体评论和榜单式观点，没有原始数据、方法学或同行评议全文支持。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "评论观点不构成相对于现有标准治疗的新证据。",
+"key_points": [
+"该条是行业年度评论文章，不是研究。",
+"摘要只给出市场情绪性描述，没有可核查数据。"
+],
+"limitations": [
+"属于二手评论（commentary 或 drug_news），不是同行评议研究。",
+"没有引用具体试验，或将数据与观点分开呈现。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供可评价的证据。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "行业评论，与临床决策没有直接关系。"
+},
+"incremental_value": {
+"score": null,
+"reason": "不增加科学或临床证据。"
+},
+"applicability": {
+"score": null,
+"reason": "不涉及具体人群。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:41:43Z"
+}
+},
+"cee033bfd59e": {
+"hash": "45c1d5fbe0797e9a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT News 通讯：JAMA 就“哈瓦那综合征”调查表示关切",
+"summary_zh": "该条索引为 research 类型，但实际内容只是 STAT News 的通讯摘要，提及 JAMA 对“哈瓦那综合征”调查表示关切，以及夏威夷癌症治疗可及性报道。该条没有具体研究设计、样本量或结果数据。因此不能作为临床证据使用。",
+"clarity_level": "pending",
+"clarity_reason_zh": "该条只是新闻通讯的内容介绍的片段，没有明确研究问题或结果，结论不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 4,
+"evidence_value_reason_zh": "虽然标注为 research，但实际只有新闻通讯摘要，没有研究方法、人群和结局，循证价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条是媒体通讯内容，未报告原始试验或系统评价结果。",
+"key_points": [
+"该条为 STAT 通讯片段，提及 JAMA 对哈瓦那综合征调查的关切。",
+"没有提供任何研究数据或统计结果。"
+],
+"limitations": [
+"类型标注为 research，但内容属新闻通讯，不符合原始研究形式。",
+"没有摘要细节、方法学和结果，无法判断可信度与可推广性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未呈现研究设计或方法，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "没有临床干预或结局信息。"
+},
+"incremental_value": {
+"score": null,
+"reason": "不构成新增循证证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定人群，未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益/风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:41:43Z"
+}
+},
+"ce470bc4210b": {
+"hash": "1cfbfce27f06323b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ORGANOTREAT-01：在晚期难治性结直肠癌中开展类器官指导精准治疗的前瞻性多中心干预性试验",
+"summary_zh": "npj Precision Oncology 上线了 ORGANOTREAT-01 的论文记录；该研究为前瞻性、多中心、干预性试验，在晚期难治性结直肠癌中评估类器官药敏指导的精准治疗。该条只有题名与 DOI，缺少摘要、样本量、主要终点及结果数据，因此无法判断疗效与安全性。该记录应视为研究已发表或已上线待读全文的线索。",
+"clarity_level": "pending",
+"clarity_reason_zh": "该条只有题名，没有结果与终点信息，无法判断研究结论是否明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "题名显示的前瞻性多中心干预设计具备一定方法学潜力，且类器官指导治疗属新兴方向，但该条没有摘要与结果数据，目前只能算早期、待核实的证据线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "如果全文显示类器官药敏指导优于标准经验治疗，可能为晚期难治性结直肠癌提供增量证据；但在该条所提供的信息范围内无法确认。",
+"key_points": [
+"ORGANOTREAT-01 是一个评估类器官指导精准治疗的前瞻性多中心干预性试验，研究对象为晚期难治性结直肠癌。",
+"该条只有题名与 DOI，无法评估终点、样本量与结果。",
+"研究方向属于功能性药敏检测用于用药决策的新兴领域。"
+],
+"limitations": [
+"仅提供题名和 DOI；摘要与结果数据缺失，证据价值受限。",
+"无法获知随机化、对照设置、主要终点定义和样本量，无法判断偏倚风险。",
+"尚未评估检测周期是否可及，以及类器官药敏的预测准确性和成本效益。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "题名显示是前瞻性、多中心、干预性设计，方向较好，但没有摘要，无法核实对照设置、盲法、主要终点和样本量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有报告任何结果或统计量，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效和安全性数据，无法评估对晚期难治性结直肠癌实践的潜在影响。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "类器官药敏指导选药相对于经验治疗，是潜在的新增量方向；但增量是否成立取决于未见的全文结果。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "研究对象限定为晚期难治性结直肠癌，适用范围较窄；同时无法判断类器官平台的普及性与周转时间。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有安全性或获益数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:41:43Z"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T13:20:21Z",
+ "updated_at": "2026-12-18T13:40:24Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -34,6 +34,38 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "cef4bb2fd045": {
+   "title": "Sheri Ritsema-Anderson, Former United Nations Official, Named President and CEO of Heart to Heart International",
+   "title_zh": "Heart to Heart International 任命前联合国官员 Sheri Ritsema-Anderson 为总裁兼首席执行官",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T13:38:00Z",
+   "first_seen_at": "2026-12-18T13:40:24Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/sheri-ritsema-anderson-former-united-nations-official-named-president-and-ceo-of-heart-to-heart-international-302970936.html",
+   "evidence_value_score": 2,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ced0b1096f59": {
+   "title": "The Endpoints winners and losers list: best and worst of biotech in 2026",
+   "title_zh": "Endpoints News 2026 年生物科技行业年度总结：赢家与输家榜单",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T13:30:55Z",
+   "first_seen_at": "2026-12-18T13:40:24Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cee794f59287": {
    "title": "VCU Health Identifies Patients at High Risk for Kidney Failure and Connects Them to Preemptive Living Donor Transplantation Before Needing Dialysis",
    "title_zh": "VCU Health 识别肾衰竭高危患者并在透析前衔接抢先活体供肾移植",
@@ -48,6 +80,22 @@
    "url": "https://www.prnewswire.com/news-releases/vcu-health-identifies-patients-at-high-risk-for-kidney-failure-and-connects-them-to-preemptive-living-donor-transplantation-before-needing-dialysis-302970931.html",
    "evidence_value_score": 10,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "cee033bfd59e": {
+   "title": "JAMA expresses concern over ‘Havana syndrome’ investigations",
+   "title_zh": "STAT News 通讯：JAMA 就“哈瓦那综合征”调查表示关切",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-18T13:00:55Z",
+   "first_seen_at": "2026-12-18T13:40:24Z",
+   "organization": "STAT News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.statnews.com/2026/12/18/health-news-the-strange-biological-conjectures-made-by-anthropics-ai/?utm_campaign=rss",
+   "evidence_value_score": 4,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ceceb385bc31": {
@@ -260,7 +308,7 @@
   },
   "cef3632c57a2": {
    "title": "A Study of Nipocalimab in Participants With Active Idiopathic Inflammatory Myopathies",
-   "title_zh": "",
+   "title_zh": "Nipocalimab治疗活动性特发性炎症性肌病（IIM）的II期研究",
    "item_type": "trial",
    "specialty_id": "general",
    "published_at": "2026-12-18T00:00:00Z",
@@ -270,13 +318,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05379634",
-   "evidence_value_score": 62,
-   "clarity_level": "moderate",
+   "evidence_value_score": 42,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ceee9278ffa5": {
    "title": "Efficacy, Safety and PK/PD of MOR202 in Anti-PLA2R+ Membranous Nephropathy (aMN) (NewPLACE)",
-   "title_zh": "",
+   "title_zh": "MOR202（Felzartamab）治疗抗PLA2R抗体阳性膜性肾病（NewPLACE）II期研究",
    "item_type": "trial",
    "specialty_id": "general",
    "published_at": "2026-12-18T00:00:00Z",
@@ -286,8 +334,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04733040",
-   "evidence_value_score": 62,
-   "clarity_level": "moderate",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cee9fcc1ad70": {
@@ -340,7 +388,7 @@
   },
   "ced76ce1a2e9": {
    "title": "A Study to Test Whether BI 1819479 Improves Lung Function in People With Idiopathic Pulmonary Fibrosis (IPF)",
-   "title_zh": "",
+   "title_zh": "BI 1819479改善特发性肺纤维化（IPF）肺功能的II期研究",
    "item_type": "trial",
    "specialty_id": "respiratory",
    "published_at": "2026-12-18T00:00:00Z",
@@ -350,9 +398,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06335303",
-   "evidence_value_score": 62,
+   "evidence_value_score": 48,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "cebe6fa1c035": {
    "title": "A Study of Milvexian in Participants After a Recent Acute Coronary Syndrome",
@@ -388,7 +436,7 @@
   },
   "ceb685cadf90": {
    "title": "Study to Evaluate the Efficacy and Safety of Oral CT1812 in Participants With Geographic Atrophy (GA) Secondary to Dry Age-Related Macular Degeneration (AMD).",
-   "title_zh": "",
+   "title_zh": "口服CT1812治疗干性年龄相关性黄斑变性（AMD）继发地图样萎缩（GA）的II期研究",
    "item_type": "trial",
    "specialty_id": "ophthalmology",
    "published_at": "2026-12-18T00:00:00Z",
@@ -398,9 +446,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05893537",
-   "evidence_value_score": 62,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ceab8fbe6197": {
    "title": "Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unresectable Urothelial Cancer",
@@ -640,6 +688,22 @@
    "url": "https://clinicaltrials.gov/study/NCT01868061",
    "evidence_value_score": 72,
    "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce470bc4210b": {
+   "title": "ORGANOTREAT-01: a prospective multicenter interventional trial of organoid-guided precision treatment in advanced refractory colorectal cancer",
+   "title_zh": "ORGANOTREAT-01：在晚期难治性结直肠癌中开展类器官指导精准治疗的前瞻性多中心干预性试验",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-18T00:00:00Z",
+   "first_seen_at": "2026-12-18T13:40:24Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41698-026-01831-1",
+   "evidence_value_score": 30,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce3e75cfcef9": {
@@ -1414,7 +1478,7 @@
    "title": "Observation-process features are associated with larger domain shift in sepsis mortality prediction: A cross-database evaluation using MIMIC-IV and eICU-CRD",
    "title_zh": "观察过程特征与脓毒症死亡率预测的更大域偏移相关：基于MIMIC-IV与eICU-CRD的跨数据库评估",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "surgery_critical",
    "published_at": "2026-12-17T14:00:00Z",
    "first_seen_at": "2026-12-17T19:50:26Z",
    "organization": "PLOS",
@@ -8550,7 +8614,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "nephrology",
+   "specialty_id": "immunology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
@@ -8966,7 +9030,7 @@
    "title": "Updates to the American Cancer Society prostate cancer screening guidelines",
    "title_zh": "美国癌症协会前列腺癌筛查指南更新",
    "item_type": "research",
-   "specialty_id": "oncology",
+   "specialty_id": "public_health",
    "published_at": "2026-12-01T00:00:00Z",
    "first_seen_at": "2026-12-17T05:50:16Z",
    "organization": "Nature Portfolio",
@@ -9062,7 +9126,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -9558,7 +9622,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
@@ -9974,7 +10038,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "public_health",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",
