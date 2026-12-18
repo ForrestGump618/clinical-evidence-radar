@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T07:50:24Z",
+ "updated_at": "2026-12-18T09:50:15Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -33,6 +33,54 @@
    "evidence_value_score": 18,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "cec51cc4534b": {
+   "title": "Opinion: STAT+: Patrick J. Kennedy: We must measure mental health care by whether people get better",
+   "title_zh": "观点：STAT+ Patrick J. Kennedy——我们必须以患者是否真正好转来衡量精神卫生保健",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-18T09:30:00Z",
+   "first_seen_at": "2026-12-18T09:50:15Z",
+   "organization": "STAT News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.statnews.com/2026/12/18/mental-health-care-parity-regulations-white-house-access/?utm_campaign=rss",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce53bae10bc7": {
+   "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+   "title_zh": "观点：我是一名放射科医生——把MRI上传给AI聊天机器人前请读这篇",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2026-12-18T09:30:00Z",
+   "first_seen_at": "2026-12-18T09:50:15Z",
+   "organization": "STAT News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce432352fd78": {
+   "title": "A New Shot at Breast Cancer: How Vaccines Are Moving From Concept to Clinic",
+   "title_zh": "乳腺癌疫苗新进展：从概念走向临床",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-18T08:55:27Z",
+   "first_seen_at": "2026-12-18T09:50:15Z",
+   "organization": "AACR",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.aacr.org/blog/2026/12/18/a-new-shot-at-breast-cancer-how-vaccines-are-moving-from-concept-to-clinic/",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ced27cc9d333": {
    "title": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
@@ -1264,6 +1312,38 @@
    "url": "https://www.science.org/doi/abs/10.1126/science.aee6948?af=R",
    "evidence_value_score": 28,
    "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce6b20f0bd1a": {
+   "title": "Telisotuzumab Adizutecan (Temab-A, ABBV-400), a Novel c-Met Protein–Targeting Antibody-Drug Conjugate, in Advanced Non–Small Cell Lung Cancer: Results From a Phase I Trial",
+   "title_zh": "Telisotuzumab Adizutecan（Temab-A, ABBV-400）——新型c-Met靶向抗体偶联药物用于晚期非小细胞肺癌：I期试验结果",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-17T08:00:00Z",
+   "first_seen_at": "2026-12-18T09:50:15Z",
+   "organization": "ASCO",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-00019?af=R",
+   "evidence_value_score": 22,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce5903908e98": {
+   "title": "Stereotactic Body Radiotherapy Versus Radiofrequency Ablation for Small (≤3 cm) Hepatocellular Carcinoma (STEREO): A Randomized, Noninferiority, Phase III Trial",
+   "title_zh": "立体定向体部放疗对比射频消融治疗小（≤3 cm）肝细胞癌（STEREO）：一项随机、非劣效性III期试验",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-17T08:00:00Z",
+   "first_seen_at": "2026-12-18T09:50:15Z",
+   "organization": "ASCO",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://ascopubs.org/doi/abs/10.1200/JCO-26-01003?af=R",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce0b4f35afa6": {

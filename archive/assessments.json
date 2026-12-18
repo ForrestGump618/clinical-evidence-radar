@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T07:50:40Z",
+"updated_at": "2026-12-18T09:50:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -20759,6 +20759,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T07:50:40Z"
+}
+},
+"cec51cc4534b": {
+"hash": "6dd2d8711b4dc93d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "观点：STAT+ Patrick J. Kennedy——我们必须以患者是否真正好转来衡量精神卫生保健",
+"summary_zh": "这是一篇署名评论文章，作者为《精神卫生平等与成瘾公平法》（MHPAEA）的主要起草人之一，呼吁在联邦精神卫生平等法规修订之际，把“患者是否真正好转”作为衡量标准。文中援引美国行为健康支出从2000年的409亿美元增至2021年近1400亿美元，用以说明法律实施后的投入增长。全文属政策倡导性评论，不含研究设计、对照或结局数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属观点/政策评论，提出的是价值主张与呼吁，未给出可评估的疗效或实施结果指标，且原文付费墙截断，无法判断是否有支撑数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "非原始研究、非系统评价、非指南推荐，仅为政策倡导性评论；引用的支出数据是卫生经济学背景描述，不能用于推断治疗获益。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "评论观点与既有的精神卫生平等法实施讨论重复，未提供新的临床试验或系统评价证据。",
+"key_points": [
+"呼吁以患者功能/症状改善而非仅以服务量衡量精神卫生保健质量",
+"提及MHPAEA实施后行为健康支出从409亿增至近1400亿美元（2000→2021）",
+"属政策倡导评论，非研究性证据"
+],
+"limitations": [
+"评论/观点类文章，非同行评议原始研究",
+"不含研究设计、样本量或临床结局数据",
+"原文被付费墙截断，仅可见开头段落"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性评论，无方法学可评"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何可评估的效应量或统计推断"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "讨论支付与质量衡量政策，对临床处方决策无直接影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "观点与既往政策辩论一致，未引入新数据"
+},
+"applicability": {
+"score": null,
+"reason": "面向美国支付政策环境，适用人群与场景不明确，无法评分"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T09:50:35Z"
+}
+},
+"ce53bae10bc7": {
+"hash": "936fa759a0f79430",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "观点：我是一名放射科医生——把MRI上传给AI聊天机器人前请读这篇",
+"summary_zh": "这是一篇放射科医生的署名评论，以朋友请其解读脊柱MRI为引子，讨论患者将个人影像上传至通用AI聊天机器人所涉及的风险。可见摘要被截断，除导语外没有可评估的实证内容。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属观点文章，摘要仅含场景性导语，无研究设计或结果可判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "评论类文本，无数据、无对照、无结局，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属二手评论观点，不构成新增循证医学证据。",
+"key_points": [
+"讨论患者自行将MRI上传至通用AI聊天机器人的潜在风险",
+"仅可见导语式内容，无实证数据",
+"属署名评论，非研究或指南文件"
+],
+"limitations": [
+"观点评论，非同行评议研究",
+"摘要截断，几乎无信息量",
+"未提供任何AI读片性能或安全性数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文本，无方法学可评"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或结果"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "涉及患者行为与影像数据安全，但不构成临床实践推荐"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "属一般性风险提示，无新增证据"
+},
+"applicability": {
+"score": null,
+"reason": "适用场景与人群界定不清，无法评分"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T09:50:35Z"
+}
+},
+"ce432352fd78": {
+"hash": "027821f712200771",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "乳腺癌疫苗新进展：从概念走向临床",
+"summary_zh": "AACR 的会议报道概述了2026年圣安东尼奥乳腺癌大会（SABCS 2026）上报告的乳腺癌疫苗研究，涵盖治疗性疫苗、癌前拦截性疫苗与预防性疫苗三类策略。文章为会议综述性报道，可见摘要中未列出具体试验名称、样本量或疗效数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属会议综述报道，仅描述策略分类与方向，未给出可量化的疗效/安全性结果，摘要亦被截断。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "信息来源为学术会议报告汇总，多为早期剂量/免疫原性研究，未经完整同行评议全文验证，不能支撑处方或指南层面的结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "会议早期数据可能提示方向性线索，但本条目未提供具体结果，无法确认是否构成实质新增证据。",
+"key_points": [
+"乳腺癌疫苗研究覆盖治疗、癌前拦截与预防三类应用",
+"信息来源为SABCS 2026会议报告汇总",
+"可见内容未含具体试验设计、样本量或疗效数据"
+],
+"limitations": [
+"会议报道而非同行评议全文，结果未经完整核实",
+"摘要截断，缺少关键试验结果",
+"疫苗类早期研究通常样本小、随访短"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述具体研究设计、样本量与终点，无法评分"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "会议摘要级证据，确定性低"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "早期探索阶段，短期难以改变乳腺癌临床实践"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提示乳腺癌疫苗方向存在新增研究活动，但缺乏结果支撑"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群（治疗/拦截/预防）与阶段不同，信息不足无法评分"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与免疫原性数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T09:50:35Z"
+}
+},
+"ce6b20f0bd1a": {
+"hash": "3abf8093e87952a0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Telisotuzumab Adizutecan（Temab-A, ABBV-400）——新型c-Met靶向抗体偶联药物用于晚期非小细胞肺癌：I期试验结果",
+"summary_zh": "这是《Journal of Clinical Oncology》提前在线发表的一条记录，标题提示为c-Met靶向抗体偶联药物ABBV-400在晚期非小细胞肺癌中的I期试验。当前仅可见标题与刊物信息，无摘要、剂量、缓解率或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与出版信息，无结果内容，无法判断主要终点与效应量。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "I期试验属早期剂量探索，且本条仅有题名、缺少任何结果数据，不足以评估证据价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若后续报告显示c-Met ADC在NSCLC的有效性与可控毒性，可能构成增量证据；但当前条目无法判断。",
+"key_points": [
+"研究为靶向c-Met的新型ADC（ABBV-400）在晚期NSCLC的I期试验",
+"发表于JCO提前在线版，属同行评议期刊记录",
+"当前仅可见标题，无结果数据"
+],
+"limitations": [
+"仅题名与刊物信息，缺少摘要与结果数据",
+"I期研究样本小、单臂设计为主，无法确立疗效",
+"尚无对照数据与长期安全性信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅标题可见，无法评估入组标准、剂量爬坡与终点定义"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "I期早期研究与信息缺失并存，确定性很低"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "早期研究，短期内不影响NSCLC标准治疗"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "c-Met ADC为潜在新机制，但无数据证实其增量价值"
+},
+"applicability": {
+"score": null,
+"reason": "仅知晚期NSCLC，c-Met表达状态与既往治疗线数不明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T09:50:35Z"
+}
+},
+"ce5903908e98": {
+"hash": "b9d144f2213b98f5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "立体定向体部放疗对比射频消融治疗小（≤3 cm）肝细胞癌（STEREO）：一项随机、非劣效性III期试验",
+"summary_zh": "该条目为发表在《Journal of Clinical Oncology》（Ahead of Print）的STEREO研究，题名显示其设计为随机、非劣效性III期试验，比较SBRT与RFA治疗≤3 cm小肝癌。当前仅有题名与在线优先出版状态，未提供摘要、样本量、主要终点或任何疗效/安全性结果，无法对结论作实质评估。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与出版状态，缺少摘要、结果数据与统计假设，无法判断非劣效性是否成立，也无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "研究设计（随机III期非劣效）本身具备较高潜在循证等级，但无任何结果数据、样本量或终点信息，无法据此评估其证据价值；目前仅为登记/出版线索而非可评价的证据体。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该试验若得出结果，可能补充SBRT与RFA在小肝癌中的头对头比较证据（既往多为回顾性或单臂数据），但在结果未披露前无法判断是否真正新增证据。",
+"key_points": [
+"题名提示为随机、非劣效性III期设计，比较SBRT与RFA治疗≤3 cm肝细胞癌",
+"发表于JCO在线优先出版，但条目未提供摘要与结果数据",
+"在结果披露前不能作为改变实践的处方或指南依据"
+],
+"limitations": [
+"仅有题名与出版信息，缺摘要、结果、样本量与终点定义",
+"无法评估随机化、盲法、非劣效界值、随访时长及安全性数据",
+"在线优先出版（Ahead of Print）条目内容可能尚未定稿"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅从题名可知为随机非劣效性III期设计，但随机化方法、非劣效界值、盲法、样本量与主要终点均未知，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，无法判断效应估计与置信区间，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺乏疗效与安全性结果，无法评估对SBRT/RFA临床选择的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "虽可能为SBRT对比RFA的头对头随机证据，但无结果前无法判断相较既往证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "标题限定≤3 cm肝细胞癌，但入排标准、肝功能分层与人群代表性均未提供，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与毒副反应数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T09:50:40Z"
 }
 }
 }
