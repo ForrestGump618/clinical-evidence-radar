@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T11:10:47Z",
+"updated_at": "2026-12-18T11:40:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -21309,6 +21309,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T11:10:47Z"
+}
+},
+"ce06b4b9f263": {
+"hash": "1556a2ac4d09829b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Best Sharps Disposal for Med Spas (2026)：Sharps Assure 获消费者专家认可，被认为能灵活管理锐器废物",
+"summary_zh": "这是一条由 PR Newswire 发布的产业新闻稿，内容为 Sharps Assure 被某些“消费者专家”评为医疗美容机构锐器废物处理的推荐方案。全文仅为商业宣传性描述，提及医美机构处理的注射针头、注射器等锐器废物管理需求，但未提供任何研究设计、样本量、结局指标或监管批准信息。该条目属于二手商业线索，不是临床研究或指南证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容为营销性软文，仅转述“专家认可”这一模糊表述，没有说明评价标准、评价者资质、对照产品或量化结局，因此无法判断其推荐是否有依据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属于企业或公关新闻稿，没有原始试验数据、没有同行评议、也没有监管或指南背书，不能作为循证医学证据使用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该内容只涉及锐器废物处理产品的商业宣传，不涉及患者结局或临床干预效果，不构成相对现有标准实践的新增循证证据。",
+"key_points": [
+"PR Newswire 产业新闻稿，属商业宣传性质。",
+"内容聚焦医美机构锐器废物管理产品“Sharps Assure”的推荐，无临床或安全性数据。",
+"不涉及患者结局、疗效或指南推荐。"
+],
+"limitations": [
+"仅有营销性描述，无研究设计、样本量或结局数据。",
+"未经同行评议，也未见监管批准或专业学会指南背书。",
+"“Expert Consumers”来源不明，无法评估评价方法的可靠性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "没有研究设计或方法学信息，属于新闻稿而非研究，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或可核验结论，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "该产品属于锐器处置的操作合规与职业安全工具，未报告感染率、针刺伤等临床结局，临床影响极小。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "纯商业宣传，无新增科学信息。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "锐器废物管理对所有注射操作的机构都适用，但该条材料未提供可据以选择产品的操作细节或成本效果信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供有效性或安全性数据，获益与风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T11:40:40Z"
+}
+},
+"ce25a39129a5": {
+"hash": "a695518c8426b607",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "4’-氟尿苷在体外及动物感染模型中显示对奥罗普切病毒（Oropouche virus）有强效抑制作用",
+"summary_zh": "发表于 Nature Communications 的临床前研究显示，4’-氟尿苷通过促使病毒复制过程中链终止提前发生，在体外强效抑制奥罗普切病毒（OROV）复制，并且耐药突变出现门槛较高。在动物感染模型中，该治疗实现了完全保护。该研究属于临床前（体外+动物）证据，尚无人体药代动力学、安全性和疗效数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对体外抑制机制、耐药屏障和动物模型完全保护的方向性结论表述较明确，但为作者摘要概述，未给出具体剂量、动物种属、样本量、统计学数据和安全性指标，临床转化结论仍不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "研究源于同行评议期刊且设计（体外+动物模型）逻辑合理，对无获批抗病毒药物的 OROV 具有潜在意义；但属早期临床前探索，尚无人体数据，距离影响临床实践尚远。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对于目前 OROV 缺乏特异性抗病毒治疗的现状，该研究新增了一个具有明确作用机制和较高耐药屏障的候选药物临床前证据，但新增的是基础/前临床层面的证据，而非临床实践证据。",
+"key_points": [
+"4’-氟尿苷在体外通过促进病毒复制链提前终止，抑制奥罗普切病毒复制。",
+"动物感染模型中观察到完全保护，且耐药突变出现门槛较高。",
+"研究为体外加动物模型的临床前证据，Oropouche 病毒目前缺乏获批抗病毒治疗。"
+],
+"limitations": [
+"仅有期刊摘要，具体剂量、动物模型细节、样本量与统计结果不可见。",
+"属临床前研究，缺乏人体药代动力学、安全性与有效性数据，不能外推至患者。",
+"OROV 疫情地区可及性与用药场景尚未评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "体外复制抑制、耐药筛选和动物感染模型的多层次设计，发表于同行评议期刊，但摘要未披露随机化、盲法、样本量等具体方法学细节。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "临床前模型结论方向明确，但动物保护结果能否外推至人体尚不确定，缺乏人体数据。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "尚无任何人体研究，短期内不改变临床诊疗；仅提示未来抗 OROV 药物研发方向。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "OROV 目前无获批抗病毒药物，该化合物提供了新机制候选，且显示较高耐药屏障，具有较高的早期研发增量价值。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "OROV 流行地区人群可能适用，但给药途径、成本、可及性和人群适用性，在摘要中均未涉及。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "人体获益与安全性、毒性数据完全缺失，无法评估获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T11:40:40Z"
 }
 }
 }
