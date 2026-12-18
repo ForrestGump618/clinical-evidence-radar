@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T12:50:50Z",
+"updated_at": "2026-12-18T13:12:55Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -21584,6 +21584,886 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T12:50:50Z"
+}
+},
+"ce8fac907f73": {
+"hash": "0f1adca1ed53343c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SI-6603（condoliase）治疗腰椎间盘突出症的III期研究",
+"summary_zh": "这项假手术对照的III期RCT纳入385例腰椎间盘突出症患者，主要终点为基线至第13周最严重腿部疼痛VAS变化。结果显示SI-6603组变化-37.7 mm、假手术组-39.6 mm，组间差异1.9 mm（95%CI -5.6~9.4，p=0.6212），未达优效性。该结果为阴性的假手术对照试验，对condoliase的镇痛作用提出实质性质疑。",
+"clarity_level": "clear",
+"clarity_reason_zh": "注册结果显示主要终点组间差异接近0、CI跨越无效线且p=0.62，优效性假设明确未成立，同时两组相对基线的变化幅度和95%置信区间均接近。",
+"evidence_value_level": "high",
+"evidence_value_score": 76,
+"evidence_value_reason_zh": "大样本、假手术对照、主要终点预设的III期RCT；其明确的阴性结果可直接挑战既往以开放或活性对照为主的证据基础，对临床是否采用该椎间盘内注射治疗具有较高决策价值。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究提供了此前缺少的假手术对照高质量证据，且方向与既有阳性证据相反，属于新增的、改变证据格局的结果；但仅来自注册库结果，尚待同行评议全文验证。",
+"key_points": [
+"假手术对照III期RCT，n=385，主要终点为第13周腿部疼痛VAS变化",
+"组间差异1.9 mm（95%CI -5.6~9.4，p=0.6212），未显示优效性",
+"两组疼痛自基线下降均约37–40 mm，提示非特异性效应或安慰剂/假手术效应显著"
+],
+"limitations": [
+"仅见ClinicalTrials.gov结构化结果，未见同行评议全文、统计分析计划细节与缺失数据处理方式",
+"单侧主观疼痛终点为主，随访至13周，长期结构与功能结局及复发情况不明确",
+"注册信息中未见安全性结果与合并用药/挽救治疗的完整描述"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "随机、假手术对照、样本量充足、主要终点与优效性假设预设"
+},
+"certainty_of_evidence": {
+"score": 78.0,
+"reason": "主要终点效应估计精确且CI跨越0，阴性结论稳健；但仅基于注册库结果，缺乏全文细节"
+},
+"clinical_impact": {
+"score": 70.0,
+"reason": "若阳性可支持椎间盘内注射替代手术，阴性结果直接影响该治疗的定位"
+},
+"incremental_value": {
+"score": 75.0,
+"reason": "补足了既往缺乏假手术对照的关键证据缺口"
+},
+"applicability": {
+"score": 65.0,
+"reason": "人群为腰椎间盘突出症伴腿痛患者，与目标适应人群一致，但注册信息未提供中心/地区与既往治疗史细节"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "无可证实的额外获益，注册结果未提供完整安全性数据，故获益-风险难以精确量化"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:11:21Z"
+}
+},
+"ce88016436f3": {
+"hash": "268e2ac68194274a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
+"summary_zh": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "主要终点为百分比描述，样本仅9例、CI极宽（7.49~70.07）且为单臂设计，无法判断该比例是否优于常规白光/触觉发现或是否改变肿瘤学结局。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "单臂、样本量个位数、终点为描述性百分比，属早期可行性/概念验证证据；FDA在卵巢癌与肺癌的批准不能外推至前列腺癌。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为pafolacianine在前列腺癌这一新瘤种中的首个早期信号，但样本与设计不足以确认新增临床获益证据。",
+"key_points": [
+"单臂II期，n=9，前列腺癌切除术中pafolacianine近红外成像",
+"仅NIR发现的临床显著事件比例为33.33%（95%CI 7.49~70.07）",
+"pafolacianine已获FDA批准用于卵巢癌(2021)与肺癌(2022)，前列腺癌属新探索方向但未获批"
+],
+"limitations": [
+"样本量极小（n=9），无对照臂，无法评估增量检出率与假阳性率",
+"未报告是否改变手术范围或影响生化复发等肿瘤学结局",
+"仅注册结果摘要，无完整统计方案与安全性信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "单臂、样本量个位数、终点为描述性比例，缺乏对照与盲法评估"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "置信区间极宽且无对照组，证据确定性很低"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "尚未证明额外检出病灶可改变手术决策或改善预后"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "提供新瘤种的早期可行性信号，但增量证据价值有限"
+},
+"applicability": {
+"score": 30.0,
+"reason": "单中心小样本，人群代表性差，外推性有限"
+},
+"benefit_risk": {
+"score": null,
+"reason": "注册结果未提供安全性/假阳性/额外切除的相关数据，无法评估获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:11:21Z"
+}
+},
+"ce82ca11162e": {
+"hash": "1d0ccff9b1d2c558",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "KEYNOTE-975：pembrolizumab对比安慰剂联合化疗放疗治疗食管癌的III期研究",
+"summary_zh": "III期随机对照试验纳入703例接受根治性放化疗的食管鳞癌/腺癌/胃食管结合部癌患者，评估加用pembrolizumab对比安慰剂。结果显示EFS在各PD-L1亚组均无获益：CPS≥10 HR 0.97（0.77~1.23，p=0.3994）、CPS≥1 HR 0.92（0.76~1.11，p=0.1872）、全体 HR 0.94（0.78~1.12，p=0.2385）。为明确定性为阴性的III期试验。",
+"clarity_level": "clear",
+"clarity_reason_zh": "多项主要终点（不同PD-L1阈值及全体人群的EFS）一致呈阴性，HR均接近1且CI跨越无效线、p值均远未达显著性。",
+"evidence_value_level": "high",
+"evidence_value_score": 80,
+"evidence_value_reason_zh": "703例、随机安慰剂对照的III期试验，预设多层次主要终点且结果一致阴性，可有力否决在根治性放化疗基础上加用PD-1抑制剂的假设，对指南与实践具有重要否定性影响。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究首次以III期随机对照方式检验该联合策略并给出明确阴性结果，纠正了此前由早期研究和亚组信号带来的外推预期，构成新增的决定性证据。",
+"key_points": [
+"III期、n=703、根治性放化疗±pembrolizumab，覆盖ESCC/EAC/GEJC",
+"各PD-L1阈值及全体人群EFS均无显著获益（HR 0.94~0.97，p均>0.18）",
+"中位EFS组间几乎相同（如CPS≥10：15.2 vs 14.7个月），属明确的阴性结果"
+],
+"limitations": [
+"注册库仅列出EFS相关结果，本次材料中未见OS分析与安全性数据，无法评估是否有特定亚组获益",
+"仅注册库结果，未含完整统计分析方案、放疗质控与依从性信息",
+"未见全文同行评议发表，亚组与探索性分析的解释需谨慎"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 85.0,
+"reason": "大样本随机双盲安慰剂对照III期设计，主要终点分层预设（CPS≥10、CPS≥1、全体）"
+},
+"certainty_of_evidence": {
+"score": 82.0,
+"reason": "多终点一致阴性、效应估计精确（CI上限约1.1~1.2），阴性结论较为确定；但缺OS数据"
+},
+"clinical_impact": {
+"score": 80.0,
+"reason": "可阻止在根治性放化疗中常规加用PD-1抑制剂，直接影响临床决策与在研方案布局"
+},
+"incremental_value": {
+"score": 80.0,
+"reason": "以确定性证据填补了该治疗场景中免疫联合的关键空白"
+},
+"applicability": {
+"score": 78.0,
+"reason": "人群涵盖ESCC、EAC与GEJC且接受标准放化疗，与临床实际人群相符"
+},
+"benefit_risk": {
+"score": 65.0,
+"reason": "无额外疗效获益，故任何额外免疫相关毒性均会令获益-风险转为不利；但本材料未列安全性数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:11:21Z"
+}
+},
+"ce80521d72a7": {
+"hash": "d8cd2c04275ea943",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "KVD900-302研究中的青少年遗传性血管性水肿PK亚研究（sebetralstat）",
+"summary_zh": "这是一项多中心药代动力学亚研究，针对12–17岁HAE I/II型青少年患者（n=7），在单次HAE发作时服用KVD900（sebetralstat）600 mg。结果显示Cmax 4490 ng/mL、Tmax 2.75小时、AUC0-inf 18000，为基于群体PK模型的描述性结果。该研究不含有效性终点，主要支持青少年剂量外推。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "PK参数为描述性报告且样本仅7例，无对照组与推断性统计；结果本身可读，但用于疗效或剂量结论的确定性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "小样本PK桥接亚研究，可为儿科剂量外推提供支持性数据，但无疗效终点、无对照，属于低-中等证据价值的补充性结果。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为青少年人群提供了此前缺乏的PK描述数据，但属剂量外推的支持性证据，不构成新的疗效或实践改变性证据。",
+"key_points": [
+"青少年（12–17岁）HAE I/II型患者PK亚研究，n=7，sebetralstat 600 mg",
+"Cmax 4490 ng/mL、Tmax 2.75 h、AUC0-inf 18000（群体PK模型衍生）",
+"无有效性终点，定位为儿科剂量桥接/外推依据"
+],
+"limitations": [
+"样本量极小（n=7），无对照，个体间变异与暴露-反应关系无法可靠评估",
+"安全性数据未在该亚研究中单独汇总，事件来自主研究最长2年随访的混合数据，无法归因于PK取样当次发作",
+"仅注册库结果，无完整PK方法学细节（如采样时间点、模型验证）与全文报告"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "前瞻性PK采样与群体模型分析合理，但样本量极小且为描述性设计"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "仅有少量描述性PK参数，无离散度与置信区间，确定性有限"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "不直接影响成人标准治疗，仅可能支持儿科给药剂量标注"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "填补青少年PK资料空白，属支持性增量数据"
+},
+"applicability": {
+"score": 40.0,
+"reason": "目标人群明确（12–17岁HAE I/II型），但样本量与代表性不足以支撑广泛外推"
+},
+"benefit_risk": {
+"score": null,
+"reason": "该亚研究未单独报告安全性，无法据本材料评估获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:11:21Z"
+}
+},
+"ce1c03b06174": {
+"hash": "b0ef0303f359c07b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "度伐利尤单抗（Durvalumab）联合化疗与贝伐珠单抗，序贯度伐利尤单抗+贝伐珠单抗（±奥拉帕利）维持治疗新诊断晚期卵巢癌的III期随机双盲研究",
+"summary_zh": "AstraZeneca 登记的III期随机、双盲、多中心研究，计划入组1407例新诊断晚期卵巢癌患者，评估度伐利尤单抗联合含铂标准化疗+贝伐珠单抗、随后度伐利尤单抗+贝伐珠单抗±奥拉帕利维持治疗的疗效与安全性。登记状态为“进行中、未招募”，条目标记 has_results=true，但本条目未提供任何主要终点或结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息：研究设计、干预与样本量明确，但主要终点与结果数值均未在输入中给出，无法判断疗效方向与推荐含义。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "设计为III期随机双盲多中心、样本量1407例，具备潜在高等级证据的方法学基础；但当前可见信息仅为登记摘要，未呈现任何结局数据，故不能据此评定为高层级证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在该人群中“免疫治疗+抗血管+PARP抑制剂维持”已有多项研究探索（如一线卵巢癌维持治疗领域），本登记能否新增证据取决于尚未呈现的主要终点结果，故判为不确定。",
+"key_points": [
+"III期随机双盲多中心设计，样本量1407例，人群为新诊断晚期卵巢癌",
+"干预为主线化疗+贝伐珠单抗+度伐利尤单抗，维持阶段比较加用奥拉帕利与否",
+"条目显示 has_results=true，但输入中未提供任何终点数据或结论"
+],
+"limitations": [
+"仅有ClinicalTrials.gov登记信息，无结果数值、无主要终点列表，不能形成疗效结论",
+"登记信息不等同于同行评议全文报告，偏倚风险与统计学细节未知",
+"“Active Not Recruiting”仅为招募状态，不反映疗效或安全性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 78.0,
+"reason": "注册信息显示为III期随机双盲多中心、样本量大，方法学框架较强，但缺少随机化细节、终点定义与统计分析计划。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "输入中未呈现任何结果数据，无法评估效应量与证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺少结局数据，无法判断对一线卵巢癌维持治疗实践的影响程度。"
+},
+"incremental_value": {
+"score": null,
+"reason": "是否较现有维持治疗策略具有增量价值取决于未呈现的结果，当前无法判断。"
+},
+"applicability": {
+"score": 75.0,
+"reason": "人群为初治晚期卵巢癌、干预为标准含铂化疗与贝伐珠单抗基础上加用，适用人群与临床场景界定清晰。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供有效性或安全性结果，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:21Z"
+}
+},
+"cee794f59287": {
+"hash": "25be81afbe06f179",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "VCU Health 识别肾衰竭高危患者并在透析前衔接抢先活体供肾移植",
+"summary_zh": "这是一条PR Newswire医疗新闻，介绍VCU Health通过识别肾衰竭高危患者、在其需要透析前将其转介至抢先（preemptive）活体供肾移植项目。条目仅含标题与通讯社来源，无摘要、样本量、研究设计或结局数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻标题，未说明项目内容、纳入标准、结局指标或数据来源，无法判断任何结果或推荐含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属于机构项目宣传类新闻稿，无研究设计、无对照、无结局数据，不构成可评估的临床证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "抢先活体供肾移植的可行性已有既有文献与指南讨论，本文未提供新数据，仅描述某医疗系统的服务模式，不新增循证证据。",
+"key_points": [
+"内容为医疗机构项目宣传，非研究或指南",
+"无摘要与任何结局数据",
+"抢先肾移植为既有概念，本条未提供增量数据"
+],
+"limitations": [
+"仅有标题，无摘要、研究设计与数据",
+"新闻稿属二手线索，未经同行评议",
+"不含可评估的临床终点或安全性信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供结局，无法判断对移植转介实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "描述性项目报道，无法判断相较既有证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明患者特征、地区覆盖与实施细节，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:21Z"
+}
+},
+"ceceb385bc31": {
+"hash": "46fea59389572dea",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "PADCEV（enfortumab vedotin）联合Keytruda（帕博利珠单抗）在日本获批，成为不适合顺铂的肌层浸润性膀胱癌首个围手术期治疗选择",
+"summary_zh": "PR Newswire企业新闻稿称，enfortumab vedotin联合帕博利珠单抗在日本获批用于不适合顺铂的肌层浸润性膀胱癌（MIBC）成人患者的围手术期治疗，并称其为该人群首个获批的围手术期方案。条目仅为新闻稿标题与来源，未提供支撑该批准的试验名称、样本量、疗效或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管批准这一事实表述明确（获批适应人群与方案清晰），但围手术期具体用法、疗程及支撑数据未在稿件中呈现，疗效与安全性结论无法核实。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "作为新闻稿，其价值主要在于提示监管决定；但未提供任何原始试验数据，证据强度需回溯到被引用的III期研究全文与监管审评报告，故当前条目的循证价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "日本获批通常基于已发表/已报告的围手术期III期研究（如enfortumab vedotin+帕博利珠单抗用于MIBC的全球研究），本条未报告新数据，属既有证据的监管落地报道，非新增循证证据。",
+"key_points": [
+"日本批准enfortumab vedotin+帕博利珠单抗用于不适合顺铂的MIBC围手术期治疗",
+"稿件称其为该人群首个围手术期治疗选择",
+"未提供试验名称、样本量与疗效/安全性数值"
+],
+"limitations": [
+"企业新闻稿，属二手线索，未经同行评议",
+"缺少支撑批准的试验数据与统计细节",
+"仅限日本监管情境，适用性不能直接外推至其他地区"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何试验设计信息，方法学质量无法评估。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "监管批准提示存在审评数据支持，但本条未呈现数据，无法独立判断确定性。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "若获批确如所述，将为不适合顺铂的MIBC患者提供此前缺乏的围手术期选择，对日本局部实践有一定影响。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "属既有围手术期证据的监管转化，本条未提供新增数据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群明确（不适合顺铂的MIBC成人），但局限于日本获批情境，且细节不足。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效与安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:21Z"
+}
+},
+"ce2f88322f09": {
+"hash": "8a2150c6918f16b4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Biowings Therapeutics 完成超1亿元人民币种子轮融资，以AI蛋白工程开发更优药物",
+"summary_zh": "PR Newswire新闻稿称，Biowings Therapeutics完成超过1亿元人民币种子轮融资，由启明创投领投，资金将用于推进十余个研发项目并强化AI蛋白工程能力。条目内容为融资与企业研发规划，不含任何临床前数据细节、临床研究设计或疗效结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "内容为融资公告，无研究问题、无结局指标，无法评估任何临床结果或推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "企业融资资讯既不提供临床或临床前数据，也不属于监管决定或指南推荐，不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "融资与研发平台介绍不涉及任何患者数据或结局比较，对现有标准治疗与证据体系无增量。",
+"key_points": [
+"种子轮融资超1亿元人民币，启明创投领投",
+"资金用于推进十余个研发项目与AI蛋白工程平台",
+"无任何研究设计、数据或监管信息"
+],
+"limitations": [
+"企业新闻稿，宣传性质，未经同行评议",
+"无临床前/临床数据，无法评估技术有效性",
+"研发阶段早期，距临床证据尚远"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "处于融资与早期研发阶段，对当前临床实践无影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "不含数据或监管信息，无法评估相较既有证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "无目标适应症与人群信息，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或有效性数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:21Z"
+}
+},
+"cee9fcc1ad70": {
+"hash": "9620fcc45c316151",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "比较 Ramantamig 联合 Daratumumab（Ramantamig-D）与 Daratumumab+硼替佐米+来那度胺+地塞米松（DVRd）方案治疗适合移植的新诊断多发性骨髓瘤的 III 期试验",
+"summary_zh": "ClinicalTrials.gov 登记的 III 期随机对照研究，计划入组约 1000 例适合移植的新诊断多发性骨髓瘤（NDMM）患者，比较 Ramantamig-D 与 DVRd 方案（随后接受高剂量治疗+自体干细胞移植及 Daratumumab+来那度胺维持）的疗效。登记状态为招募中，尚无结果发布，主要终点未在登记信息中列出。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，has_results=false、primary_outcomes 为空，无法对疗效或安全性给出方向性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "属于大型 III 期头对头随机对照设计，潜在证据价值高；但当前无任何结果或终点定义，尚不能构成可评价的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若未来结果显示 Ramantamig-D 优于/非劣于含移植的标准 DVRd 路径，可能新增证据；目前无数据，无法判断其相对现有标准治疗是否带来增量。",
+"key_points": [
+"III 期、计划 1000 例、适合移植的 NDMM 人群",
+"对照为 DVRd 序贯高剂量治疗+ASCT 与 DR 维持，属于当前标准路径",
+"状态为招募中，无结果与主要终点信息"
+],
+"limitations": [
+"仅有登记信息，无结果、无主要/次要终点定义",
+"未提供随机化、盲法、统计假设与入排标准细节",
+"登记发布日期为 2026-12-18（未来时间戳），需核实登记时效性与版本更新"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "III 期、大样本、设阳性对照的标准治疗臂，但登记摘要未说明随机化方式、盲法、终点定义与统计分析计划，方法学细节有限。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果发布，无法评估效应量与置信区间，确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效/安全性数据，无法判断对移植适合人群治疗路径（是否可替代含移植方案）的影响。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "新分子对比当前标准 DVRd 路径，问题具有临床意义，但在无结果前增量价值不确定。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "仅知为适合移植的 NDMM，年龄上限、体能状态、危险分层等适用边界未在登记摘要中给出。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与耐受性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:39Z"
+}
+},
+"cedced940a2e": {
+"hash": "39623e073968a9ce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Icotrokinra 治疗成人和青少年中重度活动性溃疡性结肠炎的研究方案",
+"summary_zh": "ClinicalTrials.gov 登记的 III 期研究，计划入组约 903 例成人和青少年中重度活动性溃疡性结肠炎（UC）患者，评估口服 icotrokinra 对比安慰剂的疗效、安全性和耐受性。登记状态为已启动但未招募（Active Not Recruiting），尚无结果发布，主要终点未列出。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息与安慰剂对照设计描述，has_results=false，无疗效或安全性结果可供判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "III 期安慰剂对照、样本量约 900 例，设计上具备潜在证据价值；但无结果、无终点定义，当前无法形成循证结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若未来显示口服新机制药物在 UC 诱导/维持治疗中优于安慰剂，可能补充中重度 UC 的治疗选择；目前尚无数据支持其新增证据地位。",
+"key_points": [
+"III 期、约 903 例、覆盖成人及青少年中重度活动性 UC",
+"口服给药对比安慰剂，评估疗效、安全性与耐受性",
+"状态为 Active Not Recruiting，无结果发布"
+],
+"limitations": [
+"仅有登记信息，无主要终点（如临床缓解/内镜改善）定义",
+"未提供既往生物制剂/JAK 抑制剂暴露史等关键分层信息",
+"登记日期为 2026-12-18（未来时间戳），需核实登记时效性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "III 期、安慰剂对照、样本量较大，但盲法与终点/分析计划等细节未在登记摘要中体现。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估效应量与确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效数据；对中重度 UC 治疗序列（尤其口服小分子/多肽定位）的影响无法判断。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "口服新机制在 UC 存在未满足需求，但相对现有生物制剂与小分子的增量需以结果验证。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "人群为成人和青少年中重度活动性 UC，但具体严重度阈值、合并用药与既往治疗限制未列出。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估口服药物的获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:39Z"
+}
+},
+"cebe6fa1c035": {
+"hash": "89bfb8d29cdb8620",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Milvexian 用于近期急性冠脉综合征患者的研究",
+"summary_zh": "ClinicalTrials.gov 登记的 III 期、安慰剂对照研究，入组约 14,194 例近期发生急性冠脉综合征（ACS）的患者，在标准治疗基础上评估 milvexian 是否优于安慰剂以降低主要不良心血管事件（心血管死亡、心肌梗死、缺血性卒中复合终点）。登记状态显示已完成，但未发布结果（has_results=false），主要终点未列出。",
+"clarity_level": "pending",
+"clarity_reason_zh": "研究虽已完成，但登记中无结果、无效应量，无法得出任何有效性或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 24,
+"evidence_value_reason_zh": "超大样本 III 期安慰剂对照试验在方法学上具备高潜在证据价值，但当前仅有“已完成”状态而无结果数据，按现有材料不能构成可评价证据；结论须待结果发布。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "因子 XIa 抑制是 ACS 抗栓治疗的新机制方向，若结果阳性可补充现有双联抗血小板/抗凝策略之外的证据；但结果缺失，不能计为新增证据。",
+"key_points": [
+"III 期、约 14,194 例近期 ACS 患者，安慰剂对照",
+"主要终点为心血管死亡、心肌梗死、缺血性卒中的复合 MACE",
+"登记状态为 Completed，但结果尚未公开，无法判断疗效与出血风险"
+],
+"limitations": [
+"仅有登记信息，无结果数据与主要终点定义细节",
+"状态为 Completed 但结果未发布，需通过结果数据库或正式发表获取",
+"登记日期为 2026-12-18（未来时间戳），需核实状态更新时间与结果提交情况"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "III 期、超大样本、安慰剂对照且叠加标准治疗，设计强度较高；但随机化、盲法、事件判定与统计假设未在摘要中说明。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果发布，无法评估 MACE 效应量及可信度。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "若降低 MACE 且不显著增加出血，可能影响 ACS 后抗栓策略；无数据则影响未知。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "新型抗栓（因子 XIa 抑制）机制针对的是缺血获益与出血风险的平衡问题，临床问题价值高，但需数据验证。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "人群为近期 ACS 患者且样本量大，适用性较可能广泛；但年龄、肾功能、合并抗栓方案等限制条件未列出。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺血获益与出血风险的平衡是核心问题，但登记信息中无任何安全性数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:39Z"
+}
+},
+"ceb9d9dbe9db": {
+"hash": "fc80f6d73c614d77",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Teclistamab 联合 Daratumumab 和来那度胺（Tec-DR）及 Talquetamab 联合 Daratumumab 和来那度胺（Tal-DR）治疗新诊断多发性骨髓瘤的研究",
+"summary_zh": "ClinicalTrials.gov 登记的 III 期研究，计划入组约 1590 例新诊断多发性骨髓瘤（NDMM）患者，比较 Tec-DR 与 Tal-DR 两种双特异性抗体联合方案相对于 Daratumumab+来那度胺+地塞米松（DRd）的疗效。登记状态为招募中，尚无结果，主要终点未列出。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，has_results=false、主要终点为空，无法判断两种双特异性抗体方案与 DRd 的优劣。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "III 期、约 1590 例、含标准对照臂，具备潜在高证据价值；但当前无任何结果数据，不能构成可评价的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若 Tec-DR/Tal-DR 相较 DRd 显示优效或可耐受，可能推动双特异性抗体前移至一线；当前无数据，无法判断增量证据。",
+"key_points": [
+"III 期、约 1590 例 NDMM，比较 Tec-DR 与 Tal-DR 两组",
+"对照臂为 DRd（Daratumumab+来那度胺+地塞米松）",
+"状态为招募中，无结果与终点信息"
+],
+"limitations": [
+"仅有登记信息，无结果、无主要终点（如 PFS）说明",
+"未提供是否适合移植、危险分层及既往治疗定义",
+"登记日期为 2026-12-18（未来时间戳），需核实登记时效性与方案版本"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "III 期、大样本、含标准阳性对照，但随机化、盲法、终点定义与多重性控制等细节未在登记摘要中出现。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果发布，无法评估效应量与证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无数据；对 NDMM 一线是否引入双特异性抗体组合的影响未知。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "双特异性抗体联合方案前移至一线是与当前 DRd/含移植路径对比的关键增量问题，但须以结果验证。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "仅知为 NDMM，是否限定适合/不适合移植、年龄与体能状态等边界条件未说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "Tec/Tal 类双特异性抗体涉及细胞因子释放综合征、感染及 Tal 相关黏膜/皮肤毒性等风险，但登记信息无安全性数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:39Z"
+}
+},
+"ceab8fbe6197": {
+"hash": "8fa6e5ed9b633b79",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Durvalumab联合化疗、Durvalumab+Tremelimumab联合化疗对比单纯化疗一线治疗不可切除局部晚期/转移性尿路上皮癌的III期研究",
+"summary_zh": "这是一项随机、开放标签、多中心全球III期注册研究（n=1246），在不可切除局部晚期或转移性尿路上皮癌（含肾盂、输尿管、膀胱、尿道）患者中，比较Durvalumab±Tremelimumab联合含铂双药化疗（顺铂+吉西他滨或卡铂+吉西他滨）后续Durvalumab单药维持，与单纯标准化疗的疗效和安全性。目前登记状态为Active Not Recruiting，未公布结果，也未列出主要终点。",
+"clarity_level": "pending",
+"clarity_reason_zh": "该条目仅有注册信息，无结果数据，也未列出主要终点（primary_outcomes为空），因此无法判断疗效或安全性结论是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "信息仅来自ClinicalTrials.gov注册记录，尚无任何结果；研究设计（III期、随机、开放标签、n=1246）提示其未来潜在证据级别较高，但当前不能据此形成任何循证结论或改写实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究针对一线尿路上皮癌免疫联合化疗这一已有大型III期证据的领域，未来若读出可能提供增量或验证性证据，但现阶段尚无数据，无法判断是否构成新增证据。",
+"key_points": [
+"III期随机开放标签全球研究，计划入组1246例，一线不可切除局部晚期/转移性尿路上皮癌。",
+"干预为Durvalumab±Tremelimumab联合含铂双药化疗，后续Durvalumab维持，对照为单纯标准化疗。",
+"状态为Active Not Recruiting，未公布结果，主要终点信息缺失。"
+],
+"limitations": [
+"无结果数据，条目不能用于判断疗效、安全性或获益-风险。",
+"主要终点与统计学设计未在条目中列出，无法评估终点选择（如OS/PFS）与检验效能。",
+"开放标签设计在主观终点（如PFS判定）上可能存在评价偏倚风险，需待全文/方案确认。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "分层随机、多中心、大样本III期设计属于较高方法学等级，但条目未说明盲法、终点定义与随机分层因素，且为开放标签，细节待方案核实。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法估计对临床实践的潜在影响。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "PD-1/PD-L1抑制剂联合化疗一线治疗尿路上皮癌已有大型III期证据（如同类药物研究），本研究更可能是验证性/增量证据，且尚无数据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群定义清晰（局部晚期或转移性尿路上皮癌、一线），采用全球多中心设计，适用性可能较广；但具体入排标准与地区分布未在条目中呈现。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:55Z"
+}
+},
+"ce95893f47a2": {
+"hash": "02df95b0e52d8544",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Milvexian用于急性缺血性卒中或高危短暂性脑缺血发作后患者的III期研究（LIBREXIA-STROKE）",
+"summary_zh": "这是一项对比Milvexian与安慰剂是否降低复发性缺血性卒中风险的III期研究，计划/实际入组12523例，登记状态为Completed。注册条目未公布结果，primary_outcomes为空，也无安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "研究已完成但登记条目未公布结果（has_results=false），主要终点信息缺失，因此无法给出任何疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "条目仅显示研究已完成、样本量很大，但无任何结果数据；完成状态本身不是疗效证据，也不等同于新增循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若结果读出，口服XI因子抑制剂用于卒中二级预防可能构成新机制证据；但当前仅见“已完成”状态，无法判断结果方向与是否构成新增证据。",
+"key_points": [
+"III期研究，n=12523，评估Milvexian对比安慰剂降低复发性缺血性卒中风险。",
+"状态为Completed，但病例结果未在注册条目中公布。",
+"研究背景为急性缺血性卒中或高危TIA后的二级预防。"
+],
+"limitations": [
+"无结果数据，无法评估主要终点达成情况与安全性（出血风险）。",
+"条目未列出主要终点定义与随访时长，无法评估终点适宜性。",
+"“Completed”仅表示研究结束，不能解读为阳性结果。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "III期、安慰剂对照、超大样本（>1.2万例）提示方法学质量可能较高，但条目未提供盲法、终点定义与研究方案细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未公布任何结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果数据，无法估计对卒中二级预防抗栓策略的影响。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "XI因子抑制剂为抗栓新机制，若读出可能具增量价值，但当前仅有在研/完成状态信息，增量尚不确定。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "目标人群（急性缺血性卒中/高危TIA后）常见且样本量巨大，适用性可能较广；具体入排标准与地域分布未呈现。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无任何出血/安全性事件报告，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:55Z"
+}
+},
+"ce8bb7dc2db9": {
+"hash": "77e8f18b49a4d9b5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CAR-T长期随访（LTFU）研究",
+"summary_zh": "这是一项诺华发起的CAR-T治疗患者长期随访研究（登记为III期，n=1105，状态Recruiting），按监管要求对接受过CAR-T细胞治疗的患者随访15年，以监测延迟不良事件及载体持续存在等风险。研究为被动/观察性长期安全性随访，无疗效比较，也无结果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "条目为监管要求的长期安全性随访设计，未列出具体终点与可评价结果，研究目标（安全性监测）本身清晰，但不产生疗效或比较性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "这是监管强制性的基因治疗产品长期安全性随访（监测迟发不良事件与载体持续存在），不是疗效比较试验；当前无结果，仅提供方法学与随访框架信息。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该研究的目的在于满足监管对本研究长期安全性的要求，而非针对临床决策提出新的治疗假说；其未来累积的长期安全性数据可能补充安全性证据，但当前不构成新增循证医学证据。",
+"key_points": [
+"对既往接受CAR-T细胞治疗患者进行15年长期安全性随访，监测迟发不良事件与载体持续存在。",
+"登记为III期，n=1105，状态Recruiting，无结果数据。",
+"属监管要求的长期随访，而非疗效对比研究。"
+],
+"limitations": [
+"无结果数据，不能提供任何疗效或安全性结论。",
+"LD/观察性随访设计，无对照，无法用于疗效推断。",
+"条目未列出具体安全性终点定义与数据收集方式。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "长期随访队列属监管所需的安全性监测，方法学上为无对照、非疗效比较设计，且条目未提供随访方案细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法评估对临床实践的即时影响。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "仅提供监管要求的长期安全随访框架，未来可能补充迟发不良事件数据，但当前为无结果登记信息。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "适用人群限定为既往参加过特定CAR-T方案的受治者，且为全球性随访，外推范围受原始方案入组限制。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性事件数据，无法判断获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:55Z"
+}
+},
+"ce7e7da36c1b": {
+"hash": "1bf638c50179b68d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Rilvegostomig或Pembrolizumab联合化疗一线治疗局部晚期或转移性非鳞NSCLC的全球III期研究（ARTEMIDE-Lung03）",
+"summary_zh": "ARTEMIDE-Lung03是一项全球III期研究（n=1160，Recruiting），在PD-L1表达的非鳞非小细胞肺癌患者中比较Rilvegostomig与Pembrolizumab分别联合含铂双药化疗（卡铂/顺铂+培美曲塞）一线治疗的疗效与安全性。注册条目无结果数据，也未列出主要终点。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，尚无结果与主要终点列表，无法判断任何疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "当前仅知研究为III期头对头对照设计、样本量约1160例；无结果数据，无法作为循证依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若Rilvegostomig在头对头比较中优于或非劣于Pembrolizumab，可能构成新证据；但当前无数据，无法判断其性质（优效/非劣效/无效）。",
+"key_points": [
+"头对头III期研究：Rilvegostomig对比Pembrolizumab，均联合含铂双药+培美曲塞。",
+"目标人群为PD-L1表达的非鳞NSCLC，一线局部晚期/转移性治疗，计划入组1160例。",
+"状态为Recruiting，无结果，主要终点未列出。"
+],
+"limitations": [
+"无结果数据，不能推断疗效或安全性。",
+"条目未列出主要终点（如PFS/OS与非劣效界值），无法评估检验假设与效能。",
+"具体PD-L1阈值、随机比例与对照组设置细节需见研究方案。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "大样本随机III期头对头阳性对照设计，方法学等级较高；但盲法、终点定义与非劣效界值未在条目中说明。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断对一线NSCLC免疫联合化疗格局的影响。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "对照为标准一线方案Pembrolizumab+化疗，可能提供新PD-1相关抗体增量证据，但当前结果未知且需先证明不劣于或优于既有标准。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "非鳞NSCLC伴PD-L1表达为常见且明确定义的人群，全球多中心入组提升外推性；具体入排标准未呈现。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:12:55Z"
 }
 }
 }
