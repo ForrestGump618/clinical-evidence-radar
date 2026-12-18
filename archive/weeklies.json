@@ -1,0 +1,352 @@
+{
+ "schema": "weekly-archive-v1",
+ "updated_at": "2026-12-18T04:40:19Z",
+ "reports": {
+  "2026-W51": {
+   "schema": "weekly-report-v1",
+   "site": "clinical",
+   "site_name": "临床证据雷达",
+   "site_en": "Clinical Evidence Radar",
+   "week_id": "2026-W51",
+   "year": 2026,
+   "week_number": 51,
+   "title": "临床证据周报 · 2026-W51",
+   "date_range": "2026-12-14 — 2026-12-20",
+   "start_date": "2026-12-14",
+   "end_date": "2026-12-20",
+   "generated_at": "2026-12-18T04:40:19Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 598 条；周报从 598 条本周候选中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "stats": {
+    "new_items": 598,
+    "total_items": 598,
+    "selected_items": 16,
+    "groups": 5,
+    "events": 1,
+    "sources_total": 112,
+    "sources_ok": 111
+   },
+   "sections": [
+    {
+     "name": "关键临床试验",
+     "items": [
+      {
+       "id": "ce69690adff6",
+       "title": "口服Deucrictibant软胶囊用于遗传性血管性水肿青少年和成人急性发作按需治疗的III期研究",
+       "original_title": "Study of Oral Deucrictibant Soft Capsule for On-Demand Treatment of Angioedema Attacks in Adolescents and Adults With Hereditary Angioedema",
+       "summary": "该III期、多中心、随机、双盲、安慰剂对照、两周期交叉研究在134例≥12至≤75岁1型、2型或3型遗传性血管性水肿患者中，评估口服 deucrictibant 按需治疗急性发作的疗效与安全性。主要终点为12小时内患者总体印象变化（PGI-C）评估的症状缓解起始时间，deucrictibant 20 mg组为1.28小时，安慰剂组为5.82小时，p<0.0001。结果支持口服 deucrictibant 作为按需治疗选择，但完整安全性和长期数据仍需全文确认。",
+       "url": "https://clinicaltrials.gov/study/NCT06343779",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce69690adff6",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce69690adff6.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 91.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "ce345e3af24b",
+       "title": "BTK 抑制剂 Tolebrutinib（SAR442168）治疗原发进展型多发性硬化（PPMS）的 III 期 PERSEUS 研究",
+       "original_title": "Primary Progressive Multiple Sclerosis (PPMS) Study of Bruton's Tyrosine Kinase (BTK) Inhibitor Tolebrutinib (SAR442168) (PERSEUS)",
+       "summary": "这是一项双盲、安慰剂对照的 III 期研究（n=767，已完成），主要终点是 6 个月复合确认的残疾进展（cCDP）发生时间。结果显示，tolebrutinib 60 mg 与安慰剂相比未见获益：HR 1.008（95%CI 0.809–1.257），p=0.9410，两组发生时间中位值无法实际区分。这是 PPMS 中一项明确无效的重要阴性结果，同时提示，BTK 抑制剂在不同 MS 表型中的获益并不一致。",
+       "url": "https://clinicaltrials.gov/study/NCT04458051",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce345e3af24b",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce345e3af24b.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-17T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 91.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "cef8597b5e77",
+       "title": "ALXN1720（gefurulimab）治疗成人全身型重症肌无力的III期研究",
+       "original_title": "Safety and Efficacy of ALXN1720 in Adults With Generalized Myasthenia Gravis",
+       "summary": "该III期随机双盲安慰剂对照研究纳入261例AChR抗体阳性的全身型重症肌无力成人患者，评估ALXN1720（gefurulimab）的疗效与安全性。主要终点第26周MG-ADL评分较基线变化：gefurulimab组-4.2，安慰剂组-2.6，LS均值差-1.6（95%CI -2.4至-0.8，P<0.0001），达到优效性。",
+       "url": "https://clinicaltrials.gov/study/NCT05556096",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef8597b5e77",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef8597b5e77.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 87.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "cea7f59f9cc3",
+       "title": "皮下注射Anifrolumab治疗成人系统性红斑狼疮的III期研究",
+       "original_title": "Subcutaneous Anifrolumab in Adult Patients With Systemic Lupus Erythematosus",
+       "summary": "AstraZeneca 的 III 期随机对照研究（n=367），在中重度系统性红斑狼疮成人标准治疗基础上加用皮下注射 Anifrolumab 120 mg。第 52 周 BICLA 应答率为 56.2%，安慰剂组为 37.1%，差值 19.1%（95% CI 9.0–29.2，p=0.0002）；期中分析方向一致（59.4% 对 43.9%，p=0.0211）。",
+       "url": "https://clinicaltrials.gov/study/NCT04877691",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea7f59f9cc3",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea7f59f9cc3.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 86.5,
+       "score_label": "高证据价值",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "name": "临床指南与共识",
+     "items": [
+      {
+       "id": "ce1ed53fa23a",
+       "title": "欧洲呼吸学会肺动脉高压治疗临床实践指南更新",
+       "original_title": "European Respiratory Society clinical practice guidelines update for the treatment of pulmonary arterial hypertension.",
+       "summary": "ERS工作组按GRADE方法更新肺动脉高压（PAH）治疗指南，重点讨论新靶点药物sotatercept（激活素信号抑制剂）及随访期右心导管检查（RHC）的作用。基于RCT的高确定性证据，推荐对已接受PAH药物治疗且死亡风险为中低、中高或高危的患者加用sotatercept。对于低危患者，因证据确定性低且RCT中此类患者少，未给出推荐。接受sotatercept治疗的患者应在肺动脉高压中心管理，并进行规律随访与相应检查。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42705705/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1ed53fa23a",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1ed53fa23a.html",
+       "source_name": "PubMed · 权威机构指南",
+       "venue": "The European respiratory journal",
+       "published_at": "2026-12-03T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 99.5,
+       "score_label": "可能改变实践",
+       "tags": []
+      },
+      {
+       "id": "ce80b9ddf270",
+       "title": "2型糖尿病管理，2026：美国糖尿病协会（ADA）与欧洲糖尿病研究协会（EASD）共识报告",
+       "original_title": "Management of type 2 diabetes, 2026. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
+       "summary": "ADA与EASD在2022年共识基础上系统检视此后文献，将2型糖尿病管理从以降糖为中心扩展为涵盖多种长期合并症的整体管理，强调健康生活方式（饮食、24小时活动/睡眠、避免烟草与物质使用）、心理支持与体重管理。共识倡导更早（可能自诊断起）使用SGLT2抑制剂和/或GLP-1类药物以获得器官保护；在合并心血管疾病、慢性肾脏病和心力衰竭患者中应更早考虑SGLT2抑制剂与GLP-1类联合。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42825923/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce80b9ddf270",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce80b9ddf270.html",
+       "source_name": "PubMed · 权威机构指南",
+       "venue": "Diabetologia",
+       "published_at": "2026-10-02T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 99.5,
+       "score_label": "可能改变实践",
+       "tags": []
+      },
+      {
+       "id": "ce49885712d0",
+       "title": "成人1型糖尿病管理：ADA与EASD 2026更新共识报告",
+       "original_title": "The management of type 1 diabetes in adults. The updated 2026 consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
+       "summary": "该2026版共识在2021版基础上更新，重点是将新技术（含胰岛素输注与监测技术）整合入成人1型糖尿病管理，并纳入延迟3期1型糖尿病发病的干预、长期并发症筛查以及肥胖与心血管危险因素管理。心理社会照护与糖尿病自我管理教育及支持（DSMES）仍为核心要素。报告按ACCORD规范制定，并与ADA《Standards of Care》保持一致。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42747450/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce49885712d0",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce49885712d0.html",
+       "source_name": "PubMed · 权威机构指南",
+       "venue": "Diabetologia",
+       "published_at": "2026-09-16T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 88.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "ce15f206350a",
+       "title": "ISRS-ESTRO 关于WHO 2级和3级脑膜瘤剂量递增放疗的指南：SEaSTORM 系统评价与荟萃分析",
+       "original_title": "ISRS-ESTRO guidelines on dose-escalated radiotherapy for WHO grade 2 and 3 meningiomas: the SEaSTORM systematic review and meta-analysis.",
+       "summary": "ISRS与ESTRO联合完成系统评价与荟萃分析（2978条记录，纳入20项研究；采用两轮改良Delphi流程，共17名国际多学科专家参与），评估剂量递增放疗（DE-RT，等效剂量>60 Gy）用于WHO 2级与3级脑膜瘤的疗效。汇总局部控制率为79%，3年局部控制率为77%；在8项研究中，DE-RT的局部控制率高于标准剂量放疗（79% vs 52%；3年78% vs 49%），PFS为76% vs 40%。两轮Delphi后15条陈述达成共识；在辅助与挽救治疗中，对大体病变行DE-RT获得强共识。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43181361/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce15f206350a",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce15f206350a.html",
+       "source_name": "PubMed · 权威机构指南",
+       "venue": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+       "published_at": "2026-12-13T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 86.5,
+       "score_label": "高证据价值",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "name": "研究证据",
+     "items": [
+      {
+       "id": "ceb26d6ef0c5",
+       "title": "Exagamglogene autotemcel CRISPR 基因编辑治疗重型镰状细胞病：3 期 CLIMB SCD-121 试验最终结果",
+       "original_title": "Exagamglogene autotemcel CRISPR gene editing in severe sickle cell disease: final results of the phase 3 CLIMB SCD-121 trial",
+       "summary": "Nature Medicine 在线发表的 3 期 CLIMB SCD-121 最终分析，46 例重型镰状细胞病患者接受 exagamglogene autotemcel CRISPR 基因治疗后，随访最长 7 年，显示可避免血管闭塞事件且安全性良好。该结果为 CRISPR 基因治疗在重型镰状细胞病中的持久疗效与安全性提供了较长期随访证据。",
+       "url": "https://www.nature.com/articles/s41591-026-04802-y",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb26d6ef0c5",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb26d6ef0c5.html",
+       "source_name": "Nature Medicine · Nature Portfolio",
+       "venue": "Nature Medicine · Nature Portfolio",
+       "published_at": "2026-12-15T00:00:00Z",
+       "group": "研究证据",
+       "type": "research",
+       "score": 86.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "ce995443fab0",
+       "title": "利拉鲁肽或司美格鲁肽安慰剂对照临床试验中非动脉炎性前部缺血性视神经病变（NAION）的发生率",
+       "original_title": "Non-arteritic anterior ischaemic optic neuropathy incidence in placebo-controlled clinical trials of liraglutide or semaglutide",
+       "summary": "该研究汇总了诺和诺德6个利拉鲁肽/司美格鲁肽产品在2型糖尿病和/或超重肥胖人群中完成的II–IV期随机安慰剂对照试验，共96 829人、205 777人年观察。经判定确认的NAION病例在GLP-1RA组为3例（约3例/10万人年），安慰剂组为5例（4人，约6例/10万人年），所有确诊者均至少有一项危险因素（年龄>50岁、肥胖、吸烟、血脂异常、高血压）。结果未显示GLP-1RA组NAION发生率升高，但事件数极少，摘要结论段被截断。",
+       "url": "http://bjo.bmj.com/cgi/content/short/111/1/47?rss=1",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce995443fab0",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce995443fab0.html",
+       "source_name": "British Journal of Ophthalmology recent issues",
+       "venue": "British Journal of Ophthalmology recent issues",
+       "published_at": "2026-12-16T04:14:08Z",
+       "group": "研究证据",
+       "type": "research",
+       "score": 84.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "cec4b5b7d98b",
+       "title": "腰围和腰高比与体重指数对比及78种疾病和多病共存风险：一项带重复验证的队列研究",
+       "original_title": "Waist circumference and waist-height ratio versus body mass index and the risks of 78 diseases and multimorbidity: A cohort study with replication",
+       "summary": "基于UK Biobank 495,911名成人（平均随访13.7年），采用校正多因素的Cox模型比较BMI、腰围（WC）与腰高比（WHtR）定义的肥胖与78种新发疾病、多病共存和死亡的关系，并在Whitehall队列（7,973人，随访28.6年）中重复验证。WHtR定义的肥胖关联通常最强，但按人群归因分值（PAF）比较，WC和WHtR相较BMI对死亡的PAF仅高0.18和0.19个百分点，且PAF的明显增益仅见于BMI 25–29.9人群。作者结论倾向于在人群层面BMI并未被明显超越。",
+       "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005322",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec4b5b7d98b",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec4b5b7d98b.html",
+       "source_name": "PLOS Medicine",
+       "venue": "PLOS Medicine",
+       "published_at": "2026-12-17T14:00:00Z",
+       "group": "研究证据",
+       "type": "research",
+       "score": 80.5,
+       "score_label": "高证据价值",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "name": "会议前沿",
+     "items": [
+      {
+       "id": "ce1f4a322607",
+       "title": "ASH 2026：无化疗方案在一线套细胞淋巴瘤中显示优效",
+       "original_title": "ASH 2026: Chemotherapy-Free Regimen Shows Superiority in First-Line Mantle Cell Lymphoma",
+       "summary": "随机III期MANGROVE试验显示，泽布替尼联合利妥昔单抗较苯达莫司汀联合利妥昔单抗改善初治套细胞淋巴瘤患者的无进展生存期。摘要未报告具体HR、随访时间及OS数据。",
+       "url": "https://ascopost.com/articles/2026/12-december/chemotherapy-free-regimen-shows-superiority-in-first-line-mantle-cell-lymphoma/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1f4a322607",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1f4a322607.html",
+       "source_name": "The ASCO Post · 会议代表性成果",
+       "venue": "ASH Annual Meeting 2026",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "会议前沿",
+       "type": "conference",
+       "score": 88.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "ce33b6120e5a",
+       "title": "ASH 2026：无化疗方案在复发/难治性滤泡性淋巴瘤中改善生存结局",
+       "original_title": "ASH 2026: Chemotherapy-Free Regimen Demonstrates Improved Survival in Relapsed or Refractory Follicular Lymphoma",
+       "summary": "III期CELESTIMO试验在ASH 2026报告，复发/难治性滤泡性淋巴瘤患者接受mosunetuzumab联合lenalidomide后，疾病进展或死亡风险较rituximab联合lenalidomide对照组降低约30%。该结果为无化疗组合提供了新的III期对照证据，但仅有会议报告，缺少完整统计与安全性细节。",
+       "url": "https://ascopost.com/articles/2026/12-december/chemotherapy-free-regimen-demonstrates-improved-survival-in-relapsed-or-refractory-follicular-lymphoma/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce33b6120e5a",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce33b6120e5a.html",
+       "source_name": "The ASCO Post · 会议代表性成果",
+       "venue": "ASH Annual Meeting 2026",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "会议前沿",
+       "type": "conference",
+       "score": 86.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "ce3a613c427e",
+       "title": "ASH 2026：Epcoritamab联合来那度胺对比标准化免治疗用于难治性DLBCL",
+       "original_title": "ASH 2026: Epcoritamab Plus Lenalidomide vs Standard Chemoimmunotherapy for Hard-to-Treat DLBCL",
+       "summary": "III期EPCORE DLBCL-4试验显示，在不适合自体干细胞移植或CAR-T的复发/难治性DLBCL患者中，Epcoritamab联合来那度胺的无化疗方案较标准化免治疗降低疾病进展或死亡风险。该结果以会议报告形式发布，摘要未给出风险比、置信区间及总生存数据。",
+       "url": "https://ascopost.com/articles/2026/12-december/epcoritamab-plus-lenalidomide-vs-standard-chemoimmunotherapy-for-hard-to-treat-dlbcl/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce3a613c427e",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce3a613c427e.html",
+       "source_name": "The ASCO Post · 会议代表性成果",
+       "venue": "ASH Annual Meeting 2026",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "会议前沿",
+       "type": "conference",
+       "score": 86.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "cee7918f7145",
+       "title": "ASH 2026：双特异性抗体二联方案治疗复发/难治多发性骨髓瘤（MonumenTAL-6）",
+       "original_title": "ASH 2026: Bispecific Antibody Doublet in Relapsed/Refractory Multiple Myeloma",
+       "summary": "ASH 2026报道的III期MonumenTAL-6试验中，复发/难治、难治性多发性骨髓瘤患者使用两种新型免疫治疗药物联合，较三种标准化疗药物联合，疾病进展或死亡风险降低89%。摘要未具名具体药物，也未给出生存曲线、缓解率及安全性数据。",
+       "url": "https://ascopost.com/articles/2026/12-december/bispecific-antibody-doublet-in-relapsedrefractory-multiple-myeloma/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cee7918f7145",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cee7918f7145.html",
+       "source_name": "The ASCO Post · 会议代表性成果",
+       "venue": "ASH Annual Meeting 2026",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "会议前沿",
+       "type": "conference",
+       "score": 82.5,
+       "score_label": "高证据价值",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "name": "新药、监管与解读",
+     "items": [
+      {
+       "id": "ce93f374143d",
+       "title": "FDA批准诺华靶向药物治疗干燥综合征（ianalumab，商品名Khondaya）",
+       "original_title": "FDA approves Novartis' targeted Sjögren’s disease treatment",
+       "summary": "据Endpoints News报道，FDA批准诺华ianalumab用于干燥综合征（Sjögren’s disease），为该系统自身免疫病首个获批的靶向治疗；该药为每月一次注射、靶向B细胞。该资讯仅披露监管批准与给药方式，未提供关键试验的疗效、安全性数据、适用人群或说明书细节。",
+       "url": "https://endpoints.news/fda-approves-novartis-targeted-sjogrens-disease-treatment/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce93f374143d",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce93f374143d.html",
+       "source_name": "Endpoints News",
+       "venue": "Endpoints News",
+       "published_at": "2026-12-15T19:50:44Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 86.5,
+       "score_label": "高证据价值",
+       "tags": []
+      }
+     ]
+    }
+   ],
+   "events": [
+    {
+     "event_id": "evt-2a94b98b40a3",
+     "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
+     "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
+     "heat": 21.2,
+     "importance": 29,
+     "participant_count": 3,
+     "update_count": 3,
+     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce798abad1e1",
+     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce798abad1e1.html",
+     "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/"
+    }
+   ],
+   "config": {
+    "enabled": true,
+    "timezone_offset_hours": 8,
+    "lookback_days": 7,
+    "max_items": 16,
+    "max_per_group": 4,
+    "max_events": 4,
+    "include_events": true
+   }
+  }
+ }
+}

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T02:20:18Z",
+ "updated_at": "2026-12-18T04:40:19Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -1823,6 +1823,22 @@
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/financial-toxicity-tied-to-novel-immunotherapies-in-patients-with-lymphoma-and-multiple-myeloma/",
    "evidence_value_score": 40,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce7607cfb2f7": {
+   "title": "Expert opinion-based recommendations promoted by GTIPO-SEDAR to optimize the therapeutic management of severe nosocomial peritonitis caused by multidrug-resistant Gram-negative bacteria.",
+   "title_zh": "",
+   "item_type": "guideline",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-18T04:40:19Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43205787",
+   "doi": "10.1016/j.redare.2026.502210",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205787/",
+   "evidence_value_score": 60,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -5378,6 +5394,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce8e88112145": {
+   "title": "[Surgical operation guidelines for high-conformity prostheses based on patient-specific instrumentation].",
+   "title_zh": "",
+   "item_type": "guideline",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-18T04:40:19Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43193329",
+   "doi": "10.7507/1002-1892.202610114",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43193329/",
+   "evidence_value_score": 60,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce8b9d681a62": {
    "title": "Daratumumab, Ixazomib, Pomalidomide, and Dexamethasone as Salvage Therapy in Relapsed/Refractory Multiple Myeloma",
    "title_zh": "Daratumumab联合ixazomib、pomalidomide和dexamethasone作为复发/难治性多发性骨髓瘤挽救治疗的II期研究",
@@ -6353,6 +6385,22 @@
    "evidence_value_score": 73,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce260ab2e841": {
+   "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+   "title_zh": "",
+   "item_type": "guideline",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-18T04:40:19Z",
+   "organization": "ACC/AHA",
+   "nct_id": null,
+   "pmid": "43191139",
+   "doi": "10.1016/j.jacc.2026.10.060",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43191139/",
+   "evidence_value_score": 60,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce1f4a322607": {
    "title": "ASH 2026: Chemotherapy-Free Regimen Shows Superiority in First-Line Mantle Cell Lymphoma",
@@ -7504,6 +7552,22 @@
    "url": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00316-2?rss=yes",
    "evidence_value_score": 35,
    "clarity_level": "clear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce3ae4927b1f": {
+   "title": "International Society for Heart and Lung Transplantation Consensus Statement on Recommendations for Processing Explanted Native and Allograft Hearts.",
+   "title_zh": "",
+   "item_type": "guideline",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-09T00:00:00Z",
+   "first_seen_at": "2026-12-18T04:40:19Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43158648",
+   "doi": "10.1016/j.healun.2026.08.022",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158648/",
+   "evidence_value_score": 60,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce0d519a08e0": {
@@ -9298,6 +9362,54 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "cefdad336959": {
+   "title": "AGA Clinical Practice Update on Surveillance of Pancreatic Cystic Lesions and Hepatocellular Carcinoma in Older Adults: Expert Review.",
+   "title_zh": "AGA临床实践更新：老年人群胰腺囊性病变与肝细胞癌监测的适宜性",
+   "item_type": "guideline",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-09-28T00:00:00Z",
+   "first_seen_at": "2026-12-18T04:40:19Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "42820904",
+   "doi": "10.1016/j.cgh.2026.08.005",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42820904/",
+   "evidence_value_score": 60,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ceadadda7fc1": {
+   "title": "Diabetes Technology in the Primary Care Setting: An American Diabetes Association Scientific Statement.",
+   "title_zh": "ADA科学声明：基层医疗场景中的糖尿病技术应用",
+   "item_type": "guideline",
+   "specialty_id": "public_health",
+   "published_at": "2026-09-28T00:00:00Z",
+   "first_seen_at": "2026-12-18T04:40:19Z",
+   "organization": "ADA",
+   "nct_id": null,
+   "pmid": "42803468",
+   "doi": "10.1177/19322968261489568",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42803468/",
+   "evidence_value_score": 57,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "cee2cdf6d8ad": {
+   "title": "The Society of Thoracic Surgeons (2026) Expert Consensus Document on Management of Esophageal Perforation.",
+   "title_zh": "STS 2026专家共识：食管穿孔的管理",
+   "item_type": "guideline",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-09-17T00:00:00Z",
+   "first_seen_at": "2026-12-18T04:40:19Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "42753881",
+   "doi": "10.1016/j.athoracsur.2026.08.015",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42753881/",
+   "evidence_value_score": 60,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce49885712d0": {
    "title": "The management of type 1 diabetes in adults. The updated 2026 consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
    "title_zh": "成人1型糖尿病管理：ADA与EASD 2026更新共识报告",
@@ -9393,6 +9505,22 @@
    "evidence_value_score": 42,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce82028b6306": {
+   "title": "American Society for Gastrointestinal Endoscopy guideline on the role of endoscopy in acute lower gastrointestinal bleeding.",
+   "title_zh": "ASGE指南：内镜在急性下消化道出血中的作用",
+   "item_type": "guideline",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-08-28T00:00:00Z",
+   "first_seen_at": "2026-12-18T04:40:19Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "42667281",
+   "doi": "10.1016/j.gie.2026.06.046",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42667281/",
+   "evidence_value_score": 70,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce6085e725b1": {
    "title": "Medical Therapy for Hormone Receptor-Positive, Human Epidermal Growth Factor Receptor 2-Negative Stage I to III Breast Cancer: ASCO Living Guideline, Version 2026.1.0.",

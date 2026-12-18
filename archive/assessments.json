@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T02:20:54Z",
+"updated_at": "2026-12-18T04:41:37Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -20209,6 +20209,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T02:20:54Z"
+}
+},
+"cefdad336959": {
+"hash": "6865070057405552",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AGA临床实践更新：老年人群胰腺囊性病变与肝细胞癌监测的适宜性",
+"summary_zh": "该AGA临床实践更新（CPU）针对≥60岁人口激增的背景，讨论老年胰腺囊性病变（PCL）与肝硬化患者肝细胞癌（HCC）监测中的“何时停止监测”，并强调对潜在获益与危害的权衡。文件指出既有多部指南虽明确高危人群及监测方式，但很少界定高龄或体弱者的停药和退出标准，并提出以患者为中心、结合合并症与预期寿命的共同决策框架。该文件系受委托的专家评审，经AGA临床实践更新委员会内部评审及期刊外部同行评议。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主题与目标人群（高龄/体弱者的PCL与HCC监测适宜性）明确，但摘要未给出具体年龄阈值、功能状态指标或逐条推荐强度，难以据此判定具体操作界限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "针对现有指南普遍缺失的“停止监测”决策空白提供以患者为中心的框架，具有实践指导价值；但属于专家评审/实践更新，摘要未描述系统检索、GRADE分级或证据分级，无法判断证据严谨度与推荐强度。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文件是对既有证据与指南的整合与延伸解读，未报告新的原始研究数据或结局，不构成新增循证证据，属于对现有证据的实践转化。",
+"key_points": [
+"聚焦PCL与HCC监测在高龄/衰弱人群中的“停止监测”决策，填补指南空白",
+"强调获益-危害平衡、合并症与预期寿命纳入共同决策",
+"为受委托的专家实践更新，非系统评价"
+],
+"limitations": [
+"摘要未提供具体推荐条目、年龄/衰弱阈值及推荐强度",
+"未描述系统检索策略与证据分级方法",
+"缺乏支持“停止监测”的具体结局数据（如过度诊断率、并发症率）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "为委员会受委托并经内外同行评议的专家评审，但摘要未见系统检索、GRADE或其他正式证据分级流程描述。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "证据来自对既有文献与指南的专家解读，摘要未给出各推荐对应的证据等级或一致性程度。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "直接面向老年患者监测过度与不足的现实困境，可能影响部分临床与共同决策实践。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "与既往指南相比的新增点在于明确讨论停止监测，而非新增疗效或安全性数据。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "美国及全球老龄化为普遍问题，PCL为常见偶然发现，适用面广；但具体实施依赖本地资源与老年评估能力。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "摘要明确提出权衡获益与危害，但未量化过度诊断、操作风险或健康寿命损失等具体数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T04:41:36Z"
+}
+},
+"ceadadda7fc1": {
+"hash": "c7eeb77480768aae",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ADA科学声明：基层医疗场景中的糖尿病技术应用",
+"summary_zh": "ADA召集跨学科专家组，基于2020—2025年证据形成16条共识声明与10条关键推荐，涵盖技术可及性与采纳、团队化流程、持续葡萄糖监测（CGM）、联网胰岛素输注以及实施障碍。声明认为在标准化流程、适当培训、明确团队分工与专科支持的前提下，糖尿病技术可在基层安全有效地整合。同时强调需解决医保覆盖、可负担性、数字素养、宽带接入、互操作性与人力发展等公平性问题。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "文件类型（科学声明/共识）、推荐条目数量与主题范围明确，但摘要未披露16条声明与10条推荐的具体内容、推荐强度或证据等级。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 57,
+"evidence_value_reason_zh": "针对基层糖尿病技术实施这一明确缺口提出可操作的组织与流程性建议，实践落地价值较高；但为共识性科学声明，摘要未体现系统评价方法、证据分级或新试验数据，主要属证据整合与实施指导。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "系基于既有文献（2020—2025）的共识声明与推荐，非新增原始研究或随机对照证据；其贡献在于实施框架与公平性议题。",
+"key_points": [
+"16条共识声明、10条关键推荐，聚焦基层整合糖尿病技术",
+"核心条件为标准化流程、培训、明确团队角色与专科支持",
+"强调覆盖、可负担性、数字素养、宽带与互操作性等公平性障碍"
+],
+"limitations": [
+"摘要未列出具体推荐内容与推荐强度，无法逐条核查证据基础",
+"未说明文献筛选是否系统化及是否采用GRADE等分级体系",
+"实施效果缺乏量化结局（如HbA1c或低血糖变化、成本效果）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 48.0,
+"reason": "跨学科专家组审阅2020—2025年文献并多次会议定稿，但摘要未描述系统检索、偏倚评估或正式分级方法。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "为共识性声明（consensus statements），非逐条证据分级，摘要未提供各条证据强度。"
+},
+"clinical_impact": {
+"score": 58.0,
+"reason": "聚焦基层糖尿病技术的可及与实施流程，对实践组织方式有影响，但未报告直接临床结局改善幅度。"
+},
+"incremental_value": {
+"score": 52.0,
+"reason": "补充既往以专科技术评估为主的文献，增量在于实施与公平性框架，而非疗效证据。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "基层承担大部分糖尿病管理，主题贴合实际，但落实受医保、宽带、人力等本地条件制约。"
+},
+"benefit_risk": {
+"score": 58.0,
+"reason": "声明强调在培训、流程与覆盖支持下技术可安全有效使用，但未量化风险或不良事件数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T04:41:36Z"
+}
+},
+"cee2cdf6d8ad": {
+"hash": "06c54ee4b831560b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STS 2026专家共识：食管穿孔的管理",
+"summary_zh": "美国胸外科医师学会（STS）多学科专家组基于PubMed与Embase系统检索（2010—2024）并按PICO框架整理证据，采用改良Delphi流程（>75%同意）形成10条推荐声明。推荐以CT食管造影优于透视食管造影作为诊断方式，并指出在自发性纵隔气肿情形下可选择不做影像检查；治疗上因缺乏内镜治疗方式的随机对照试验，支持依据穿孔技术特征与术者经验选择支架或负压（真空）治疗等个体化策略。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "诊断类推荐（优先CT食管造影、特定情形可免影像）表述明确且达成共识；但对内镜治疗方式的选择缺乏比较性证据与优先顺序，属原则性推荐。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "有系统检索与改良Delphi共识流程，方法学较清晰，针对罕见但致命的急症提供多学科路径；但文献以回顾性/观察性为主、缺乏RCT，证据确定性受限，且部分结论为专家经验驱动。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "共识综合了2010—2024年已发表文献，未报告新的前瞻性试验数据；其新增主要体现在形成共识性推荐并细化诊断路径，而非产生新的疗效证据。",
+"key_points": [
+"10条声明全部达成>75%专家共识",
+"推荐CT食管造影优于透视食管造影；自发性纵隔气肿可考虑省略影像",
+"内镜治疗（支架、真空/负压治疗）缺乏RCT比较，强调个体化与多学科决策"
+],
+"limitations": [
+"证据基础以观察性研究为主，缺乏随机对照比较内镜治疗方式",
+"共识推荐未在摘要中给出各条的证据等级与推荐强度",
+"单学会主导的专家共识，外部适用性依中心经验差异较大"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 58.0,
+"reason": "采用PICO框架的系统检索与改良Delphi（>75%同意）流程，但未描述偏倚评估或分级体系。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "疾病罕见、研究多为回顾性，摘要明确承认内镜治疗缺少RCT，证据确定性低至中等。"
+},
+"clinical_impact": {
+"score": 62.0,
+"reason": "对诊断首选方式给出明确倾向并提出治疗个体化路径，可能影响急诊/胸外科流程。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "以整合既有经验与细化诊断步骤为主，未提供新的比较性疗效数据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用于具备胸外科与内镜多学科能力的中心，但低年手术量机构可复制性受经验限制。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "共识支持内镜微创策略以优化结局，但摘要未量化并发症、瘘口愈合或死亡率等风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T04:41:36Z"
+}
+},
+"ce82028b6306": {
+"hash": "de89f1bbeae08f73",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASGE指南：内镜在急性下消化道出血中的作用",
+"summary_zh": "ASGE采用GRADE框架，就急性下消化道出血（LGIB）中结肠镜与CT±血管造影作为首选方式、急诊与非急诊结肠镜、以及肠道准备与未准备结肠镜的比较给出推荐；对憩室出血则评估内镜套扎（EBL）与金属夹、直接夹闭出血部位与间接夹闭憩室的差异。文件还讨论上消化道内镜与外科手术的角色、结肠镜的绝对与相对禁忌，并按病变类型梳理内镜治疗方式的证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "临床问题（PICO）表述清晰且使用GRADE形成推荐，但摘要未列出各推荐的方向与强度（仅在正文表1中提供），仅凭摘要难以判断具体推荐内容。",
+"evidence_value_level": "high",
+"evidence_value_score": 70,
+"evidence_value_reason_zh": "由专业学会依据GRADE方法学制定，直接针对急性LGIB中常见且存在争议的关键决策（首选检查、时机、肠道准备、憩室出血止血方式），对临床实践具有较高参考价值；但多为既有证据的系统综合，是否带来全新疗效证据不确定。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "采用GRADE对既有证据进行系统综合评价，属指南性证据整合；针对EBL与夹闭等比较可能纳入近年研究，但摘要未显示新的原始试验数据。",
+"key_points": [
+"使用GRADE框架，聚焦急性LGIB的首选方式、时机与肠道准备等关键问题",
+"对憩室出血评估内镜套扎与夹闭、直接与间接夹闭的比较",
+"同时明确上消化道内镜、外科手术的角色及结肠镜禁忌证"
+],
+"limitations": [
+"摘要未呈现推荐方向、强度及对应证据等级，无法逐条核查",
+"摘要未说明纳入文献的检索时间范围与偏倚/异质性评估细节",
+"对有争议比较（如EBL对比夹闭）的结论受原始研究异质性影响"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 72.0,
+"reason": "明确使用GRADE框架形成推荐，方法学规范；但摘要未展示系统检索范围、偏倚评估与推荐强度细节。"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "GRADE分级提示存在结构化证据评估，但摘要未给出各问题的证据等级，原始研究数量与质量未知。"
+},
+"clinical_impact": {
+"score": 70.0,
+"reason": "涉及急性LGIB首选影像/内镜、时机与止血方式等直接影响急诊与内镜路径的决策。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "主要是在既有指南基础上更新与细化，尤其是憩室出血止血方式的证据梳理，属验证与细化为主。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "急性LGIB为常见急症，推荐面向普遍临床场景；但急救资源、CT血管造影与内镜可及性会影响落实。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "文件包含结肠镜绝对/相对禁忌证等安全提示，但摘要未提供出血控制率、再出血或并发症的量化数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T04:41:36Z"
 }
 }
 }
