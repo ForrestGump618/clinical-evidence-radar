@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T17:50:18Z",
+ "updated_at": "2026-12-18T18:20:15Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -31,6 +31,22 @@
    "doi": null,
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ceea70bfceb0": {
+   "title": "Germany takes a step to make its drug market more appealing to pharma companies",
+   "title_zh": "德国拟调整药品报销与定价规则，以提升本国药品市场对药企的吸引力",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T18:17:08Z",
+   "first_seen_at": "2026-12-18T18:20:15Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
+   "evidence_value_score": 15,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },

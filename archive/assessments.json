@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T17:50:34Z",
+"updated_at": "2026-12-18T18:20:25Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -25320,6 +25320,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T17:50:34Z"
+}
+},
+"ceea70bfceb0": {
+"hash": "45c11471c06ee6c1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "德国拟调整药品报销与定价规则，以提升本国药品市场对药企的吸引力",
+"summary_zh": "Endpoints News 报道称，德国政府正着手修改药品定价与医保支付机制，计划向药企回补或调整报销方式，回应制药行业长期游说。报道仅为政策动向与企业利益相关消息，摘要内容被截断，未给出具体报销规则、价格谈判条款或任何临床/经济学结果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻摘要且原文被截断（'Germany revealed changes to how it pays ...'），未说明改革的具体条款、实施时间、适用范围或影响幅度，无法判断政策方向与力度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属产业/政策资讯，不含研究设计、样本、终点或任何临床/卫生经济学数据；既非同行评议研究也非指南，不能从中提取疗效、安全性或成本效果的循证结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报道描述的是药品定价与报销制度的政策调整动向，不产生关于治疗干预有效性与安全性的新证据，也未引用原始试验或系统评价数据。",
+"key_points": [
+"德国政府拟修改药品支付/报销规则，被视为对制药行业游说诉求的回应。",
+"报道为二手产业资讯，摘要内容不完整，缺少改革细节与量化影响。",
+"此类定价政策变动可能间接影响药品可及性与上市决策，但本材料未提供任何数据支持。"
+],
+"limitations": [
+"仅为新闻稿式报道，非同行评议全文或监管文件，细节缺失。",
+"未提供报销比例、谈判机制、生效时间等关键政策参数。",
+"无任何临床、经济或可及性结果的量化证据，不能据此推断患者获益。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻资讯无研究设计、对照或统计方法可评估，方法学维度不适用。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要未给出任何数据或结论性事实，无法评价证据确定性。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "政策调整可能通过价格与可及性间接影响处方选择，但材料未提供任何临床影响数据，仅为潜在、间接影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "相对于现有临床证据无增量，仅提示政策环境变化这一背景性信息。"
+},
+"applicability": {
+"score": null,
+"reason": "改革的具体内容、适用药品范围和目标人群均未知，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何获益或风险的定量信息，无法评估获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T18:20:25Z"
 }
 }
 }

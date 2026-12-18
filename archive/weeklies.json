@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T17:50:18Z",
+ "updated_at": "2026-12-18T18:20:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T17:50:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 683 条；从当前候选池保留的 683 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T18:20:15Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 684 条；从当前候选池保留的 684 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 683,
-    "total_items": 683,
+    "new_items": 684,
+    "total_items": 684,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 14.5,
+     "heat": 14.3,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 10.4,
+     "heat": 10.3,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -1000,6 +1000,7 @@
    "cee907cccd6e",
    "cee9fcc1ad70",
    "ceea38118f49",
+   "ceea70bfceb0",
    "ceeacc669328",
    "ceeaf9dd21da",
    "ceeb141a7d50",
@@ -12658,6 +12659,23 @@
     "type": "conference",
     "score": 61.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ceea70bfceb0",
+    "title": "德国拟调整药品报销与定价规则，以提升本国药品市场对药企的吸引力",
+    "original_title": "Germany takes a step to make its drug market more appealing to pharma companies",
+    "summary": "Endpoints News 报道称，德国政府正着手修改药品定价与医保支付机制，计划向药企回补或调整报销方式，回应制药行业长期游说。报道仅为政策动向与企业利益相关消息，摘要内容被截断，未给出具体报销规则、价格谈判条款或任何临床/经济学结果数据。",
+    "url": "https://endpoints.news/germany-takes-a-step-to-make-its-drug-market-more-appealing-to-pharma-companies/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceea70bfceb0",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceea70bfceb0.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-18T18:17:08Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 4.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
