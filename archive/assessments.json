@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T14:51:06Z",
+"updated_at": "2026-12-18T15:21:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -23505,6 +23505,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T14:51:06Z"
+}
+},
+"ce47a2f26184": {
+"hash": "beb0161ebe4452ba",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "PreciseDx® 发表里程碑式 PreciseBreast® 研究：AI 数字病理模型在 NSABP B-20 乳腺癌患者中的表现",
+"summary_zh": "这是一则企业新闻稿，宣布 PreciseDx 在 NSABP B-20 研究乳腺癌患者队列中开展的 PreciseBreast® AI 数字病理模型研究已发表。输入材料仅有新闻稿标题与来源，摘要栏没有研究设计、样本量、终点定义或模型性能（如判别度、校准、风险分层 HR 等）的任何数值。它只能作为追踪原始研究的二手线索，不能视为同行评议的研究全文或疗效结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "材料只有“研究已发表”的公告性表述，未见任何结果数据、终点或统计量，无法判断结果方向与明确性，因此按 pending 处理。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "企业新闻稿属于二手信息源；输入中缺少研究设计、队列构成、对照模型、统计方法和性能结果，无法评估方法学质量与证据强度，故评分为信息不足档。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若 NSABP B-20 队列中的 AI 模型验证属实，可能为激素受体阳性、淋巴结阴性的乳腺癌风险分层提供增量工具证据；但在无摘要数据与全文可核验的情况下，无法确认相对于既往数字病理预后模型的证据增量。",
+"key_points": [
+"企业新闻稿宣布 PreciseBreast® 在 NSABP B-20 乳腺癌患者中的 AI 数字病理研究已发表，但材料未给出任何结果数值。",
+"NSABP B-20 历史队列用于模型验证可能带来长期随访终点优势，但是否为前瞻性验证、是否预设终点尚不明确。",
+"此类公告属二手线索，需回溯期刊全文、注册信息及同行评议内容后再评估循证价值。"
+],
+"limitations": [
+"输入仅为新闻稿标题与来源（PRNewswire），未见原始研究摘要或全文，无法核实设计、样本量与统计方法。",
+"企业自发布材料可能存在选择性报告与结果粉饰，未经独立同行评议内容核验。",
+"无监管批准、指南采纳或临床效用（决策改变、预后增量）证据，不能作为处方或治疗选择依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "输入未提供研究设计、验证策略、对照设置或统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据与置信区间，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告对治疗决策或预后分层的影响，临床实践影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断相对既有数字病理预后模型或 Oncotype 类检测的增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "新闻稿提及 NSABP B-20 人群，但是否外推至其他人群、不同病理平台的信息缺失。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "AI 病理风险分层的获益与误分类风险均无数据支持，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T15:21:32Z"
+}
+},
+"ce535199f836": {
+"hash": "9e04a115580a074f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Tenaya 拟剥离基因治疗业务；EyePoint 再度裁员",
+"summary_zh": "行业资讯汇总：Tenaya Therapeutics 计划为两款已具备关键性试验条件的心脏病基因疗法寻求合作或剥离；EyePoint 进一步裁员；另有默沙东口服降胆固醇药与辉瑞再度引入 Novavax 疫苗技术的管线动态。全文为企业战略、人事与授权交易信息，不含任何临床结局数据或监管批准细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "作为产业资讯，其企业决策信息相对明确，但没有可评估的临床结果、终点或监管结论，就“结果或推荐明确性”而言无法判断，故列为 unclear。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "内容属企业管线调整、裁员与交易新闻，既无研究设计也无疗效或安全性数据，不能构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "早期公司公告与管线变动不提供新的人群数据或对照结果，不改变既有标准治疗证据基础。",
+"key_points": [
+"Tenaya 计划为两款进入关键性试验阶段的心脏病基因疗法寻求合作或剥离，反映细胞与基因治疗领域融资环境压力。",
+"EyePoint 继续裁员，属资源配置而非临床数据事件。",
+"默沙东口服降胆固醇药与辉瑞-Novavax 疫苗技术授权仅作管线提及，未见任何试验结果。"
+],
+"limitations": [
+"为二手产业新闻，未经企业公告原文、监管文件或临床注册信息核对。",
+"无任何样本量、终点、安全性或有效性数据，无法判断对临床实践的影响。",
+"此类信息不应作为治疗选择或指南解读的依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无方法学可评。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床终点或统计结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告任何患者结局变化，对临床实践影响未知。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅为管线与人事动态，不构成循证证据增量。"
+},
+"applicability": {
+"score": null,
+"reason": "涉及特定企业的在研疗法与组织调整，适用人群信息不足。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T15:21:32Z"
 }
 }
 }

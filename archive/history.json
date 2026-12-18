@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T14:50:15Z",
+ "updated_at": "2026-12-18T15:20:36Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -31,6 +31,38 @@
    "doi": null,
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce47a2f26184": {
+   "title": "PreciseDx® Publishes Landmark PreciseBreast® Research: Performance of AI Digital Pathology Models in Breast Cancer Patients from the NSABP B-20 Study",
+   "title_zh": "PreciseDx® 发表里程碑式 PreciseBreast® 研究：AI 数字病理模型在 NSABP B-20 乳腺癌患者中的表现",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-18T15:18:00Z",
+   "first_seen_at": "2026-12-18T15:20:36Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/precisedx-publishes-landmark-precisebreast-research-performance-of-ai-digital-pathology-models-in-breast-cancer-patients-from-the-nsabp-b-20-study-302971824.html",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce535199f836": {
+   "title": "Tenaya to offload gene therapy work; EyePoint cuts more staff",
+   "title_zh": "Tenaya 拟剥离基因治疗业务；EyePoint 再度裁员",
+   "item_type": "drug_news",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-18T15:13:00Z",
+   "first_seen_at": "2026-12-18T15:20:36Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/tenaya-eyepoint-layoffs-merck-lipfendra-novavax-pfizer/886035/",
+   "evidence_value_score": 5,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
