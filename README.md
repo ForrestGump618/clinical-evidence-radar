@@ -4,6 +4,8 @@
 
 https://forrestgump618.github.io/clinical-evidence-radar/
 
+与 Echo 博客、AI4S 雷达同属科研站点网络；同网络的 [BioLib](https://forrestgump618.github.io/BioLib/) 聚焦形式化生物学与自动发现。
+
 ## 功能
 
 - **临床试验**：ClinicalTrials.gov API v2 的 II/III 期近期公开结果 + 关键 III 期在研试验 + 含中国地区研究中心的 III 期关键试验；并接入 **EU CTIS 欧盟临床试验信息系统**公开 API。
