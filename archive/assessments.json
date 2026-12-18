@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T19:31:41Z",
+"updated_at": "2026-12-18T21:20:22Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -25870,6 +25870,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T19:31:41Z"
+}
+},
+"ce374d58ceb1": {
+"hash": "d805536f3658de5a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "质子治疗机构称：对癌症患者而言，节日团聚不只是传统",
+"summary_zh": "这是一篇由质子治疗服务提供方发布的 PR Newswire 企业宣传稿，主题是癌症患者在节日期间的情感与家庭支持，没有研究设计、样本量、终点或疗效数据。内容属于机构观点或人文关怀倡导，不是临床研究，也不是监管批准信息，因此不能视为新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与新闻稿来源，摘要正文缺失（仅显示 PRNewswire），没有可评估的结果、推荐或数据，结论不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "这是企业宣传或观点性稿件，没有研究设计、人群、对照与结局数据，方法学上无法评价；也不构成指南推荐或原始试验报告，作为临床证据的价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容是服务提供方的节日人文关怀表述，不涉及新疗法、新数据或疗效比较，相对于既有癌症支持治疗证据没有提供任何新的循证信息。",
+"key_points": [
+"来自质子治疗服务提供方的 PR Newswire 宣传稿，属于二手新闻线索",
+"没有研究设计、样本量和结果数据，无法评价疗效或安全性",
+"主题是社会心理/人文关怀，不涉及治疗方案变更"
+],
+"limitations": [
+"没有摘要正文，只有标题与新闻稿来源",
+"属于企业传播/倡导性内容，未经同行评议，也不是监管文件",
+"不能把机构观点或宣传稿当成处方或指南依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "没有任何研究设计或方法学描述，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有结果数据，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅提供人文关怀与服务宣传信息，对临床实践决策几乎无直接影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供相对于现有支持性照护证据的任何增量数据"
+},
+"applicability": {
+"score": null,
+"reason": "没有明确人群、干预或评估指标，适用性无法判断"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有疗效和安全性数据，无法评估获益和风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T21:20:22Z"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T19:30:32Z",
+ "updated_at": "2026-12-18T21:20:14Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T19:30:32Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 693 条；从当前候选池保留的 693 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T21:20:14Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 694 条；从当前候选池保留的 694 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 693,
-    "total_items": 693,
+    "new_items": 694,
+    "total_items": 694,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 13.8,
+     "heat": 13.1,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 10.0,
+     "heat": 9.4,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -510,6 +510,7 @@
    "ce361b643687",
    "ce36dd7f5c51",
    "ce37348a55fb",
+   "ce374d58ceb1",
    "ce374dd90aeb",
    "ce3792d28bad",
    "ce389943468d",
@@ -12837,6 +12838,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 13.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce374d58ceb1",
+    "title": "质子治疗机构称：对癌症患者而言，节日团聚不只是传统",
+    "original_title": "FOR CANCER PATIENTS, HOLIDAY CONNECTION IS MORE THAN TRADITION, NOTES PROTON THERAPY PROVIDER",
+    "summary": "这是一篇由质子治疗服务提供方发布的 PR Newswire 企业宣传稿，主题是癌症患者在节日期间的情感与家庭支持，没有研究设计、样本量、终点或疗效数据。内容属于机构观点或人文关怀倡导，不是临床研究，也不是监管批准信息，因此不能视为新增循证证据。",
+    "url": "https://www.prnewswire.com/news-releases/for-cancer-patients-holiday-connection-is-more-than-tradition-notes-proton-therapy-provider-302972046.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce374d58ceb1",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce374d58ceb1.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T21:09:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }
