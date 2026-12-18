@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T18:40:18Z",
+ "updated_at": "2026-12-18T18:50:22Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -30,6 +30,22 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce3c871dd0e1": {
+   "title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+   "title_zh": "Praxis因疗效提前终止试验；FDA称该决定易受偏倚影响",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T18:39:39Z",
+   "first_seen_at": "2026-12-18T18:50:22Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
    "evidence_value_score": 18,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"

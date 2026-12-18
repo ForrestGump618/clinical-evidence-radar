@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T18:40:18Z",
+ "updated_at": "2026-12-18T18:50:22Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T18:40:18Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 685 条；从当前候选池保留的 685 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T18:50:22Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 686 条；从当前候选池保留的 686 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 685,
-    "total_items": 685,
+    "new_items": 686,
+    "total_items": 686,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -526,6 +526,7 @@
    "ce3b1269c568",
    "ce3b8daad745",
    "ce3c24970a79",
+   "ce3c871dd0e1",
    "ce3ca32915db",
    "ce3cd6783f01",
    "ce3d2adc2848",
@@ -12693,6 +12694,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 1.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce3c871dd0e1",
+    "title": "Praxis因疗效提前终止试验；FDA称该决定易受偏倚影响",
+    "original_title": "Praxis stopped a trial early for efficacy. The FDA says the call was ripe for bias",
+    "summary": "Endpoints News报道，FDA在一封公开信中称，Praxis Precision Medicines某试验的观察者小组建议因疗效显著而提前终止试验，但该小组主要由公司员工组成，因此这一提前终止决定容易产生偏倚。报道未提供试验药物、适应症、样本量、终点或具体疗效数据，也未说明FDA后续措施。该信息属于监管与方法学警示，不能作为疗效结论或处方依据。",
+    "url": "https://endpoints.news/praxis-stopped-a-trial-early-for-efficacy-the-fda-says-the-call-was-ripe-for-bias/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce3c871dd0e1",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce3c871dd0e1.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-18T18:39:39Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 7.5,
     "score_label": "信息不足",
     "tags": []
    }
