@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T13:40:24Z",
+ "updated_at": "2026-12-18T13:50:25Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T13:40:24Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 648 条；从当前候选池保留的 648 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T13:50:25Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 649 条；从当前候选池保留的 649 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 648,
-    "total_items": 648,
+    "new_items": 649,
+    "total_items": 649,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 16.3,
+     "heat": 16.2,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 11.8,
+     "heat": 11.7,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -803,6 +803,7 @@
    "cea81d591c4e",
    "cea86f28dbaf",
    "cea900d9ba60",
+   "cea91400c522",
    "cea9b41f99ae",
    "cea9fa0e49cc",
    "ceaa159a3fa3",
@@ -12028,6 +12029,23 @@
     "type": "research",
     "score": 25.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "cea91400c522",
+    "title": "韩国大学医学院研究人员开发抗菌凝胶以保护骨科植入物免受感染",
+    "original_title": "Korea University College of Medicine Researchers Develop Antibacterial Gel to Protect Orthopedic Implants from Infection",
+    "summary": "该条目为 PR Newswire 发布的产业/机构新闻稿，仅报道韩国大学医学院研究人员开发了一种用于保护骨科植入物免受感染的抗菌凝胶。公开信息中未提供研究设计、样本量、动物/临床数据或任何疗效与安全性结果。",
+    "url": "https://www.prnewswire.com/news-releases/korea-university-college-of-medicine-researchers-develop-antibacterial-gel-to-protect-orthopedic-implants-from-infection-302971060.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea91400c522",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea91400c522.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T13:44:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T13:41:43Z",
+"updated_at": "2026-12-18T13:51:16Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -23173,6 +23173,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T13:41:43Z"
+}
+},
+"cea91400c522": {
+"hash": "7a3586e9ccb31a85",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "韩国大学医学院研究人员开发抗菌凝胶以保护骨科植入物免受感染",
+"summary_zh": "该条目为 PR Newswire 发布的产业/机构新闻稿，仅报道韩国大学医学院研究人员开发了一种用于保护骨科植入物免受感染的抗菌凝胶。公开信息中未提供研究设计、样本量、动物/临床数据或任何疗效与安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题与来源标注，摘要字段仅为“PRNewswire”，无研究设计、样本、终点或结果信息，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属机构新闻稿（二手线索），未提供原始试验数据、同行评议全文或监管批准信息，无法作为循证证据评估；按锚点归入信息不足区间。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "植入物相关感染的抗菌涂层/凝胶属已有研究方向，但本条未给出任何可比较的原始结果，无法判断是否在既有证据之上新增证据；不能把机构公告等同于新增循证证据。",
+"key_points": [
+"来源为 PR Newswire 新闻稿，非同行评议研究或监管文件",
+"报道对象为用于骨科植入物的抗菌凝胶，处于早期研发表述阶段",
+"未披露研究设计、样本、感染率/生物膜等任何终点数据"
+],
+"limitations": [
+"仅有新闻稿题名与来源，摘要实质内容缺失",
+"无原始数据、无同行评议全文，无法核验方法学与结果",
+"未提供适用人群、给药/涂层方式及安全性信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、对照、样本量或检测方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据或统计信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告临床或临床前终点，对实践的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未与既有抗菌涂层/载抗生素材料证据比较，增量价值无法评估。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用植入物类型、人群及使用场景，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效或安全性/毒性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:51:16Z"
 }
 }
 }
