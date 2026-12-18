@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T17:41:06Z",
+"updated_at": "2026-12-18T17:50:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -23453,58 +23453,58 @@
 }
 },
 "ce341ee32e37": {
-"hash": "6263667eba2caa1c",
+"hash": "54fa3cc64717e1fa",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Endpoints 在 JPM：我们如何定义 2027 年生物制药议程",
-"summary_zh": "这是一篇媒体评论兼会议议程预告，介绍 Endpoints News 在 2027 年 JPMorgan（JPM）旧金山活动的主题“生物制药权力格局变迁”，并将采访 Sanofi、Revolution Medicines、Roivant、BridgeBio、Takeda 等公司高管，另设中美创新竞争辩论。文中未涉及任何药物临床疗效、安全性或循证研究结果，属于产业观察与会议宣传。",
+"title_zh": "Endpoints 的 JPM 议程：我们如何定义 2027 年生物制药议题",
+"summary_zh": "这是 Endpoints News 的一篇产业资讯或会议预告。文章介绍其 JPMorgan 会议主题为“生物制药权力格局重塑”，将访谈 Sanofi、Revolution Medicines、Roivant、BridgeBio、Takeda 等高管，并讨论美中创新竞争。全文不包含任何临床研究数据、疗效或安全性结果，也不是监管批准信息。",
 "clarity_level": "unclear",
-"clarity_reason_zh": "文章是行业议程预告与观点评论，没有可评估的临床结果、疗效结论或推荐意见，因此无法判断其结果是否明确。",
+"clarity_reason_zh": "文章属于产业会议议程与编辑观点，不含研究问题、终点或结果数据，因此无法形成任何临床结论。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 3,
-"evidence_value_reason_zh": "",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "这只是一篇二手产业资讯或新闻评论，没有原始试验数据、监管决定或系统评价内容，因此不能作为循证依据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "全文未报告任何新试验、新数据或新指南推荐，只是会议主题与嘉宾安排，未增加相对于既有标准的循证证据。",
+"new_evidence_reason_zh": "文章讨论的是产业格局与会议安排，未提供任何新的临床或流行病学证据，相对于现有标准治疗证据没有增量。",
 "key_points": [
-"Endpoints News 公布 2027 年 JPM 活动主题：生物制药“权力格局变迁”。",
-"拟采访 Sanofi、Revolution Medicines、Roivant、BridgeBio、Takeda 等公司负责人及睡眠医学学者。",
-"全文无临床研究数据或治疗学结论，属于产业评论线索。"
+"文章属于 Endpoints News 的产业资讯或会议预告，并非研究论文",
+"内容涉及生物制药权力格局变化与 CEO 访谈议程",
+"没有任何疗效、安全性或监管审批信息"
 ],
 "limitations": [
-"非研究性文献，无方法学、样本、终点与结果信息。",
-"属媒体评论/会议宣传，非同行评议证据，不可作为处方或指南依据。",
-"提到的企业动向与“下一个重磅药物类别”为推测性观点，未给出数据支撑。"
+"文章属于二手产业评论或新闻稿性质的信息，并非同行评议来源",
+"其中没有研究设计、样本量或结果数据",
+"观点性内容不能用于支持或改变临床实践"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "非研究性文本，无研究设计、样本或统计方法可供评估。"
+"reason": "非研究性内容，无研究设计可评估。"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "未提供任何结果或数据，证据确定性无从判断。"
+"reason": "没有需要评估的任何证据体或结论。"
 },
 "clinical_impact": {
 "score": null,
-"reason": "不涉及治疗干预或临床终点，无法评估对临床实践的影响。"
+"reason": "不涉及临床问题或治疗结果，无法判断临床影响。"
 },
 "incremental_value": {
 "score": 0.0,
-"reason": "仅为行业议程与观点评论，不含新增数据或推荐，增量价值可判定为零。"
+"reason": "仅产业评论与会议推广，无任何证据增量。"
 },
 "applicability": {
 "score": null,
-"reason": "无目标人群、干预或结局信息，适用性无法判定。"
+"reason": "不涉及患者人群或干预措施。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "未描述任何干预的获益或风险信息。"
+"reason": "无治疗相关获益或风险信息。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-18T14:51:06Z"
+"assessed_at": "2026-12-18T17:50:34Z"
 }
 },
 "ce47a2f26184": {
@@ -25265,6 +25265,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T17:41:06Z"
+}
+},
+"ce72170e046f": {
+"hash": "9b60326225d2a036",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：Gilteritinib 改善 FLT3 突变型 AML 患者的无事件生存（EFS）",
+"summary_zh": "该条目介绍 ASH 2026 大会报告的 PrECOG PrE0905 随机 II 期试验：在新诊断 FLT3 突变型 AML 成人患者中，Gilteritinib 联合强化化疗相比 Midostaurin 联合相同化疗（一线标准选择之一）延长了无初始治疗失败、复发或死亡的生存时间。报告为会议摘要层级，未见效应量、置信区间、总生存及安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "获益方向（EFS 优于 Midostaurin）表述明确，但会议摘要未给出 HR、置信区间、P 值或 OS 结果，也未提及安全性数据，因此明确性受限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "随机对照 II 期研究、以标准一线方案 Midostaurin 为阳性对照，并头对头比较同类药物，具有实际比较价值；但该研究仅处于会议报告阶段，终点为 EFS 而非 OS，样本量与效应量未知，属于增量证据、验证性证据，尚不足以改变指南。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究提供了 Gilteritinib 与标准一线 Midostaurin 直接随机比较的同期证据（EFS 终点），属于新增比较性证据；但仅为会议摘要，尚未经完整同行评议，且未见 OS 与安全性数据，增量有限，需要全文确认。",
+"key_points": [
+"研究为 PrECOG PrE0905 随机 II 期试验，纳入新诊断 FLT3 突变型 AML 成人患者",
+"Gilteritinib 联合强化化疗较 Midostaurin 联合相同化疗延长 EFS（初始治疗失败、复发或死亡）",
+"为会议摘要报告，未提供效应量、OS 及安全性数据，需等待完整论文"
+],
+"limitations": [
+"会议摘要未经完整同行评议全文验证，不能作为最终处方依据",
+"未报告风险比、置信区间或样本量，缺乏 OS 数据",
+"强化化疗人群局限（通常为适合强化疗者），老年或不耐受强化疗人群的外推性未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "随机、阳性对照 II 期设计合理，但仅会议摘要报告，无可评估的偏倚控制细节与统计数值。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "单一 II 期试验、EFS 替代终点、无 HR、置信区间或 OS，尚未经同行评议全文验证，确定性有限。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "若 EFS 优势在全文和后续随访中确认，可能影响 FLT3 突变 AML 一线激酶抑制剂的选择，但目前尚不足以改变实践。"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "首次这类针对 Midostaurin 一线标准骨架构成了头对头随机比较的同期证据，属增量但与既往 QuANTUM-First 等证据需并行解读。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用人群为接受强化化疗的新诊断 FLT3 突变 AML 成人，老年或不适合强化疗者需另证。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "摘要未提供不良事件、诱导死亡率或耐受性数据，Gilteritinib 已知毒性谱下的净获益无法从本材料评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:50:34Z"
 }
 }
 }

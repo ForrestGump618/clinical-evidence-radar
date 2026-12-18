@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T17:40:17Z",
+ "updated_at": "2026-12-18T17:50:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T17:40:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 682 条；从当前候选池保留的 682 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T17:50:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 683 条；从当前候选池保留的 683 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 682,
-    "total_items": 682,
+    "new_items": 683,
+    "total_items": 683,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 10.5,
+     "heat": 10.4,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -671,6 +671,7 @@
    "ce718d5ae24f",
    "ce71a27f9e7f",
    "ce71d2330b6c",
+   "ce72170e046f",
    "ce72c310208b",
    "ce7301e63cdb",
    "ce737c633ed3",
@@ -12151,9 +12152,9 @@
    },
    {
     "id": "ce341ee32e37",
-    "title": "Endpoints 在 JPM：我们如何定义 2027 年生物制药议程",
+    "title": "Endpoints 的 JPM 议程：我们如何定义 2027 年生物制药议题",
     "original_title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
-    "summary": "这是一篇媒体评论兼会议议程预告，介绍 Endpoints News 在 2027 年 JPMorgan（JPM）旧金山活动的主题“生物制药权力格局变迁”，并将采访 Sanofi、Revolution Medicines、Roivant、BridgeBio、Takeda 等公司高管，另设中美创新竞争辩论。文中未涉及任何药物临床疗效、安全性或循证研究结果，属于产业观察与会议宣传。",
+    "summary": "这是 Endpoints News 的一篇产业资讯或会议预告。文章介绍其 JPMorgan 会议主题为“生物制药权力格局重塑”，将访谈 Sanofi、Revolution Medicines、Roivant、BridgeBio、Takeda 等高管，并讨论美中创新竞争。全文不包含任何临床研究数据、疗效或安全性结果，也不是监管批准信息。",
     "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce341ee32e37",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce341ee32e37.html",
@@ -12640,6 +12641,23 @@
     "type": "research",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce72170e046f",
+    "title": "ASH 2026：Gilteritinib 改善 FLT3 突变型 AML 患者的无事件生存（EFS）",
+    "original_title": "ASH 2026: Gilteritinib Improves Event-Free Survival in Patients With FLT3 -Mutated AML",
+    "summary": "该条目介绍 ASH 2026 大会报告的 PrECOG PrE0905 随机 II 期试验：在新诊断 FLT3 突变型 AML 成人患者中，Gilteritinib 联合强化化疗相比 Midostaurin 联合相同化疗（一线标准选择之一）延长了无初始治疗失败、复发或死亡的生存时间。报告为会议摘要层级，未见效应量、置信区间、总生存及安全性数据。",
+    "url": "https://ascopost.com/articles/2026/12-december/gilteritinib-improves-event-free-survival-in-patients-with-flt3-mutated-aml/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce72170e046f",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce72170e046f.html",
+    "source_name": "The ASCO Post · 会议代表性成果",
+    "venue": "ASH Annual Meeting 2026",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "会议前沿",
+    "type": "conference",
+    "score": 61.5,
+    "score_label": "中等证据价值",
     "tags": []
    }
   ]
