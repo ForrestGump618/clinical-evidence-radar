@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T05:01:39Z",
+"updated_at": "2026-12-18T06:00:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -20649,6 +20649,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T05:01:39Z"
+}
+},
+"cee40831e1ee": {
+"hash": "4685e7c57fd5069e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "情感与互动自适应实时语音虚拟病人用于临床沟通培训",
+"summary_zh": "这是 npj Digital Medicine（Nature Portfolio）在线发表的一篇研究论文，题为“情感与互动自适应实时语音虚拟病人用于临床沟通培训”。当前输入只含题名、期刊与上线日期（2026-12-18），没有摘要、研究设计、样本量或结果数据。因此它只能作为选题线索，不能据此对其疗效或教学效果作任何判断。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名与期刊出处，缺少摘要、方法、样本与结果数据，无法判断该研究结论的明确性与方向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "可获取信息仅限题名与发表信息，无研究设计、对照设置、结局指标或效应量；按证据分级的锚点，这属于信息不足，不能支撑循证价值判断，需待全文或摘要公布后再评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该论文可能提出基于情感与互动自适应的实时语音虚拟病人这一新干预形态；但因为看不到研究设计和结果，无法确认其能否在既有虚拟病人与标准化患者沟通培训证据之上新增可靠证据。",
+"key_points": [
+"研究对象是临床沟通培训用的实时语音虚拟病人，强调情感与互动自适应，属于医学教育技术方向。",
+"仅有题名与期刊出处，无任何结果信息，不能形成证据性结论。",
+"npj Digital Medicine 为同行评议期刊，但题名本身不构成疗效或教学成效证据。"
+],
+"limitations": [
+"没有摘要和全文内容，无法评估研究设计、对照设置、样本量、结局指标及统计方法。",
+"无法确认是随机对照试验、前后对照还是可行性研究，外部效度与适用人群未知。",
+"不涉及具体临床处方或诊疗推荐，也不应被解读为教学标准变更依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "题名外的信息缺失，无法判断研究设计、随机方式、对照组设置与统计分析质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与效应量，无法评估证据确定性与不确定性范围。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "临床实践影响方面（这里指对临床沟通培训实践的影响）无法从题名判断，需视结局指标（如沟通技能评分、客观结构化临床考试表现）而定。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未知其相对于既有标准化患者、虚拟病人培训的效果是增量、等效还是更差。"
+},
+"applicability": {
+"score": null,
+"reason": "没有描述研究场景、学习者层级（医学生、住院医师或执业者）与语言环境，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性、使用成本、隐私与误训练风险等信息，获益与风险的权衡无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T06:00:33Z"
 }
 }
 }
