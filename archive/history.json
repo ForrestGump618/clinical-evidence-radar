@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T01:20:35Z",
+ "updated_at": "2026-12-18T01:40:19Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -710,7 +710,7 @@
    "title": "Observation-process features are associated with larger domain shift in sepsis mortality prediction: A cross-database evaluation using MIMIC-IV and eICU-CRD",
    "title_zh": "观察过程特征与脓毒症死亡率预测的更大域偏移相关：基于MIMIC-IV与eICU-CRD的跨数据库评估",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "surgery_critical",
    "published_at": "2026-12-17T14:00:00Z",
    "first_seen_at": "2026-12-17T19:50:26Z",
    "organization": "PLOS",
@@ -1426,6 +1426,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cefa1ca76d2a": {
+   "title": "Biomarker-guided environmental prescription for digital medicine",
+   "title_zh": "基于生物标志物的“环境处方”用于数字医学",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-18T01:40:19Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41746-026-03590-6",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cef5b15f4e98": {
    "title": "Diploid donor-specific assembly enhances somatic structural variant detection in cancer genomes",
    "title_zh": "二倍体供者特异性基因组组装提升癌症基因组体细胞结构变异检测",
@@ -1889,6 +1905,22 @@
    "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce554c238960": {
+   "title": "LiteVax-adjuvanted influenza vaccine induces interferon-driven innate activation and accelerates early IgG3 responses in older adults",
+   "title_zh": "LiteVax 佐剂流感疫苗在老年人中诱导干扰素驱动的固有免疫激活并加速早期 IgG3 应答",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-18T01:40:19Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41541-026-01627-1",
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ce534bad753c": {
    "title": "Rationally designed chimeric HIV-1 envelope trimers simultaneously activate distinct broadly neutralizing antibody lineages",
@@ -8134,7 +8166,7 @@
    "title": "Updates to the American Cancer Society prostate cancer screening guidelines",
    "title_zh": "美国癌症协会前列腺癌筛查指南更新",
    "item_type": "research",
-   "specialty_id": "oncology",
+   "specialty_id": "public_health",
    "published_at": "2026-12-01T00:00:00Z",
    "first_seen_at": "2026-12-17T05:50:16Z",
    "organization": "Nature Portfolio",
@@ -8230,7 +8262,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -8726,7 +8758,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
@@ -9142,7 +9174,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "public_health",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",

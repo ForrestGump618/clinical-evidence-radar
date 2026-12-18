@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T01:20:47Z",
+"updated_at": "2026-12-18T01:40:37Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -19989,6 +19989,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T01:20:47Z"
+}
+},
+"cefa1ca76d2a": {
+"hash": "e0b813d77fa42f03",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于生物标志物的“环境处方”用于数字医学",
+"summary_zh": "这是 npj Digital Medicine 的一篇观点/框架性文章，提出“环境处方”（environmental prescription）这一概念：根据数字传感器和临床测量结果，对日常环境暴露做出定量、可审计的调整，并设定明确的安全上限。作者明确指出目前尚无任何组成部分得到验证，主要提出建立证据路径的议题。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章属于概念性框架，未提供任何研究结果、效应量或可执行推荐；作者也明确说明尚无任何组成部分得到验证，因此无法对临床可操作性或疗效作出清晰判断。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "这是研究议程与概念框架类文章，没有原始数据、研究设计或结局结果，只能作为未来研究方向和思路的线索，不能构成循证推荐依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "相对于现有标准治疗和既往证据，该文不提供新的实证数据，只是提出概念术语与所需证据路径，不构成新增循证医学证据。",
+"key_points": [
+"提出“环境处方”概念：定量、可审计地调整日常环境暴露，并设定明确安全上限",
+"由数字传感器与临床测量共同指导，旨在让日常环境成为可量化的诊疗组成部分",
+"作者明确声明目前尚无任何组成部分得到验证，仅勾勒出所需证据路径"
+],
+"limitations": [
+"观点/框架类文章，没有研究设计与实证数据",
+"没有验证性结果、效应量或安全性数据",
+"尚未形成可执行的处方流程或指南推荐"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非实证研究，无研究设计、样本或统计方法可评估"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "作者自述无任何组成部分得到验证，证据确定性极低"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "目前不改变临床实践；影响主要在于未来研究方向的设定"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "概念表述新颖，提示数字医学将环境暴露纳入处方化管理的思路，但无数据支撑其增量价值"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群、场景、暴露种类与实施条件，无法判断适用性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与获益数据；仅提出需设定安全上限的原则，无法量化获益风险比"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T01:40:37Z"
+}
+},
+"ce554c238960": {
+"hash": "4a015eab1449fdfc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "LiteVax 佐剂流感疫苗在老年人中诱导干扰素驱动的固有免疫激活并加速早期 IgG3 应答",
+"summary_zh": "这是 npj Vaccines 的一篇研究论文，仅有题名，没有摘要；题目提示研究使用 LiteVax 佐剂流感疫苗，在老年人群中观察到干扰素驱动的固有免疫激活，并加快早期 IgG3 抗体应答。缺乏研究设计、样本量、对照与具体结果的任何细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名，无摘要、样本量、设计、终点数值或统计结果，无法判断主要结论的明确性和稳健性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "可评估的信息只有标题所提示的免疫学机制和人群线索，缺少研究设计、样本规模、对照设置和结局数据，证据价值无法判断，因此按信息不足处理。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示涉及佐剂疫苗在老年人中的固有免疫激活与早期 IgG3 应答，可能是新的机制或早期临床数据，但因为无摘要与结果，无法确认是否构成新增循证证据或仅属早期探索。",
+"key_points": [
+"对象为老年人流感疫苗接种，使用 LiteVax 佐剂",
+"题目提示干扰素驱动的固有免疫激活，以及早期 IgG3 应答加快",
+"仅有题名，无摘要与结果数据，无法评估效应量与安全性"
+],
+"limitations": [
+"仅有题名，缺摘要、研究设计、样本量与结果",
+"无法判断是早期 I/II 期、机制子研究还是观察性研究",
+"无法评估临床终点（如保护效力、重症流感）与安全性数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、随机化、对照与盲法均未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无样本量、效应量与置信区间信息，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅涉及免疫原性与机制指标，对临床实践的影响无法估计"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法确认与既往佐剂流感疫苗证据相比的增量；IgG3 与干扰素通路提示可能为机制层面新线索，但缺乏数据支持"
+},
+"applicability": {
+"score": null,
+"reason": "仅从题名可知人群为老年人，接种场景、地区与疫苗株组分未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/不良事件与获益数据，无法评估获益风险比"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T01:40:37Z"
 }
 }
 }
