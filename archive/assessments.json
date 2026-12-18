@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T15:41:49Z",
+"updated_at": "2026-12-18T16:01:09Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -23945,6 +23945,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T15:41:49Z"
+}
+},
+"ce5a39a3f7b3": {
+"hash": "283e4bb5eb46c712",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "超声造影评估肾梗阻（Definity，II期，密歇根大学）",
+"summary_zh": "这项II期研究（n=10）在肾梗阻手术前后用Definity超声造影评估肾皮质灌注参数，包括达峰时间、峰值强度和平均通过时间，以比较正常肾与梗阻肾的差异。登记结果中，正常肾和梗阻肾均各列出两组数值（推测为术前和术后），无统计学分析、无标准差或p值；来源说明还指出峰值强度等指标依赖仪器增益、深度和造影剂用量，属于任意单位，组间不可比，因此未用于判断梗阻。目前只能视为超声造影评价肾梗阻的早期可行性信号，不能作为诊断效能结论。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "结果只列出各组逐条测量的原始数值，未给出均值±离散度、样本量分布、统计检验或术前/术后时间点标签；部分指标明确标注为仪器依赖的任意单位，因此无法判断是否存在有意义差异。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "单中心、样本量极小（n=10）、无对照分析和统计推断，仅能提供假设生成层面的可行性信息；Definity用于肾评价属于超说明书探索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "现有肾梗阻影像评估主要依赖超声、CT/MR和核素显像，超声造影灌注参数能否提供增量诊断信息仍需更大样本验证；本登记数据尚不足以确立新增证据。",
+"key_points": [
+"II期、n=10、单中心，手术前后两次评估",
+"多项灌注参数因仪器设置差异为任意单位，明确未用于判断梗阻",
+"无统计分析与不确定性度量，仅为早期可行性信号"
+],
+"limitations": [
+"样本量极小且缺乏统计推断",
+"多项指标无法在记录、个体和组间比较（来源自述）",
+"无诊断准确性参考标准（敏感度、特异度、ROC等）数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "II期小样本单中心设计为可接受探索，但缺乏统计分析与方法学细节。"
+},
+"certainty_of_evidence": {
+"score": 22.0,
+"reason": "无置信区间、无检验，且关键指标受仪器设置影响不可比。"
+},
+"clinical_impact": {
+"score": 28.0,
+"reason": "现阶段对肾梗阻的临床决策或指南无直接影响。"
+},
+"incremental_value": {
+"score": 38.0,
+"reason": "超声造影评价肾皮质灌注是新颖方向，但登记数据未提供增量诊断效能的证据。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "n=10的单中心人群，外推至常规泌尿外科人群受限。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "Definity已获FDA批准用于肝、心超声评价，安全性背景相对熟悉，但本登记未报告不良事件数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T16:01:05Z"
+}
+},
+"ce4add4f6213": {
+"hash": "7b7c8498ddd84dd2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Lebrikizumab治疗吸入激素+第二种控制药仍未控制哮喘的III期研究",
+"summary_zh": "这项罗氏III期、随机双盲、安慰剂对照研究（n=1067）在已用ICS加至少一种二线控制药仍控制不佳的哮喘患者中，比较lebrikizumab 37.5 mg、125 mg与安慰剂（每4周皮下注射，52周双盲期+52周延长期）。主要终点52周调整哮喘急性发作率在生物标志物高组：安慰剂0.73，两剂量均为0.54，两个剂量的率比均为0.74（95% CI 0.54–1.01，p分别为0.0571和0.0560），未达到统计学显著性；生物标志物低组未见获益（安慰剂0.34，低剂量0.50，高剂量0.35）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点的点估计方向、率比、95% CI和p值均有明确报告：数值方向偏向lebrikizumab，但CI跨过1且p略大于0.05，因此结论“未达统计学显著”是明确的；次级终点与安全性未在可见信息中呈现。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 68,
+"evidence_value_reason_zh": "大样本、多中心、双盲安慰剂对照III期试验方法学扎实，且按生物标志物分层，提供了抗IL-13单抗在此人群的明确阴性/未达主要终点证据；构成验证性或阴性证据而非阳性突破，因此属中等偏上的循证价值。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该III期试验为生物标志物分层哮喘人群提供了新的随机对照数据，但方向主要是“未见显著获益”，对既往抗IL-13通路疗效证据起验证/否定作用，而非新增阳性疗效证据。",
+"key_points": [
+"n=1067，III期双盲安慰剂对照，按生物标志物状态分层",
+"生物标志物高组率比0.74（95% CI 0.54–1.01），p≈0.056，未达显著",
+"生物标志物低组无明显获益，提示需精准选择人群"
+],
+"limitations": [
+"结果仅呈现主要终点，缺乏次要终点与急性加重严重程度等信息",
+"登记信息未提供安全性和不良事件数据",
+"仅有登记结果摘要，非完整同行评议全文，缺乏完整统计分析细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 76.0,
+"reason": "大样本随机双盲安慰剂对照III期设计，并做生物标志物分层，方法学强度高；但可见数据报告较简略。"
+},
+"certainty_of_evidence": {
+"score": 68.0,
+"reason": "主要终点置信区间跨过1、p值接近但大于0.05，整体属于不确定但方向一致的阴/中性结果。"
+},
+"clinical_impact": {
+"score": 62.0,
+"reason": "若确认无显著获益，将支持在哮喘中避免或谨慎使用抗IL-13单抗，影响生物制剂选择路径。"
+},
+"incremental_value": {
+"score": 58.0,
+"reason": "此前lebrikizumab在III期（如LAVOLTA）已获阴性结果，本研究报告对既有证据验证性强，但非新增阳性突破。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "纳入ICS加二线控制药仍未控制的哮喘患者，覆盖人群较广，但可见信息未披露地区构成。"
+},
+"benefit_risk": {
+"score": 58.0,
+"reason": "疗效证据未达统计学显著，而本登记未报告不良事件，获益/风险比无法全面评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T16:01:05Z"
+}
+},
+"ce3e75cfcef9": {
+"hash": "51c23b0f2184bc4a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "TNM001在健康早产儿和足月儿中的I/II期研究（安全性/PK）",
+"summary_zh": "这项由珠海泰诺麦博开展的I/II期研究（n=31）在中国健康早产儿和足月儿中评价TNM001注射液（抗RSV单抗）的安全性与药代动力学。登记结果中，至少发生一次不良事件的人数为：80 mg组7例、120 mg组5例、160 mg组7例、安慰剂组5例；发生严重不良事件的人数为：80 mg组1例、120 mg组1例、160 mg组0例、安慰剂组0例。数据未给出各组样本量、随访时长、统计学比较和不良事件具体类型，仅能支持早期安全性的初步信号。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "不良事件和严重不良事件仅以绝对例数报告，缺少各队列分母、发生率和组间比较，无法判断差异是否超出小样本随机波动。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "I/II期、样本量仅31例，主要关注安全性和PK，未评价RSV感染预防效力；属早期探索性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "RSV婴儿预防已有帕利珠单抗和尼塞韦单抗等既有证据体系，本登记仅提供中国健康婴儿的早期安全性和PK信号，尚无效力或免疫原性数据支撑新增循证证据。",
+"key_points": [
+"I/II期、n=31，仅评价安全性和PK",
+"AE例数在各剂量组与安慰剂组相近，SAE为0–1例",
+"缺乏分母、发生率和任何统计学比较"
+],
+"limitations": [
+"样本量小且未报告各队列样本量",
+"无RSV感染预防效力、免疫原性等临床终点",
+"单一国家、健康婴儿人群，外推受限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 32.0,
+"reason": "早期剂量探索设计样本量小，结果报告未提供分母与统计比较。"
+},
+"certainty_of_evidence": {
+"score": 24.0,
+"reason": "仅绝对例数、无置信区间和检验，结论不确定性高。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "尚不能影响RSV婴儿预防的临床实践或指南。"
+},
+"incremental_value": {
+"score": 32.0,
+"reason": "为候选抗RSV单抗提供早期安全性背景信息，但相对既有被动免疫证据增量有限。"
+},
+"applicability": {
+"score": 28.0,
+"reason": "仅限中国健康早产儿和足月儿、31例，适用范围窄。"
+},
+"benefit_risk": {
+"score": 38.0,
+"reason": "短期安全性信号未见明显失衡，但暴露小、随访与AE类型信息缺失，获益/风险无法量化。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T16:01:05Z"
+}
+},
+"ce2521cd7299": {
+"hash": "54e2a7f633fe0ffd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Tralokinumab单药治疗儿童中重度特应性皮炎——TRAPEDS 1（II期）",
+"summary_zh": "LEO Pharma的II期TRAPEDS 1研究（n=28）在儿童中重度特应性皮炎中评估tralokinumab的药代动力学、安全性和有效性，疗程最长约194周。登记结果仅呈现 Week 12/16 的PK参数：低剂量方案与高剂量方案的Ctrough分别为47.15 vs 105.02，Cmax为102.39 vs 154.45，AUC为1621.48 vs 1664.54；未见湿疹面积与严重度、瘙痒、IGA等疗效终点，也未见安全性数据或统计学比较。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "结果仅给出少数受试者的PK数值，无离散度、无剂量间统计学比较，且未见主要疗效和安全性结果，无法判断临床明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "II期、n=28的儿童PK/剂量探索研究，提供剂量-暴露关系信息，但无对照疗效数据；属早期支持性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "tralokinumab在青少年及成人中重度特应性皮炎已有III期证据并获批，本登记提供的是儿童PK桥接数据，尚未构成新增疗效证据。",
+"key_points": [
+"II期、n=28，儿童中重度特应性皮炎",
+"仅报告Ctrough、Cmax、AUC的剂量间数值差异，无统计检验",
+"未见疗效终点（EASI、IGA、瘙痒）与安全性结果"
+],
+"limitations": [
+"结果面板缺少疗效与安全性主要结果",
+"样本量小、无对照组或离散度指标",
+"仅有登记摘要，无完整同行评议全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "小样本剂量探索/开放标签PK评估，可见信息中缺乏对照与统计方法细节。"
+},
+"certainty_of_evidence": {
+"score": 24.0,
+"reason": "无置信区间或检验，PK数值的可比性无法评估。"
+},
+"clinical_impact": {
+"score": 26.0,
+"reason": "尚不足以改变儿童特应性皮炎治疗选择或指南推荐。"
+},
+"incremental_value": {
+"score": 34.0,
+"reason": "为儿童剂量选择提供PK桥接依据，相对既有成人和青少年证据增量有限。"
+},
+"applicability": {
+"score": 34.0,
+"reason": "n=28的儿童特定人群，适用人群窄，需外推验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "可见结果未包含任何安全性或不良事件数据，获益/风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T16:01:05Z"
+}
+},
+"ce9220b3b5c2": {
+"hash": "a2891ba99a92acdf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HelloNation 中行为健康专家 Cody Luke 与 David Spencer 解读治疗频率及疗程时长",
+"summary_zh": "这是发布于 PR Newswire Health 频道的企业/机构新闻稿（drug_news），主题是介绍 HelloNation 平台上的行为健康专家对心理治疗频率与治疗时长的科普解读。输入中除标题与来源外，摘要字段仅为“PRNewswire”，没有提供任何研究设计、样本量、结局数据或指南推荐信息。按证据评估规则，该条目属于二手线索，不能据此判断疗效或形成临床结论。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿标题与来源，摘要字段无实质内容；无法判断其提出的治疗频率/疗程观点是否有具体依据、是否有明确推荐或一致结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该条目不属于原始研究或指南类证据，而是科普性的新闻稿或平台宣传稿；没有可评估的方法学、人群或结局数据，作为临床证据的价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新闻稿或科普解读只转述专家观点，没有提供新试验数据；因此相对于现有行为健康标准实践，未新增循证医学证据。",
+"key_points": [
+"该条目的类型为药企或产业资讯（drug_news），属于二手线索，并非原始研究或指南。",
+"摘要缺失，无法获知治疗频率与疗程主张的具体依据、人群或结局。",
+"专家个人观点或平台宣传不能作为处方或治疗决策依据。"
+],
+"limitations": [
+"摘要字段仅为“PRNewswire”，没有实质研究内容，因此信息严重不足。",
+"没有同行评议、研究设计、样本量与结局指标的描述。",
+"内容可能具有平台宣传或商业推广属性，人物身份与利益关系未披露。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿没有描述任何研究方法，因此无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有数据或结果可供判断，证据确定性未知；未提供数据不等于疗效结论。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "没有涉及具体干预措施与结局，因此无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断其是否相较现有行为健康实践提供增量信息，实际上未提供可评估的新数据。"
+},
+"applicability": {
+"score": null,
+"reason": "人群、场景与适用条件均未描述，因此适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何安全性或获益数据，因此获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T16:01:09Z"
 }
 }
 }

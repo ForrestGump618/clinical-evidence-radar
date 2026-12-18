@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T15:40:37Z",
+ "updated_at": "2026-12-18T16:00:18Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -31,6 +31,22 @@
    "doi": null,
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce9220b3b5c2": {
+   "title": "In HelloNation, Behavioral Health Experts Cody Luke and David Spencer Explain Therapy Frequency and How Long Therapy Takes",
+   "title_zh": "HelloNation 中行为健康专家 Cody Luke 与 David Spencer 解读治疗频率及疗程时长",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T15:52:00Z",
+   "first_seen_at": "2026-12-18T16:00:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/in-hellonation-behavioral-health-experts-cody-luke-and-david-spencer-explain-therapy-frequency-and-how-long-therapy-takes-302971846.html",
+   "evidence_value_score": 5,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
@@ -868,7 +884,7 @@
   },
   "ce5a39a3f7b3": {
    "title": "Contrast Enhanced Ultrasound for Renal Obstruction",
-   "title_zh": "",
+   "title_zh": "超声造影评估肾梗阻（Definity，II期，密歇根大学）",
    "item_type": "trial",
    "specialty_id": "nephrology",
    "published_at": "2026-12-18T00:00:00Z",
@@ -878,8 +894,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05090800",
-   "evidence_value_score": 58,
-   "clarity_level": "moderate",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce4c387369c7": {
@@ -900,7 +916,7 @@
   },
   "ce4add4f6213": {
    "title": "A Study of Lebrikizumab in Participants With Uncontrolled Asthma on Inhaled Corticosteroids and a Second Controller Medication",
-   "title_zh": "",
+   "title_zh": "Lebrikizumab治疗吸入激素+第二种控制药仍未控制哮喘的III期研究",
    "item_type": "trial",
    "specialty_id": "respiratory",
    "published_at": "2026-12-18T00:00:00Z",
@@ -910,9 +926,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT01868061",
-   "evidence_value_score": 72,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 68,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce470bc4210b": {
    "title": "ORGANOTREAT-01: a prospective multicenter interventional trial of organoid-guided precision treatment in advanced refractory colorectal cancer",
@@ -932,7 +948,7 @@
   },
   "ce3e75cfcef9": {
    "title": "A Study of TNM001 in Chinese Healthy Preterm and Term Infants",
-   "title_zh": "",
+   "title_zh": "TNM001在健康早产儿和足月儿中的I/II期研究（安全性/PK）",
    "item_type": "trial",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-18T00:00:00Z",
@@ -942,8 +958,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05630573",
-   "evidence_value_score": 62,
-   "clarity_level": "moderate",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce25a39129a5": {
@@ -964,7 +980,7 @@
   },
   "ce2521cd7299": {
    "title": "Tralokinumab Monotherapy for Children With Moderate-to-severe Atopic Dermatitis - TRAPEDS 1 (TRAlokinumab PEDiatric Trial no. 1)",
-   "title_zh": "",
+   "title_zh": "Tralokinumab单药治疗儿童中重度特应性皮炎——TRAPEDS 1（II期）",
    "item_type": "trial",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-18T00:00:00Z",
@@ -974,8 +990,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05388760",
-   "evidence_value_score": 58,
-   "clarity_level": "moderate",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce18cdd41eaf": {
@@ -1702,7 +1718,7 @@
    "title": "Observation-process features are associated with larger domain shift in sepsis mortality prediction: A cross-database evaluation using MIMIC-IV and eICU-CRD",
    "title_zh": "观察过程特征与脓毒症死亡率预测的更大域偏移相关：基于MIMIC-IV与eICU-CRD的跨数据库评估",
    "item_type": "research",
-   "specialty_id": "surgery_critical",
+   "specialty_id": "infectious",
    "published_at": "2026-12-17T14:00:00Z",
    "first_seen_at": "2026-12-17T19:50:26Z",
    "organization": "PLOS",
@@ -8838,7 +8854,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "immunology",
+   "specialty_id": "nephrology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
@@ -9254,7 +9270,7 @@
    "title": "Updates to the American Cancer Society prostate cancer screening guidelines",
    "title_zh": "美国癌症协会前列腺癌筛查指南更新",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "oncology",
    "published_at": "2026-12-01T00:00:00Z",
    "first_seen_at": "2026-12-17T05:50:16Z",
    "organization": "Nature Portfolio",
@@ -9350,7 +9366,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "endocrinology",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -9846,7 +9862,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "pediatrics",
+   "specialty_id": "infectious",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
@@ -10262,7 +10278,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "infectious",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",
