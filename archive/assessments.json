@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T14:19:23Z",
+"updated_at": "2026-12-18T14:51:06Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -23450,6 +23450,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T14:11:17Z"
+}
+},
+"ce341ee32e37": {
+"hash": "6263667eba2caa1c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Endpoints 在 JPM：我们如何定义 2027 年生物制药议程",
+"summary_zh": "这是一篇媒体评论兼会议议程预告，介绍 Endpoints News 在 2027 年 JPMorgan（JPM）旧金山活动的主题“生物制药权力格局变迁”，并将采访 Sanofi、Revolution Medicines、Roivant、BridgeBio、Takeda 等公司高管，另设中美创新竞争辩论。文中未涉及任何药物临床疗效、安全性或循证研究结果，属于产业观察与会议宣传。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章是行业议程预告与观点评论，没有可评估的临床结果、疗效结论或推荐意见，因此无法判断其结果是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "全文未报告任何新试验、新数据或新指南推荐，只是会议主题与嘉宾安排，未增加相对于既有标准的循证证据。",
+"key_points": [
+"Endpoints News 公布 2027 年 JPM 活动主题：生物制药“权力格局变迁”。",
+"拟采访 Sanofi、Revolution Medicines、Roivant、BridgeBio、Takeda 等公司负责人及睡眠医学学者。",
+"全文无临床研究数据或治疗学结论，属于产业评论线索。"
+],
+"limitations": [
+"非研究性文献，无方法学、样本、终点与结果信息。",
+"属媒体评论/会议宣传，非同行评议证据，不可作为处方或指南依据。",
+"提到的企业动向与“下一个重磅药物类别”为推测性观点，未给出数据支撑。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文本，无研究设计、样本或统计方法可供评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何结果或数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "不涉及治疗干预或临床终点，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "仅为行业议程与观点评论，不含新增数据或推荐，增量价值可判定为零。"
+},
+"applicability": {
+"score": null,
+"reason": "无目标人群、干预或结局信息，适用性无法判定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未描述任何干预的获益或风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T14:51:06Z"
 }
 }
 }

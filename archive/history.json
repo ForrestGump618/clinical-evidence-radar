@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T14:18:30Z",
+ "updated_at": "2026-12-18T14:50:15Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -31,6 +31,22 @@
    "doi": null,
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce341ee32e37": {
+   "title": "Endpoints at JPM: How we're defining the biopharma agenda for 2027",
+   "title_zh": "Endpoints 在 JPM：我们如何定义 2027 年生物制药议程",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T14:42:32Z",
+   "first_seen_at": "2026-12-18T14:50:15Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/endpoints-at-jpm-how-were-defining-the-biopharma-agenda-for-2027/",
+   "evidence_value_score": 3,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
