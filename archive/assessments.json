@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T18:20:25Z",
+"updated_at": "2026-12-18T18:40:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -25375,6 +25375,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T18:20:25Z"
+}
+},
+"ce396e0e5e2d": {
+"hash": "48731197a1c063ca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA拟简化临床试验文书要求并提出新的质量管理规则",
+"summary_zh": "Endpoints News报道称，FDA发布拟议政策变更，计划取消部分临床试验申办方的文书要求，并新增质量管理相关规则，被称为对临床试验监管的一次较大幅度修订。所给摘要内容被截断，未见具体条款、生效时间表或征求意见安排，也无任何试验结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有政策'拟议变更'的概述性描述，摘要被截断，缺少具体条款内容、适用范围、时间表与是否已定稿，无法判断其明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "这是监管政策动向的二手新闻报道，不含研究设计、样本或疗效/安全性数据，无法据此评估任何干预措施的循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该内容是监管流程与合规要求层面的政策提案报道，不产生关于治疗效应或临床结局的新证据，仅可能间接影响未来试验的执行方式与数据质量。",
+"key_points": [
+"FDA拟取消部分临床试验文书要求并新增质量管理规则，属监管政策提案",
+"信息来自媒体报道，摘要被截断，缺乏条款细节与时间表",
+"不涉及任何疗效或安全性数据，不构成新增临床证据"
+],
+"limitations": [
+"来源为产业/政策新闻（drug_news），非同行评议的原始研究或指南文件",
+"摘要被截断，无法核实提案的具体内容、适用范围与实施状态",
+"未提供官方文件链接或文本，无法判断对现有实践的实际影响"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，不存在可评估的研究设计、偏倚控制或统计方法。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "不涉及效应估计或结局数据，无从判断证据确定性。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "政策提案可能通过改变试验文书与质量管理要求间接影响试验执行与数据质量，但无直接临床结局影响证据，且尚未生效。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "相对既有监管框架属流程性调整线索，但与标准治疗或既有临床证据的增量无关。"
+},
+"applicability": {
+"score": null,
+"reason": "适用对象为临床试验申办方而非患者人群，具体适用范围因摘要截断而未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未提供任何获益或风险数据，无法评估获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T18:40:29Z"
 }
 }
 }

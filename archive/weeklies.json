@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T18:20:15Z",
+ "updated_at": "2026-12-18T18:40:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T18:20:15Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 684 条；从当前候选池保留的 684 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T18:40:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 685 条；从当前候选池保留的 685 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 684,
-    "total_items": 684,
+    "new_items": 685,
+    "total_items": 685,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
     "sources_total": 112,
-    "sources_ok": 110
+    "sources_ok": 111
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 14.3,
+     "heat": 14.1,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 10.3,
+     "heat": 10.2,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -517,6 +517,7 @@
    "ce38c969b91f",
    "ce38fa42d5f4",
    "ce38fafff88a",
+   "ce396e0e5e2d",
    "ce39749f368d",
    "ce39779343aa",
    "ce39cf351d84",
@@ -12675,6 +12676,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce396e0e5e2d",
+    "title": "FDA拟简化临床试验文书要求并提出新的质量管理规则",
+    "original_title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+    "summary": "Endpoints News报道称，FDA发布拟议政策变更，计划取消部分临床试验申办方的文书要求，并新增质量管理相关规则，被称为对临床试验监管的一次较大幅度修订。所给摘要内容被截断，未见具体条款、生效时间表或征求意见安排，也无任何试验结果数据。",
+    "url": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce396e0e5e2d",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce396e0e5e2d.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-18T18:31:34Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 1.5,
     "score_label": "信息不足",
     "tags": []
    }

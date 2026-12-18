@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T18:20:15Z",
+ "updated_at": "2026-12-18T18:40:18Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -32,6 +32,22 @@
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce396e0e5e2d": {
+   "title": "FDA proposes streamlined clinical-trials paperwork, new quality rules",
+   "title_zh": "FDA拟简化临床试验文书要求并提出新的质量管理规则",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T18:31:34Z",
+   "first_seen_at": "2026-12-18T18:40:18Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/fda-proposes-streamlined-clinical-trials-paperwork-new-quality-rules/",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ceea70bfceb0": {
