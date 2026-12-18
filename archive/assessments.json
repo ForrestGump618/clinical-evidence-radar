@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T17:10:36Z",
+"updated_at": "2026-12-18T17:41:06Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -24605,6 +24605,666 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T17:10:36Z"
+}
+},
+"cede0c749eae": {
+"hash": "49a8c87cf20d9646",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：FDA提出加快临床试验的新规，并公布试点项目参与企业名单",
+"summary_zh": "FDA宣布拟议规则，旨在加速新药临床试验申请（IND）路径，点名九家企业参与试点，目标是把早期临床试验的开发周期缩短6至12个月。这属于HHS“Operation TrialBlazer”计划的一部分，官方称意在降低监管不确定性、改善受试者可及性。报道正文受付费墙限制，该规则目前仅为拟议状态，尚无任何有效性和安全性结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "政策事实（提出拟议规则、九家企业参加试点、目标缩短6至12个月）表述明确，但具体条款、时间表与评估指标未在可见摘要中披露，且规则尚属“拟议”阶段。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "这是监管政策与程序性新闻，不含任何临床研究设计、人群或疗效/安全性数据，不能作为循证实践判断依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "它改变的是监管审评流程，不提供关于任何治疗措施有效性与安全性的新增循证证据。",
+"key_points": [
+"FDA提出拟议规则，瞄准IND申请路径提速",
+"九家企业入选试点，目标缩短早期开发6-12个月",
+"属HHS Operation TrialBlazer，尚无结果数据"
+],
+"limitations": [
+"仅为拟议规则，尚未定稿，最终内容可能变化",
+"报道正文付费墙截断，缺少规则细节与评估指标",
+"政策新闻不构成疗效/安全性证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结局数据，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "长期或影响试验启动速度，但无直接临床结局影响"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "属监管流程更新，非临床证据增量"
+},
+"applicability": {
+"score": null,
+"reason": "适用范围取决于未公布的规则条文，无法判断"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何风险或获益数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:40:43Z"
+}
+},
+"ce71a27f9e7f": {
+"hash": "4e99ba251bd92722",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "英国首份官方报告显示：疫苗接种差距对贫困地区影响最大",
+"summary_zh": "英国健康安全局（UKHSA）首份年度疫苗不平等报告显示，英格兰疫苗接种覆盖率受贫困和地区、族裔差异影响显著：黑人加勒比裔孕妇RSV疫苗覆盖率为33.4%，华裔为75.3%；伦敦孕产妇RSV接种率50.4%，低于西南部68.2%。最贫困地区6月龄“6合1”疫苗的贫困梯度差距最大。",
+"clarity_level": "clear",
+"clarity_reason_zh": "报告结论与关键覆盖率数值（族裔、地区、贫困层次）在摘要中直接量化呈现，方向一致，无歧义。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "这是全国性常规免疫监测的首份官方不平等分析，数据来自系统化接种登记，适合描述覆盖差距并支持公共卫生资源靶向；但为描述性生态学数据，无因果推断或个体层面调整。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "首次以官方年度报告形式量化英格兰疫苗覆盖的贫困/族裔/地区差异，为干预靶向与不平等监测提供新的基线证据（健康服务与公共卫生层面，而非新疗法疗效）。",
+"key_points": [
+"黑人加勒比裔孕妇RSV接种率33.4%，华裔75.3%，相差逾一倍",
+"伦敦几乎全部免疫项目覆盖率最低，孕妇RSV为50.4%",
+"最贫困地区6月龄“6合1”疫苗的贫困差距最大"
+],
+"limitations": [
+"摘要文本被截断，缺少统计方法、置信区间与调整因素说明",
+"为常规监测/生态学设计，不能推断贫困与接种率之间的因果关系",
+"仅限英格兰，外推至其他卫生体系受限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "基于全国常规免疫监测的官方年度报告，数据系统但不平等梯度分析细节未披露"
+},
+"certainty_of_evidence": {
+"score": 70.0,
+"reason": "覆盖率数值来自全国登记记录，描述性结果确定性较高，但无因果推断能力"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "不直接改变个体诊疗，但可指导接种服务与资源投放的公共卫生决策"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "首份官方不平等报告，确立可年度比较的基线"
+},
+"applicability": {
+"score": 55.0,
+"reason": "对英格兰免疫政策和地方卫生部门高度适用，国际外推需谨慎"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未评估任何干预的获益或风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:40:43Z"
+}
+},
+"ced33e452101": {
+"hash": "64bbedd3798bc483",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NICE推荐两款用于前列腺癌筛查的人工智能工具",
+"summary_zh": "NICE草案指南推荐Ibex Prostate与Paige Prostate Suite两款AI工具辅助病理医生分析前列腺活检数字图像，在评估的七款技术中仅有这两款被推荐在NHS常规使用，其余五款仅限研究。摘要提及基于四项研究的分析估计Paige的效能，但专家对支持该推荐证据的充分性提出质疑，具体数值因摘要截断未完整呈现。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "草案推荐的适用范围（常规使用与仅限研究使用）划分明确，但摘要中证据估算被截断，且专家对证据充分性的质疑未在可见文本中给出具体理由。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "由国家级HAT评估机构依据四项研究作出草案推荐，具有明确的卫生技术评估程序价值；但属草案、研究数量有限且已报道外部专家对证据质疑，尚不足以构成改变实践的强证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该推荐汇总的是既有证据而非新增原始试验数据；其增量在于NHS常规使用的正式评估结论，但为草案且证据强度受质疑，最终是否形成新实践尚不确定。",
+"key_points": [
+"草案推荐Ibex Prostate与Paige Prostate Suite用于NHS常规病理辅助",
+"七款被评估AI中其余五款仅建议在研究中使用",
+"有四研究分析支持，但专家质疑证据充分性",
+"2024年英格兰逾6.1万例前列腺癌诊断，诊断服务承压"
+],
+"limitations": [
+"为草案指南，尚未定稿，推荐可能调整",
+"可见摘要缺少具体诊断准确性数值与偏倚风险评估",
+"未提及是否需要前瞻性真实世界验证或人员培训归口"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "基于四项研究的HTA评估流程本身严谨，但研究数量少、个体研究质量无法从摘要判断"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "草案阶段，且摘要显示专家对支撑证据存在质疑，确定性有限"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "若落地将影响NHS前列腺活检病理流程与AI部署"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "为AI病理工具的首批规范化使用途径提供依据，但非原始疗效证据"
+},
+"applicability": {
+"score": 60.0,
+"reason": "面向NHS病理科的具体部署建议，适用对象明确但依赖数字病理基础设施"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "AI作为辅助工具的获益（减少漏诊、节省病理阅片负担）与过度诊断/依赖风险未在摘要中量化"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:40:43Z"
+}
+},
+"ceeb8e2fd00d": {
+"hash": "d1f839627bf220d7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Concerto Biosciences：挖掘微生物菌群相互作用的应用潜力",
+"summary_zh": "MIT校友创办的初创公司Concerto Biosciences利用智能手机大小的装置高通量混合微生物，构建其称规模最大的微生物相互作用数据集，并训练机器学习模型预测未测试组合的表现。公司目标是开发用于湿疹、酵母菌感染以及食品添加剂等产品，目前尚处于 preclinical 早期平台探索阶段，报道未提供临床数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要只描述技术平台与商业目标，未给出任何候选产品、试验设计、样本量或疗效/安全性结果，状态为早期研发。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "属于企业孵化与机构新闻，无已发表研究设计、数据或同行评议结果，不能作为循证判断依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何关于具体治疗或食品干预的试验数据，仅为技术平台与公司进展的叙述。",
+"key_points": [
+"以高通量微孔培养构建微生物相互作用数据集",
+"用机器学习预测未测试菌群组合的功能表现",
+"目标方向包括湿疹、酵母菌感染与食品添加剂，尚无临床数据"
+],
+"limitations": [
+"无研究设计、样本量与终点数据",
+"企业/机构宣传性质，缺乏同行评议全文",
+"所述“最大数据集”等表述无独立验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无研究设计可评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结局数据，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "产品尚处早期研发，距离临床决策极远"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "仅为技术平台与公司概况，不构成临床证据增量"
+},
+"applicability": {
+"score": null,
+"reason": "尚无明确适应证人群或可及的产品形式"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何获益或安全性信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:40:43Z"
+}
+},
+"ceb49897b051": {
+"hash": "46962e72cb144302",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：Claude“猜想”出一些非常奇异的生物学",
+"summary_zh": "这是STAT新闻通讯中的一则评论性报道片段，提及Anthropic公司发布了一批由其AI模型Claude生成的“潜在发现”，并称结果“颇为离奇”。正文被付费墙截断，未提供任何可核查的研究设计、数据或结果。本质上属于产业/媒体解读，而非同行评议研究。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有通讯导语和付费墙提示，无研究设计、样本、终点或数值结果，无法判断其结论含义或可靠性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于媒体评论/产业资讯（Anthropic公司公告的二手转述），无可评价的方法学与结果数据，不能作为循证证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "AI生成的“潜在生物学猜想”未经实验验证、未经同行评议，不构成相对于现有标准治疗或既往证据的新增临床证据。",
+"key_points": [
+"STAT通讯中对Anthropic发布Claude生成“潜在发现”的评论性报道，正文付费墙截断。",
+"内容为产业动态与媒体解读，无实验数据或临床终点。",
+"不能作为治疗决策或指南制定的证据来源。"
+],
+"limitations": [
+"仅有导语，正文不可及，缺乏任何可评估的原始数据。",
+"AI推测性输出未经实验与同行评议验证。",
+"来源为二手媒体评论，非原始研究或监管文件。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无方法学内容可评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及任何临床结局或实践路径，影响无法判断。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "属推测性AI输出，未提供可与既往证据比较的增量信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定人群或场景，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:40:55Z"
+}
+},
+"cef8e71ddec7": {
+"hash": "676983b24f6cf8d8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于视觉Transformer评估超声心动图图像适用性可改善心力衰竭结局预测",
+"summary_zh": "npj Digital Medicine在线发表的一篇论文（仅有题名与DOI），主题为用视觉Transformer自动评估超声心动图图像质量/适用性，并报告其可改善心衰结局预测。因摘要缺失，无法获知样本量、模型构建、验证方式及预测性能指标。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题与DOI，无摘要与结果数据，无法判断模型性能增量与临床意义的具体幅度。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "系同行评议期刊的原创研究，方向有价值（AI质控+预后预测），但仅有题名，缺乏设计、样本、验证与效应量信息，现阶段循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若为前瞻或外部验证且显示预测增益，可构成方法学增量；但基于当前可见信息无法确认其相对既往心衰预测模型的真正增益。",
+"key_points": [
+"npj Digital Medicine原创研究，提出以视觉Transformer评估心超图像适用性。",
+"声称该评估可改善心衰结局预测，但具体性能数据不可见。",
+"目前仅有题名，需获取完整全文方可评价。"
+],
+"limitations": [
+"摘要缺失，无法评估研究设计、队列来源、样本量与验证策略。",
+"未报道预测性能（如C指数、校准度）与相对于既有模型的增量。",
+"AI模型类研究需关注外部验证与泛化性，题名中无法判断。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、数据来源与验证方法均未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供临床决策或工作流改变的具体证据。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法比较其相对既有心衰预后模型的增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "人群（心衰亚型、中心来源）与部署条件未描述。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/误判风险数据，获益风险不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:40:55Z"
+}
+},
+"cef826149fcc": {
+"hash": "4163e65916dbb53a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SYNSTAR01——EGFR靶向ADC SYS6010在TKI经治EGFR突变NSCLC中表现亮眼",
+"summary_zh": "Nature Reviews Clinical Oncology的Research Highlight条目，标题称EGFR靶向抗体偶联药物SYS6010在TKI经治的EGFR突变非小细胞肺癌中“表现亮眼”（对应SYNSTAR01研究）。但摘要缺失，无法获知研究分期、样本量、ORR/PFS等具体数据及安全性。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题式结论词（“shines bright”），无任何疗效数值、样本或设计信息，明确性不足。",
+"evidence_value_level": "low",
+"evidence_value_score": 36,
+"evidence_value_reason_zh": "为综述期刊的亮点转述（二手报道），非原始全文；虽指向可能有前景的ADC早期数据，但缺少可核查数值，循证价值受限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若原始SYNSTAR01研究显示在TKI经治人群中的客观缓解与可耐受安全性，可能为后线治疗提供新选项；但当前仅为标题级信息，无法确认其为确证性增量证据。",
+"key_points": [
+"SYS6010为EGFR靶向抗体偶联药物，SYNSTAR01研究针对TKI经治的EGFR突变NSCLC。",
+"来源为Nature Reviews Clinical Oncology的亮点条目，属二手概述。",
+"缺乏疗效与安全性具体数据，无法评价其实践改变潜力。"
+],
+"limitations": [
+"摘要缺失，无法确认研究分期、样本量、终点定义与统计方法。",
+"无ORR、DoR、PFS、安全性等具体数值，标题措辞不构成证据。",
+"ADC早期数据常见单臂、小样本，需关注后续确证性研究与耐药谱。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计与统计方法未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未经数值验证的“亮眼”表述不足以判断对后线治疗实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法与既有EGFR突变NSCLC后线方案（如含铂化疗、其他ADC）进行比较。"
+},
+"applicability": {
+"score": null,
+"reason": "人群定义（TKI经治、突变亚型、既往治疗线数）与入组条件未描述。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "ADC相关不良事件（如间质性肺病、血液学毒性）数据缺失，获益风险不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:40:55Z"
+}
+},
+"ce9b908fce6e": {
+"hash": "9a998d77e18d1051",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "脊髓延髓肌萎缩症（SBMA）的病理生理与治疗进展",
+"summary_zh": "Nature Reviews Neurology发表的一篇综述，聚焦X连锁成人起病的脊髓延髓肌萎缩症（SBMA，AR基因CAG重复扩增所致），回顾流行病学、遗传学与生物标志物进展，并讨论病理生理如何引导治疗开发。属叙述性综述，无原始研究数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "题名已明确文章类型为综述及覆盖范围（流行病学、遗传学、生物标志物、治疗开发），但因摘要缺失，具体结论与推荐强度不可见。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "叙述性综述可提供领域框架与机制线索，但不是原始数据来源，缺少系统检索与证据分级信息，对实践的直接影响有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "综述系对既有文献的综合与解读，本身不产生新的临床研究证据；其价值在于梳理机制与研发方向。",
+"key_points": [
+"SBMA为X连锁成人起病神经肌肉病，由雄激素受体基因CAG重复扩增引起。",
+"综述涵盖流行病学、遗传学、生物标志物及治疗开发思路。",
+"属叙述性综述，无原始疗效数据。"
+],
+"limitations": [
+"摘要缺失，无法判断检索策略、纳入标准与证据分级方法。",
+"叙述性综述存在选择性引用风险，不能替代系统评价。",
+"SBMA尚无公认疾病修饰治疗，综述中的治疗展望需以临床试验数据验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，无法评价是否为系统检索及是否采用证据分级。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "综述类文章，材料中无具体证据强度信息。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供可直接改变临床实践的诊疗推荐细节。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断相较既往综述的增量贡献。"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群（SBMA患者分期、表型）与诊疗场景未在可见信息中界定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及具体干预的获益风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:40:55Z"
+}
+},
+"ce957cafc519": {
+"hash": "10de82bd3e7fa4ce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "杀伤性脂质：CD8+ T细胞通过分泌磷脂酰乙醇胺脂质杀伤肿瘤细胞",
+"summary_zh": "Nature Reviews Immunology 的研究亮点文章指出，一项新发现显示 CD8+ T 细胞可通过一种此前未被认识的机制杀伤肿瘤细胞：分泌磷脂酰乙醇胺（phosphatidylethanolamine）类脂质，触发靶细胞内质网应激并导致细胞死亡。作者提出，该机制可能用于增强过继性 T 细胞治疗。所给信息仅为期刊栏目摘要，未提供原始研究设计、样本量、模型类型或定量结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有 2 句机制性概述，未说明证据来源类型（体外/动物/人）、效应量或可重复性，无法判断结论强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 25,
+"evidence_value_reason_zh": "属于基础免疫学机制新发现的研究亮点，可能为过继细胞治疗提供新靶点，但缺乏可用于临床决策的数据，距离指南或实践层面证据很远。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题干为期刊研究亮点（二次概述），并非原始数据报告；机制概念可能为新增基础认识，但无法确认是否构成相对于现有证据的新增循证证据。",
+"key_points": [
+"CD8+ T 细胞杀伤肿瘤细胞可能通过分泌磷脂酰乙醇胺脂质实现",
+"机制涉及靶细胞内质网应激诱导细胞死亡",
+"提示可探索过继性 T 细胞疗法的增效策略"
+],
+"limitations": [
+"仅有研究亮点式摘要，无原始研究设计、样本量与定量结果",
+"未说明实验体系（人源/鼠源、体外/体内），无法评估外推性",
+"基础机制发现尚需独立重复，不能作为临床治疗依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供原始研究方法学信息（设计、对照、盲法、统计均未知）"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅为期刊栏目概述，无数据支撑，证据确定性无法量化"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "机制层面提示，尚无临床终点或人体数据"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提出新的脂质介导杀伤通路，对基础研究有增量价值"
+},
+"applicability": {
+"score": 10.0,
+"reason": "适用人群、肿瘤类型、递送方式均未描述"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或暴露剂量信息，获益风险无法判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:41:06Z"
+}
+},
+"ce737c633ed3": {
+"hash": "7e544d0e8d6ad731",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "腺苷受体拮抗治疗心脏纤维化的潜力",
+"summary_zh": "Nature Reviews Cardiology 的研究亮点报道称，泛腺苷受体拮抗（而非选择性抑制单一受体亚型）可阻断心脏成纤维细胞的促纤维化激活。文中将该发现描述为治疗心脏纤维化的潜在新通路，但未给出研究模型、样本范围或抗纤维化效应定量数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅说明“泛阻断优于单亚型阻断”的定性结论，缺乏实验体系、剂量、效应量与安全性信息，结论方向清楚但强度无法评估。",
+"evidence_value_level": "low",
+"evidence_value_score": 25,
+"evidence_value_reason_zh": "属于早期机制/临床前发现的心脏病学研究亮点，心脏纤维化虽为未满足需求，但当前证据尚不足以影响临床实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能提供新的机制假说（泛腺苷受体抑制），但作为期刊亮点二次报道，无法确认是否构成相对于既有抗纤维化证据体系的新增循证证据。",
+"key_points": [
+"泛腺苷受体拮抗可阻断心脏成纤维细胞的促纤维化激活",
+"对腺苷受体的全面阻断似乎比抑制单一亚型更有效",
+"提示可能为心脏纤维化抗纤维化治疗的新方向"
+],
+"limitations": [
+"仅有期刊亮点摘要，无原始研究设计与效应量数据",
+"未说明体内/体外、物种来源或是否做人源验证",
+"泛腺苷受体阻断的脱靶效应与安全性未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本与统计信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "结论为定性描述，未见数值结果或重复性信息"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "心脏纤维化为未满足需求领域，但当前仅有机制层面的直接临床影响尚不明确"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提出泛阻断优于选择性抑制的新观点，对药理学方向有参考价值"
+},
+"applicability": {
+"score": 15.0,
+"reason": "目标人群、疾病阶段与给药方式均未描述"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，泛受体拮抗的潜在不良反应无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:41:06Z"
+}
+},
+"ce691de786b5": {
+"hash": "8d3d7fc55aeb382c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ESMO AI 与数字肿瘤学 2026",
+"summary_zh": "Nature Reviews Gastroenterology & Hepatology 刊载题名仅为“ESMO AI & Digital Oncology 2026”的条目，可能为学术会议相关栏目信息。所给摘要没有研究设计、数据或结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要仅有会议名称，无任何内容性信息，无法判断其结论或性质。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "除题名外无可用信息，既无研究设计，也无结果描述，不构成可评估的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "无研究数据或结果，不能构成任何新增循证证据。",
+"key_points": [
+"条目仅提供会议名称式题名，无摘要正文",
+"无法识别该报道涉及的研究、人群或结论"
+],
+"limitations": [
+"摘要缺失，无法进行任何证据分级",
+"会议栏目内容通常未经完整同行评议全文验证",
+"不能作为临床或处方决策依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无方法学信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据，确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无内容，临床影响无法评估"
+},
+"incremental_value": {
+"score": null,
+"reason": "无结果信息，无法评估增量"
+},
+"applicability": {
+"score": null,
+"reason": "无目标人群或场景描述"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或安全性信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:41:06Z"
+}
+},
+"ce2e0a6ab488": {
+"hash": "970eb240b00455a2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "作者更正：人类 TRAF6 缺陷导致骨硬化症、淋巴细胞增殖与免疫缺陷",
+"summary_zh": "Nature Genetics 发布对论文《Human TRAF6 deficiency causes osteopetrosis, lymphoproliferation and immune deficiency》的作者更正（Author Correction）。所给摘要仅列出更正题名，未说明更正的具体内容（如图表、数据或作者信息修改）。",
+"clarity_level": "pending",
+"clarity_reason_zh": "更正的具体内容未在摘要中给出，无法判断是否影响原研究结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "更正公告本身不提供新的研究数据或结论，其循证价值取决于未给出的更正细节。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "作者更正属于出版后修订，不构成新增循证医学证据。",
+"key_points": [
+"为 Nature Genetics 原论文的作者更正公告",
+"原论文主题为人类 TRAF6 缺陷与骨硬化症、淋巴细胞增殖及免疫缺陷",
+"更正内容（是否涉及数据或图表）未在摘要中说明"
+],
+"limitations": [
+"更正细节缺席，无法判断对原结论的影响程度",
+"单基因免疫缺陷研究属罕见病领域，证据外推性受限",
+"更正公告不能作为疗效或诊疗依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "更正公告无方法学信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据，无法评估确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "更正是否改变原结论未知，临床影响无法判断"
+},
+"incremental_value": {
+"score": null,
+"reason": "属出版后修订，一般不构成增量证据"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适用人群信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:41:06Z"
 }
 }
 }
