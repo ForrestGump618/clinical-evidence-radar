@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T13:50:25Z",
+ "updated_at": "2026-12-18T14:10:16Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -32,6 +32,54 @@
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce123a4831e6": {
+   "title": "New York IV Therapy Provider IVDRIPS Expands Clinical Services With Flu and COVID-19 Testing and Medically Supervised IV Iron Infusions",
+   "title_zh": "纽约静脉治疗服务商 IVDRIPS 扩展临床服务，新增流感与 COVID-19 检测及医学监督下静脉补铁",
+   "item_type": "drug_news",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-18T14:02:00Z",
+   "first_seen_at": "2026-12-18T14:10:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/new-york-iv-therapy-provider-ivdrips-expands-clinical-services-with-flu-and-covid-19-testing-and-medically-supervised-iv-iron-infusions-302971395.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce4a6e7a6a26": {
+   "title": "ESMO Immuno-Oncology 2026: The readouts and innovations to know about",
+   "title_zh": "ESMO 免疫肿瘤学 2026：值得关注的读数与创新",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-18T14:00:00Z",
+   "first_seen_at": "2026-12-18T14:10:16Z",
+   "organization": "Labiotech",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.labiotech.eu/trends-news/esmo-io-2026-readouts-innovations/",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce1782d06778": {
+   "title": "Asymchem Successfully Completes Its First EMA-Coordinated Pre-Approval Inspection at Tianjin 2 Site",
+   "title_zh": "Asymchem 天津二厂区首次顺利通过 EMA 协调的批准前检查",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T14:00:00Z",
+   "first_seen_at": "2026-12-18T14:10:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/asymchem-successfully-completes-its-first-ema-coordinated-pre-approval-inspection-at-tianjin-2-site-302971487.html",
+   "evidence_value_score": 5,
+   "clarity_level": "clear",
    "adds_new_evidence": "no"
   },
   "cea91400c522": {
@@ -67,8 +115,8 @@
    "adds_new_evidence": "no"
   },
   "ced0b1096f59": {
-   "title": "The Endpoints winners and losers list: best and worst of biotech in 2026",
-   "title_zh": "Endpoints News 2026 年生物科技行业年度总结：赢家与输家榜单",
+   "title": "The Endpoints winners and losers list: Best and worst of biotech in 2026",
+   "title_zh": "Endpoints 年度“赢家与输家”榜单：2026 年生物技术的最佳与最差",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-18T13:30:55Z",
@@ -78,7 +126,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://endpoints.news/the-endpoints-winners-and-losers-list-best-and-worst-of-biotech-in-2026/",
-   "evidence_value_score": 5,
+   "evidence_value_score": 8,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
@@ -286,6 +334,22 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "cec4e8a1f852": {
+   "title": "The future of biotech: What 2026 means for 2027",
+   "title_zh": "生物科技的未来：2026年对2027年意味着什么",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T09:00:00Z",
+   "first_seen_at": "2026-12-18T14:10:16Z",
+   "organization": "Labiotech",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.labiotech.eu/podcast/the-future-of-biotech-what-2026-means-for-2027/",
    "evidence_value_score": 5,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"

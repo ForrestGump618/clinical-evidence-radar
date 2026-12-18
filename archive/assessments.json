@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T13:51:16Z",
+"updated_at": "2026-12-18T14:11:17Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -23015,56 +23015,58 @@
 }
 },
 "ced0b1096f59": {
-"hash": "d82a7dc59b2a8f01",
+"hash": "b25d020d56e90704",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Endpoints News 2026 年生物科技行业年度总结：赢家与输家榜单",
-"summary_zh": "该条是 Endpoints News 的年度评论专栏，评述 2026 年生物科技行业表现，并称市场总体繁荣。此类内容属于行业评论或观点，不是原始研究或监管文件。不能把它当作疗效或安全性证据。",
+"title_zh": "Endpoints 年度“赢家与输家”榜单：2026 年生物技术的最佳与最差",
+"summary_zh": "这是 Endpoints News 的年度盘点评论文章，对 2026 年生物技术行业表现进行主观评选。摘要仅为开场文字，未包含研究数据或具体临床试验结果。",
 "clarity_level": "unclear",
-"clarity_reason_zh": "内容为行业评论性综述，没有具体研究问题、终点或可量化的临床结论。",
+"clarity_reason_zh": "属媒体观点与行业盘点，无临床问题、无数据，无法形成可评估的结论。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 5,
-"evidence_value_reason_zh": "该条是媒体评论和榜单式观点，没有原始数据、方法学或同行评议全文支持。",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "评论性报道，基于编辑观点而非系统数据，不构成循证证据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "评论观点不构成相对于现有标准治疗的新证据。",
+"new_evidence_reason_zh": "为观点性年度盘点，未提供新增研究数据。",
 "key_points": [
-"该条是行业年度评论文章，不是研究。",
-"摘要只给出市场情绪性描述，没有可核查数据。"
+"Endpoints News 年度行业赢家/输家评论榜单",
+"基于编辑观点，非研究数据",
+"对具体治疗决策无证据价值"
 ],
 "limitations": [
-"属于二手评论（commentary 或 drug_news），不是同行评议研究。",
-"没有引用具体试验，或将数据与观点分开呈现。"
+"主观评论，缺乏可核对数据",
+"未说明评选方法与标准",
+"不能作为临床或政策决策依据"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "无研究设计，无法评估。"
+"reason": "评论文章，无研究方法"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "未提供可评价的证据。"
+"reason": "不涉及证据体系，无法评定确定性"
 },
 "clinical_impact": {
-"score": null,
-"reason": "行业评论，与临床决策没有直接关系。"
+"score": 0.0,
+"reason": "行业评论对临床实践无直接影响"
 },
 "incremental_value": {
-"score": null,
-"reason": "不增加科学或临床证据。"
+"score": 0.0,
+"reason": "无新增循证证据"
 },
 "applicability": {
 "score": null,
-"reason": "不涉及具体人群。"
+"reason": "未针对具体人群或适应证"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无获益或风险数据。"
+"reason": "未涉及任何获益-风险数据"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-18T13:41:43Z"
+"assessed_at": "2026-12-18T14:11:13Z"
 }
 },
 "cee033bfd59e": {
@@ -23228,6 +23230,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T13:51:16Z"
+}
+},
+"ce123a4831e6": {
+"hash": "087c1d853e6a3021",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "纽约静脉治疗服务商 IVDRIPS 扩展临床服务，新增流感与 COVID-19 检测及医学监督下静脉补铁",
+"summary_zh": "这是一则企业新闻稿，宣布纽约一家静脉治疗服务提供商扩大服务范围，包括流感/COVID-19 检测和医学监督下的静脉补铁。文中不含研究设计、样本量或临床结局数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有服务扩展的商业公告信息，未提供任何疗效、安全性或转归数据，无法形成临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "企业新闻稿属二手线索，无原始数据与同行评议，不能作为循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未包含任何新增研究数据，静脉补铁已有明确适应证的既往证据，该公告不改变证据格局。",
+"key_points": [
+"企业新闻稿：宣布扩展流感/COVID-19 检测与静脉补铁服务",
+"无研究设计、样本量或临床结局数据",
+"属于商业与合规信息，而非临床证据"
+],
+"limitations": [
+"无原始试验数据或同行评议",
+"未披露适应证人群、剂量、安全性监测方案",
+"无法据此评估临床获益-风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性新闻稿，无方法学可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未报告任何疗效或安全性结果，证据确定性无从判断"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "服务扩展不改变现有诊疗标准"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "与既往标准实践无新增证据增量"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群、地区、支付与监管背景均未披露"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告不良事件或安全性信息，风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T14:11:13Z"
+}
+},
+"ce4a6e7a6a26": {
+"hash": "98653313e5bd7b7c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ESMO 免疫肿瘤学 2026：值得关注的读数与创新",
+"summary_zh": "这是一篇行业媒体对 2026 年 ESMO IO 会议（12 月 14—16 日，伦敦）的综述式报道，概述会上亮点。摘要仅为导语，未列出具体试验名称、样本量或结果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属会议综述性报道，摘要未给出任何具体试验读数，无法判断哪项结果可靠或具临床意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "会议摘要报告未经完整同行评议，且此条资料本身不含可核对的数据或研究细节，仅属二手线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "会议报告可能包含早期新数据，但本条材料未呈现任何具体研究结果，无法确认是否构成新增循证证据。",
+"key_points": [
+"行业媒体对 ESMO IO 2026 的会议亮点综述",
+"摘要无具体试验名称、样本量与结果",
+"会议报告需待全文发表后方可评估"
+],
+"limitations": [
+"会议摘要数据未经完整同行评议全文验证",
+"本条材料不含可核对的原始数据",
+"属二手报道，未区分企业公告与研究者数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何具体研究设计，方法学质量不可评"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无具体结果数据，无法评定证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供具体读数，对实践的潜在影响无法判断"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法确认是否相对既有证据构成增量"
+},
+"applicability": {
+"score": null,
+"reason": "未列明人群与适应证"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据可供评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T14:11:13Z"
+}
+},
+"ce1782d06778": {
+"hash": "fe5c510f3055ee4e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Asymchem 天津二厂区首次顺利通过 EMA 协调的批准前检查",
+"summary_zh": "这是一则企业新闻稿，宣布凯莱英（Asymchem）天津二厂区首次顺利通过由 EMA 协调开展的批准前检查。此类检查属于药品生产质量体系与合规相关事项。",
+"clarity_level": "clear",
+"clarity_reason_zh": "公告事实清楚，即指出该厂区通过了 EMA 协调的批准前检查（PAI）。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该新闻涉及生产质量管理与注册合规，不提供任何临床疗效或安全性数据，不能算作临床循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "不包含临床研究数据，不影响任何治疗方案的循证依据。",
+"key_points": [
+"企业公告：天津二厂区通过 EMA 协调的批准前检查",
+"属 CMC/生产合规与产能相关事项",
+"不涉及临床结局数据"
+],
+"limitations": [
+"无临床研究数据与同行评议",
+"未披露涉及产品、检查范围或缺陷项细节",
+"不能据此推断药物质量或临床获益"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非临床研究，无方法学可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "不涉及疗效假设检验"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "对临床诊疗实践无直接影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "与临床证据体系无关"
+},
+"applicability": {
+"score": null,
+"reason": "适用产品与地区未具体披露"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供安全性数据；GMP 合规不等于临床获益-风险结论"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T14:11:13Z"
+}
+},
+"cec4e8a1f852": {
+"hash": "944656d49f0674f5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "生物科技的未来：2026年对2027年意味着什么",
+"summary_zh": "这是Labiotech的一期年终播客或资讯报道，邀请L.E.K. Consulting两位合伙人，讨论制药、生物科技和投资者相关的行业战略、交易与趋势展望。内容未涉及具体临床试验设计、样本量或疗效/安全性数据，也未提供同行评议的研究结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有产业战略讨论的节目简介，没有具体研究问题、终点或结果数据，无法判断任何临床或监管结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属于产业评论/播客类二手资讯，无原始研究数据、无系统评价、非监管文件或指南，不构成可用于临床决策的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为咨询机构合伙人的行业趋势观点，未报告任何新试验、新终点或新监管数据，不相对于既有标准治疗证据增加循证信息。",
+"key_points": [
+"L.E.K. Consulting合伙人参与的行业趋势播客或资讯，聚焦2026–2027年生物科技投融资与战略。",
+"无具体研究设计、样本、疗效或安全性结果。",
+"属于二手产业评论，不能作为处方或指南依据。"
+],
+"limitations": [
+"仅有节目/文章简介，无任何定量数据或可核查的方法学信息。",
+"来源为产业媒体与咨询机构观点，非同行评议研究全文。",
+"行业预测性内容与临床证据无直接对应关系。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、样本或统计方法可供评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何结果或数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及临床终点或患者结局，临床实践影响无法评估。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "属行业趋势评论，对现有临床或循证证据体系几乎无增量贡献。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述具体人群、干预或场景，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性信息，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T14:11:17Z"
 }
 }
 }
