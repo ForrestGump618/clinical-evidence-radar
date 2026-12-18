@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T12:40:35Z",
+"updated_at": "2026-12-18T12:50:50Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -21529,6 +21529,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T12:40:35Z"
+}
+},
+"ce20afa6461c": {
+"hash": "125b49de4dd14819",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "英国 MHRA 预防性召回两个批号的哮喘药 Uniphyllin 200 mg",
+"summary_zh": "MHRA 通报，Uniphyllin 200 mg 缓释片（茶碱）批号 10029464 与 10029465 因稳定性试验发现药物释放快于预期，被预防性召回。该通报属于药品质控/监管安全通告，未提供患者层面临床结局或溶出度具体数据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "召回对象（具体批号）、剂型规格与触发原因（稳定性试验显示释放过快）表述明确，行动建议指向清晰；但未说明溶出度偏差幅度及对临床的实际影响。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "这是监管机构基于稳定性（溶出）检测发出的批次质量警报，属药品质量/供应安全信息，而非评估疗效或安全性的临床研究或系统评价；无样本、对照、结局数据，循证价值有限但对用药安全操作有实际提示意义。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该信息补充的是特定批号产品的质量偏差与召回行动，不改变对茶碱类药物治疗效应/风险比的既有循证认识，也不构成新的临床研究证据。",
+"key_points": [
+"MHRA 预防性召回 Uniphyllin 200 mg 缓释片两个批号（10029464、10029465）。",
+"触发原因为稳定性试验发现药物释放快于预期，涉及缓释制剂释药特性。",
+"属药剂学/质控层面的监管安全通告，未提供临床结局数据。"
+],
+"limitations": [
+"仅有简短通告，无溶出度实测值、偏差程度或受影响批次是否已发放至患者的细节。",
+"无任何患者随访或不良事件数据；茶碱治疗窗窄，理论上释药加快可能增加峰浓度相关不良反应，但本材料未提供证据或监测建议。",
+"仅为单一批号召回，不能外推至其他批次或其他茶碱制剂的质量与安全性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "为监管机构的稳定性检测触发通告，未披露检测方法、溶出度限度与结果数据，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "监管检测发现释药过快这一事实较为确定，但临床意义（血药浓度偏移、不良事件风险）未知。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "茶碱治疗窗窄，缓释制剂释药特性改变理论上可能影响峰浓度与安全性，但本材料未给出临床后果层级与处理建议。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "相对既有治疗学证据为增量极小的质量安全信息，不改变标准治疗路径。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "仅适用于英国市场上述两个批号的 Uniphyllin 200 mg 缓释片，对其他地区/批次及其他茶碱制剂不可外推。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "预防性召回可降低潜在暴露风险，但缺乏剂量-暴露-风险量化数据，获益风险判断只能定性。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T12:50:50Z"
 }
 }
 }

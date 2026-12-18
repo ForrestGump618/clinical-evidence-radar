@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T12:40:24Z",
+ "updated_at": "2026-12-18T12:50:39Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T12:40:24Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 614 条；从当前候选池保留的 614 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-18T12:50:39Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 615 条；从当前候选池保留的 615 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 614,
-    "total_items": 614,
+    "new_items": 615,
+    "total_items": 615,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 16.8,
+     "heat": 16.7,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -428,6 +428,7 @@
    "ce1f807d862c",
    "ce1f9efbaa21",
    "ce20a223ee94",
+   "ce20afa6461c",
    "ce20d6134f39",
    "ce20de411bab",
    "ce20fcf46b35",
@@ -11404,6 +11405,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce20afa6461c",
+    "title": "英国 MHRA 预防性召回两个批号的哮喘药 Uniphyllin 200 mg",
+    "original_title": "Two batches of asthma medicine, Uniphyllin 200 mg recalled as a precaution",
+    "summary": "MHRA 通报，Uniphyllin 200 mg 缓释片（茶碱）批号 10029464 与 10029465 因稳定性试验发现药物释放快于预期，被预防性召回。该通报属于药品质控/监管安全通告，未提供患者层面临床结局或溶出度具体数据。",
+    "url": "https://www.gov.uk/government/news/two-batches-of-asthma-medicine-uniphyllin-200-mg-recalled-as-a-precaution",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce20afa6461c",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce20afa6461c.html",
+    "source_name": "MHRA · 英国药品和健康产品管理局",
+    "venue": "MHRA · 英国药品和健康产品管理局",
+    "published_at": "2026-12-18T12:45:33Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 27.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
