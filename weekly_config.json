@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "timezone_offset_hours": 8,
+  "lookback_days": 7,
+  "max_items": 16,
+  "max_per_group": 4,
+  "max_events": 4,
+  "include_events": true
+}

@@ -1,0 +1,78 @@
+import json
+import tempfile
+import unittest
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+from ce.publisher_extras import publish_extras
+
+
+class PublisherExtrasTests(unittest.TestCase):
+    def _items(self, now):
+        stamp = now.isoformat().replace("+00:00", "Z")
+        return [
+            {"id": "cealpha1", "title": "A randomized clinical trial for alpha", "url": "https://example.org/alpha",
+             "item_type": "trial", "source_name": "Example Journal", "published_at": stamp, "first_seen_at": stamp,
+             "assessment": {"status": "ai", "title_zh": "Alpha 随机临床试验", "summary_zh": "Alpha 研究显示主要终点改善。",
+                            "evidence_value_score": 88, "evidence_value_level": "practice_changing"},
+             "tags": ["肿瘤", "临床试验"], "abstract": "A randomized clinical trial abstract.", "doi": "10.1000/alpha"},
+            {"id": "cebeta2", "title": "Guideline update for beta", "url": "https://example.org/beta",
+             "item_type": "guideline", "source_name": "Society", "published_at": stamp, "first_seen_at": stamp,
+             "assessment": {"status": "ai", "title_zh": "Beta 指南更新", "summary_zh": "更新了 beta 管理推荐。", "evidence_value_score": 80, "evidence_value_level": "high"},
+             "tags": ["心血管"], "abstract": "Guideline abstract."},
+            {"id": "cegamma3", "title": "Observational gamma study", "url": "https://example.org/gamma",
+             "item_type": "research", "source_name": "Journal", "published_at": stamp, "first_seen_at": stamp,
+             "assessment": {"status": "rule", "title_zh": "Gamma 观察研究", "summary_zh": "Gamma 队列结果。", "evidence_value_score": 58, "evidence_value_level": "moderate"},
+             "tags": ["神经科学"], "abstract": "Observational abstract."},
+        ]
+
+    def test_static_item_pages_weekly_report_archive_sitemap_and_robots(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            archive = root / "archive"
+            meta = {"source_health": [{"status": "ok"}, {"status": "pending"}]}
+            hot = {"clusters": [{"event_id": "evt-test", "title": "Alpha 试验多来源更新", "summary": "多来源报道", "heat": 18.7, "importance": 86, "participant_count": 2, "update_count": 1, "representative_id": "cealpha1"}]}
+            now1 = datetime(2026, 12, 18, 4, tzinfo=timezone.utc)
+            items = self._items(now1)
+            out1 = root / "dist1"
+            (out1 / "data").mkdir(parents=True)
+            res = publish_extras(site_key="clinical", dist_dir=out1, site_url="https://example.org/radar/", items=items, meta=meta, now=now1, hot=hot, archive_dir=archive, write_feed=True)
+            self.assertEqual(res["items"], 3)
+            self.assertTrue((out1 / "weekly/index.html").is_file())
+            self.assertTrue((out1 / "weekly/2026-W51/index.html").is_file())
+            item_page = (out1 / "items/cealpha1.html").read_text(encoding="utf-8")
+            for token in ("Alpha 随机临床试验", 'rel="canonical"', 'property="og:title"', 'application/ld+json', '"@type": "MedicalTrial"', 'busuanzi_value_site_pv', "10.1000/alpha"):
+                self.assertIn(token, item_page)
+            weekly = (out1 / "weekly/index.html").read_text(encoding="utf-8")
+            self.assertIn("2026-W51", weekly)
+            self.assertIn("Alpha 随机临床试验", weekly)
+            self.assertIn("2026-12-14 — 2026-12-20", weekly)
+            self.assertIn("本周多来源事件", weekly)
+            sitemap = (out1 / "sitemap.xml").read_text(encoding="utf-8")
+            self.assertIn("https://example.org/radar/items/cealpha1.html", sitemap)
+            self.assertIn("https://example.org/radar/weekly/", sitemap)
+            self.assertIn("Sitemap: https://example.org/radar/sitemap.xml", (out1 / "robots.txt").read_text(encoding="utf-8"))
+            self.assertTrue((out1 / "feed.xml").is_file())
+            self.assertIn("weekly", meta)
+            self.assertTrue((archive / "weeklies.json").is_file())
+            # Next week: archive keeps the old week and renders an independent archive page.
+            now2 = now1 + timedelta(days=7)
+            out2 = root / "dist2"
+            (out2 / "data").mkdir(parents=True)
+            publish_extras(site_key="clinical", dist_dir=out2, site_url="https://example.org/radar/", items=self._items(now2), meta={}, now=now2, archive_dir=archive, write_feed=True)
+            index = json.loads((out2 / "data/weekly/index.json").read_text(encoding="utf-8"))
+            self.assertEqual([w["week_id"] for w in index["weeks"]], ["2026-W52", "2026-W51"])
+            self.assertTrue((out2 / "weekly/2026-W51/index.html").is_file())
+            self.assertTrue((out2 / "weekly/2026-W52/index.html").is_file())
+            self.assertIn("Alpha 随机临床试验", (out2 / "weekly/2026-W51/index.html").read_text(encoding="utf-8"))
+            self.assertIn("https://example.org/radar/weekly/2026-W51/", (out2 / "sitemap.xml").read_text(encoding="utf-8"))
+
+    def test_weekly_config_has_independent_fields(self):
+        cfg_path = Path(__file__).resolve().parents[1] / "weekly_config.json"
+        cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+        for key in ("enabled", "timezone_offset_hours", "lookback_days", "max_items", "max_per_group", "max_events", "include_events"):
+            self.assertIn(key, cfg)
+
+
+if __name__ == "__main__":
+    unittest.main()

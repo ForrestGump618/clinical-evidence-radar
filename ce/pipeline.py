@@ -14,6 +14,7 @@ from .assess import assess_and_attach
 from .catalog_feeds import CATALOG_SOURCE_DEFS, is_blocked_item
 from .hotscore import build_hot_ranking
 from .protocol_v2 import enrich_items
+from .publisher_extras import publish_extras
 from .config import (BEIJING, SITE_DESCRIPTION, SITE_NAME, SITE_SUBTITLE, SITE_TITLE, SITE_URL, VERSION,
                      iso, local_dt, parse_iso, read_json, write_json)
 from .conferences import CONFERENCES, CONFERENCE_MAP
@@ -356,7 +357,7 @@ def _compact_item(x: dict[str, Any]) -> dict[str, Any]:
     return out
 
 
-def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
+def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path, archive_dir: Path | None = None) -> None:
     data_dir = dist_dir / "data"
     dist_dir.mkdir(parents=True, exist_ok=True)
     if web_dir.exists():
@@ -482,6 +483,7 @@ def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path) -> None:
     data["meta"]["schema_version"] = 2
     data["meta"]["protocol_version"] = "mednote-v2"
     write_json(data_dir / "items.json", items_public)
+    publish_extras(site_key="clinical", dist_dir=dist_dir, site_url=SITE_URL, items=items_public, meta=data["meta"], now=data["now"], hot=hot, archive_dir=archive_dir, write_feed=True)
     write_json(data_dir / "meta.json", data["meta"], indent=1)
     lines = [f"# {SITE_TITLE}（{SITE_SUBTITLE}）", "", SITE_DESCRIPTION, "", f"- 数据版本：{data['meta']['site']['data_version']}",
              f"- 更新时间：{data['meta']['site']['generated_at_local']}（北京时间）",

@@ -68,3 +68,10 @@ python -m http.server 8790 --directory dist
 - Local build validated into `qa/v2branch-dist`; not merged/pushed/deployed. Rollback/deploy notes in workspace `deliverables/v2/05-migration-deployment-rollback.md`.
 
 - Targeted upstream web V2 UI: `evidence_dimensions` bars (unknown kept as 未知), event scientific importance, update count/version labels and event id in hot cards; tests `tests/test_web_v2.py`.
+
+## SEO、访问统计与独立周报
+
+- `ce/publisher_extras.py` 在 `publish()` 内生成可抓取静态文章页（`items/<id>.html`，canonical/OG/JSON-LD）、`weekly/` 独立周报（最新与历史归档）、`sitemap.xml`、`robots.txt`、`feed.xml`。
+- 首页与静态页接入 Busuanzi（总访问/访客），页脚展示计数；首页顶栏/侧栏有“周报”入口与 RSS。
+- 周报参数独立保存在根目录 `weekly_config.json`（时区、回看天数、精选总数/每组上限、事件开关与数量）；每期快照在 `archive/weeklies.json` 持久化（保留 26 期）。数据入口 `data/weekly.json`、`data/weekly/index.json`、`data/weekly/<week_id>.json`。
+- 测试：`tests/test_publisher_extras.py`；当前套件 17 项。

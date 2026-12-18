@@ -80,7 +80,7 @@ def main() -> int:
     prev_health = read_json(state_dir / "heartbeat.json", {})
     data = build_snapshot(now, raw_items=raw, health=health, previous_seen=prev_seen, previous_health=prev_sources, archive_dir=archive_dir)
     data["meta"]["latest_run"]["duration_ms"] = int((time.monotonic() - t0) * 1000)
-    publish(data, dist_dir=dist_dir, web_dir=ROOT / "web")
+    publish(data, dist_dir=dist_dir, web_dir=ROOT / "web", archive_dir=archive_dir)
     save_state(data, state_dir=state_dir)
     write_json(state_dir / "sources.json", {"updated_at": data["meta"]["site"]["generated_at"], "sources": health})
     stats = data["meta"]["stats"]
