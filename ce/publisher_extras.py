@@ -9,6 +9,7 @@ from __future__ import annotations
 import html
 import json
 import re
+import shutil
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -270,7 +271,7 @@ def _render_item_page(site_key: str, item: dict[str, Any], site_url: str) -> str
         f'<h2>原始摘要</h2><p class="abstract">{_esc(abstract)}</p>{dim_html}{kv_html}{tags_block}'
         f'<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">'
         f'<a class="pill" style="height:34px;padding:0 14px;text-decoration:none" href="{_esc(app_url)}">打开交互详情</a>{original_link}'
-        f'<a class="pill score" style="height:34px;padding:0 14px;text-decoration:none" href="../weekly/">查看本周周报</a></div></article>'
+        f'<a class="pill score" style="height:34px;padding:0 14px;text-decoration:none" href="{_esc(site_url)}#/weekly">查看每周周报</a></div></article>'
     )
     desc_meta = _clean(desc, 160)
     lang = "zh-CN"
@@ -450,9 +451,7 @@ def _render_weekly_page(site_key: str, site_url: str, report: dict[str, Any], ar
 
 
 def _sitemap(items: list[dict[str, Any]], reports: list[dict[str, Any]], site_url: str, now: datetime) -> str:
-    entries: list[tuple[str, str, str, str]] = [(site_url, _iso(now), "daily", "1.0"), (site_url + "weekly/", _iso(now), "weekly", "0.8"), (site_url + "feed.xml", _iso(now), "daily", "0.8"), (site_url + "llms.txt", _iso(now), "weekly", "0.5")]
-    for report in reports:
-        entries.append((site_url + f"weekly/{report['week_id']}/", report.get("generated_at") or _iso(now), "monthly", "0.6"))
+    entries: list[tuple[str, str, str, str]] = [(site_url, _iso(now), "daily", "1.0"), (site_url + "feed.xml", _iso(now), "daily", "0.8"), (site_url + "llms.txt", _iso(now), "weekly", "0.5")]
     for it in items:
         _, url = _item_urls(site_url, it)
         last = _iso(_parse_dt(it.get("updated_at") or it.get("published_at") or it.get("first_seen_at")) or now)
@@ -509,21 +508,22 @@ def publish_extras(*, site_key: str, dist_dir: Path, site_url: str, items: list[
             (data_weekly / f"{r['week_id']}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
         _write_json(dist_dir / "data" / "weekly.json", {"schema": "weekly-latest-v1", "week_id": report["week_id"], "report": report})
         _write_json(dist_dir / "data" / "weekly" / "index.json", {"schema": "weekly-index-v1", "updated_at": _iso(now), "weeks": [{"week_id": r["week_id"], "title": r["title"], "date_range": r["date_range"], "generated_at": r["generated_at"], "stats": r["stats"], "latest": r["week_id"] == ordered[0]["week_id"]} for r in ordered]})
-        archive_index = [{"week_id": r["week_id"], "title": r["title"], "date_range": r["date_range"], "generated_at": r["generated_at"], "url": site_url + f"weekly/{r['week_id']}/"} for r in ordered]
         weekly_dir = dist_dir / "weekly"
+        if weekly_dir.exists():
+            shutil.rmtree(weekly_dir)
         weekly_dir.mkdir(parents=True, exist_ok=True)
-        latest = ordered[0]
-        (weekly_dir / "index.html").write_text(_render_weekly_page(site_key, site_url, latest, archive_index, True, "../"), encoding="utf-8")
-        for r in ordered:
-            sub = weekly_dir / r["week_id"]
-            sub.mkdir(parents=True, exist_ok=True)
-            (sub / "index.html").write_text(_render_weekly_page(site_key, site_url, r, archive_index, False, "../../"), encoding="utf-8")
-        weekly_summary = {"enabled": True, "generated": True, "week_id": report["week_id"], "latest_url": site_url + "weekly/", "stats": report["stats"], "archive_weeks": len(ordered)}
+        # Weekly lives inside the SPA under 每日简报 → 每周周报. Only a tiny redirect
+        # remains at /weekly/ so old bookmarks land on the in-app archive route.
+        (weekly_dir / "index.html").write_text(
+            '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+            f'<meta http-equiv="refresh" content="0;url={_esc(site_url)}#/weekly"><link rel="canonical" href="{_esc(site_url)}#/weekly">'
+            f'<title>每周周报</title></head><body><p>正在打开每周周报… <a href="{_esc(site_url)}#/weekly">继续</a></p></body></html>', encoding="utf-8")
+        weekly_summary = {"enabled": True, "generated": True, "week_id": report["week_id"], "latest_url": site_url + "#/weekly", "stats": report["stats"], "archive_weeks": len(ordered)}
     # 3) RSS (clinical; AI4S already writes its richer feed), sitemap, robots.
     if write_feed:
         (dist_dir / "feed.xml").write_text(_rss(site_key, site_url, items, now), encoding="utf-8")
     (dist_dir / "sitemap.xml").write_text(_sitemap(items, ordered if cfg["enabled"] else [], site_url, now), encoding="utf-8")
     (dist_dir / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {site_url}sitemap.xml\n", encoding="utf-8")
-    meta.setdefault("seo", {}).update({"item_pages": len(items), "weekly_pages": len(reports) if cfg["enabled"] else 0, "sitemap": "./sitemap.xml", "robots": "./robots.txt", "feed": "./feed.xml"})
+    meta.setdefault("seo", {}).update({"item_pages": len(items), "weekly_pages": 0, "weekly_route": "#/weekly", "sitemap": "./sitemap.xml", "robots": "./robots.txt", "feed": "./feed.xml"})
     meta.setdefault("weekly", {}).update(weekly_summary)
     return {"items": len(items), "weekly": weekly_summary}

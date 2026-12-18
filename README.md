@@ -75,3 +75,11 @@ python -m http.server 8790 --directory dist
 - 首页与静态页接入 Busuanzi（总访问/访客），页脚展示计数；首页顶栏/侧栏有“周报”入口与 RSS。
 - 周报参数独立保存在根目录 `weekly_config.json`（时区、回看天数、精选总数/每组上限、事件开关与数量）；每期快照在 `archive/weeklies.json` 持久化（保留 26 期）。数据入口 `data/weekly.json`、`data/weekly/index.json`、`data/weekly/<week_id>.json`。
 - 测试：`tests/test_publisher_extras.py`；当前套件 17 项。
+
+### 周报与访问统计最终布局（2026-12-18 更新，优先于上文旧描述）
+
+- 周报不再作为独立页面：现在内嵌在原站点 SPA 的 `#/weekly` 路由（可在 `#/weekly/<week_id>` 直达某一期）；`weekly/index.html` 仅保留一个跳转到 `#/weekly` 的兼容重定向；sitemap 不再包含旧周报静态页。
+- 导航位置：AI4S 的“每周周报”位于“我的”分组之外、紧接“每日简报”下方；临床没有每日简报，放在“热点聚合”下方。首页顶栏“周报”快捷入口指向 `#/weekly`。
+- 周报页含历史查询下拉框（读取 `data/weekly/index.json` 与 `data/weekly/<week_id>.json`），可切换往期；保留统计、分组精选卡片、多来源事件与归档数据（`archive/weeklies.json`）。
+- 访问统计移到侧栏“自动更新中/持续追踪”卡片正上方（原页脚计数已移除）：全站访客（Busuanzi `site_uv`）、今日访客（Abacus 公共计数 API，按北京时间日期，以浏览器本地日标记每日计一次，属于每日独立浏览器近似）、总访问（Busuanzi `site_pv`）；数字自动千分位格式化并隐藏占位符。
+- 本地 Chromium 验证：两站 `#/weekly` 渲染精选卡片，历史下拉切换到 `2026-W50` 后 URL 变为 `#/weekly/2026-W50` 且内容更新；访问统计面板位于自动更新卡片上方（临床 panelBottom=868 < autoTop=878；AI4S 833 < 843）；临床实测三项数值 8,449,625 / 3 / 11,329,731（随访问实时变化），AI4S 今日访客与全站/总访问脚本均正常加载；无 JS 错误。

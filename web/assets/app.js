@@ -63,6 +63,7 @@
     home: null, details: new Map(), detailBuckets: new Map(), abstracts: new Map(), abstractBuckets: new Map(),
     searchDocs: null, searchLoading: false, searchError: '', catalog: null, catalogMap: null,
     hot: null, hotLoading: false, hotError: '',
+    weeklyIndex: null, weeklyData: null, weeklyLoading: false, weeklyError: '', weeklyReq: 0,
     routeLoading: false, routeToken: 0, pendingMeta: null,
   };
   const memCache = new Map();
@@ -121,6 +122,7 @@
     const parts = raw.split('/').filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch (_) { return x; } });
     if (!parts.length) return { name: 'home' };
     if (parts[0] === 'item' && parts[1]) return { name: 'detail', id: parts[1] };
+    if (parts[0] === 'weekly') return { name: 'weekly', week: /^\d{4}-W\d{2}$/.test(parts[1] || '') ? parts[1] : null };
     if (['all', 'trials', 'guidelines', 'conferences', 'insights', 'specialties', 'bookmarks', 'about', 'hot'].includes(parts[0])) return { name: parts[0] };
     if (parts[0] === 'specialty' && parts[1]) return { name: 'specialty', id: parts[1] };
     return { name: 'notfound' };
@@ -156,6 +158,7 @@
     state.details = new Map(); state.detailBuckets = new Map(); state.abstracts = new Map(); state.abstractBuckets = new Map();
     state.searchDocs = null; state.searchLoading = false; state.searchError = ''; state.home = null; state.catalog = null; state.catalogMap = null;
     state.hot = null; state.hotLoading = false; state.hotError = '';
+    state.weeklyIndex = null; state.weeklyData = null; state.weeklyLoading = false; state.weeklyError = ''; state.weeklyReq = 0;
     state.list = { view: '', page: 0, totalPages: 0, totalItems: 0, version: '', loading: false, error: '' };
   }
   async function loadHomeData() {
@@ -250,6 +253,7 @@
     if (!state.meta) return;
     const r = state.route;
     if (r.name === 'detail') { await ensureDetail(r.id); return; }
+    if (r.name === 'weekly') { await loadWeeklyForRoute(); return; }
     if (r.name === 'home') { await loadHomeData(); return; }
     if (r.name === 'bookmarks') { await loadCatalog(); return; }
     if (r.name === 'hot') { await loadHotData(); return; }
@@ -618,6 +622,42 @@ function evidenceDimensionsHtml(a) {
     </div>`;
   }
 
+  async function loadWeeklyForRoute() {
+    const req = ++state.weeklyReq; const version = state.meta?.site?.data_version || '';
+    state.weeklyLoading = true; state.weeklyError = '';
+    try {
+      let weeks = state.weeklyIndex; const wanted = state.route.week || '';
+      if (!Array.isArray(weeks)) {
+        try { const idx = await fetchVersioned('./data/weekly/index.json'); weeks = Array.isArray(idx?.weeks) ? idx.weeks : []; } catch (_) { weeks = []; }
+        if (req !== state.weeklyReq) return; state.weeklyIndex = weeks;
+      }
+      const target = wanted || (weeks[0] && weeks[0].week_id) || state.weeklyData?.week_id || '';
+      let report = null;
+      if (target) { try { report = await fetchVersioned(`./data/weekly/${encodeURIComponent(target)}.json`); } catch (_) {} }
+      if (!report) { try { const latest = await fetchVersioned('./data/weekly.json'); report = latest?.report || null; } catch (_) {} }
+      if (req !== state.weeklyReq) return;
+      state.weeklyData = report;
+      if (report && (!Array.isArray(state.weeklyIndex) || !state.weeklyIndex.length)) state.weeklyIndex = [{ week_id: report.week_id, title: report.title, date_range: report.date_range, latest: true }];
+      if (!report) state.weeklyError = '暂无周报数据。';
+    } catch (_) { if (req === state.weeklyReq) state.weeklyError = '周报数据暂时无法读取。'; }
+    finally { if (req === state.weeklyReq) { state.weeklyLoading = false; if (state.route.name === 'weekly') render({ silent: true }); } }
+  }
+  function weeklyCardHtml(it) {
+    const href = `#/item/${encodeURIComponent(it.id || '')}`; const original = safeUrl(it.url || '');
+    return `<article class="weekly-card"><div class="weekly-card-meta"><span class="weekly-pill">${esc(it.group || '')}</span><span class="weekly-pill muted">${esc(it.score_label || '')}</span><span>${esc(it.source_name || '')}</span></div><h3><a href="${href}">${esc(it.title || '')}</a></h3><p>${esc(it.summary || '')}</p><div class="weekly-card-foot"><span>${esc((it.published_at || '').slice(0, 10))}</span><span class="weekly-card-links"><a href="${href}">阅读</a>${original ? ` · <a href="${esc(original)}" target="_blank" rel="noopener noreferrer">原文 ↗</a>` : ''}</span></div></article>`;
+  }
+  function weeklyPage() {
+    const header = `<header class="page-header"><span class="eyebrow">WEEKLY BRIEF</span><h1 class="page-title">每周周报</h1><p class="page-subtitle">每周证据精选与多来源事件 · 按北京时间周归档</p></header>`;
+    if (state.weeklyLoading && !state.weeklyData) return `<div class="weekly-page view-enter">${header}<div class="weekly-stats-row">${Array.from({ length: 4 }, () => '<div class="weekly-stat weekly-skeleton"></div>').join('')}</div><div class="weekly-grid">${Array.from({ length: 3 }, () => '<div class="weekly-card weekly-skeleton"></div>').join('')}</div></div>`;
+    if (!state.weeklyData) return `<div class="weekly-page view-enter">${header}<div class="error-state"><h2>${esc(state.weeklyError || '暂无周报数据')}</h2><button class="btn btn-primary btn-sm" type="button" data-action="retry-weekly">重试</button></div></div>`;
+    const r = state.weeklyData; const weeks = Array.isArray(state.weeklyIndex) && state.weeklyIndex.length ? state.weeklyIndex : [{ week_id: r.week_id, date_range: r.date_range }];
+    const st = r.stats || {}; const opts = weeks.map((w) => `<option value="${esc(w.week_id)}"${w.week_id === r.week_id ? ' selected' : ''}>${esc(w.week_id)} · ${esc(w.date_range || '')}</option>`).join('');
+    const stats = [['本周新增', st.new_items], ['周报精选', st.selected_items], ['学科/类型', st.groups], ['多来源事件', st.events]].map(([label, value]) => `<div class="weekly-stat"><b>${num(value || 0)}</b><small>${label}</small></div>`).join('');
+    const sections = (r.sections || []).map((sec) => `<section class="weekly-section"><div class="weekly-section-head"><h2 class="weekly-section-title">${esc(sec.name)}</h2><span>${(sec.items || []).length} 条精选</span></div><div class="weekly-grid">${(sec.items || []).map(weeklyCardHtml).join('')}</div></section>`).join('');
+    const events = (r.events || []).map((ev) => `<article class="weekly-event"><div class="weekly-event-heat"><b>${Number(ev.heat || 0).toFixed(1)}</b><small>热度</small></div><div class="weekly-event-body"><h3>${esc(ev.title || '')}</h3><p>${esc(ev.summary || '')}</p><span class="weekly-event-meta">${num(ev.participant_count || 0)} 个独立来源 · 重要性 ${ev.importance == null ? '—' : Math.round(Number(ev.importance))}${ev.update_count ? ` · 更新 ${num(ev.update_count)} 次` : ''}</span></div></article>`).join('');
+    return `<div class="weekly-page view-enter">${header}<section class="weekly-hero"><div class="weekly-hero-top"><div><span class="weekly-week-id">${esc(r.week_id)}</span><h2>${esc(r.title || '每周周报')}</h2><p class="weekly-range">${esc(r.date_range || '')} · 生成于 ${esc((r.generated_at || '').slice(0, 16).replace('T', ' '))} UTC</p></div><label class="weekly-archive-select"><span>历史查询</span><select id="weekly-archive-select" aria-label="选择历史周报">${opts}</select></label></div><div class="weekly-stats-row">${stats}</div><p class="weekly-overview">${esc(r.overview || '')}</p></section>${sections}${events ? `<section class="weekly-section"><div class="weekly-section-head"><h2 class="weekly-section-title">本周多来源事件</h2><span>${(r.events || []).length} 个事件</span></div>${events}</section>` : ''}<div style="height:24px"></div></div>`;
+  }
+
   function aboutPage() {
     const m = state.meta, stats = m.stats || {}; const health = m.source_health || [];
     const sources = health.map((s) => {
@@ -646,7 +686,7 @@ function evidenceDimensionsHtml(a) {
     const r = state.route, meta = state.meta; if (!r) return;
     const navKey = r.name === 'detail' ? 'all' : r.name === 'specialty' ? 'specialties' : r.name;
     $$('[data-nav]').forEach((el) => { const active = el.dataset.nav === navKey || (el.dataset.nav === 'all' && r.name === 'detail'); el.classList.toggle('active', active); if (active) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current'); });
-    const titles = { home: '临床指南与关键临床试验追踪', all: '全部证据', trials: '关键临床试验', guidelines: '临床指南', conferences: '关键临床会议', hot: '热点聚合', insights: '新药与临床解读', specialties: '医学学科', specialty: '医学学科', bookmarks: '我的收藏', about: '方法与信源', detail: '证据详情' };
+    const titles = { home: '临床指南与关键临床试验追踪', all: '全部证据', trials: '关键临床试验', guidelines: '临床指南', conferences: '关键临床会议', hot: '热点聚合', weekly: '每周周报', insights: '新药与临床解读', specialties: '医学学科', specialty: '医学学科', bookmarks: '我的收藏', about: '方法与信源', detail: '证据详情' };
     const top = $('#topbar-title'); if (top) top.textContent = titles[r.name] || '临床证据雷达';
     let pageTitle = `${titles[r.name] || '临床证据雷达'} · 临床证据雷达`;
     if (r.name === 'home') pageTitle = '临床证据雷达 · 临床指南与关键临床试验追踪';
@@ -669,6 +709,7 @@ function evidenceDimensionsHtml(a) {
       case 'conferences': html = conferencesPage(); break;
       case 'insights': html = insightsPage(); break;
       case 'hot': html = hotPage(); break;
+      case 'weekly': html = weeklyPage(); break;
       case 'specialties': html = specialtiesPage(); break;
       case 'specialty': html = specialtyPage(); break;
       case 'bookmarks': html = bookmarksPage(); break;
@@ -845,6 +886,7 @@ function evidenceDimensionsHtml(a) {
         return;
       }
       if (action === 'reload-data') { reloadData(); return; }
+      if (action === 'retry-weekly') { state.weeklyError = ''; state.weeklyLoading = true; state.weeklyData = null; render({ silent: true }); loadWeeklyForRoute(); return; }
       if (action === 'copy-link') { copyText(location.href); return; }
       if (action === 'toggle-abstract') { const el = $('#detail-abstract'); if (el) { const collapsed = el.classList.toggle('abstract-collapsed'); actionEl.textContent = collapsed ? '展开完整摘要' : '收起摘要'; } return; }
     }
@@ -912,6 +954,13 @@ function evidenceDimensionsHtml(a) {
         requestAnimationFrame(() => { scrollInstant(restore.scrollY); requestAnimationFrame(() => scrollInstant(restore.scrollY)); });
         return;
       }
+      if (next.name === 'weekly') {
+        if (!state.weeklyData || (next.week && state.weeklyData.week_id !== next.week)) state.weeklyData = null;
+        state.weeklyLoading = true; state.weeklyError = ''; state.routeLoading = false; render();
+        if (pendingScroll !== null) scrollInstant(pendingScroll);
+        await loadWeeklyForRoute();
+        return;
+      }
       const token = ++state.routeToken;
       if (next.name === 'detail') {
         const quick = state.details.get(next.id) || state.itemMap.get(next.id) || (state.catalogMap && state.catalogMap[next.id]);
@@ -935,6 +984,7 @@ function evidenceDimensionsHtml(a) {
     document.addEventListener('pointerdown', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchClinicalDetail(id); }, { passive: true });
     document.addEventListener('touchstart', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchClinicalDetail(id); }, { passive: true });
     document.addEventListener('focusin', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchClinicalDetail(id); });
+    document.addEventListener('change', (event) => { if (event.target && event.target.id === 'weekly-archive-select') { const w = event.target.value; if (/^\d{4}-W\d{2}$/.test(w)) location.hash = '#/weekly/' + w; } });
     window.addEventListener('resize', () => { clearTimeout(state.rafResize); state.rafResize = setTimeout(() => railUpdaters.forEach((f) => { try { f(); } catch (_) {} }), 120); });
   }
   document.addEventListener('pointerdown', (event) => {
@@ -970,4 +1020,52 @@ function evidenceDimensionsHtml(a) {
     document.addEventListener('visibilitychange', () => { if (!document.hidden) checkForUpdate(); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+
+/* Daily unique-browser visitors (Beijing day). Full-site UV/PV come from Busuanzi. */
+(function initDailyVisitorCounter() {
+  const el = document.getElementById('abacus_daily_uv'); if (!el) return;
+  const siteKey = 'clinical';
+  const ns = 'forrestgump618-clinical-evidence-radar';
+  let today = '';
+  try {
+    const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());
+    const get = (t) => (parts.find((p) => p.type === t) || {}).value || '';
+    today = `${get('year')}-${get('month')}-${get('day')}`;
+  } catch (_) { today = new Date().toISOString().slice(0, 10); }
+  const localKey = `mednote_daily_visit_${siteKey}`; let already = false;
+  try { already = localStorage.getItem(localKey) === today; } catch (_) {}
+  const key = `daily-${today}`;
+  const url = `https://abacus.jasoncameron.dev/${already ? 'get' : 'hit'}/${ns}/${key}`;
+  const controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const timer = controller ? setTimeout(() => controller.abort(), 9000) : null;
+  fetch(url, { signal: controller ? controller.signal : undefined, cache: 'no-store' }).then((res) => {
+    if (res.status === 404) return { value: 0 };
+    if (!res.ok) throw new Error('counter');
+    return res.json();
+  }).then((data) => {
+    const value = Number(data && data.value);
+    if (Number.isFinite(value) && value >= 0) {
+      el.textContent = String(value);
+      try { localStorage.setItem(localKey, today); } catch (_) {}
+    }
+  }).catch(() => {}).finally(() => { if (timer) clearTimeout(timer); });
+})();
+
+/* Keep large Busuanzi counts readable and hide the placeholder once values arrive. */
+(function syncSiteCounterFormatting() {
+  const uv = document.getElementById('busuanzi_value_site_uv');
+  const pv = document.getElementById('busuanzi_value_site_pv');
+  if (!uv && !pv) return;
+  const sync = () => {
+    for (const el of [uv, pv]) {
+      if (!el) continue;
+      const raw = (el.textContent || '').trim();
+      if (/^\d+$/.test(raw)) el.textContent = Number(raw).toLocaleString('en-US');
+    }
+    const ready = (uv && (uv.textContent || '').trim()) || (pv && (pv.textContent || '').trim());
+    if (ready) document.querySelectorAll('.site-visit-panel .visit-fallback').forEach((el) => { el.style.display = 'none'; });
+  };
+  for (const el of [uv, pv]) if (el) { new MutationObserver(sync).observe(el, { childList: true, characterData: true, subtree: true }); }
+  [600, 1600, 3200, 6000].forEach((ms) => setTimeout(sync, ms));
 })();
