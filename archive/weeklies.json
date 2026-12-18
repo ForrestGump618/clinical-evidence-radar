@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T16:40:17Z",
+ "updated_at": "2026-12-18T16:50:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T16:40:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 665 条；从当前候选池保留的 665 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-18T16:50:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 666 条；从当前候选池保留的 666 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 665,
-    "total_items": 665,
+    "new_items": 666,
+    "total_items": 666,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 15.0,
+     "heat": 14.9,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -470,6 +470,7 @@
    "ce27381e5538",
    "ce273dee17fa",
    "ce27927d71e4",
+   "ce2930630c8c",
    "ce29d23ebce5",
    "ce29da9c1ae8",
    "ce2afb21fac8",
@@ -12334,6 +12335,23 @@
     "type": "guideline",
     "score": 88.5,
     "score_label": "高证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce2930630c8c",
+    "title": "【器审云课】创新审查闯关记：《上海市第二类创新医疗器械特别审查程序》解读",
+    "original_title": "【器审云课】创新审查闯关记：《上海市第二类创新医疗器械特别审查程序》解读",
+    "summary": "该条目为上海器审微信公众号发布的《上海市第二类创新医疗器械特别审查程序》政策解读类内容（commentary），属监管程序宣教资讯，非临床研究或疗效评估。可见摘要仅含机构地址与联系电话等版式信息，正文要点不可见，无法提取具体审查标准、时限或准入条件。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490898&idx=1&sn=f7583b9a97b14981b138ce3600f321c1",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2930630c8c",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2930630c8c.html",
+    "source_name": "微信公众号 · 上海器审",
+    "venue": "微信公众号",
+    "published_at": "2026-12-18T09:30:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

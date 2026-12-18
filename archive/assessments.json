@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T16:40:46Z",
+"updated_at": "2026-12-18T16:50:25Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -24330,6 +24330,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T16:40:46Z"
+}
+},
+"ce2930630c8c": {
+"hash": "9dd5d9a541fb33b5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "【器审云课】创新审查闯关记：《上海市第二类创新医疗器械特别审查程序》解读",
+"summary_zh": "该条目为上海器审微信公众号发布的《上海市第二类创新医疗器械特别审查程序》政策解读类内容（commentary），属监管程序宣教资讯，非临床研究或疗效评估。可见摘要仅含机构地址与联系电话等版式信息，正文要点不可见，无法提取具体审查标准、时限或准入条件。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅包含地址、电话、跳转微信等版式文字，未呈现任何审查程序要点、适用条件或时间节点，无法判断其政策解读的明确程度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属政策/器械审评程序的科普性解读，不涉及临床结局、对照设计或系统评价，对临床治疗证据体系无直接贡献；且正文内容缺失，无法评估其信息准确性。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该类内容是对既有监管审查程序的宣教与转述，不产生新的临床对照数据或结局证据，也不构成对现行标准治疗证据的增量。",
+"key_points": [
+"属上海器审微信公众号发布的二类创新医疗器械特别审查程序政策解读（commentary），非研究性证据。",
+"摘要仅含地址与联系方式等版式信息，具体审查要求、适用条件、时限等要点不可见。",
+"对临床实践的标准治疗选择无直接证据价值，仅可作为器械注册路径的线索性参考。"
+],
+"limitations": [
+"摘要缺失实质内容，无法核验政策要点与原文一致性。",
+"微信公众号二手解读不等于监管原文或正式规范性文件，应回溯上海药监/器审官方发布原文。",
+"不涉及患者人群、干预效果或安全性结局，不能用于任何疗效或风险判断。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "为政策解读类资讯，无研究设计、样本或统计分析可评估，方法学维度不适用。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要无实质正文，无法判断解读内容的准确性与是否与官方文件一致。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "器械审评程序信息不改变临床诊疗方案选择，对临床实践影响可视为无直接作用。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "对既有临床试验/指南证据体系无增量，仅涉及注册审评流程信息。"
+},
+"applicability": {
+"score": null,
+"reason": "适用对象为拟在沪申报二类创新医疗器械的企业/注册申请人，文中未见具体适用范围与条件细节，无法评分。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及患者获益与风险评估，无法从材料判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T16:50:25Z"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T16:40:17Z",
+ "updated_at": "2026-12-18T16:50:16Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -479,6 +479,22 @@
    "doi": null,
    "url": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
    "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce2930630c8c": {
+   "title": "【器审云课】创新审查闯关记：《上海市第二类创新医疗器械特别审查程序》解读",
+   "title_zh": "【器审云课】创新审查闯关记：《上海市第二类创新医疗器械特别审查程序》解读",
+   "item_type": "commentary",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T09:30:00Z",
+   "first_seen_at": "2026-12-18T16:50:16Z",
+   "organization": "上海器审",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490898&idx=1&sn=f7583b9a97b14981b138ce3600f321c1",
+   "evidence_value_score": 8,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
