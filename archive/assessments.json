@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T10:00:27Z",
+"updated_at": "2026-12-18T10:50:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -21089,6 +21089,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T10:00:27Z"
+}
+},
+"ce59494dace1": {
+"hash": "a7c5b7ec212cf88e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ERS/ESRS 成人阻塞性睡眠呼吸暂停持续气道正压通气治疗临床实践指南",
+"summary_zh": "ERS 与 ESRS 联合工作组基于 PICO 框架开展系统评价，并用 GRADE 分级证据、通过 Evidence-to-Decision 框架形成推荐：对存在日间过度嗜睡（EDS）的 OSA 患者强烈推荐 CPAP；对总体 OSA 患者基于嗜睡、患者报告结局和血压获益给出条件性推荐，并对中重度 OSA、老年人、动脉性高血压及难治性高血压给出特定条件性推荐；对无 EDS 者可选择 CPAP，也可选择不治疗（需兼顾其他 OSA 相关症状）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确说明了系统评价方法、GRADE 分级和推荐方向，包括强推荐（EDS 患者）与多项条件性推荐，并按亚组分别表述；唯一不足是摘要在“无 EDS 者”处被截断，个别推荐细节需查看全文。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "基于系统评价、GRADE 和结构化共识（含患者代表和方法学家）的学会联合临床实践指南，方法学规范，并按 OSA 亚组给出分层推荐，对实践有较强指导价值；但这是对既有证据的综合与解释，不是新的原始试验数据，且部分推荐为条件性、证据确定性有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "指南本身不产生新的原始试验结果；其增量在于按亚组（EDS、中重度 OSA、老年人、高血压或难治性高血压）重构推荐，并明确无 EDS 者可选择不治疗。这是指南层面的证据整合增量，而非新增循证试验证据。",
+"key_points": [
+"对合并日间过度嗜睡（EDS）的成人 OSA 患者，强烈推荐 CPAP 治疗。",
+"对总体 OSA 人群，因嗜睡、患者报告结局和血压获益，给出条件性推荐 CPAP。",
+"按亚组（中重度 OSA、老年人、动脉性高血压、难治性高血压）给出附加条件性推荐；对无 EDS 者可选择 CPAP 或选择不治疗，但需兼顾其他 OSA 相关症状。"
+],
+"limitations": [
+"摘要末尾被截断，无 EDS 亚组及部分条件性推荐的完整表述无法核实，需查阅指南全文。",
+"推荐多为条件性，且 GRADE 证据确定性在多项结局上可能为中或低。",
+"未提供系统评价的具体纳入研究数、效应量和各结局的确定性分级数值。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 85.0,
+"reason": "采用 PICO 框架、系统评价、GRADE 分级证据，并通过 Evidence-to-Decision 框架经讨论和投票达成共识，且纳入患者代表和方法学家，符合高质量指南方法学要求。"
+},
+"certainty_of_evidence": {
+"score": 65.0,
+"reason": "采用 GRADE 评定，但摘要未呈现各结局的确定性等级；多数推荐为条件性，强推荐仅见于 EDS 人群，提示整体确定性中等。"
+},
+"clinical_impact": {
+"score": 75.0,
+"reason": "对临床最常见决策点（是否给无嗜睡 OSA 患者处方 CPAP、如何在老年和难治性高血压等亚组取舍）给出分层指导，可能影响处方行为。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "CPAP 作为 OSA 主要治疗并非新结论；增量主要来自亚组化和对无 EDS 人群的“可选不治疗”表述，属对既有证据的再整合。"
+},
+"applicability": {
+"score": 80.0,
+"reason": "面向成人 OSA 的欧洲多学科联合指南，PICO 设计覆盖典型门诊人群；但需结合各地医疗可及性、依从性和报销条件实施。"
+},
+"benefit_risk": {
+"score": 72.0,
+"reason": "CPAP 为成熟干预，获益为嗜睡、患者报告结局及血压改善；条件性推荐的表述反映了在低症状负荷人群中获益-风险比有限。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T10:50:36Z"
+}
+},
+"cedabb8b2212": {
+"hash": "dbe917c4a8ba603d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "多发性骨髓瘤治疗：ASCO 动态指南 2026.1.3 版",
+"summary_zh": "ASCO 动态指南（Living Guideline）的更新条目。该条目面向多发性骨髓瘤治疗，由常设专家组按更新计划持续系统检索文献。目前可获取的摘要仅说明方法学与免责声明（见正文和附录），未含具体推荐内容、研究证据或疗效数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要为方法学与免责声明的通用文本，没有可见的 PICO 问题、推荐意见、证据等级或版本更新内容，无法判断具体推荐方向与强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅有指南方法学框架，缺少本版本的具体推荐与支持证据，无法评估其对实践的影响或证据强度；动态指南的总体方法学规范不能替代具体推荐内容的核对。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "作为动态指南更新版，理论上反映最新证据，但本条目未提供更新所依据的研究、疗效数据或推荐变更说明，无法确认是否相对既往版本或标准治疗新增了循证证据。",
+"key_points": [
+"该条目为 ASCO 动态指南（多发性骨髓瘤治疗）2026.1.3 版更新。",
+"摘要仅为通用方法学与免责声明，无具体推荐内容或疗效数据。",
+"动态指南按预定周期由常设专家组持续系统检索文献并定期更新。"
+],
+"limitations": [
+"摘要无具体推荐意见、证据等级或更新要点，无法提取可操作信息。",
+"未呈现支持本版本更新的关键研究或数据，无法判断证据增量。",
+"动态指南声明不替代临床医师的独立专业判断，也不兼顾患者个体差异。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要仅称遵循 ASCO 指南方法学手册与利益冲突政策，未呈现具体检索、证据评价或 GRADE 分级细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何结局证据或证据确定性描述，未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无具体推荐内容，无法评估对临床实践的影响，未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未见相对于既往版本或标准治疗的变更说明，无法判断增量，未知。"
+},
+"applicability": {
+"score": null,
+"reason": "未给出适用人群界定或推荐细节，适用性无法评估，未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无治疗方案的获益与风险信息，未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T10:50:36Z"
 }
 }
 }

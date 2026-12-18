@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T10:00:17Z",
+ "updated_at": "2026-12-18T10:50:16Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -2081,6 +2081,22 @@
    "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce59494dace1": {
+   "title": "ERS/ESRS clinical practice guideline for continuous positive airway pressure for the treatment of adult obstructive sleep apnoea.",
+   "title_zh": "ERS/ESRS 成人阻塞性睡眠呼吸暂停持续气道正压通气治疗临床实践指南",
+   "item_type": "guideline",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-18T10:50:16Z",
+   "organization": "ERS/ATS",
+   "nct_id": null,
+   "pmid": "42860272",
+   "doi": "10.1183/13993003.01186-2026",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42860272/",
+   "evidence_value_score": 78,
+   "clarity_level": "clear",
+   "adds_new_evidence": "uncertain"
   },
   "ce554c238960": {
    "title": "LiteVax-adjuvanted influenza vaccine induces interferon-driven innate activation and accelerates early IgG3 responses in older adults",
@@ -6310,7 +6326,7 @@
    "title": "Recommendations of the SP2A (French paediatric society of pneumology and allergology) for the management of asthma (excluding asthma attacks) in children aged 6 to 12 years-short text.",
    "title_zh": "SP2A（法国儿科呼吸与变态反应学会）6–12岁儿童哮喘管理建议（不含急性发作）",
    "item_type": "guideline",
-   "specialty_id": "respiratory",
+   "specialty_id": "pediatrics",
    "published_at": "2026-12-14T00:00:00Z",
    "first_seen_at": "2026-12-16T07:25:39Z",
    "organization": "同行评议期刊 / 学会",
@@ -9505,6 +9521,22 @@
    "evidence_value_score": 60,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "cedabb8b2212": {
+   "title": "Treatment of Multiple Myeloma: ASCO Living Guideline, Version 2026.1.3.",
+   "title_zh": "多发性骨髓瘤治疗：ASCO 动态指南 2026.1.3 版",
+   "item_type": "guideline",
+   "specialty_id": "oncology",
+   "published_at": "2026-09-28T00:00:00Z",
+   "first_seen_at": "2026-12-18T10:50:16Z",
+   "organization": "ASCO",
+   "nct_id": null,
+   "pmid": "42814948",
+   "doi": "10.1200/jco-26-02399",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42814948/",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ceadadda7fc1": {
    "title": "Diabetes Technology in the Primary Care Setting: An American Diabetes Association Scientific Statement.",
