@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T09:50:40Z",
+"updated_at": "2026-12-18T10:00:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -21034,6 +21034,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T09:50:40Z"
+}
+},
+"ceca33fbf354": {
+"hash": "3ae1ed70c3cabaa9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "富士康与Rakuten Medical合作开发用于头颈癌光免疫治疗的AI驱动3D治疗计划软件",
+"summary_zh": "该条为企业合作新闻稿，宣布富士康（Foxconn）与Rakuten Medical就头颈癌光免疫治疗（photoimmunotherapy）的AI驱动3D治疗计划软件达成合作。内容属产业资讯，未提供任何临床研究设计、样本量、疗效或安全性数据。因此无法据此评估其对临床实践或循证证据的贡献。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与新闻稿来源标注，无摘要正文，未披露软件性能、临床试验数据或监管批准状态，结果与推荐均不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属企业合作/产业公告，不是同行评议研究或指南；无原始数据、无研究设计、无结局指标，不能作为循证证据使用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "合作公告本身不产生疗效或安全性证据，也未提供与既往标准治疗对比的新数据；仅提示未来可能有技术开发方向。",
+"key_points": [
+"富士康与Rakuten Medical宣布在头颈癌光免疫治疗的AI 3D治疗计划软件上合作",
+"信息性质为企业新闻稿，非研究论文或监管文件",
+"未提供任何临床终点、样本量、疗效或安全性数据"
+],
+"limitations": [
+"仅有标题与来源，无摘要正文，信息严重不足",
+"企业公告属二手线索，未经同行评议，不等同于疗效证据",
+"未说明监管状态、适应人群、软件验证方法或可得性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本或方法学信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供临床结局或实践路径改变的信息，无法判断"
+},
+"incremental_value": {
+"score": 6.0,
+"reason": "仅为企业技术合作公告，相较既往光免疫治疗证据无新增数据，增量价值极低"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群、治疗中心条件或软件可及性，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T10:00:27Z"
 }
 }
 }
