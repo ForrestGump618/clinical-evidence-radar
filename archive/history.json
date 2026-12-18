@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T16:50:16Z",
+ "updated_at": "2026-12-18T17:10:14Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -32,6 +32,54 @@
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ceca08530631": {
+   "title": "The Inner Circle acknowledges Dr. Ralph Diaz Colon, as a Pinnacle Professional of The Year",
+   "title_zh": "The Inner Circle 授予 Ralph Diaz Colon \"年度顶尖专业人士\"称号（儿科与新生儿医学）",
+   "item_type": "drug_news",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-18T17:07:00Z",
+   "first_seen_at": "2026-12-18T17:10:14Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/the-inner-circle-acknowledges-dr-ralph-diaz-colon-as-a-pinnacle-professional-of-the-year-302971813.html",
+   "evidence_value_score": 2,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce0c2558a514": {
+   "title": "EVS Launches AssureFaceMatch to Help Prevent Account Takeover Through Biometric Authentication",
+   "title_zh": "EVS 推出 AssureFaceMatch：以生物识别认证防范账户接管",
+   "item_type": "drug_news",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-18T17:00:00Z",
+   "first_seen_at": "2026-12-18T17:10:14Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/evs-launches-assurefacematch-to-help-prevent-account-takeover-through-biometric-authentication-302971369.html",
+   "evidence_value_score": 1,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce4fb7a1c929": {
+   "title": "Novo to undercut Lilly on price with new obesity drug",
+   "title_zh": "诺和诺德新款减肥药定价将低于礼来",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-18T16:53:00Z",
+   "first_seen_at": "2026-12-18T17:10:14Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281/",
+   "evidence_value_score": 32,
+   "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "ce9b61c6bf5d": {
@@ -704,6 +752,22 @@
    "url": "https://clinicaltrials.gov/study/NCT03682068",
    "evidence_value_score": 18,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce98b7d74b3b": {
+   "title": "ASH 2026: Outpatient CAR T-Cell Therapy Administration Is Safe and Feasible, While Lowering Costs",
+   "title_zh": "ASH 2026：门诊 CAR-T 细胞治疗给药安全可行并降低成本",
+   "item_type": "conference",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-18T00:00:00Z",
+   "first_seen_at": "2026-12-18T17:10:14Z",
+   "organization": "American Society of Hematology",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://ascopost.com/articles/2026/12-december/outpatient-car-t-cell-therapy-administration-is-safe-and-feasible-while-lowering-costs/",
+   "evidence_value_score": 52,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce95893f47a2": {

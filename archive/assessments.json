@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T16:50:25Z",
+"updated_at": "2026-12-18T17:10:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -24385,6 +24385,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T16:50:25Z"
+}
+},
+"ceca08530631": {
+"hash": "5464a87882e01d51",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "The Inner Circle 授予 Ralph Diaz Colon \"年度顶尖专业人士\"称号（儿科与新生儿医学）",
+"summary_zh": "这是一篇 PR Newswire 发布的个人荣誉公告，介绍 Ralph Diaz Colon 在儿科与新生儿医学领域的职业成就，并将其列为 The Inner Circle 的 \"Pinnacle Professional of The Year\"。全文不含任何研究设计、患者数据、干预措施或临床结局信息。属于人物/行业资讯，不构成循证医学证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "公告本身性质明确，但不存在可评估的临床问题、结果或推荐，因此无法就临床结果明确性作出判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 2,
+"evidence_value_reason_zh": "个人荣誉公告，无研究设计、无样本、无终点、无对照，不具备任何循证医学证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何原始数据或系统评价信息，相对于既有标准治疗与既往证据均无新增。",
+"key_points": [
+"PR Newswire 发布的个人荣誉/行业公告",
+"主题为医师个人职业成就，与治疗疗效或安全性无关",
+"无可提取的临床或方法学信息"
+],
+"limitations": [
+"非研究性内容，不能作为任何临床结论依据",
+"无数据、无终点、无随访，无法评分方法学质量",
+"属产业/公关渠道二手信息，未经同行评议"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未涉及任何研究设计，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无从谈起。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "不涉及干预、人群或结局，无法判断临床实践影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "纯荣誉公告，相对于现有证据无任何增量。"
+},
+"applicability": {
+"score": null,
+"reason": "无适用人群或临床情境可言。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:10:36Z"
+}
+},
+"ce0c2558a514": {
+"hash": "b2df48171817c0ed",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "EVS 推出 AssureFaceMatch：以生物识别认证防范账户接管",
+"summary_zh": "该条目为 PR Newswire Health 频道的一条产品发布资讯，宣布 EVS 推出 AssureFaceMatch 生物识别认证产品，用于防止账户被接管。摘要正文仅有一个“…PRNewswire”字样，没有实质内容。该产品与临床诊疗、药物或疾病结局无关，不属于医学循证证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题可读，摘要正文为空，且内容为信息技术产品发布，与临床结果或推荐无对应关系。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 1,
+"evidence_value_reason_zh": "非医学研究内容且摘要缺失，无任何可评估的临床或方法学信息。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为身份认证类信息安全产品，与疾病治疗及既往临床证据无关。",
+"key_points": [
+"生物识别/账户安全类产品发布资讯",
+"摘要正文缺失，无实质信息",
+"与临床医学证据体系无关"
+],
+"limitations": [
+"摘要几乎为空，信息严重不足",
+"非临床研究，无法进行任何证据分级",
+"渠道为新闻稿，属二手商业信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或数据，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床结果，无法评估确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "与患者诊疗无直接关联，无法判断临床影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "与医学证据体系无关，无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "无患者人群或临床场景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无医疗获益/风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:10:36Z"
+}
+},
+"ce4fb7a1c929": {
+"hash": "6f68a5ed63fb6539",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "诺和诺德新款减肥药定价将低于礼来",
+"summary_zh": "BioPharma Dive 报道，FDA 于周四批准诺和诺德的新肥胖治疗药物 Glemway，该药在一项备受关注的阳性药头对头试验中未能匹敌礼来的 Zepbound（替尔泊肽）。诺和诺德希望以更低定价争取市场份额。该报道为商业/定价资讯，提到一项头对头试验的结论方向，但未给出样本量、终点定义或效应值。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报道明确传递了三点：Glemway 获 FDA 批准；在头对头试验中未达到 Zepbound 的疗效；定价将更低。但没有具体疗效数值、安全性数据或适用人群信息，故临床结论明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属于监管与商业定价资讯，不是试验数据报告；头对头结果仅被间接提及，缺乏可核验的终点、效应量或置信区间，不能作为疗效比较的依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新增内容是监管批准与定价策略，属可及性/市场信息；头对头试验结果本身是既有数据，该报道未提供新数据或新的证据综合。",
+"key_points": [
+"FDA 批准诺和诺德新肥胖药 Glemway",
+"头对头试验中被指未能匹敌 Zepbound，但未给出数据细节",
+"以更低定价争夺市场份额；属商业资讯"
+],
+"limitations": [
+"未提供头对头试验的样本量、主要终点、效应值与置信区间",
+"无安全性数据、适用人群或剂量信息",
+"仅凭该报道无法评估疗效优劣或风险-获益"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述试验设计、随机/盲法或分析方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅为新闻转述一项未报告数据的头对头结论，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "更可能影响药品定价与可及性，而非改变疗效导向的处方选择；对临床路径影响间接。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "未新增试验数据，属已批准药物的商业信息增量。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "提及肥胖治疗领域，但无具体人群、基线特征或给药方案。"
+},
+"benefit_risk": {
+"score": 25.0,
+"reason": "有\"疗效不及 Zepbound\"的方向性提示，但缺乏效应量与安全性数据，无法量化获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:10:36Z"
+}
+},
+"ce98b7d74b3b": {
+"hash": "ff74fbf3fd6e8c4d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：门诊 CAR-T 细胞治疗给药安全可行并降低成本",
+"summary_zh": "ASH 2026 年会报告称，在结构化每日监测下门诊给药 ciltacabtagene autoleucel（cilta-cel）安全有效，30 天非复发死亡率为 0%，并称这是迄今规模最大的门诊 CAR-T 治疗队列。该结果支持门诊化 CAR-T 给药的可行性与成本节约探索，但目前仅为会议摘要层面的报道。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "结论方向表述清晰（30 天 NRM 0%、\"最大规模门诊队列\"），但未给出队列样本量、适应证构成、输注后随访时长及 CRS/ICANS 发生率，故结果的完整性与可核查性有限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "属会议摘要，未经完整同行评议全文验证；单组、无对照设计，仅报告 30 天 NRM 这一短期安全性终点，\"安全有效\"中的有效性证据与长期随访仍不明确；但其规模最大门诊队列的可行性数据对给药模式优化具有增量参考价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "门诊 CAR-T 给药的可行性与可及性已有前期小样本探索，本报告以更大样本强化该方向；但由于缺乏全文、样本量与对照细节，是否构成实质性新增证据尚不确定。",
+"key_points": [
+"门诊给药 cilta-cel 配合结构化每日监测，30 天非复发死亡率为 0%",
+"被描述为迄今最大规模的门诊 CAR-T 治疗队列",
+"可能降低治疗成本、提高可及性，但仅为 ASH 会议摘要"
+],
+"limitations": [
+"会议摘要未经完整同行评议全文验证，不含完整方法与统计细节",
+"未报告样本量、CRS/ICANS 发生率、长期无进展/总生存数据",
+"单组无对照，且门诊模式对外推至其他中心的机构条件与管理能力要求高"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "单臂观察性队列、仅会议摘要，缺乏样本量、缺失数据与统计方法描述。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "短期 30 天 NRM 为 0% 的结论来自单组报告，无对照且未经验证全文，确定性中等偏低。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若能推广门诊给药，可显著影响医疗资源使用与费用，但需更多安全性数据支持。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "以更大规模队列强化门诊 CAR-T 可行性这一增量方向，但受摘要形式限制。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用于拟行 cilta-cel 治疗且具备每日监测与快速回院条件的血液肿瘤中心，外推受机构能力限制。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "门诊化可能提升患者体验与降低成本，30 天 NRM 为 0% 提出积极信号，但 CRS/ICANS 与远期风险未报告。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T17:10:36Z"
 }
 }
 }
