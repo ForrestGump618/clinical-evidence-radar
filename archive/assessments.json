@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T01:40:37Z",
+"updated_at": "2026-12-18T02:10:43Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -20099,6 +20099,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T01:40:37Z"
+}
+},
+"ce18cdd41eaf": {
+"hash": "3e58492f49d7c406",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "通过适配体介导的SNRPE沉默实现肿瘤选择性剪接体抑制，增强抗PD1治疗",
+"summary_zh": "该条目为 npj Precision Oncology（Nature Portfolio）在线发表的研究论文题录，题名为“通过适配体介导的SNRPE沉默实现肿瘤选择性剪接体抑制，可增强抗PD1治疗”。目前仅可见题名与DOI，未提供摘要、研究设计、模型类型、样本量与结果数据，无法评估疗效或安全性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅返回题名与DOI，无摘要、无结果数据，无法判断研究对象（细胞、动物或人体）、终点与统计结果，因此结果明确性无法评价。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "只有题录信息，缺乏设计、样本与数据细节，无法判断方法学质量与效应量；从题名推断，这更可能是一项临床前机制探索研究（适配体递送联合免疫检查点抑制剂），本身对临床实践的证据强度有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示的是“靶向剪接体组分联合抗PD1”这一探索性方向，可能提供新的机制线索；但在没有摘要与结果的情况下，无法判断研究是否相对于既有剪接体或免疫联合治疗证据提供了新增的循证证据。",
+"key_points": [
+"题录来自 npj Precision Oncology，涉及适配体介导的 SNRPE 沉默与抗 PD1 联合策略。",
+"目前仅可见题名，无摘要，也没有任何疗效或安全性数据。",
+"从题名推断，这可能是临床前机制研究，尚不能外推至临床决策。"
+],
+"limitations": [
+"仅有题名与DOI，摘要缺失，无法评估设计、样本量、终点与统计方法。",
+"研究对象与转化阶段（细胞、动物或临床）未知，适用人群无法界定。",
+"单篇探索性研究，未涉及指南推荐或监管批准信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "没有摘要与方法学信息，无法评价随机化、对照、盲法、样本量或统计方法。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，无法评估效应估计与确定性等级。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "由于研究阶段和终点不明，无法判断其对临床实践的影响程度；从题名推断，这更可能是早期探索，影响有限。"
+},
+"incremental_value": {
+"score": null,
+"reason": "既往剪接体抑制与免疫治疗联合方向的证据背景未在材料中呈现，增量价值无法判断。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "从题名推断，这可能是临床前（细胞或动物）研究，人群、给药途径与生物标志物均未说明，因此外推性低。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或毒性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T02:10:43Z"
 }
 }
 }
