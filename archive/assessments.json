@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T02:10:43Z",
+"updated_at": "2026-12-18T02:20:54Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -20154,6 +20154,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T02:10:43Z"
+}
+},
+"ced27cc9d333": {
+"hash": "949fccbc2ccc780c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "LongBench：多平台长读长RNA测序基准数据集比较",
+"summary_zh": "澳大利亚ONJCRI与WEHI团队在Nature Methods发表LongBench，用8株人肺癌细胞系构建了覆盖bulk、单细胞和单核转录组的多平台匹配参考数据集，并以合成spike-in对照独立验证准确性。研究比较了Oxford Nanopore（PCR-cDNA、直接RNA测序）与PacBio Kinnex三种长读长方案及Illumina短读长对照，总量约21.7亿条reads（含14.5亿条长读长）。这是方法学基准资源报道，不涉及临床终点或患者结局。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "资讯清楚交代了比较对象（3种长读长方案+Illumina短读长）、样本（8株肺癌细胞系，bulk/单细胞/单核）、spike-in对照与数据规模，但未给出任何平台性能对比的具体结果，仅笼统称“首次比较”，故结果层面明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属循证方法学研究（benchmark/参考数据集），发表于同行评议期刊并提供spike-in独立校验，方法学价值明确；但无临床终点、无患者样本、无诊疗结局，对临床实践或指南推荐无直接影响，故按临床循证价值锚点归为low。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对标准诊疗实践未新增任何临床证据；相对长读长测序研究方法学则新增了首个跨平台匹配参考数据集这一技术性证据，但其具体性能优劣结论在可见材料中缺失，故判为uncertain。",
+"key_points": [
+"LongBench为bulk、单细胞、单核转录组的多平台匹配参考数据集，含合成spike-in对照以独立核验各平台准确性",
+"比较对象为Nanopore PCR-cDNA、Nanopore直接RNA、PacBio Kinnex与Illumina短读长，数据规模约21.7亿reads（长读长14.5亿）",
+"本文为检测技术基准，不提供临床有效性与患者获益数据"
+],
+"limitations": [
+"资讯为二次报道，摘要被截断且未列出各平台准确性、通量、错误模式等量化对比结果",
+"仅使用8株人肺癌细胞系，缺乏临床原代样本/组织验证，外推至临床检测有距离",
+"未涉及成本、周转时间、临床可及性等落地维度，也无临床结局终点"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 72.0,
+"reason": "同行评议期刊报道，采用匹配样本、多平台平行测序加合成spike-in独立参考，设计规范；但仅凭二手资讯无法核查重复性、批次效应控制与统计方法细节。"
+},
+"certainty_of_evidence": {
+"score": 38.0,
+"reason": "可确定的是基准数据集已构建，但各平台性能的比较结论与不确定度在可见材料中未呈现，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "研究为实验室技术评估，无患者人群、无诊断或治疗结局终点，对临床决策与指南无直接影响。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "填补了长读长平台跨平台横向比较的参考数据集空白，有助于实验室选择与可重复性，但属研究工具增量而非临床证据增量。"
+},
+"applicability": {
+"score": 28.0,
+"reason": "适用对象仅限8株肺癌细胞系，未纳入临床肿瘤组织或其他癌种，向临床分子检测转化尚需外部验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无治疗或临床干预设计，不涉及患者获益与风险的直接评估，该维度不可判定。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T02:20:54Z"
 }
 }
 }

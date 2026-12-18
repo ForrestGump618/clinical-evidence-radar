@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T02:10:34Z",
+ "updated_at": "2026-12-18T02:20:18Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -33,6 +33,22 @@
    "evidence_value_score": 18,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ced27cc9d333": {
+   "title": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
+   "title_zh": "LongBench：多平台长读长RNA测序基准数据集比较",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-18T02:08:56Z",
+   "first_seen_at": "2026-12-18T02:20:18Z",
+   "organization": "GEN",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/",
+   "evidence_value_score": 38,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce18cdd41eaf": {
    "title": "Tumor-selective spliceosome inhibition via aptamer-mediated SNRPE silencing enhances anti-PD1 therapy",
@@ -7766,7 +7782,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "immunology",
+   "specialty_id": "nephrology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
