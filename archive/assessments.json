@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T13:12:55Z",
+"updated_at": "2026-12-18T13:22:09Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -15320,58 +15320,58 @@
 }
 },
 "ce6016b8608c": {
-"hash": "ebb1e927486ad087",
+"hash": "adcebe7f3ca75911",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "在II-III期乳腺癌标准化疗（紫杉醇、环磷酰胺、多柔比星）基础上加用免疫治疗药物MEDI4736（Durvalumab）",
-"summary_zh": "NCI注册的III期研究，拟入组3680例MammaPrint High 2风险、激素受体阳性/HER2阴性II-III期乳腺癌患者，比较标准化疗联合或不联合durvalumab。目前状态为招募中，尚未公布结果。",
+"title_zh": "在标准化疗（紫杉醇、环磷酰胺、阿霉素）基础上加用 Durvalumab 治疗 II–III 期乳腺癌",
+"summary_zh": "这是一项由 NCI 发起的 III 期随机试验，计划入组 3680 例 MammaPrint High 2 Risk（MP2）、激素受体阳性、HER2 阴性的 II–III 期乳腺癌患者。该试验比较在常规化疗基础上加用 Durvalumab 与单纯常规化疗的疗效。登记状态为 Recruiting，尚无结果。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有注册信息且has_results=false，主要终点字段为空；研究问题明确，但无疗效或安全性数据，无法判断结果。",
+"clarity_reason_zh": "仅有注册信息与研究背景说明，尚无疗效或安全性结果。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 15,
-"evidence_value_reason_zh": "处于注册和招募阶段，尚无结果可供评估；对当前实践没有直接新增证据，循证价值需等结果发表后判断。",
-"adds_new_evidence": "no",
-"new_evidence_reason_zh": "仅为研究计划登记，未产生可评估的结果，因此目前不新增循证证据；未来若报告阳性结果，可能补充证据。",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "属于大型 III 期随机试验注册，设计有一定价值，但当前无任何结果可供评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在 HR+/HER2- 乳腺癌中，免疫检查点抑制剂联合化疗能否获益仍存争议；该研究若获得阳性结果，可能新增证据，但结果尚不确定。",
 "key_points": [
-"III期研究，计划入组3680例，针对MP2高风险、HR阳性/HER2阴性II-III期乳腺癌。",
-"比较标准化疗联合或不联合durvalumab，目标是降低复发。",
-"目前招募中，尚无结果。"
+"III 期、3680 例 MP2 高复发风险 HR+/HER2- II–III 期乳腺癌",
+"干预为常规化疗±Durvalumab，针对 MP2 分子风险特征进行富集",
+"登记状态 Recruiting，尚无结果"
 ],
 "limitations": [
-"仅有注册信息，缺少主要终点、随机化与盲法、统计分析计划等细节。",
-"无疗效及安全性数据，无法评估获益风险。",
-"不能作为处方或指南推荐依据。"
+"仅有注册信息，无结果",
+"基于 MammaPrint 富集选择人群，结果外推至未检测 MammaPrint 者需谨慎",
+"主要终点与免疫相关不良事件监测细节未在本文呈现"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 45.0,
-"reason": "设计为III期、大样本并设对照，但注册信息未给出随机化、盲法、主要终点及分析细节。"
+"score": null,
+"reason": "注册信息显示为大型随机 III 期设计，但盲法（通常为开放标签）、终点定义与统计细节未呈现，无法评分"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "尚无结果，证据确定性未知。"
+"reason": "无结果数据，证据确定性未知"
 },
 "clinical_impact": {
 "score": null,
-"reason": "无疗效或安全性数据，无法评估对临床实践的影响。"
+"reason": "若显示免疫联合获益，可能影响高危 HR+/HER2- 乳腺癌辅助/新辅助策略，但目前尚不可判断"
 },
 "incremental_value": {
-"score": 55.0,
-"reason": "若获得阳性结果，可为MP2高风险HR阳性/HER2阴性早期乳腺癌的免疫联合治疗提供增量证据，但目前尚未提供。"
+"score": null,
+"reason": "针对 MP2 分子风险富集人群的免疫联合策略尚待验证，增量价值未知"
 },
 "applicability": {
-"score": 60.0,
-"reason": "目标人群定义较明确（MP2、II-III期、HR阳性/HER2阴性），但入排细节和地区分布未提供。"
+"score": null,
+"reason": "需 MammaPrint 检测，适用人群依赖该检测的可及性，且入排标准未完整呈现"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无安全性数据，无法评估获益风险。"
+"reason": "免疫相关毒性与获益平衡未知"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T13:23:57Z"
+"assessed_at": "2026-12-18T13:22:00Z"
 }
 },
 "ce5dea5fc779": {
@@ -22464,6 +22464,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T13:12:55Z"
+}
+},
+"ce75417db51f": {
+"hash": "d44361c550b2b8f0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估 Macitentan 75 mg 剂量用于肺动脉高压（PAH）患者结局的研究",
+"summary_zh": "这是一项由 Actelion 发起的 III 期研究，计划入组 935 例有症状的 PAH 患者，随机比较 Macitentan 75 mg 与 10 mg 对首个经临床事件委员会（CEC）裁定的发病/死亡事件时间的影响。登记状态为 Active Not Recruiting，尚未公布结果。该研究用于测试高于已获批剂量（10 mg）的 Macitentan 在临床终点上的获益。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，无结果、无主要终点结果数据，无法判断高剂量是否更优或安全性如何。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "尚无任何结果或同行评议报告，无法评估证据价值；仅有研究设计和样本量信息。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若未来显示 75 mg 优于 10 mg，可能改变 PAH 靶向治疗剂量策略；目前尚无证据新增。",
+"key_points": [
+"III 期、935 例 PAH，头对头比较 Macitentan 75 mg 与 10 mg",
+"主要终点为 CEC 裁定的发病/死亡复合事件时间",
+"登记状态 Active Not Recruiting，未公布结果"
+],
+"limitations": [
+"仅有 ClinicalTrials.gov 注册信息，无结果数据",
+"未列出主要终点细节与安全性监测计划",
+"以已上市剂量 10 mg 为对照的高剂量优效性设计，尚未知安全性特征"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅见注册信息中的设计概要（随机、CEC 裁定终点），缺少盲法、随机化细节与统计分析计划，无法方法学评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "疗效与安全性结果未知，对临床实践影响尚不可判断"
+},
+"incremental_value": {
+"score": null,
+"reason": "相较 SERAPHIN 确立的 10 mg 标准剂量，本研究的增量价值取决于未公布的结果"
+},
+"applicability": {
+"score": null,
+"reason": "入排标准未呈现，适用人群范围未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "高剂量是否会增加不良反应（如贫血、水肿）尚不可知"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:22:00Z"
+}
+},
+"ce6d76759495": {
+"hash": "0c0a714732441795",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Rilvegostomig 联合贝伐珠单抗，加或不加 Tremelimumab 一线治疗肝细胞癌的 III 期研究",
+"summary_zh": "这是一项由 AstraZeneca 发起的 III 期、随机、开放标签（申办方设盲）、三臂、全球多中心研究，计划入组 1220 例不适合根治或局部区域治疗的晚期 HCC 患者。该研究评估 Rilvegostomig（抗 TIGIT 抗体）联合贝伐珠单抗，加或不加 Tremelimumab，对照阿替利珠单抗联合贝伐珠单抗的疗效与安全性。登记状态为 Recruiting，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有研究设计注册信息，尚无疗效或安全性结果，不能判断是否支持新方案优于当前标准（阿替利珠单抗联合贝伐珠单抗）。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "无结果、无同行评议报告，仅为在研试验注册信息。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若显示 TIGIT/CTLA-4 联合方案优于当前标准，将新增证据；目前尚无任何结果。",
+"key_points": [
+"III 期、1220 例未经系统治疗的晚期 HCC",
+"试验组为 Rilvegostomig+贝伐珠单抗±Tremelimumab，对照为阿替利珠单抗+贝伐珠单抗",
+"开放标签设计，申办方设盲"
+],
+"limitations": [
+"仅有注册信息，无主要终点结果",
+"开放标签设计对主观终点可能存在偏倚风险",
+"未提供生物标志物或亚组分层信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "注册信息显示随机三臂设计，但盲法与终点评估细节未明，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "结果未公布，对 HCC 一线治疗格局的影响未知"
+},
+"incremental_value": {
+"score": null,
+"reason": "TIGIT/CTLA-4 双免疫联合能否在 IMbrave150 确立的获益基础上进一步提升，仍待验证"
+},
+"applicability": {
+"score": null,
+"reason": "入排标准（肝功能、病因分层等）未呈现，适用人群未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "多重重叠免疫联合方案的毒性风险与获益均未知"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:22:00Z"
+}
+},
+"ce6806697149": {
+"hash": "75538cac5258161d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "TAR-200 联合 Cetrelimab 或 TAR-200 单药对比膀胱内 BCG 治疗 BCG 初治高危非肌层浸润性膀胱癌（HR-NMIBC）的研究",
+"summary_zh": "这是一项由 Janssen 发起的 III 期研究，计划入组 1135 例 BCG 初治的高危 NMIBC（包括高级别乳头状 Ta、任意 T1 或原位癌）患者。该研究比较 TAR-200（吉西他滨膀胱内缓释系统）联合 Cetrelimab 以及 TAR-200 单药，与标准膀胱内 BCG 的无事件生存期（EFS）。登记状态为 Active Not Recruiting，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，没有结果，因此不能判断 TAR-200 方案是否优于标准 BCG。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅为在研 III 期试验注册信息，没有疗效或安全性数据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "BCG 是 HR-NMIBC 的标准治疗，且存在供应与不耐受问题；该研究若获得阳性结果，可能新增替代方案证据，但目前尚不确定。",
+"key_points": [
+"III 期、1135 例 BCG 初治 HR-NMIBC，三组设计（TAR-200+Cetrelimab / TAR-200 / BCG）",
+"主要终点为无事件生存期（EFS）",
+"登记状态 Active Not Recruiting，未公布结果"
+],
+"limitations": [
+"仅有注册信息，无结果",
+"TAR-200 为器械-药物组合产品，长期膀胱内暴露安全性未知",
+"BCG 供应受限背景下的对照选择可能影响外推"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "注册信息提示为直接比较 BCG 的随机对照设计，但盲法、终点裁定等细节未呈现，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有结果数据，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "若阳性结果，可能改变 BCG 初治 HR-NMIBC 的一线治疗选择，但目前尚不可判断"
+},
+"incremental_value": {
+"score": null,
+"reason": "相较 BCG 标准治疗的增量价值未知"
+},
+"applicability": {
+"score": null,
+"reason": "入排标准未完整呈现，适用人群未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "膀胱内器械操作与免疫联合的获益/风险未知"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:22:00Z"
+}
+},
+"ce4c387369c7": {
+"hash": "f7a256592a4e1efa",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "筛选研究：确定具有阿尔茨海默病研究潜在试验资格的个体",
+"summary_zh": "这是一项由 Roche 发起的 III 期注册筛选研究，计划纳入 80000 人，不设干预，目的是为 Roche 的阿尔茨海默病干预性试验预先评估潜在合格参与者。当前仅有注册信息，无结果、无主要结局数据，因此不能据此评价任何疗效或安全性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有 ClinicalTrials.gov 注册信息，状态为招募中，无结果、无主要结局及筛选流程细节，无法判断研究产出或对临床实践的影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "该研究为无干预的预筛选平台，主要服务于受试者招募与试验运营，不提供治疗效应或临床结局证据；且尚无结果。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "无干预、无结果，不构成相对于现有阿尔茨海默病标准治疗或既往证据的新增疗效/安全性证据。",
+"key_points": [
+"Roche 发起的阿尔茨海默病试验预筛选研究，计划 80000 人",
+"无干预措施，主要目的为评估潜在试验资格",
+"当前无结果，不能评价疗效或安全性"
+],
+"limitations": [
+"仅有注册信息，无筛选算法、阳性预测值或操作细节",
+"无主要结局与结果数据，无法评估研究质量与产出",
+"无干预设计，不提供治疗性循证证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅有注册信息，缺少筛选流程、评估工具、质量控制及终点定义，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "无干预的预筛选研究，对患者治疗决策和临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "可能提升试验招募效率，但不增加疾病治疗相关的循证证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供具体入排标准、地区分布及目标人群特征，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预和结局信息，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:22:09Z"
+}
+},
+"ce0441b77f9b": {
+"hash": "ae6c00c3e87dc1d1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "比较 Talquetamab 联合 Daratumumab 或联合 Daratumumab 和 Pomalidomide 与 Daratumumab 联合 Pomalidomide 和 Dexamethasone 治疗复发或难治性多发性骨髓瘤的研究",
+"summary_zh": "这是一项由 Janssen 发起的 III 期研究，计划纳入 864 例复发或难治性多发性骨髓瘤患者，比较 Tal-DP、Tal-D 与 DPd 方案的疗效。当前状态为已启动但不再招募，尚无结果和主要结局数据，无法判断其疗效与安全性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅提供注册摘要和干预分组，未公布结果、主要终点数据或统计分析信息，研究结论尚不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "虽为 III 期随机对照设计且样本量较大，但当前仅有注册信息、无结果，尚不能作为新增循证证据或改变实践的依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究设计上可能评估 Talquetamab 联合方案相较 DPd 的增量价值，但在结果公布前无法确认是否新增证据。",
+"key_points": [
+"III 期研究，计划纳入 864 例复发或难治性多发性骨髓瘤患者",
+"比较 Talquetamab 联合 Daratumumab±Pomalidomide 与 DPd 方案",
+"当前无结果，疗效和安全性结论待公布"
+],
+"limitations": [
+"仅有注册信息，无结果、主要终点数据及统计假设",
+"无法评估随机化、盲法、对照设置及不良事件风险",
+"状态为 Active Not Recruiting，最终证据需等待同行评议全文或监管审评"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "注册信息未提供随机化、盲法、分层因素、样本量假设及统计分析细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "结果未公布，无法判断对复发/难治性多发性骨髓瘤治疗格局的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "Talquetamab 联合方案相较 DPd 的增量价值需待结果验证，当前未知。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供详细入排标准、既往治疗线数及地区分布，适用人群尚不明确。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效和安全性结果，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T13:22:09Z"
 }
 }
 }

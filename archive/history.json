@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T13:10:19Z",
+ "updated_at": "2026-12-18T13:20:21Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -532,7 +532,7 @@
   },
   "ce75417db51f": {
    "title": "Outcome Study Assessing a 75 Milligrams (mg) Dose of Macitentan in Patients With Pulmonary Arterial Hypertension",
-   "title_zh": "",
+   "title_zh": "评估 Macitentan 75 mg 剂量用于肺动脉高压（PAH）患者结局的研究",
    "item_type": "trial",
    "specialty_id": "respiratory",
    "published_at": "2026-12-18T00:00:00Z",
@@ -542,13 +542,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04273945",
-   "evidence_value_score": 35,
+   "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce6d76759495": {
    "title": "Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma",
-   "title_zh": "",
+   "title_zh": "Rilvegostomig 联合贝伐珠单抗，加或不加 Tremelimumab 一线治疗肝细胞癌的 III 期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-18T00:00:00Z",
@@ -558,13 +558,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06921785",
-   "evidence_value_score": 35,
+   "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce6806697149": {
    "title": "A Study of TAR-200 in Combination With Cetrelimab or TAR-200 Alone Versus Intravesical Bacillus Calmette-Guérin (BCG) in Participants With BCG-naïve High-risk Non-muscle Invasive Bladder Cancer (HR-NMIBC)",
-   "title_zh": "",
+   "title_zh": "TAR-200 联合 Cetrelimab 或 TAR-200 单药对比膀胱内 BCG 治疗 BCG 初治高危非肌层浸润性膀胱癌（HR-NMIBC）的研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-18T00:00:00Z",
@@ -574,13 +574,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05714202",
-   "evidence_value_score": 35,
+   "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce6016b8608c": {
    "title": "Adding an Immunotherapy Drug, MEDI4736 (Durvalumab), to the Usual Chemotherapy Treatment (Paclitaxel, Cyclophosphamide, and Doxorubicin) for Stage II-III Breast Cancer",
-   "title_zh": "",
+   "title_zh": "在标准化疗（紫杉醇、环磷酰胺、阿霉素）基础上加用 Durvalumab 治疗 II–III 期乳腺癌",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-18T00:00:00Z",
@@ -590,7 +590,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06058377",
-   "evidence_value_score": 35,
+   "evidence_value_score": 14,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -612,7 +612,7 @@
   },
   "ce4c387369c7": {
    "title": "Screening Study to Determine Individuals With Potential Trial Eligibility for Alzheimer's Disease Studies",
-   "title_zh": "",
+   "title_zh": "筛选研究：确定具有阿尔茨海默病研究潜在试验资格的个体",
    "item_type": "trial",
    "specialty_id": "public_health",
    "published_at": "2026-12-18T00:00:00Z",
@@ -622,9 +622,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07177352",
-   "evidence_value_score": 35,
+   "evidence_value_score": 8,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce4add4f6213": {
    "title": "A Study of Lebrikizumab in Participants With Uncontrolled Asthma on Inhaled Corticosteroids and a Second Controller Medication",
@@ -724,7 +724,7 @@
   },
   "ce0441b77f9b": {
    "title": "A Study Comparing Talquetamab in Combination With Daratumumab or in Combination With Daratumumab and Pomalidomide Versus Daratumumab in Combination With Pomalidomide and Dexamethasone in Participants With Multiple Myeloma That Returns After Treatment or is Resistant to Treatment",
-   "title_zh": "",
+   "title_zh": "比较 Talquetamab 联合 Daratumumab 或联合 Daratumumab 和 Pomalidomide 与 Daratumumab 联合 Pomalidomide 和 Dexamethasone 治疗复发或难治性多发性骨髓瘤的研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-18T00:00:00Z",
@@ -734,7 +734,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05455320",
-   "evidence_value_score": 35,
+   "evidence_value_score": 18,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },

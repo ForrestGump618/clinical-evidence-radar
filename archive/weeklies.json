@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T13:10:19Z",
+ "updated_at": "2026-12-18T13:20:21Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T13:10:19Z",
+   "generated_at": "2026-12-18T13:20:21Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 644 条；从当前候选池保留的 644 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
     "new_items": 644,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 16.6,
+     "heat": 16.5,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 12.0,
+     "heat": 11.9,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -3426,9 +3426,9 @@
    },
    {
     "id": "ce6016b8608c",
-    "title": "Adding an Immunotherapy Drug, MEDI4736 (Durvalumab), to the Usual Chemotherapy Treatment (Paclitaxel, Cyclophosphamide, and Doxorubicin) for Stage II-III Breast Cancer",
+    "title": "在标准化疗（紫杉醇、环磷酰胺、阿霉素）基础上加用 Durvalumab 治疗 II–III 期乳腺癌",
     "original_title": "Adding an Immunotherapy Drug, MEDI4736 (Durvalumab), to the Usual Chemotherapy Treatment (Paclitaxel, Cyclophosphamide, and Doxorubicin) for Stage II-III Breast Cancer",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项由 NCI 发起的 III 期随机试验，计划入组 3680 例 MammaPrint High 2 Risk（MP2）、激素受体阳性、HER2 阴性的 II–III 期乳腺癌患者。该试验比较在常规化疗基础上加用 Durvalumab 与单纯常规化疗的疗效。登记状态为 Recruiting，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT06058377",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce6016b8608c",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce6016b8608c.html",
@@ -3437,8 +3437,8 @@
     "published_at": "2026-12-18T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 3.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -11790,9 +11790,9 @@
    },
    {
     "id": "ce75417db51f",
-    "title": "Outcome Study Assessing a 75 Milligrams (mg) Dose of Macitentan in Patients With Pulmonary Arterial Hypertension",
+    "title": "评估 Macitentan 75 mg 剂量用于肺动脉高压（PAH）患者结局的研究",
     "original_title": "Outcome Study Assessing a 75 Milligrams (mg) Dose of Macitentan in Patients With Pulmonary Arterial Hypertension",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项由 Actelion 发起的 III 期研究，计划入组 935 例有症状的 PAH 患者，随机比较 Macitentan 75 mg 与 10 mg 对首个经临床事件委员会（CEC）裁定的发病/死亡事件时间的影响。登记状态为 Active Not Recruiting，尚未公布结果。该研究用于测试高于已获批剂量（10 mg）的 Macitentan 在临床终点上的获益。",
     "url": "https://clinicaltrials.gov/study/NCT04273945",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce75417db51f",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce75417db51f.html",
@@ -11801,15 +11801,15 @@
     "published_at": "2026-12-18T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "ce6d76759495",
-    "title": "Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma",
+    "title": "Rilvegostomig 联合贝伐珠单抗，加或不加 Tremelimumab 一线治疗肝细胞癌的 III 期研究",
     "original_title": "Phase III Study of Rilvegostomig in Combination With Bevacizumab With or Without Tremelimumab as First-line Treatment of Hepatocellular Carcinoma",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项由 AstraZeneca 发起的 III 期、随机、开放标签（申办方设盲）、三臂、全球多中心研究，计划入组 1220 例不适合根治或局部区域治疗的晚期 HCC 患者。该研究评估 Rilvegostomig（抗 TIGIT 抗体）联合贝伐珠单抗，加或不加 Tremelimumab，对照阿替利珠单抗联合贝伐珠单抗的疗效与安全性。登记状态为 Recruiting，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT06921785",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce6d76759495",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce6d76759495.html",
@@ -11818,15 +11818,15 @@
     "published_at": "2026-12-18T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "ce6806697149",
-    "title": "A Study of TAR-200 in Combination With Cetrelimab or TAR-200 Alone Versus Intravesical Bacillus Calmette-Guérin (BCG) in Participants With BCG-naïve High-risk Non-muscle Invasive Bladder Cancer (HR-NMIBC)",
+    "title": "TAR-200 联合 Cetrelimab 或 TAR-200 单药对比膀胱内 BCG 治疗 BCG 初治高危非肌层浸润性膀胱癌（HR-NMIBC）的研究",
     "original_title": "A Study of TAR-200 in Combination With Cetrelimab or TAR-200 Alone Versus Intravesical Bacillus Calmette-Guérin (BCG) in Participants With BCG-naïve High-risk Non-muscle Invasive Bladder Cancer (HR-NMIBC)",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项由 Janssen 发起的 III 期研究，计划入组 1135 例 BCG 初治的高危 NMIBC（包括高级别乳头状 Ta、任意 T1 或原位癌）患者。该研究比较 TAR-200（吉西他滨膀胱内缓释系统）联合 Cetrelimab 以及 TAR-200 单药，与标准膀胱内 BCG 的无事件生存期（EFS）。登记状态为 Active Not Recruiting，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT05714202",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce6806697149",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce6806697149.html",
@@ -11835,8 +11835,8 @@
     "published_at": "2026-12-18T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -11858,9 +11858,9 @@
    },
    {
     "id": "ce4c387369c7",
-    "title": "Screening Study to Determine Individuals With Potential Trial Eligibility for Alzheimer's Disease Studies",
+    "title": "筛选研究：确定具有阿尔茨海默病研究潜在试验资格的个体",
     "original_title": "Screening Study to Determine Individuals With Potential Trial Eligibility for Alzheimer's Disease Studies",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项由 Roche 发起的 III 期注册筛选研究，计划纳入 80000 人，不设干预，目的是为 Roche 的阿尔茨海默病干预性试验预先评估潜在合格参与者。当前仅有注册信息，无结果、无主要结局数据，因此不能据此评价任何疗效或安全性。",
     "url": "https://clinicaltrials.gov/study/NCT07177352",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce4c387369c7",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce4c387369c7.html",
@@ -11869,8 +11869,8 @@
     "published_at": "2026-12-18T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -11926,9 +11926,9 @@
    },
    {
     "id": "ce0441b77f9b",
-    "title": "A Study Comparing Talquetamab in Combination With Daratumumab or in Combination With Daratumumab and Pomalidomide Versus Daratumumab in Combination With Pomalidomide and Dexamethasone in Participants With Multiple Myeloma That Returns After Treatment or is Resistant to Treatment",
+    "title": "比较 Talquetamab 联合 Daratumumab 或联合 Daratumumab 和 Pomalidomide 与 Daratumumab 联合 Pomalidomide 和 Dexamethasone 治疗复发或难治性多发性骨髓瘤的研究",
     "original_title": "A Study Comparing Talquetamab in Combination With Daratumumab or in Combination With Daratumumab and Pomalidomide Versus Daratumumab in Combination With Pomalidomide and Dexamethasone in Participants With Multiple Myeloma That Returns After Treatment or is Resistant to Treatment",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项由 Janssen 发起的 III 期研究，计划纳入 864 例复发或难治性多发性骨髓瘤患者，比较 Tal-DP、Tal-D 与 DPd 方案的疗效。当前状态为已启动但不再招募，尚无结果和主要结局数据，无法判断其疗效与安全性。",
     "url": "https://clinicaltrials.gov/study/NCT05455320",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0441b77f9b",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0441b77f9b.html",
@@ -11937,8 +11937,8 @@
     "published_at": "2026-12-18T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 7.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
