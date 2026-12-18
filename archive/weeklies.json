@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T11:50:17Z",
+ "updated_at": "2026-12-18T12:30:37Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T11:50:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 612 条；从当前候选池保留的 612 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-18T12:30:37Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 613 条；从当前候选池保留的 613 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 612,
-    "total_items": 612,
+    "new_items": 613,
+    "total_items": 613,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 17.2,
+     "heat": 16.9,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -538,6 +538,7 @@
    "ce4d06277a13",
    "ce4e12642437",
    "ce4e2f344e84",
+   "ce4eb450c23c",
    "ce4ef7b57b80",
    "ce4f0426c2ae",
    "ce4f824336b4",
@@ -11368,6 +11369,23 @@
     "type": "research",
     "score": 37.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce4eb450c23c",
+    "title": "Racura Oncology 将 RC220 治疗 EGFR 突变非小细胞肺癌的 HARNESS-1 1a/b 期试验扩展至四家澳大利亚活跃中心",
+    "original_title": "Racura Oncology Expands HARNESS-1 Phase 1a/b Trial of RC220 in EGFR-Mutant Non-Small Cell Lung Cancer to Four Active Australian Sites",
+    "summary": "这是 Racura Oncology（ASX: RAC）的企业新闻稿，宣布其 RC220 的 HARNESS-1 1a/b 期试验新增 GenesisCare St Leonards 为第五家中心（预计 2027 年 1 月初启动），目前有四家澳大利亚中心处于活跃状态，并有一名患者进入 100 mg/m² 第 2 队列的最终筛选。稿件未披露任何疗效、安全性、药代或入组完成数据。",
+    "url": "https://www.prnewswire.com/news-releases/racura-oncology-expands-harness-1-phase-1ab-trial-of-rc220-in-egfr-mutant-non-small-cell-lung-cancer-to-four-active-australian-sites-302971529.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce4eb450c23c",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce4eb450c23c.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-18T12:27:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T11:50:29Z",
+"updated_at": "2026-12-18T12:30:46Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -21419,6 +21419,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T11:40:40Z"
+}
+},
+"ce4eb450c23c": {
+"hash": "4030249dcc34d739",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Racura Oncology 将 RC220 治疗 EGFR 突变非小细胞肺癌的 HARNESS-1 1a/b 期试验扩展至四家澳大利亚活跃中心",
+"summary_zh": "这是 Racura Oncology（ASX: RAC）的企业新闻稿，宣布其 RC220 的 HARNESS-1 1a/b 期试验新增 GenesisCare St Leonards 为第五家中心（预计 2027 年 1 月初启动），目前有四家澳大利亚中心处于活跃状态，并有一名患者进入 100 mg/m² 第 2 队列的最终筛选。稿件未披露任何疗效、安全性、药代或入组完成数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有试验中心扩展与筛选进度的运营性公告，无任何结果数据或终点信息，无法对疗效或安全性形成任何判断，结果状态只能标记为待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属企业新闻稿（二手线索），内容为试验站点与入组进度，不含研究设计细节、样本量、终点或数据；按锚点属信息不足（0-24），不能作为循证证据使用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "站点扩容与筛选状态不构成相对于现有标准治疗或既往证据的新增循证医学证据；RC220 尚处 1 期剂量探索阶段，临床价值未验证。",
+"key_points": [
+"HARNESS-1 1a/b 期试验扩展至四家活跃澳大利亚中心，第五家（GenesisCare St Leonards）预计 2027 年 1 月初启动。",
+"已有一名患者进入 100 mg/m² 第 2 队列最终筛选，提示剂量爬坡/扩展仍在进行。",
+"新闻稿未报告任何疗效、安全性或药代数据，也未说明入组目标与终点。"
+],
+"limitations": [
+"企业新闻稿属产业资讯，未经同行评议，也不是原始试验数据报告。",
+"无研究设计、样本量、主要终点、随访时长或监管状态信息。",
+"试验处于早期 1 期剂量探索，样本极小，不能推断 EGFR 突变 NSCLC 的疗效或获益风险。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿未提供任何研究设计、随机化、盲法或统计分析信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据、无终点、无样本量，证据确定性无法判断（仅有注册/运营层面信息）。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅为试验站点扩展公告，对当前 EGFR 突变 NSCLC 的临床实践无任何影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相较现有标准治疗证据无增量，仅反映早期临床开发进度。"
+},
+"applicability": {
+"score": 10.0,
+"reason": "目标人群为 EGFR 突变 NSCLC，但尚在 1 期剂量探索，适用性极低且无适用人群定义细节。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性/有效性数据，获益与风险均无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T12:30:46Z"
 }
 }
 }

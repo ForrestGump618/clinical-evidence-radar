@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T11:50:17Z",
+ "updated_at": "2026-12-18T12:30:37Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -32,6 +32,22 @@
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce4eb450c23c": {
+   "title": "Racura Oncology Expands HARNESS-1 Phase 1a/b Trial of RC220 in EGFR-Mutant Non-Small Cell Lung Cancer to Four Active Australian Sites",
+   "title_zh": "Racura Oncology 将 RC220 治疗 EGFR 突变非小细胞肺癌的 HARNESS-1 1a/b 期试验扩展至四家澳大利亚活跃中心",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-18T12:27:00Z",
+   "first_seen_at": "2026-12-18T12:30:37Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/racura-oncology-expands-harness-1-phase-1ab-trial-of-rc220-in-egfr-mutant-non-small-cell-lung-cancer-to-four-active-australian-sites-302971529.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ce06b4b9f263": {
