@@ -458,7 +458,7 @@ def _report_from_pool(site_key: str, site_url: str, items: list[dict[str, Any]],
     stats = {"new_items": max(int(new_count), len(pool)), "total_items": len(items), "selected_items": len(selected), "groups": len(sections), "events": len(events), "sources_total": len(sources), "sources_ok": sum(1 for s in sources if isinstance(s, dict) and s.get("status") == "ok")}
     site = SITE_META[site_key]
     domain_text = "学科与证据类型" if site_key == "clinical" else "研究方向"
-    overview = f"{start_date} 至 {end_date}，本周收录 {stats['new_items']} 条；周报从累计收录的 {len(pool)} 条候选中精选 {len(selected)} 条，覆盖 {len(sections)} 个{domain_text}，整理 {len(events)} 个多来源事件。"
+    overview = f"{start_date} 至 {end_date}，本周累计收录 {stats['new_items']} 条；从当前候选池保留的 {len(pool)} 条中精选 {len(selected)} 条，覆盖 {len(sections)} 个{domain_text}，整理 {len(events)} 个多来源事件。"
     return {"schema": "weekly-report-v1", "site": site_key, "site_name": site["name"], "site_en": site["en"], "week_id": week_id, "year": local_now.isocalendar().year, "week_number": local_now.isocalendar().week, "title": f"{site['weekly_title']} · {week_id}", "date_range": f"{start_date} — {end_date}", "start_date": start_date, "end_date": end_date, "generated_at": _iso(now), "overview": overview, "stats": stats, "sections": sections, "events": events, "config": {k: cfg[k] for k in WEEKLY_DEFAULTS}}
 
 
