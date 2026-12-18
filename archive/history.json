@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T16:00:18Z",
+ "updated_at": "2026-12-18T16:20:15Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -31,6 +31,22 @@
    "doi": null,
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02540-7/fulltext?rss=yes",
    "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce9b61c6bf5d": {
+   "title": "Trua Senior Living Locators Opens in Central Ohio With Owner Who Spent 14 Years Caring for Seniors",
+   "title_zh": "Trua Senior Living Locators 在俄亥俄州中部开设，业主有14年长者照护经验",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T16:16:00Z",
+   "first_seen_at": "2026-12-18T16:20:15Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/trua-senior-living-locators-opens-in-central-ohio-with-owner-who-spent-14-years-caring-for-seniors-302971866.html",
+   "evidence_value_score": 5,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },

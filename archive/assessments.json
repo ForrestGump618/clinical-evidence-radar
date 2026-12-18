@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T16:01:09Z",
+"updated_at": "2026-12-18T16:20:23Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -24220,6 +24220,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T16:01:09Z"
+}
+},
+"ce9b61c6bf5d": {
+"hash": "9aca2376ee8dc7ac",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Trua Senior Living Locators 在俄亥俄州中部开设，业主有14年长者照护经验",
+"summary_zh": "这是一则企业新闻稿，内容是养老居住安置服务机构 Trua Senior Living Locators 在俄亥俄州中部开业，业主 Jason Dray 有14年长者照护经验，为家庭免费提供“临床知情”的养老居住选择咨询。该报道不包含任何研究设计、样本、疗效或安全性数据，也不是指南或监管文件。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "材料为商业新闻稿，仅描述机构开业与服务宣传语，没有可评估的临床问题、干预、结局或推荐意见，无法判断任何临床结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该新闻稿属于产业资讯，不是同行评议研究，也不是指南或监管批准文件，不提供任何可核查的临床结局数据，证据价值不足以支撑临床或政策判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新闻稿只涉及服务机构的开业信息与业主履历，不涉及任何新的试验数据、系统评价或指南更新，不构成对既有标准治疗或既往证据的增量。",
+"key_points": [
+"该新闻稿宣布在俄亥俄州中部开设养老居住安置咨询服务机构，为家庭提供免费服务。",
+"新闻稿强调业主有14年长者照护经验及所谓“临床知情”的安置咨询，但未提供可核查的临床或结局数据。",
+"该内容属于产业或服务信息，不是研究证据或指南推荐。"
+],
+"limitations": [
+"新闻稿属于企业宣传文本，未经同行评议，也没有原始数据支持。",
+"不包含研究设计、人群、样本量、结局指标或安全性信息。",
+"其中的“clinically informed”仅为营销表述，不能等同于循证医学证据或临床疗效。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，新闻稿不适用方法学质量评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何数据或结果，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "不涉及具体临床干预或患者结局，无法评估临床实践影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "内容为商业机构开业资讯，与既往临床证据无对应关系，无法评估增量。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、区域服务范围仅作宣传性描述，无临床适用性可评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无健康结局或风险数据，无法评估获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T16:20:23Z"
 }
 }
 }
