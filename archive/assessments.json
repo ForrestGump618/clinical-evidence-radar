@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T21:20:22Z",
+"updated_at": "2026-12-18T21:30:47Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -25925,6 +25925,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T21:20:22Z"
+}
+},
+"ceeb92edd9d2": {
+"hash": "90be6b124216a7eb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "癌症治疗的临床多组学应用（Clinical multiomics for cancer therapy）",
+"summary_zh": "该条目仅提供题名、期刊（npj Precision Oncology）与在线发表日期，未提供摘要、研究设计、样本量或任何结果数据。从题名看，这更像是一篇关于多组学在肿瘤治疗中临床应用的综述或观点性文章，而不是一项有具体结果数据的原始研究。现有信息无法支持对其结论强度或临床价值作出判断。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与DOI/日期信息，摘要为空，无法得知研究问题、设计、人群与结局，尚不具备判断结果明确性的信息基础。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "缺少摘要与全文，无法评估方法学质量、证据等级或对实践的影响；仅凭题名不能视为新增循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无法从题名判断该文是对既往多组学证据的综述整理，还是报告了新的前瞻性数据，因此不能确定是否构成新增证据。",
+"key_points": [
+"条目仅含题名、期刊与在线发表日期，无摘要与结果信息。",
+"从题名推断，这可能是关于多组学指导肿瘤治疗的综述或观点性文章，需要全文验证。",
+"现有信息不支持任何疗效、安全性或指南层面的结论。"
+],
+"limitations": [
+"摘要缺失，研究设计、样本量、终点与统计结果均未知。",
+"标注的在线发表日期为2026年12月18日，属于未来日期，可能与记录字段或条目本身的可靠性有关，需要核实。",
+"综述或观点类文章通常不产生新的原始循证证据，需要确认文章类型后再评估证据价值。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与全文，研究设计、数据来源与偏倚控制均未知，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与效应量，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无法判断其对临床实践或指南的可能影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "仅有题名，无法与现有多组学证据比较增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、癌种范围与应用场景均未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-18T21:30:47Z"
 }
 }
 }
