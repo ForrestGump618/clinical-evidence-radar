@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T04:40:19Z",
+ "updated_at": "2026-12-18T05:00:37Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -1828,7 +1828,7 @@
   },
   "ce7607cfb2f7": {
    "title": "Expert opinion-based recommendations promoted by GTIPO-SEDAR to optimize the therapeutic management of severe nosocomial peritonitis caused by multidrug-resistant Gram-negative bacteria.",
-   "title_zh": "",
+   "title_zh": "GTIPO-SEDAR专家意见推荐：优化多重耐药革兰阴性菌所致重症医院获得性腹膜炎的治疗管理",
    "item_type": "guideline",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-17T00:00:00Z",
@@ -1838,8 +1838,8 @@
    "pmid": "43205787",
    "doi": "10.1016/j.redare.2026.502210",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43205787/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
+   "evidence_value_score": 48,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce72c310208b": {
@@ -5396,7 +5396,7 @@
   },
   "ce8e88112145": {
    "title": "[Surgical operation guidelines for high-conformity prostheses based on patient-specific instrumentation].",
-   "title_zh": "",
+   "title_zh": "基于患者个体化器械（PSI）的高匹配度假体手术操作指南",
    "item_type": "guideline",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-15T00:00:00Z",
@@ -5406,7 +5406,7 @@
    "pmid": "43193329",
    "doi": "10.7507/1002-1892.202610114",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43193329/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 36,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -6388,7 +6388,7 @@
   },
   "ce260ab2e841": {
    "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
-   "title_zh": "",
+   "title_zh": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR 肥厚型心肌病管理指南",
    "item_type": "guideline",
    "specialty_id": "cardiology",
    "published_at": "2026-12-14T00:00:00Z",
@@ -6398,9 +6398,9 @@
    "pmid": "43191139",
    "doi": "10.1016/j.jacc.2026.10.060",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43191139/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 88,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce1f4a322607": {
    "title": "ASH 2026: Chemotherapy-Free Regimen Shows Superiority in First-Line Mantle Cell Lymphoma",
@@ -7556,7 +7556,7 @@
   },
   "ce3ae4927b1f": {
    "title": "International Society for Heart and Lung Transplantation Consensus Statement on Recommendations for Processing Explanted Native and Allograft Hearts.",
-   "title_zh": "",
+   "title_zh": "ISHLT共识声明：移植切除的天然心脏与移植物心脏标本处理推荐",
    "item_type": "guideline",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-09T00:00:00Z",
@@ -7566,9 +7566,9 @@
    "pmid": "43158648",
    "doi": "10.1016/j.healun.2026.08.022",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43158648/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 70,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce0d519a08e0": {
    "title": "SABCS 2026: First-Line Sacituzumab Tirumotecan Outperforms Chemotherapy for Advanced Triple-Negative Breast Cancer",

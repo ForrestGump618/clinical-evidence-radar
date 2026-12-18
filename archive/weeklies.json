@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T04:40:19Z",
+ "updated_at": "2026-12-18T05:00:37Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T04:40:19Z",
+   "generated_at": "2026-12-18T05:00:37Z",
    "overview": "2026-12-14 至 2026-12-20，新增公开记录 598 条；周报从 598 条本周候选中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
     "new_items": 598,
@@ -103,6 +103,23 @@
      "name": "临床指南与共识",
      "items": [
       {
+       "id": "ce260ab2e841",
+       "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR 肥厚型心肌病管理指南",
+       "original_title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy: A Report of the American Heart Association/American College of Cardiology Joint Committee on Clinical Practice Guidelines.",
+       "summary": "由ACC/AHA联合多个学会（AMSSM、HRS、PACES、SCMR）发布的肥厚型心肌病（HCM）管理指南，对2020版HCM诊疗指南进行更新。文件说明其证据来源为2022年9月至11月及后续至2023年5月的文献检索（覆盖PubMed、EMBASE、Cochrane Library、AHRQ等数据库），并将新证据纳入证据表以形成更新推荐。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43191139/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce260ab2e841",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce260ab2e841.html",
+       "source_name": "PubMed · 最新临床指南",
+       "venue": "Journal of the American College of Cardiology",
+       "published_at": "2026-12-14T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 101.5,
+       "score_label": "可能改变实践",
+       "tags": []
+      },
+      {
        "id": "ce1ed53fa23a",
        "title": "欧洲呼吸学会肺动脉高压治疗临床实践指南更新",
        "original_title": "European Respiratory Society clinical practice guidelines update for the treatment of pulmonary arterial hypertension.",
@@ -150,23 +167,6 @@
        "group": "临床指南与共识",
        "type": "guideline",
        "score": 88.5,
-       "score_label": "高证据价值",
-       "tags": []
-      },
-      {
-       "id": "ce15f206350a",
-       "title": "ISRS-ESTRO 关于WHO 2级和3级脑膜瘤剂量递增放疗的指南：SEaSTORM 系统评价与荟萃分析",
-       "original_title": "ISRS-ESTRO guidelines on dose-escalated radiotherapy for WHO grade 2 and 3 meningiomas: the SEaSTORM systematic review and meta-analysis.",
-       "summary": "ISRS与ESTRO联合完成系统评价与荟萃分析（2978条记录，纳入20项研究；采用两轮改良Delphi流程，共17名国际多学科专家参与），评估剂量递增放疗（DE-RT，等效剂量>60 Gy）用于WHO 2级与3级脑膜瘤的疗效。汇总局部控制率为79%，3年局部控制率为77%；在8项研究中，DE-RT的局部控制率高于标准剂量放疗（79% vs 52%；3年78% vs 49%），PFS为76% vs 40%。两轮Delphi后15条陈述达成共识；在辅助与挽救治疗中，对大体病变行DE-RT获得强共识。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43181361/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce15f206350a",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce15f206350a.html",
-       "source_name": "PubMed · 权威机构指南",
-       "venue": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
-       "published_at": "2026-12-13T00:00:00Z",
-       "group": "临床指南与共识",
-       "type": "guideline",
-       "score": 86.5,
        "score_label": "高证据价值",
        "tags": []
       }
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 21.2,
+     "heat": 20.9,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
