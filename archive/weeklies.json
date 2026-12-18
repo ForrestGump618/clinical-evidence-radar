@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v1",
- "updated_at": "2026-12-18T06:00:18Z",
+ "updated_at": "2026-12-18T07:50:24Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T06:00:18Z",
-   "overview": "2026-12-14 至 2026-12-20，新增公开记录 599 条；周报从 599 条本周候选中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-18T07:50:24Z",
+   "overview": "2026-12-14 至 2026-12-20，新增公开记录 600 条；周报从 600 条本周候选中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 599,
-    "total_items": 599,
+    "new_items": 600,
+    "total_items": 600,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
     "sources_total": 112,
-    "sources_ok": 111
+    "sources_ok": 110
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 20.4,
+     "heat": 19.3,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,

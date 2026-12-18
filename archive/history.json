@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T06:00:18Z",
+ "updated_at": "2026-12-18T07:50:24Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -80,6 +80,22 @@
    "url": "https://www.nature.com/articles/s41698-026-01884-2",
    "evidence_value_score": 15,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce0f8816cba5": {
+   "title": "Estrogens increase efferocytosis of cancer cells by macrophages to establish an immunosuppressive tumor microenvironment",
+   "title_zh": "雌激素通过促进巨噬细胞对肿瘤细胞的胞葬作用（efferocytosis）建立免疫抑制性肿瘤微环境",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-18T00:00:00Z",
+   "first_seen_at": "2026-12-18T07:50:24Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41467-026-80271-8",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce39cf351d84": {
