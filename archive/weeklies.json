@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-18T14:10:16Z",
+ "updated_at": "2026-12-18T14:18:30Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-18T14:10:16Z",
+   "generated_at": "2026-12-18T14:18:30Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 653 条；从当前候选池保留的 653 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
     "new_items": 653,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 16.1,
+     "heat": 16.0,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -1514,9 +1514,9 @@
    },
    {
     "id": "ce36dd7f5c51",
-    "title": "问答：随着并购活动升温，生物制药企业如何确保做出正确的交易？",
+    "title": "问答：随着并购活动升温，生物制药企业如何确保做对的交易？",
     "original_title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
-    "summary": "GEN 的访谈文章，讨论 2026 年生物医药并购（M&A）回暖：据 EY-Parthenon 数据，2026 年 1—11 月共宣布 108 笔交易、总额 2536 亿美元，金额同比增长 67%、交易数增长 38.5%。受访者为知识产权诉讼律师 Merri C. Moken，内容聚焦并购中的专利与知识产权尽职调查策略。全文为法律/商业咨询视角，不涉及任何临床疗效或患者结局数据。",
+    "summary": "这是一篇行业人物访谈，介绍2026年生物制药并购（M&A）回暖（1—11月108笔、总额2536亿美元，较2025年全年金额增长约67%），并邀请知识产权诉讼律师就尽职调查与知识产权风险保护提出建议。全文不涉及任何临床试验、疗效、安全性或监管终点数据，属于产业/法律视角的二手评论。",
     "url": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce36dd7f5c51",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce36dd7f5c51.html",

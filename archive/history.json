@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T14:10:16Z",
+ "updated_at": "2026-12-18T14:18:30Z",
  "items": {
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
@@ -932,7 +932,7 @@
   },
   "ce36dd7f5c51": {
    "title": "Q&A: As M&A Activity Grows, How Can Biopharmas Make Sure They’re Making the Right Deal?",
-   "title_zh": "问答：随着并购活动升温，生物制药企业如何确保做出正确的交易？",
+   "title_zh": "问答：随着并购活动升温，生物制药企业如何确保做对的交易？",
    "item_type": "drug_news",
    "specialty_id": "infectious",
    "published_at": "2026-12-17T22:23:22Z",
@@ -942,7 +942,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.genengnews.com/topics/translational-medicine/qa-as-ma-activity-grows-how-can-biopharmas-make-sure-theyre-making-the-right-deal/",
-   "evidence_value_score": 5,
+   "evidence_value_score": 8,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
