@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T01:20:46Z",
+"updated_at": "2026-12-19T01:30:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26310,6 +26310,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-19T01:20:46Z"
+}
+},
+"ce0c6ef60b08": {
+"hash": "51805842cfd8e709",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "器官捐献者与肾病患者获国家级服务荣誉表彰",
+"summary_zh": "这是一则企业冠名通稿（PR Newswire Health）发布的荣誉表彰类新闻，内容为器官捐献者与肾病患者获得国家级服务奖项，属人文/社会表彰信息。摘要正文仅为「PRNewswire」，未提供任何研究设计、样本量、临床结局或监管批准信息。与标准治疗、药物疗效或临床实践推荐无直接关联。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该条目为社会表彰类新闻，摘要中不含任何临床结果、疗效或推荐信息，无法判断任何医疗结论的明确性；摘要正文仅有「PRNewswire」字样，信息实质缺失。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "非研究性、非监管性、非指南性的一手/二手线索之外的人文新闻，无任何可评估的临床数据或方法学要素，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "表彰活动与器官捐献/肾病患者的荣誉认定不构成疗效、安全性或诊疗路径的新证据，也不能改变标准治疗或指南推荐。",
+"key_points": [
+"企业通稿性质的荣誉表彰新闻，非研究或监管公告",
+"摘要无研究设计、样本、结局或推荐信息",
+"不涉及药物/器械疗效或临床实践改变"
+],
+"limitations": [
+"摘要正文几乎为空（仅「PRNewswire」），无可提取的临床信息",
+"通稿类资讯属二手线索，未经同行评议或监管审评验证",
+"表彰主题与临床结局、指南推荐无对应关系"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无研究设计、样本量、对照或统计方法可评估，故不评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结局数据或效应量，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "内容为表彰活动，不涉及诊断、治疗或预后，对临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "相对于既有标准治疗与既往证据，未提供任何新增信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未指明目标人群、干预或适用场景，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及任何干预措施，无法评估获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T01:30:28Z"
 }
 }
 }

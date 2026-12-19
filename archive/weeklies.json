@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T01:20:33Z",
+ "updated_at": "2026-12-19T01:30:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T01:20:33Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 701 条；从当前候选池保留的 701 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-19T01:30:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 702 条；从当前候选池保留的 702 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 701,
-    "total_items": 701,
+    "new_items": 702,
+    "total_items": 702,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -396,6 +396,7 @@
    "ce0b4f35afa6",
    "ce0c2558a514",
    "ce0c6e186584",
+   "ce0c6ef60b08",
    "ce0d02b9058e",
    "ce0d2481944b",
    "ce0d519a08e0",
@@ -12982,6 +12983,23 @@
     "type": "commentary",
     "score": 25.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce0c6ef60b08",
+    "title": "器官捐献者与肾病患者获国家级服务荣誉表彰",
+    "original_title": "Organ Donors and Kidney Patients Receive Top National Service Honors",
+    "summary": "这是一则企业冠名通稿（PR Newswire Health）发布的荣誉表彰类新闻，内容为器官捐献者与肾病患者获得国家级服务奖项，属人文/社会表彰信息。摘要正文仅为「PRNewswire」，未提供任何研究设计、样本量、临床结局或监管批准信息。与标准治疗、药物疗效或临床实践推荐无直接关联。",
+    "url": "https://www.prnewswire.com/news-releases/organ-donors-and-kidney-patients-receive-top-national-service-honors-302972112.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0c6ef60b08",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0c6ef60b08.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-19T01:24:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

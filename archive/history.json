@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T01:20:33Z",
+ "updated_at": "2026-12-19T01:30:17Z",
  "items": {
+  "ce0c6ef60b08": {
+   "title": "Organ Donors and Kidney Patients Receive Top National Service Honors",
+   "title_zh": "器官捐献者与肾病患者获国家级服务荣誉表彰",
+   "item_type": "drug_news",
+   "specialty_id": "nephrology",
+   "published_at": "2026-12-19T01:24:00Z",
+   "first_seen_at": "2026-12-19T01:30:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/organ-donors-and-kidney-patients-receive-top-national-service-honors-302972112.html",
+   "evidence_value_score": 3,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce11aca0cf20": {
    "title": "Hansa Biopharma announce successful EMA validation of application for full marketing authorization of Idefirix in Europe",
    "title_zh": "Hansa Biopharma 宣布 EMA 已验证 Idefirix（imlifidase）在欧洲申请完全上市许可的申请",
