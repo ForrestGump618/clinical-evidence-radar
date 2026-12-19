@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T03:10:19Z",
+ "updated_at": "2026-12-19T04:40:15Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T03:10:19Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 704 条；从当前候选池保留的 704 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-19T04:40:15Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 706 条；从当前候选池保留的 706 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 704,
-    "total_items": 704,
+    "new_items": 706,
+    "total_items": 706,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
     "sources_total": 112,
-    "sources_ok": 111
+    "sources_ok": 110
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 11.0,
+     "heat": 10.6,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 8.0,
+     "heat": 7.6,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -383,6 +383,7 @@
    "ce043fa6e5eb",
    "ce0441b77f9b",
    "ce04b6ac60df",
+   "ce0524d913f1",
    "ce05f3a55899",
    "ce06b4b9f263",
    "ce074cba8947",
@@ -775,6 +776,7 @@
    "ce900e0e89a3",
    "ce909dceab5f",
    "ce9112c8f8e9",
+   "ce91efb4a7bd",
    "ce9204c45c1a",
    "ce9220b3b5c2",
    "ce9244099662",
@@ -11380,7 +11382,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42860272/",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce59494dace1",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce59494dace1.html",
-    "source_name": "PubMed · 最新临床指南",
+    "source_name": "PubMed · 权威机构指南",
     "venue": "The European respiratory journal",
     "published_at": "2026-12-17T00:00:00Z",
     "group": "临床指南与共识",
@@ -13036,6 +13038,40 @@
     "type": "trial",
     "score": 9.5,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce91efb4a7bd",
+    "title": "把握时机：年龄、预期寿命与前列腺癌筛查风险",
+    "original_title": "Getting the Timing Right: Age, Life Expectancy, and Risk in Prostate Cancer Screening.",
+    "summary": "这是一篇关于PSA筛查时机与停止时机的综述性指南文章，核心观点是年龄只是预期寿命的替代指标：筛查获益取决于剩余预期寿命与是否适合根治性治疗，而对其他原因死亡的竞争风险上升后，过度诊断与过度治疗增加。文章认为主流指南已不再支持固定年龄上限，转为个体化风险为基础的建议；开始筛查宜在50~60岁，并由首次PSA水平决定后续间隔；停止筛查不应仅凭年龄，而应依据预期寿命（至少约15年）、PSA水平与既往筛查史。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43212155/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce91efb4a7bd",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce91efb4a7bd.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "European urology focus",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 58.5,
+    "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce0524d913f1",
+    "title": "创伤快速血管内出血控制：美国外科医师学会创伤委员会与介入放射学会联合立场声明",
+    "original_title": "Rapid Endovascular Hemorrhage Control in Trauma: Joint Position Statement from the American College of Surgeons Committee on Trauma and the Society of Interventional Radiology.",
+    "summary": "该联合立场声明针对ACS创伤中心验证标准中的相关条款（Standard 4.15）作出澄清：该条款要求的是体系就绪，并非所有血管介入都必须在60分钟内开始。在临床有指征（尤其存在血管内靶点且血流动力学不稳定）时应快速干预，关键绩效间期为从创伤外科与介入放射科共同决定干预到动脉穿刺的时间。声明建议建立多学科激活路径、标准化激活方案、并行（而非串行）流程、尽早转运、关键时间点记录、结构化复盘与持续绩效监测，并把介入放射科医师作为创伤团队核心成员而非晚期会诊力量。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43001744/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0524d913f1",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0524d913f1.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "Journal of the American College of Surgeons",
+    "published_at": "2026-10-26T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 61.5,
+    "score_label": "中等证据价值",
     "tags": []
    }
   ]

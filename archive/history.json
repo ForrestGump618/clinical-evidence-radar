@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T03:10:19Z",
+ "updated_at": "2026-12-19T04:40:15Z",
  "items": {
   "ce0c6ef60b08": {
    "title": "/C O R R E C T I O N - American Association of Kidney Patients/",
@@ -1217,6 +1217,22 @@
    "evidence_value_score": 25,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
+  },
+  "ce91efb4a7bd": {
+   "title": "Getting the Timing Right: Age, Life Expectancy, and Risk in Prostate Cancer Screening.",
+   "title_zh": "把握时机：年龄、预期寿命与前列腺癌筛查风险",
+   "item_type": "guideline",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-18T00:00:00Z",
+   "first_seen_at": "2026-12-19T04:40:15Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43212155",
+   "doi": "10.1016/j.euf.2026.11.017",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212155/",
+   "evidence_value_score": 55,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce900e0e89a3": {
    "title": "A Phase 3 Randomized, Active-controlled, Open-label, Multicenter Study to Compare the Efficacy and Safety of MK-2870 Monotherapy Versus Treatment of Physician’s Choice as Second-line Treatment for Participants with Recurrent or Metastatic Cervical Cancer (TroFuse-020/GOG-3101/ENGOT-cx20)",
@@ -10848,6 +10864,22 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/42954361/",
    "evidence_value_score": 30,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce0524d913f1": {
+   "title": "Rapid Endovascular Hemorrhage Control in Trauma: Joint Position Statement from the American College of Surgeons Committee on Trauma and the Society of Interventional Radiology.",
+   "title_zh": "创伤快速血管内出血控制：美国外科医师学会创伤委员会与介入放射学会联合立场声明",
+   "item_type": "guideline",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-10-26T00:00:00Z",
+   "first_seen_at": "2026-12-19T04:40:15Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43001744",
+   "doi": "10.1097/xcs.0000000000002254",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43001744/",
+   "evidence_value_score": 58,
+   "clarity_level": "clear",
    "adds_new_evidence": "no"
   },
   "ce3789933197": {
