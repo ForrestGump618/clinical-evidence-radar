@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T11:40:17Z",
+ "updated_at": "2026-12-19T11:50:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T11:40:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 714 条；从当前候选池保留的 714 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-19T11:50:19Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 716 条；从当前候选池保留的 716 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 714,
-    "total_items": 714,
+    "new_items": 716,
+    "total_items": 716,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -326,18 +326,6 @@
    ],
    "events": [
     {
-     "event_id": "evt-2a94b98b40a3",
-     "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
-     "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 8.6,
-     "importance": 29,
-     "participant_count": 3,
-     "update_count": 3,
-     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce798abad1e1",
-     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce798abad1e1.html",
-     "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/"
-    },
-    {
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
@@ -348,6 +336,18 @@
      "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce88016436f3",
      "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce88016436f3.html",
      "url": "https://clinicaltrials.gov/study/NCT06434909"
+    },
+    {
+     "event_id": "evt-e5a9933317db",
+     "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
+     "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
+     "heat": 6.1,
+     "importance": 7,
+     "participant_count": 2,
+     "update_count": 2,
+     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce798abad1e1",
+     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce798abad1e1.html",
+     "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/"
     }
    ],
    "config": {
@@ -762,6 +762,7 @@
    "ce89c784ecbd",
    "ce89ffef6b3e",
    "ce8a275d9dac",
+   "ce8af522ebc1",
    "ce8b9d681a62",
    "ce8bb5f5592f",
    "ce8bb7dc2db9",
@@ -1050,6 +1051,7 @@
    "ceeff9f04fe8",
    "cef12b04440d",
    "cef155b13d95",
+   "cef18489d8be",
    "cef26f90c827",
    "cef271eecb2a",
    "cef2a779ef5c",
@@ -13214,6 +13216,40 @@
     "published_at": "2026-12-19T11:30:00Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cef18489d8be",
+    "title": "RAP多聚化促进强效结合并抵御LRP1介导的病毒感染",
+    "original_title": "RAP multimerization promotes potent binding and protection from LRP1-mediated viral infection",
+    "summary": "该临床前研究摘要称，mRAPD3可自组装为稳定的十聚体，通过多价结合LRP1并利用亲和力效应显著增强受体结合。作者认为这一寡聚化机制可解释其广谱抗RNA病毒活性和较高抑制效力。",
+    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01607-4?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef18489d8be",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef18489d8be.html",
+    "source_name": "Cell Reports · Cell Press",
+    "venue": "Cell Reports · Cell Press",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 29.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce8af522ebc1",
+    "title": "从图像到可执行仪器：面向智能体物理科学",
+    "original_title": "From images to executable instruments for agentic physical science",
+    "summary": "该文介绍科学家与AI智能体如何将图像和科学简报转化为可操作并可修订的实验仪器。摘要以超材料断裂和3D打印为例，说明模型假设、预测与记录结果如何引导下一轮实验。",
+    "url": "https://www.cell.com/cell-reports-physical-science/fulltext/S2666-3864(26)00623-5?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce8af522ebc1",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce8af522ebc1.html",
+    "source_name": "Cell Reports Physical Science · Cell Press",
+    "venue": "Cell Reports Physical Science · Cell Press",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
     "score": 0.0,
     "score_label": "信息不足",
     "tags": []

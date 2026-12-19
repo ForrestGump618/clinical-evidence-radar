@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T11:40:27Z",
+"updated_at": "2026-12-19T11:50:38Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27052,6 +27052,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-19T11:40:27Z"
+}
+},
+"cef18489d8be": {
+"hash": "5bca5d7ec61eb920",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "RAP多聚化促进强效结合并抵御LRP1介导的病毒感染",
+"summary_zh": "该临床前研究摘要称，mRAPD3可自组装为稳定的十聚体，通过多价结合LRP1并利用亲和力效应显著增强受体结合。作者认为这一寡聚化机制可解释其广谱抗RNA病毒活性和较高抑制效力。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了明确的机制性结论，但未提供实验模型、对照设置、样本量或定量结果，因此结果方向较清楚而证据细节不充分。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "属于早期临床前机制研究，可能为抗病毒药物开发提供线索，但尚无体内疗效、安全性或临床结局数据，不能直接影响临床实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能新增LRP1靶向抗病毒分子的机制性临床前证据，但摘要未呈现与既往研究的对照或定量比较，尚不能判断其对现有循证证据体系的增量价值。",
+"key_points": [
+"mRAPD3形成稳定十聚体，多价结合LRP1并增强亲和力",
+"摘要称该机制解释广谱抗RNA病毒活性与高抑制效力",
+"目前仅见机制性摘要信息，无临床或体内结局数据"
+],
+"limitations": [
+"仅有摘要可见信息，缺少实验设计、对照、样本量和定量结果",
+"未提供体内药效、药代动力学或安全性数据",
+"不能据此推断人体有效性或临床适用性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述实验模型、对照设置、样本量或统计方法，无法可靠评分。"
+},
+"certainty_of_evidence": {
+"score": 28.0,
+"reason": "仅为临床前机制性摘要，结果尚未在体内或临床研究中验证，证据确定性低。"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "尚无人体疗效或安全性数据，对当前临床实践影响很小。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "可能提供新的LRP1多价结合机制线索，但摘要未显示与既往证据的定量比较。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "目标为广谱抗RNA病毒，但适用人群、给药方式和暴露条件均未说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告安全性、耐受性或风险数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T11:50:38Z"
+}
+},
+"ce8af522ebc1": {
+"hash": "516835d433616b03",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "从图像到可执行仪器：面向智能体物理科学",
+"summary_zh": "该文介绍科学家与AI智能体如何将图像和科学简报转化为可操作并可修订的实验仪器。摘要以超材料断裂和3D打印为例，说明模型假设、预测与记录结果如何引导下一轮实验。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要为概念性和示例性描述，未说明研究设计、对照、定量结果或可重复性评估，难以判断核心结论的确定性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "主题为物理科学中的AI智能体与实验自动化，不属于临床医学研究，且摘要未提供可评估的临床或循证医学结果。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该内容不涉及疾病治疗、诊断或患者结局，也未提供临床证据，因此不构成新增循证医学证据。",
+"key_points": [
+"讨论AI智能体将图像和科学简报转为可执行实验仪器",
+"示例涉及超材料断裂与3D打印中的迭代实验",
+"与临床医学和患者结局无直接关联"
+],
+"limitations": [
+"非临床医学研究，不能用于临床实践或指南推荐",
+"摘要仅为概念与示例描述，缺少对照、定量结果和重复性信息",
+"未提供患者相关结局或卫生经济学数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未说明研究设计、样本、对照或评价方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 12.0,
+"reason": "仅为概念性摘要和示例描述，缺乏可核验的定量结果。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "与疾病诊治或患者结局无直接关系，临床影响可忽略。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "对物理科学实验自动化可能有意义，但对临床循证证据体系无增量。"
+},
+"applicability": {
+"score": 0.0,
+"reason": "不涉及患者人群或临床场景，临床适用性不成立。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何临床获益或风险信息，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T11:50:38Z"
 }
 }
 }
