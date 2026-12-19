@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T00:20:48Z",
+"updated_at": "2026-12-19T00:50:42Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26200,6 +26200,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-19T00:20:48Z"
+}
+},
+"ce11aca0cf20": {
+"hash": "ca2c5704b0eb5642",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Hansa Biopharma 宣布 EMA 已验证 Idefirix（imlifidase）在欧洲申请完全上市许可的申请",
+"summary_zh": "企业公告称，欧洲药品管理局（EMA）已受理并验证（validation）将 Idefirix（imlifidase）从附条件上市许可转为标准上市许可的申请，CHMP 审评预计于后续启动。公告仅提供监管程序性进展，未包含任何新的疗效或安全性数据。对临床实践或指南而言，该消息暂不构成新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "公告仅确认 EMA 完成申请的形式验证，CHMP 审评尚未开始或刚排期，最终是否转为标准上市许可及基于何种数据均未知，结论待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属企业新闻稿性质的监管程序信息，无研究设计、样本、终点或结果数据，无法评估疗效与安全性，循证价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "申请验证是行政程序节点，不产生新的试验数据或临床证据；附条件许可转标准许可即使获批，也只是对既有证据的监管再评价，而非新增证据本身。",
+"key_points": [
+"EMA 已验证 Idefirix（imlifidase）由附条件上市许可转为标准上市许可的申请",
+"CHMP 审评尚未给出结论，时间表仅为计划",
+"公告未披露任何新的疗效或安全性数据"
+],
+"limitations": [
+"企业新闻稿属二手线索，非同行评议数据或监管审评文件",
+"仅有程序性描述，缺少研究设计、人群、终点与统计结果",
+"未提供监管机构原始评估报告或获批状态确认"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或数据可供方法学评价，仅为监管申请验证的程序性说明。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅能确定'申请被验证'这一行政事实，临床获益的确定性无法从材料判断。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "对当前处方与移植免疫实践无直接改变，需待 CHMP 审评结论与数据披露。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "相较既有条件性许可证据无增量，属监管状态更新。"
+},
+"applicability": {
+"score": null,
+"reason": "公告未涉及具体适用人群、适应证细节或地域实际可及性，无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何疗效或安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T00:50:42Z"
 }
 }
 }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T00:20:37Z",
+ "updated_at": "2026-12-19T00:50:33Z",
  "items": {
+  "ce11aca0cf20": {
+   "title": "Hansa Biopharma announce successful EMA validation of application for full marketing authorization of Idefirix in Europe",
+   "title_zh": "Hansa Biopharma 宣布 EMA 已验证 Idefirix（imlifidase）在欧洲申请完全上市许可的申请",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-19T00:41:00Z",
+   "first_seen_at": "2026-12-19T00:50:33Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-in-europe-302972106.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce234a33c0c8": {
    "title": "Burke Law Group Clients Prevail as DEA Judge Rules Marijuana Remains a Schedule I Substance",
    "title_zh": "Burke Law Group 客户获有利裁决：DEA 法官裁定大麻仍属附表一受控物质",
