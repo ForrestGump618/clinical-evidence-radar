@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T00:50:33Z",
+ "updated_at": "2026-12-19T01:20:33Z",
  "items": {
   "ce11aca0cf20": {
    "title": "Hansa Biopharma announce successful EMA validation of application for full marketing authorization of Idefirix in Europe",
@@ -48,6 +48,22 @@
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02510-9/fulltext?rss=yes",
    "evidence_value_score": 5,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce80c7174e2c": {
+   "title": "胡大一：如何判断疾病的轻重？",
+   "title_zh": "胡大一：如何判断疾病的轻重？",
+   "item_type": "commentary",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-19T00:00:00Z",
+   "first_seen_at": "2026-12-19T01:20:33Z",
+   "organization": "胡大一谈医说病",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530905&idx=1&sn=0a2f58ff496c002e9221d712c0dcc8cb",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "ce500acd1766": {

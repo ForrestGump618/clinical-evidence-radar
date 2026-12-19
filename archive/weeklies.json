@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T00:50:33Z",
+ "updated_at": "2026-12-19T01:20:33Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T00:50:33Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 700 条；从当前候选池保留的 700 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-19T01:20:33Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 701 条；从当前候选池保留的 701 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 700,
-    "total_items": 700,
+    "new_items": 701,
+    "total_items": 701,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 11.8,
+     "heat": 11.6,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 8.5,
+     "heat": 8.4,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -721,6 +721,7 @@
    "ce804755a746",
    "ce80521d72a7",
    "ce80b9ddf270",
+   "ce80c7174e2c",
    "ce81b7e85154",
    "ce82028b6306",
    "ce8245021734",
@@ -12964,6 +12965,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce80c7174e2c",
+    "title": "胡大一：如何判断疾病的轻重？",
+    "original_title": "胡大一：如何判断疾病的轻重？",
+    "summary": "这是一篇微信公众号评论文章，作者强调应区分影像报告的“病变/狭窄程度”与患者的“病情轻重、稳定与否”，反对仅凭狭窄≥70%即一律置入支架。作者认为：对于慢性完全闭塞（CTO）病变且运动耐量良好、运动试验无明显缺血的老年患者，介入开通的获益有限，同时要权衡对比剂导致的肾损伤和穿孔等风险；而急性血栓性闭塞则获益明确。全文主要基于临床经验和常识进行论述，未提供研究数据或系统检索。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530905&idx=1&sn=0a2f58ff496c002e9221d712c0dcc8cb",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce80c7174e2c",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce80c7174e2c.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
