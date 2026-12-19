@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-18T23:20:35Z",
+"updated_at": "2026-12-19T00:20:48Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26145,6 +26145,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-18T23:20:35Z"
+}
+},
+"ce234a33c0c8": {
+"hash": "f38bb20cf6fe6518",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Burke Law Group 客户获有利裁决：DEA 法官裁定大麻仍属附表一受控物质",
+"summary_zh": "这是一则律所通过 PR Newswire 发布的新闻稿，称在 DEA 行政程序中，法官裁定大麻仍保留附表一（Schedule I）分类，其客户在某一争议点上获得有利结果。该稿没有提供裁决的完整说理、程序细节或任何临床疗效与安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "新闻稿仅给出结论性表述，未说明裁决具体争点、法律依据、后续程序与生效时间，也无临床终点信息，无法据此判断对临床实践或研究的明确影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "这是法律与监管层面的律所新闻稿，不是试验、系统评价或指南，没有方法学、样本量或疗效-安全性结果，所以不能被视为循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "它只涉及大麻管制分级这一法律/监管事实，不提供任何患者结局或疗效对比；相对于现有临床证据和标准治疗，它没有新增循证证据。",
+"key_points": [
+"DEA 行政法官裁定大麻维持附表一分类",
+"该消息源自律所新闻稿，主要描述其客户在某一争点上的结果",
+"不含任何临床疗效、安全性或研究设计信息"
+],
+"limitations": [
+"据律所作为当事方的说法，存在选择性呈现；且未见官方裁决全文，也难免断章取义",
+"新闻稿属于二手线索，未经同行评议，也不包含原始数据",
+"未说明争点范围与后续程序，因此难以判断其对临床研究或处方实践的实际影响"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，没有可评估的设计、样本量、对照或统计方法。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供裁决全文与法律说理，无法评估结论确定性与适用范围。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "可能通过管制分级间接影响大麻相关研究的开展与可及性，但没有直接临床干预或患者结局证据。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "属于法律/监管事实的增量信息，不构成对既有临床证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "适用对象与适用情境是特定行政程序及美国法律框架，对临床人群的适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及治疗性干预，无法评估获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T00:20:48Z"
 }
 }
 }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T23:20:16Z",
+ "updated_at": "2026-12-19T00:20:37Z",
  "items": {
+  "ce234a33c0c8": {
+   "title": "Burke Law Group Clients Prevail as DEA Judge Rules Marijuana Remains a Schedule I Substance",
+   "title_zh": "Burke Law Group 客户获有利裁决：DEA 法官裁定大麻仍属附表一受控物质",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-19T00:13:00Z",
+   "first_seen_at": "2026-12-19T00:20:37Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/burke-law-group-clients-prevail-as-dea-judge-rules-marijuana-remains-a-schedule-i-substance-302972101.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
    "title_zh": "【评论】2026年 Wakley 奖：学会归属感",
