@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T01:30:28Z",
+"updated_at": "2026-12-19T01:40:43Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26365,6 +26365,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-19T01:30:28Z"
+}
+},
+"ceeff9f04fe8": {
+"hash": "c45b03ad879fce8d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ivonescimab联合Enfortumab Vedotin对比Pembrolizumab联合Enfortumab Vedotin一线治疗局部晚期或转移性尿路上皮癌的随机II/III期研究（HARMONi GU1）",
+"summary_zh": "这是一项在西班牙登记的II/III期整合设计研究，比较Ivonescimab（PD-1/VEGF双抗）联合Enfortumab Vedotin与现行标准Pembrolizumab联合Enfortumab Vedotin在一线局部晚期/转移性尿路上皮癌中的疗效与安全性。登记的主要终点，II期包括安全性、ORR和PK，III期包括独立影像评审委员会按RECIST v1.1评估的PFS和OS。当前仅有登记信息、没有结果，登记信息中的入组数（15）可能只是国家层面的条目，尚不能据此推断总体样本量。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有EU CTIS登记信息，状态为“已获授权”，has_results为false，无任何疗效或安全性数据，因此无法判断结论方向，只能确认研究问题与设计框架。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "该条为尚无结果的注册信息，不能作为疗效或安全性证据；其价值仅在于提示一项针对一线标准治疗（Pembrolizumab+EV）的随机对照III期研究正在开展。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前没有结果读出，故不构成新增循证证据；若未来III期PFS/OS显示优效或非劣效，才可能对一线标准方案形成增量证据。",
+"key_points": [
+"研究问题针对一线局部晚期/转移性尿路上皮癌，对照组为现行标准Pembrolizumab联合Enfortumab Vedotin，设计为随机、活性对照的II/III期整合研究。",
+"III期主要终点为IRRC评估的PFS与OS，II期侧重安全性、ORR和PK/ADA，终点设置与注册要求相符。",
+"仅有注册信息、无结果；登记中的入组数15可能只是国家层面条目，不是完整试验样本量。"
+],
+"limitations": [
+"尚无结果，无法评估疗效、安全性或与对照方案的相对获益。",
+"仅有国家层面登记信息，入组数与干预列表不完整（如Ivonescimab未在干预字段中完整列明），无法核实统计假设、样本量与分层因素。",
+"注册状态“已获授权”不代表研究已完成或已获得阳性结果。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 48.0,
+"reason": "登记显示为随机、活性对照的II/III期整合设计且III期采用IRRC评估PFS与OS，但仅有注册摘要，缺少样本量、统计分析计划与盲法细节，且入组数字段疑似国家层面条目。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估效应量与确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效/安全性结果，无法判断对一线尿路上皮癌实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚不能判断相对于Pembrolizumab+EV标准方案是否构成增量证据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "研究人群（既往未治的局部晚期/转移性尿路上皮癌）与对照方案同当前临床标准高度吻合，但登记地限于西班牙且缺乏入排细节，外推性仍待确认。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "仅有安全性终点名称，无实际AE/实验室异常数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T01:40:43Z"
+}
+},
+"ce900e0e89a3": {
+"hash": "bfee168fbb47aa0d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MK-2870单药对比医师选择治疗方案用于铂类化疗及抗PD-(L)1治疗后进展的复发/转移性宫颈癌的III期随机、开放、多中心研究（TroFuse-020/GOG-3101/ENGOT-cx20）",
+"summary_zh": "这是一项由MSD申办的III期、随机、开放、活性对照、多中心研究，在含铂双药化疗和抗PD-1/PD-L1治疗进展后的复发/转移性宫颈癌患者中，比较MK-2870（sacituzumab tirumotecan）单药与医师选择治疗（拓扑替康、吉西他滨、长春瑞滨、培美曲塞、伊立替康或tisotumab vedotin等）。规划入组268例，主要终点包括PFS、OR、DOR，以及AE、因AE停药、TTD和EORTC QLQ-C30生活质量指标。目前无结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "为EU CTIS登记条目，状态“已获授权”且无结果，无法给出方向性结论；只能确认研究人群、对照与终点设置。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "注册信息本身不会产生疗效或安全性证据；该条目的价值在于标注了一项针对后线宫颈癌未满足需求人群的III期随机对照试验，但其证据价值须待结果发表。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无任何结果读出，目前不构成新增循证证据；若未来在PFS/OS或生活质量上显示优势，可能为后线宫颈癌增加新的治疗选择证据。",
+"key_points": [
+"人群为铂类双药化疗及抗PD-(L)1治疗后进展的复发/转移性宫颈癌，属明确未满足需求的后线场景。",
+"设计为随机、开放标签、多中心III期，对照为医师选择治疗，计划入组268例，主要终点包含PFS、OR、DOR及安全性/QoL指标。",
+"仅有登记信息、无结果，尚不能判断MK-2870是否优于现有后线化疗或tisotumab vedotin。"
+],
+"limitations": [
+"尚无结果，疗效与安全性未知。",
+"开放标签设计可能影响ORR等主观成分及生活质量终点的判读（PFS由影像评估部分缓解），但登记未提供盲态独立评审细节。",
+"注册信息未给出统计假设、既往治疗线数与对照分配比例等关键设计参数。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "为随机、活性对照、多中心III期研究，样本量268，终点涵盖PFS、ORR、DOR、安全性及QoL，方向合理；但为开放标签且缺少盲态评审与统计分析计划细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无结果，无法判断对后线宫颈癌治疗路径的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "相对于拓扑替康/吉西他滨等后线化疗及tisotumab vedotin的增量价值，需要疗效数据才能判断。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "目标人群（铂类及抗PD-(L)1治疗后进展）与当前临床后线场景一致，对照为医师选择治疗，具有较好的实践对齐度；但登记地为欧盟、缺乏入排细节，能否外推至其他地区尚不确定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无实际AE与因AE停药数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T01:40:43Z"
 }
 }
 }
