@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T11:10:43Z",
+"updated_at": "2026-12-19T11:40:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26997,6 +26997,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-19T11:10:43Z"
+}
+},
+"ceb44e4b0b12": {
+"hash": "36ae7c5214cc016d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "辅助生活机构的利器盒处置优选（2026）：Consumer365 将 Sharps Assure 列为便捷的邮寄回收选项",
+"summary_zh": "这是一则 PR Newswire 发布的商业新闻稿，介绍第三方消费媒体 Consumer365 将 Sharps Assure 利器邮寄回收服务列为辅助生活机构利器处置的“便捷选项”。全文只谈产品与服务，未提供任何研究设计、样本量、结局数据或与替代处置方案的比较。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该条为产品推广性新闻稿，未提出可评估的临床问题，也没有结局指标、对照或数据，无法判断任何效果或推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属于企业/公关二手资讯（type=drug_news），既非同行评议研究，也非监管批准或指南，未含原始数据，不能构成循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为产品曝光与媒体推荐，未新增任何疗效、安全性或实施效果的原始证据，也未改变既有锐器处置规范。",
+"key_points": [
+"企业新闻稿：Consumer365 将 Sharps Assure 邮寄回收列为辅助生活机构的便捷选项",
+"背景：辅助生活机构需处置胰岛素注射、血糖监测等产生的针具",
+"无研究设计、样本与结局数据，纯商业推介"
+],
+"limitations": [
+"新闻稿/公关稿件，未经同行评议或独立验证",
+"无对照、无定量数据，不能评估安全性与成本效果",
+"第三方“推荐”属编辑性评价，非监管批准或指南推荐"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计可评，属商业新闻稿而非研究。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结局数据或统计信息，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅涉及设施内锐器废弃物处置的服务选择，无临床结局影响数据。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "未提供相较现有锐器处置方案的新数据或比较性证据。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "主题与辅助生活机构的锐器管理相关，但适用性建立在营销描述上，无可行性或依从性数据。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告安全性、感染防护效果或成本风险数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T11:40:27Z"
 }
 }
 }
