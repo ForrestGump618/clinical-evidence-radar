@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T09:50:34Z",
+ "updated_at": "2026-12-19T10:40:17Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T09:50:34Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 711 条；从当前候选池保留的 711 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-19T10:40:17Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 712 条；从当前候选池保留的 712 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 711,
-    "total_items": 711,
+    "new_items": 712,
+    "total_items": 712,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
     "sources_total": 112,
-    "sources_ok": 111
+    "sources_ok": 112
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 9.1,
+     "heat": 8.9,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 6.6,
+     "heat": 6.4,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -432,6 +432,7 @@
    "ce1a9c9bc7a9",
    "ce1aa8eaab95",
    "ce1b6e7ba3e2",
+   "ce1be033b983",
    "ce1bf0de7479",
    "ce1c03b06174",
    "ce1c9d265a26",
@@ -13162,6 +13163,23 @@
     "type": "research",
     "score": 30.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce1be033b983",
+    "title": "儿童癌症及造血细胞移植受者全身性抗菌与抗真菌预防临床实践指南：2026更新版（ASCO）",
+    "original_title": "Clinical Practice Guideline for Systemic Antibacterial and Antifungal Prophylaxis in Pediatric Patients With Cancer and Hematopoietic Cell Transplant Recipients: 2026 Update.",
+    "summary": "该指南由ASCO发布，整合了截至2019年后新增的13项随机试验（抗菌8项、抗真菌5项），累计纳入195项随机对照试验，采用GRADE方法由国际多学科专家组修订推荐。指南维持对AML及复发ALL患儿考虑抗菌预防的条件推荐，并在计划进行抗菌预防时强推荐使用左氧氟沙星；新增在无法使用左氧氟沙星时可考虑不进行抗菌预防的条件推荐。指南维持对AML患儿和异基因HCT受者强推荐进行抗真菌预防，并强推荐在需要预防时选用棘白菌素或具抗霉菌活性的唑类药物；还新增3条关于药物相互作用、感染防控措施和感染流行病学监测的良好实践声明。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42826360/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1be033b983",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1be033b983.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+    "published_at": "2026-10-02T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 86.5,
+    "score_label": "高证据价值",
     "tags": []
    }
   ]
