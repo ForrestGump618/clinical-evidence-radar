@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T01:40:19Z",
+ "updated_at": "2026-12-19T01:46:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T01:40:19Z",
+   "generated_at": "2026-12-19T01:46:18Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 704 条；从当前候选池保留的 704 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
     "new_items": 704,
@@ -10388,18 +10388,18 @@
    },
    {
     "id": "cec22e70d57e",
-    "title": "鞘内注射Rugonersen治疗儿童和成人Angelman综合征的随机、多中心、双盲、假手术对照、平行组III期研究",
+    "title": "评价鞘内注射 Rugonersen 治疗儿童及成人 Angelman 综合征疗效与安全性的随机、多中心、双盲、假手术对照、平行组 III 期临床研究",
     "original_title": "A randomised, multi-center, double-blind, sham-controlled, parallel-group, phase III clinical study to evaluate the efficacy and safety of intrathecally administered rugonersen in pediatric and adult participants with Angelman syndrome.",
-    "summary": "该登记为一项随机、多中心、双盲、假手术对照的III期研究，计划入组37例儿童和成人Angelman综合征患者，评估鞘内注射Rugonersen的疗效与安全性。主要终点为第56周Bayley-4认知和/或表达性沟通原始评分较基线的变化，此外还评估SAS-CGI-C和EEG delta波段功率、Bayley-4/Vineland-3等次要指标，以及严重不良事件和3–5级神经系统不良事件、发热的发生率。当前仅有注册信息，尚无结果。",
+    "summary": "这是一项在西班牙、波兰、德国、荷兰、意大利开展的 III 期确证性试验，计划入组 37 例儿童及成人 Angelman 综合征患者，比较鞘内注射 Rugonersen 与假手术对照。主要终点为第 56 周时 Bayley-4 认知和/或表达性沟通原始评分（不含照护者辅助）较基线的变化；关键次要终点包括 SAS-CGI-C 总体变化、EEG δ 波功率、Bayley-4 精细运动与接受性沟通、Vineland-3 粗大运动及 SAE/神经学 AE/发热发生率。当前仅见注册信息，尚无结果发布。",
     "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2025-523729-16-00",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec22e70d57e",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec22e70d57e.html",
     "source_name": "EU CTIS · 欧盟临床试验信息系统",
     "venue": "EU CTIS",
-    "published_at": "2026-11-24T00:00:00Z",
+    "published_at": "2026-12-18T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 9.5,
+    "score": 7.5,
     "score_label": "信息不足",
     "tags": []
    },

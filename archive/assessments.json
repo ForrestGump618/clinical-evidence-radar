@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T01:40:43Z",
+"updated_at": "2026-12-19T01:46:30Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -7138,31 +7138,58 @@
 }
 },
 "cec22e70d57e": {
-"hash": "ecfbefe0536a3d6e",
+"hash": "bf1f4c8fd1a6f286",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "鞘内注射Rugonersen治疗儿童和成人Angelman综合征的随机、多中心、双盲、假手术对照、平行组III期研究",
-"summary_zh": "该登记为一项随机、多中心、双盲、假手术对照的III期研究，计划入组37例儿童和成人Angelman综合征患者，评估鞘内注射Rugonersen的疗效与安全性。主要终点为第56周Bayley-4认知和/或表达性沟通原始评分较基线的变化，此外还评估SAS-CGI-C和EEG delta波段功率、Bayley-4/Vineland-3等次要指标，以及严重不良事件和3–5级神经系统不良事件、发热的发生率。当前仅有注册信息，尚无结果。",
+"title_zh": "评价鞘内注射 Rugonersen 治疗儿童及成人 Angelman 综合征疗效与安全性的随机、多中心、双盲、假手术对照、平行组 III 期临床研究",
+"summary_zh": "这是一项在西班牙、波兰、德国、荷兰、意大利开展的 III 期确证性试验，计划入组 37 例儿童及成人 Angelman 综合征患者，比较鞘内注射 Rugonersen 与假手术对照。主要终点为第 56 周时 Bayley-4 认知和/或表达性沟通原始评分（不含照护者辅助）较基线的变化；关键次要终点包括 SAS-CGI-C 总体变化、EEG δ 波功率、Bayley-4 精细运动与接受性沟通、Vineland-3 粗大运动及 SAE/神经学 AE/发热发生率。当前仅见注册信息，尚无结果发布。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有试验注册信息，无结果数据；主要终点和评估时点（第56周）定义清晰，但疗效与安全性结论尚不可知。",
+"clarity_reason_zh": "仅有 EU CTIS 注册信息，has_results=false，尚无任何疗效或安全性结果数据，无法判断研究结论方向与明确性。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 20,
-"evidence_value_reason_zh": "尚无任何结果报告，按锚点属于信息不足；但该研究为双盲、假手术对照的III期设计，并使用标准化认知和沟通量表作为主要终点，若完成将具备较高的方法学价值，属于罕见病领域潜在的确认性证据。",
-"adds_new_evidence": "no",
-"new_evidence_reason_zh": "注册信息仅说明研究方案，未提供任何疗效或安全性结果，尚未新增循证证据。",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "属于尚未读出结果的 III 期试验注册记录，不能作为疗效或安全性证据；且计划样本量仅 37 例，对主要认知/沟通终点的统计把握度与临床可解释性需待结果与方法学细节（如盲法维持、假手术对照可行性、随访完整性）核实。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该试验若按方案完成并读出结果，可能为鞘内反义寡核苷酸治疗 Angelman 综合征提供高级别随机对照证据；但当前无结果，是否构成新增循证证据尚不能确定。",
 "key_points": [
-"III期、随机、双盲、假手术对照设计，鞘内给药，计划入组仅37例。",
-"主要终点为第56周Bayley-4认知/表达性沟通原始评分（排除照护者参与）较基线的变化。",
-"同时评估EEG delta波段功率、SAS-CGI-C等客观或临床医师评估指标，以及SAEs和3–5级神经系统AE。"
+"III 期、随机、双盲、假手术对照、多中心设计，针对儿童及成人 Angelman 综合征，计划入组 37 例。",
+"主要终点为第 56 周 Bayley-4 认知和/或表达性沟通原始评分变化，次要终点覆盖临床总体印象、EEG δ 功率、运动与沟通量表及安全性指标。",
+"目前仅为注册信息，无结果发布，不能据此形成疗效或安全性结论。"
 ],
 "limitations": [
-"仅有注册信息，无结果数据，无法评价疗效与安全性。",
-"样本量小（37例），罕见病研究可能存在统计效能有限和外推性受限的问题。",
-"主要终点为发育量表原始评分，且评估时点为第56周，量表敏感性、临床意义（MCID）及长程发育结局的可解释性仍需结果验证。"
+"仅有注册信息，无结果数据；无法评估疗效、安全性或统计效能。",
+"样本量小（37 例）且纳入儿童与成人、多国多中心，终点含多项量表和 EEG 指标，需警惕多重比较与终点异质性。",
+"登记信息未提供随机化比例、盲法维持方式、假手术对照实施细节及分析人群定义，方法学质量待全文核实。"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "随机、双盲、假手术对照、多中心、III 期确证性设计本身方法学层级较高，但样本量仅 37 例，且缺乏随机比例、盲法维持与统计分析计划的细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果数据，无法评估效应估计的确定性与置信区间，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性结果，无法判断对临床实践的影响；终点选择提示其对认知/沟通功能有潜在重要性，但尚不能量化。"
+},
+"incremental_value": {
+"score": null,
+"reason": "现有材料未提供与既往 Rugonersen 研究或标准照护的对照信息，增量价值需待结果读出后判断。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "人群为儿童及成人 Angelman 综合征，来自欧洲五国多中心，适用性受限于小样本、年龄跨度大及鞘内给药对医疗机构的要求。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "虽列出 SAE、3-5 级神经学 AE 与发热等安全性终点，但无发生率数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T01:40:44Z"
+"assessed_at": "2026-12-19T01:46:30Z"
 }
 },
 "ce19ece2c3c9": {
