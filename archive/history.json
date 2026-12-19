@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T21:50:15Z",
+ "updated_at": "2026-12-19T22:30:32Z",
  "items": {
   "ceb44e4b0b12": {
    "title": "Best Sharps Disposal for Assisted Living Facilities (2026): Sharps Assure Featured as a Convenient Mail-Back Option by Consumer365",
@@ -2482,6 +2482,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "cea260440921": {
+   "title": "AstraZeneca to acquire Rhythm Pharmaceuticals, expanding its rare disease platform to rare obesity",
+   "title_zh": "AstraZeneca 宣布收购 Rhythm Pharmaceuticals，将罕见病平台拓展至罕见肥胖领域",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-15T07:00:00Z",
+   "first_seen_at": "2026-12-16T10:00:25Z",
+   "organization": "AstraZeneca",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce561ad72a78": {
    "title": "Preimplantation genetic testing in myotonic dystrophy type 1: outcomes in a nationwide Dutch cohort",
    "title_zh": "1型强直性肌营养不良的胚胎植入前遗传学检测：荷兰全国队列结局",
@@ -3072,6 +3088,22 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43186338/",
    "evidence_value_score": 50,
    "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cecd723ccf10": {
+   "title": "New data reinforce Calquence as the leading backbone therapy for 1st-line chronic lymphocytic leukaemia, offering durable outcomes and treatment flexibility",
+   "title_zh": "AstraZeneca 新闻稿称新数据支持 Calquence 作为慢性淋巴细胞白血病一线治疗的核心骨架疗法",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-13T10:00:00Z",
+   "first_seen_at": "2026-12-16T10:00:25Z",
+   "organization": "AstraZeneca",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/new-data-reinforce-calquence-as-the-leading-backbone-in-1st-line-cll-offering-durable-outcomes-and-treatment-flexibility.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce256903b5c8": {
@@ -3873,6 +3905,22 @@
    "evidence_value_score": 60,
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
+  },
+  "ce7177a94ddf": {
+   "title": "AstraZeneca demonstrates breadth of innovation across haematology and cell therapy portfolio and pipeline at ASH 2026",
+   "title_zh": "AstraZeneca 在 ASH 2026 展示血液学与细胞治疗管线及组合创新",
+   "item_type": "drug_news",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-08T01:30:00Z",
+   "first_seen_at": "2026-12-16T10:00:25Z",
+   "organization": "AstraZeneca",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/astrazeneca-demonstrates-breadth-of-innovation-across-haematology-and-cell-therapy-portfolio-and-pipeline-at-ash-2026.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ced8e72d082b": {
    "title": "[Expert consensus on percutaneous coronary intervention in patients with coronary artery disease complicated by platelet abnormalities (2026 edition)].",
