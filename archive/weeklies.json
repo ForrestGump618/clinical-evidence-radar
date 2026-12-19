@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T08:30:17Z",
+ "updated_at": "2026-12-19T09:50:34Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T08:30:17Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 710 条；从当前候选池保留的 710 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-19T09:50:34Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 711 条；从当前候选池保留的 711 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 710,
-    "total_items": 710,
+    "new_items": 711,
+    "total_items": 711,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
     "sources_total": 112,
-    "sources_ok": 110
+    "sources_ok": 111
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 9.5,
+     "heat": 9.1,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 6.8,
+     "heat": 6.6,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -552,6 +552,7 @@
    "ce439ae5a77f",
    "ce43c3659c8c",
    "ce4534a8e17c",
+   "ce455b98b20b",
    "ce45e24973ab",
    "ce470bc4210b",
    "ce476456fc8e",
@@ -13144,6 +13145,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce455b98b20b",
+    "title": "整合信号自主共刺激：CD3ζ-CD28嵌合受体优化肿瘤浸润淋巴细胞免疫治疗的抗肿瘤疗效",
+    "original_title": "Integrated signal-autonomous costimulation with CD3ζ-CD28 chimeras optimizes the antitumor efficacy of tumor-infiltrating lymphocytes-based immunotherapy",
+    "summary": "该研究针对实体瘤TIL过继细胞治疗中肿瘤微环境共刺激信号不足的问题，构建了将CD3ζ与CD28胞内结构域融合的嵌合受体，提出“整合信号自主共刺激TIL”（ISACT）策略。摘要称该策略可在抗原依赖方式下驱动T细胞活化，并在临床前小鼠肿瘤模型中实现持久的抗肿瘤疗效；摘要未提供样本量、效应量、统计检验或安全性数据。",
+    "url": "https://www.nature.com/articles/s41467-026-81246-5",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce455b98b20b",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce455b98b20b.html",
+    "source_name": "Nature Communications · Nature Portfolio",
+    "venue": "Nature Communications · Nature Portfolio",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 30.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

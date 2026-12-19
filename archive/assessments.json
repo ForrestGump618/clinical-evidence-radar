@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T08:31:05Z",
+"updated_at": "2026-12-19T09:50:49Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26832,6 +26832,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-19T08:31:05Z"
+}
+},
+"ce455b98b20b": {
+"hash": "e71b9f71ef97391c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "整合信号自主共刺激：CD3ζ-CD28嵌合受体优化肿瘤浸润淋巴细胞免疫治疗的抗肿瘤疗效",
+"summary_zh": "该研究针对实体瘤TIL过继细胞治疗中肿瘤微环境共刺激信号不足的问题，构建了将CD3ζ与CD28胞内结构域融合的嵌合受体，提出“整合信号自主共刺激TIL”（ISACT）策略。摘要称该策略可在抗原依赖方式下驱动T细胞活化，并在临床前小鼠肿瘤模型中实现持久的抗肿瘤疗效；摘要未提供样本量、效应量、统计检验或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确交代了干预设计（CD3ζ-CD28嵌合受体）与结论方向（抗原依赖活化、小鼠模型持久抗肿瘤），但缺少样本量、定量效应值、统计显著性与安全性信息，且仅到临床前阶段，故结果明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属于临床前机制验证性研究（小鼠肿瘤模型），仅见摘要级信息，无临床数据；对当前TIL临床实践无直接指导价值，但为共刺激增强型TIL设计提供了新的临床前概念验证。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对于既有TIL标准治疗，本研究新增的是临床前机制性证据（CD3ζ-CD28嵌合作为自主共刺激模块），并非能改变临床实践的循证证据；其能否转化为临床证据取决于后续转化研究。",
+"key_points": [
+"策略为CD3ζ-CD28嵌合受体融合设计，使TIL在抗原识别时自主提供共刺激信号（ISACT）。",
+"仅在小鼠肿瘤模型中报告“持久抗肿瘤疗效”，无临床数据与定量结果。",
+"针对实体瘤TIL治疗中共刺激不足这一明确机制瓶颈，具有转化探索意义。"
+],
+"limitations": [
+"仅有摘要，缺少样本量、对照组设置、效应量、统计分析与安全性（如持续信号导致耗竭、细胞因子释放）数据。",
+"证据全部来自临床前小鼠模型，人体适用性、剂量学与安全性未知。",
+"未提示注册信息、同行评议全文的完整方法细节或可重复性数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供模型类型、n数、对照、随机/盲法与统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅临床前小鼠模型、摘要级定性描述，无定量与统计信息，确定性很低。"
+},
+"clinical_impact": {
+"score": 18.0,
+"reason": "尚无人体数据，对当前TIL临床决策与指南无直接影响。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "相较于常规TIL培养/共刺激抗体等既有策略，提供了合成嵌合受体实现自主共刺激的新思路，属机制层面的增量创新。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "小鼠模型结果向人类TIL制备、嵌合受体表达与安全性外推存在较大不确定性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告毒性、脱靶、持续信号相关耗竭或细胞因子释放等安全性信息，获益-风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T09:50:49Z"
 }
 }
 }
