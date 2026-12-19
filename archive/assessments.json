@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T08:00:33Z",
+"updated_at": "2026-12-19T08:31:05Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26667,6 +26667,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-19T08:00:33Z"
+}
+},
+"ceefe4796ccc": {
+"hash": "7e4136f0efb68d6f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA授予Dompé的AKC候选药isociclosporin HCl突破性疗法认定",
+"summary_zh": "Dompé宣布其first-in-class钙调磷酸酶及TRPML2双重抑制剂isociclosporin HCl获FDA突破性疗法认定，拟用于治疗特应性角结膜炎(AKC)的体征与症状。公司称此为未满足需求领域，且目前无FDA批准的AKC特异性疗法。支持性数据来自此前的Phase II ISAAK试验（4周后体征与症状较溶媒对照有统计学显著改善，未见因药物相关不良事件停药），确认性Phase III（NCT07395232，多中心随机双盲、溶媒对照、6周）尚在入组，预计2027年初完成。",
+"clarity_level": "pending",
+"clarity_reason_zh": "突破性疗法认定属监管审评路径的加速标识，本身并非疗效结论；关键结果性证据（Phase III）尚在入组、无结果，仅有企业转述的Phase II摘要性描述，效果幅度、持续时间与安全性数据均不完整。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属企业公告类二手线索：虽提及随机双盲溶媒对照Phase II取得统计学显著改善，但未提供效应量、样本量、置信区间与完整安全性数据；突破性认定仅反映FDA对未满足需求和早期信号的判断，不构成同行评议的疗效证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该信息新增的是监管资格状态而非新的临床试验结果；所引Phase II数据为既往结果的公司口径复述，缺乏可核查的完整发表数据，暂不作为新增循证证据，待Phase III结果公布。",
+"key_points": [
+"isociclosporin HCl获FDA突破性疗法认定，适应症为AKC，属该领域尚无获批特异性疗法的空缺地带",
+"Phase II ISAAK（4周、对照）报告体征与症状显著改善且无药物相关停药，但效应量未披露",
+"确认性Phase III（NCT07395232）为随机双盲溶媒对照6周设计，预计2027年初完成入组、尚无结果"
+],
+"limitations": [
+"来源为企业新闻稿转述，未经同行评议全文验证，存在选择性报告倾向",
+"Phase II关键数据（效应量、样本量、安全性事件率）在材料中缺失",
+"Phase III尚无任何结果，不能据此推断疗效或改写治疗路径"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "提到的Phase II为随机、双盲、溶媒对照设计，方向合理；但样本量、随机化与盲法细节、终点定义均未披露，Phase III结果缺失，无法评价方法学完整度。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅为企业口径的统计学显著性描述，无效应量与不确定性区间，且关键III期试验尚未读出，证据确定性低。"
+},
+"clinical_impact": {
+"score": 28.0,
+"reason": "AKC存在真实未满足需求，若III期成功可能改变该领域治疗选择；但当前无获批疗法亦无完整疗效数据，现有影响为潜在而非现实。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "突破性认定是审评加速标签，不构成新的疗效证据；相对现有证据体系增量主要在于提示后续研究方向和监管关注度。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "目标人群（AKC患者）明确，但入排标准、疾病严重度分层与给药方案细节未给出，且III期仍在入组，适用性尚不能评估。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "材料称Phase II未见药物相关不良事件导致的停药、滴眼舒适度与对照相当，提示早期耐受性可；但缺乏完整不良事件谱，获益幅度亦未知，无法完成风险获益权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T08:31:05Z"
+}
+},
+"ce6a6daf093c": {
+"hash": "7ff5cd6ceee89997",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Novo下一代减重药Glemway（semaglutide+cagrilintide，原CagriSema）获FDA批准",
+"summary_zh": "FDA批准Glemway（原CagriSema，semaglutide与长效胰淀素类似物cagrilintide固定复方、单笔双腔每周一次给药）用于肥胖或超重伴至少一项体重相关合并症人群，配合减少热量饮食与运动。关键证据为68周REDEFINE 1 III期试验（NCT05567796，n=3417非糖尿病成人，基线平均体重236磅）：治疗策略估计下平均减重20.4%（约48磅）vs 安慰剂2.8%（约7磅），疗效估计下22.7% vs 2.3%；92.2% vs 29.3%患者减重≥5%；IWQOL-Lite-CT身体功能评分平均提升26分 vs 14分。",
+"clarity_level": "clear",
+"clarity_reason_zh": "监管批准状态与关键III期结果均明确表述：适应症人群、给药方式、主要终点效应量（20.4% vs 2.8%）及应答率均有量化数据，结论方向明确。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "基于大样本、多中心随机对照III期项目（REDEFINE，约4600例；主试验n=3417）获得监管批准，减重幅度高于现有GLP-1单药并具明确生活质量获益，属较强新证据；但缺与tirzepatide等同类药物的头对头比较，且本材料仅为新闻摘要、未见完整安全性数据，故未达改变标准的最高层级。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "首次以获批形式确立GLP-1RA与长效胰淀素类似物固定复方在肥胖治疗中的III期疗效数据（非糖尿病人群68周减重~20%），为该作用机制组合新增了可引用的关键证据，但属同类药物的增量证据而非范式变革。",
+"key_points": [
+"FDA批准semaglutide+cagrilintide固定复方（Glemway）用于肥胖/超重伴合并症，每周一次单笔双腔给药",
+"REDEFINE 1（68周，n=3417，非糖尿病）治疗策略估计减重20.4% vs 2.8%，疗效估计22.7% vs 2.3%，≥5%应答率92.2% vs 29.3%",
+"IWQOL-Lite-CT身体功能评分提升26分 vs 14分，提示体重以外的生活质量获益"
+],
+"limitations": [
+"来源为企业新闻稿式报道，未提供完整安全性/耐受性数据（如胃肠道不良事件、停药率、胆囊与胰腺事件）",
+"仅覆盖非糖尿病肥胖人群，糖尿病及合并多重疾病人群的外推性未在材料中体现",
+"缺乏与tirzepatide等其他高效减重疗法的头对头比较，效度排序与成本效果尚不明确"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 76.0,
+"reason": "大样本多中心随机对照III期（REDEFINE 1，n=3417，68周），并同时报告治疗策略与疗效两种估计量，方法学表述规范；但材料未涉及随机化/盲法细节、缺失数据插补方法，仅为摘要性转述。"
+},
+"certainty_of_evidence": {
+"score": 80.0,
+"reason": "效应量大、置信区间虽未给出但方向与幅度高度一致，且有监管机构审评通过作为独立背书，结论确定性较高。"
+},
+"clinical_impact": {
+"score": 74.0,
+"reason": "为肥胖治疗新增一种不同机制组合的每周一次固定复方，减重幅度超过semaglutide单药并与疗效最高者相当，可能影响部分患者与医生的治疗选择。"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "机制组合（GLP-1+amylin）属新增选择，但减重幅度与已上市的tirzepatide量级相近，未显示范式级突破；增量主要体现在复方制剂形态与给药便利性。"
+},
+"applicability": {
+"score": 72.0,
+"reason": "适应症人群（肥胖或超重伴至少一项体重相关合并症，配合饮食与运动）界定清晰、贴近临床常见人群；但证据限于非糖尿病者，其他亚组外推需谨慎。"
+},
+"benefit_risk": {
+"score": 62.0,
+"reason": "获批本身提示获益大于风险，但材料未披露胃肠道不良事件、停药率及明确禁忌，短期内无法完成量化风险获益评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T08:31:05Z"
+}
+},
+"ceebc60f3844": {
+"hash": "11d786abdd61366f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Terray Therapeutics融资1.57亿美元以扩展药物发现平台",
+"summary_zh": "AI制药公司Terray Therapeutics完成由Apandion领投的1.57亿美元融资，计划用于推进候选疗法、扩展与药企的联合研究项目，并对外授权其Agentic AI技术。公司称其EMMI平台已积累逾250亿条分子-靶点相互作用数据、每月新增逾10亿条，可为90%以上已筛选的复杂靶点提供起始化学点。此信息为融资与平台能力公告，未涉及任何临床前或临床疗效数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "融资事实与合作方名单表述清楚，但无任何管线的研究设计、适应症、样本或疗效/安全性结果，无法对临床结果或推荐形成明确判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属产业融资与平台宣传类资讯，仅涉及研发平台数据规模和资金用途，未产生任何临床证据，不属于新增循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为资本市场的融资信息与平台自我披露，不含患者人群、干预对照或临床终点，对现有标准治疗或临床决策无可评估的增量。",
+"key_points": [
+"Terray完成1.57亿美元融资（Apandion领投），用于推进候选药物、扩展药企合作与AI技术授权",
+"公司称EMMI平台已获逾250亿条分子-靶点相互作用数据、每月新增逾10亿条",
+"公告不含任何临床前/临床疗效或安全性数据，不构成临床证据"
+],
+"limitations": [
+"纯产业融资新闻，无任何临床或临床前研究结果",
+"平台数据规模与“90%复杂靶点”等表述为公司自述，缺乏第三方验证",
+"不能据此推断其候选药物的有效性与开发成功率"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "材料中不存在研究设计、样本、对照或终点信息，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何疗效或安全性结果，证据确定性不适用；平台数据规模属企业自述且未经独立核验。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅涉及药物发现基础设施与资金，不对应任何临床终点或治疗选择，当前无临床实践影响。"
+},
+"incremental_value": {
+"score": 6.0,
+"reason": "对循证证据体系无增量；仅提示早期研发布局的信息性线索。"
+},
+"applicability": {
+"score": null,
+"reason": "未指定目标适应症或患者人群，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无人体暴露与安全性信息，风险获益无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T08:31:05Z"
 }
 }
 }
