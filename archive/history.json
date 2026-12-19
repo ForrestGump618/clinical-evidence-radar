@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T10:40:17Z",
+ "updated_at": "2026-12-19T11:10:17Z",
  "items": {
   "ce0c6ef60b08": {
    "title": "/C O R R E C T I O N - American Association of Kidney Patients/",
@@ -6896,6 +6896,22 @@
    "url": "https://www.nature.com/articles/s41541-026-01613-7",
    "evidence_value_score": 28,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "cef12b04440d": {
+   "title": "Inhibiting the interaction between the mitochondrial receptor Tom70 and SARS-CoV-2 Orf9b with small molecules",
+   "title_zh": "用小分子抑制线粒体受体Tom70与SARS-CoV-2 Orf9b之间的相互作用",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-15T00:00:00Z",
+   "first_seen_at": "2026-12-19T11:10:17Z",
+   "organization": "eLife",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://elifesciences.org/articles/111841",
+   "evidence_value_score": 34,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ceefd0a773c4": {

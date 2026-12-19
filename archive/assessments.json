@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T10:40:32Z",
+"updated_at": "2026-12-19T11:10:43Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26942,6 +26942,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-19T10:40:32Z"
+}
+},
+"cef12b04440d": {
+"hash": "268062fe8c569628",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "用小分子抑制线粒体受体Tom70与SARS-CoV-2 Orf9b之间的相互作用",
+"summary_zh": "该研究通过晶体片段筛选和荧光偏振高通量筛选，发现可稳定Orf9b同源二聚体或竞争性阻断Tom70结合的小分子工具，提示干预Orf9b–Tom70相互作用的两条策略在体外可行。结果属于早期临床前药物发现，未报告细胞抗病毒活性、动物模型疗效或临床结局，不能作为治疗推荐。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确报告两种筛选策略及体外可行性，但仅停留在工具分子和机制验证层面，未给出抗病毒疗效、安全性或临床终点，且摘要末尾截断。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "属于早期体外筛选与结构生物学研究，可提供宿主导向抗病毒靶点的化学工具线索，但无临床前疗效、药代毒理或人体数据，对现有标准治疗无直接影响。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "研究新增了Orf9b–Tom70相互作用的临床前机制和化学工具证据，但尚未形成可改变临床实践的循证证据，也无与现有治疗方案的比较。",
+"key_points": [
+"Orf9b与Tom70的相互作用参与病毒抑制I型干扰素反应，是宿主导向抗病毒探索靶点。",
+"研究采用晶体片段筛选和荧光偏振高通量筛选，分别探索稳定Orf9b二聚体和竞争性阻断Tom70结合两种策略。",
+"仅报告小分子工具分子的体外可行性，未报告抗病毒活性、动物模型或临床结局。"
+],
+"limitations": [
+"摘要未提供化合物结构、活性强度、选择性、细胞抗病毒数据及具体样本量。",
+"无动物模型、药代动力学、毒理学或人体安全性数据，临床转化不确定性高。",
+"仅依据期刊摘要且摘要末尾截断，无法核验完整全文中的方法学与结果细节。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "晶体片段筛选结合荧光偏振高通量筛选的设计在早期药物发现中合理，但摘要缺少样本量、命中率、对照设置、重复性和统计细节。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "证据仅为体外筛选和工具分子可行性验证，缺少细胞、动物及临床验证，结论确定性有限。"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "尚无临床终点或人体数据，距离改变临床实践很远。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "为Orf9b–Tom70宿主导向策略提供了新的化学工具和筛选线索，但非临床实践层面的增量证据。"
+},
+"applicability": {
+"score": 18.0,
+"reason": "仅涉及实验室工具分子，适用人群、给药方案、安全窗和可及性均未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无人体暴露、安全性或疗效数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T11:10:43Z"
 }
 }
 }
