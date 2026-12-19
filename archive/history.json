@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T22:30:32Z",
+ "updated_at": "2026-12-19T23:10:19Z",
  "items": {
   "ceb44e4b0b12": {
    "title": "Best Sharps Disposal for Assisted Living Facilities (2026): Sharps Assure Featured as a Convenient Mail-Back Option by Consumer365",
@@ -481,6 +481,38 @@
    "evidence_value_score": 32,
    "clarity_level": "clear",
    "adds_new_evidence": "no"
+  },
+  "ceefe4796ccc": {
+   "title": "FDA grants breakthrough status to Dompé’s AKC therapy candidate",
+   "title_zh": "FDA授予Dompé的AKC候选药isociclosporin HCl突破性疗法认定",
+   "item_type": "drug_news",
+   "specialty_id": "ophthalmology",
+   "published_at": "2026-12-18T12:05:45Z",
+   "first_seen_at": "2026-12-19T08:30:17Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/fda-grants-breakthrough-status-to-dompes-akc-therapy-candidate/",
+   "evidence_value_score": 32,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce6a6daf093c": {
+   "title": "Novo’s next-gen obesity drug Glemway gains FDA approval",
+   "title_zh": "Novo下一代减重药Glemway（semaglutide+cagrilintide，原CagriSema）获FDA批准",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-18T12:05:42Z",
+   "first_seen_at": "2026-12-19T08:30:17Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/novos-next-gen-obesity-drug-glemway-gains-fda-approval/",
+   "evidence_value_score": 78,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce027f706ab2": {
    "title": "From royalties to clinical riches: How 3 trial readouts may have reshaped Genmab’s future",
@@ -1441,6 +1473,22 @@
    "evidence_value_score": 30,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
+  },
+  "ceebc60f3844": {
+   "title": "Terray Therapeutics raises $157m to expand drug discovery platform",
+   "title_zh": "Terray Therapeutics融资1.57亿美元以扩展药物发现平台",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-17T11:15:20Z",
+   "first_seen_at": "2026-12-19T08:30:17Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/terray-therapeutics-raises-157m/",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce9e4a31d3b7": {
    "title": "U.S. life expectancy hits another all-time high",
