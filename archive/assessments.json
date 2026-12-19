@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T01:46:30Z",
+"updated_at": "2026-12-19T03:10:30Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26340,58 +26340,58 @@
 }
 },
 "ce0c6ef60b08": {
-"hash": "51805842cfd8e709",
+"hash": "2dc540c69e72afc6",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "器官捐献者与肾病患者获国家级服务荣誉表彰",
-"summary_zh": "这是一则企业冠名通稿（PR Newswire Health）发布的荣誉表彰类新闻，内容为器官捐献者与肾病患者获得国家级服务奖项，属人文/社会表彰信息。摘要正文仅为「PRNewswire」，未提供任何研究设计、样本量、临床结局或监管批准信息。与标准治疗、药物疗效或临床实践推荐无直接关联。",
+"title_zh": "更正声明：美国肾脏病患者协会相关新闻稿（PR Newswire）",
+"summary_zh": "这是PR Newswire Health发布的一则更正（CORRECTION）类公告，指向美国肾脏病患者协会（AAKP）相关的原始新闻稿，摘要部分仅含“PRNewswire”字样。",
 "clarity_level": "unclear",
-"clarity_reason_zh": "该条目为社会表彰类新闻，摘要中不含任何临床结果、疗效或推荐信息，无法判断任何医疗结论的明确性；摘要正文仅有「PRNewswire」字样，信息实质缺失。",
+"clarity_reason_zh": "输入只有标题和“PRNewswire”占位文本，没有更正的具体内容、涉及的原始声明、任何研究数据或临床结论，因此无法判断原始消息或更正内容是否明确。",
 "evidence_value_level": "insufficient",
 "evidence_value_score": 3,
-"evidence_value_reason_zh": "非研究性、非监管性、非指南性的一手/二手线索之外的人文新闻，无任何可评估的临床数据或方法学要素，循证价值极低。",
+"evidence_value_reason_zh": "这是产业/机构新闻稿的更正公告，不是原始研究，也没有同行评议数据、试验设计或结果，对临床实践或循证决策没有直接贡献。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "表彰活动与器官捐献/肾病患者的荣誉认定不构成疗效、安全性或诊疗路径的新证据，也不能改变标准治疗或指南推荐。",
+"new_evidence_reason_zh": "更正声明只是修正新闻稿文本或机构信息，本身不提供新的疗效或安全性证据，也不涉及已有标准治疗证据的更新。",
 "key_points": [
-"企业通稿性质的荣誉表彰新闻，非研究或监管公告",
-"摘要无研究设计、样本、结局或推荐信息",
-"不涉及药物/器械疗效或临床实践改变"
+"这是PR Newswire发布的更正（CORRECTION）类新闻稿，涉及美国肾脏病患者协会（AAKP）相关内容",
+"输入中没有具体的研究设计、样本量、结局数据或临床推荐表述",
+"它属于机构公告或媒体信息，不是同行评议的原始研究或指南文件"
 ],
 "limitations": [
-"摘要正文几乎为空（仅「PRNewswire」），无可提取的临床信息",
-"通稿类资讯属二手线索，未经同行评议或监管审评验证",
-"表彰主题与临床结局、指南推荐无对应关系"
+"缺少正文，无法确认更正的具体内容以及它是否涉及任何临床数据",
+"这是二手媒体或机构公告，不能作为新增循证证据或处方依据",
+"若需评估AAKP相关声明背后的科学内容，仍需检索原始新闻稿全文或对应研究文献"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "非研究性报道，无研究设计、样本量、对照或统计方法可评估，故不评分。"
+"reason": "没有任何研究设计、方法或样本信息，因此无法评估方法学质量。"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "无任何结局数据或效应量，无法评估证据确定性。"
+"reason": "没有报告任何结局或效应估计，因此证据确定性未知。"
 },
 "clinical_impact": {
-"score": 0.0,
-"reason": "内容为表彰活动，不涉及诊断、治疗或预后，对临床实践无直接影响。"
+"score": null,
+"reason": "更正公告本身未提出临床推荐或实践改变，因此临床影响无法判断。"
 },
 "incremental_value": {
 "score": 0.0,
-"reason": "相对于既有标准治疗与既往证据，未提供任何新增信息。"
+"reason": "更正文本不会产生增量科学证据；相对于既有证据没有新增贡献。"
 },
 "applicability": {
 "score": null,
-"reason": "未指明目标人群、干预或适用场景，无法判断适用性。"
+"reason": "没有目标人群或适用场景描述，因此适用性无法评估。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "未涉及任何干预措施，无法评估获益与风险。"
+"reason": "没有干预措施，也没有获益或风险数据，因此无法评估获益风险。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-19T01:30:28Z"
+"assessed_at": "2026-12-19T03:10:30Z"
 }
 },
 "ceeff9f04fe8": {

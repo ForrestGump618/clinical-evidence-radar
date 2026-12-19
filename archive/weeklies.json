@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T01:46:18Z",
+ "updated_at": "2026-12-19T03:10:19Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T01:46:18Z",
+   "generated_at": "2026-12-19T03:10:19Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 704 条；从当前候选池保留的 704 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
     "new_items": 704,
@@ -23,7 +23,7 @@
     "groups": 5,
     "events": 2,
     "sources_total": 112,
-    "sources_ok": 110
+    "sources_ok": 111
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 11.5,
+     "heat": 11.0,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 8.3,
+     "heat": 8.0,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -12989,15 +12989,15 @@
    },
    {
     "id": "ce0c6ef60b08",
-    "title": "器官捐献者与肾病患者获国家级服务荣誉表彰",
-    "original_title": "Organ Donors and Kidney Patients Receive Top National Service Honors",
-    "summary": "这是一则企业冠名通稿（PR Newswire Health）发布的荣誉表彰类新闻，内容为器官捐献者与肾病患者获得国家级服务奖项，属人文/社会表彰信息。摘要正文仅为「PRNewswire」，未提供任何研究设计、样本量、临床结局或监管批准信息。与标准治疗、药物疗效或临床实践推荐无直接关联。",
+    "title": "更正声明：美国肾脏病患者协会相关新闻稿（PR Newswire）",
+    "original_title": "/C O R R E C T I O N - American Association of Kidney Patients/",
+    "summary": "这是PR Newswire Health发布的一则更正（CORRECTION）类公告，指向美国肾脏病患者协会（AAKP）相关的原始新闻稿，摘要部分仅含“PRNewswire”字样。",
     "url": "https://www.prnewswire.com/news-releases/organ-donors-and-kidney-patients-receive-top-national-service-honors-302972112.html",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0c6ef60b08",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0c6ef60b08.html",
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
-    "published_at": "2026-12-19T01:24:00Z",
+    "published_at": "2026-12-19T03:00:00Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 0.0,
