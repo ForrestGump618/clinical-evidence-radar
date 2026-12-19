@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-19T04:40:37Z",
+"updated_at": "2026-12-19T08:00:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26612,6 +26612,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-19T04:40:37Z"
+}
+},
+"cea708978d28": {
+"hash": "0df868646452f616",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NSUN2介导的m5C甲基化经YBX1增强IARS2 mRNA稳定性，促进胶质母细胞瘤替莫唑胺耐药",
+"summary_zh": "该研究（Cell Reports）在临床前模型中提出NSUN2-m5C-YBX1-IARS2调控轴：NSUN2介导的m5C修饰依赖YBX1维持IARS2 mRNA稳定，支持线粒体稳态与化疗应激下肿瘤细胞存活，从而参与替莫唑胺耐药。摘要称靶向NSUN2可增强替莫唑胺疗效，提示克服耐药。但摘要未给出模型类型、样本量、效应量或任何人体数据，结论目前仅为机制线索。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要对机制描述的表述是明确的，但缺少样本量、实验分组、效应量及模型细节，且没有任何人的数据；因此除机制假说本身清晰外，它对“临床可操作性”或“结论确证程度”的支撑仍不清楚。该文只提供摘要级别的证据，不能当作完整全文阅读。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "该研究属于临床前分子机制研究，提示潜在治疗靶点，具有假设生成价值；但没有人体药效/安全性、没有耐药逆转的定量结果，也没有可评估方法学质量的细节，因此按锚点归为low（有限/早期/探索性）。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在RNA修饰（m5C）层面补充了GBM替莫唑胺耐药的新机制线索，但相对现有以MGMT启动子甲基化等为主的耐药证据体系，尚未提供临床终点数据或可改变实践的疗效证据，因此是否构成“新增循证医学证据”不明确。",
+"key_points": [
+"提出NSUN2-m5C-YBX1-IARS2轴通过稳定IARS2 mRNA并支持线粒体稳态，促进胶质母细胞瘤替莫唑胺耐药",
+"临床前模型中抑制NSUN2可增强替莫唑胺疗效，提示潜在可干预靶点",
+"仅提供机制层面的假设生成信息，未报告效应量、模型细节或人体数据"
+],
+"limitations": [
+"仅有摘要，缺少样本量、实验分组、统计结果与模型（细胞/类器官/异种移植）细节，无法评估方法学质量",
+"属临床前机制研究，无人体药代、安全性或疗效数据，不能外推为治疗推荐",
+"摘要中可能存在的“改善疗效”表述缺乏定量效应量与偏倚控制信息；结论仅适用于后续验证，不作为处方依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供研究设计、样本量、对照设置、盲法或统计方法等任何可评估细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 22.0,
+"reason": "仅为临床前机制的摘要级报告，证据确定性低；机制假说尚待独立重复与在体模型验证。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "无人体疗效或安全性数据，对当前胶质母细胞瘤标准治疗实践无直接可操作性影响。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "为RNA m5C修饰参与替莫唑胺耐药提供新的机制方向，具假设生成价值，但非临床结局层面的增量证据。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "适用对象限于实验模型；NSUN2靶向药物在颅内递送、选择性及正常组织m5C生理功能影响均未评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告毒性、脱靶效应或治疗窗信息，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-19T08:00:33Z"
 }
 }
 }

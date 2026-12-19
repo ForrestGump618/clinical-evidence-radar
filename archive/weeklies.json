@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T04:40:15Z",
+ "updated_at": "2026-12-19T08:00:18Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T04:40:15Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 706 条；从当前候选池保留的 706 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-19T08:00:18Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 707 条；从当前候选池保留的 707 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 706,
-    "total_items": 706,
+    "new_items": 707,
+    "total_items": 707,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -329,7 +329,7 @@
      "event_id": "evt-2a94b98b40a3",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 10.6,
+     "heat": 9.6,
      "importance": 29,
      "participant_count": 3,
      "update_count": 3,
@@ -341,7 +341,7 @@
      "event_id": "evt-4f370f39ce67",
      "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
      "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 7.6,
+     "heat": 6.9,
      "importance": 26,
      "participant_count": 2,
      "update_count": 1,
@@ -841,6 +841,7 @@
    "cea4abd67e00",
    "cea573054083",
    "cea6fb642df1",
+   "cea708978d28",
    "cea746622629",
    "cea78aff5544",
    "cea7f59f9cc3",
@@ -13072,6 +13073,23 @@
     "type": "guideline",
     "score": 61.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "cea708978d28",
+    "title": "NSUN2介导的m5C甲基化经YBX1增强IARS2 mRNA稳定性，促进胶质母细胞瘤替莫唑胺耐药",
+    "original_title": "NSUN2-mediated m5C methylation enhances IARS2 mRNA stability through YBX1 to promote temozolomide resistance in glioblastoma",
+    "summary": "该研究（Cell Reports）在临床前模型中提出NSUN2-m5C-YBX1-IARS2调控轴：NSUN2介导的m5C修饰依赖YBX1维持IARS2 mRNA稳定，支持线粒体稳态与化疗应激下肿瘤细胞存活，从而参与替莫唑胺耐药。摘要称靶向NSUN2可增强替莫唑胺疗效，提示克服耐药。但摘要未给出模型类型、样本量、效应量或任何人体数据，结论目前仅为机制线索。",
+    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01605-0?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea708978d28",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea708978d28.html",
+    "source_name": "Cell Reports · Cell Press",
+    "venue": "Cell Reports · Cell Press",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 27.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
