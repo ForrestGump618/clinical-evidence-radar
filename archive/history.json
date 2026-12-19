@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T11:50:19Z",
+ "updated_at": "2026-12-19T16:40:16Z",
  "items": {
   "ceb44e4b0b12": {
    "title": "Best Sharps Disposal for Assisted Living Facilities (2026): Sharps Assure Featured as a Convenient Mail-Back Option by Consumer365",
@@ -160,6 +160,22 @@
    "url": "https://www.nature.com/articles/s41467-026-81246-5",
    "evidence_value_score": 35,
    "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce30e4b0b838": {
+   "title": "Rapid Clearance of Carbapenem-Resistant Acinetobacter baumannii Guided by Epidemiology-Based Virtual PhageBank Susceptibility Testing in a Bronchopleural Fistula Patient",
+   "title_zh": "基于流行病学虚拟噬菌体库(PhageBank)药敏匹配指导的噬菌体疗法在支气管胸膜瘘患者中快速清除耐碳青霉烯鲍曼不动杆菌",
+   "item_type": "research",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-19T00:00:00Z",
+   "first_seen_at": "2026-12-19T16:40:16Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41467-026-79419-3",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce374d58ceb1": {

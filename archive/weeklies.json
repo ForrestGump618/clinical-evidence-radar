@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T11:50:19Z",
+ "updated_at": "2026-12-19T16:40:16Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T11:50:19Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 716 条；从当前候选池保留的 716 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-19T16:40:16Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 717 条；从当前候选池保留的 717 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 716,
-    "total_items": 716,
+    "new_items": 717,
+    "total_items": 717,
     "selected_items": 16,
     "groups": 5,
-    "events": 2,
+    "events": 1,
     "sources_total": 112,
-    "sources_ok": 112
+    "sources_ok": 111
    },
    "sections": [
     {
@@ -326,25 +326,13 @@
    ],
    "events": [
     {
-     "event_id": "evt-4f370f39ce67",
-     "title": "CYTALUX（pafolacianine）用于前列腺癌术中荧光成像的II期研究",
-     "summary": "这是一项单臂II期研究，仅9例前列腺癌患者在根治性前列腺切除+淋巴结清扫术中接受pafolacianine近红外荧光成像。主要终点为“仅近红外发现”的临床显著事件比例，结果为33.33%（3例，95%CI 7.49~70.07）。样本量极小且无对照组，只能视为可行性信号。",
-     "heat": 6.2,
-     "importance": 26,
-     "participant_count": 2,
-     "update_count": 1,
-     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce88016436f3",
-     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce88016436f3.html",
-     "url": "https://clinicaltrials.gov/study/NCT06434909"
-    },
-    {
-     "event_id": "evt-e5a9933317db",
+     "event_id": "evt-b2dcb4aa530d",
      "title": "默克与 Moderna 的癌症疫苗“有效”，下一个难题是产能",
      "summary": "Endpoints News 现场报道称，Moderna 位于马萨诸塞州马尔伯勒、约 20 万平方英尺的新生产基地中，mRNA 生产与纯化单元已投用；文中称 Merck 与 Moderna 合作的癌症疫苗“正在起效”（is working），但摘要中未给出任何试验名称、样本量、终点或数值结果。文章重点放在产能与供应链扩张这一瓶颈，而非临床数据本身。",
-     "heat": 6.1,
+     "heat": 5.3,
      "importance": 7,
      "participant_count": 2,
-     "update_count": 2,
+     "update_count": 1,
      "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce798abad1e1",
      "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce798abad1e1.html",
      "url": "https://endpoints.news/merck-and-modernas-vaccine-is-working-the-next-hurdle-is-making-enough-of-it/"
@@ -495,6 +483,7 @@
    "ce3012f352b9",
    "ce3025ff9838",
    "ce306e3a9d07",
+   "ce30e4b0b838",
    "ce317087c0ba",
    "ce31ab98953a",
    "ce31cc8538aa",
@@ -13252,6 +13241,23 @@
     "type": "research",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce30e4b0b838",
+    "title": "基于流行病学虚拟噬菌体库(PhageBank)药敏匹配指导的噬菌体疗法在支气管胸膜瘘患者中快速清除耐碳青霉烯鲍曼不动杆菌",
+    "original_title": "Rapid Clearance of Carbapenem-Resistant Acinetobacter baumannii Guided by Epidemiology-Based Virtual PhageBank Susceptibility Testing in a Bronchopleural Fistula Patient",
+    "summary": "Nature Communications 在线报道1例支气管胸膜瘘合并耐碳青霉烯鲍曼不动杆菌(CRAB)感染患者，采用基于流行病学数据的虚拟噬菌体库(PhageBank)匹配进行药敏预测，并据此快速启动噬菌体治疗，报告称获得成功清除。该文属单例病例报告，摘要仅提供结论性描述，未给出病原学、噬菌体匹配流程、给药方案、合并抗菌药物及清除时间等具体数据。作为个体化噬菌体治疗的早期概念验证线索，尚不足以作为CRAB感染的标准治疗依据。",
+    "url": "https://www.nature.com/articles/s41467-026-79419-3",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce30e4b0b838",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce30e4b0b838.html",
+    "source_name": "Nature Communications · Nature Portfolio",
+    "venue": "Nature Communications · Nature Portfolio",
+    "published_at": "2026-12-19T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 27.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
