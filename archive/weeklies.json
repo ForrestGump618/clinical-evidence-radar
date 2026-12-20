@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T01:20:33Z",
+ "updated_at": "2026-12-20T05:50:14Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T01:20:33Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 719 条；从当前候选池保留的 719 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T05:50:14Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 720 条；从当前候选池保留的 720 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 719,
-    "total_items": 347,
+    "new_items": 720,
+    "total_items": 348,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -467,6 +467,7 @@
    "ce2f3a5b759f",
    "ce2f87d59b61",
    "ce2f88322f09",
+   "ce2f90c9ad4d",
    "ce2fdf4b0743",
    "ce3012f352b9",
    "ce3025ff9838",
@@ -13280,6 +13281,23 @@
     "group": "新药、监管与解读",
     "type": "commentary",
     "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce2f90c9ad4d",
+    "title": "基于全切片图像预测延胡索酸水合酶缺陷型肾细胞癌的深度学习框架",
+    "original_title": "Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images",
+    "summary": "该文报道了West China Hospital FH-dRCC Predicting Model（WCH-FHPM）深度学习框架，称其有潜力直接从H&E染色全切片图像中识别FH-dRCC。FH-dRCC罕见且组织学异质性高、易误诊，因此该框架试图辅助病理识别。摘要未提供样本量、训练/验证队列、诊断性能指标或外部验证结果，目前只能视为方法学报道。",
+    "url": "https://www.nature.com/articles/s41467-026-80959-x",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2f90c9ad4d",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2f90c9ad4d.html",
+    "source_name": "Nature Communications · Nature Portfolio",
+    "venue": "Nature Communications · Nature Portfolio",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 1.5,
     "score_label": "信息不足",
     "tags": []
    }

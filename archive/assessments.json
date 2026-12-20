@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-20T01:20:51Z",
+"updated_at": "2026-12-20T05:50:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27327,6 +27327,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-20T01:20:51Z"
+}
+},
+"ce2f90c9ad4d": {
+"hash": "463680b76394acd4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于全切片图像预测延胡索酸水合酶缺陷型肾细胞癌的深度学习框架",
+"summary_zh": "该文报道了West China Hospital FH-dRCC Predicting Model（WCH-FHPM）深度学习框架，称其有潜力直接从H&E染色全切片图像中识别FH-dRCC。FH-dRCC罕见且组织学异质性高、易误诊，因此该框架试图辅助病理识别。摘要未提供样本量、训练/验证队列、诊断性能指标或外部验证结果，目前只能视为方法学报道。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有期刊摘要性描述，使用“has the potential”表述，未给出诊断准确性、样本量、验证方式或临床终点，结果明确性不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "虽有同行评议期刊发表背景，但可见信息仅为框架概念与潜在用途，缺少研究设计、队列规模、性能数据及验证细节，无法评估其循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能提供FH-dRCC病理AI识别的新方法线索，但缺乏可比较的性能与验证数据，尚不能判断是否相对现有病理诊断或分子检测路径新增确证性证据。",
+"key_points": [
+"报道WCH-FHPM深度学习框架，目标是从H&E全切片图像识别FH-dRCC。",
+"FH-dRCC罕见、组织学异质且易误诊，提示辅助诊断存在临床需求。",
+"摘要未给出诊断性能、样本量和外部验证信息，结论仅为潜在应用。"
+],
+"limitations": [
+"仅有摘要性信息，缺少研究设计、样本量、训练/验证队列和统计性能指标。",
+"未说明与病理专家、免疫组化或分子检测的比较，也未报告外部验证或临床影响。",
+"不能据此判断模型适用人群、泛化能力及获益风险，更不能作为临床处方或诊断依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本量、数据划分、参考标准及验证方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅称有潜力，未报告诊断准确性、置信区间或验证结果，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告对病理诊断流程、误诊率或患者结局的影响，无法判断临床影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未与现有病理评估或分子检测进行比较，无法判断相较现有证据的增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明数据来源、中心、人群构成及外部验证情况，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告假阳性、假阴性、漏诊风险或临床实施风险，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-20T05:50:27Z"
 }
 }
 }

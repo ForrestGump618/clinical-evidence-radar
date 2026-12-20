@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T01:20:33Z",
+ "updated_at": "2026-12-20T05:50:14Z",
  "items": {
   "ce8fbb10f29f": {
    "title": "2026美国心脏病学会声明：成人心血管健康的运动处方",
@@ -17,6 +17,22 @@
    "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce2f90c9ad4d": {
+   "title": "Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images",
+   "title_zh": "基于全切片图像预测延胡索酸水合酶缺陷型肾细胞癌的深度学习框架",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-20T00:00:00Z",
+   "first_seen_at": "2026-12-20T05:50:14Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41467-026-80959-x",
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ce16ccae9b05": {
    "title": "门诊视频：临床思维与人际沟通",
