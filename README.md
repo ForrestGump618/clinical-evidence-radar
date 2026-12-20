@@ -101,6 +101,6 @@ python -m http.server 8790 --directory dist
 - **持久库存快照**：新增 `state/inventory-snapshot.json.gz`（确定性 gzip，CI 随 state 提交，已强制 `git add -f`）。每次刷新优先从该本地仓库快照 carry-forward，线上快照仅作为增量；刷新成功发布后原子更新该文件。不再依赖 Pages 在线可用性。
 - **收缩护栏**：若新快照相对持久快照少于 85%（且旧库存≥20 条），刷新在发布前直接失败退出，不覆盖线上页面/状态，等待人工或下次重试；线上快照响应非 200/非 list 时会打印明确告警。
 - **恢复**：临床从事故前 Pages artifact（717 条全量）合并当前线上/历史 QA 恢复至 723 条；AI4S 从历史 QA 全量记录、当前线上记录、`research_history`/`seen` 的 first_seen 元数据恢复并重建至 809 条（原 412 条）。恢复快照已写入两仓库 `state/inventory-snapshot.json.gz`。
-- **采集源修复（AI4S）**：RSS 适配器改为浏览器 UA + 显式 RSS/Atom `Accept`（修复 Harvard HTML 挑战/ParseError，并恢复 Ars Technica、NVIDIA Blog、The Scientist 的 200 响应）；移除无效的 arXiv `q-bio.BR` 分类源与返回 406 的 eLife RSS 源（eLife/生物医学论文仍由 PubMed、Europe PMC、OpenAlex 覆盖）；同时清理旧 quarantine，后续刷新会重新探测。
+- **采集源修复**：AI4S RSS 适配器改为浏览器 UA + 显式 RSS/Atom `Accept`，已恢复 Ars Technica、NVIDIA Blog、The Scientist（线上均 status=ok）；Harvard HMS 本地直连可解析，但 GitHub runner 仍收到反爬/挑战内容报 ParseError，已从两站 catalog 移除；同时移除无效的 arXiv `q-bio.BR` 分类源与返回 406 的 eLife RSS 源（论文仍由 PubMed/Europe PMC/OpenAlex 覆盖）。旧 quarantine 已清理，修复源已重新探测。
 - **测试**：新增 `tests/test_inventory_snapshot.py`（压缩快照确定性读写、损坏回退、收缩护栏阈值）；两站全量单测通过（clinical 22 项 / AI4S 40 项）。
 - **保留策略说明**：AI4S 页面的“在库记录”是滚动活跃窗口（快照上限 900，论文/预印本 75 天、试验 180 天、仓库 3650 天，经过准入过滤），`archive/research_history.json` 是更长期的全量目录；临床窗口为 240 天。此次修复后正常滚动淘汰仍会缓慢发生，但不会因抓取/carry 失败再次断崖式掉库。
