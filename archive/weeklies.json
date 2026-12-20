@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T11:58:46Z",
+ "updated_at": "2026-12-20T15:30:35Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,15 +14,15 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T11:58:46Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 723 条；从当前候选池保留的 723 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T15:30:35Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 724 条；从当前候选池保留的 724 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 723,
-    "total_items": 723,
+    "new_items": 724,
+    "total_items": 724,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
-    "sources_total": 111,
+    "sources_total": 110,
     "sources_ok": 110
    },
    "sections": [
@@ -600,6 +600,7 @@
    "ce5be02f10b7",
    "ce5c308f7370",
    "ce5c8067530d",
+   "ce5cdc8f25fc",
    "ce5d0ef30e6a",
    "ce5dea5fc779",
    "ce5e6180f5ef",
@@ -10348,9 +10349,9 @@
    },
    {
     "id": "cede1e904dcd",
-    "title": "英国第四次全国性态度与生活方式调查（Natsal-4）的方法学：采集当代人群层面的性与生殖健康证据",
+    "title": "英国第四次全国性态度与生活方式调查（Natsal-4）的方法学：获取当代人群水平性与生殖健康证据",
     "original_title": "Collecting contemporary, population-based evidence on sexual and reproductive health: methods of Britains fourth National Survey of Sexual Attitudes and Lifestyles (Natsal-4)",
-    "summary": "该文描述 Natsal-4 为应对应答率下降与 COVID-19 影响，采用概率与非概率样本结合的多模式、多样本设计方案，采集包括生物样本与数据链接知情同意在内的详细性与生殖健康数据。作者指出该务实方案在严谨性与可行性间取得平衡，但设计更复杂，偏倚可能大于既往 Natsal 调查。文章定位为方法学报告，可指导未来人群调查设计。",
+    "summary": "本文描述 Natsal-4（16–59 岁人群代表性调查，2022–2024 年采集）因 COVID-19 影响改为三种样本：地址概率样本、概率面板样本与非概率面板样本。地址概率样本响应率 24%（2019 人访谈完成），概率面板完成率 61%（约 6% 累积响应率、4700 份问卷），非概率面板完成 12,268 份问卷。共收到 4741 份自采生物样本，10,974 人同意至少一项数据链接；数据进行了加权。",
     "url": "http://sti.bmj.com/cgi/content/short/102/8/493?rss=1",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cede1e904dcd",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cede1e904dcd.html",
@@ -10359,15 +10360,15 @@
     "published_at": "2026-11-24T23:30:25Z",
     "group": "研究证据",
     "type": "research",
-    "score": 37.5,
-    "score_label": "有限证据价值",
+    "score": 59.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "ce788101dd37",
-    "title": "早期信号、迟滞行动：常规临床实践中被错过的 HIV 检测机会",
+    "title": "早期信号、迟滞行动：常规临床实践中错失的 HIV 检测机会",
     "original_title": "Early signs, late action: missed HIV testing opportunities in routine clinical practice",
-    "summary": "该研究在土耳其开展，发现约四分之一新诊断 HIV 感染者在确诊前曾存在被错过的检测机会，且多数虽已有明确的行为或临床提示指征。年龄较大、失业及更低 CD4 计数与错过检测显著相关。作者据此呼吁强化医务人员主动发起的检测（PITC）、采用基于指示性疾病（indicator condition）的检测流程并改善医患沟通。",
+    "summary": "在土耳其伊斯坦布尔一家三级 HIV 中心开展横断面研究（2023 年 9 月至 2024 年 9 月），纳入 142 名新诊断成人 HIV 感染者。22.5%（32/142）至少经历一次错失检测机会；在 55 名曾暴露行为或临床指示条件者中，58.2%（32/55）未被提供检测；CD4<200 cells/mm³ 者处于错失机会组的比值显著更高（OR 13.4，95% CI 4.76–41.4）。多变量分析中就业状态为独立保护因素（摘要截断）。",
     "url": "http://sti.bmj.com/cgi/content/short/102/8/502?rss=1",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce788101dd37",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce788101dd37.html",
@@ -10376,8 +10377,8 @@
     "published_at": "2026-11-24T23:30:25Z",
     "group": "研究证据",
     "type": "research",
-    "score": 58.5,
-    "score_label": "中等证据价值",
+    "score": 43.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
@@ -13352,6 +13353,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 41.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce5cdc8f25fc",
+    "title": "RBD loop 2 可塑性是 HKU5 冠状病毒在貂中跨种传播的关键决定因素",
+    "original_title": "RBD loop 2 plasticity is a key determinant for HKU5 coronavirus emergence in mink",
+    "summary": "该研究结合 AI 蛋白结构建模与实验，解析蝙蝠冠状病毒 HKU5 通过刺突蛋白受体结合域 loop 2 可塑性感染貂的分子特征。摘要提到发现单个突变可增强其对人类细胞的感染能力。所给摘要未给出具体突变位点、实验体系与定量效应，只呈现新闻式概括。",
+    "url": "https://www.nature.com/articles/s41467-026-80697-0",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5cdc8f25fc",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5cdc8f25fc.html",
+    "source_name": "Nature Communications · Nature Portfolio",
+    "venue": "Nature Communications · Nature Portfolio",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 25.5,
     "score_label": "有限证据价值",
     "tags": []
    }
