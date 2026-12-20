@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T07:40:33Z",
+ "updated_at": "2026-12-20T09:40:19Z",
  "items": {
   "ce8fbb10f29f": {
    "title": "2026美国心脏病学会声明：成人心血管健康的运动处方",
@@ -15,6 +15,22 @@
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530927&idx=2&sn=6095aee4fe08cf5b42abcbba5147c48a",
    "evidence_value_score": 38,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce5ee4bb3f4a": {
+   "title": "EIF4A1-dependent translation mediates APOE2-driven synaptic regulation and attenuates Alzheimer’s disease–associated pathways in human neurons",
+   "title_zh": "EIF4A1依赖的翻译介导APOE2驱动的突触调控并减弱人神经元中的阿尔茨海默病相关通路",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-20T00:00:00Z",
+   "first_seen_at": "2026-12-20T09:40:19Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41467-026-80275-4",
+   "evidence_value_score": 34,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },

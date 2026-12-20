@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-20T07:40:43Z",
+"updated_at": "2026-12-20T09:40:42Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27437,6 +27437,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-20T07:40:43Z"
+}
+},
+"ce5ee4bb3f4a": {
+"hash": "3768737c1556d294",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "EIF4A1依赖的翻译介导APOE2驱动的突触调控并减弱人神经元中的阿尔茨海默病相关通路",
+"summary_zh": "该研究提示，APOE2型人神经元中翻译因子EIF4A1水平升高，可能通过限制过度突触形成并减弱阿尔茨海默病相关通路，解释APOE2的保护作用。该文为Nature Communications的机制研究简报，目前仅有一句式摘要，未提供样本量、效应量和统计细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了明确的方向性结论：APOE2人神经元EIF4A1升高、抑制过度突触形成、减弱AD相关通路；但缺少样本量、效应量、统计显著性和实验设计细节，因此结果为中等明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "属于人神经元体外机制研究，来源为期刊简报且仅有一句式摘要，方法学与定量结果不可见；对临床实践无直接可转化结论，主要价值是提出机制假设。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "相对于现有标准治疗和临床证据，该文未新增患者结局或干预性证据；仅提供APOE2保护机制的基础研究线索，不能视为临床循证证据增量。",
+"key_points": [
+"APOE2人神经元中EIF4A1表达升高",
+"EIF4A1依赖的翻译调控限制过度突触形成并减弱AD相关通路",
+"提示EIF4A1可能是APOE2保护作用的潜在机制靶点"
+],
+"limitations": [
+"仅有期刊一句式摘要，缺少样本量、对照、统计方法和重复实验信息",
+"人神经元体外模型，不能直接外推至临床疗效或风险",
+"未涉及治疗干预、剂量、安全性和患者结局"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供实验设计、样本量、对照、统计方法或重复性信息，无法判断方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅有机制性摘要，证据来自体外模型且无定量数据，证据确定性低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "未评估临床终点或治疗干预，对临床决策的直接影响有限。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "提供APOE2–EIF4A1–突触调控的新机制线索，但属基础研究增量，而非临床证据增量。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "人神经元模型可能具有生物学相关性，但距患者治疗应用较远，适用人群未定义。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告干预或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-20T09:40:42Z"
 }
 }
 }
