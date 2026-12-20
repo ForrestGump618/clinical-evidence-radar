@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-20T21:31:20Z",
+"updated_at": "2026-12-20T21:54:18Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27823,114 +27823,114 @@
 "assessed_at": "2026-12-20T17:40:31Z"
 }
 },
-"cea72403cd7e": {
-"hash": "822e35be5ba42514",
-"status": "ai",
-"assessment": {
-"status": "ai",
-"title_zh": "10x Genomics 加码临床合作：与 UCSD Moores 癌症中心开展单细胞/空间组学疗效与耐药生物标志物研究",
-"summary_zh": "产业媒体报道，10x Genomics 宣布与加州大学圣迭戈分校 Moores 癌症中心启动为期多年的研究合作，拟用 Flex Apex 单细胞分析及 Xenium、Atera 空间生物学平台检测晚期胰腺癌、肾细胞癌和前列腺癌的存档肿瘤样本，以寻找治疗反应与耐药相关的生物标志物。文中同时提到，10x 在 2026 年的这类临床研究合作已累计到第八项；报道还提到，公告当日公司股价上涨 17%。这些内容属于企业合作公告与市场反应，未提供任何疗效或验证性研究数据。",
-"clarity_level": "pending",
-"clarity_reason_zh": "材料只包含合作启动与平台使用计划，没有样本量、研究终点、检测性能或临床结局数据，因此无法判断结果方向或明确性。",
-"evidence_value_level": "insufficient",
-"evidence_value_score": 10,
-"evidence_value_reason_zh": "属于企业公告类二手线索，尚无同行评议的原始数据或结果报告；单细胞/空间组学生物标志物的临床效用仍需前瞻验证，因此当前不构成可引用的循证依据。",
-"adds_new_evidence": "no",
-"new_evidence_reason_zh": "它只提示研究管线与合作意向，没有新增可评价的临床或分析性能证据，也未改变现有标准治疗的证据基础。",
-"key_points": [
-"10x Genomics 与 UCSD Moores 癌症中心启动多年期合作，聚焦胰腺癌、肾癌、前列腺癌的治疗反应与耐药生物标志物。",
-"计划采用 Flex Apex 单细胞分析与 Xenium/Atera 空间转录组平台，样本为存档肿瘤组织。",
-"报道核心是企业布局与股价波动，未披露研究设计细节或任何结果数据。"
-],
-"limitations": [
-"仅为产业资讯与企业公告，没有原始数据，且未经同行评议研究验证。",
-"缺少样本量、终点定义、统计方案与对照，因此无法评估分析性能或临床效用。",
-"生物标志物发现类研究通常需要长期随访和前瞻性验证，现阶段无法判断对实践的转化价值。"
-],
-"evidence_dimensions": {
-"methodology_quality": {
-"score": null,
-"reason": "输入中未提供研究设计、样本量、检测流程或统计方案，因此无法评价方法学质量。"
-},
-"certainty_of_evidence": {
-"score": null,
-"reason": "没有任何结果数据或效应估计，无法判断证据确定性。"
-},
-"clinical_impact": {
-"score": 12.0,
-"reason": "研究尚处启动阶段，可能在数年后才影响生物标志物分层，当前对处方与检测选择没有直接影响。"
-},
-"incremental_value": {
-"score": 10.0,
-"reason": "相对于现有临床证据，它没有新增数据，只是管线与合作布局的信息。"
-},
-"applicability": {
-"score": null,
-"reason": "未说明纳入人群特征、检测可及性与成本；并且数据尚未产生，因此无法判断适用性。"
-},
-"benefit_risk": {
-"score": null,
-"reason": "没有患者层面的获益或风险数据，无法评估获益风险。"
-}
-},
-"assessment_version": 2,
-"model": "deepseek-flash",
-"assessed_at": "2026-12-20T21:31:20Z"
-}
-},
 "cec18f593415": {
 "hash": "7cf8c4134983f121",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "美国国会通过重大卫生政策法案，并确认卫生总监与 HHS 关键人事提名",
-"summary_zh": "STAT News 政策报道称，参议院通过了一项涵盖控药价、Medicare 医师支付上调、社区卫生中心追加资金等内容的卫生政策包，并确认了包括卫生总监 Nicole Saphier、HHS 副部长 Chris Klomp、助理部长 Ge Bai 在内的多项人事提名；该法案将提交总统签署。该条目被标注为 research 类型，但实际内容是政策与人事新闻，且正文受付费墙限制被截断。",
-"clarity_level": "moderate",
-"clarity_reason_zh": "事件本身（法案通过、人事确认）表述清楚，属于事实性事件报道；但正文被付费墙截断，且无法判断政策条款的最终细节与实施细则。",
+"title_zh": "STAT+：美国国会通过重大卫生政策打包法案，并确认卫生总监与HHS多名人选",
+"summary_zh": "报道称美国参议院在凌晨通过一揽子卫生政策立法，内容包括控制药价、提高Medicare医师支付、增加社区卫生中心拨款，尚待总统签署。同时确认Nicole Saphier为卫生总监（surgeon general），Chris Klomp任HHS副部长、Ge Bai任助理部长等。全文需订阅，摘要未提供任何研究设计、样本或临床结局数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅为立法进程与人事任命的新闻性叙述，未给出药价条款具体机制、Medicare支付增幅数值或任何临床/经济学结果，且正文被付费墙截断，无法判断其实质内容与影响是否明确。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 8,
-"evidence_value_reason_zh": "这属于政策与监管新闻，并非临床研究；没有研究设计、人群或结局数据，因此不构成临床循证证据，只提示支付与监管环境可能发生变动。",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "该条目被标注为research，但实质为政策/人事新闻报道，无研究设计、样本量、对照或结局指标，不构成可评价的临床证据，也不属于指南或系统评价。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "它没有提供任何临床疗效或安全性数据，也未更新指南推荐，只是政策与人事层面的环境信息。",
+"new_evidence_reason_zh": "内容为立法与人事动态，不涉及新的临床研究结果或疗效/安全性数据，相对于既有标准治疗证据无任何增量。",
 "key_points": [
-"参议院通过卫生政策包，包括控制药价、提高 Medicare 医师支付、增加社区卫生中心经费等条款。",
-"确认 Nicole Saphier 任卫生总监，及 Chris Klomp、Ge Bai 等 HHS 高层人事。",
-"内容为政策新闻，且正文因付费墙被截断，没有临床数据。"
+"参议院通过包含控药价、Medicare医师支付上调、社区卫生中心追加拨款的一揽子卫生法案，待总统签署",
+"确认Nicole Saphier（MSKCC放射科医师）任卫生总监，Chris Klomp任HHS副部长，Ge Bai任助理部长等多名人选",
+"该条目为非同行评议的政策新闻报道，不含临床研究数据"
 ],
 "limitations": [
-"付费墙导致内容被截断，无法核查政策条款细节、生效时间与资金规模。",
-"条目类型误标为 research，实际为政策新闻，不适合作为临床研究证据引用。",
-"政策变化对临床实践的影响是间接的、滞后的，需要后续实施细则与评估数据支持。"
+"非同行评议研究，属政策/人事新闻，标签type=research与内容不符",
+"全文付费墙，摘要缺失条款细节（药价机制、支付增幅、资金来源与时间表）",
+"无患者结局、卫生经济学评估或实施研究数据，不能作为诊疗或处方依据"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "非研究性报道，无研究设计与方法学可评价。"
+"reason": "未涉及任何研究设计、抽样、对照或统计方法，无法评价方法学质量。"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "无临床结局或统计数据，无法评估证据确定性。"
+"reason": "无临床或政策效果数据，立法可能带来的健康结局影响完全未知。"
 },
 "clinical_impact": {
-"score": 18.0,
-"reason": "药价控制与医师支付调整可能间接影响用药可及性、处方选择与支付方政策，但无直接临床结局证据。"
+"score": 10.0,
+"reason": "药价与医师支付条款可能间接影响可及性与费用，但未提供任何临床终点或实施效果数据，对临床实践的直接影响极低。"
 },
 "incremental_value": {
-"score": 6.0,
-"reason": "相对于既有临床证据库，它没有增量；只提供了政策与监管环境信息。"
+"score": 5.0,
+"reason": "属立法与人事进程报道，非新增循证证据。"
 },
 "applicability": {
-"score": 10.0,
-"reason": "这属于美国支付与人事政策，对其他医疗体系的直接适用性有限。"
+"score": 15.0,
+"reason": "仅适用美国Medicare/卫生体系语境，且摘要信息不足，难以转化为具体实践参考。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "没有患者层面的获益与风险数据，无法评估。"
+"reason": "无干预、对照或安全性数据，获益与风险无法评估。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-20T21:31:20Z"
+"assessed_at": "2026-12-20T21:12:34Z"
+}
+},
+"cea72403cd7e": {
+"hash": "822e35be5ba42514",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "10x Genomics 加大临床合作布局（与 UCSD Moores 癌症中心开展多年度研究合作）",
+"summary_zh": "产业媒体报道 10x Genomics 与加州大学圣地亚哥分校 Moores 癌症中心启动多年期研究合作，计划用 Flex Apex 单细胞分析及 Xenium/atera 空间生物学平台，对晚期胰腺癌、肾细胞癌、前列腺癌的存档肿瘤样本进行生物标志物探索。报道同时提到这是该公司 2026 年第 8 项临床研究合作，并述及公告当日股价上涨 17%、随后回落的资本市场反应。全文无任何研究设计细节、样本量、终点或结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "该报道仅为合作启动公告，合作刚进入多年度研究阶段，尚无入组、终点或任何结果数据，无法判断其结论明确性；报道中的股价涨跌属于资本市场信息，不构成临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于企业合作公告与财经报道（type=drug_news），既非监管批准，也未提供原始试验数据或同行评议全文；仅有平台名称与拟研究的瘤种方向，缺乏可评估的方法学与结果信息，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "合作意向与研究计划本身不产生新的疗效/诊断证据；在研究结果公布前，不改变胰腺癌、肾癌、前列腺癌的现有诊疗标准或生物标志物检测实践，属于线索性信息。",
+"key_points": [
+"10x Genomics 与 UCSD Moores 癌症中心开展多年度研究合作，聚焦晚期胰腺癌、肾细胞癌、前列腺癌的治疗反应与耐药生物标志物。",
+"拟使用 Flex Apex 单细胞分析与 Xenium/atera 空间转录组平台，对存档肿瘤样本进行分析。",
+"报道主体包含股价反应（公告日 +17%）及全年合作数量等资本市场与企业动态信息，未报道任何研究结果。"
+],
+"limitations": [
+"信息来源为企业公告与财经媒体二手报道，非同行评议全文，缺乏可核查的研究方案与数据。",
+"未提供样本量、入组标准、主要终点、统计计划或任何初步结果，无法评估诊断/生物标志物性能。",
+"平台可行性与临床效用（clinical utility）尚未验证，不能据此推断对患者结局的影响；股价波动不构成证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "报道未描述任何研究设计、样本量、对照或统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无任何数据或结果可供评估，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告诊断性能、预后关联或临床终点，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅新增一项合作计划的公司公告，相较既有空间组学/单细胞生物标志物研究证据无实质增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明患者选择标准、样本来源与检测可及性，适用人群与场景无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，获益与风险无法评估；作为探索性生物标志物研究，潜在风险信息亦未提及。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-20T21:54:18Z"
 }
 }
 }
