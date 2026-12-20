@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T15:30:35Z",
+ "updated_at": "2026-12-20T17:30:15Z",
  "items": {
   "ced59bdeb511": {
    "title": "Personalized genome references help identify hidden somatic structural variants",
@@ -16,6 +16,22 @@
    "url": "https://www.nature.com/articles/s41592-026-03379-1",
    "evidence_value_score": 46,
    "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cea4bddf8ff3": {
+   "title": "A two-week home feasibility study of fully automated artificial intelligence insulin delivery in type 1 diabetes",
+   "title_zh": "全自动人工智能胰岛素输注治疗1型糖尿病的两周居家可行性研究",
+   "item_type": "research",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-20T00:00:00Z",
+   "first_seen_at": "2026-12-20T17:30:15Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41746-026-03574-6",
+   "evidence_value_score": 30,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce8fbb10f29f": {
@@ -81,6 +97,22 @@
    "evidence_value_score": 10,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce4da206e75f": {
+   "title": "Multi-criteria pruning with recovery and evidence-graph reconstruction for cardiovascular disease classification in prolonged ECG recordings",
+   "title_zh": "多准则剪枝结合恢复与证据图重建用于长程ECG记录中的心血管疾病分类",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-20T00:00:00Z",
+   "first_seen_at": "2026-12-20T17:30:15Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41746-026-03608-z",
+   "evidence_value_score": 20,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ce2f90c9ad4d": {
    "title": "Deep learning framework for predicting fumarate hydratase deficient renal cell carcinoma from whole slide images",

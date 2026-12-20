@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-20T15:31:01Z",
+"updated_at": "2026-12-20T17:30:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27656,6 +27656,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-20T15:31:01Z"
+}
+},
+"cea4bddf8ff3": {
+"hash": "1d292a5083f8864f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "全自动人工智能胰岛素输注治疗1型糖尿病的两周居家可行性研究",
+"summary_zh": "npj Digital Medicine 在线发表的一篇研究，题名提示为全自动AI驱动的胰岛素输注系统在1型糖尿病患者中开展为期两周的居家可行性研究。公开信息仅含题名与DOI，未见摘要、样本量、主要终点或安全性/疗效结果。因此目前无法判断其可行性、血糖控制或低血糖风险方面的具体结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与DOI，无摘要正文，未报告任何结果或结论，明确性无法评估。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "研究设计为短期（两周）居家可行性研究，属早期探索性研究；且摘要缺失，无法核查样本量、对照、终点定义与统计方法，循证价值受限。若为单臂、无对照的可行性设计，即便全文发表也难以达到高效力证据级别。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "全自动闭环/AI胰岛素输注并非全新概念，但该研究是否为新的算法架构、是否报告了优于现有混合闭环系统的临床结果均无法从题名判断；在缺结果的情况下不能认定其新增了相对于既有标准治疗的循证证据。",
+"key_points": [
+"研究性质为两周居家可行性研究，聚焦1型糖尿病全自动AI胰岛素输注。",
+"公开登记信息仅含题名与DOI，无摘要、样本量及结果数据。",
+"现阶段不能据此形成疗效或安全性结论，需等待全文与结果。"
+],
+"limitations": [
+"摘要缺失，无法评估研究设计、样本量、对照设置与主要终点。",
+"短期（两周）可行性研究难以反映长期血糖控制、低血糖与器械相关不良事件风险。",
+"可行性研究结论不能外推为临床实践或指南推荐依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅题名可见，无法判断是否设对照、随机化、终点定义与统计方法，未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，效应量与置信区间均不可得，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告血糖结局、低血糖事件或安全性指标，对临床实践的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断算法或系统相较现有混合闭环/自动胰岛素输注方案的增量差异。"
+},
+"applicability": {
+"score": null,
+"reason": "仅知人群为1型糖尿病居家场景，入排标准、年龄范围与器械条件未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺乏低血糖、酮症与器械故障等安全性数据，获益风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-20T17:30:33Z"
+}
+},
+"ce4da206e75f": {
+"hash": "fcf4610bcb2ff335",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "多准则剪枝结合恢复与证据图重建用于长程ECG记录中的心血管疾病分类",
+"summary_zh": "npj Digital Medicine 在线发表的一篇方法学研究，题名提示提出一种面向长程心电记录的多准则剪枝与证据图重建方法，用于心血管疾病自动分类。公开信息仅含题名与DOI，无摘要与性能结果。属算法/信号处理方法学工作，未见患者结局或前瞻性临床验证信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与DOI，无摘要、无准确率/AUC等性能数据，也无临床验证结果，明确性无法评估。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "该条目从题名看为心电信号处理与机器学习算法方法学研究，属技术开发阶段，非临床结局或诊断准确性确证研究；且摘要缺失，无法核查数据集、参考标准、验证方式与偏倚控制，对临床实践证据几乎无直接贡献。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "算法剪枝与证据图重建属于技术方法改进，不构成相对于既有标准治疗或既往临床证据的循证医学增量；即使后续显示分类性能提升，也需经独立外部验证与前瞻性诊断准确性研究才能成为临床证据。",
+"key_points": [
+"研究主题为长程心电记录中机器学习分类方法的技术改进（剪枝、恢复与证据图重建）。",
+"未见摘要与性能数据，无法评估算法准确性、数据集与验证方式。",
+"属方法学研究，不直接构成临床实践证据或指南推荐依据。"
+],
+"limitations": [
+"摘要缺失，无法核查训练/测试数据集来源、参考标准与外部验证情况。",
+"技术性能指标不等同于临床结局或诊断路径改善，缺乏患者层面获益数据。",
+"长程心电监测场景的设备、人群与真实世界工作流适用性未知。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，方法细节、数据划分与偏倚控制均不可见，未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何性能或验证结果，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告对诊断流程、临床决策或患者结局的影响，未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断该方法相较现有心电分类算法的增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "长程ECG记录的人群、设备与临床场景未描述，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "属算法方法学研究，无临床获益与风险（如误分类导致的漏诊/过度检查）数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-20T17:30:33Z"
 }
 }
 }
