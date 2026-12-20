@@ -1,21 +1,37 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T21:12:19Z",
+ "updated_at": "2026-12-20T21:30:54Z",
  "items": {
+  "cea72403cd7e": {
+   "title": "10x Genomics Doubles Down on Clinical Collaborations",
+   "title_zh": "10x Genomics 加码临床合作：与 UCSD Moores 癌症中心开展单细胞/空间组学疗效与耐药生物标志物研究",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-20T21:25:06Z",
+   "first_seen_at": "2026-12-20T21:30:54Z",
+   "organization": "GEN",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cec18f593415": {
    "title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-   "title_zh": "STAT+：美国国会通过重大卫生政策打包法案，并确认卫生总监与HHS多名人选",
+   "title_zh": "美国国会通过重大卫生政策法案，并确认卫生总监与 HHS 关键人事提名",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-20T19:56:40Z",
-   "first_seen_at": "2026-12-20T21:12:19Z",
+   "first_seen_at": "2026-12-20T21:30:54Z",
    "organization": "STAT News",
    "nct_id": null,
    "pmid": null,
    "doi": null,
    "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
-   "evidence_value_score": 10,
-   "clarity_level": "unclear",
+   "evidence_value_score": 8,
+   "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "ce8f2ef5817e": {

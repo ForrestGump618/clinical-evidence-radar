@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T21:12:19Z",
+ "updated_at": "2026-12-20T21:30:54Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T21:12:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 4 条；从当前候选池保留的 4 条中精选 4 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T21:30:54Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 5 条；从当前候选池保留的 5 条中精选 5 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 4,
-    "total_items": 728,
-    "selected_items": 4,
+    "new_items": 5,
+    "total_items": 729,
+    "selected_items": 5,
     "groups": 2,
     "events": 0,
     "sources_total": 110,
@@ -65,9 +65,9 @@
       },
       {
        "id": "cec18f593415",
-       "title": "STAT+：美国国会通过重大卫生政策打包法案，并确认卫生总监与HHS多名人选",
+       "title": "美国国会通过重大卫生政策法案，并确认卫生总监与 HHS 关键人事提名",
        "original_title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-       "summary": "报道称美国参议院在凌晨通过一揽子卫生政策立法，内容包括控制药价、提高Medicare医师支付、增加社区卫生中心拨款，尚待总统签署。同时确认Nicole Saphier为卫生总监（surgeon general），Chris Klomp任HHS副部长、Ge Bai任助理部长等。全文需订阅，摘要未提供任何研究设计、样本或临床结局数据。",
+       "summary": "STAT News 政策报道称，参议院通过了一项涵盖控药价、Medicare 医师支付上调、社区卫生中心追加资金等内容的卫生政策包，并确认了包括卫生总监 Nicole Saphier、HHS 副部长 Chris Klomp、助理部长 Ge Bai 在内的多项人事提名；该法案将提交总统签署。该条目被标注为 research 类型，但实际内容是政策与人事新闻，且正文受付费墙限制被截断。",
        "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
        "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec18f593415",
        "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec18f593415.html",
@@ -85,6 +85,23 @@
     {
      "name": "新药、监管与解读",
      "items": [
+      {
+       "id": "cea72403cd7e",
+       "title": "10x Genomics 加码临床合作：与 UCSD Moores 癌症中心开展单细胞/空间组学疗效与耐药生物标志物研究",
+       "original_title": "10x Genomics Doubles Down on Clinical Collaborations",
+       "summary": "产业媒体报道，10x Genomics 宣布与加州大学圣迭戈分校 Moores 癌症中心启动为期多年的研究合作，拟用 Flex Apex 单细胞分析及 Xenium、Atera 空间生物学平台检测晚期胰腺癌、肾细胞癌和前列腺癌的存档肿瘤样本，以寻找治疗反应与耐药相关的生物标志物。文中同时提到，10x 在 2026 年的这类临床研究合作已累计到第八项；报道还提到，公告当日公司股价上涨 17%。这些内容属于企业合作公告与市场反应，未提供任何疗效或验证性研究数据。",
+       "url": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea72403cd7e",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea72403cd7e.html",
+       "source_name": "GEN · Genetic Engineering & Biotechnology News",
+       "venue": "GEN · Genetic Engineering & Biotechnology News",
+       "published_at": "2026-12-20T21:25:06Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 0.0,
+       "score_label": "信息不足",
+       "tags": []
+      },
       {
        "id": "ce8f2ef5817e",
        "title": "美国国会通过具有里程碑意义的“医疗定制餐食”立法，被称为“食物即药物”运动的历史性胜利",
@@ -456,6 +473,7 @@
    "ce4da206e75f",
    "ce8f2ef5817e",
    "cea4bddf8ff3",
+   "cea72403cd7e",
    "cec18f593415"
   ],
   "pool": [
@@ -511,10 +529,27 @@
     "tags": []
    },
    {
+    "id": "cea72403cd7e",
+    "title": "10x Genomics 加码临床合作：与 UCSD Moores 癌症中心开展单细胞/空间组学疗效与耐药生物标志物研究",
+    "original_title": "10x Genomics Doubles Down on Clinical Collaborations",
+    "summary": "产业媒体报道，10x Genomics 宣布与加州大学圣迭戈分校 Moores 癌症中心启动为期多年的研究合作，拟用 Flex Apex 单细胞分析及 Xenium、Atera 空间生物学平台检测晚期胰腺癌、肾细胞癌和前列腺癌的存档肿瘤样本，以寻找治疗反应与耐药相关的生物标志物。文中同时提到，10x 在 2026 年的这类临床研究合作已累计到第八项；报道还提到，公告当日公司股价上涨 17%。这些内容属于企业合作公告与市场反应，未提供任何疗效或验证性研究数据。",
+    "url": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea72403cd7e",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea72403cd7e.html",
+    "source_name": "GEN · Genetic Engineering & Biotechnology News",
+    "venue": "GEN · Genetic Engineering & Biotechnology News",
+    "published_at": "2026-12-20T21:25:06Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
     "id": "cec18f593415",
-    "title": "STAT+：美国国会通过重大卫生政策打包法案，并确认卫生总监与HHS多名人选",
+    "title": "美国国会通过重大卫生政策法案，并确认卫生总监与 HHS 关键人事提名",
     "original_title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-    "summary": "报道称美国参议院在凌晨通过一揽子卫生政策立法，内容包括控制药价、提高Medicare医师支付、增加社区卫生中心拨款，尚待总统签署。同时确认Nicole Saphier为卫生总监（surgeon general），Chris Klomp任HHS副部长、Ge Bai任助理部长等。全文需订阅，摘要未提供任何研究设计、样本或临床结局数据。",
+    "summary": "STAT News 政策报道称，参议院通过了一项涵盖控药价、Medicare 医师支付上调、社区卫生中心追加资金等内容的卫生政策包，并确认了包括卫生总监 Nicole Saphier、HHS 副部长 Chris Klomp、助理部长 Ge Bai 在内的多项人事提名；该法案将提交总统签署。该条目被标注为 research 类型，但实际内容是政策与人事新闻，且正文受付费墙限制被截断。",
     "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec18f593415",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec18f593415.html",
