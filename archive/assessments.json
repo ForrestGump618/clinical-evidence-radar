@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-20T05:50:27Z",
+"updated_at": "2026-12-20T07:40:43Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27382,6 +27382,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-20T05:50:27Z"
+}
+},
+"ce566d20a361": {
+"hash": "ba48e6442a4ed81b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "真实世界证据与人工智能在精准肿瘤学无创生物标志物开发中的应用",
+"summary_zh": "该条目为 npj Precision Oncology 于 2026 年 12 月 20 日在线发表的论文，主题涉及真实世界证据（RWE）与人工智能用于开发精准肿瘤学的无创生物标志物。输入信息仅含标题与 DOI，无摘要、研究设计、样本量或结果数据，无法评估其方法学与疗效/诊断性能结论。因此当前仅能作为文献线索登记，不能据此作出任何证据等级或实践影响判断。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与期刊/DOI信息，无摘要与结果，研究类型（综述、方法学或原始研究）、数据来源与主要发现均未知，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "缺少摘要与全文内容，无法评估设计、样本、验证方式（内部/外部验证）与性能指标，按锚点归为信息不足（0-24）。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "标题提示可能为关于 RWE+AI 用于无创生物标志物开发的方法学论述或综述，但无摘要无法判断是否含原始数据或是否相对既有液体活检/影像组学证据提供增量。",
+"key_points": [
+"仅登记信息：npj Precision Oncology 在线发表，DOI 10.1038/s41698-026-01824-0",
+"主题为真实世界证据与人工智能结合用于精准肿瘤学无创生物标志物开发",
+"无摘要/结果数据，无法评估研究设计与诊断性能"
+],
+"limitations": [
+"仅有题名与出版信息，缺摘要与全文，无法评估研究设计、数据来源与验证策略",
+"无样本量、终点或性能指标（如 AUC、敏感性/特异性），不能形成任何实践结论",
+"未与现有液体活检、影像组学或已获批伴随诊断证据做对比，增量价值未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与全文，研究设计、参考标准、验证方式（内部/外部）均未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与效应量，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无临床终点或诊断性能数据，对实践的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断是综述、方法学论述还是原始研究，增量贡献未知。"
+},
+"applicability": {
+"score": null,
+"reason": "适用瘤种、人群、数据来源与地区均未描述，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或临床获益/风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-20T07:40:43Z"
 }
 }
 }

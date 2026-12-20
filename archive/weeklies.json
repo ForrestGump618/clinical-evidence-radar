@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T06:40:20Z",
+ "updated_at": "2026-12-20T07:40:33Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T06:40:20Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 720 条；从当前候选池保留的 720 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T07:40:33Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 721 条；从当前候选池保留的 721 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 720,
-    "total_items": 349,
+    "new_items": 721,
+    "total_items": 350,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -583,6 +583,7 @@
    "ce554c238960",
    "ce5569f78954",
    "ce561ad72a78",
+   "ce566d20a361",
    "ce568df16a0e",
    "ce584572019e",
    "ce58a2c4d7d7",
@@ -13298,6 +13299,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 1.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce566d20a361",
+    "title": "真实世界证据与人工智能在精准肿瘤学无创生物标志物开发中的应用",
+    "original_title": "Real-world evidence and artificial intelligence in the development of non-invasive biomarkers for precision oncology",
+    "summary": "该条目为 npj Precision Oncology 于 2026 年 12 月 20 日在线发表的论文，主题涉及真实世界证据（RWE）与人工智能用于开发精准肿瘤学的无创生物标志物。输入信息仅含标题与 DOI，无摘要、研究设计、样本量或结果数据，无法评估其方法学与疗效/诊断性能结论。因此当前仅能作为文献线索登记，不能据此作出任何证据等级或实践影响判断。",
+    "url": "https://www.nature.com/articles/s41698-026-01824-0",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce566d20a361",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce566d20a361.html",
+    "source_name": "npj Precision Oncology · Nature Portfolio",
+    "venue": "npj Precision Oncology · Nature Portfolio",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }
