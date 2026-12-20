@@ -675,14 +675,6 @@
       "platform": "AAAS / Science"
     },
     {
-      "id": "hq_harvardmed",
-      "name": "Harvard Medical School",
-      "url": "https://hms.harvard.edu/rss.xml",
-      "homepage": "https://hms.harvard.edu",
-      "kind": "institution_blog",
-      "platform": "Harvard Medical School"
-    },
-    {
       "id": "hq_apple_ml",
       "name": "Apple Machine Learning Research",
       "url": "https://machinelearning.apple.com/rss.xml",
