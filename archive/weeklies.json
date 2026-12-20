@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T11:30:22Z",
+ "updated_at": "2026-12-20T11:58:46Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T11:30:22Z",
+   "generated_at": "2026-12-20T11:58:46Z",
    "overview": "2026-12-14 至 2026-12-20，本周累计收录 723 条；从当前候选池保留的 723 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 723,
-    "total_items": 352,
+    "total_items": 723,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
-    "sources_total": 112,
-    "sources_ok": 111
+    "sources_total": 111,
+    "sources_ok": 110
    },
    "sections": [
     {
@@ -1542,9 +1542,9 @@
    },
    {
     "id": "ce09f2d249d3",
-    "title": "更新：诺和诺德CagriSema获FDA批准，并以激进定价策略启动上市",
-    "original_title": "Updated: Novo wins approval for CagriSema, gets aggressive on pricing",
-    "summary": "Endpoint News报道称，诺和诺德的新一代肥胖症药物CagriSema已获FDA批准，公司计划以有竞争力的定价和远程医疗提供方推动上市，同时将允许其他提供方销售（摘要在此处截断）。该条目为产业/媒体资讯，未摘录关键注册试验的疗效、安全性数据、获批人群范围或具体定价细节。",
+    "title": "诺和诺德 CagriSema（商品名 Glemway）获 FDA 批准，成为新一类减重药物首个获批产品",
+    "original_title": "Novo wins approval for CagriSema, first in new class of weight loss drugs",
+    "summary": "Endpoints News 报道，FDA 已批准诺和诺德减重药 CagriSema（商品名 Glemway），该药在 semaglutide 基础上加入新作用机制，被描述为“新一类减重药物”的首个成员。信息来自企业周四发布的新闻稿，属二手产业资讯。报道（截断的摘要）未提供支持批准的试验设计、样本量、减重幅度、剂量方案或安全性数据。",
     "url": "https://endpoints.news/novo-wins-approval-for-cagrisema-first-in-new-class-of-weight-loss-drugs/",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce09f2d249d3",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce09f2d249d3.html",
@@ -1553,7 +1553,7 @@
     "published_at": "2026-12-17T22:48:45Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
-    "score": 23.5,
+    "score": 27.5,
     "score_label": "有限证据价值",
     "tags": []
    },
