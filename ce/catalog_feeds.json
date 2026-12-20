@@ -1,806 +1,798 @@
 {
- "schema": 2,
- "curation": "high-quality only: no MDPI, no Frontiers, no broad mega-journal or press-aggregator feeds",
- "feeds": [
-  {
-   "id": "nature_nm",
-   "name": "Nature Medicine · Nature Portfolio",
-   "url": "https://www.nature.com/nm.rss",
-   "homepage": "https://www.nature.com/nm",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nbt",
-   "name": "Nature Biotechnology · Nature Portfolio",
-   "url": "https://www.nature.com/nbt.rss",
-   "homepage": "https://www.nature.com/nbt",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nrcardio",
-   "name": "Nature Reviews Cardiology · Nature Portfolio",
-   "url": "https://www.nature.com/nrcardio.rss",
-   "homepage": "https://www.nature.com/nrcardio",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nrclinonc",
-   "name": "Nature Reviews Clinical Oncology · Nature Portfolio",
-   "url": "https://www.nature.com/nrclinonc.rss",
-   "homepage": "https://www.nature.com/nrclinonc",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nrgastro",
-   "name": "Nature Reviews Gastroenterology & Hepatology · Nature Portfolio",
-   "url": "https://www.nature.com/nrgastro.rss",
-   "homepage": "https://www.nature.com/nrgastro",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nrrheum",
-   "name": "Nature Reviews Rheumatology · Nature Portfolio",
-   "url": "https://www.nature.com/nrrheum.rss",
-   "homepage": "https://www.nature.com/nrrheum",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nrendo",
-   "name": "Nature Reviews Endocrinology · Nature Portfolio",
-   "url": "https://www.nature.com/nrendo.rss",
-   "homepage": "https://www.nature.com/nrendo",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nrneph",
-   "name": "Nature Reviews Nephrology · Nature Portfolio",
-   "url": "https://www.nature.com/nrneph.rss",
-   "homepage": "https://www.nature.com/nrneph",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nrneurol",
-   "name": "Nature Reviews Neurology · Nature Portfolio",
-   "url": "https://www.nature.com/nrneurol.rss",
-   "homepage": "https://www.nature.com/nrneurol",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nrmp",
-   "name": "Nature Reviews Methods Primers · Nature Portfolio",
-   "url": "https://www.nature.com/nrmp.rss",
-   "homepage": "https://www.nature.com/nrmp",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_npjdigitalmed",
-   "name": "npj Digital Medicine · Nature Portfolio",
-   "url": "https://www.nature.com/npjdigitalmed.rss",
-   "homepage": "https://www.nature.com/npjdigitalmed",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_npjvaccines",
-   "name": "npj Vaccines · Nature Portfolio",
-   "url": "https://www.nature.com/npjvaccines.rss",
-   "homepage": "https://www.nature.com/npjvaccines",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_npjprecisiononcology",
-   "name": "npj Precision Oncology · Nature Portfolio",
-   "url": "https://www.nature.com/npjprecisiononcology.rss",
-   "homepage": "https://www.nature.com/npjprecisiononcology",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_npjmentalhealth",
-   "name": "npj Mental Health Research · Nature Portfolio",
-   "url": "https://www.nature.com/npjmentalhealth.rss",
-   "homepage": "https://www.nature.com/npjmentalhealth",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_npjwomenshealth",
-   "name": "npj Women's Health · Nature Portfolio",
-   "url": "https://www.nature.com/npjwomenshealth.rss",
-   "homepage": "https://www.nature.com/npjwomenshealth",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_ni",
-   "name": "Nature Immunology · Nature Portfolio",
-   "url": "https://www.nature.com/ni.rss",
-   "homepage": "https://www.nature.com/ni",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nmicrobiol",
-   "name": "Nature Microbiology · Nature Portfolio",
-   "url": "https://www.nature.com/nmicrobiol.rss",
-   "homepage": "https://www.nature.com/nmicrobiol",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_nchembio",
-   "name": "Nature Chemical Biology · Nature Portfolio",
-   "url": "https://www.nature.com/nchembio.rss",
-   "homepage": "https://www.nature.com/nchembio",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_ncb",
-   "name": "Nature Cell Biology · Nature Portfolio",
-   "url": "https://www.nature.com/ncb.rss",
-   "homepage": "https://www.nature.com/ncb",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "nature_ncomms",
-   "name": "Nature Communications · Nature Portfolio",
-   "url": "https://www.nature.com/ncomms.rss",
-   "homepage": "https://www.nature.com/ncomms",
-   "kind": "journal_feed",
-   "platform": "nature"
-  },
-  {
-   "id": "plos_medicine",
-   "name": "PLOS Medicine",
-   "url": "https://journals.plos.org/plosmedicine/feed/atom",
-   "homepage": "https://journals.plos.org/plosmedicine/",
-   "kind": "journal_feed",
-   "platform": "PLOS"
-  },
-  {
-   "id": "plos_genetics",
-   "name": "PLOS Genetics",
-   "url": "https://journals.plos.org/plosgenetics/feed/atom",
-   "homepage": "https://journals.plos.org/plosgenetics/",
-   "kind": "journal_feed",
-   "platform": "PLOS"
-  },
-  {
-   "id": "plos_biology",
-   "name": "PLOS Biology",
-   "url": "https://journals.plos.org/plosbiology/feed/atom",
-   "homepage": "https://journals.plos.org/plosbiology/",
-   "kind": "journal_feed",
-   "platform": "PLOS"
-  },
-  {
-   "id": "plos_compbiol",
-   "name": "PLOS Computational Biology",
-   "url": "https://journals.plos.org/ploscompbiol/feed/atom",
-   "homepage": "https://journals.plos.org/ploscompbiol/",
-   "kind": "journal_feed",
-   "platform": "PLOS"
-  },
-  {
-   "id": "plos_pathogens",
-   "name": "PLOS Pathogens",
-   "url": "https://journals.plos.org/plospathogens/feed/atom",
-   "homepage": "https://journals.plos.org/plospathogens/",
-   "kind": "journal_feed",
-   "platform": "PLOS"
-  },
-  {
-   "id": "plos_ntds",
-   "name": "PLOS Neglected Tropical Diseases",
-   "url": "https://journals.plos.org/plosntds/feed/atom",
-   "homepage": "https://journals.plos.org/plosntds/",
-   "kind": "journal_feed",
-   "platform": "PLOS"
-  },
-  {
-   "id": "plos_digital_health",
-   "name": "PLOS Digital Health",
-   "url": "https://journals.plos.org/digitalhealth/feed/atom",
-   "homepage": "https://journals.plos.org/digitalhealth/",
-   "kind": "journal_feed",
-   "platform": "PLOS"
-  },
-  {
-   "id": "elife_recent",
-   "name": "eLife",
-   "url": "https://elifesciences.org/rss/recent.xml",
-   "homepage": "https://elifesciences.org/",
-   "kind": "journal_feed",
-   "platform": "eLife"
-  },
-  {
-   "id": "bmj_recent",
-   "name": "BMJ · Recent Articles",
-   "url": "https://www.bmj.com/rss/recent.xml",
-   "homepage": "https://www.bmj.com/",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "lancet_current",
-   "name": "The Lancet",
-   "url": "https://www.thelancet.com/rssfeed/lancet_current.xml",
-   "homepage": "https://www.thelancet.com/",
-   "kind": "journal_feed",
-   "platform": "The Lancet"
-  },
-  {
-   "id": "nejm_toc",
-   "name": "New England Journal of Medicine",
-   "url": "https://www.nejm.org/action/showFeed?type=etoc&feed=rss&jc=nejm",
-   "homepage": "https://www.nejm.org/",
-   "kind": "journal_feed",
-   "platform": "NEJM"
-  },
-  {
-   "id": "nature_biomedical_engineering",
-   "name": "Nature Biomedical Engineering",
-   "url": "https://www.nature.com/natbiomedeng.rss",
-   "homepage": "https://www.nature.com/natbiomedeng/",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "nature_machine_intelligence",
-   "name": "Nature Machine Intelligence",
-   "url": "https://www.nature.com/natmachintell.rss",
-   "homepage": "https://www.nature.com/natmachintell/",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "nature_reviews_drug_discovery",
-   "name": "Nature Reviews Drug Discovery",
-   "url": "https://www.nature.com/nrd.rss",
-   "homepage": "https://www.nature.com/nrd/",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "who_news",
-   "name": "World Health Organization · 新闻",
-   "url": "https://www.who.int/rss-feeds/news-english.xml",
-   "homepage": "https://www.who.int/news-room",
-   "kind": "news_feed",
-   "platform": "WHO"
-  },
-  {
-   "id": "lancet_oncology",
-   "name": "The Lancet Oncology",
-   "url": "https://www.thelancet.com/rssfeed/lanonc_current.xml",
-   "homepage": "https://www.thelancet.com/journals/lanonc/home",
-   "kind": "journal_feed",
-   "platform": "The Lancet"
-  },
-  {
-   "id": "lancet_infectious",
-   "name": "The Lancet Infectious Diseases",
-   "url": "https://www.thelancet.com/rssfeed/laninf_current.xml",
-   "homepage": "https://www.thelancet.com/journals/laninf/home",
-   "kind": "journal_feed",
-   "platform": "The Lancet"
-  },
-  {
-   "id": "lancet_haematology",
-   "name": "The Lancet Haematology",
-   "url": "https://www.thelancet.com/rssfeed/lanhae_current.xml",
-   "homepage": "https://www.thelancet.com/journals/lanhae/home",
-   "kind": "journal_feed",
-   "platform": "The Lancet"
-  },
-  {
-   "id": "lancet_diabetes",
-   "name": "The Lancet Diabetes & Endocrinology",
-   "url": "https://www.thelancet.com/rssfeed/landia_current.xml",
-   "homepage": "https://www.thelancet.com/journals/landia/home",
-   "kind": "journal_feed",
-   "platform": "The Lancet"
-  },
-  {
-   "id": "lancet_respiratory",
-   "name": "The Lancet Respiratory Medicine",
-   "url": "https://www.thelancet.com/rssfeed/lanres_current.xml",
-   "homepage": "https://www.thelancet.com/journals/lanres/home",
-   "kind": "journal_feed",
-   "platform": "The Lancet"
-  },
-  {
-   "id": "catalog_statnews",
-   "name": "STAT News",
-   "url": "https://www.statnews.com/feed/",
-   "homepage": "https://www.statnews.com/",
-   "kind": "news_feed",
-   "platform": "STAT News"
-  },
-  {
-   "id": "hq_nature_nrc",
-   "name": "Nature Reviews Cancer · Nature Portfolio",
-   "url": "https://www.nature.com/nrc.rss",
-   "homepage": "https://www.nature.com/nrc.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nrg",
-   "name": "Nature Reviews Genetics · Nature Portfolio",
-   "url": "https://www.nature.com/nrg.rss",
-   "homepage": "https://www.nature.com/nrg.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nri",
-   "name": "Nature Reviews Immunology · Nature Portfolio",
-   "url": "https://www.nature.com/nri.rss",
-   "homepage": "https://www.nature.com/nri.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nrmicro",
-   "name": "Nature Reviews Microbiology · Nature Portfolio",
-   "url": "https://www.nature.com/nrmicro.rss",
-   "homepage": "https://www.nature.com/nrmicro.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nrm",
-   "name": "Nature Reviews Molecular Cell Biology · Nature Portfolio",
-   "url": "https://www.nature.com/nrm.rss",
-   "homepage": "https://www.nature.com/nrm.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nrn",
-   "name": "Nature Reviews Neuroscience · Nature Portfolio",
-   "url": "https://www.nature.com/nrn.rss",
-   "homepage": "https://www.nature.com/nrn.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nrdp",
-   "name": "Nature Reviews Disease Primers · Nature Portfolio",
-   "url": "https://www.nature.com/nrdp.rss",
-   "homepage": "https://www.nature.com/nrdp.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nrurol",
-   "name": "Nature Reviews Urology · Nature Portfolio",
-   "url": "https://www.nature.com/nrurol.rss",
-   "homepage": "https://www.nature.com/nrurol.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nmeth",
-   "name": "Nature Methods · Nature Portfolio",
-   "url": "https://www.nature.com/nmeth.rss",
-   "homepage": "https://www.nature.com/nmeth.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nprot",
-   "name": "Nature Protocols · Nature Portfolio",
-   "url": "https://www.nature.com/nprot.rss",
-   "homepage": "https://www.nature.com/nprot.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_ng",
-   "name": "Nature Genetics · Nature Portfolio",
-   "url": "https://www.nature.com/ng.rss",
-   "homepage": "https://www.nature.com/ng.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nsmb",
-   "name": "Nature Structural & Molecular Biology · Nature Portfolio",
-   "url": "https://www.nature.com/nsmb.rss",
-   "homepage": "https://www.nature.com/nsmb.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_npjhealthsyst",
-   "name": "npj Health Systems · Nature Portfolio",
-   "url": "https://www.nature.com/npjhealthsyst.rss",
-   "homepage": "https://www.nature.com/npjhealthsyst.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nclimate",
-   "name": "Nature Climate Change · Nature Portfolio",
-   "url": "https://www.nature.com/nclimate.rss",
-   "homepage": "https://www.nature.com/nclimate.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_nature_nenergy",
-   "name": "Nature Energy · Nature Portfolio",
-   "url": "https://www.nature.com/nenergy.rss",
-   "homepage": "https://www.nature.com/nenergy.rss",
-   "kind": "journal_feed",
-   "platform": "Nature Portfolio"
-  },
-  {
-   "id": "hq_science_science",
-   "name": "Science · Science",
-   "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
-   "homepage": "https://www.science.org",
-   "kind": "journal_feed",
-   "platform": "AAAS / Science"
-  },
-  {
-   "id": "hq_cell_cell",
-   "name": "Cell · Cell Press",
-   "url": "https://www.cell.com/cell/current.rss",
-   "homepage": "https://www.cell.com/cell/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_med",
-   "name": "Med · Cell Press",
-   "url": "https://www.cell.com/med/current.rss",
-   "homepage": "https://www.cell.com/med/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_cell-reports-medicine",
-   "name": "Cell Reports Medicine · Cell Press",
-   "url": "https://www.cell.com/cell-reports-medicine/current.rss",
-   "homepage": "https://www.cell.com/cell-reports-medicine/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_cancer-cell",
-   "name": "Cancer Cell · Cell Press",
-   "url": "https://www.cell.com/cancer-cell/current.rss",
-   "homepage": "https://www.cell.com/cancer-cell/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_immunity",
-   "name": "Immunity · Cell Press",
-   "url": "https://www.cell.com/immunity/current.rss",
-   "homepage": "https://www.cell.com/immunity/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_cell-metabolism",
-   "name": "Cell Metabolism · Cell Press",
-   "url": "https://www.cell.com/cell-metabolism/current.rss",
-   "homepage": "https://www.cell.com/cell-metabolism/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_molecular-cell",
-   "name": "Molecular Cell · Cell Press",
-   "url": "https://www.cell.com/molecular-cell/current.rss",
-   "homepage": "https://www.cell.com/molecular-cell/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_cell-genomics",
-   "name": "Cell Genomics · Cell Press",
-   "url": "https://www.cell.com/cell-genomics/current.rss",
-   "homepage": "https://www.cell.com/cell-genomics/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_lancet_lanrhe",
-   "name": "The Lancet Rheumatology",
-   "url": "https://www.thelancet.com/rssfeed/lanrhe_current.xml",
-   "homepage": "https://www.thelancet.com",
-   "kind": "journal_feed",
-   "platform": "The Lancet"
-  },
-  {
-   "id": "hq_lancet_lanhiv",
-   "name": "The Lancet HIV",
-   "url": "https://www.thelancet.com/rssfeed/lanhiv_current.xml",
-   "homepage": "https://www.thelancet.com",
-   "kind": "journal_feed",
-   "platform": "The Lancet"
-  },
-  {
-   "id": "hq_lancet_laneur",
-   "name": "The Lancet Neurology",
-   "url": "https://www.thelancet.com/rssfeed/laneur_current.xml",
-   "homepage": "https://www.thelancet.com",
-   "kind": "journal_feed",
-   "platform": "The Lancet"
-  },
-  {
-   "id": "hq_bmj_gut",
-   "name": "Gut recent issues",
-   "url": "https://gut.bmj.com/rss/recent.xml",
-   "homepage": "https://gut.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_thorax",
-   "name": "Thorax recent issues",
-   "url": "https://thorax.bmj.com/rss/recent.xml",
-   "homepage": "https://thorax.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_heart",
-   "name": "Heart recent issues",
-   "url": "https://heart.bmj.com/rss/recent.xml",
-   "homepage": "https://heart.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_ard",
-   "name": "Annals of the Rheumatic Diseases recent issues",
-   "url": "https://ard.bmj.com/rss/recent.xml",
-   "homepage": "https://ard.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_jnnp",
-   "name": "Journal of Neurology, Neurosurgery & Psychiatry recent issues",
-   "url": "https://jnnp.bmj.com/rss/recent.xml",
-   "homepage": "https://jnnp.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_sti",
-   "name": "Sexually Transmitted Infections recent issues",
-   "url": "https://sti.bmj.com/rss/recent.xml",
-   "homepage": "https://sti.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_bjo",
-   "name": "British Journal of Ophthalmology recent issues",
-   "url": "https://bjo.bmj.com/rss/recent.xml",
-   "homepage": "https://bjo.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_adc",
-   "name": "Archives of Disease in Childhood recent issues",
-   "url": "https://adc.bmj.com/rss/recent.xml",
-   "homepage": "https://adc.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_jcp",
-   "name": "Journal of Clinical Pathology recent issues",
-   "url": "https://jcp.bmj.com/rss/recent.xml",
-   "homepage": "https://jcp.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_ebn",
-   "name": "Evidence-Based Nursing recent issues",
-   "url": "https://ebn.bmj.com/rss/recent.xml",
-   "homepage": "https://ebn.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_injuryprevention",
-   "name": "Injury Prevention recent issues",
-   "url": "https://injuryprevention.bmj.com/rss/recent.xml",
-   "homepage": "https://injuryprevention.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_jech",
-   "name": "Journal of Epidemiology & Community Health recent issues",
-   "url": "https://jech.bmj.com/rss/recent.xml",
-   "homepage": "https://jech.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_emj",
-   "name": "Emergency Medicine Journal recent issues",
-   "url": "https://emj.bmj.com/rss/recent.xml",
-   "homepage": "https://emj.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_bmj_jme",
-   "name": "Journal of Medical Ethics recent issues",
-   "url": "https://jme.bmj.com/rss/recent.xml",
-   "homepage": "https://jme.bmj.com",
-   "kind": "journal_feed",
-   "platform": "BMJ"
-  },
-  {
-   "id": "hq_gov_ukhsa",
-   "name": "News and communications from UK Health Security Agency (UKHSA)",
-   "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=uk-health-security-agency",
-   "homepage": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=uk-health-security-agency",
-   "kind": "government_news",
-   "platform": "UK Government"
-  },
-  {
-   "id": "hq_npr_health",
-   "name": "NPR Topics: Health",
-   "url": "https://feeds.npr.org/1128/rss.xml",
-   "homepage": "https:/",
-   "kind": "news_feed",
-   "platform": "NPR"
-  },
-  {
-   "id": "hq_science_news",
-   "name": "Latest News from Science Magazine · Science",
-   "url": "https://www.science.org/rss/news_current.xml",
-   "homepage": "https://www.science.org",
-   "kind": "journal_feed",
-   "platform": "AAAS / Science"
-  },
-  {
-   "id": "hq_harvardmed",
-   "name": "Harvard Medical School",
-   "url": "https://hms.harvard.edu/rss.xml",
-   "homepage": "https://hms.harvard.edu",
-   "kind": "institution_blog",
-   "platform": "Harvard Medical School"
-  },
-  {
-   "id": "hq_apple_ml",
-   "name": "Apple Machine Learning Research",
-   "url": "https://machinelearning.apple.com/rss.xml",
-   "homepage": "https://machinelearning.apple.com",
-   "kind": "institution_blog",
-   "platform": "Apple"
-  },
-  {
-   "id": "hq_mit_news_ai",
-   "name": "MIT News - Artificial intelligence",
-   "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
-   "homepage": "https://news.mit.edu",
-   "kind": "institution_blog",
-   "platform": "MIT News"
-  },
-  {
-   "id": "hq_cell_cell-host-microbe",
-   "name": "Cell Host & Microbe · Cell Press",
-   "url": "https://www.cell.com/cell-host-microbe/current.rss",
-   "homepage": "https://www.cell.com/cell-host-microbe/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_cell-reports",
-   "name": "Cell Reports · Cell Press",
-   "url": "https://www.cell.com/cell-reports/current.rss",
-   "homepage": "https://www.cell.com/cell-reports/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_cell-systems",
-   "name": "Cell Systems · Cell Press",
-   "url": "https://www.cell.com/cell-systems/current.rss",
-   "homepage": "https://www.cell.com/cell-systems/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_stem-cell-reports",
-   "name": "Stem Cell Reports · Cell Press",
-   "url": "https://www.cell.com/stem-cell-reports/current.rss",
-   "homepage": "https://www.cell.com/stem-cell-reports/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_molecular-therapy",
-   "name": "Molecular Therapy · Cell Press",
-   "url": "https://www.cell.com/molecular-therapy/current.rss",
-   "homepage": "https://www.cell.com/molecular-therapy/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_cell-reports-physical-science",
-   "name": "Cell Reports Physical Science · Cell Press",
-   "url": "https://www.cell.com/cell-reports-physical-science/current.rss",
-   "homepage": "https://www.cell.com/cell-reports-physical-science/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_developmental-cell",
-   "name": "Developmental Cell · Cell Press",
-   "url": "https://www.cell.com/developmental-cell/current.rss",
-   "homepage": "https://www.cell.com/developmental-cell/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_structure",
-   "name": "Structure · Cell Press",
-   "url": "https://www.cell.com/structure/current.rss",
-   "homepage": "https://www.cell.com/structure/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_cell_current-biology",
-   "name": "Current Biology · Cell Press",
-   "url": "https://www.cell.com/current-biology/current.rss",
-   "homepage": "https://www.cell.com/current-biology/current.rss",
-   "kind": "journal_feed",
-   "platform": "Cell Press"
-  },
-  {
-   "id": "hq_aha_circimaging",
-   "name": "Circulation: Cardiovascular Imaging",
-   "url": "https://www.ahajournals.org/action/showFeed?type=etoc&feed=rss&jc=circimaging",
-   "homepage": "https://www.ahajournals.org",
-   "kind": "journal_feed",
-   "platform": "American Heart Association"
-  },
-  {
-   "id": "hq_asco_jco",
-   "name": "Journal of Clinical Oncology",
-   "url": "https://ascopubs.org/action/showFeed?type=etoc&feed=rss&jc=jco",
-   "homepage": "https://ascopubs.org",
-   "kind": "journal_feed",
-   "platform": "ASCO"
-  },
-  {
-   "id": "hq_aacr_news",
-   "name": "American Association for Cancer Research (AACR)",
-   "url": "https://www.aacr.org/feed/",
-   "homepage": "https://www.aacr.org",
-   "kind": "news_feed",
-   "platform": "AACR"
-  }
- ]
+  "schema": 2,
+  "curation": "high-quality only: no MDPI, no Frontiers, no broad mega-journal or press-aggregator feeds",
+  "feeds": [
+    {
+      "id": "nature_nm",
+      "name": "Nature Medicine · Nature Portfolio",
+      "url": "https://www.nature.com/nm.rss",
+      "homepage": "https://www.nature.com/nm",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nbt",
+      "name": "Nature Biotechnology · Nature Portfolio",
+      "url": "https://www.nature.com/nbt.rss",
+      "homepage": "https://www.nature.com/nbt",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nrcardio",
+      "name": "Nature Reviews Cardiology · Nature Portfolio",
+      "url": "https://www.nature.com/nrcardio.rss",
+      "homepage": "https://www.nature.com/nrcardio",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nrclinonc",
+      "name": "Nature Reviews Clinical Oncology · Nature Portfolio",
+      "url": "https://www.nature.com/nrclinonc.rss",
+      "homepage": "https://www.nature.com/nrclinonc",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nrgastro",
+      "name": "Nature Reviews Gastroenterology & Hepatology · Nature Portfolio",
+      "url": "https://www.nature.com/nrgastro.rss",
+      "homepage": "https://www.nature.com/nrgastro",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nrrheum",
+      "name": "Nature Reviews Rheumatology · Nature Portfolio",
+      "url": "https://www.nature.com/nrrheum.rss",
+      "homepage": "https://www.nature.com/nrrheum",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nrendo",
+      "name": "Nature Reviews Endocrinology · Nature Portfolio",
+      "url": "https://www.nature.com/nrendo.rss",
+      "homepage": "https://www.nature.com/nrendo",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nrneph",
+      "name": "Nature Reviews Nephrology · Nature Portfolio",
+      "url": "https://www.nature.com/nrneph.rss",
+      "homepage": "https://www.nature.com/nrneph",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nrneurol",
+      "name": "Nature Reviews Neurology · Nature Portfolio",
+      "url": "https://www.nature.com/nrneurol.rss",
+      "homepage": "https://www.nature.com/nrneurol",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nrmp",
+      "name": "Nature Reviews Methods Primers · Nature Portfolio",
+      "url": "https://www.nature.com/nrmp.rss",
+      "homepage": "https://www.nature.com/nrmp",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_npjdigitalmed",
+      "name": "npj Digital Medicine · Nature Portfolio",
+      "url": "https://www.nature.com/npjdigitalmed.rss",
+      "homepage": "https://www.nature.com/npjdigitalmed",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_npjvaccines",
+      "name": "npj Vaccines · Nature Portfolio",
+      "url": "https://www.nature.com/npjvaccines.rss",
+      "homepage": "https://www.nature.com/npjvaccines",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_npjprecisiononcology",
+      "name": "npj Precision Oncology · Nature Portfolio",
+      "url": "https://www.nature.com/npjprecisiononcology.rss",
+      "homepage": "https://www.nature.com/npjprecisiononcology",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_npjmentalhealth",
+      "name": "npj Mental Health Research · Nature Portfolio",
+      "url": "https://www.nature.com/npjmentalhealth.rss",
+      "homepage": "https://www.nature.com/npjmentalhealth",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_npjwomenshealth",
+      "name": "npj Women's Health · Nature Portfolio",
+      "url": "https://www.nature.com/npjwomenshealth.rss",
+      "homepage": "https://www.nature.com/npjwomenshealth",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_ni",
+      "name": "Nature Immunology · Nature Portfolio",
+      "url": "https://www.nature.com/ni.rss",
+      "homepage": "https://www.nature.com/ni",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nmicrobiol",
+      "name": "Nature Microbiology · Nature Portfolio",
+      "url": "https://www.nature.com/nmicrobiol.rss",
+      "homepage": "https://www.nature.com/nmicrobiol",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_nchembio",
+      "name": "Nature Chemical Biology · Nature Portfolio",
+      "url": "https://www.nature.com/nchembio.rss",
+      "homepage": "https://www.nature.com/nchembio",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_ncb",
+      "name": "Nature Cell Biology · Nature Portfolio",
+      "url": "https://www.nature.com/ncb.rss",
+      "homepage": "https://www.nature.com/ncb",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "nature_ncomms",
+      "name": "Nature Communications · Nature Portfolio",
+      "url": "https://www.nature.com/ncomms.rss",
+      "homepage": "https://www.nature.com/ncomms",
+      "kind": "journal_feed",
+      "platform": "nature"
+    },
+    {
+      "id": "plos_medicine",
+      "name": "PLOS Medicine",
+      "url": "https://journals.plos.org/plosmedicine/feed/atom",
+      "homepage": "https://journals.plos.org/plosmedicine/",
+      "kind": "journal_feed",
+      "platform": "PLOS"
+    },
+    {
+      "id": "plos_genetics",
+      "name": "PLOS Genetics",
+      "url": "https://journals.plos.org/plosgenetics/feed/atom",
+      "homepage": "https://journals.plos.org/plosgenetics/",
+      "kind": "journal_feed",
+      "platform": "PLOS"
+    },
+    {
+      "id": "plos_biology",
+      "name": "PLOS Biology",
+      "url": "https://journals.plos.org/plosbiology/feed/atom",
+      "homepage": "https://journals.plos.org/plosbiology/",
+      "kind": "journal_feed",
+      "platform": "PLOS"
+    },
+    {
+      "id": "plos_compbiol",
+      "name": "PLOS Computational Biology",
+      "url": "https://journals.plos.org/ploscompbiol/feed/atom",
+      "homepage": "https://journals.plos.org/ploscompbiol/",
+      "kind": "journal_feed",
+      "platform": "PLOS"
+    },
+    {
+      "id": "plos_pathogens",
+      "name": "PLOS Pathogens",
+      "url": "https://journals.plos.org/plospathogens/feed/atom",
+      "homepage": "https://journals.plos.org/plospathogens/",
+      "kind": "journal_feed",
+      "platform": "PLOS"
+    },
+    {
+      "id": "plos_ntds",
+      "name": "PLOS Neglected Tropical Diseases",
+      "url": "https://journals.plos.org/plosntds/feed/atom",
+      "homepage": "https://journals.plos.org/plosntds/",
+      "kind": "journal_feed",
+      "platform": "PLOS"
+    },
+    {
+      "id": "plos_digital_health",
+      "name": "PLOS Digital Health",
+      "url": "https://journals.plos.org/digitalhealth/feed/atom",
+      "homepage": "https://journals.plos.org/digitalhealth/",
+      "kind": "journal_feed",
+      "platform": "PLOS"
+    },
+    {
+      "id": "bmj_recent",
+      "name": "BMJ · Recent Articles",
+      "url": "https://www.bmj.com/rss/recent.xml",
+      "homepage": "https://www.bmj.com/",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "lancet_current",
+      "name": "The Lancet",
+      "url": "https://www.thelancet.com/rssfeed/lancet_current.xml",
+      "homepage": "https://www.thelancet.com/",
+      "kind": "journal_feed",
+      "platform": "The Lancet"
+    },
+    {
+      "id": "nejm_toc",
+      "name": "New England Journal of Medicine",
+      "url": "https://www.nejm.org/action/showFeed?type=etoc&feed=rss&jc=nejm",
+      "homepage": "https://www.nejm.org/",
+      "kind": "journal_feed",
+      "platform": "NEJM"
+    },
+    {
+      "id": "nature_biomedical_engineering",
+      "name": "Nature Biomedical Engineering",
+      "url": "https://www.nature.com/natbiomedeng.rss",
+      "homepage": "https://www.nature.com/natbiomedeng/",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "nature_machine_intelligence",
+      "name": "Nature Machine Intelligence",
+      "url": "https://www.nature.com/natmachintell.rss",
+      "homepage": "https://www.nature.com/natmachintell/",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "nature_reviews_drug_discovery",
+      "name": "Nature Reviews Drug Discovery",
+      "url": "https://www.nature.com/nrd.rss",
+      "homepage": "https://www.nature.com/nrd/",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "who_news",
+      "name": "World Health Organization · 新闻",
+      "url": "https://www.who.int/rss-feeds/news-english.xml",
+      "homepage": "https://www.who.int/news-room",
+      "kind": "news_feed",
+      "platform": "WHO"
+    },
+    {
+      "id": "lancet_oncology",
+      "name": "The Lancet Oncology",
+      "url": "https://www.thelancet.com/rssfeed/lanonc_current.xml",
+      "homepage": "https://www.thelancet.com/journals/lanonc/home",
+      "kind": "journal_feed",
+      "platform": "The Lancet"
+    },
+    {
+      "id": "lancet_infectious",
+      "name": "The Lancet Infectious Diseases",
+      "url": "https://www.thelancet.com/rssfeed/laninf_current.xml",
+      "homepage": "https://www.thelancet.com/journals/laninf/home",
+      "kind": "journal_feed",
+      "platform": "The Lancet"
+    },
+    {
+      "id": "lancet_haematology",
+      "name": "The Lancet Haematology",
+      "url": "https://www.thelancet.com/rssfeed/lanhae_current.xml",
+      "homepage": "https://www.thelancet.com/journals/lanhae/home",
+      "kind": "journal_feed",
+      "platform": "The Lancet"
+    },
+    {
+      "id": "lancet_diabetes",
+      "name": "The Lancet Diabetes & Endocrinology",
+      "url": "https://www.thelancet.com/rssfeed/landia_current.xml",
+      "homepage": "https://www.thelancet.com/journals/landia/home",
+      "kind": "journal_feed",
+      "platform": "The Lancet"
+    },
+    {
+      "id": "lancet_respiratory",
+      "name": "The Lancet Respiratory Medicine",
+      "url": "https://www.thelancet.com/rssfeed/lanres_current.xml",
+      "homepage": "https://www.thelancet.com/journals/lanres/home",
+      "kind": "journal_feed",
+      "platform": "The Lancet"
+    },
+    {
+      "id": "catalog_statnews",
+      "name": "STAT News",
+      "url": "https://www.statnews.com/feed/",
+      "homepage": "https://www.statnews.com/",
+      "kind": "news_feed",
+      "platform": "STAT News"
+    },
+    {
+      "id": "hq_nature_nrc",
+      "name": "Nature Reviews Cancer · Nature Portfolio",
+      "url": "https://www.nature.com/nrc.rss",
+      "homepage": "https://www.nature.com/nrc.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nrg",
+      "name": "Nature Reviews Genetics · Nature Portfolio",
+      "url": "https://www.nature.com/nrg.rss",
+      "homepage": "https://www.nature.com/nrg.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nri",
+      "name": "Nature Reviews Immunology · Nature Portfolio",
+      "url": "https://www.nature.com/nri.rss",
+      "homepage": "https://www.nature.com/nri.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nrmicro",
+      "name": "Nature Reviews Microbiology · Nature Portfolio",
+      "url": "https://www.nature.com/nrmicro.rss",
+      "homepage": "https://www.nature.com/nrmicro.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nrm",
+      "name": "Nature Reviews Molecular Cell Biology · Nature Portfolio",
+      "url": "https://www.nature.com/nrm.rss",
+      "homepage": "https://www.nature.com/nrm.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nrn",
+      "name": "Nature Reviews Neuroscience · Nature Portfolio",
+      "url": "https://www.nature.com/nrn.rss",
+      "homepage": "https://www.nature.com/nrn.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nrdp",
+      "name": "Nature Reviews Disease Primers · Nature Portfolio",
+      "url": "https://www.nature.com/nrdp.rss",
+      "homepage": "https://www.nature.com/nrdp.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nrurol",
+      "name": "Nature Reviews Urology · Nature Portfolio",
+      "url": "https://www.nature.com/nrurol.rss",
+      "homepage": "https://www.nature.com/nrurol.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nmeth",
+      "name": "Nature Methods · Nature Portfolio",
+      "url": "https://www.nature.com/nmeth.rss",
+      "homepage": "https://www.nature.com/nmeth.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nprot",
+      "name": "Nature Protocols · Nature Portfolio",
+      "url": "https://www.nature.com/nprot.rss",
+      "homepage": "https://www.nature.com/nprot.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_ng",
+      "name": "Nature Genetics · Nature Portfolio",
+      "url": "https://www.nature.com/ng.rss",
+      "homepage": "https://www.nature.com/ng.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nsmb",
+      "name": "Nature Structural & Molecular Biology · Nature Portfolio",
+      "url": "https://www.nature.com/nsmb.rss",
+      "homepage": "https://www.nature.com/nsmb.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_npjhealthsyst",
+      "name": "npj Health Systems · Nature Portfolio",
+      "url": "https://www.nature.com/npjhealthsyst.rss",
+      "homepage": "https://www.nature.com/npjhealthsyst.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nclimate",
+      "name": "Nature Climate Change · Nature Portfolio",
+      "url": "https://www.nature.com/nclimate.rss",
+      "homepage": "https://www.nature.com/nclimate.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_nature_nenergy",
+      "name": "Nature Energy · Nature Portfolio",
+      "url": "https://www.nature.com/nenergy.rss",
+      "homepage": "https://www.nature.com/nenergy.rss",
+      "kind": "journal_feed",
+      "platform": "Nature Portfolio"
+    },
+    {
+      "id": "hq_science_science",
+      "name": "Science · Science",
+      "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=science",
+      "homepage": "https://www.science.org",
+      "kind": "journal_feed",
+      "platform": "AAAS / Science"
+    },
+    {
+      "id": "hq_cell_cell",
+      "name": "Cell · Cell Press",
+      "url": "https://www.cell.com/cell/current.rss",
+      "homepage": "https://www.cell.com/cell/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_med",
+      "name": "Med · Cell Press",
+      "url": "https://www.cell.com/med/current.rss",
+      "homepage": "https://www.cell.com/med/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_cell-reports-medicine",
+      "name": "Cell Reports Medicine · Cell Press",
+      "url": "https://www.cell.com/cell-reports-medicine/current.rss",
+      "homepage": "https://www.cell.com/cell-reports-medicine/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_cancer-cell",
+      "name": "Cancer Cell · Cell Press",
+      "url": "https://www.cell.com/cancer-cell/current.rss",
+      "homepage": "https://www.cell.com/cancer-cell/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_immunity",
+      "name": "Immunity · Cell Press",
+      "url": "https://www.cell.com/immunity/current.rss",
+      "homepage": "https://www.cell.com/immunity/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_cell-metabolism",
+      "name": "Cell Metabolism · Cell Press",
+      "url": "https://www.cell.com/cell-metabolism/current.rss",
+      "homepage": "https://www.cell.com/cell-metabolism/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_molecular-cell",
+      "name": "Molecular Cell · Cell Press",
+      "url": "https://www.cell.com/molecular-cell/current.rss",
+      "homepage": "https://www.cell.com/molecular-cell/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_cell-genomics",
+      "name": "Cell Genomics · Cell Press",
+      "url": "https://www.cell.com/cell-genomics/current.rss",
+      "homepage": "https://www.cell.com/cell-genomics/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_lancet_lanrhe",
+      "name": "The Lancet Rheumatology",
+      "url": "https://www.thelancet.com/rssfeed/lanrhe_current.xml",
+      "homepage": "https://www.thelancet.com",
+      "kind": "journal_feed",
+      "platform": "The Lancet"
+    },
+    {
+      "id": "hq_lancet_lanhiv",
+      "name": "The Lancet HIV",
+      "url": "https://www.thelancet.com/rssfeed/lanhiv_current.xml",
+      "homepage": "https://www.thelancet.com",
+      "kind": "journal_feed",
+      "platform": "The Lancet"
+    },
+    {
+      "id": "hq_lancet_laneur",
+      "name": "The Lancet Neurology",
+      "url": "https://www.thelancet.com/rssfeed/laneur_current.xml",
+      "homepage": "https://www.thelancet.com",
+      "kind": "journal_feed",
+      "platform": "The Lancet"
+    },
+    {
+      "id": "hq_bmj_gut",
+      "name": "Gut recent issues",
+      "url": "https://gut.bmj.com/rss/recent.xml",
+      "homepage": "https://gut.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_thorax",
+      "name": "Thorax recent issues",
+      "url": "https://thorax.bmj.com/rss/recent.xml",
+      "homepage": "https://thorax.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_heart",
+      "name": "Heart recent issues",
+      "url": "https://heart.bmj.com/rss/recent.xml",
+      "homepage": "https://heart.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_ard",
+      "name": "Annals of the Rheumatic Diseases recent issues",
+      "url": "https://ard.bmj.com/rss/recent.xml",
+      "homepage": "https://ard.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_jnnp",
+      "name": "Journal of Neurology, Neurosurgery & Psychiatry recent issues",
+      "url": "https://jnnp.bmj.com/rss/recent.xml",
+      "homepage": "https://jnnp.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_sti",
+      "name": "Sexually Transmitted Infections recent issues",
+      "url": "https://sti.bmj.com/rss/recent.xml",
+      "homepage": "https://sti.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_bjo",
+      "name": "British Journal of Ophthalmology recent issues",
+      "url": "https://bjo.bmj.com/rss/recent.xml",
+      "homepage": "https://bjo.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_adc",
+      "name": "Archives of Disease in Childhood recent issues",
+      "url": "https://adc.bmj.com/rss/recent.xml",
+      "homepage": "https://adc.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_jcp",
+      "name": "Journal of Clinical Pathology recent issues",
+      "url": "https://jcp.bmj.com/rss/recent.xml",
+      "homepage": "https://jcp.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_ebn",
+      "name": "Evidence-Based Nursing recent issues",
+      "url": "https://ebn.bmj.com/rss/recent.xml",
+      "homepage": "https://ebn.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_injuryprevention",
+      "name": "Injury Prevention recent issues",
+      "url": "https://injuryprevention.bmj.com/rss/recent.xml",
+      "homepage": "https://injuryprevention.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_jech",
+      "name": "Journal of Epidemiology & Community Health recent issues",
+      "url": "https://jech.bmj.com/rss/recent.xml",
+      "homepage": "https://jech.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_emj",
+      "name": "Emergency Medicine Journal recent issues",
+      "url": "https://emj.bmj.com/rss/recent.xml",
+      "homepage": "https://emj.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_bmj_jme",
+      "name": "Journal of Medical Ethics recent issues",
+      "url": "https://jme.bmj.com/rss/recent.xml",
+      "homepage": "https://jme.bmj.com",
+      "kind": "journal_feed",
+      "platform": "BMJ"
+    },
+    {
+      "id": "hq_gov_ukhsa",
+      "name": "News and communications from UK Health Security Agency (UKHSA)",
+      "url": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=uk-health-security-agency",
+      "homepage": "https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=uk-health-security-agency",
+      "kind": "government_news",
+      "platform": "UK Government"
+    },
+    {
+      "id": "hq_npr_health",
+      "name": "NPR Topics: Health",
+      "url": "https://feeds.npr.org/1128/rss.xml",
+      "homepage": "https:/",
+      "kind": "news_feed",
+      "platform": "NPR"
+    },
+    {
+      "id": "hq_science_news",
+      "name": "Latest News from Science Magazine · Science",
+      "url": "https://www.science.org/rss/news_current.xml",
+      "homepage": "https://www.science.org",
+      "kind": "journal_feed",
+      "platform": "AAAS / Science"
+    },
+    {
+      "id": "hq_harvardmed",
+      "name": "Harvard Medical School",
+      "url": "https://hms.harvard.edu/rss.xml",
+      "homepage": "https://hms.harvard.edu",
+      "kind": "institution_blog",
+      "platform": "Harvard Medical School"
+    },
+    {
+      "id": "hq_apple_ml",
+      "name": "Apple Machine Learning Research",
+      "url": "https://machinelearning.apple.com/rss.xml",
+      "homepage": "https://machinelearning.apple.com",
+      "kind": "institution_blog",
+      "platform": "Apple"
+    },
+    {
+      "id": "hq_mit_news_ai",
+      "name": "MIT News - Artificial intelligence",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2",
+      "homepage": "https://news.mit.edu",
+      "kind": "institution_blog",
+      "platform": "MIT News"
+    },
+    {
+      "id": "hq_cell_cell-host-microbe",
+      "name": "Cell Host & Microbe · Cell Press",
+      "url": "https://www.cell.com/cell-host-microbe/current.rss",
+      "homepage": "https://www.cell.com/cell-host-microbe/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_cell-reports",
+      "name": "Cell Reports · Cell Press",
+      "url": "https://www.cell.com/cell-reports/current.rss",
+      "homepage": "https://www.cell.com/cell-reports/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_cell-systems",
+      "name": "Cell Systems · Cell Press",
+      "url": "https://www.cell.com/cell-systems/current.rss",
+      "homepage": "https://www.cell.com/cell-systems/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_stem-cell-reports",
+      "name": "Stem Cell Reports · Cell Press",
+      "url": "https://www.cell.com/stem-cell-reports/current.rss",
+      "homepage": "https://www.cell.com/stem-cell-reports/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_molecular-therapy",
+      "name": "Molecular Therapy · Cell Press",
+      "url": "https://www.cell.com/molecular-therapy/current.rss",
+      "homepage": "https://www.cell.com/molecular-therapy/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_cell-reports-physical-science",
+      "name": "Cell Reports Physical Science · Cell Press",
+      "url": "https://www.cell.com/cell-reports-physical-science/current.rss",
+      "homepage": "https://www.cell.com/cell-reports-physical-science/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_developmental-cell",
+      "name": "Developmental Cell · Cell Press",
+      "url": "https://www.cell.com/developmental-cell/current.rss",
+      "homepage": "https://www.cell.com/developmental-cell/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_structure",
+      "name": "Structure · Cell Press",
+      "url": "https://www.cell.com/structure/current.rss",
+      "homepage": "https://www.cell.com/structure/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_cell_current-biology",
+      "name": "Current Biology · Cell Press",
+      "url": "https://www.cell.com/current-biology/current.rss",
+      "homepage": "https://www.cell.com/current-biology/current.rss",
+      "kind": "journal_feed",
+      "platform": "Cell Press"
+    },
+    {
+      "id": "hq_aha_circimaging",
+      "name": "Circulation: Cardiovascular Imaging",
+      "url": "https://www.ahajournals.org/action/showFeed?type=etoc&feed=rss&jc=circimaging",
+      "homepage": "https://www.ahajournals.org",
+      "kind": "journal_feed",
+      "platform": "American Heart Association"
+    },
+    {
+      "id": "hq_asco_jco",
+      "name": "Journal of Clinical Oncology",
+      "url": "https://ascopubs.org/action/showFeed?type=etoc&feed=rss&jc=jco",
+      "homepage": "https://ascopubs.org",
+      "kind": "journal_feed",
+      "platform": "ASCO"
+    },
+    {
+      "id": "hq_aacr_news",
+      "name": "American Association for Cancer Research (AACR)",
+      "url": "https://www.aacr.org/feed/",
+      "homepage": "https://www.aacr.org",
+      "kind": "news_feed",
+      "platform": "AACR"
+    }
+  ]
 }

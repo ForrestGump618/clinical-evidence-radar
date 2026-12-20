@@ -71,7 +71,8 @@ jobs:
           set -e
           data_changed="${{ steps.refresh.outputs.data_changed }}"
           health_changed="${{ steps.refresh.outputs.health_changed }}"
-          if [ "$data_changed" != "true" ] && [ "$health_changed" != "true" ]; then
+          snapshot_changed="${{ steps.refresh.outputs.snapshot_changed }}"
+          if [ "$data_changed" != "true" ] && [ "$health_changed" != "true" ] && [ "$snapshot_changed" != "true" ]; then
             echo "material=false" >> "$GITHUB_OUTPUT"
             echo "No material data or source-health change; skipping state commit"
             exit 0
@@ -87,15 +88,15 @@ jobs:
           git reset --hard origin/main
           rm -rf state archive && cp -a /tmp/ce-state/state state && cp -a /tmp/ce-state/archive archive
           if [ "$data_changed" = "true" ]; then
-            git add -f state/seen.json state/sources.json state/heartbeat.json archive
+            git add -f state/seen.json state/sources.json state/heartbeat.json state/inventory-snapshot.json.gz archive
             if ! git diff --cached --quiet; then
               git commit -m "chore(data): update clinical evidence snapshot"
               git push origin HEAD:main
             fi
-          elif [ "$health_changed" = "true" ]; then
-            git add -f state/sources.json
+          elif [ "$health_changed" = "true" ] || [ "$snapshot_changed" = "true" ]; then
+            git add -f state/sources.json state/inventory-snapshot.json.gz
             if ! git diff --cached --quiet; then
-              git commit -m "chore(state): record clinical source health"
+              git commit -m "chore(state): persist clinical inventory snapshot and source health"
               git push origin HEAD:main
             fi
           fi

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import os
 import sys
 import time
@@ -16,6 +17,7 @@ if str(ROOT) not in sys.path:
 from ce.catalog_feeds import is_blocked_item
 from ce.config import SITE_URL, now_utc, read_json, write_json
 from ce.pipeline import build_snapshot, fetch_all, publish, save_state
+from ce.snapshot_store import is_suspicious_shrink, load_snapshot, save_snapshot
 
 
 def main() -> int:
@@ -32,6 +34,10 @@ def main() -> int:
     raw, health = fetch_all(now, previous_health=prev_sources)
     blocked_ids = {str(x.get("id")) for x in raw if is_blocked_item(x)}
     raw = [x for x in raw if not is_blocked_item(x)]
+    snapshot_path = state_dir / "inventory-snapshot.json.gz"
+    snapshot_items = [x for x in load_snapshot(snapshot_path) if not is_blocked_item(x)]
+    if snapshot_items:
+        print(f"[ce] carry-forward: {len(snapshot_items)} records from durable inventory snapshot", flush=True)
     # Carry forward the currently published snapshot so a transient upstream
     # failure never empties the page. Deduplication keeps newest content.
     carry = []
@@ -40,16 +46,27 @@ def main() -> int:
         mr = requests.get(SITE_URL + "data/meta.json", params={"t": int(time.time())}, timeout=15, headers={"User-Agent": "ClinicalEvidenceRadar/1.0"})
         if mr.ok:
             previous_version = ((mr.json().get("site") or {}).get("data_version") or "") or None
+        else:
+            print(f"[ce] carry-forward live meta unavailable: HTTP {mr.status_code}", flush=True)
         r = requests.get(SITE_URL + "data/items.json", params={"t": int(time.time())}, timeout=18, headers={"User-Agent": "ClinicalEvidenceRadar/1.0"})
-        if r.ok and isinstance(r.json(), list):
-            live_items = r.json()
-            blocked_ids.update(str(x.get("id")) for x in live_items if is_blocked_item(x))
-            carry = [x for x in live_items if not is_blocked_item(x)]
-            print(f"[ce] carry-forward: {len(carry)} records", flush=True)
+        if not r.ok:
+            print(f"[ce] carry-forward live skipped: HTTP {r.status_code}; using durable snapshot", flush=True)
+        else:
+            try:
+                live_items = r.json()
+            except ValueError:
+                live_items = None
+            if isinstance(live_items, list):
+                blocked_ids.update(str(x.get("id")) for x in live_items if is_blocked_item(x))
+                carry = [x for x in live_items if not is_blocked_item(x)]
+                print(f"[ce] carry-forward: {len(carry)} records from published snapshot", flush=True)
+            else:
+                print("[ce] carry-forward live skipped: response was not an item list; using durable snapshot", flush=True)
     except Exception as exc:
         print(f"[ce] carry-forward unavailable: {type(exc).__name__}", flush=True)
-    if carry:
-        raw = raw + carry
+    # Local durable snapshot is authoritative for continuity; the live snapshot is additive.
+    if carry or snapshot_items:
+        raw = raw + carry + snapshot_items
     prev_seen = read_json(state_dir / "seen.json", {"items": {}})
     for iid in blocked_ids:
         (prev_seen.get("items") or {}).pop(iid, None)
@@ -79,8 +96,17 @@ def main() -> int:
         print(f"[ce] publisher blocklist: purged {len(blocked_ids)} MDPI/Frontiers records from current and archived data", flush=True)
     prev_health = read_json(state_dir / "heartbeat.json", {})
     data = build_snapshot(now, raw_items=raw, health=health, previous_seen=prev_seen, previous_health=prev_sources, archive_dir=archive_dir)
+    if is_suspicious_shrink(len(snapshot_items), len(data["items"])):
+        min_expected = max(1, int(len(snapshot_items) * 0.85))
+        raise RuntimeError(
+            f"[ce] inventory shrink guard: candidate={len(data['items'])} previous={len(snapshot_items)} "
+            f"(min_expected={min_expected}); refusing to publish a partial snapshot"
+        )
     data["meta"]["latest_run"]["duration_ms"] = int((time.monotonic() - t0) * 1000)
     publish(data, dist_dir=dist_dir, web_dir=ROOT / "web", archive_dir=archive_dir)
+    old_snapshot_hash = hashlib.sha1(snapshot_path.read_bytes()).hexdigest() if snapshot_path.exists() else ""
+    save_snapshot(snapshot_path, data["items"])
+    snapshot_changed = hashlib.sha1(snapshot_path.read_bytes()).hexdigest() != old_snapshot_hash
     save_state(data, state_dir=state_dir)
     write_json(state_dir / "sources.json", {"updated_at": data["meta"]["site"]["generated_at"], "sources": health})
     stats = data["meta"]["stats"]
@@ -106,8 +132,10 @@ def main() -> int:
                 fh.write(f"health_changed={'true' if health_changed else 'false'}\n")
                 fh.write(f"version={new_version}\n")
                 fh.write(f"previous_version={previous_version or ''}\n")
+                fh.write(f"snapshot_changed={'true' if snapshot_changed else 'false'}\n")
         except OSError:
             pass
+    print(f"[ce] inventory snapshot: {len(data['items'])} records, changed={'true' if snapshot_changed else 'false'}", flush=True)
     for e in data["meta"]["latest_run"]["errors"]:
         print(f"[ce] source issue {e['source']}: {e['error']}", flush=True)
     return 0 if data["items"] else 1

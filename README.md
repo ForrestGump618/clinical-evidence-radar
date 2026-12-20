@@ -93,4 +93,14 @@ python -m http.server 8790 --directory dist
 - **周界冻结与重置**：进入新一周后，上一周报告保持不变；累计池与 `seen_ids` 重置，只接收新一周首次收录的条目；没有任何新收录时周报为空，不再把上周记录借来充当本周候选。
 - **事件周界过滤**：本周多来源事件只收录 `first_at/latest_at` 落在本北京时间周窗口内的事件，周一预热时不会把上周热点事件带入新周周报。
 - **旧归档迁移**：现有 v1 归档（只有 reports）会以当周已精选条目和原 `new_items` 基线初始化，再并入当前条目，不丢失历史快照；后续保存为 v2。
-- 测试：`tests/test_publisher_extras.py` 新增跨周用例（W51/W52、首次采集与发表日期跨周、同周条目消失后再收录、周切换归档冻结、事件周界、旧归档迁移）。当前套件 clinical 18 项 / AI4S 36 项全部通过。
+- 测试：`tests/test_publisher_extras.py` 新增跨周用例（W51/W52、首次采集与发表日期跨周、同周条目消失后再收录、周切换归档冻结、事件周界、旧归档迁移）。当前套件 clinical 20 项 / AI4S 38 项全部通过。
+
+### 采集稳定性与库存连续性（2026-12-20 事故修复）
+
+- **根因**：2026-12-19T20:40–20:51Z，GitHub Actions 访问本站已发布 `data/items.json` 时返回非 200/非列表；旧代码只把线上快照作为 carry-forward，且对非 OK 响应没有告警，导致一次刷新只带上当次部分源记录（临床 717→161、AI4S 814→377）并覆盖了线上快照；后续只能从较小快照慢慢恢复。
+- **持久库存快照**：新增 `state/inventory-snapshot.json.gz`（确定性 gzip，CI 随 state 提交，已强制 `git add -f`）。每次刷新优先从该本地仓库快照 carry-forward，线上快照仅作为增量；刷新成功发布后原子更新该文件。不再依赖 Pages 在线可用性。
+- **收缩护栏**：若新快照相对持久快照少于 85%（且旧库存≥20 条），刷新在发布前直接失败退出，不覆盖线上页面/状态，等待人工或下次重试；线上快照响应非 200/非 list 时会打印明确告警。
+- **恢复**：临床从事故前 Pages artifact（717 条全量）合并当前线上/历史 QA 恢复至 723 条；AI4S 从历史 QA 全量记录、当前线上记录、`research_history`/`seen` 的 first_seen 元数据恢复并重建至 809 条（原 412 条）。恢复快照已写入两仓库 `state/inventory-snapshot.json.gz`。
+- **采集源修复（AI4S）**：RSS 适配器改为浏览器 UA + 显式 RSS/Atom `Accept`（修复 Harvard HTML 挑战/ParseError，并恢复 Ars Technica、NVIDIA Blog、The Scientist 的 200 响应）；移除无效的 arXiv `q-bio.BR` 分类源与返回 406 的 eLife RSS 源（eLife/生物医学论文仍由 PubMed、Europe PMC、OpenAlex 覆盖）；同时清理旧 quarantine，后续刷新会重新探测。
+- **测试**：新增 `tests/test_inventory_snapshot.py`（压缩快照确定性读写、损坏回退、收缩护栏阈值）；两站全量单测通过（clinical 22 项 / AI4S 40 项）。
+- **保留策略说明**：AI4S 页面的“在库记录”是滚动活跃窗口（快照上限 900，论文/预印本 75 天、试验 180 天、仓库 3650 天，经过准入过滤），`archive/research_history.json` 是更长期的全量目录；临床窗口为 240 天。此次修复后正常滚动淘汰仍会缓慢发生，但不会因抓取/carry 失败再次断崖式掉库。
