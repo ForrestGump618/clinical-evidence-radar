@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T09:40:19Z",
+ "updated_at": "2026-12-20T11:30:22Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-20T09:40:19Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 722 条；从当前候选池保留的 722 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T11:30:22Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 723 条；从当前候选池保留的 723 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 722,
-    "total_items": 351,
+    "new_items": 723,
+    "total_items": 352,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 112,
-    "sources_ok": 110
+    "sources_ok": 111
    },
    "sections": [
     {
@@ -949,6 +949,7 @@
    "ced4c7bcb67d",
    "ced50e904655",
    "ced5234be4e7",
+   "ced59bdeb511",
    "ced5a9f501a4",
    "ced5f35210c5",
    "ced6fac43db6",
@@ -13334,6 +13335,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 29.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ced59bdeb511",
+    "title": "个体化基因组参考序列有助于识别被漏检的体细胞结构变异",
+    "original_title": "Personalized genome references help identify hidden somatic structural variants",
+    "summary": "该研究（Nature Methods，2026-12-20在线）利用二倍体供者特异性基因组组装，与标准参考 GRCh38 及端粒到端粒参考 CHM13 对比，发现部分体细胞结构变异被标准参考漏检。提示参考基因组与个体自身基因组的差异可导致测序读段错配，从而漏掉体细胞变异。摘要未提供样本量、验证方法及与现有流程的性能对比等细节。",
+    "url": "https://www.nature.com/articles/s41592-026-03379-1",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced59bdeb511",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced59bdeb511.html",
+    "source_name": "Nature Methods · Nature Portfolio",
+    "venue": "Nature Methods · Nature Portfolio",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 41.5,
     "score_label": "有限证据价值",
     "tags": []
    }

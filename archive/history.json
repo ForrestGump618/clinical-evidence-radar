@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T09:40:19Z",
+ "updated_at": "2026-12-20T11:30:22Z",
  "items": {
+  "ced59bdeb511": {
+   "title": "Personalized genome references help identify hidden somatic structural variants",
+   "title_zh": "个体化基因组参考序列有助于识别被漏检的体细胞结构变异",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-20T00:00:00Z",
+   "first_seen_at": "2026-12-20T11:30:22Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41592-026-03379-1",
+   "evidence_value_score": 46,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce8fbb10f29f": {
    "title": "2026美国心脏病学会声明：成人心血管健康的运动处方",
    "title_zh": "2026美国心脏病学会声明：成人心血管健康的运动处方",

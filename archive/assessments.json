@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-20T09:40:42Z",
+"updated_at": "2026-12-20T11:30:37Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27492,6 +27492,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-20T09:40:42Z"
+}
+},
+"ced59bdeb511": {
+"hash": "90de1039fed74b95",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "个体化基因组参考序列有助于识别被漏检的体细胞结构变异",
+"summary_zh": "该研究（Nature Methods，2026-12-20在线）利用二倍体供者特异性基因组组装，与标准参考 GRCh38 及端粒到端粒参考 CHM13 对比，发现部分体细胞结构变异被标准参考漏检。提示参考基因组与个体自身基因组的差异可导致测序读段错配，从而漏掉体细胞变异。摘要未提供样本量、验证方法及与现有流程的性能对比等细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确给出了核心技术路线（二倍体供者特异性组装）和对照（GRCh38、CHM13）及主要发现（漏检体细胞结构变异），但样本量、变异数量、验证方法与性能指标均未披露，结果强度无法判断。",
+"evidence_value_level": "low",
+"evidence_value_score": 46,
+"evidence_value_reason_zh": "属于方法学概念验证类研究，提示个体化参考可提升体细胞结构变异检出，具有技术探索价值；但仅有摘要、缺乏队列规模、基准测试与临床验证数据，尚未证明对诊断或治疗决策的影响。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在技术层面提供了“个体化二倍体参考可发现标准参考漏检的体细胞结构变异”的新线索，但并非相对于现有标准诊疗的新增临床证据，且无完整方法与结果可核验，故记为不确定。",
+"key_points": [
+"使用二倍体供者特异性组装作为个体化参考，可发现 GRCh38 与 CHM13 漏检的体细胞结构变异。",
+"机制解释为参考基因组与个体基因组差异导致读段错配，从而遗漏变异。",
+"属方法学/工具层面的概念验证，尚非临床有效性证据。"
+],
+"limitations": [
+"仅有摘要，样本量、变异数目、正交验证与性能基准均未知。",
+"未报告检测特异性、假阳性率及对临床决策的影响。",
+"体细胞结构变异检测高度依赖测序深度与组装质量，摘要未说明可推广性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未说明研究设计、样本来源、测序/组装方法及正交验证方式，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "缺少效应量、置信区间与重复验证信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "目前仅显示技术检出能力提升，未涉及诊断准确性、治疗选择或患者结局。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "相对于固定参考基因组的常规流程，个体化参考思路具有增量方法学价值，但该领域已有相关探索。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "需高质量个体化组装与相应算力、成本，短期内难以在常规临床检测中普及。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告假阳性、偶然发现或临床解读负担等获益-风险信息，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-20T11:30:37Z"
 }
 }
 }
