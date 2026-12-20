@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-19T23:10:19Z",
+ "updated_at": "2026-12-20T01:20:33Z",
  "reports": {
   "2026-W51": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-14 — 2026-12-20",
    "start_date": "2026-12-14",
    "end_date": "2026-12-20",
-   "generated_at": "2026-12-19T23:10:19Z",
-   "overview": "2026-12-14 至 2026-12-20，本周累计收录 717 条；从当前候选池保留的 717 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-20T01:20:33Z",
+   "overview": "2026-12-14 至 2026-12-20，本周累计收录 719 条；从当前候选池保留的 719 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 717,
-    "total_items": 345,
+    "new_items": 719,
+    "total_items": 347,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 112,
-    "sources_ok": 110
+    "sources_ok": 111
    },
    "sections": [
     {
@@ -390,6 +390,7 @@
    "ce15a63ab9c7",
    "ce15bb09dd75",
    "ce15f206350a",
+   "ce16ccae9b05",
    "ce172016b3c7",
    "ce1782d06778",
    "ce17de163a74",
@@ -753,6 +754,7 @@
    "ce8f92280f47",
    "ce8f9d1fc21f",
    "ce8fac907f73",
+   "ce8fbb10f29f",
    "ce900e0e89a3",
    "ce909dceab5f",
    "ce9112c8f8e9",
@@ -13245,6 +13247,40 @@
     "type": "research",
     "score": 27.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce8fbb10f29f",
+    "title": "2026美国心脏病学会声明：成人心血管健康的运动处方",
+    "original_title": "2026美国心脏病学会声明：成人心血管健康的运动处方",
+    "summary": "该公众号文章解读2026年美国心脏病学会（ACC）关于成人心血管健康运动处方的科学声明，强调运动处方应明确频率、强度、时间、类型和进阶方案。文章指出最大获益常发生于从久坐到开始活动，多数成人应逐步达到每周150～300分钟中等强度有氧活动，并纳入每周至少2天抗阻训练，老年人可增加平衡与功能训练。文章还称不必执着每日1万步，步数与死亡风险降低主要来自观察性研究，需结合个体情况调整。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530927&idx=2&sn=6095aee4fe08cf5b42abcbba5147c48a",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce8fbb10f29f",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce8fbb10f29f.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 33.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce16ccae9b05",
+    "title": "门诊视频：临床思维与人际沟通",
+    "original_title": "门诊视频：临床思维与人际沟通",
+    "summary": "该条目仅为门诊视频的标题与播放提示，未提供视频内容、文字摘要或可评估的研究、指南信息。因此，无法判断其内容明确性、证据价值或是否新增循证证据。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530927&idx=1&sn=35814b1f6d0ca6b29c56fa70ee2f10e5",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce16ccae9b05",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce16ccae9b05.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-20T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
