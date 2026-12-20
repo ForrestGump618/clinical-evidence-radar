@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-20T17:30:33Z",
+"updated_at": "2026-12-20T17:40:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27766,6 +27766,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-20T17:30:33Z"
+}
+},
+"ce8f2ef5817e": {
+"hash": "146c0fc7455f434b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "美国国会通过具有里程碑意义的“医疗定制餐食”立法，被称为“食物即药物”运动的历史性胜利",
+"summary_zh": "这是一篇PR Newswire发布的产业/政策新闻稿，称美国国会通过了关于医疗定制餐食（medically tailored meals, MTM）的立法，被视为“Food is Medicine”运动的重大进展。材料中没有任何研究设计、样本量、临床结局或覆盖人群数据，只能确认这是一则立法相关公告类线索。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿标题与来源，未提供法案具体条款、适用范围、生效时间、资金规模或任何临床/实施结果，立法内容与影响无法核实。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "立法与政策公告本身不构成疗效或安全性证据，且该条目无原始试验、系统评价或实施研究数据支撑，无法据此评估干预效果。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "这是一则二手政策资讯，未提供相对于既有营养支持/食物即药物证据的新增临床数据；即便立法通过，其对健康结局的影响仍需后续实施研究与对照数据验证。",
+"key_points": [
+"PR Newswire新闻稿，属政策/产业资讯，非同行评议研究",
+"内容为国会通过医疗定制餐食相关立法，无临床结局数据",
+"“Food is Medicine”运动的倡导性表述，需区分倡导观点与实证证据"
+],
+"limitations": [
+"仅有标题与来源，无摘要正文，信息量极低",
+"未提供法案文本、覆盖范围、资金与实施细节",
+"未涉及任何研究设计、样本或结局指标，无法评估获益与风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、样本或分析方法可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床数据或立法文本，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "若确实立法落地，可能通过医保覆盖与餐食配送服务影响部分医疗定制餐食可及性，但材料未提供任何影响范围或结局信息。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "属政策动态线索，未提供相较现有食物即药物/营养支持证据的新增数据。"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群、服务对象与地区范围未知（仅可推测为美国），无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，无法进行获益-风险评估；且需注意企业/倡导方公告的立场偏向。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-20T17:40:31Z"
 }
 }
 }
