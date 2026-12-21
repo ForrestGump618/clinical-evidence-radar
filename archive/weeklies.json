@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T14:30:36Z",
+ "updated_at": "2026-12-21T14:40:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T14:30:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 53 条；从当前候选池保留的 53 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T14:40:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 54 条；从当前候选池保留的 54 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 53,
-    "total_items": 777,
+    "new_items": 54,
+    "total_items": 778,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -572,6 +572,7 @@
    "ceea2d78cf03",
    "ceed99bc61d7",
    "cef05ed378a0",
+   "cef62bff845a",
    "cefe525252de",
    "ceff049b83ff"
   ],
@@ -1474,6 +1475,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cef62bff845a",
+    "title": "安进与Soufflé Therapeutics宣布广泛战略合作以推进siRNA药物",
+    "original_title": "AMGEN AND SOUFFLÉ THERAPEUTICS ANNOUNCE BROAD STRATEGIC COLLABORATION TO ADVANCE siRNA MEDICINES",
+    "summary": "该条目为PR Newswire Health发布的产业新闻：安进与Soufflé Therapeutics宣布达成广泛战略合作，共同推进siRNA（小干扰RNA）药物的开发。信息仅为新闻稿标题和来源标注，未提供合作的具体疾病领域、项目数量、交易金额、开发阶段或任何临床前/临床数据。该条目属于企业公告，不是研究报告或监管批准信息。",
+    "url": "https://www.prnewswire.com/news-releases/amgen-and-souffle-therapeutics-announce-broad-strategic-collaboration-to-advance-sirna-medicines-302972380.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef62bff845a",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef62bff845a.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T14:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }

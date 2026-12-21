@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T14:31:35Z",
+"updated_at": "2026-12-21T14:40:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -30623,6 +30623,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T14:31:35Z"
+}
+},
+"cef62bff845a": {
+"hash": "918e4efcdbbc5d01",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "安进与Soufflé Therapeutics宣布广泛战略合作以推进siRNA药物",
+"summary_zh": "该条目为PR Newswire Health发布的产业新闻：安进与Soufflé Therapeutics宣布达成广泛战略合作，共同推进siRNA（小干扰RNA）药物的开发。信息仅为新闻稿标题和来源标注，未提供合作的具体疾病领域、项目数量、交易金额、开发阶段或任何临床前/临床数据。该条目属于企业公告，不是研究报告或监管批准信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有企业公告标题与来源，未披露合作范围细节、在研管线、开发阶段或任何疗效/安全性结果，因此无法判断明确性；相关结果仍待披露。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "这属于未附带任何研究设计、样本、终点或数据的商业合作公告，不构成疗效或安全性的循证证据；在缺乏原始试验数据前，循证价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "战略合作公告只说明企业的商业合作意向和资源投入，并未新增任何可评估的临床或方法学证据，不改变现有标准治疗或既有证据体系。",
+"key_points": [
+"安进与Soufflé Therapeutics宣布就siRNA药物开发达成战略合作",
+"来源为新闻稿，未提供管线、适应症、阶段或交易细节",
+"没有临床前或临床结果数据可供评估"
+],
+"limitations": [
+"仅有新闻稿标题和来源标注，摘要内容缺失（仅“PRNewswire”）",
+"无研究设计、样本量、终点或疗效和安全性数据",
+"企业公告属于二手线索，未经同行评议，不能作为处方或指南依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无任何研究设计、方法或原始数据，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅为合作公告，无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明适应症、阶段或疗效/安全性信息，临床实践影响未知。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "商业合作公告不提供相对于既往证据的增量临床证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露目标疾病领域或人群，适用人群无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无任何疗效或安全性数据，获益/风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:40:27Z"
 }
 }
 }
