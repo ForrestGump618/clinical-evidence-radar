@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T22:50:31Z",
+"updated_at": "2026-12-21T23:10:49Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -34546,6 +34546,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T22:50:31Z"
+}
+},
+"cebc4048d946": {
+"hash": "b0395d8488c7d2d1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "USAP与FTC共同请求法院批准最终和解条款",
+"summary_zh": "这是一则来自PR Newswire Health的产业与法律资讯，报道USAP（麻醉服务执业机构）与FTC共同向法院申请批准最终和解条款，属于反垄断相关诉讼的和解程序性进展。全文仅提供新闻稿标题和来源，摘要无任何临床研究设计、患者样本、干预措施或疗效与安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "这是一则法律和解进展报道：最终条款需法院批准，文中未披露条款内容；既无临床结果与推荐，也无法据此判断任何医疗实践的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该条目为产业法律新闻稿，无法提供临床研究方法学信息，也无法提供结局证据；它不构成循证医学证据，对临床证据体系的价值可忽略。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为反垄断诉讼和解的程序性公告，不含原始研究数据；它既不新增、也不改变任何相对标准治疗的循证证据。",
+"key_points": [
+"USAP与FTC共同请求法院批准最终和解条款，属法律与产业程序性进展。",
+"该条目为新闻稿标题级信息，无临床研究设计、人群或结局数据。",
+"该内容与疗效、安全性及指南推荐无直接关联。"
+],
+"limitations": [
+"仅有PR Newswire标题与来源，无正文、无和解条款细节。",
+"未提供任何可核查的临床或方法学数据，不能作为处方或实践依据。",
+"新闻稿属二手线索，需以法院文件或监管公告等一手材料核实。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "该条目为法律和产业新闻，没有研究设计、对照或统计分析可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床结局或效应量数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及临床干预或患者结局，无法从和解信息推断对诊疗实践的影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不含临床数据，对既有循证证据体系无增量贡献。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定适用人群、机构或临床场景，无法评估临床适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，无从进行获益-风险评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T23:10:49Z"
 }
 }
 }

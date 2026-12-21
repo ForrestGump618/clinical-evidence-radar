@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T22:50:14Z",
+ "updated_at": "2026-12-21T23:10:37Z",
  "items": {
+  "cebc4048d946": {
+   "title": "USAP Joins FTC in Seeking Court Approval of Final Settlement Terms",
+   "title_zh": "USAP与FTC共同请求法院批准最终和解条款",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T23:05:00Z",
+   "first_seen_at": "2026-12-21T23:10:37Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/usap-joins-ftc-in-seeking-court-approval-of-final-settlement-terms-302973188.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cec314c2f834": {
    "title": "Montefiore Einstein Receives $1.9 Million to Train Bronx Students in Cancer Research",
    "title_zh": "Montefiore Einstein 获190万美元资助，用于培训布朗克斯学生参与癌症研究",
