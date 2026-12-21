@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T06:40:41Z",
+"updated_at": "2026-12-21T07:10:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -28261,6 +28261,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T06:40:41Z"
+}
+},
+"ce71f9afbf7b": {
+"hash": "9ef25de314b57703",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Orphalan宣布KIZFIZO®（替莫唑胺）口服混悬液获欧盟委员会上市许可，用于恶性胶质瘤",
+"summary_zh": "Orphalan通过PR Newswire宣布，欧盟委员会已批准KIZFIZO®（替莫唑胺）口服混悬液用于恶性胶质瘤的上市许可。该稿件为企业新闻稿，未提供关键试验设计、样本量、疗效或安全性数据，也未说明与现有替莫唑胺制剂的比较结果。其意义主要是监管状态与剂型可及性更新，而非新增疗效证据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "上市许可事件本身在稿件中表述明确（欧盟委员会批准），但未给出关键研究结果、适应症细节或与既有方案的比较，临床结论层面信息有限。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "仅为PR Newswire企业公告，无原始试验数据、研究设计、样本量、终点或安全性结果；属于监管/剂型可及性信息，不能作为疗效或指南推荐依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "稿件未报告新试验或新分析，只是既有药物新剂型的上市许可公告，不构成相对于既往标准治疗的新增循证医学证据，仅可能改善特定患者给药可及性。",
+"key_points": [
+"欧盟委员会批准KIZFIZO®（替莫唑胺）口服混悬液用于恶性胶质瘤。",
+"口服混悬液可能为吞咽困难患者提供给药选择，但材料未提供相应临床数据。",
+"无原始研究结果，不能据此判断疗效或安全性优于现有制剂。"
+],
+"limitations": [
+"仅为PR Newswire企业新闻稿，无摘要、全文或试验注册号。",
+"未提供研究设计、样本量、终点、效应量、不良事件等关键信息。",
+"监管批准不等于临床优效性或指南推荐，需核查EMA公开评估报告。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本、终点等可评估，新闻稿不构成方法学报告。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供原始数据，无法评估疗效/安全性证据确定性；仅监管批准事件明确。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "可能影响特定吞咽困难患者的剂型可及性，但缺乏临床结局与比较数据，对标准实践直接影响有限。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "为既有替莫唑胺的新剂型/监管状态更新，未提供相较既往证据的新疗效或安全性数据。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "适应症为恶性胶质瘤，但材料未说明具体人群、剂量、年龄限制及与现有制剂的替换条件，适用性细节有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性结果，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T07:10:35Z"
 }
 }
 }

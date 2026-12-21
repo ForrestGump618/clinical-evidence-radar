@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T06:40:21Z",
+ "updated_at": "2026-12-21T07:10:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T06:40:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 11 条；从当前候选池保留的 11 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T07:10:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 12 条；从当前候选池保留的 12 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 11,
-    "total_items": 735,
+    "new_items": 12,
+    "total_items": 736,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -103,6 +103,23 @@
      "name": "新药、监管与解读",
      "items": [
       {
+       "id": "ce71f9afbf7b",
+       "title": "Orphalan宣布KIZFIZO®（替莫唑胺）口服混悬液获欧盟委员会上市许可，用于恶性胶质瘤",
+       "original_title": "Orphalan Announces European Commission Marketing Authorisation for KIZFIZO® (temozolomide) Oral Suspension in Malignant Glioma",
+       "summary": "Orphalan通过PR Newswire宣布，欧盟委员会已批准KIZFIZO®（替莫唑胺）口服混悬液用于恶性胶质瘤的上市许可。该稿件为企业新闻稿，未提供关键试验设计、样本量、疗效或安全性数据，也未说明与现有替莫唑胺制剂的比较结果。其意义主要是监管状态与剂型可及性更新，而非新增疗效证据。",
+       "url": "https://www.prnewswire.com/news-releases/orphalan-announces-european-commission-marketing-authorisation-for-kizfizo-temozolomide-oral-suspension-in-malignant-glioma-302971786.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce71f9afbf7b",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce71f9afbf7b.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-21T07:00:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 4.5,
+       "score_label": "信息不足",
+       "tags": []
+      },
+      {
        "id": "cefe525252de",
        "title": "中国生物药企信达生物拟以约2.24亿美元收购初创公司普和生物",
        "original_title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
@@ -147,23 +164,6 @@
        "source_name": "PR Newswire · Health",
        "venue": "PR Newswire · Health",
        "published_at": "2026-12-21T06:16:00Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 0.0,
-       "score_label": "信息不足",
-       "tags": []
-      },
-      {
-       "id": "ce7094d6893f",
-       "title": "Ascletis宣布在美国启动ASC36_37o固定剂量复方制剂I期研究：一种潜在首创的每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，用于治疗肥胖",
-       "original_title": "Ascletis Announces Initiation of U.S. Phase I Study of ASC36_37o FDC, a Potentially First-in-Class Once-Weekly Oral Quadruple Peptide Agonist Targeting Amylin Receptor, GLP-1R, GIPR and GCGR, for the Treatment of Obesity",
-       "summary": "这是企业新闻稿，称Ascletis已在美国启动ASC36_37o固定剂量复方制剂的I期研究；该药为每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，拟用于肥胖治疗。输入材料没有研究设计、样本量、给药方案、终点或任何结果数据。所谓“潜在首创”为企业表述，尚不能据此得出疗效或安全性结论。",
-       "url": "https://www.prnewswire.com/news-releases/ascletis-announces-initiation-of-us-phase-i-study-of-asc3637o-fdc-a-potentially-first-in-class-once-weekly-oral-quadruple-peptide-agonist-targeting-amylin-receptor-glp-1r-gipr-and-gcgr-for-the-treatment-of-obesity-302971744.html",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7094d6893f",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7094d6893f.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-21T00:10:00Z",
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 0.0,
@@ -526,6 +526,7 @@
    "ce4da206e75f",
    "ce5dce04d594",
    "ce7094d6893f",
+   "ce71f9afbf7b",
    "ce8f2ef5817e",
    "cea4bddf8ff3",
    "cea72403cd7e",
@@ -719,6 +720,23 @@
     "type": "research",
     "score": 25.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce71f9afbf7b",
+    "title": "Orphalan宣布KIZFIZO®（替莫唑胺）口服混悬液获欧盟委员会上市许可，用于恶性胶质瘤",
+    "original_title": "Orphalan Announces European Commission Marketing Authorisation for KIZFIZO® (temozolomide) Oral Suspension in Malignant Glioma",
+    "summary": "Orphalan通过PR Newswire宣布，欧盟委员会已批准KIZFIZO®（替莫唑胺）口服混悬液用于恶性胶质瘤的上市许可。该稿件为企业新闻稿，未提供关键试验设计、样本量、疗效或安全性数据，也未说明与现有替莫唑胺制剂的比较结果。其意义主要是监管状态与剂型可及性更新，而非新增疗效证据。",
+    "url": "https://www.prnewswire.com/news-releases/orphalan-announces-european-commission-marketing-authorisation-for-kizfizo-temozolomide-oral-suspension-in-malignant-glioma-302971786.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce71f9afbf7b",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce71f9afbf7b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T07:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 4.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
