@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T07:10:35Z",
+"updated_at": "2026-12-21T10:40:51Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -28316,6 +28316,446 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T07:10:35Z"
+}
+},
+"ceaf5ec7c59e": {
+"hash": "8952f193d0559d36",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Sino Biological连续第二年获Scientist.com 2026年供应商认可奖",
+"summary_zh": "这是企业公关稿件，内容为生物试剂供应商Sino Biological连续第二年获得Scientist.com的供应商认可奖，并强调其对科研平台的支持。全文没有临床研究数据、疗效或安全性结果，也没有诊疗推荐内容。该信息属于产业资讯线索，不能作为循证医学证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "稿件仅陈述企业获奖与商业合作关系，不涉及任何临床结果、疗效指标或诊疗推荐，因此无法判断临床层面的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "内容属于企业获奖公告，不属于原始研究、系统评价或指南，没有可评估的人群、干预、对照与结局，对临床实践没有循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "与企业获奖相关的信息不构成任何新的临床证据，也不影响现有标准治疗或指南。",
+"key_points": [
+"这是企业获奖公告，内容不涉及疗效或安全性",
+"没有研究设计、样本量或结局数据",
+"属于产业资讯线索，不是循证证据"
+],
+"limitations": [
+"来源为新闻稿，属于企业自述信息，缺少独立核验",
+"没有临床研究数据与同行评议全文",
+"不涉及任何患者群体或临床结局"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "不属于研究性文献，没有研究设计可供评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有临床结局或效应量，证据确定性没有可评价对象。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "这是试剂供应商获奖信息，对临床实践没有直接影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不会给任何临床问题增加新的证据或改变既定实践。"
+},
+"applicability": {
+"score": null,
+"reason": "没有目标人群或临床场景可供判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有报告疗效或不良事件数据，无法评估获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T10:40:38Z"
+}
+},
+"ce262467e930": {
+"hash": "0145cfbedafe05fe",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "社交媒体热捧面部雌激素乳膏，皮肤科医生更为谨慎",
+"summary_zh": "NPR报道称，许多健康与美妆博主推荐将本用于身体其他部位的雌激素乳膏超适应证（off-label）外用于面部。受访皮肤科医生指出，该用法缺乏可靠的安全性和有效性证据。全文是新闻评论，没有提供原始研究数据或具体临床结局。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报道的核心信息（超适应证面部外用雌激素缺乏可靠证据、医生持谨慎态度）表述清晰，但没有给出具体研究数据或量化结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "该报道仅转述专家对证据缺口的定性看法，没有系统评价或临床试验数据支撑，属于提示性信号而非可采信的证据体，但有助于提示监管和临床关注。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "只是对已有证据缺口的媒体评论，没有纳入新的试验或分析，不构成新增循证证据。",
+"key_points": [
+"社交媒体推动将雌激素乳膏超适应证用于面部",
+"皮肤科医生强调安全性和有效性证据不足",
+"这是媒体评论，没有提供原始数据或量化结局"
+],
+"limitations": [
+"属于新闻报道或二手评论，没有原始研究设计与样本信息",
+"没有引用具体试验数据、效应量或不良事件发生率",
+"仅反映部分美国专家的观点，外推性有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "不是研究性文献，没有可评估的方法学要素。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有提供可量化的证据体，无法评定确定性等级。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "可能提示临床医生主动询问患者此类超适应证使用，但没有任何可改变的临床结局数据。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "只是把已知的证据空白公开化，没有增加新证据。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "涉及面部外用雌激素这一具体场景，但报道仅呈现观点，未界定适用人群。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有报告获益或风险的定量数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T10:40:38Z"
+}
+},
+"ce6c3589850a": {
+"hash": "00bb4b2b5ceeb368",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：延缓阿尔茨海默病的钥匙？付费即可得知",
+"summary_zh": "STAT+特稿讲述一位携带两个APOE4等位基因、自述85岁前阿尔茨海默病风险约60%的女性，在获知风险后感到缺乏可行干预建议的经历。文章聚焦基因风险告知与付费获取信息、服务这一现象，属于付费墙后的叙事性报道。没有呈现研究设计、样本量或干预效果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章是叙事性报道，仅引用个人经历与单一风险估计，没有给出明确的临床结论或推荐，而且正文因付费墙而不完整。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "内容属于个体化叙事与商业现象描述，没有对照、队列或结局数据，不能提供可采信的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "这只是个人故事和行业观察，没有新增研究结果，也不改变APOE4风险告知相关的既定证据。",
+"key_points": [
+"文章讲述了携带两个APOE4等位基因者的风险告知体验",
+"报道称，获得风险信息后，受试者感到缺乏可行干预建议",
+"这是叙事性报道，没有研究数据，正文受付费墙限制"
+],
+"limitations": [
+"属于媒体特稿，没有原始研究设计与统计信息",
+"单一案例与单一风险数值不能推广到一般人群",
+"摘要在付费墙处截断，无法评估全文是否包含证据细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "不是研究性文献，没有方法学要素可供评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有提供可评估的证据体，发表偏倚和确定性都无从判断。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "可能提示关注基因风险告知后的随访与干预路径，但没有临床结局数据支撑。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "属于现象描述，没有新增循证证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定目标人群或临床场景，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有报告干预获益或风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T10:40:38Z"
+}
+},
+"ce0388deacb8": {
+"hash": "586a5a2667f77334",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：2027年迷幻药物领域三大看点",
+"summary_zh": "STAT+前瞻报道称2027年可能是迷幻药物类药物的关键转折年，FDA预计将审评Compass Pathways、Resilient Pharmaceuticals（原Lykos）及Usona Institute已提交的候选药物。文章列举行业与监管挑战，属于预测性评论，没有呈现试验数据或批准结果。正文受付费墙限制。",
+"clarity_level": "pending",
+"clarity_reason_zh": "文章内容是对2027年监管与产业走向的预测，相关审评决定尚未发生，还没有明确结果或推荐可以判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "前瞻性评论不含原始试验数据或系统评价，只能作为线索，说明未来可能的监管节点，不能作为证据依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容属于预测与议题罗列，没有新增研究数据或分析，不构成新的循证证据。",
+"key_points": [
+"文章预测2027年可能出现首批迷幻药物FDA批准",
+"涉及Compass Pathways、Lykos（Resilient）与Usona的候选药物审评",
+"这是前瞻性评论，没有试验数据或批准结论"
+],
+"limitations": [
+"属于预测性媒体评论，没有原始数据与统计信息",
+"文中所述的审评结果在发布时尚未发生，不能写成疗效或获批结论",
+"摘要在付费墙处截断，信息不完整"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "不是研究性文献，没有可供评价的研究设计。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "所述事件尚未发生，没有证据体可评定确定性。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "如果后续获批，可能影响精神科实践，但目前尚无数据支撑任何实践改变。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅梳理未来议题，没有新增证据贡献。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定具体患者人群或适应症细节，无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有提供疗效或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T10:40:38Z"
+}
+},
+"ceea2d78cf03": {
+"hash": "5043b0501d95a733",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Boltz-1：让生物分子相互作用建模走向普惠",
+"summary_zh": "Nature Methods 在线发表介绍 Boltz-1 的文章，称其为一款可预测生物分子及其复合物三维结构的 AI 模型，并强调完全开源、可供研究者自由使用和改造。摘要未给出基准测试、准确性数值或与既有结构预测模型的比较数据，因此目前只能视为工具/方法发布信息，不能据此评估其临床或转化价值。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅作工具定位和开源声明，称其“高准确度”，但未呈现具体性能指标、验证集或比较结果，结论明确性不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "仅有模型发布性摘要，缺少研究设计、数据集、基准结果和独立验证信息；且属于计算工具，不直接构成临床实践证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "开源结构预测模型可能具有方法学增量，但摘要未提供与既有模型的对比数据，无法判断是否新增可靠证据，更不构成临床循证证据。",
+"key_points": [
+"Boltz-1 为开源 AI 生物分子结构/复合物预测模型。",
+"摘要强调可自由使用、改造和二次开发。",
+"未提供准确性、基准测试或独立验证数据。"
+],
+"limitations": [
+"仅有期刊发布性摘要，无完整方法与结果。",
+"未说明训练数据、评价指标和与既有模型的比较。",
+"属于计算工具，尚无临床或转化应用验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供研究设计、数据集、基准测试或验证方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据和统计指标，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "目前为结构预测工具发布信息，未涉及临床终点或临床流程验证。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未与既有结构预测模型进行基准比较，相对增量无法判断。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "面向药物发现和基础研究，临床适用性尚未建立。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床安全性和获益风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T10:40:51Z"
+}
+},
+"ce90674abf74": {
+"hash": "403c0ed6f7c2d7f8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "OnSight Pathology：用于组织病理学的实时、平台无关计算病理辅助平台",
+"summary_zh": "Nature Communications 文章介绍一款可免费下载的软件 OnSight Pathology，通过捕获个人电脑屏幕显示内容，在用户浏览全切片图像时提供实时 AI 推断，用于癌症诊断和分类。摘要强调可及性和平台无关性，但未报告诊断准确性、样本量或前瞻性验证结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要说明软件功能和部署方式，但未给出诊断性能数据、对照设计或临床验证结果，无法判断其实际效果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "属于软件/工具介绍性摘要，缺少诊断准确性、样本规模、外部验证和临床影响数据，尚不足以形成循证实践依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若后续提供验证数据，可能补充计算病理可及性证据；但当前摘要未展示性能结果，无法确认新增循证证据。",
+"key_points": [
+"OnSight Pathology 为开放、可免费下载的计算病理软件。",
+"通过连续屏幕捕获在浏览全切片图像时提供实时 AI 推断。",
+"目标用途为癌症诊断和分类，但摘要未报告性能。"
+],
+"limitations": [
+"无诊断准确性、敏感度/特异度或样本量信息。",
+"未说明是否经过外部、前瞻性或多中心验证。",
+"屏幕捕获式部署的隐私、监管和流程影响未在摘要中讨论。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供研究设计、样本来源、参考标准和统计方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法判断诊断性能的确定性。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "仅描述软件功能，未证明可改善诊断准确性或患者结局。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未与既有计算病理平台比较，增量价值无法判断。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "强调平台无关和可及性，但尚未提供真实世界部署和监管适用性数据。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床安全性和误诊风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T10:40:51Z"
+}
+},
+"ce791c25b55b": {
+"hash": "ed5377eb31b4c37b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "当快速尿路感染诊断检测到错误靶标时",
+"summary_zh": "Nature Reviews Urology 文章指出，快速尿路感染诊断在改善抗菌药物选择方面潜力很大，但更快、更准确地检测细菌并不必然改善诊断。文章强调需区分“检测到微生物”与“正确判断感染”，提示快速诊断可能因靶标选择或结果解释问题而带来误判。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "核心观点明确：快速检测并不自动等于诊断改善；但摘要未给出具体研究数据、诊断路径或适用场景。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于综述/评论性文章，提出重要的诊断学警示，但摘要无原始数据、系统评价方法或定量结果，循证价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文为观点/综述性总结，未报告新的原始研究结果，不能视为新增临床证据。",
+"key_points": [
+"快速尿路感染诊断有改善抗菌药物选择的潜力。",
+"更快、更准确检测细菌不一定改善诊断。",
+"需关注检测靶标与临床诊断目标是否一致。"
+],
+"limitations": [
+"摘要为评论性概述，无原始数据或系统评价细节。",
+"未提供具体诊断技术、人群和结局指标。",
+"不能据此形成具体检测策略或处方建议。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未说明综述方法、纳入研究或评价框架，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "观点具有合理性，但缺少定量证据和系统评价支持。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "提示快速诊断可能误导抗菌药物选择，具有临床警示意义但未量化。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "主要是对既有诊断局限的评论性总结，未增加原始数据。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "涉及尿路感染快速诊断的普遍性问题，但未限定具体技术或人群。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "强调错误靶标检测的潜在误诊风险，但未提供获益风险定量评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T10:40:51Z"
+}
+},
+"ce72659166a4": {
+"hash": "34192b9e9093e618",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "作者更正：抑制胞质EZH2通过稳定DLC1抑癌蛋白诱导抗肿瘤活性",
+"summary_zh": "Nature Communications 发布一篇作者更正，针对“抑制胞质 EZH2 通过稳定 DLC1 抑癌蛋白诱导抗肿瘤活性”一文进行更正。摘要仅含更正标题，未说明更正内容、数据变化或结论是否受影响，因此无法评估原始研究结果及本次更正的证据影响。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有更正标题，无更正具体内容、原因或对原结论的影响说明。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "作者更正本身不提供新研究数据，且摘要未说明更正性质，无法判断原始证据是否仍然可靠。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "更正通知不属于新增原始研究证据；是否影响原结论需查看更正全文。",
+"key_points": [
+"该条目为作者更正通知。",
+"涉及胞质 EZH2 抑制与 DLC1 稳定化的抗肿瘤研究。",
+"摘要未说明更正内容和结论影响。"
+],
+"limitations": [
+"无更正具体内容，无法判断数据或结论是否改变。",
+"无法从摘要评估原始研究设计与结果。",
+"不能作为治疗或机制结论的依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "更正摘要未提供原始研究或更正方法信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无法判断更正后证据确定性是否变化。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无临床数据或结论变化信息。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "更正通知不增加新的研究证据。"
+},
+"applicability": {
+"score": null,
+"reason": "无法从更正摘要判断适用人群或场景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T10:40:51Z"
 }
 }
 }
