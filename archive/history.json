@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T03:20:16Z",
+ "updated_at": "2026-12-21T06:20:16Z",
  "items": {
+  "ce5dce04d594": {
+   "title": "WuXi Biologics Again Named to CDP \"A\" Lists for Both Climate Change and Water Security",
+   "title_zh": "药明生物再次入选CDP气候变化与水安全“A”级名单",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T06:16:00Z",
+   "first_seen_at": "2026-12-21T06:20:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/wuxi-biologics-again-named-to-cdp-a-lists-for-both-climate-change-and-water-security-302972599.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cefe525252de": {
    "title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
    "title_zh": "中国生物药企信达生物拟以约2.24亿美元收购初创公司普和生物",

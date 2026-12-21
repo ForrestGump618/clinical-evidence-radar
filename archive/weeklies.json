@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T03:20:16Z",
+ "updated_at": "2026-12-21T06:20:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T03:20:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 8 条；从当前候选池保留的 8 条中精选 7 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T06:20:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 9 条；从当前候选池保留的 9 条中精选 7 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 8,
-    "total_items": 732,
+    "new_items": 9,
+    "total_items": 733,
     "selected_items": 7,
     "groups": 2,
     "events": 0,
@@ -103,6 +103,23 @@
        "tags": []
       },
       {
+       "id": "ce5dce04d594",
+       "title": "药明生物再次入选CDP气候变化与水安全“A”级名单",
+       "original_title": "WuXi Biologics Again Named to CDP \"A\" Lists for Both Climate Change and Water Security",
+       "summary": "这是企业发布的ESG（环境、社会与治理）公告类资讯：药明生物在CDP（碳信息披露项目）气候变化和水安全两个领域再次获得“A”级评级。该内容属于企业的环境信息披露与评级认可，既不是临床研究结果，也不是药物疗效、安全性或指南推荐信息；摘要仅为“PRNewswire”标识，无任何医学研究内容。",
+       "url": "https://www.prnewswire.com/news-releases/wuxi-biologics-again-named-to-cdp-a-lists-for-both-climate-change-and-water-security-302972599.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5dce04d594",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5dce04d594.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-21T06:16:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 0.0,
+       "score_label": "信息不足",
+       "tags": []
+      },
+      {
        "id": "ce7094d6893f",
        "title": "Ascletis宣布在美国启动ASC36_37o固定剂量复方制剂I期研究：一种潜在首创的每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，用于治疗肥胖",
        "original_title": "Ascletis Announces Initiation of U.S. Phase I Study of ASC36_37o FDC, a Potentially First-in-Class Once-Weekly Oral Quadruple Peptide Agonist Targeting Amylin Receptor, GLP-1R, GIPR and GCGR, for the Treatment of Obesity",
@@ -130,23 +147,6 @@
        "source_name": "PR Newswire · Health",
        "venue": "PR Newswire · Health",
        "published_at": "2026-12-21T00:00:00Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 0.0,
-       "score_label": "信息不足",
-       "tags": []
-      },
-      {
-       "id": "cea72403cd7e",
-       "title": "10x Genomics 加大临床合作布局（与 UCSD Moores 癌症中心开展多年度研究合作）",
-       "original_title": "10x Genomics Doubles Down on Clinical Collaborations",
-       "summary": "产业媒体报道 10x Genomics 与加州大学圣地亚哥分校 Moores 癌症中心启动多年期研究合作，计划用 Flex Apex 单细胞分析及 Xenium/atera 空间生物学平台，对晚期胰腺癌、肾细胞癌、前列腺癌的存档肿瘤样本进行生物标志物探索。报道同时提到这是该公司 2026 年第 8 项临床研究合作，并述及公告当日股价上涨 17%、随后回落的资本市场反应。全文无任何研究设计细节、样本量、终点或结果数据。",
-       "url": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea72403cd7e",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea72403cd7e.html",
-       "source_name": "GEN · Genetic Engineering & Biotechnology News",
-       "venue": "GEN · Genetic Engineering & Biotechnology News",
-       "published_at": "2026-12-20T21:25:06Z",
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 0.0,
@@ -506,6 +506,7 @@
   "seen_ids": [
    "ce1a0d288b5b",
    "ce4da206e75f",
+   "ce5dce04d594",
    "ce7094d6893f",
    "ce8f2ef5817e",
    "cea4bddf8ff3",
@@ -647,6 +648,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 1.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce5dce04d594",
+    "title": "药明生物再次入选CDP气候变化与水安全“A”级名单",
+    "original_title": "WuXi Biologics Again Named to CDP \"A\" Lists for Both Climate Change and Water Security",
+    "summary": "这是企业发布的ESG（环境、社会与治理）公告类资讯：药明生物在CDP（碳信息披露项目）气候变化和水安全两个领域再次获得“A”级评级。该内容属于企业的环境信息披露与评级认可，既不是临床研究结果，也不是药物疗效、安全性或指南推荐信息；摘要仅为“PRNewswire”标识，无任何医学研究内容。",
+    "url": "https://www.prnewswire.com/news-releases/wuxi-biologics-again-named-to-cdp-a-lists-for-both-climate-change-and-water-security-302972599.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5dce04d594",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5dce04d594.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T06:16:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }

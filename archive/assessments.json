@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T03:20:25Z",
+"updated_at": "2026-12-21T06:20:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -28096,6 +28096,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T03:20:25Z"
+}
+},
+"ce5dce04d594": {
+"hash": "7e4fd9cf19f7ebda",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "药明生物再次入选CDP气候变化与水安全“A”级名单",
+"summary_zh": "这是企业发布的ESG（环境、社会与治理）公告类资讯：药明生物在CDP（碳信息披露项目）气候变化和水安全两个领域再次获得“A”级评级。该内容属于企业的环境信息披露与评级认可，既不是临床研究结果，也不是药物疗效、安全性或指南推荐信息；摘要仅为“PRNewswire”标识，无任何医学研究内容。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道的评级信息本身明确，但它不涉及任何临床结局、疗效或安全性结果，因此无法按“结果/推荐明确性”来做医学判断；摘要没有研究设计、人群或数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该资讯属于企业的ESG评级信息，完全不含临床研究设计、受试者、终点或统计结果，对临床循证决策无证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该内容不涉及任何治疗、药物或干预疗效、安全性的新数据，也不涉及临床研究或指南推荐，因此不构成新的循证医学证据。",
+"key_points": [
+"这是药明生物关于CDP气候变化与水安全“A”级评级的ESG公告类资讯",
+"不含临床结局、疗效或安全性数据，也不涉及具体药物或适应证",
+"属于企业信息，不是同行评议研究或指南推荐"
+],
+"limitations": [
+"摘要仅有通讯社标识，缺少可核查的方法学与数据细节",
+"内容属于企业环境信息披露，无法转化为临床证据",
+"不能作为任何临床实践或处方决策的依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "这不是研究性文献，没有研究设计、样本量或统计方法可供评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床终点数据，证据确定性无法评定"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "完全不涉及患者结局与临床实践，故临床影响评分为0"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "相对于既往的标准治疗证据无任何增量，也不提供临床新数据"
+},
+"applicability": {
+"score": null,
+"reason": "不面向患者人群或临床场景，因此适用性不适用"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性信息，故获益-风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T06:20:27Z"
 }
 }
 }
