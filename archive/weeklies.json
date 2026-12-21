@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T10:50:20Z",
+ "updated_at": "2026-12-21T12:00:28Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T10:50:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 21 条；从当前候选池保留的 21 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T12:00:28Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 22 条；从当前候选池保留的 22 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 21,
-    "total_items": 745,
+    "new_items": 22,
+    "total_items": 746,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -120,6 +120,23 @@
        "tags": []
       },
       {
+       "id": "ce00fcb2aa96",
+       "title": "FDA第三次拒绝Camurus的肢端肥大症药物",
+       "original_title": "FDA rejects Camurus’ acromegaly drug for the third time",
+       "summary": "产业媒体报道，FDA针对Camurus用于罕见生长激素紊乱（肢端肥大症）的自注射皮下制剂发出完整回复函（CRL），这是该产品第三次被拒。摘要仅给出被拒这一事件本身，未披露CRL的具体缺陷、提交数据或任何疗效/安全性结果。",
+       "url": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce00fcb2aa96",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce00fcb2aa96.html",
+       "source_name": "Endpoints News",
+       "venue": "Endpoints News",
+       "published_at": "2026-12-21T11:57:23Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 1.5,
+       "score_label": "信息不足",
+       "tags": []
+      },
+      {
        "id": "cefe525252de",
        "title": "中国生物药企信达生物拟以约2.24亿美元收购初创公司普和生物",
        "original_title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
@@ -147,23 +164,6 @@
        "source_name": "PR Newswire · Health",
        "venue": "PR Newswire · Health",
        "published_at": "2026-12-21T10:45:00Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 0.0,
-       "score_label": "信息不足",
-       "tags": []
-      },
-      {
-       "id": "ceaf5ec7c59e",
-       "title": "Sino Biological连续第二年获Scientist.com 2026年供应商认可奖",
-       "original_title": "Sino Biological recibe el premio de reconocimiento a proveedores 2026 de Scientist.com",
-       "summary": "这是企业公关稿件，内容为生物试剂供应商Sino Biological连续第二年获得Scientist.com的供应商认可奖，并强调其对科研平台的支持。全文没有临床研究数据、疗效或安全性结果，也没有诊疗推荐内容。该信息属于产业资讯线索，不能作为循证医学证据。",
-       "url": "https://www.prnewswire.com/news-releases/sino-biological-recibe-el-premio-de-reconocimiento-a-proveedores-2026-de-scientistcom-302972675.html",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceaf5ec7c59e",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceaf5ec7c59e.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-21T10:35:00Z",
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 0.0,
@@ -521,6 +521,7 @@
  "state": {
   "week_id": "2026-W52",
   "seen_ids": [
+   "ce00fcb2aa96",
    "ce0388deacb8",
    "ce1a0d288b5b",
    "ce262467e930",
@@ -898,6 +899,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce00fcb2aa96",
+    "title": "FDA第三次拒绝Camurus的肢端肥大症药物",
+    "original_title": "FDA rejects Camurus’ acromegaly drug for the third time",
+    "summary": "产业媒体报道，FDA针对Camurus用于罕见生长激素紊乱（肢端肥大症）的自注射皮下制剂发出完整回复函（CRL），这是该产品第三次被拒。摘要仅给出被拒这一事件本身，未披露CRL的具体缺陷、提交数据或任何疗效/安全性结果。",
+    "url": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce00fcb2aa96",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce00fcb2aa96.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-21T11:57:23Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 1.5,
     "score_label": "信息不足",
     "tags": []
    }

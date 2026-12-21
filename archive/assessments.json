@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T10:50:29Z",
+"updated_at": "2026-12-21T12:00:41Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -28811,6 +28811,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T10:50:29Z"
+}
+},
+"ce00fcb2aa96": {
+"hash": "e62dc85be49dcd83",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA第三次拒绝Camurus的肢端肥大症药物",
+"summary_zh": "产业媒体报道，FDA针对Camurus用于罕见生长激素紊乱（肢端肥大症）的自注射皮下制剂发出完整回复函（CRL），这是该产品第三次被拒。摘要仅给出被拒这一事件本身，未披露CRL的具体缺陷、提交数据或任何疗效/安全性结果。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确表述FDA发出完整回复函、为第三次被拒，监管事件本身清晰；但被拒的技术原因、审评依据的试验数据均未说明，无法据此判断临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅为药企/产业新闻摘要，不含研究设计、样本量、疗效或安全性数据；被拒事件不提供可用于临床决策的证据，仅作管线动态线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告任何新的试验结果或数据分析，未改变肢端肥大症现有标准治疗（如生长抑素类似物、手术、放疗等）的证据基础；对监管状态的报道属于二手线索，不构成新增循证证据。",
+"key_points": [
+"FDA对Camurus肢端肥大症自注射皮下制剂发出完整回复函，为第三次被拒",
+"摘要未披露CRL的具体缺陷和依据数据",
+"不改变肢端肥大症现有治疗格局与证据基础"
+],
+"limitations": [
+"仅为产业新闻摘要（疑似信息截断），无CRL全文及审评细节",
+"非同行评议研究，无疗效/安全性数据可评估",
+"未说明被拒原因，无法评估获益-风险及适用人群"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻资讯而非研究性材料，无研究设计、样本量或统计方法可评估。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "监管被拒这一事实由报道陈述相对明确，但支撑该结论的审评数据与缺陷类型未知，证据确定性不可评价。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "产品未被批准，对当前临床处方实践无直接影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅反映在研产品监管进展，未增加疗效或安全性的增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "摘要仅提及罕见生长激素紊乱，未说明入组人群、给药方案或剂量信息，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与不良反应数据，且未披露CRL所列安全性/生产/质量等缺陷，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:00:41Z"
 }
 }
 }

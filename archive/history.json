@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T10:50:20Z",
+ "updated_at": "2026-12-21T12:00:28Z",
  "items": {
+  "ce00fcb2aa96": {
+   "title": "FDA rejects Camurus’ acromegaly drug for the third time",
+   "title_zh": "FDA第三次拒绝Camurus的肢端肥大症药物",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T11:57:23Z",
+   "first_seen_at": "2026-12-21T12:00:28Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/fda-rejects-camurus-acromegaly-drug-for-the-third-time/",
+   "evidence_value_score": 12,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
+  },
   "cef05ed378a0": {
    "title": "When Should You Start Taking Prenatal Vitamins? (2026): Needed Selected for a Formula Designed for Preconception Through Pregnancy by Expert Consumers",
    "title_zh": "何时开始服用产前维生素？（2026）：Expert Consumers 评选 Needed 入选备孕至孕期配方",
