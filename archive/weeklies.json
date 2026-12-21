@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T06:20:16Z",
+ "updated_at": "2026-12-21T06:40:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T06:20:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 9 条；从当前候选池保留的 9 条中精选 7 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T06:40:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 11 条；从当前候选池保留的 11 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 9,
-    "total_items": 733,
-    "selected_items": 7,
+    "new_items": 11,
+    "total_items": 735,
+    "selected_items": 8,
     "groups": 2,
     "events": 0,
     "sources_total": 110,
@@ -29,6 +29,23 @@
     {
      "name": "研究证据",
      "items": [
+      {
+       "id": "ce287689d7b3",
+       "title": "凝胶化巨噬细胞-纳米颗粒偶联物实现胞质 miRNA 递送并重塑心肌缺血再灌注损伤微环境",
+       "original_title": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury",
+       "summary": "Nature Communications 在线发表的临床前研究，作者构建了凝胶化巨噬细胞-纳米颗粒偶联物，实现靶向和胞质 RNA 递送并结合免疫调节作用，以减轻心肌缺血再灌注损伤。摘要仅为概念性概述，未给出动物模型细节、样本量、定量疗效与安全性数据。",
+       "url": "https://www.nature.com/articles/s41467-026-81310-0",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce287689d7b3",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce287689d7b3.html",
+       "source_name": "Nature Communications · Nature Portfolio",
+       "venue": "Nature Communications · Nature Portfolio",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "研究证据",
+       "type": "research",
+       "score": 25.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      },
       {
        "id": "cea4bddf8ff3",
        "title": "全自动人工智能胰岛素输注治疗1型糖尿病的两周居家可行性研究",
@@ -103,6 +120,23 @@
        "tags": []
       },
       {
+       "id": "cec87823bc27",
+       "title": "Ipsen 以最高 8.8 亿美元与 Corellia 达成血液肿瘤 ADC 授权合作，为其血液肿瘤领域第三笔交易",
+       "original_title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
+       "summary": "Endpoints News 报道，Ipsen 将向 Corellia 支付最高 8.8 亿美元，以获得一款血液肿瘤抗体偶联药物（ADC）的授权许可；这是 Ipsen 近年来在血液肿瘤领域的第三笔投资。报道未披露具体靶点、临床阶段、分子名称，也未披露任何疗效或安全性数据。",
+       "url": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec87823bc27",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec87823bc27.html",
+       "source_name": "Endpoints News",
+       "venue": "Endpoints News",
+       "published_at": "2026-12-21T06:30:53Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 0.0,
+       "score_label": "信息不足",
+       "tags": []
+      },
+      {
        "id": "ce5dce04d594",
        "title": "药明生物再次入选CDP气候变化与水安全“A”级名单",
        "original_title": "WuXi Biologics Again Named to CDP \"A\" Lists for Both Climate Change and Water Security",
@@ -130,23 +164,6 @@
        "source_name": "PR Newswire · Health",
        "venue": "PR Newswire · Health",
        "published_at": "2026-12-21T00:10:00Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 0.0,
-       "score_label": "信息不足",
-       "tags": []
-      },
-      {
-       "id": "ce1a0d288b5b",
-       "title": "信达生物宣布战略收购普和生物，以强化小分子研发能力并构建前沿管线组合",
-       "original_title": "Innovent Announces Strategic Acquisition of Puhe Biopharma to Strengthen Small-Molecule R&D Capabilities and Build a Cutting-Edge Pipeline Portfolio",
-       "summary": "这是信达生物（HKEX:01801）发布的企业公告类新闻稿，宣布战略收购普和生物（Puhe Biopharma），意在补强小分子研发能力、扩展肿瘤/自免/代谢/心血管/眼科等领域的管线布局。文中仅为企业战略与交易层面的表述，未披露任何具体候选药物、临床试验设计、疗效或安全性数据。作为产业资讯，它属于二手线索，不构成新增临床循证证据。",
-       "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1a0d288b5b",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1a0d288b5b.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-21T00:00:00Z",
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 0.0,
@@ -505,6 +522,7 @@
   "week_id": "2026-W52",
   "seen_ids": [
    "ce1a0d288b5b",
+   "ce287689d7b3",
    "ce4da206e75f",
    "ce5dce04d594",
    "ce7094d6893f",
@@ -512,6 +530,7 @@
    "cea4bddf8ff3",
    "cea72403cd7e",
    "cec18f593415",
+   "cec87823bc27",
    "cefe525252de"
   ],
   "pool": [
@@ -666,6 +685,40 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cec87823bc27",
+    "title": "Ipsen 以最高 8.8 亿美元与 Corellia 达成血液肿瘤 ADC 授权合作，为其血液肿瘤领域第三笔交易",
+    "original_title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
+    "summary": "Endpoints News 报道，Ipsen 将向 Corellia 支付最高 8.8 亿美元，以获得一款血液肿瘤抗体偶联药物（ADC）的授权许可；这是 Ipsen 近年来在血液肿瘤领域的第三笔投资。报道未披露具体靶点、临床阶段、分子名称，也未披露任何疗效或安全性数据。",
+    "url": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec87823bc27",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec87823bc27.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-21T06:30:53Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce287689d7b3",
+    "title": "凝胶化巨噬细胞-纳米颗粒偶联物实现胞质 miRNA 递送并重塑心肌缺血再灌注损伤微环境",
+    "original_title": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury",
+    "summary": "Nature Communications 在线发表的临床前研究，作者构建了凝胶化巨噬细胞-纳米颗粒偶联物，实现靶向和胞质 RNA 递送并结合免疫调节作用，以减轻心肌缺血再灌注损伤。摘要仅为概念性概述，未给出动物模型细节、样本量、定量疗效与安全性数据。",
+    "url": "https://www.nature.com/articles/s41467-026-81310-0",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce287689d7b3",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce287689d7b3.html",
+    "source_name": "Nature Communications · Nature Portfolio",
+    "venue": "Nature Communications · Nature Portfolio",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

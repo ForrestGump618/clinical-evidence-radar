@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T06:20:27Z",
+"updated_at": "2026-12-21T06:40:41Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -28151,6 +28151,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T06:20:27Z"
+}
+},
+"cec87823bc27": {
+"hash": "d5be8fc0a5971100",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ipsen 以最高 8.8 亿美元与 Corellia 达成血液肿瘤 ADC 授权合作，为其血液肿瘤领域第三笔交易",
+"summary_zh": "Endpoints News 报道，Ipsen 将向 Corellia 支付最高 8.8 亿美元，以获得一款血液肿瘤抗体偶联药物（ADC）的授权许可；这是 Ipsen 近年来在血液肿瘤领域的第三笔投资。报道未披露具体靶点、临床阶段、分子名称，也未披露任何疗效或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "这是关于授权交易金额的商业资讯，没有披露药物靶点、临床分期或任何数据，因此无法判断其临床结果或推荐意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "产业新闻仅体现企业战略布局与资本投入，不构成任何临床疗效、安全性或指南推荐层面的证据，对循证医学实践无直接参考价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何试验设计或结果数据，仅是授权交易公告，相对于既有标准治疗不构成新增循证证据；后续临床数据需待正式研究披露。",
+"key_points": [
+"Ipsen 以最高 8.8 亿美元获得 Corellia 一款血液肿瘤 ADC 授权。",
+"这是 Ipsen 近年来在血液肿瘤领域第三笔对外授权投资。",
+"报道未披露靶点、临床阶段、分子名称及任何疗效或安全性数据。"
+],
+"limitations": [
+"属于产业新闻或企业公告类二手线索，不是同行评议研究，也不是监管批准文件。",
+"缺乏药物作用机制、临床前或早期临床数据，以及成本与可及性信息。",
+"交易金额包含或有里程碑，不能据此推算药物价值或临床价值。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本或方法学信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅商业交易信息，对当前临床实践没有直接影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无临床数据可比对，无法判断相对现有证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露目标适应证人群、给药方案或阶段，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T06:40:41Z"
+}
+},
+"ce287689d7b3": {
+"hash": "4c5809cc48618a91",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "凝胶化巨噬细胞-纳米颗粒偶联物实现胞质 miRNA 递送并重塑心肌缺血再灌注损伤微环境",
+"summary_zh": "Nature Communications 在线发表的临床前研究，作者构建了凝胶化巨噬细胞-纳米颗粒偶联物，实现靶向和胞质 RNA 递送并结合免疫调节作用，以减轻心肌缺血再灌注损伤。摘要仅为概念性概述，未给出动物模型细节、样本量、定量疗效与安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅陈述设计策略与作用方向（靶向胞质 RNA 递送、免疫调节、减轻缺血再灌注损伤），无具体样本量、对照设置或定量结果，结果明确性不足。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于经同行评议的前临床机制与递送系统的概念验证性研究，有可能为缺血性心脏病的 RNA 治疗开辟新路径，但距离临床仍远，且摘要中无可核验的定量数据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增的是临床前提下的递送平台与免疫调节思路，尚不是相对于既有的心肌再灌注标准治疗（再灌注干预及标准药物治疗）的临床证据；其对临床证据的增量有待后续研究确认。",
+"key_points": [
+"构建凝胶化巨噬细胞-纳米颗粒偶联物，兼顾靶向递送、胞质 miRNA 释放与免疫微环境调控。",
+"目标应用为心肌缺血再灌注损伤，属于心血管疾病纳米药物递送的早期探索。",
+"摘要没有定量数据，未报告模型种类、组间效应大小或安全性评价。"
+],
+"limitations": [
+"仅为前临床研究，尚未经过人体试验验证，不能外推到临床疗效或安全性。",
+"摘要信息过短，缺少样本量、对照设置、终点定义与统计学细节，无法评估方法学严谨性。",
+"缺乏长期安全性、免疫原性及可规模化制备的信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供样本量、对照、盲法及统计方法等细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅为单篇前临床概念验证性报告，且缺少定量结果数据，确定性很低。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "距临床应用尚早，当前对缺血再灌注损伤的治疗决策无直接影响。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "在靶向胞质 RNA 递送与巨噬细胞载体结合方面具有方法学新意，但属早期探索，尚无临床增量。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "目标人群为心肌缺血再灌注损伤患者，但研究阶段与提效证据的缺乏限制适用性判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告疗效与安全性数据，无法评估获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T06:40:41Z"
 }
 }
 }
