@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T19:40:16Z",
+ "updated_at": "2026-12-21T20:00:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T19:40:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 105 条；从当前候选池保留的 105 条中精选 13 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T20:00:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 106 条；从当前候选池保留的 106 条中精选 13 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 105,
-    "total_items": 829,
+    "new_items": 106,
+    "total_items": 830,
     "selected_items": 13,
     "groups": 4,
     "events": 0,
@@ -690,6 +690,7 @@
    "ceaccaf23991",
    "ceaf34c66557",
    "ceaf5ec7c59e",
+   "ceb37ddf3bde",
    "cebc7a8eacfc",
    "cebc8f88e023",
    "cec18f593415",
@@ -2506,6 +2507,23 @@
     "type": "drug_news",
     "score": 25.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ceb37ddf3bde",
+    "title": "Amgen 以逾5亿美元押注一家初创公司的RNAi药物（Soufflé Therapeutics）",
+    "original_title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+    "summary": "BioPharma Dive报道，Amgen与初创公司Soufflé Therapeutics达成广泛合作协议，总额可能超过60亿美元，首付/里程碑规模逾5亿美元，旨在开发能够递送至肝脏以外靶点的RNA干扰（RNAi）药物。该报道属于产业交易新闻，未披露任何临床前或临床疗效/安全性数据，也未说明具体适应症与研发时间表。",
+    "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb37ddf3bde",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb37ddf3bde.html",
+    "source_name": "BioPharma Dive",
+    "venue": "BioPharma Dive",
+    "published_at": "2026-12-21T18:05:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

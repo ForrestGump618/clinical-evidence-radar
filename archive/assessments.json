@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T19:42:02Z",
+"updated_at": "2026-12-21T20:01:09Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -33424,6 +33424,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T19:42:02Z"
+}
+},
+"ceb37ddf3bde": {
+"hash": "39d930d3b0e54215",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Amgen 以逾5亿美元押注一家初创公司的RNAi药物（Soufflé Therapeutics）",
+"summary_zh": "BioPharma Dive报道，Amgen与初创公司Soufflé Therapeutics达成广泛合作协议，总额可能超过60亿美元，首付/里程碑规模逾5亿美元，旨在开发能够递送至肝脏以外靶点的RNA干扰（RNAi）药物。该报道属于产业交易新闻，未披露任何临床前或临床疗效/安全性数据，也未说明具体适应症与研发时间表。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有合作交易金额与战略方向（肝外递送RNAi）的描述，无候选分子、适应症、试验设计或结果信息，无法判断任何临床或疗效结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "药企合作/融资类产业资讯属二级线索，不构成同行评议的疗效或安全性证据；肝外RNAi递送本身仍是技术挑战，交易金额不反映临床获益。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何新增的临床或转化研究数据，仅反映企业研发战略与资本投入，相对于既有RNAi（如肝脏靶向）证据无增量。",
+"key_points": [
+"Amgen与Soufflé Therapeutics达成潜在总额逾60亿美元的RNAi合作，前期投入逾5亿美元",
+"合作聚焦突破RNAi药物仅能靶向肝脏的递送局限",
+"无候选分子、适应症或临床数据披露"
+],
+"limitations": [
+"仅有交易金额与战略描述，无临床前/临床数据",
+"未披露具体适应症、递送技术平台细节与研发里程碑时间表",
+"产业新闻稿性质，需待原始研究或监管文件验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、样本或方法学可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何疗效或安全性数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "尚处早期研发与资本合作阶段，短期内对临床实践几乎无直接影响"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅为产业战略信息，未提供肝外递送RNAi的新数据，不构成循证增量"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标适应症与人群，适用性无法判断"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性信息，获益-风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:01:09Z"
 }
 }
 }

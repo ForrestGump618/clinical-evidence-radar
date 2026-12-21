@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T19:40:16Z",
+ "updated_at": "2026-12-21T20:00:18Z",
  "items": {
   "ced1b1be4dc0": {
    "title": "FDA drafts guidance on statistical methods for pediatric drug work",
@@ -64,6 +64,22 @@
    "url": "https://www.prnewswire.com/news-releases/sino-biological-recoit-le-prix-de-reconnaissance-des-fournisseurs-de-scientistcom-pour-lannee-2026-et-ce-pour-la-deuxieme-annee-consecutive-302973049.html",
    "evidence_value_score": 5,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ceb37ddf3bde": {
+   "title": "Amgen wagers more than $500M on a startup’s RNAi drugs",
+   "title_zh": "Amgen 以逾5亿美元押注一家初创公司的RNAi药物（Soufflé Therapeutics）",
+   "item_type": "drug_news",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-21T18:05:00Z",
+   "first_seen_at": "2026-12-21T20:00:18Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/amgen-souffle-collaboration-sirna-drugs/886451/",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ce1a13690fd7": {
