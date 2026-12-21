@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T15:40:34Z",
+"updated_at": "2026-12-21T16:00:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -31173,6 +31173,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T15:40:34Z"
+}
+},
+"ceecf5dacc91": {
+"hash": "08c5361e4aede004",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AdventHealth Tampa 引入用于肝脏肿瘤的无创超声治疗",
+"summary_zh": "这是一则医院新闻稿，宣布 AdventHealth Tampa 提供针对肝肿瘤的无创超声治疗（聚焦超声/组织碎化类技术）。该稿件未报告任何患者例数、肿瘤类型、缓解率、生存结局或安全性数据，属于服务开展公告。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有机构新闻稿，没有报告任何疗效、安全性或适应证选择的数值结果，无法判断该治疗在具体人群中的获益与风险；只能确认“技术已落地应用”这一事实。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "新闻稿来源于产业与传播渠道，没有提供研究设计、样本量、对照或结局数据，也没有同行评议全文；这类信息只具有服务可及性线索价值，不构成可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "这是某医院开展已有技术的服务公告，既无原始试验数据，也无系统评价或指南更新，不新增相对于既有标准的循证医学证据。",
+"key_points": [
+"仅说明某项无创超声肝肿瘤治疗在该院上线，未提供任何临床结局数据",
+"无研究设计、样本量、对照或随访信息",
+"属于机构与传播渠道的信息，不等于监管批准文件或同行评议研究"
+],
+"limitations": [
+"新闻稿无任何疗效与安全性数据，无法评估获益-风险",
+"未说明设备型号、适应证范围、是否取得监管许可或是否在临床试验框架内开展",
+"未提供原始研究来源，无法回溯验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计、样本或对照，方法学质量无从判断"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结局数据，证据确定性无法评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告临床结局，无法判断对实践的实质影响；仅提示服务可及性变化"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相对既有文献，无新增数据，仅为机构层面的服务落地信息"
+},
+"applicability": {
+"score": null,
+"reason": "未说明纳入人群、肿瘤分期或排除标准，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供安全性或不良事件信息，无法进行获益-风险判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:00:33Z"
+}
+},
+"ce93f272b931": {
+"hash": "2fa48514482e0c1a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "XtalPi 的 AI 驱动罕见病合作推进：ReviR 报告 RTX-117 的 I 期结果积极",
+"summary_zh": "企业新闻稿称，XtalPi 与 ReviR 的 AI 驱动罕见病合作项目取得进展，ReviR 宣布候选药物 RTX-117 的 I 期临床试验结果积极。稿件未给出受试者人数、剂量、药代/药效指标、安全性事件或具体靶点与适应证的数值结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有“I 期结果积极”的定性表述，缺少任何量化数据与安全性细节；I 期主要关注安全性与药代动力学，不能推断疗效，因此明确性差。",
+"evidence_value_level": "low",
+"evidence_value_score": 24,
+"evidence_value_reason_zh": "I 期试验本身属早期探索性证据，且此处仅有企业新闻稿的定性宣称、无摘要数据或同行评议结果，证据价值接近信息不足的边界，只能作为早期在研管线线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若 RTX-117 为针对罕见病的新机制候选药物，其 I 期数据可能具有“首次人体”的新颖性，但因未披露数据、也未确认与既往同类候选药的关系，无法判断是否真正新增循证证据。",
+"key_points": [
+"企业新闻稿宣称 RTX-117 的 I 期结果积极，但未披露任何数值数据",
+"I 期研究主要评估安全性与药代动力学，不能作为疗效或处方依据",
+"提示 AI 驱动药物发现平台在罕见病领域的早期管线进展"
+],
+"limitations": [
+"仅有定性表述，无受试者数、剂量、暴露量、生物标志物或不良事件数据",
+"企业新闻稿属二手线索，未经同行评议全文验证",
+"未说明适应证、给药途径、终点定义及与同类药物的差异"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未披露研究设计、样本量、随机或盲法等信息，方法学质量无法评估"
+},
+"certainty_of_evidence": {
+"score": 12.0,
+"reason": "仅有“积极”这一表述，无任何可核验数据，证据确定性极低"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "I 期早期阶段且无数据，对当前临床实践几乎没有直接影响"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "可能为罕见病新机制候选药物的早期数据，但未公开内容，增量价值无法确认"
+},
+"applicability": {
+"score": null,
+"reason": "目标适应证人群、入排标准和给药方案未披露，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性事件或耐受性数据，无法进行获益-风险判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:00:33Z"
 }
 }
 }

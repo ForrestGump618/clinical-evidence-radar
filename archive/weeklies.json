@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T15:40:19Z",
+ "updated_at": "2026-12-21T16:00:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T15:40:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 63 条；从当前候选池保留的 63 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T16:00:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 65 条；从当前候选池保留的 65 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 63,
-    "total_items": 787,
+    "new_items": 65,
+    "total_items": 789,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -559,6 +559,7 @@
    "ce8ce2664cb9",
    "ce8f2ef5817e",
    "ce90674abf74",
+   "ce93f272b931",
    "ce97249404d9",
    "ce990503b443",
    "cea4bddf8ff3",
@@ -579,6 +580,7 @@
    "ceda5fbee7f8",
    "cedd55deb729",
    "ceea2d78cf03",
+   "ceecf5dacc91",
    "ceed99bc61d7",
    "cef05ed378a0",
    "cef62bff845a",
@@ -1655,6 +1657,40 @@
     "type": "drug_news",
     "score": 1.5,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceecf5dacc91",
+    "title": "AdventHealth Tampa 引入用于肝脏肿瘤的无创超声治疗",
+    "original_title": "AdventHealth Tampa Introduces Noninvasive Ultrasound Treatment for Liver Tumors",
+    "summary": "这是一则医院新闻稿，宣布 AdventHealth Tampa 提供针对肝肿瘤的无创超声治疗（聚焦超声/组织碎化类技术）。该稿件未报告任何患者例数、肿瘤类型、缓解率、生存结局或安全性数据，属于服务开展公告。",
+    "url": "https://www.prnewswire.com/news-releases/adventhealth-tampa-introduces-noninvasive-ultrasound-treatment-for-liver-tumors-302972899.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceecf5dacc91",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceecf5dacc91.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T15:56:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 1.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce93f272b931",
+    "title": "XtalPi 的 AI 驱动罕见病合作推进：ReviR 报告 RTX-117 的 I 期结果积极",
+    "original_title": "XtalPi's AI-Driven Rare Disease Collaboration Advances as ReviR Reports Positive Phase 1 Results for RTX-117",
+    "summary": "企业新闻稿称，XtalPi 与 ReviR 的 AI 驱动罕见病合作项目取得进展，ReviR 宣布候选药物 RTX-117 的 I 期临床试验结果积极。稿件未给出受试者人数、剂量、药代/药效指标、安全性事件或具体靶点与适应证的数值结果。",
+    "url": "https://www.prnewswire.com/news-releases/xtalpis-ai-driven-rare-disease-collaboration-advances-as-revir-reports-positive-phase-1-results-for-rtx-117-302972893.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce93f272b931",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce93f272b931.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T15:50:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 19.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
