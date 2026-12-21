@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T21:50:18Z",
+ "updated_at": "2026-12-21T22:50:14Z",
  "items": {
   "cec314c2f834": {
    "title": "Montefiore Einstein Receives $1.9 Million to Train Bronx Students in Cancer Research",
@@ -11542,7 +11542,7 @@
    "title": "[Expert consensus on weight management based on dietary energy control for populations with a preference for wheat-based staple foods (2026 edition)].",
    "title_zh": "基于膳食能量控制的以小麦类主食为主人群的体重管理专家共识（2026版）",
    "item_type": "guideline",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-16T08:15:30Z",
    "organization": "同行评议期刊 / 学会",
@@ -13074,6 +13074,22 @@
    "clarity_level": "clear",
    "adds_new_evidence": "no"
   },
+  "ce5d8af73f41": {
+   "title": "Harmonizing spatially fractionated radiation therapy: consensus and roadmap from an ESTRO workshop.",
+   "title_zh": "协调空间分割放射治疗（SFRT）的临床实施：ESTRO工作会议共识与路线图",
+   "item_type": "guideline",
+   "specialty_id": "oncology",
+   "published_at": "2026-10-21T00:00:00Z",
+   "first_seen_at": "2026-12-21T22:50:14Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "42906638",
+   "doi": "10.1016/j.radonc.2026.111829",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42906638/",
+   "evidence_value_score": 56,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce3789933197": {
    "title": "Palliative Care in Surgery: Updated Research Priorities from the Surgical Palliative Care Research Expert Consensus Conference.",
    "title_zh": "外科姑息治疗：外科姑息治疗研究专家共识会议更新的研究优先方向",
@@ -13489,6 +13505,22 @@
    "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "cefe295378a8": {
+   "title": "Established and Emerging Biomarkers to Characterize Persons at Risk for Obesity-Paving the Way for Targeted Clinical Intervention Trials-A Comprehensive Position Paper.",
+   "title_zh": "用于识别肥胖风险人群的现有与新兴生物标志物——为靶向临床干预试验铺路：综合立场文件",
+   "item_type": "guideline",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-07-27T00:00:00Z",
+   "first_seen_at": "2026-12-21T22:50:14Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "42515932",
+   "doi": "10.23668/psycharchives",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42515932/",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce1c03b06174": {
    "title": "Durvalumab Treatment in Combination With Chemotherapy and Bevacizumab, Followed by Maintenance Durvalumab, Bevacizumab and Olaparib Treatment in Advanced Ovarian Cancer Patients",

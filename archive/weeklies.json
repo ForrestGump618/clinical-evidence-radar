@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T21:50:18Z",
+ "updated_at": "2026-12-21T22:50:14Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T21:50:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 120 条；从当前候选池保留的 120 条中精选 13 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T22:50:14Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 122 条；从当前候选池保留的 122 条中精选 15 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 120,
-    "total_items": 844,
-    "selected_items": 13,
-    "groups": 4,
+    "new_items": 122,
+    "total_items": 846,
+    "selected_items": 15,
+    "groups": 5,
     "events": 0,
     "sources_total": 110,
     "sources_ok": 110
@@ -94,6 +94,45 @@
        "group": "关键临床试验",
        "type": "trial",
        "score": 33.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "name": "临床指南与共识",
+     "items": [
+      {
+       "id": "ce5d8af73f41",
+       "title": "协调空间分割放射治疗（SFRT）的临床实施：ESTRO工作会议共识与路线图",
+       "original_title": "Harmonizing spatially fractionated radiation therapy: consensus and roadmap from an ESTRO workshop.",
+       "summary": "ESTRO 2025物理工作会议召集来自欧洲、美国、中国和澳大利亚的28名多学科专家，通过结构化共识讨论，识别出SFRT临床实施中的五大系统性障碍：剂量记录与报告规范不一致、小野非均匀剂量下的调试与质控方法变异、运动管理与解剖变化时的几何稳健性不确定、多中心数据基础设施碎片化，以及协调治理和标准化机制不足。会议形成共识建议，并提出带有可衡量里程碑的分阶段路线图。该文件是实施流程的整合（harmonization），并未提供SFRT的疗效或安全性新数据。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42906638/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5d8af73f41",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5d8af73f41.html",
+       "source_name": "PubMed · 中国指南与共识",
+       "venue": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+       "published_at": "2026-10-21T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 59.5,
+       "score_label": "中等证据价值",
+       "tags": []
+      },
+      {
+       "id": "cefe295378a8",
+       "title": "用于识别肥胖风险人群的现有与新兴生物标志物——为靶向临床干预试验铺路：综合立场文件",
+       "original_title": "Established and Emerging Biomarkers to Characterize Persons at Risk for Obesity-Paving the Way for Targeted Clinical Intervention Trials-A Comprehensive Position Paper.",
+       "summary": "该立场文章指出，全球大约14%的人口受肥胖影响，部分国家高达43%，但现有单一标志物无法有效预测肥胖风险。文章强调，遗传、表观遗传、肠道菌群等宿主因素，以及营养、体力活动、睡眠和心理健康等可改变因素，均与肥胖相关；因此主张采用跨领域多模态标志物组合来提升风险预测能力。作者还提醒，许多标志物可能只是相关或反应性指标，尚不完全具备预测效力，并呼吁开展整合式的多模态风险评估及相应干预试验。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42515932/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefe295378a8",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefe295378a8.html",
+       "source_name": "PubMed · 权威机构指南",
+       "venue": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+       "published_at": "2026-07-27T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 25.5,
        "score_label": "有限证据价值",
        "tags": []
       }
@@ -659,6 +698,7 @@
    "ce506f6a93cf",
    "ce5ac6e724a1",
    "ce5b80e4f7a7",
+   "ce5d8af73f41",
    "ce5dce04d594",
    "ce62b48048c7",
    "ce6c3589850a",
@@ -733,6 +773,7 @@
    "cef65eb6edcb",
    "cefc35dc7738",
    "cefdde464983",
+   "cefe295378a8",
    "cefe525252de",
    "ceff049b83ff",
    "ceffa7d89bcf"
@@ -2775,6 +2816,40 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 37.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce5d8af73f41",
+    "title": "协调空间分割放射治疗（SFRT）的临床实施：ESTRO工作会议共识与路线图",
+    "original_title": "Harmonizing spatially fractionated radiation therapy: consensus and roadmap from an ESTRO workshop.",
+    "summary": "ESTRO 2025物理工作会议召集来自欧洲、美国、中国和澳大利亚的28名多学科专家，通过结构化共识讨论，识别出SFRT临床实施中的五大系统性障碍：剂量记录与报告规范不一致、小野非均匀剂量下的调试与质控方法变异、运动管理与解剖变化时的几何稳健性不确定、多中心数据基础设施碎片化，以及协调治理和标准化机制不足。会议形成共识建议，并提出带有可衡量里程碑的分阶段路线图。该文件是实施流程的整合（harmonization），并未提供SFRT的疗效或安全性新数据。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42906638/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5d8af73f41",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5d8af73f41.html",
+    "source_name": "PubMed · 中国指南与共识",
+    "venue": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+    "published_at": "2026-10-21T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 59.5,
+    "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "cefe295378a8",
+    "title": "用于识别肥胖风险人群的现有与新兴生物标志物——为靶向临床干预试验铺路：综合立场文件",
+    "original_title": "Established and Emerging Biomarkers to Characterize Persons at Risk for Obesity-Paving the Way for Targeted Clinical Intervention Trials-A Comprehensive Position Paper.",
+    "summary": "该立场文章指出，全球大约14%的人口受肥胖影响，部分国家高达43%，但现有单一标志物无法有效预测肥胖风险。文章强调，遗传、表观遗传、肠道菌群等宿主因素，以及营养、体力活动、睡眠和心理健康等可改变因素，均与肥胖相关；因此主张采用跨领域多模态标志物组合来提升风险预测能力。作者还提醒，许多标志物可能只是相关或反应性指标，尚不完全具备预测效力，并呼吁开展整合式的多模态风险评估及相应干预试验。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42515932/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefe295378a8",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefe295378a8.html",
+    "source_name": "PubMed · 权威机构指南",
+    "venue": "Obesity reviews : an official journal of the International Association for the Study of Obesity",
+    "published_at": "2026-07-27T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 25.5,
     "score_label": "有限证据价值",
     "tags": []
    }
