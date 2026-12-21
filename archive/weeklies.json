@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T12:30:24Z",
+ "updated_at": "2026-12-21T12:40:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T12:30:24Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 32 条；从当前候选池保留的 32 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T12:40:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 34 条；从当前候选池保留的 34 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 32,
-    "total_items": 756,
+    "new_items": 34,
+    "total_items": 758,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -120,6 +120,23 @@
        "tags": []
       },
       {
+       "id": "ced249071a4e",
+       "title": "AbbVie与Raynovent达成独家许可协议，扩展肥胖管线（RAY1225，GLP-1/GIP双受体激动剂）",
+       "original_title": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent, Expanding Obesity Pipeline",
+       "summary": "企业公告称，AbbVie就Raynovent的GLP-1/GIP双受体激动剂RAY1225达成独家许可，扩展肥胖治疗管线。公告称，该药半衰期支持每两周一次（Q2W）给药，并在52周Q2W给药时使体重相对基线降幅最高达22.24%。该信息为企业新闻稿口径，未提供研究设计、样本量、对照与统计学细节。",
+       "url": "https://www.prnewswire.com/news-releases/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline-302972343.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced249071a4e",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced249071a4e.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-21T12:30:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 27.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      },
+      {
        "id": "ceff049b83ff",
        "title": "FDA拒绝批准Hansa的imlifidase用于高度致敏肾移植患者",
        "original_title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
@@ -151,23 +168,6 @@
        "type": "drug_news",
        "score": 21.5,
        "score_label": "有限证据价值",
-       "tags": []
-      },
-      {
-       "id": "ce71f9afbf7b",
-       "title": "Orphalan宣布KIZFIZO®（替莫唑胺）口服混悬液获欧盟委员会上市许可，用于恶性胶质瘤",
-       "original_title": "Orphalan Announces European Commission Marketing Authorisation for KIZFIZO® (temozolomide) Oral Suspension in Malignant Glioma",
-       "summary": "Orphalan通过PR Newswire宣布，欧盟委员会已批准KIZFIZO®（替莫唑胺）口服混悬液用于恶性胶质瘤的上市许可。该稿件为企业新闻稿，未提供关键试验设计、样本量、疗效或安全性数据，也未说明与现有替莫唑胺制剂的比较结果。其意义主要是监管状态与剂型可及性更新，而非新增疗效证据。",
-       "url": "https://www.prnewswire.com/news-releases/orphalan-announces-european-commission-marketing-authorisation-for-kizfizo-temozolomide-oral-suspension-in-malignant-glioma-302971786.html",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce71f9afbf7b",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce71f9afbf7b.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-21T07:00:00Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 4.5,
-       "score_label": "信息不足",
        "tags": []
       }
      ]
@@ -529,6 +529,7 @@
    "ce182cfe4ab6",
    "ce1a0d288b5b",
    "ce1c08803223",
+   "ce1ca7ee9897",
    "ce228ea24914",
    "ce262467e930",
    "ce287689d7b3",
@@ -548,6 +549,7 @@
    "cec18f593415",
    "cec755ca5e5f",
    "cec87823bc27",
+   "ced249071a4e",
    "ced52915e875",
    "ceea2d78cf03",
    "cef05ed378a0",
@@ -1096,6 +1098,40 @@
     "group": "研究证据",
     "type": "research",
     "score": 37.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce1ca7ee9897",
+    "title": "Mineralys降压药获批准，但追赶阿斯利康并非易事",
+    "original_title": "Mineralys blood pressure drug wins approval but chasing AstraZeneca isn’t easy",
+    "summary": "该产业资讯称，Mineralys Therapeutics的降压药已获得监管批准；但摘要被截断，未给出药名、适应症、获批机构、依据的临床试验或任何疗效/安全性数据。该报道的核心是获批后如何在阿斯利康等竞争对手面前实现商业化放量。",
+    "url": "https://endpoints.news/mineralys-blood-pressure-drug-wins-approval-but-chasing-astrazeneca-isnt-easy/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1ca7ee9897",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1ca7ee9897.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-21T12:37:21Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 3.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ced249071a4e",
+    "title": "AbbVie与Raynovent达成独家许可协议，扩展肥胖管线（RAY1225，GLP-1/GIP双受体激动剂）",
+    "original_title": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent, Expanding Obesity Pipeline",
+    "summary": "企业公告称，AbbVie就Raynovent的GLP-1/GIP双受体激动剂RAY1225达成独家许可，扩展肥胖治疗管线。公告称，该药半衰期支持每两周一次（Q2W）给药，并在52周Q2W给药时使体重相对基线降幅最高达22.24%。该信息为企业新闻稿口径，未提供研究设计、样本量、对照与统计学细节。",
+    "url": "https://www.prnewswire.com/news-releases/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline-302972343.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced249071a4e",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced249071a4e.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T12:30:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 27.5,
     "score_label": "有限证据价值",
     "tags": []
    }

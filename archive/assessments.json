@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T12:31:12Z",
+"updated_at": "2026-12-21T12:40:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -29416,6 +29416,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T12:31:12Z"
+}
+},
+"ce1ca7ee9897": {
+"hash": "1b1f2ae3a21a27b5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Mineralys降压药获批准，但追赶阿斯利康并非易事",
+"summary_zh": "该产业资讯称，Mineralys Therapeutics的降压药已获得监管批准；但摘要被截断，未给出药名、适应症、获批机构、依据的临床试验或任何疗效/安全性数据。该报道的核心是获批后如何在阿斯利康等竞争对手面前实现商业化放量。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅能确认“获批”这一事件被报道；摘要截断，缺乏药名、批准地区、适应症和依据试验信息，因此无法核对细节，也无法作为疗效结论使用。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "药企/产业新闻属于二手线索，本文未披露任何原始试验设计、样本量或结果，也未提供监管审评文件，因此不能作为循证证据使用；获批本身也不等同于新增疗效证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "监管批准属于可及性事件；本文未披露新的试验数据或分析，因此没有新增循证医学证据。",
+"key_points": [
+"该报道针对Mineralys降压药获监管批准，但未给出药名与适应症细节",
+"无任何试验数据、样本量或安全性信息",
+"该报道的叙事重点是获批后的商业化竞争，而不是临床证据"
+],
+"limitations": [
+"摘要被截断，关键监管与试验信息缺失",
+"来源为产业媒体转述，未经同行评议，也未引用完整试验报告",
+"无法判断获批所依据的试验人群与终点，结论不可外推"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "该来源为产业新闻，未涉及研究设计或方法学描述。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅有“获批”的模糊陈述，无数据支撑，证据确定性极低。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "若确实获批，理论上可能为高血压治疗增加选项；但具体适用人群与依据未明，影响无法评估。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "未包含任何新数据，相较既往证据无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露批准地区、适应症范围与人群特征，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:40:35Z"
+}
+},
+"ced249071a4e": {
+"hash": "b7b49182c74c78d0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AbbVie与Raynovent达成独家许可协议，扩展肥胖管线（RAY1225，GLP-1/GIP双受体激动剂）",
+"summary_zh": "企业公告称，AbbVie就Raynovent的GLP-1/GIP双受体激动剂RAY1225达成独家许可，扩展肥胖治疗管线。公告称，该药半衰期支持每两周一次（Q2W）给药，并在52周Q2W给药时使体重相对基线降幅最高达22.24%。该信息为企业新闻稿口径，未提供研究设计、样本量、对照与统计学细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "交易事件与一个具体数值（52周体重降幅22.24%、Q2W）表述清晰，但该数值的研究背景（试验分期、人群、对照、是否为探索性分析）完全缺失，因此可读但不清晰可验证。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "这属于企业公告，带有潜在best-in-class、用于商务宣传的目的；虽然给出了量化降幅，但缺研究设计、样本量、对照与统计方法，无法核验为同行评议证据，只能作为待验证线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "22.24%的52周体重降幅提示可能存在较新的试验数据；但公告未说明是否已发表或属首次披露，也未提供研究设计细节，因此无法判定其是否构成新增循证证据。",
+"key_points": [
+"AbbVie获得RAY1225（GLP-1/GIP双受体激动剂）的独家许可，用于扩展肥胖与代谢管线",
+"公告称半衰期支持每两周一次给药，52周时体重降幅最高22.24%",
+"全部数据来自企业新闻稿视角，缺乏研究设计与对照信息"
+],
+"limitations": [
+"数据来源为企业公告，未经同行评议，也未提供完整试验报告",
+"缺样本量、对照组、统计显著性与安全性/停药率信息",
+"跨试验比较“best-in-class”属宣传性表述，不可作为优劣结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "公告未描述研究设计、随机化、样本量与统计方法，方法学质量无法评估，仅能判定信息极不完整。"
+},
+"certainty_of_evidence": {
+"score": 28.0,
+"reason": "单一企业公告给出的点估计无置信区间与研究背景，证据确定性低。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "若确有52周约22%的体重降幅且每两周给药，可能改善依从性并影响肥胖治疗选择；但需等待同行评议数据验证。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "Q2W给药方案在GLP-1/GIP类中有潜在差异化，但增量价值取决于未披露的头对头或对照数据。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "仅笼统提到肥胖人群，具体入组标准、人群构成与地区未知，适用性有限。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "公告未披露胃肠道不良反应、停药率等安全性信息，获益风险无法平衡评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:40:35Z"
 }
 }
 }
