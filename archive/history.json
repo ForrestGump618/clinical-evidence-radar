@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T18:40:16Z",
+ "updated_at": "2026-12-21T19:00:20Z",
  "items": {
+  "ce46608a6327": {
+   "title": "LiveOnNY Calls on Congress to Investigate Federal Government's Discrimination Against Black Organ Donors and Violations of Civil Rights and Patients' Rights",
+   "title_zh": "LiveOnNY 呼吁国会调查联邦政府对黑人器官捐献者的歧视及民事权利与患者权利侵犯",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T18:56:00Z",
+   "first_seen_at": "2026-12-21T19:00:20Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/liveonny-calls-on-congress-to-investigate-federal-governments-discrimination-against-black-organ-donors-and-violations-of-civil-rights-and-patients-rights-302973062.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce25af579ba7": {
    "title": "Sino Biological reçoit le prix de reconnaissance des fournisseurs de Scientist.com pour l'année 2026, et ce pour la deuxième année consécutive",
    "title_zh": "Sino Biological 连续第二年荣获 Scientist.com 2026年度供应商表彰奖",
