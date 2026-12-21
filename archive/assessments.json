@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T20:01:09Z",
+"updated_at": "2026-12-21T20:12:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -33479,6 +33479,578 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T20:01:09Z"
+}
+},
+"ce89da2edf2a": {
+"hash": "c709c75c0405bd3a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CU Anschutz 获 Octapharma 2000 万美元研究资助，用于测试脓毒症与严重烧伤的新疗法",
+"summary_zh": "这是一则企业资助公告：Octapharma 向科罗拉多大学 Anschutz 医学院提供 2000 万美元研究经费，用于评估一种针对脓毒症和严重烧伤的新疗法。条目仅包含新闻稿来源信息，没有试验方案、研究设计、样本量、终点或任何结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有资助金额与合作机构信息，缺乏干预物名称、研究阶段、设计、终点与结果，无法判断任何疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "产业资助新闻属二手线索，不是同行评议研究或监管批准文件，未提供可评估的数据，不构成循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "资助公告既无原始数据也无结果，相对于现有脓毒症或烧伤标准治疗证据没有新增任何证据。",
+"key_points": [
+"Octapharma 向 CU Anschutz 提供 2000 万美元资助，用于脓毒症和严重烧伤候选疗法研究",
+"该条目为新闻稿性质，无研究设计、终点或结果信息",
+"此类信息仅提示未来可能有试验开展，不能作为疗效或安全性依据"
+],
+"limitations": [
+"仅有新闻稿来源标注，摘要字段无实质内容",
+"未披露候选产品的具体名称、机制、研究阶段与试验注册号",
+"无同行评议全文或监管审评文件支持"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计信息，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅为经费资助消息，对临床实践无直接可评估影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "未提供任何数据，相对现有证据无增量"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群、干预与场景均未描述，无法判断可推广性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或有效性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:11:40Z"
+}
+},
+"cef349f95011": {
+"hash": "f93d741f2218d92e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "β-catenin CUT&RUN 测序在患者来源结直肠癌类器官中鉴定 PTK7 为 Wnt 直接靶基因",
+"summary_zh": "该研究在 APC 突变的患者来源结直肠癌类器官中使用 CUT&RUN 测序，将 β-catenin 靶基因分为有或无 H3K4me3 标记两组，并鉴定跨膜受体 PTK7 为受 β-catenin 直接调控的靶基因。用 CRISPR/Cas9 引入 APC 突变可在未转化人结肠类器官中上调 PTK7，且 PTK7 促进结直肠癌模型增殖，但并不一致地影响经典 Wnt 信号。结果将 PTK7 定位为 APC 突变型结直肠癌中由 Wnt 驱动、促进肿瘤生长的效应分子，属临床前机制研究。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对机制结论表述明确（PTK7 是受 Wnt/β-catenin 直接调控、促进增殖的效应分子），但限于类器官和细胞模型，尚未涉及人体疗效或干预试验结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "研究为高质量的临床前机制研究，但尚不能直接改变临床实践；它提供候选治疗靶点线索，需后续功能验证与体内/临床研究支持。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对于 APC 突变型 CRC 的既有 Wnt 机制认知，该研究新增了 PTK7 作为直接靶基因的分子证据，但属于基础生物学层面，不构成新的临床或治疗决策证据。",
+"key_points": [
+"在患者来源 APC 突变结直肠癌类器官中，用 CUT&RUN 绘制 β-catenin 结合谱，并区分 H3K4me3 标记状态",
+"鉴定 PTK7 为 β-catenin 直接调控的靶基因；CRISPR 引入 APC 突变可在正常结肠类器官中上调 PTK7",
+"PTK7 促进 CRC 模型增殖，但不一致影响经典 Wnt 信号，提示其为 Wnt 驱动的致癌效应分子"
+],
+"limitations": [
+"纯临床前模型（类器官/细胞），无体内药效、毒性或人体数据",
+"摘要未说明样本量、统计方法与重复性，且为非同行评议以外的期刊摘要信息有限",
+"把 PTK7 作为治疗靶点的可行性（可及性、选择性、安全性）尚未评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 68.0,
+"reason": "采用 CUT&RUN 测序结合患者来源类器官、CRISPR 编辑与多模型验证，设计合理，但细节（样本量、重复、对照组）未在摘要中呈现"
+},
+"certainty_of_evidence": {
+"score": 52.0,
+"reason": "体外与类器官层面的机制证据一致性较好，但缺乏体内与人体验证，因果链未完全闭合"
+},
+"clinical_impact": {
+"score": 22.0,
+"reason": "未评估任何临床终点或干预，短期内对诊疗实践影响有限"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "在 Wnt 靶基因目录中新增 PTK7 这一直接靶点，属机制层面的增量，非临床增量"
+},
+"applicability": {
+"score": 18.0,
+"reason": "仅适用于 APC 突变型 CRC 的临床前研究人群，向患者转化尚远"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未研究任何治疗干预，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:11:40Z"
+}
+},
+"ced586cc38dc": {
+"hash": "449c7ed69b05bcdd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "病毒样颗粒捕获揭示宿主 14-3-3ζ 与 CAP2 在福氏志贺菌入侵中的作用",
+"summary_zh": "研究构建了病毒样颗粒（VLP）捕获系统，用于富集天然递送的福氏志贺菌 T3SS 转位子胞质侧招募的宿主蛋白；蛋白质组学发现 14-3-3ζ 与 CAP2 富集。功能实验显示二者是病原诱导膜皱褶形成与细菌入胞的关键宿主因子，14-3-3ζ 二聚体起分子支架作用，CAP2 定位于膜皱褶并与 14-3-3ζ 协同。该发现属细菌致病机制的基础研究。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对机制结论（14-3-3ζ 与 CAP2 是高效入侵所需宿主因子）表述较清晰，但属临床前基础研究，与临床诊疗决策无直接对应结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "方法学新颖且机制结论明确，但为体外细胞/病原生物学研究，无动物模型或人体数据，对临床实践不具直接影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该研究新增的是志贺菌入侵的分子机制知识，而非相对于现有感染治疗标准的临床证据。",
+"key_points": [
+"改造 VLP 捕获系统富集 T3SS 转位子招募的宿主蛋白，鉴定 14-3-3ζ 与 CAP2",
+"二者为福氏志贺菌诱导膜皱褶与高效入胞所必需的宿主因子",
+"14-3-3ζ 作为分子支架、CAP2 参与肌动蛋白周转，共同促进细菌摄取"
+],
+"limitations": [
+"研究限于体外细胞模型，缺乏动物感染模型或体内验证",
+"摘要未提供定量效应量、样本重复与统计信息",
+"作为宿主因子，尚无干预研究提示其作为治疗靶点的可行性与风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "VLP 捕获结合蛋白质组学与功能验证思路有创新，但摘要未交代重复数、对照与定量方法"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "体外功能实验支持关键宿主因子作用，离临床和体内因果证据仍有距离"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "未涉及抗感染治疗或临床终点，短期对诊疗影响极小"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为志贺菌入侵机制补充新宿主因子，属知识增量而非临床证据增量"
+},
+"applicability": {
+"score": 15.0,
+"reason": "仅限病原生物学研究场景，人群与临床应用不明确"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未评估任何治疗干预，获益风险无法判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:11:40Z"
+}
+},
+"ce8aa19d587e": {
+"hash": "ab258da9846f0fae",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肿瘤学 AI 预测建模可用公开癌症数据集图谱：一项范围综述",
+"summary_zh": "该范围综述按照 Arksey & O'Malley 框架及 PRISMA-ScR 报告规范开展，检索 5 个数据库至 2025 年 11 月，纳入 36 项研究，梳理用于预测预后、治疗反应或癌症风险的公开癌症数据集。结果显示多数为回顾性研究且集中于 SEER、TCIA、TCGA 等北美主要数据库，预后预测占 86%，多模态数据最常见（33%），部分“公开”数据集需注册或机构审批。总体而言，数据集很少包含护理生成或以患者为中心的变量，且地域集中限制外推性。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "综述结论与优先事项表述明确（数据集中在地域集中、缺乏护理相关变量），但属描述性证据图谱，无法给出临床推荐强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "方法学规范（PRISMA-ScR）但为范围综述，仅描述数据生态，无干预或结局效应估计，对临床实践影响有限，主要价值在研究设计与数据治理。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "",
+"key_points": [],
+"limitations": [],
+"evidence_dimensions": {},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:11:40Z"
+}
+},
+"ce738181126c": {
+"hash": "355b6b7420920ecd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "铜绿假单胞菌通过改变乙醛酸循环通量进化出生长与侵袭性增强的表型",
+"summary_zh": "该研究通过适应性进化发现，铜绿假单胞菌 puuE（尿囊素酶）单点突变导致尿囊素蓄积，激活甘油酸途径与嘌呤降解途径，使乙醛酸分流向下游 TCA 循环，从而加快呼吸与代谢速率、提高体内生长和侵袭性，但同时增加抗生素敏感性。作者还在生物膜培养的临床分离株中检测该通路活性，并显示其有助于预测大蜡螟感染模型的毒力。研究属于体外与动物模型的机制性证据，提示代谢可塑性与“体内生长与耐药之间的权衡”。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确报告了突变靶点（puuE）、代谢通路改变、表型后果（生长/侵袭性增强、抗生素敏感性升高）及动物模型验证方向，结果表述具体，但未给出效应量、菌株数和统计细节。",
+"evidence_value_level": "low",
+"evidence_value_score": 36,
+"evidence_value_reason_zh": "属基础微生物学与适应性进化机制研究，虽提出“生长与耐药权衡”这一有转化潜力的假说，但无人类临床结局、无干预验证，且模型为体外/大蜡螟，不能直接支持治疗策略改变。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在机制层面新增了中心碳代谢重塑与抗生素敏感性权衡的证据，相对于抗菌治疗现有临床证据链尚不构成新增循证医学证据，需后续临床分离株与前瞻性验证。",
+"key_points": [
+"puuE 单点突变→尿囊素蓄积→甘油酸途径激活→乙醛酸流量从乙醛酸循环转向下游 TCA 循环。",
+"代谢流重塑带来体内生长与侵袭性增加，但伴随抗生素敏感性升高（适应性代价/权衡）。",
+"生物膜培养临床分离株的通路活性或可作为毒力预测标志（大蜡螟模型），提示代谢靶点干预的探索方向。"
+],
+"limitations": [
+"摘要未提供菌株数量、重复实验设计、统计方法与效应量，无法评估结果稳健性。",
+"证据局限于体外及无脊椎动物感染模型，向人类感染与治疗决策外推受限。",
+"“靶向中心碳代谢以降低毒力与耐药”为机制推论，尚无干预性研究支持。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 58.0,
+"reason": "采用适应性进化+突变定位+通量/通路分析的因果链设计并辅以动物模型，设计逻辑清晰；但摘要未交代重复数、对照设置和统计方法。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "突变—代谢—表型因果链在实验体系中较一致，但仅限单一实验室体系与无脊椎动物模型，且未见独立验证数据。"
+},
+"clinical_impact": {
+"score": 22.0,
+"reason": "无临床终点、无治疗干预，仅间接涉及抗生素敏感性，短期难以影响临床决策。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "相较既有铜绿假单胞菌代谢适应研究，补充了乙醛酸分流重排与耐药权衡的新机制，属知识增量的早期证据。"
+},
+"applicability": {
+"score": 28.0,
+"reason": "研究对象为实验室进化株与部分临床分离株，预测用途基于大蜡螟模型，临床可迁移性尚未建立。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非干预性研究，靶向代谢的获益与风险无法从本材料量化判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:12:20Z"
+}
+},
+"ce6d44509500": {
+"hash": "396441b2bbecb963",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "印度北部三级转诊中心 Leptospira IgM 阳性患者的流行病学、临床与地理特征：回顾性观察研究",
+"summary_zh": "在 AIIMS Rishikesh 纳入 742 份急性发热疑似钩端螺旋体病患者血清，Panbio IgM ELISA 检测 223 份（30.1%）阳性；其中 99 份（44.4%）集中在 8–10 月，病例 97.3% 来自北阿坎德邦（51.6%）与北方邦（45.7%），并列出 Dehradun、Haridwar、Bijnor 等主要来源地。该研究补充了印度北部此前缺乏描述的钩端螺旋体病区域流行病学与季节分布特征。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要给出了样本量、阳性率、季节与地理分布等具体数值，结果报告清晰；但临床特征部分在摘要中被截断，未见完整结果与统计比较。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "单中心回顾性观察，仅用 IgM ELISA 一种血清学指标（无 MAT/PCR 确认），且只纳入被临床怀疑并送检者，存在选择与错分偏倚；价值主要是区域流行病学描述，不改变诊断或治疗标准。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为印度北部钩端螺旋体病提供此前缺失的本地监测数据（季节性与地理聚集），属增量性流行病学证据；但不足以构成新的诊断或治疗推荐依据。",
+"key_points": [
+"742 份疑似样本中 223 份（30.1%）Leptospira IgM 阳性，提示该地区急性发热患者中不可忽视的占比。",
+"明显的季节聚集：8–10 月占阳性病例的 44.4%，其中 2023 年同期 75 例（33.6%）。",
+"病例几乎全部来自北阿坎德邦与北方邦（合计 97.3%），提示需在雨季/收获季加强监测。"
+],
+"limitations": [
+"单中心回顾性设计，仅纳入被临床怀疑并送检的患者，存在选择偏倚与就诊偏倚。",
+"仅用单次 IgM ELISA，无 MAT/PCR 确认，可能出现假阳性/交叉反应导致患病率高估。",
+"摘要中临床特征与实验室数据被截断，且缺乏与其他急性发热病因的对照比较。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "回顾性观察、结构化 CRF 与统一检测方法为优点，但单中心、无对照、无确认试验、仅有描述性分析。"
+},
+"certainty_of_evidence": {
+"score": 42.0,
+"reason": "阳性率、季节与地理分布为直接计数结果，可信度依赖检测方法与样本选择，准确度有限。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "可提高区域诊断意识与经验性考虑，但不评估诊断策略或治疗方案，对临床实践影响间接。"
+},
+"incremental_value": {
+"score": 42.0,
+"reason": "填补印度北部钩端螺旋体病流行病学空白，属区域增量资料而非改变既有共识的证据。"
+},
+"applicability": {
+"score": 36.0,
+"reason": "结果限于印度北部特定转诊人群与当地流行季节，向其他地区外推需谨慎。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "观察性研究不涉及干预，获益风险维度不适用。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:12:20Z"
+}
+},
+"ce341499c9e8": {
+"hash": "88bd6087ea499a61",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "scHLC：探讨单细胞基础模型的参数可压缩性及异构低秩压缩框架",
+"summary_zh": "作者提出 scHLC，一种面向单细胞基础模型的异构低秩压缩框架，结合组件特异的低秩分解、激活感知保留、自适应秩分配与选择性稠密保留，将 scGPT 与 scFoundation 参数压缩至原始量的 24.20% 与 21.28%。在细胞类型注释、多批次整合、药物反应预测、多组学整合与基因扰动预测等任务上，主要指标分别保留至少 94.13% 与 96.50% 的基线表现，部分指标改善；但精细扰动响应与药物特异性信号对降秩更敏感。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出压缩比例、评估任务范围、主要指标保留率与敏感性差异，结果描述具体；但未列出具体数据集、基线名单与置信区间。",
+"evidence_value_level": "low",
+"evidence_value_score": 27,
+"evidence_value_reason_zh": "属计算方法学研究，验证限于基准数据集上的性能保留，不涉及生物学验证或临床结局，对临床实践无直接影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "提供的是模型压缩与部署效率的技术证据，不构成任何临床或指南层面的循证医学证据。",
+"key_points": [
+"scHLC 通过组件特异低秩分解+自适应秩分配，将 scGPT/scFoundation 压缩至约 21–24% 参数量。",
+"多个下游任务主要指标保留 ≥94.13%（scGPT）与 ≥96.50%（scFoundation），个别指标略有提升。",
+"精细扰动响应与药物特异性信号对降秩更敏感，提示压缩需按任务权衡。"
+],
+"limitations": [
+"仅基于基准数据集性能比较，缺乏外部独立数据集与生物学/临床终点验证。",
+"摘要未报告统计不确定性、重复实验次数与计算成本量化，性能保留的稳健性未知。",
+"对药物反应等任务的“保留率”不等同于临床预测可靠性，不能外推至临床用药决策。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 54.0,
+"reason": "有明确的压缩框架设计与多任务对照评估（与既有压缩基线比较），但缺少置信区间、消融与外部验证细节。"
+},
+"certainty_of_evidence": {
+"score": 44.0,
+"reason": "结果来自计算基准测试，可复现性依赖代码与数据，但摘要未给出不确定度与独立复现证据。"
+},
+"clinical_impact": {
+"score": 14.0,
+"reason": "属模型效率与部署工具，无临床功能或治疗相关终点。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "相较现有压缩方法提供组件特异策略并揭示结构化参数冗余，属方法学增量。"
+},
+"applicability": {
+"score": 22.0,
+"reason": "适用于单细胞基础模型轻量化部署，与临床诊疗路径无直接衔接。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非干预性计算研究，不涉及受试者获益风险，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:12:20Z"
+}
+},
+"ce216456a014": {
+"hash": "4c3f41821fa2423d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "委内瑞拉巴里纳斯州委内瑞拉出血热的流行病学特征",
+"summary_zh": "基于 2017–2024 年国家监测系统中巴里纳斯、阿普雷与波图格萨三州的标准化病例报告表，480 例疑似病例中 72 例（15.0%）实验室确诊为 Guanarito 病毒（GTOV）感染。确诊病例多为从事农业或服务业的男性，46–90 岁占比最高，呈 9 月至次年 1 月的明显季节性，以头痛、出血、咽痛、腹泻为主要表现，并在头痛、肌痛、咽痛、出血与腹痛等方面与当地流行虫媒病毒感染存在差异。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要给出明确样本量、确诊率、人群分布、季节区间与症状对比，结果具体；但结束时症状比较部分被截断，且未见统计效应量与置信区间。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "为基于国家监测系统的 8 年回顾性描述性分析，能细化地方性出血热的临床与季节画像，但无对照设计、无实验室变量完整报告，对诊断与治疗标准的影响有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在既有对 GTOV 的有限认识基础上补充了 8 年个体级监测数据与临床特征鉴别线索，属区域增量证据；但不足以支撑新的诊断标准或治疗推荐。",
+"key_points": [
+"480 例疑似病例中 72 例（15.0%）确诊 GTOV，病例以农业/服务业男性及 46–90 岁人群为主。",
+"明显季节性：病例主要集中在 9 月至 1 月。",
+"GTOV 与当地虫媒病毒相比更突出头痛、肌痛、咽痛、出血与腹痛，可能有助于早期临床鉴别。"
+],
+"limitations": [
+"依赖国家监测系统常规上报数据，存在报告不完整、病例发现偏倚与确诊率受检测可及性影响。",
+"纯描述性回顾分析，缺乏对照与多因素校正，症状关联不能视为独立判别效应。",
+"摘要末尾截断，实验室与结局（如病死率）信息不完整。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "使用 8 年标准化病例报告表与实验室确诊分层，时间与空间覆盖较好；但为被动监测、描述性分析，缺对照与偏倚控制。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "计数类结果直接可靠度尚可，但确诊率受检测可及性与上报完整性影响，临床比较无统计推断。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "有助于流行区临床医生提高对 GTOV 的怀疑与鉴别意识，但不改变确诊流程或治疗推荐。"
+},
+"incremental_value": {
+"score": 44.0,
+"reason": "长期、个体级监测数据弥补了 GTOV 流行病学与临床画像的空白，具区域增量价值。"
+},
+"applicability": {
+"score": 26.0,
+"reason": "仅适用于委内瑞拉西部平原本地流行区与相应季节，其他地区外推性差。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "观察性监测研究，不涉及干预，获益风险维度不适用。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:12:20Z"
+}
+},
+"ce156e154284": {
+"hash": "a5d6562cbf05aad8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "标准模型假设能否真实反映南非女性性工作者中的HIV传播动态？基于南非数据的建模分析",
+"summary_zh": "该研究使用南非Thembisa模型，比较6种情景（FSW年龄/从业时长恒定 vs. 递增；客户向FSW传播风险恒定 vs. 流行早期指数下降/选择校正下降），并校准至一般人群与性工作者专项调查的HIV流行率数据。结果显示，允许FSW特征与传播风险随时间变化的情景与外部数据吻合最好，最接近2019年全国性工作者调查的HIV发病率4.6/100人年、流行率62.1%、病毒抑制率58.9%，且产生的发病率比与东部和南部非洲区域估计更一致。相反，假设FSW特征与传播风险恒定的情景会高估发病率、低估流行率与病毒抑制率。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要给出明确的研究问题、6种情景设计、校准数据来源与主要结论（哪些假设拟合更好、偏差方向），结果表述清晰；但作为建模研究，其结论是模型假设层面的，而非临床疗效结论。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "属方法学建模分析，采用多情景比较并以外部独立调查（2019年全国性工作者调查）做验证，可量化常见简化假设带来的偏倚方向与幅度；但为单一国家模型，结果依赖模型结构与校准假设，不直接产出治疗或预防干预的疗效证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对既有HIV建模文献，它新增了关于关键人群建模假设偏倚的定量证据，对项目规划与模型解读有价值；但它不提供新的临床疗效/干预证据，因此不构成相对于标准治疗的新增循证医学证据。",
+"key_points": [
+"同时放宽FSW年龄/从业时长与客户传播风险的时间变化假设，模型与外部调查数据吻合最佳。",
+"恒定假设情景系统性高估HIV发病率、低估流行率与病毒抑制率，提示既有模型可能高估性工作者对传播的贡献。",
+"结果为建模方法学与针对性项目优先级的推断提供校准参考，而非临床干预结论。"
+],
+"limitations": [
+"单一国家（南非）模型，结论向其他流行情境或地区外推需重新校准。",
+"情景拟合优度依赖所获调查数据质量与模型结构选择，无随机化或试验验证。",
+"摘要未提供参数不确定性与敏感性分析的完整细节，无法评估结论稳健性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 66.0,
+"reason": "多情景对照、多重外部队列/调查校准并以独立调查结果做对比，设计合理；但为确定性建模，摘要未展示不确定性区间与敏感性分析细节。"
+},
+"certainty_of_evidence": {
+"score": 58.0,
+"reason": "模型结果与独立全国性工作者调查（发病率、流行率、病毒抑制率）及区域估计方向一致，但证据确定性受建模假设与校准选择限制。"
+},
+"clinical_impact": {
+"score": 42.0,
+"reason": "不直接改变诊疗，但可能影响关键人群项目优先级判断与对既有模型估计的解读。"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "对已广泛使用的简化假设给出量化偏倚评估，属对现有建模证据的实质修正。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "结果直接适用于南非及类似撒哈拉以南非洲高流行情境的FSW相关建模与项目规划，外推至其他地区需本地校准。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究不含干预措施，无受益/风险可直接评估；潜在风险仅为基于有偏模型进行资源配置决策。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:12:34Z"
+}
+},
+"ced615622526": {
+"hash": "f6d222da99bf32a2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "整合HPV基因组状态与Immunoscore用于HPV相关口咽癌的风险分层",
+"summary_zh": "该条目仅为期刊在线发表题名（npj Precision Oncology），提示研究方向为将HPV基因组状态与免疫评分（Immunoscore）联合用于HPV相关口咽癌的风险分层。输入信息未包含摘要、研究设计、样本量或结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名，无摘要、研究设计、样本与结果信息，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "除题名外无任何可评估内容，无法判断为回顾性队列、前瞻性验证还是方法学开发，也无效应量或验证结果，不能作为证据使用。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示可能的生物标志物风险分层主题，但无结果可核对，无法确认是否在现有HPV相关口咽癌分期/降阶梯证据之外提供新增证据。",
+"key_points": [
+"仅有题名信息，无法提取研究对象、样本量、终点或结果。",
+"主题为HPV相关口咽癌的分子＋免疫联合风险分层，属潜在预后标志物方向。",
+"需获取完整摘要或全文后再做证据分级。"
+],
+"limitations": [
+"输入信息仅有题名，无摘要与结果，无法进行方法学质量评估。",
+"无法确认研究类型（回顾性/前瞻性/队列/建模）与验证人群。",
+"不得据此推断临床效用或指南影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与设计信息，方法学质量未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果与终点描述，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断相较既有HPV相关口咽癌预后证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "人群、分期与检测可及性信息均缺失。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预或检测效用数据，获益风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:12:34Z"
+}
+},
+"ce422d02456f": {
+"hash": "59e21e1eb203f44f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "PTEN乳酸化修饰损害其抑癌功能并促进结直肠癌进展",
+"summary_zh": "该简报称，肿瘤糖酵解产生的乳酸驱动KAT8介导的PTEN第6位赖氨酸（K6）乳酸化，从而释放NF-κB与AKT信号并促进结直肠癌进展；一种阻断该修饰的多肽可恢复PTEN活性并抑制肿瘤生长。输入内容为研究亮点式短描述，未含完整摘要、模型与定量结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "机制主线（乳酸—KAT8—PTEN K6乳酸化—NF-κB/AKT—肿瘤生长）与干预方向（阻断多肽）表述清晰，但缺少实验体系、样本量、效应量等支撑细节，结论强度受限。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属临床前基础机制研究，提示新的可干预节点，但无临床或转化终点结果，且输入仅为简报式描述而非完整摘要，距离影响实践仍有较大距离。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在基础生物学层面可能新增翻译后修饰机制的证据，但对结直肠癌标准治疗的循证医学证据尚无增益；且缺少可见的定量结果与同行评议全文细节，无法确认为实质性新增证据。",
+"key_points": [
+"提出PTEN K6乳酸化作为肿瘤代谢与抑癌功能失活之间的新联系节点。",
+"阻断该修饰的多肽在小鼠/实验模型中恢复PTEN活性并抑制肿瘤生长。",
+"属临床前机制发现，尚不能支持任何人体应用或疗效推断。"
+],
+"limitations": [
+"输入为研究亮点摘要，缺少实验设计、样本量、效应量与统计信息。",
+"结果限于临床前体系，未提供药代、毒性或人体试验数据。",
+"尚需独立重复验证与同行评议全文核对，不能作为临床决策依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "仅有简报式描述，未见实验设计、对照、重复与统计细节，无法评价。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "机制链条与干预效应声称明确，但缺乏可见的定量数据与独立验证。"
+},
+"clinical_impact": {
+"score": 18.0,
+"reason": "临床前发现，无人体终点，短期内难以影响结直肠癌诊疗实践。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "PTEN乳酸化修饰属相对新颖的调控机制，可能为后续靶向研究提供线索。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "仅限实验模型，尚未确立适用人群、给药方案与可及性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "阻断多肽处于前临床阶段，无人体安全性与风险数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:12:34Z"
 }
 }
 }
