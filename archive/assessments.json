@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T19:33:19Z",
+"updated_at": "2026-12-21T19:42:02Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1434,58 +1434,58 @@
 }
 },
 "ce6c017ca6a1": {
-"hash": "380aa8e82bdafd7f",
+"hash": "9347eafe64420d61",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ALCHEMIST 治疗试验（Chemo-IO [ACCIO]）：在非小细胞肺癌常规化疗基础上联合免疫治疗（pembrolizumab）",
-"summary_zh": "NCI 登记的 III 期 ALCHEMIST 治疗试验，计划入组 1210 例术后（IIA、IIB、IIIA、IIIB 期）非小细胞肺癌患者，测试在常规化疗基础上加用 pembrolizumab 是否能提高生存。条目仅有注册信息，无结果；登记干预字段未逐一列明 pembrolizumab 与具体化疗方案组合。",
+"title_zh": "ALCHEMIST治疗试验：在非小细胞肺癌常规化疗基础上加用免疫治疗（Chemo-IO [ACCIO]）",
+"summary_zh": "III期ALCHEMIST治疗试验，计划纳入1210例已手术切除的IIA-IIIB期非小细胞肺癌，评估在常规化疗基础上加用pembrolizumab的疗效。当前Recruiting且无结果、未列主要结局，尚不能判断辅助免疫治疗的增量获益。",
 "clarity_level": "pending",
-"clarity_reason_zh": "为注册记录，处于招募状态，无结果与主要终点条目，无法判断该联合策略的疗效与安全性。",
+"clarity_reason_zh": "仅注册信息，无结果和主要结局，无法明确pembrolizumab联合化疗是否改善生存。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 16,
-"evidence_value_reason_zh": "无结果数据；虽为 NCI 主导、大样本、随机 III 期研究，设计价值较高，但当前不能作为疗效或指南证据。",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "为大规模III期研究，设计具潜在价值，但当前无结果，不能作为新增循证证据。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "术后辅助阶段化疗联合免疫检查点抑制剂在 II–III 期 NSCLC 属尚有争议的证据空白，本试验有潜在增量，但无结果无法确认。",
+"new_evidence_reason_zh": "试验若完成可能新增术后NSCLC辅助免疫治疗证据，但目前无结果，增量证据尚不存在。",
 "key_points": [
-"III 期、随机、NCI 主导的 ALCHEMIST 平台治疗试验，计划入组 1210 例。",
-"人群为术后 IIA/IIB/IIIA/IIIB 期非小细胞肺癌（含鳞癌与非鳞癌）。",
-"评价常规化疗加用 pembrolizumab 是否改善生存；当前无结果。"
+"III期、计划1210例，针对术后IIA-IIIB期NSCLC",
+"比较pembrolizumab联合常规化疗与常规化疗",
+"当前无结果、主要结局未列"
 ],
 "limitations": [
-"仅注册信息，无主要终点定义、事件数与随访时长。",
-"登记干预字段列出的是化疗药与检查项目，未见 pembrolizumab 条目，分组细节需以完整方案核验。",
-"无结果数据，无法判断疗效、毒性与适用亚组。"
+"仅注册信息，无疗效或安全性结果",
+"主要结局未列出",
+"注册摘要未提供随机化、盲法和统计分析细节"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": null,
-"reason": "注册信息未体现随机化方式、分层因素（分期/PD-L1/组织学）、终点定义与中期分析计划，无法评分。"
+"score": 65.0,
+"reason": "III期、计划样本量较大且为治疗性对照研究，但注册摘要未充分说明随机化、盲法及分析计划，且无结果。"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "尚无结果，证据确定性未知。"
+"reason": "无结果，证据确定性未知。"
 },
 "clinical_impact": {
 "score": null,
-"reason": "辅助免疫治疗在术后 NSCLC 的增益尚待结果确认，对实践影响未知。"
+"reason": "无结果，无法判断对术后NSCLC辅助治疗实践的影响。"
 },
 "incremental_value": {
-"score": 40.0,
-"reason": "围手术期免疫治疗在 II–III 期 NSCLC 存在证据空白且已有其他随机试验布局，本试验为大型平台式 III 期，潜在增量较高但未验证。"
+"score": null,
+"reason": "尚无结果，相较现有围手术期免疫治疗证据的增量未知。"
 },
 "applicability": {
-"score": 60.0,
-"reason": "III 期随机研究与社区/学术临床常见人群接轨（IIA–IIIB 期术后、鳞癌与非鳞癌均纳入），但纳入排除标准与全球中心分布未列出。"
+"score": 75.0,
+"reason": "研究人群为术后IIA-IIIB期NSCLC，干预和对照较明确，适用性需结果验证。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无免疫相关不良事件与化疗毒性数据，获益风险无法评估。"
+"reason": "无疗效和安全性数据，获益风险无法判断。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T13:23:38Z"
+"assessed_at": "2026-12-21T19:41:57Z"
 }
 },
 "ce64be235894": {
@@ -5732,31 +5732,58 @@
 }
 },
 "ce5e6180f5ef": {
-"hash": "df8e68b30e124905",
+"hash": "ddc3e476bc29287b",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "CSL300（Clazakizumab）在维持性透析的终末期肾病患者中的剂量探索与心血管结局研究（POSIBIL6ESKD）",
-"summary_zh": "CSL Behring 申办的 IIb/III 期两阶段、随机双盲安慰剂对照研究，计划入组约 3110 例伴全身炎症且合并 ASCVD 或糖尿病的透析依赖 ESKD 患者。第一部分为剂量探索，第二部分评估 CSL300 对心血管结局与安全性的影响。目前招募中，无结果公开。",
+"title_zh": "CSL300（Clazakizumab）在透析终末期肾病患者中的剂量探索与心血管结局联合研究（POSIBIL6ESKD）",
+"summary_zh": "两阶段IIb/III期随机、双盲、安慰剂对照研究，计划纳入3110例维持透析的终末期肾病伴系统性炎症且合并ASCVD或糖尿病者，评估CSL300（clazakizumab）的剂量及心血管结局。当前Recruiting且无结果、未列主要结局，尚无法判断心血管获益与风险。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有注册信息，has_results=false，主要终点与随访时间未列出；心血管结局试验的结论必须依赖完整结果，不能由注册设计推断。",
+"clarity_reason_zh": "仅注册信息，无结果和主要结局，无法明确CSL300对心血管结局的疗效与安全性。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 15,
-"evidence_value_reason_zh": "尚无可评疗效或安全性数据；但样本量大（约 3110 例）、采用硬终点（心血管结局）设计，若阳性可能填补透析人群抗炎治疗的证据空白。",
+"evidence_value_score": 23,
+"evidence_value_reason_zh": "研究设计明确为随机双盲安慰剂对照且样本量大，但当前无结果，不能作为新增循证证据。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "目前不新增证据；此前抗 IL-6 通路在透析人群的 CV 结局证据有限且既往研究有安全性顾虑，本试验结果将是关键。",
+"new_evidence_reason_zh": "该研究未来可能提供ESKD系统性炎症人群抗IL-6治疗的心血管结局证据，但目前尚无结果。",
 "key_points": [
-"IIb/III 期合并设计，约 3110 例透析依赖 ESKD 且伴全身炎症患者。",
-"目标终点为心血管结局与安全性，含剂量探索阶段。",
-"注册状态为招募中，无结果数据。"
+"IIb/III期联合设计、计划3110例，随机双盲安慰剂对照",
+"人群为维持透析的ESKD伴系统性炎症，且合并ASCVD或糖尿病",
+"当前无结果、主要结局未列"
 ],
 "limitations": [
-"仅注册信息，无主要终点定义、随访时长与统计分析计划细节。",
-"ESKD 透析人群为高风险亚组，结果向其他慢性肾病或一般人群的外推性有限。",
-"抗 IL-6 通路干预的血栓、感染等安全性信号需等待完整数据验证。"
+"仅注册信息，无疗效或安全性结果",
+"主要结局未列出",
+"剂量探索阶段与III期心血管结局阶段的具体衔接和统计分析细节未在摘要中说明"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 75.0,
+"reason": "明确为随机、双盲、安慰剂对照的IIb/III期联合研究，计划样本量大，方法学设计较强，但无结果且细节有限。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断对透析ESKD患者心血管风险管理的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无结果，相较现有ESKD抗炎治疗证据的增量未知。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "目标人群和干预明确，但需结果验证在透析ESKD伴系统性炎症人群中的适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效和安全性数据，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T13:21:45Z"
+"assessed_at": "2026-12-21T19:41:57Z"
 }
 },
 "ce48cc5f84a1": {
@@ -15590,58 +15617,58 @@
 }
 },
 "ce6016b8608c": {
-"hash": "adcebe7f3ca75911",
+"hash": "fa9f021774f9516b",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "在标准化疗（紫杉醇、环磷酰胺、阿霉素）基础上加用 Durvalumab 治疗 II–III 期乳腺癌",
-"summary_zh": "这是一项由 NCI 发起的 III 期随机试验，计划入组 3680 例 MammaPrint High 2 Risk（MP2）、激素受体阳性、HER2 阴性的 II–III 期乳腺癌患者。该试验比较在常规化疗基础上加用 Durvalumab 与单纯常规化疗的疗效。登记状态为 Recruiting，尚无结果。",
+"title_zh": "在II-III期乳腺癌常规化疗（紫杉醇、环磷酰胺、多柔比星）基础上加用MEDI4736（Durvalumab）",
+"summary_zh": "III期NCI研究，计划纳入3680例MammaPrint High 2 Risk（MP2）、II-III期激素受体阳性/HER2阴性乳腺癌，比较durvalumab联合常规化疗与单纯常规化疗。当前Recruiting且无结果、未列主要结局，无法判断加入免疫治疗能否降低复发。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有注册信息与研究背景说明，尚无疗效或安全性结果。",
+"clarity_reason_zh": "仅注册信息，无结果和主要结局，无法明确durvalumab联合化疗的疗效。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 14,
-"evidence_value_reason_zh": "属于大型 III 期随机试验注册，设计有一定价值，但当前无任何结果可供评估。",
+"evidence_value_score": 23,
+"evidence_value_reason_zh": "为大规模III期研究且人群定义较明确，但当前无结果，不能作为循证结论。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "在 HR+/HER2- 乳腺癌中，免疫检查点抑制剂联合化疗能否获益仍存争议；该研究若获得阳性结果，可能新增证据，但结果尚不确定。",
+"new_evidence_reason_zh": "试验未来可能提供MP2高危HR+/HER2-乳腺癌免疫联合化疗证据，但目前尚无结果。",
 "key_points": [
-"III 期、3680 例 MP2 高复发风险 HR+/HER2- II–III 期乳腺癌",
-"干预为常规化疗±Durvalumab，针对 MP2 分子风险特征进行富集",
-"登记状态 Recruiting，尚无结果"
+"III期、计划3680例，针对MP2高危II-III期HR+/HER2-乳腺癌",
+"比较durvalumab联合常规化疗与单纯常规化疗",
+"当前无结果、主要结局未列"
 ],
 "limitations": [
-"仅有注册信息，无结果",
-"基于 MammaPrint 富集选择人群，结果外推至未检测 MammaPrint 者需谨慎",
-"主要终点与免疫相关不良事件监测细节未在本文呈现"
+"仅注册信息，无疗效或安全性结果",
+"主要结局未列出",
+"注册摘要未提供随机化、盲法和统计分析细节"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": null,
-"reason": "注册信息显示为大型随机 III 期设计，但盲法（通常为开放标签）、终点定义与统计细节未呈现，无法评分"
+"score": 65.0,
+"reason": "III期、计划样本量大且人群定义明确，但注册摘要缺少随机化、盲法和分析细节，且无结果。"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "无结果数据，证据确定性未知"
+"reason": "无结果，证据确定性未知。"
 },
 "clinical_impact": {
 "score": null,
-"reason": "若显示免疫联合获益，可能影响高危 HR+/HER2- 乳腺癌辅助/新辅助策略，但目前尚不可判断"
+"reason": "无结果，无法判断对HR+/HER2-乳腺癌辅助治疗实践的影响。"
 },
 "incremental_value": {
 "score": null,
-"reason": "针对 MP2 分子风险富集人群的免疫联合策略尚待验证，增量价值未知"
+"reason": "尚无结果，相较现有化疗及免疫治疗证据的增量未知。"
 },
 "applicability": {
-"score": null,
-"reason": "需 MammaPrint 检测，适用人群依赖该检测的可及性，且入排标准未完整呈现"
+"score": 75.0,
+"reason": "人群为MP2高危II-III期HR+/HER2-乳腺癌，干预和对照较明确，但需结果验证。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "免疫相关毒性与获益平衡未知"
+"reason": "无疗效和安全性数据，获益风险无法判断。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-18T13:22:00Z"
+"assessed_at": "2026-12-21T19:41:57Z"
 }
 },
 "ce5dea5fc779": {
@@ -33067,6 +33094,336 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T19:33:19Z"
+}
+},
+"ce815e8f511b": {
+"hash": "90c8b2de03935d5e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Vesleteplirsen（SRP-5051）在适合外显子51跳跃治疗的Duchenne肌营养不良患者中的两部分研究：A部分剂量确定、B部分剂量扩展",
+"summary_zh": "这是一项由企业申办的II期、两部分（A部分多剂量递增确定最大耐受剂量，B部分在选定剂量下扩展）研究，共入组66例，登记状态为因安全性数据审阅后终止。已登记结果：A部分4、10、20、30 mg/kg组出现TEAE的例数分别为2、3、5、7例；B部分第28周Western Blot肌肉活检dystrophin蛋白较基线百分比变化为1.15%（750/850 mg组）与2.94%（1250/1350 mg组），p=0.0002。活检为开放肌肉/皮肤活检，研究因安全性终止，故疗效/获益-风险结论不成立。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "登记中给出了主要终点数值（TEAE例数、dystrophin百分比变化及p值），方向明确；但样本量小、剂量分组与终点定义只部分披露，且研究终止，无法确定剂量-获益-风险结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "这是早期II期、小样本、开放活检的生物标志物研究；虽然dystrophin升高达到统计学显著，但绝对增幅很小（约1–3%变化幅度），且研究因安全性审阅而终止，提示获益-风险尚不成立。可提供剂量相关安全信号与生物标志物剂量-反应线索，但不具备改变DMD外显子51跳跃治疗实践的证据力。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对于已存在的外显子51跳跃药物（如eteplirsen等），本研究新增了新一代PPMO的剂量-暴露-生物标志物和安全性信息，但研究终止、活检终点替代表型终点、样本有限，只构成探索性数据，未形成可新增的临床证据。",
+"key_points": [
+"A部分4–30 mg/kg各剂量组TEAE例数呈剂量递增趋势（2/3/5/7例），研究因安全性数据审阅后终止",
+"B部分第28周dystrophin蛋白较基线百分比变化：低剂量1.15% vs 高剂量2.94%（p=0.0002）",
+"dystrophin为替代/生物标志物终点，未提供肌功能等临床功能结局"
+],
+"limitations": [
+"登记仅提供终点数值，未提供完整安全性剖面（具体SAE类型、器官毒性）、置信区间与统计方法",
+"开放肌肉/皮肤活检为侵入性且活检部位/取材差异影响dystrophin定量",
+"研究终止，剂量选择与B部分对照设计细节未充分披露，无法评估获益-风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "II期、样本66例、剂量分组与开放活检；随机化/盲法与对照细节在登记中未充分说明，且研究提前终止。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "研究因安全性终止，主要终点为替代生物标志物，统计显著不等于临床获益确定。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "仅提供剂量探索与安全信号，无肌功能/临床结局，无法影响当前DMD外显子51跳跃治疗选择。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "为新一代PPMO提供剂量-生物标志物与安全线索，但绝对值增幅小、计划中止，增量有限。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用人群限于外显子51跳跃可治疗的DMD患者，且终止状态限制临床可推广性。"
+},
+"benefit_risk": {
+"score": 25.0,
+"reason": "TEAE随剂量增加且因安全性终止，dystrophin提升有限，获益-风险偏不利。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:41:22Z"
+}
+},
+"ce4bc9663cff": {
+"hash": "254cb253a2316dbd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "原发性甲状旁腺功能亢进术前甲状旁腺腺瘤定位：Tc99m-MIBI SPECT/CT 与 F18-胆碱 PET/CT 一线策略的随机比较试验",
+"summary_zh": "法国Centre François Baclesse申办的III期随机比较研究，入组59例，已完成，比较Tc99m-sestaMIBI SPECT/CT（TEMP-TDM）与F18-胆碱PET/CT作为一线定位影像对手术决策是否恰当的引导比例。登记结果显示两组主要终点例数分别为14例与23例（F18-胆碱PET/CT组更多）。未报告两组的百分比、效应量、置信区间或p值，样本量亦较小。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点方向（F18-胆碱PET/CT引导恰当手术的比例更高）可读，但登记中只给出原始例数，缺少各组分母、比例、效应量与统计学检验，明确性受限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "属III期随机对照比较，直接针对临床决策终点（手术是否恰当）而非仅诊断准确率，具有实践相关性；但登记样本量仅59例，且缺乏完整统计学与成本-效果数据，目前仅为增量/验证性证据，需完整全文才能判断是否能替代MIBI显像。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在甲状旁腺腺瘤术前定位中，F18-胆碱PET/CT作为一线策略与MIBI SPECT/CT的头对头随机比较数据相对有限，本研究新增了以“引导恰当手术比例”为终点的随机比较证据，可补充现有以诊断准确率为主的证据。",
+"key_points": [
+"III期随机比较，59例，比较MIBI SPECT/CT与F18-胆碱PET/CT作为一线定位策略",
+"主要终点为一线影像引导“明智手术”的患者比例，登记例数14 vs 23，倾向F18-胆碱PET/CT",
+"研究者假设为PET/CT减少不必要的有创手术决策，并可抵消其较高检查成本"
+],
+"limitations": [
+"注册结果仅给出例数，未提供分母、比例、效应量与置信区间",
+"样本量59例，事件数有限，精度与亚组分析受限",
+"成本-效果与并发症相关假设未在登记结果中提供数据支持"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "III期随机对照设计并以临床决策为终点，但样本量小（n=59），盲法与判定的独立性在登记信息中未说明。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "结果仅以未标注分母的例数呈现，无有效区间估计或p值，统计不确定性大。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "终点直接对应手术决策恰当性，若成立可影响术前定位路径选择。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "新增一线策略头对头随机比较数据，补充以诊断准确率为主的既有文献。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "适用于原发性甲状旁腺功能亢进第一次术前定位的成年患者，与常见临床路径一致；但PET/CT可及性与成本影响推广。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "以影像定位减少不必要手术为潜在获益，PET/CT主要为辐射与费用负担；登记未报告安全性/并发症数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:41:22Z"
+}
+},
+"ce1c0683628a": {
+"hash": "fff32c2ca033e8ae",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "人源化抗体GSK1070806治疗中重度克罗恩病的临床试验",
+"summary_zh": "伯明翰大学申办的I/II期随机、安慰剂对照试验，原计划30–36例，实际仅入组5例即完成；因招募困难、研究人群由中重度改为轻度、随访期受COVID-19影响而不固定。登记结果主要为安全性与实验室血液学指标（如单核细胞、中性粒细胞计数），未报告任何疗效终点。作者自述因样本量与人群性质偏离设计，无法评估疗效。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有安全性与血液学数值，缺少疗效终点、比较统计与完整安全性解释；且实际入组5例与设计严重不符，无法形成明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "样本量（5例，计划36例）、人群（轻度vs计划中重度）与随访安排均严重偏离方案，研究不具备检验效能，不能对GSK1070806在克罗恩病中的疗效或安全性给出可解释结论，仅可作为假设生成线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "研究未提供可评价的疗效数据，安全性数据来自极少数且在人群与病程上偏离设计，无法作为新增循证证据用于临床决策或指南参考。",
+"key_points": [
+"原计划30–36例中重度克罗恩病，实际仅入组5例即完成，疗效无法评估",
+"登记结果仅为安全性与血液学实验室指标（单核细胞、中性粒细胞等），无疗效终点",
+"因招募不足、COVID-19导致随访期不固定，研究人群由中重度改为轻度"
+],
+"limitations": [
+"入组5/36例且人群改为轻度，外部效度与统计效能均丧失",
+"缺乏疗效终点与比较性统计分析",
+"随访期不固定，安全性判断亦受限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "随机安慰剂对照设计本身合理，但实际入组5例、人群与随访偏离方案，方法学执行严重受限。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "无疗效数据，安全性数据仅来自极少数受试者，证据确定性极低。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "不提供可用于克罗恩病治疗决策的信息。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅提示抗IL-18通路抗体在该人群中的可行性与初步耐受性线索，未回答临床问题。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "受试者为轻度而非中重度，与当前拟适用人群不符。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "样本量与数据报告不足以评估获益-风险平衡，无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:41:22Z"
+}
+},
+"ced1b1be4dc0": {
+"hash": "c687b97573fbbd8c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA发布儿科药物研发统计方法学（成人数据外推）指南草案",
+"summary_zh": "Endpoints News报道，FDA发布指南草案，说明企业可如何使用某些统计学方法将成人试验信息外推至儿科药物研发。报道为简讯式二手信息，未给出具体统计方法、适用条件或推荐条款。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报道明确其为“指南草案”及主题（成人数据向儿科外推的统计方法），但未提供具体方法学内容与推荐强度，推荐明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "这是监管方法学指南草案的新闻报道，属政策/方法学文件而非临床研究数据，不新增治疗性循证证据；对研发设计与统计策略有间接影响，但需以FDA官方草案全文为准。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条目为新闻稿式监管动态报道，未提供任何原始试验数据或系统评价结果，不属于新增临床循证证据。",
+"key_points": [
+"FDA就成人数据向儿科药物研发外推的部分统计方法发布指南草案",
+"内容属方法学/监管政策层面，不涉及具体药物疗效结果",
+"报道未披露具体统计方法细节与实施建议"
+],
+"limitations": [
+"仅为二手新闻报道，未链接指南草案全文与征求意见时限",
+"未描述具体统计方法（如贝叶斯外推、对照借用）及其证据要求",
+"不能作为治疗决策或处方依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "报道未提供指南草案的具体方法学内容与证据分级体系，无法评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无原始研究或系统评价数据，证据确定性不适用/未知。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "不直接改变临床诊疗，仅可能影响儿科药物研发与申报的统计设计。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "对儿科外推统计方法提供监管方向信号，但需以官方指南草案全文核实增量。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "适用于进行儿科药物研发的申办方与统计人员，对临床一线适用性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "报道未涉及任何干预的获益-风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:41:22Z"
+}
+},
+"cee92890e76b": {
+"hash": "a6924ce26c4824ca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "儿童和青少年急性淋巴细胞白血病的异基因干细胞移植（ALL SCTped 2012 FORUM）",
+"summary_zh": "多国多中心前瞻性II/III期研究，计划纳入1800例完全形态学缓解且有异基因造血干细胞移植指征的儿童青少年ALL，按移植方式分层并评估含VP16、TBI、噻替派、曲奥舒凡、氟达拉滨、白消安等清髓预处理方案。当前为Active Not Recruiting但无结果、未列主要结局，无法判断疗效或安全性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，未公布结果且未列出主要结局，无法形成明确的疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "研究规模大且针对儿科ALL移植预处理优化，但注册页无结果和主要结局，不能作为循证结论使用。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究未来若完成可能提供新证据，但目前尚无结果，未新增可评价的循证证据。",
+"key_points": [
+"II/III期、计划1800例，针对儿童青少年ALL异基因HSCT的清髓预处理",
+"干预涉及多种预处理药物，按移植方式分层",
+"当前无结果且主要结局未列，结论待定"
+],
+"limitations": [
+"仅注册信息，无疗效或安全性结果",
+"主要结局未列出",
+"随机化、盲法及统计分析细节未在摘要中充分说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "设计为多国多中心前瞻性II/III期且样本量大，但注册摘要未提供随机化、盲法、对照和分析细节，且无结果。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果，无法评估疗效或安全性证据的确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断对儿科ALL移植预处理实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无结果，相较现有证据的增量价值未知。"
+},
+"applicability": {
+"score": 75.0,
+"reason": "目标人群和干预较清晰，针对儿童青少年ALL异基因HSCT预处理，但需结果验证适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效和安全性数据，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:41:57Z"
+}
+},
+"ce4ac00aea8e": {
+"hash": "32dc166ab1840e5a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "一项评估3药联合方案治疗疟疾是否与2药联合方案同样有效、安全且可耐受的研究",
+"summary_zh": "该III期开放标签随机对照非劣效性试验计划纳入1680例无并发症恶性疟患者，比较固定剂量三药联合青蒿素类复方（ALAQ）与标准两药ACT（AL、ASAQ）的疗效、安全性和耐受性。目前登记状态为招募中，尚无结果，主要终点与样本量细节未在摘要中给出。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有ClinicalTrials.gov注册信息且has_results=false，主要结局未列出，无法判断疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "目前仅为在招募的III期试验注册记录，无任何结果数据或可核验的疗效/安全性信息，不能作为循证结论使用。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "研究设计若完成，可能为三药联合TACT对比标准ACT提供增量证据，但当前无结果，尚不能确认是否新增循证证据。",
+"key_points": [
+"III期、开放标签、随机、对照、非劣效性设计，计划样本量1680例。",
+"比较固定剂量三药联合ALAQ与AL、ASAQ治疗无并发症恶性疟。",
+"当前为招募中注册信息，无结果发表，主要终点未列出。"
+],
+"limitations": [
+"仅有注册信息，无结果数据，无法评估疗效、安全性或非劣效性是否成立。",
+"摘要未提供主要终点、非劣效界值、盲法/分配隐藏及分析集等关键方法学细节。",
+"开放标签设计可能影响主观结局或耐受性评价，需待全文验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅知开放标签随机对照非劣效设计及样本量，缺少分配隐藏、非劣效界值、分析集等细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无疗效或安全性结果，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "研究问题具潜在增量价值，但无结果，无法确认相较现有ACT证据的增量。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "针对无并发症恶性疟的标准ACT场景，适用人群明确；但研究地点、耐药背景和单剂量伯氨喹使用差异未在摘要中说明，适用性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性和耐受性结果，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:42:02Z"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T19:30:21Z",
+ "updated_at": "2026-12-21T19:40:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T19:30:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 104 条；从当前候选池保留的 104 条中精选 13 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T19:40:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 105 条；从当前候选池保留的 105 条中精选 13 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 104,
-    "total_items": 828,
+    "new_items": 105,
+    "total_items": 829,
     "selected_items": 13,
     "groups": 4,
     "events": 0,
@@ -37,23 +37,6 @@
        "url": "https://clinicaltrials.gov/study/NCT05198557",
        "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea702cc808c",
        "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea702cc808c.html",
-       "source_name": "ClinicalTrials.gov · 近期结果",
-       "venue": "ClinicalTrials.gov",
-       "published_at": "2026-12-21T00:00:00Z",
-       "group": "关键临床试验",
-       "type": "trial",
-       "score": 82.0,
-       "score_label": "高证据价值 · 规则预评",
-       "tags": []
-      },
-      {
-       "id": "ce4bc9663cff",
-       "title": "Trial Comparing 2 Diagnostic Strategies for Preoperative Localization of Parathyroid Adenoma in Primary Hyperparathyroidism:TEMP / CT With Tc99m-sestaMIBI or PET / CT With F18-choline in First Intention",
-       "original_title": "Trial Comparing 2 Diagnostic Strategies for Preoperative Localization of Parathyroid Adenoma in Primary Hyperparathyroidism:TEMP / CT With Tc99m-sestaMIBI or PET / CT With F18-choline in First Intention",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
-       "url": "https://clinicaltrials.gov/study/NCT04040946",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce4bc9663cff",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce4bc9663cff.html",
        "source_name": "ClinicalTrials.gov · 近期结果",
        "venue": "ClinicalTrials.gov",
        "published_at": "2026-12-21T00:00:00Z",
@@ -94,6 +77,23 @@
        "group": "关键临床试验",
        "type": "trial",
        "score": 73.0,
+       "score_label": "中等证据价值 · 规则预评",
+       "tags": []
+      },
+      {
+       "id": "ced3c3f8fc74",
+       "title": "Fezolinetant for the Improvement of Vasomotor Symptoms in Breast Cancer Patients Taking Endocrine Therapy, VENT Trial",
+       "original_title": "Fezolinetant for the Improvement of Vasomotor Symptoms in Breast Cancer Patients Taking Endocrine Therapy, VENT Trial",
+       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+       "url": "https://clinicaltrials.gov/study/NCT06617455",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced3c3f8fc74",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced3c3f8fc74.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 67.0,
        "score_label": "中等证据价值 · 规则预评",
        "tags": []
       }
@@ -700,6 +700,7 @@
    "cecc9279dc81",
    "cecd41d1d75b",
    "ced1aaa59bf4",
+   "ced1b1be4dc0",
    "ced249071a4e",
    "ced3c3f8fc74",
    "ced52915e875",
@@ -2254,9 +2255,9 @@
    },
    {
     "id": "cee92890e76b",
-    "title": "Allogeneic Stem Cell Transplantation for Children and Adolescents With Acute Lymphoblastic Leukaemia",
+    "title": "儿童和青少年急性淋巴细胞白血病的异基因干细胞移植（ALL SCTped 2012 FORUM）",
     "original_title": "Allogeneic Stem Cell Transplantation for Children and Adolescents With Acute Lymphoblastic Leukaemia",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "多国多中心前瞻性II/III期研究，计划纳入1800例完全形态学缓解且有异基因造血干细胞移植指征的儿童青少年ALL，按移植方式分层并评估含VP16、TBI、噻替派、曲奥舒凡、氟达拉滨、白消安等清髓预处理方案。当前为Active Not Recruiting但无结果、未列主要结局，无法判断疗效或安全性。",
     "url": "https://clinicaltrials.gov/study/NCT01949129",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cee92890e76b",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cee92890e76b.html",
@@ -2265,8 +2266,8 @@
     "published_at": "2026-12-21T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 9.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -2356,9 +2357,9 @@
    },
    {
     "id": "ce815e8f511b",
-    "title": "Two-Part Study for Dose Determination of Vesleteplirsen (SRP-5051) (Part A), Then Dose Expansion (Part B) in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51-Skipping Treatment",
+    "title": "Vesleteplirsen（SRP-5051）在适合外显子51跳跃治疗的Duchenne肌营养不良患者中的两部分研究：A部分剂量确定、B部分剂量扩展",
     "original_title": "Two-Part Study for Dose Determination of Vesleteplirsen (SRP-5051) (Part A), Then Dose Expansion (Part B) in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51-Skipping Treatment",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "这是一项由企业申办的II期、两部分（A部分多剂量递增确定最大耐受剂量，B部分在选定剂量下扩展）研究，共入组66例，登记状态为因安全性数据审阅后终止。已登记结果：A部分4、10、20、30 mg/kg组出现TEAE的例数分别为2、3、5、7例；B部分第28周Western Blot肌肉活检dystrophin蛋白较基线百分比变化为1.15%（750/850 mg组）与2.94%（1250/1350 mg组），p=0.0002。活检为开放肌肉/皮肤活检，研究因安全性终止，故疗效/获益-风险结论不成立。",
     "url": "https://clinicaltrials.gov/study/NCT04004065",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce815e8f511b",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce815e8f511b.html",
@@ -2367,15 +2368,15 @@
     "published_at": "2026-12-21T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 33.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce4bc9663cff",
-    "title": "Trial Comparing 2 Diagnostic Strategies for Preoperative Localization of Parathyroid Adenoma in Primary Hyperparathyroidism:TEMP / CT With Tc99m-sestaMIBI or PET / CT With F18-choline in First Intention",
+    "title": "原发性甲状旁腺功能亢进术前甲状旁腺腺瘤定位：Tc99m-MIBI SPECT/CT 与 F18-胆碱 PET/CT 一线策略的随机比较试验",
     "original_title": "Trial Comparing 2 Diagnostic Strategies for Preoperative Localization of Parathyroid Adenoma in Primary Hyperparathyroidism:TEMP / CT With Tc99m-sestaMIBI or PET / CT With F18-choline in First Intention",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "法国Centre François Baclesse申办的III期随机比较研究，入组59例，已完成，比较Tc99m-sestaMIBI SPECT/CT（TEMP-TDM）与F18-胆碱PET/CT作为一线定位影像对手术决策是否恰当的引导比例。登记结果显示两组主要终点例数分别为14例与23例（F18-胆碱PET/CT组更多）。未报告两组的百分比、效应量、置信区间或p值，样本量亦较小。",
     "url": "https://clinicaltrials.gov/study/NCT04040946",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce4bc9663cff",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce4bc9663cff.html",
@@ -2384,15 +2385,15 @@
     "published_at": "2026-12-21T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 82.0,
-    "score_label": "高证据价值 · 规则预评",
+    "score": 58.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "ce4ac00aea8e",
-    "title": "A Study to Find Out if a Combination of 3 Medicines for the Treatment of Malaria Works as Well and is as Safe and Tolerable as Combinations of 2 Medicines",
+    "title": "一项评估3药联合方案治疗疟疾是否与2药联合方案同样有效、安全且可耐受的研究",
     "original_title": "A Study to Find Out if a Combination of 3 Medicines for the Treatment of Malaria Works as Well and is as Safe and Tolerable as Combinations of 2 Medicines",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "该III期开放标签随机对照非劣效性试验计划纳入1680例无并发症恶性疟患者，比较固定剂量三药联合青蒿素类复方（ALAQ）与标准两药ACT（AL、ASAQ）的疗效、安全性和耐受性。目前登记状态为招募中，尚无结果，主要终点与样本量细节未在摘要中给出。",
     "url": "https://clinicaltrials.gov/study/NCT05951595",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce4ac00aea8e",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce4ac00aea8e.html",
@@ -2401,8 +2402,8 @@
     "published_at": "2026-12-21T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 7.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -2424,9 +2425,9 @@
    },
    {
     "id": "ce1c0683628a",
-    "title": "A Clinical Trial of Antibody GSK1070806 in the Treatment of Patients With Moderate to Severe Crohn's Disease",
+    "title": "人源化抗体GSK1070806治疗中重度克罗恩病的临床试验",
     "original_title": "A Clinical Trial of Antibody GSK1070806 in the Treatment of Patients With Moderate to Severe Crohn's Disease",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "伯明翰大学申办的I/II期随机、安慰剂对照试验，原计划30–36例，实际仅入组5例即完成；因招募困难、研究人群由中重度改为轻度、随访期受COVID-19影响而不固定。登记结果主要为安全性与实验室血液学指标（如单核细胞、中性粒细胞计数），未报告任何疗效终点。作者自述因样本量与人群性质偏离设计，无法评估疗效。",
     "url": "https://clinicaltrials.gov/study/NCT03681067",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1c0683628a",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1c0683628a.html",
@@ -2435,8 +2436,8 @@
     "published_at": "2026-12-21T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 63.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 12.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -2488,6 +2489,23 @@
     "type": "trial",
     "score": 4.5,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ced1b1be4dc0",
+    "title": "FDA发布儿科药物研发统计方法学（成人数据外推）指南草案",
+    "original_title": "FDA drafts guidance on statistical methods for pediatric drug work",
+    "summary": "Endpoints News报道，FDA发布指南草案，说明企业可如何使用某些统计学方法将成人试验信息外推至儿科药物研发。报道为简讯式二手信息，未给出具体统计方法、适用条件或推荐条款。",
+    "url": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced1b1be4dc0",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced1b1be4dc0.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-21T19:34:57Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

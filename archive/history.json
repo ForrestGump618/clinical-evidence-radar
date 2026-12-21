@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T19:30:21Z",
+ "updated_at": "2026-12-21T19:40:16Z",
  "items": {
+  "ced1b1be4dc0": {
+   "title": "FDA drafts guidance on statistical methods for pediatric drug work",
+   "title_zh": "FDA发布儿科药物研发统计方法学（成人数据外推）指南草案",
+   "item_type": "drug_news",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-21T19:34:57Z",
+   "first_seen_at": "2026-12-21T19:40:16Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/fda-drafts-guidance-on-statistical-methods-for-pediatric-drug-work/",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "cec1b9754930": {
    "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
    "title_zh": "GSK因脓毒症担忧暂停Hansoh授权关键ADC的新患者入组",
@@ -1044,7 +1060,7 @@
   },
   "cee92890e76b": {
    "title": "Allogeneic Stem Cell Transplantation for Children and Adolescents With Acute Lymphoblastic Leukaemia",
-   "title_zh": "",
+   "title_zh": "儿童和青少年急性淋巴细胞白血病的异基因干细胞移植（ALL SCTped 2012 FORUM）",
    "item_type": "trial",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-21T00:00:00Z",
@@ -1054,7 +1070,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT01949129",
-   "evidence_value_score": 35,
+   "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -1268,7 +1284,7 @@
   },
   "ce815e8f511b": {
    "title": "Two-Part Study for Dose Determination of Vesleteplirsen (SRP-5051) (Part A), Then Dose Expansion (Part B) in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51-Skipping Treatment",
-   "title_zh": "",
+   "title_zh": "Vesleteplirsen（SRP-5051）在适合外显子51跳跃治疗的Duchenne肌营养不良患者中的两部分研究：A部分剂量确定、B部分剂量扩展",
    "item_type": "trial",
    "specialty_id": "general",
    "published_at": "2026-12-21T00:00:00Z",
@@ -1278,7 +1294,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04004065",
-   "evidence_value_score": 62,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1364,7 +1380,7 @@
   },
   "ce6c017ca6a1": {
    "title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
-   "title_zh": "",
+   "title_zh": "ALCHEMIST治疗试验：在非小细胞肺癌常规化疗基础上加用免疫治疗（Chemo-IO [ACCIO]）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-21T00:00:00Z",
@@ -1374,13 +1390,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04267848",
-   "evidence_value_score": 35,
+   "evidence_value_score": 22,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce6016b8608c": {
    "title": "Adding an Immunotherapy Drug, MEDI4736 (Durvalumab), to the Usual Chemotherapy Treatment (Paclitaxel, Cyclophosphamide, and Doxorubicin) for Stage II-III Breast Cancer",
-   "title_zh": "",
+   "title_zh": "在II-III期乳腺癌常规化疗（紫杉醇、环磷酰胺、多柔比星）基础上加用MEDI4736（Durvalumab）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-21T00:00:00Z",
@@ -1390,13 +1406,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06058377",
-   "evidence_value_score": 35,
+   "evidence_value_score": 23,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce5e6180f5ef": {
    "title": "Combined Dose-Finding and CV Outcomes Study With CSL300 (Clazakizumab) in Adult Subjects With ESKD Undergoing Dialysis (POSIBIL6ESKD)",
-   "title_zh": "",
+   "title_zh": "CSL300（Clazakizumab）在透析终末期肾病患者中的剂量探索与心血管结局联合研究（POSIBIL6ESKD）",
    "item_type": "trial",
    "specialty_id": "nephrology",
    "published_at": "2026-12-21T00:00:00Z",
@@ -1406,13 +1422,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05485961",
-   "evidence_value_score": 35,
+   "evidence_value_score": 23,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce4bc9663cff": {
    "title": "Trial Comparing 2 Diagnostic Strategies for Preoperative Localization of Parathyroid Adenoma in Primary Hyperparathyroidism:TEMP / CT With Tc99m-sestaMIBI or PET / CT With F18-choline in First Intention",
-   "title_zh": "",
+   "title_zh": "原发性甲状旁腺功能亢进术前甲状旁腺腺瘤定位：Tc99m-MIBI SPECT/CT 与 F18-胆碱 PET/CT 一线策略的随机比较试验",
    "item_type": "trial",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-21T00:00:00Z",
@@ -1422,13 +1438,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04040946",
-   "evidence_value_score": 72,
+   "evidence_value_score": 52,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce4ac00aea8e": {
    "title": "A Study to Find Out if a Combination of 3 Medicines for the Treatment of Malaria Works as Well and is as Safe and Tolerable as Combinations of 2 Medicines",
-   "title_zh": "",
+   "title_zh": "一项评估3药联合方案治疗疟疾是否与2药联合方案同样有效、安全且可耐受的研究",
    "item_type": "trial",
    "specialty_id": "infectious",
    "published_at": "2026-12-21T00:00:00Z",
@@ -1438,7 +1454,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05951595",
-   "evidence_value_score": 35,
+   "evidence_value_score": 18,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -1476,7 +1492,7 @@
   },
   "ce1c0683628a": {
    "title": "A Clinical Trial of Antibody GSK1070806 in the Treatment of Patients With Moderate to Severe Crohn's Disease",
-   "title_zh": "",
+   "title_zh": "人源化抗体GSK1070806治疗中重度克罗恩病的临床试验",
    "item_type": "trial",
    "specialty_id": "gastroenterology",
    "published_at": "2026-12-21T00:00:00Z",
@@ -1486,9 +1502,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT03681067",
-   "evidence_value_score": 58,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 20,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce1a0d288b5b": {
    "title": "Innovent Announces Strategic Acquisition of Puhe Biopharma to Strengthen Small-Molecule R&D Capabilities and Build a Cutting-Edge Pipeline Portfolio",
