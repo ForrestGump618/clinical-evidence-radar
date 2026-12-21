@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T18:20:17Z",
+ "updated_at": "2026-12-21T18:40:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T18:20:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 85 条；从当前候选池保留的 85 条中精选 9 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T18:40:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 86 条；从当前候选池保留的 86 条中精选 9 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 85,
-    "total_items": 809,
+    "new_items": 86,
+    "total_items": 810,
     "selected_items": 9,
     "groups": 3,
     "events": 0,
@@ -562,6 +562,7 @@
    "ce1ca7ee9897",
    "ce228ea24914",
    "ce23e6d3502d",
+   "ce25af579ba7",
    "ce262467e930",
    "ce287689d7b3",
    "ce29aeaf9c15",
@@ -2073,6 +2074,23 @@
     "type": "research",
     "score": 25.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce25af579ba7",
+    "title": "Sino Biological 连续第二年荣获 Scientist.com 2026年度供应商表彰奖",
+    "original_title": "Sino Biological reçoit le prix de reconnaissance des fournisseurs de Scientist.com pour l'année 2026, et ce pour la deuxième année consécutive",
+    "summary": "PR Newswire 发布的企业资讯称，科研试剂供应商 Sino Biological（深交所创业板：301047.SZ）因持续为 Scientist.com 平台作出贡献，并支持全球生命科学研究社区，连续第二年获得 Scientist.com 的供应商表彰奖。该消息属于企业获奖公告，未包含任何临床研究设计、疗效或安全性数据。",
+    "url": "https://www.prnewswire.com/news-releases/sino-biological-recoit-le-prix-de-reconnaissance-des-fournisseurs-de-scientistcom-pour-lannee-2026-et-ce-pour-la-deuxieme-annee-consecutive-302973049.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce25af579ba7",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce25af579ba7.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T18:33:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
