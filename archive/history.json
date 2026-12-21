@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T20:40:16Z",
+ "updated_at": "2026-12-21T21:40:17Z",
  "items": {
   "cec314c2f834": {
    "title": "Montefiore Einstein Receives $1.9 Million to Train Bronx Students in Cancer Research",
@@ -959,6 +959,38 @@
    "doi": null,
    "url": "https://endpoints.news/novartis-ianalumab-fails-as-frontline-therapy-for-immune-blood-disorder/",
    "evidence_value_score": 36,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce2bf958f065": {
+   "title": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
+   "title_zh": "",
+   "item_type": "drug_news",
+   "specialty_id": "immunology",
+   "published_at": "2026-12-21T12:00:37Z",
+   "first_seen_at": "2026-12-21T21:40:17Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/roche-receives-ec-approval-for-gazyvaro-as-add-on-therapy-for-sle/",
+   "evidence_value_score": 50,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cedfb59c1dce": {
+   "title": "Dupixent secures Japan approval for paediatric CSU",
+   "title_zh": "",
+   "item_type": "drug_news",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-21T12:00:35Z",
+   "first_seen_at": "2026-12-21T21:40:17Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/dupixent-secures-japan-approval-for-paediatric-csu/",
+   "evidence_value_score": 50,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
