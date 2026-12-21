@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T17:40:35Z",
+"updated_at": "2026-12-21T18:00:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -32160,6 +32160,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T17:40:35Z"
+}
+},
+"ce1a13690fd7": {
+"hash": "8422f0e8cfc9c8e9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "德国拟提高返利返还力度的计划令药企投资计划产生分歧",
+"summary_zh": "Endpoints News 报道称，德国政府关于药品报销/返利的计划在制药企业中引发不同反应：部分企业继续暂停在德国投资，另一些企业则作出新的投资承诺，报道点名 Eli Lilly、Roche 等公司。该文属产业政策新闻，未提供任何临床试验数据或患者结局信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要为被截断的新闻导语，仅描述企业态度分化，未给出返利比例、生效时间、适用范围等关键政策参数，也无任何临床或疗效结论，因此对临床实践层面的含义不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属产业/政策类二手资讯，不含研究设计、样本量或临床终点，无法评估任何治疗的疗效或安全性；对循证医学证据体系的直接贡献极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该内容是产业投资与政策反应报道，不构成相对于现有标准治疗的新增临床证据；即便政策落地，也属卫生经济学与可及性问题，而非疗效证据。",
+"key_points": [
+"德国政府返利/报销改革设想在药企间反应分裂：部分暂停投资、部分追加承诺",
+"报道点名 Eli Lilly、Roche 等企业的态度，但未披露具体政策细则",
+"内容为产业政策新闻，不含临床数据或患者相关结局"
+],
+"limitations": [
+"摘要被截断，缺少返利比例、时间表、覆盖范围等可核查细节",
+"二手新闻报道，非同行评议研究或监管原始文件",
+"无任何疗效、安全性或卫生经济学量化数据，不能用于临床决策"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无研究设计、人群、对照或统计方法可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅转述企业表态，缺乏可验证的一手政策文本与数据，确定性无法评定"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及任何临床终点或诊疗路径变化，临床影响无法从材料判断"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "对循证证据体系无增量；仅在药品可及性与产业投资层面提供线索"
+},
+"applicability": {
+"score": null,
+"reason": "未说明具体药品、适应症或适用人群，无法判断适用性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益-风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T18:00:32Z"
 }
 }
 }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T17:40:17Z",
+ "updated_at": "2026-12-21T18:00:21Z",
  "items": {
+  "ce1a13690fd7": {
+   "title": "Germany’s plan to sweeten rebate divides drugmakers’ investment plans",
+   "title_zh": "德国拟提高返利返还力度的计划令药企投资计划产生分歧",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T17:57:36Z",
+   "first_seen_at": "2026-12-21T18:00:21Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/germanys-plan-to-sweeten-rebate-divides-drugmakers-investment-plans/",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ceffa7d89bcf": {
    "title": "SK bioscience Secures Approval to Initiate a Phase 1b Clinical Trial for RSV Preventive Antibody",
    "title_zh": "SK bioscience 获批启动 RSV 预防性抗体 1b 期临床试验",
