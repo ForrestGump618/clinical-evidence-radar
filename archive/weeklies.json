@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T19:00:20Z",
+ "updated_at": "2026-12-21T19:20:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T19:00:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 87 条；从当前候选池保留的 87 条中精选 9 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T19:20:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 88 条；从当前候选池保留的 88 条中精选 9 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 87,
-    "total_items": 811,
+    "new_items": 88,
+    "total_items": 812,
     "selected_items": 9,
     "groups": 3,
     "events": 0,
@@ -609,6 +609,7 @@
    "ceaf5ec7c59e",
    "cebc7a8eacfc",
    "cec18f593415",
+   "cec1b9754930",
    "cec755ca5e5f",
    "cec87823bc27",
    "cecbde5f574e",
@@ -2109,6 +2110,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cec1b9754930",
+    "title": "GSK因脓毒症担忧暂停Hansoh授权关键ADC的新患者入组",
+    "original_title": "GSK stops new enrollment of key ADC to probe sepsis concern",
+    "summary": "Endpoints News报道，GSK暂停其从Hansoh授权的抗体偶联药物（ADC）所有在研研究的新入组，以调查与致死性脓毒症病例相关的安全性问题。公司发言人对媒体作出上述声明，但报道未披露具体ADC名称、涉及试验、病例数或发生率、监管沟通状态及是否已向监管机构报告。该消息属于企业安全行动公告与媒体二手报道，尚无同行评议研究数据或完整风险-获益评估可供判断。",
+    "url": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec1b9754930",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec1b9754930.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-21T19:19:34Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

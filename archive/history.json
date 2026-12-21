@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T19:00:20Z",
+ "updated_at": "2026-12-21T19:20:21Z",
  "items": {
+  "cec1b9754930": {
+   "title": "GSK stops new enrollment of key ADC to probe sepsis concern",
+   "title_zh": "GSK因脓毒症担忧暂停Hansoh授权关键ADC的新患者入组",
+   "item_type": "drug_news",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-21T19:19:34Z",
+   "first_seen_at": "2026-12-21T19:20:21Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/gsk-stops-new-enrollment-of-key-adc-to-probe-sepsis-concern/",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce46608a6327": {
    "title": "LiveOnNY Calls on Congress to Investigate Federal Government's Discrimination Against Black Organ Donors and Violations of Civil Rights and Patients' Rights",
    "title_zh": "LiveOnNY 呼吁国会调查联邦政府对黑人器官捐献者的歧视及民事权利与患者权利侵犯",

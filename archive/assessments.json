@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T19:00:30Z",
+"updated_at": "2026-12-21T19:20:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -32600,6 +32600,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T19:00:30Z"
+}
+},
+"cec1b9754930": {
+"hash": "c51fc0864ae31502",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "GSK因脓毒症担忧暂停Hansoh授权关键ADC的新患者入组",
+"summary_zh": "Endpoints News报道，GSK暂停其从Hansoh授权的抗体偶联药物（ADC）所有在研研究的新入组，以调查与致死性脓毒症病例相关的安全性问题。公司发言人对媒体作出上述声明，但报道未披露具体ADC名称、涉及试验、病例数或发生率、监管沟通状态及是否已向监管机构报告。该消息属于企业安全行动公告与媒体二手报道，尚无同行评议研究数据或完整风险-获益评估可供判断。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道明确说明GSK暂停了相关ADC研究的新入组，并提到脓毒症致死病例；但缺少具体药物名称、受试者规模、脓毒症发生率与对照组比较、是否局部或全部试验暂停等关键信息，因此临床含义和证据强度尚不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "这是一项企业安全决策与入组暂停的公告性报道，可提示潜在安全性信号并影响正在进行的试验实施；但没有原始数据、发生率、统计比较或监管机构定性，不能作为疗效或安全性结论的证据，也不具备同行评议研究的循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报道是基于公司声明的安全行动公告，没有新增可核查的试验数据或同行评议结果；疑似致死性脓毒症信号仍需正式安全性数据和监管评估来验证，因此尚不构成新增循证医学证据，只是需要关注的安全线索。",
+"key_points": [
+"GSK暂停其Hansoh授权ADC所有研究的新入组，原因涉及致死性脓毒症安全性担忧。",
+"报道未给出ADC名称、涉及适应症或试验、病例数与发生率等关键数据。",
+"这属于管理层公告和媒体二手报道，不是完整安全性数据或同行评议报告。"
+],
+"limitations": [
+"缺少原始安全性数据、发生率、对照组比较及监管机构结论，无法评估因果关联与风险大小。",
+"报道为产业资讯（drug_news）二手线索，未经过同行评议全文验证。",
+"仅涉及暂停入组这一实施层面决定，不代表该ADC的疗效或整体风险-获益结论。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未披露任何研究设计、样本量或安全性监测方法，企业声明和报道无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "证据仅为公司发言人对媒体的陈述，无发生率、时间关系或对照比较，因果推断确定性很低。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "暂停入组会直接影响正在接受或拟入组该ADC研究的患者可及性与试验推进，但暂不改变既有标准治疗实践。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提供了新的安全性信号线索，但相对于已有临床证据体系，尚未形成可引用的增量数据。"
+},
+"applicability": {
+"score": null,
+"reason": "报道未指明具体ADC、适应症、人群或试验范围，目标适用人群与可外推性无法判断。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "出现致死性脓毒症的安全警报，但缺乏发生率与获益数据，无法量化风险-获益平衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:20:34Z"
 }
 }
 }
