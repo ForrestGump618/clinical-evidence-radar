@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T14:40:27Z",
+"updated_at": "2026-12-21T15:00:38Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -30678,6 +30678,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T14:40:27Z"
+}
+},
+"ce7b3f2c7a4d": {
+"hash": "8064f0d606570ed1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Riboscience 将在 Keystone 先天免疫研讨会公布首创 ENPP1 抑制剂 RBS2418 的临床前及临床机制、安全性和疗效数据",
+"summary_zh": "该条目是一则企业新闻稿，仅预告将在 Keystone Symposia 先天免疫会议上展示 ENPP1 抑制剂 RBS2418 的临床前及早期临床机制、安全性和疗效数据，未给出任何具体结果、样本量、研究设计或数据读出时间。作为会议摘要层面的二手线索，只能说明该在研药物处于早期开发阶段，不能据此判断疗效或安全性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有会议报告预告，没有任何可核对的结果数据（疗效、安全性、样本量、剂量、终点均未披露），结论明确性无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "来源为 PR Newswire 企业新闻稿，属于未披露数据的预告性公告；会议报告本身不是完整同行评议全文，无方法学和结果信息，不具备可评估的循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "ENPP1 抑制作为先天免疫/STING 通路相关靶点已有早期探索，但本条未提供任何数据，无法确认是否新增相对于已有临床前或早期临床证据的实质性信息。",
+"key_points": [
+"为药企新闻稿，预告 Keystone 先天免疫会议的口头/壁报展示，非完整研究报告",
+"涉及首创 ENPP1 抑制剂 RBS2418，内容包括临床前机制、安全性与疗效数据",
+"摘要字段仅显示 PRNewswire，无任何结果数值或研究设计细节"
+],
+"limitations": [
+"仅有预告性标题，缺乏样本量、给药方案、终点定义和结果数据",
+"会议报告未经完整同行评议全文验证，不能作为处方或指南推荐依据",
+"新闻稿由企业自行发布，存在选择性披露与正向表述偏倚风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计、模型或试验方法信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，效应量与置信区间均未知，证据确定性无法评分。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "靶点与药物处于早期开发阶段，且无临床终点数据，对当前实践影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未披露数据内容，无法判断相对于既有 ENPP1 或先天免疫通路证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明研究人群、瘤种/适应症和入排标准，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性事件或疗效数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T15:00:38Z"
+}
+},
+"ce62b48048c7": {
+"hash": "9c3854d5e223530e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "QurAlis 完成 8600 万美元 C 轮融资，与 Lilly 合作的生物技术公司筹备 ALS 关键性试验",
+"summary_zh": "Endpoints News 报道，QurAlis 完成 8600 万美元 C 轮融资，计划在 2027 年上半年启动 ALS 关键性（pivotal）试验。该条目属于企业融资与研发计划资讯，不含任何疗效、安全性或试验设计细节，不构成新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅说明融资金额与关键性试验计划启动时间，缺乏药物名称/机制、样本量、终点和任何结果数据，临床结论无从判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "来源为产业媒体报道的融资新闻，属资金与研发进度信息，既非原始研究数据也非监管批准文件，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "融资与试验计划属于研发进度信息，不提供新的人类临床或临床前结果数据，因而不构成相对于既有证据的新增循证医学证据。",
+"key_points": [
+"QurAlis 完成 8600 万美元 C 轮融资，投资方与 Lilly 合作背景被提及",
+"资金拟用于在 2027 年上半年启动 ALS 关键性试验",
+"条目为融资新闻，未披露具体药物数据、试验设计或任何疗效结果"
+],
+"limitations": [
+"无研究设计、样本量、终点或结果数据，无法进行证据评估",
+"产业媒体二手报道，非企业正式研究公告或监管文件，细节可能不完整",
+"关键性试验尚处筹备阶段，距结果读出多年，当前不改变任何临床实践"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提及拟开展试验的设计、对照、盲法与终点，方法学质量无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据或假设检验信息，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "试验尚未启动，对当前 ALS 治疗实践无直接临床影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "融资与进度信息不构成增量科学证据，增量价值无法评分。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群、生物标志物或适应症定义，适用人群未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与疗效数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T15:00:38Z"
 }
 }
 }

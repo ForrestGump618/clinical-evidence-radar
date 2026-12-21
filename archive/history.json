@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T14:40:17Z",
+ "updated_at": "2026-12-21T15:00:24Z",
  "items": {
+  "ce7b3f2c7a4d": {
+   "title": "Riboscience to Present Preclinical and Clinical Mechanism of Action, Safety and Efficacy Data for First-in-Class ENPP1 Inhibitor RBS2418 at Keystone Symposia Innate Immunity Conference",
+   "title_zh": "Riboscience 将在 Keystone 先天免疫研讨会公布首创 ENPP1 抑制剂 RBS2418 的临床前及临床机制、安全性和疗效数据",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T14:55:00Z",
+   "first_seen_at": "2026-12-21T15:00:24Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/riboscience-to-present-preclinical-and-clinical-mechanism-of-action-safety-and-efficacy-data-for-first-in-class-enpp1-inhibitor-rbs2418-at-keystone-symposia-innate-immunity-conference-302972393.html",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce62b48048c7": {
+   "title": "QurAlis raises $86M as Lilly-partnered biotech prepares for pivotal test in ALS",
+   "title_zh": "QurAlis 完成 8600 万美元 C 轮融资，与 Lilly 合作的生物技术公司筹备 ALS 关键性试验",
+   "item_type": "drug_news",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-21T14:51:44Z",
+   "first_seen_at": "2026-12-21T15:00:24Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/quralis-raises-86m-as-lilly-partnered-biotech-prepares-for-pivotal-test-in-als/",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cef62bff845a": {
    "title": "AMGEN AND SOUFFLÉ THERAPEUTICS ANNOUNCE BROAD STRATEGIC COLLABORATION TO ADVANCE siRNA MEDICINES",
    "title_zh": "安进与Soufflé Therapeutics宣布广泛战略合作以推进siRNA药物",
