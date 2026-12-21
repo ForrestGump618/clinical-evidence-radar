@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T14:00:32Z",
+"updated_at": "2026-12-21T14:10:56Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -29966,6 +29966,224 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T14:00:32Z"
+}
+},
+"ceac43a18b42": {
+"hash": "cd3bce49f937caa9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Asymchem（凯莱英）天津3号工厂 API 生产通过 EMA 协调的首次批准前检查",
+"summary_zh": "企业新闻稿称，其天津3号原料药生产场地已完成欧洲药品管理局（EMA）协调的首次批准前检查（pre-approval inspection）。内容属于生产质量体系/供应链与商务资质信息，不包含任何临床疗效或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有企业公告，无检查报告、缺陷项结论或监管批准文件；无法判断检查结果对产品的具体意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "GMP/CMC 合规与产能信息不属于临床疗效证据，不改变任何治疗推荐或指南。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供新的临床或对照研究数据，仅为生产场地监管检查进度公告。",
+"key_points": [
+"天津3号场地完成 EMA 协调的首次 API 批准前检查",
+"属生产质量/供应链信息，无临床数据",
+"不能作为任何疗效或安全性结论的依据"
+],
+"limitations": [
+"企业自述性公告，无第三方核查或检查报告细节",
+"未说明缺陷项、整改要求或对具体产品获批的影响",
+"与患者结局和指南推荐无直接关联"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床或检验数据，证据确定性无法评分"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅可能间接影响原料药供应与产能，对临床决策无直接作用"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "属监管与商务里程碑，非循证医学增量"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及特定患者人群或适应症"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效/安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:10:56Z"
+}
+},
+"ce990503b443": {
+"hash": "df2e0d53d077bdac",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ReviR Therapeutics 完成 AI 辅助候选药 RTX-117 的 1 期给药，并计划在 CMT 开展 2 期研究",
+"summary_zh": "企业新闻稿称，RTX-117 的 1 期研究已完成给药，初步结果显示耐受性良好、各剂量水平未见严重不良事件，并称所选剂量预期可达到靶点结合和足够的中枢神经系统暴露。公司计划于 2027 年上半年在夏科-马里-图斯病（CMT）患者中启动 2 期研究。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有方向性描述（未见 SAE、预期靶点结合），未给出样本量、剂量、药代/药效数值，也未报告任何疗效终点。",
+"evidence_value_level": "low",
+"evidence_value_score": 26,
+"evidence_value_reason_zh": "1 期安全性公告属早期探索性信息，未经同行评议，无疗效数据，不足以改变 CMT 的临床实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若 RTX-117 为 CMT 领域的全新机制候选药，则构成早期新证据线索；但缺乏可核查数据，尚无法确认是否构成实质性新增证据。",
+"key_points": [
+"RTX-117 的 1 期给药已完成，初步报告耐受性良好、未见严重不良事件",
+"尚无为 CMT 患者提供疗效或功能改善证据",
+"2 期研究计划于 2027 年上半年启动"
+],
+"limitations": [
+"企业新闻稿，未经同行评议，无原始数据与统计细节",
+"1 期研究样本量、剂量、受试者类型（健康志愿者或患者）未说明",
+"CMT 尚无成熟疗效终点，早期安全性信息外推价值有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "仅披露 1 期研究概况，无样本量、设计、剂量与统计信息，且为新闻稿形式"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "基于新闻稿的方向性描述，缺乏可核查数据，确定性很低"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "CMT 存在明显未满足需求，但当前无任何疗效数据支持实践变化"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "可能为新型 AI 辅助设计候选药的早期线索，但增量尚不能确认"
+},
+"applicability": {
+"score": 30.0,
+"reason": "目标人群为 CMT 患者，但 1 期人群构成未知，适用性待明确"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "报告未见严重不良事件，但暴露时间、样本量与长期安全性未知"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:10:56Z"
+}
+},
+"ce02d3bf0a31": {
+"hash": "6d5d12aa1815cee9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "The Biological Computing Co. 推出 mischief 2：基于活神经元发现实现 14 倍加速的 AI 视频生成",
+"summary_zh": "该新闻稿介绍一款基于生物计算理念的 AI 视频生成产品的发布与性能宣称。内容与药物研发、临床治疗或患者结局无关。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有产品发布与性能宣称，无任何医学或临床信息，无法形成临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "属技术与商业产品发布，不构成任何医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "不涉及疾病、干预、人群或临床终点。",
+"key_points": [
+"生物计算/AI 视频生成产品发布信息",
+"与临床医学证据无关"
+],
+"limitations": [
+"内容非医学研究",
+"无任何临床或人群数据",
+"性能宣称未经独立验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非临床研究材料，无方法学可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无医学数据，无法给出证据确定性"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "与患者治疗和临床决策无直接关系"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不构成循证医学增量"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及患者人群"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床获益或风险信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:10:56Z"
+}
+},
+"ce1b0738a305": {
+"hash": "7f380b9a67c7cfca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "今冬值得观看的生物技术题材电影推荐",
+"summary_zh": "这是一篇媒体娱乐类内容，列出生物技术相关电影片单，属科普/文化评论。该文不包含试验数据、监管信息或指南推荐。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容是娱乐推荐，非临床或监管信息，无法形成任何医学判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 2,
+"evidence_value_reason_zh": "文化娱乐评论，不具备循证医学证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未涉及任何研究、干预或临床结局。",
+"key_points": [
+"生物技术题材电影推荐清单",
+"属文化/科普娱乐内容，非证据来源"
+],
+"limitations": [
+"非研究性内容",
+"无任何临床或监管数据",
+"仅为编辑观点"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究材料，无法评估方法学"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无医学数据"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "对临床实践无影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不构成循证证据增量"
+},
+"applicability": {
+"score": null,
+"reason": "不涉及患者人群"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:10:56Z"
 }
 }
 }
