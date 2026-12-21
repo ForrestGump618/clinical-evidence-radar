@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T16:40:21Z",
+ "updated_at": "2026-12-21T16:50:40Z",
  "items": {
+  "ce82c18e456e": {
+   "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
+   "title_zh": "Amgen重金布局siRNA，与Soufflé达成重大合作",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T16:39:43Z",
+   "first_seen_at": "2026-12-21T16:50:40Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce23e6d3502d": {
    "title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
    "title_zh": "本科生研究者通过蛋白质工程研究肺癌（SIRT7 突变体）",

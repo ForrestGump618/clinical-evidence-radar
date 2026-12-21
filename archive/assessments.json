@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T16:40:36Z",
+"updated_at": "2026-12-21T16:50:53Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -31722,6 +31722,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T16:40:36Z"
+}
+},
+"ce82c18e456e": {
+"hash": "13866c9e1a4de7e1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Amgen重金布局siRNA，与Soufflé达成重大合作",
+"summary_zh": "Endpoints News报道，Amgen与Soufflé Therapeutics达成广泛的siRNA合作，潜在付款总额最高达71亿美元，显示Amgen加码siRNA领域。该摘要被截断，未披露具体靶点、临床阶段、疗效或安全性数据，也未提及监管批准，因此目前仅为产业交易线索。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有关于企业合作新闻的截断摘要，未提供临床结果、监管结论或明确推荐，无法判断其临床明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "该信息属于药企商业合作资讯，未包含研究设计、样本量、终点或疗效、安全性结果，不能作为循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "没有提供原始临床数据、监管批准或指南更新，仅为商业交易信息，不构成新增临床证据。",
+"key_points": [
+"潜在付款总额最高71亿美元，具体首付及里程碑结构未披露",
+"属于药企商业合作/产业资讯，不是临床试验报告",
+"无疗效、安全性、监管批准或指南推荐信息"
+],
+"limitations": [
+"摘要截断，交易细节与管线信息不完整",
+"产业新闻或企业公告性质，未经同行评议或完整数据验证",
+"未提供研究设计、样本量、终点或结果，不能评估临床价值"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "该信息为非研究性产业报道，无研究设计、样本或对照信息可供评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有疗效或安全性结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "当前仅为商业合作，对临床实践无直接影响，未来管线价值未知。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供新的临床证据或监管批准，相较现有证据无实质增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露适应症、目标人群或研发阶段，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床获益或风险数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:50:53Z"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T16:40:21Z",
+ "updated_at": "2026-12-21T16:50:40Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T16:40:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 73 条；从当前候选池保留的 73 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T16:50:40Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 74 条；从当前候选池保留的 74 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 73,
-    "total_items": 797,
+    "new_items": 74,
+    "total_items": 798,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -557,6 +557,7 @@
    "ce791c25b55b",
    "ce7b3f2c7a4d",
    "ce7b9aabb4e1",
+   "ce82c18e456e",
    "ce8c3fd157b7",
    "ce8ce2664cb9",
    "ce8f2ef5817e",
@@ -1835,6 +1836,23 @@
     "type": "drug_news",
     "score": 25.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce82c18e456e",
+    "title": "Amgen重金布局siRNA，与Soufflé达成重大合作",
+    "original_title": "Amgen leans heavily into siRNAs with major Soufflé deal",
+    "summary": "Endpoints News报道，Amgen与Soufflé Therapeutics达成广泛的siRNA合作，潜在付款总额最高达71亿美元，显示Amgen加码siRNA领域。该摘要被截断，未披露具体靶点、临床阶段、疗效或安全性数据，也未提及监管批准，因此目前仅为产业交易线索。",
+    "url": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce82c18e456e",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce82c18e456e.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-21T16:39:43Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
