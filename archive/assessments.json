@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T15:20:48Z",
+"updated_at": "2026-12-21T15:40:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -31118,6 +31118,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T15:20:48Z"
+}
+},
+"ce8ce2664cb9": {
+"hash": "10d790e43ec61685",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "美国国会通过年终医疗法案，利好生物类似药与仿制药",
+"summary_zh": "Endpoints News报道，美国参议院通过一项医疗一揽子法案，加强仿制药审批保护，并减少生物类似药上市所需的临床评估要求。摘要未给出法案名称、具体条款、最终签署生效状态及对临床结局或药品可及性的量化影响。该条目属于政策/产业新闻，不是原始研究或指南推荐。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报道明确参议院通过法案及两大政策方向，但法案名称、条款细节、是否最终生效及实施时间不明，标题与摘要中“Congress passes”和“Senate passed”表述不完全一致。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅有政策新闻摘要，无研究设计、样本、临床终点或疗效/安全性数据，不能作为临床实践或指南推荐依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报道是监管与政策动态的二手线索，未提供原始临床试验数据或系统评价，不构成新增循证医学证据；可能间接影响生物类似药研发和可及性，但不属于疗效证据。",
+"key_points": [
+"参议院通过医疗一揽子法案，涉及仿制药审批保护与生物类似药临床评估要求。",
+"摘要截断，缺少法案名称、具体条款和最终生效状态。",
+"无临床结局或可及性量化数据，不能据此判断临床获益。"
+],
+"limitations": [
+"仅为行业媒体报道的截断摘要，非同行评议研究全文。",
+"未说明众议院是否通过、总统是否签署及具体实施时间。",
+"缺少对患者结局、药品价格或可及性的量化评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "政策新闻，无研究设计、随机化、对照或统计方法信息。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅有二手新闻和截断摘要，具体条款与最终立法状态无法核实，且无临床证据确定性可言。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "可能间接影响生物类似药和仿制药审批及可及性，但对临床疗效、安全性和患者结局的影响未知。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "不提供新增临床循证证据，仅为政策动态线索，相较现有标准治疗证据无直接增量。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "属于美国立法与监管政策，对其他地区临床实践的直接适用性有限，且具体实施范围不明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床获益-风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T15:40:34Z"
 }
 }
 }

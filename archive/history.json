@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T15:20:19Z",
+ "updated_at": "2026-12-21T15:40:19Z",
  "items": {
+  "ce8ce2664cb9": {
+   "title": "Congress passes year-end healthcare bill benefitting biosimilars and generics",
+   "title_zh": "美国国会通过年终医疗法案，利好生物类似药与仿制药",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T15:39:07Z",
+   "first_seen_at": "2026-12-21T15:40:19Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/congress-passes-year-end-healthcare-bill-benefitting-biosimilars-and-generics/",
+   "evidence_value_score": 12,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce506f6a93cf": {
    "title": "Neopharma Technologies and Liftric Announce Global Strategic Partnership to Deliver Next-Generation Diagnostic Intelligence for Fit-for-Duty Testing",
    "title_zh": "Neopharma Technologies 与 Liftric 宣布全球战略合作，为适合岗位（fit-for-duty）检测提供下一代诊断智能",
