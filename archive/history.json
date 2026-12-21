@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T21:40:17Z",
+ "updated_at": "2026-12-21T21:50:18Z",
  "items": {
   "cec314c2f834": {
    "title": "Montefiore Einstein Receives $1.9 Million to Train Bronx Students in Cancer Research",
@@ -964,7 +964,7 @@
   },
   "ce2bf958f065": {
    "title": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
-   "title_zh": "",
+   "title_zh": "Roche 获欧盟委员会批准 Gazyvaro（奥妥珠单抗）作为 SLE 附加治疗",
    "item_type": "drug_news",
    "specialty_id": "immunology",
    "published_at": "2026-12-21T12:00:37Z",
@@ -974,13 +974,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.pharmaceutical-business-review.com/news/roche-receives-ec-approval-for-gazyvaro-as-add-on-therapy-for-sle/",
-   "evidence_value_score": 50,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 72,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "cedfb59c1dce": {
    "title": "Dupixent secures Japan approval for paediatric CSU",
-   "title_zh": "",
+   "title_zh": "Dupixent（度普利尤单抗）获日本批准用于儿童慢性自发性荨麻疹",
    "item_type": "drug_news",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-21T12:00:35Z",
@@ -990,7 +990,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.pharmaceutical-business-review.com/news/dupixent-secures-japan-approval-for-paediatric-csu/",
-   "evidence_value_score": 50,
+   "evidence_value_score": 42,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },

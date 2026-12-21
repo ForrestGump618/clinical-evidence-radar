@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T21:40:17Z",
+ "updated_at": "2026-12-21T21:50:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T21:40:17Z",
+   "generated_at": "2026-12-21T21:50:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 120 条；从当前候选池保留的 120 条中精选 13 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 120,
@@ -198,6 +198,23 @@
      "name": "新药、监管与解读",
      "items": [
       {
+       "id": "ce2bf958f065",
+       "title": "Roche 获欧盟委员会批准 Gazyvaro（奥妥珠单抗）作为 SLE 附加治疗",
+       "original_title": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
+       "summary": "Pharmaceutical Business Review 报道，欧盟委员会批准 Gazyvaro（obinutuzumab）作为系统性红斑狼疮（SLE）的附加治疗，依据是多中心、随机、III 期 ALLEGORY 试验。该试验约 300 例患者、随访 52 周，SRI-4 应答率为 76.7% 对 53.5%（校正差 23.1%，95%CI 12.5-33.6，p<0.001），并报告缓解率、LLDAS 等次要终点改善及无新安全信号。信息来自药企/监管新闻，而非同行评议全文，需以完整发表数据及药品标签为准。",
+       "url": "https://www.pharmaceutical-business-review.com/news/roche-receives-ec-approval-for-gazyvaro-as-add-on-therapy-for-sle/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2bf958f065",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2bf958f065.html",
+       "source_name": "Pharmaceutical Business Review",
+       "venue": "Pharmaceutical Business Review",
+       "published_at": "2026-12-21T12:00:37Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 80.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
        "id": "ce5ac6e724a1",
        "title": "Trenibotulinumtoxin E（Boey）获 MHRA 批准用于改善眉间皱纹",
        "original_title": "Trenibotulinumtoxin E (Boey) approved for the temporary improvement of frown lines",
@@ -215,27 +232,10 @@
        "tags": []
       },
       {
-       "id": "ce2bf958f065",
-       "title": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
-       "original_title": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
-       "summary": "已收录一条产业资讯，AI 正在整理其临床与监管含义。",
-       "url": "https://www.pharmaceutical-business-review.com/news/roche-receives-ec-approval-for-gazyvaro-as-add-on-therapy-for-sle/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2bf958f065",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2bf958f065.html",
-       "source_name": "Pharmaceutical Business Review",
-       "venue": "Pharmaceutical Business Review",
-       "published_at": "2026-12-21T12:00:37Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 52.0,
-       "score_label": "中等证据价值 · 规则预评",
-       "tags": []
-      },
-      {
        "id": "cedfb59c1dce",
-       "title": "Dupixent secures Japan approval for paediatric CSU",
+       "title": "Dupixent（度普利尤单抗）获日本批准用于儿童慢性自发性荨麻疹",
        "original_title": "Dupixent secures Japan approval for paediatric CSU",
-       "summary": "已收录一条产业资讯，AI 正在整理其临床与监管含义。",
+       "summary": "Pharmaceutical Business Review 报道，日本批准 Dupixent 用于 2-11 岁儿童慢性自发性荨麻疹（CSU），使其成为该国该年龄段首个可用生物制剂。监管决定依据 LIBERTY-CUPID 项目中 Study A、Study C 的外推数据，以及单臂 III 期 CUPIDKids 研究（15 例，2-11 岁），该研究报告第 24 周瘙痒严重度较基线降低 54%（周瘙痒评分下降 4.4 分），治疗相关不良事件发生率 20%。这是监管批准新闻，儿童证据主要来自小样本单臂和外推，…",
        "url": "https://www.pharmaceutical-business-review.com/news/dupixent-secures-japan-approval-for-paediatric-csu/",
        "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedfb59c1dce",
        "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedfb59c1dce.html",
@@ -244,8 +244,8 @@
        "published_at": "2026-12-21T12:00:35Z",
        "group": "新药、监管与解读",
        "type": "drug_news",
-       "score": 52.0,
-       "score_label": "中等证据价值 · 规则预评",
+       "score": 37.5,
+       "score_label": "有限证据价值",
        "tags": []
       },
       {
@@ -2746,9 +2746,9 @@
    },
    {
     "id": "ce2bf958f065",
-    "title": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
+    "title": "Roche 获欧盟委员会批准 Gazyvaro（奥妥珠单抗）作为 SLE 附加治疗",
     "original_title": "Roche receives EC approval for Gazyvaro as add-on therapy for SLE",
-    "summary": "已收录一条产业资讯，AI 正在整理其临床与监管含义。",
+    "summary": "Pharmaceutical Business Review 报道，欧盟委员会批准 Gazyvaro（obinutuzumab）作为系统性红斑狼疮（SLE）的附加治疗，依据是多中心、随机、III 期 ALLEGORY 试验。该试验约 300 例患者、随访 52 周，SRI-4 应答率为 76.7% 对 53.5%（校正差 23.1%，95%CI 12.5-33.6，p<0.001），并报告缓解率、LLDAS 等次要终点改善及无新安全信号。信息来自药企/监管新闻，而非同行评议全文，需以完整发表数据及药品标签为准。",
     "url": "https://www.pharmaceutical-business-review.com/news/roche-receives-ec-approval-for-gazyvaro-as-add-on-therapy-for-sle/",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2bf958f065",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2bf958f065.html",
@@ -2757,15 +2757,15 @@
     "published_at": "2026-12-21T12:00:37Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
-    "score": 52.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 80.5,
+    "score_label": "高证据价值",
     "tags": []
    },
    {
     "id": "cedfb59c1dce",
-    "title": "Dupixent secures Japan approval for paediatric CSU",
+    "title": "Dupixent（度普利尤单抗）获日本批准用于儿童慢性自发性荨麻疹",
     "original_title": "Dupixent secures Japan approval for paediatric CSU",
-    "summary": "已收录一条产业资讯，AI 正在整理其临床与监管含义。",
+    "summary": "Pharmaceutical Business Review 报道，日本批准 Dupixent 用于 2-11 岁儿童慢性自发性荨麻疹（CSU），使其成为该国该年龄段首个可用生物制剂。监管决定依据 LIBERTY-CUPID 项目中 Study A、Study C 的外推数据，以及单臂 III 期 CUPIDKids 研究（15 例，2-11 岁），该研究报告第 24 周瘙痒严重度较基线降低 54%（周瘙痒评分下降 4.4 分），治疗相关不良事件发生率 20%。这是监管批准新闻，儿童证据主要来自小样本单臂和外推，…",
     "url": "https://www.pharmaceutical-business-review.com/news/dupixent-secures-japan-approval-for-paediatric-csu/",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedfb59c1dce",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedfb59c1dce.html",
@@ -2774,8 +2774,8 @@
     "published_at": "2026-12-21T12:00:35Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
-    "score": 52.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 37.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

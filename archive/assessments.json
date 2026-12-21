@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T20:40:45Z",
+"updated_at": "2026-12-21T21:50:41Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -34326,6 +34326,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T20:40:45Z"
+}
+},
+"ce2bf958f065": {
+"hash": "e2c56c498d3d82e1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Roche 获欧盟委员会批准 Gazyvaro（奥妥珠单抗）作为 SLE 附加治疗",
+"summary_zh": "Pharmaceutical Business Review 报道，欧盟委员会批准 Gazyvaro（obinutuzumab）作为系统性红斑狼疮（SLE）的附加治疗，依据是多中心、随机、III 期 ALLEGORY 试验。该试验约 300 例患者、随访 52 周，SRI-4 应答率为 76.7% 对 53.5%（校正差 23.1%，95%CI 12.5-33.6，p<0.001），并报告缓解率、LLDAS 等次要终点改善及无新安全信号。信息来自药企/监管新闻，而非同行评议全文，需以完整发表数据及药品标签为准。",
+"clarity_level": "clear",
+"clarity_reason_zh": "欧盟委员会批准及主要终点效应量、置信区间和 p 值在报道中均明确；但结果为新闻稿式摘要，缺少完整方法学与安全性细节。",
+"evidence_value_level": "high",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "基于随机、对照 III 期试验并获监管批准，主要终点和多项次要终点方向一致，可能影响 SLE 生物制剂选择；但仅有二手新闻摘要，未经完整同行评议全文验证，不能视为指南级推荐。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "ALLEGORY III 期随机对照数据相对于现有 SLE 标准治疗构成新增证据，并已转化为欧盟监管批准；但本条本身是新闻转述，非原始全文。",
+"key_points": [
+"欧盟批准 Gazyvaro 用于 SLE 附加治疗，依据 III 期 ALLEGORY 随机对照试验。",
+"第 52 周 SRI-4 应答 76.7% 对 53.5%，校正差 23.1%（95%CI 12.5-33.6，p<0.001）。",
+"次要终点包括缓解率、LLDAS、SRI-6、BICLA 和至首次 flare 时间均获报告，企业称无新安全信号。"
+],
+"limitations": [
+"来源为 drug_news/药企监管新闻，非同行评议完整论文，方法和安全性细节有限。",
+"未提供入组人群基线、激素减量方案、感染等具体不良事件数据。",
+"监管批准不等同于指南推荐或个体化用药依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "随机、对照、多中心 III 期设计，约 300 例、52 周，但仅有新闻摘要，随机化、盲法、激素方案等无法核查。"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "主要终点 p<0.001 且多项次要终点一致，但单一片段化新闻报告，缺少完整同行评议和独立验证。"
+},
+"clinical_impact": {
+"score": 72.0,
+"reason": "SRI-4 绝对差约 23%、缓解率和 LLDAS 明显提高，可能影响部分 SLE 患者的生物制剂选择。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "为 SLE 增加 B 细胞清除型生物制剂的新 III 期证据，但既往已有其他生物制剂，增量属中等偏强。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "适用 SLE 附加治疗，但试验人群特征、激素减量策略、输注条件和成本可及性未在材料中说明。"
+},
+"benefit_risk": {
+"score": 70.0,
+"reason": "报道疗效幅度较大且称无新安全信号，但感染、输注反应等风险细节未提供，需完整安全性数据确认。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T21:50:41Z"
+}
+},
+"cedfb59c1dce": {
+"hash": "ad69b2b73845fb66",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Dupixent（度普利尤单抗）获日本批准用于儿童慢性自发性荨麻疹",
+"summary_zh": "Pharmaceutical Business Review 报道，日本批准 Dupixent 用于 2-11 岁儿童慢性自发性荨麻疹（CSU），使其成为该国该年龄段首个可用生物制剂。监管决定依据 LIBERTY-CUPID 项目中 Study A、Study C 的外推数据，以及单臂 III 期 CUPIDKids 研究（15 例，2-11 岁），该研究报告第 24 周瘙痒严重度较基线降低 54%（周瘙痒评分下降 4.4 分），治疗相关不良事件发生率 20%。这是监管批准新闻，儿童证据主要来自小样本单臂和外推，不能当作完整随机对照证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "日本批准及适用年龄明确，但儿童疗效证据来自 15 例单臂试验和外推，效应估计的确定性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "儿童 CSU 适应症获批准有临床可及性意义，但关键儿童证据为单臂、n=15、24 周，主要依赖成人和青少年随机试验外推，属于早期/有限证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增了儿童 CUPIDKids 单臂数据和监管可及性，但缺乏儿童随机对照，且监管批准不等同于新增高质量循证证据。",
+"key_points": [
+"日本批准 Dupixent 用于 2-11 岁儿童 CSU，为该国该年龄段首个生物制剂。",
+"CUPIDKids 单臂 III 期仅 15 例，第 24 周瘙痒严重度降低 54%（周评分下降 4.4 分）。",
+"治疗相关不良事件 20%，包括腹部不适、腹泻、注射部位反应和失眠；成人/青少年数据来自 Study A 和 Study C。"
+],
+"limitations": [
+"儿童关键证据为单臂、小样本（n=15）、缺乏同期对照，且主要依赖成人和青少年数据外推。",
+"来源为 drug_news 二手报道，非同行评议全文，未提供完整统计和安全性细节。",
+"监管批准不等于指南推荐，不能据此形成个体化儿童用药建议。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "儿童证据为单臂 III 期、15 例，主要依赖成人和青少年试验外推，缺少儿童随机对照。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "样本量很小、单臂设计、24 周观察，疗效估计易受自然波动和伴随用药影响。"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "为 2-11 岁 CSU 提供首个生物制剂选择，可能改变部分难治儿童的用药路径，但适用人群较窄。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "增加儿童适应症和有限单臂数据，但核心证据仍为外推，增量价值偏有限。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "目标人群明确为 2-11 岁抗组胺药控制不佳的 CSU，但儿童剂量、长期安全和可及性信息不完整。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "报告瘙痒评分明显下降、治疗相关不良事件 20%，但小样本单臂难以可靠评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T21:50:41Z"
 }
 }
 }
