@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T17:30:33Z",
+"updated_at": "2026-12-21T17:40:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -2714,31 +2714,58 @@
 }
 },
 "ce1aa8eaab95": {
-"hash": "fa634c39f4004868",
+"hash": "35b4404f8f984b6c",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "SABCS 2026：乳腺癌新辅助化疗后前哨淋巴结微转移患者能否豁免ALND？（NEONOD2试验）",
-"summary_zh": "会议报道称，NEONOD2研究显示新辅助治疗后前哨淋巴结存在微转移的患者，豁免腋窝淋巴结清扫（ALND）的肿瘤学结局与淋巴结阴性且未行ALND的患者相当。该结果提示新辅助治疗后微转移患者或可安全降阶梯腋窝处理。但当前仅有会议摘要层面的方向性描述，未见样本量、事件数、风险比及随访时长等关键数据。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "仅有会议报道的结论性表述，缺乏效应量、置信区间、随访时间与绝对事件率；未说明对照设置（历史对照、队列）、本研究分期及是否达到预设非劣效界值，无法判断结论强度。",
-"evidence_value_level": "moderate",
-"evidence_value_score": 58,
-"evidence_value_reason_zh": "该问题（新辅助治疗后微转移是否可豁免ALND）确属现有指南（如Z0011类证据主要针对初始手术人群）覆盖不足的空白，研究设计有针对性；但会议摘要未经完整同行评议全文验证，且ALND降阶梯涉及局控与生存，须等待成熟数据与全文发表，故暂评为中等价值而非高价值。",
+"title_zh": "SABCS 2026：新辅助治疗后残留前哨淋巴结微转移是否仍需腋窝淋巴结清扫？",
+"summary_zh": "SABCS 2026 的会议报告介绍前瞻性、多中心 NEONOD2 试验的初步发现，提示在新辅助治疗后仅残留前哨淋巴结微转移的经筛选乳腺癌患者中，或可安全地省略腋窝淋巴结清扫（ALND）。报告明确指出，尚需更长随访，才能确立这一降阶梯策略的肿瘤学安全性，且未提供具体事件率与随访时长。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向明确（降阶梯可行性信号），但仍为“初步发现”且作者自述需更长随访，尚未给出可据以改变临床实践的确定性阈值。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "前瞻性、多中心设计优于回顾性系列，但会议摘要仅报告初步结果、无具体效应量与随访，未经完整同行评议全文验证，证据价值有限。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "若全文数据证实非劣效且随访成熟，将填补新辅助治疗后微转移豁免ALND的证据空白；但目前仅会议报告、无量化结果，尚不能确认构成新增循证证据。",
+"new_evidence_reason_zh": "观察性研究提示新辅助治疗后残留淋巴结病灶是复发风险因素；该试验以单臂前瞻性方式检验微转移患者是否可省略 ALND，属新但尚未定论的数据，需完整数据与更长随访确认。",
 "key_points": [
-"新辅助治疗后前哨淋巴结微转移者豁免ALND，肿瘤学结局与无淋巴结转移且未行ALND者相近",
-"针对的是现行腋窝管理指南证据未覆盖的临床情境，具有潜在降阶梯意义",
-"仅有会议摘要，无样本量、随访、效应量等可核查数据"
+"聚焦新辅助治疗后残留前哨淋巴结微转移（低负荷）患者的腋窝处理降阶梯",
+"前瞻性、多中心设计，方向为“可省略 ALND”的可行性信号",
+"作者强调随访尚短，肿瘤学安全性未确立"
 ],
 "limitations": [
-"会议报告未经完整同行评议全文验证，不能作为处方或术式决策的最终依据",
-"缺少效应量与随访时长，无法评估非劣效性与长期局控风险",
-"摘要未说明研究设计细节（对照组来源、分期、终点定义）"
+"仅为会议报告，未经完整同行评议全文验证，不能作为处方或手术决策依据",
+"摘要未提供样本量、随访时长、局部复发与远处转移事件率",
+"“经严格筛选的患者”标准未披露，外推性受限"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "前瞻性、多中心设计优于回顾性系列，但缺乏随机对照与完整终点报告，样本量与随访细节缺失。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "仅有初步发现且随访不足，作者自述无法确立安全性，结论不确定性高。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若被证实，可进一步减少腋窝清扫及其并发症，影响面较广，但目前仅为可行性信号。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "针对新辅助治疗后残留微转移这一亚组的前瞻性数据较少，具有增量，但尚未定论。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "仅适用于新辅助治疗后前哨淋巴结仅见微转移的筛选人群，术式与病理评估异质性未说明。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "降低手术并发症（如淋巴水肿）的获益可预期，但省略清扫后局部复发风险尚未量化。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:18:39Z"
+"assessed_at": "2026-12-21T17:40:35Z"
 }
 },
 "ce898cdb4662": {
@@ -32023,6 +32050,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T17:30:33Z"
+}
+},
+"ceffa7d89bcf": {
+"hash": "f72f6b25c7dddd6a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SK bioscience 获批启动 RSV 预防性抗体 1b 期临床试验",
+"summary_zh": "这是企业新闻稿，称 SK bioscience 已获得监管许可，可启动一款呼吸道合胞病毒（RSV）预防性抗体的 1b 期临床试验。材料中未披露分子名称、入组人群、主要终点，也未披露任何疗效或安全性数据。该条目只提供研发时间表信息，不能用于评估该抗体的临床价值。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有获批启动1b期试验这一事实，无研究设计细节、样本量、终点或任何结果，疗效与安全性结论仍处于待定状态。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "企业公告与临床试验许可属于研发进程信息，不等于试验数据，未形成可评价的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "相对于现有 RSV 预防（如已上市的单克隆抗体与疫苗），该条目未提供任何新的临床结局数据，仅为企业公告。",
+"key_points": [
+"仅为企业关于获得 1b 期临床试验许可的声明",
+"无分子名称、研究设计或结果数据",
+"不构成对 RSV 预防策略的循证证据补充"
+],
+"limitations": [
+"无摘要正文与试验注册号，无法核对设计与终点",
+"属二手线索（公司新闻稿），未经同行评议",
+"从早期1b期到疗效结论仍有很长距离"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或数据披露，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无疗效或安全性结果，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "仅有研发阶段信息，相较现有 RSV 预防证据无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群与给药方案，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T17:40:35Z"
+}
+},
+"ce9ab18a33c8": {
+"hash": "aaa904aff3f73c32",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "美国糖尿病协会分享节日期间兼顾糖尿病管理的 6 条实用建议",
+"summary_zh": "该报道来自 PR Newswire/Health 与产业资讯渠道，转述美国糖尿病协会（ADA）面向糖尿病患者及公众的节日饮食建议，属于生活方式科普。条目未提供试验数据、效应量或证据分级。这类内容不构成新增临床证据，也不改变现有糖尿病营养管理原则。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "建议条目本身表述清晰，但缺乏支持依据、目标人群界定与证据分级，无法作为可评估的临床推荐使用。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "患者教育科普与饮食建议，无研究数据或系统评价支持，证据价值不足以进入临床决策评价。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容与现有糖尿病营养管理原则一致，未提供新的试验或结局数据。",
+"key_points": [
+"面向患者的节日饮食管理科普建议",
+"无研究数据、效应量或证据分级",
+"属于患者教育传播，不属于新增循证证据"
+],
+"limitations": [
+"无限定纳入的原始研究或系统评价支持",
+"为发布渠道转述的二手信息，非原始研究或指南全文",
+"未区分个体差异与药物方案（如胰岛素使用）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学描述，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供支撑数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "科普建议，无临床结局数据，无法评估实践影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "内容与现有糖尿病营养管理建议一致，无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定适用人群、文化/饮食背景与治疗差异。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未讨论获益风险或潜在低血糖等风险，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T17:40:35Z"
 }
 }
 }

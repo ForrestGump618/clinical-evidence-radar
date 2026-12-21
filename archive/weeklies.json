@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T17:30:20Z",
+ "updated_at": "2026-12-21T17:40:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T17:30:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 77 条；从当前候选池保留的 77 条中精选 9 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T17:40:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 79 条；从当前候选池保留的 79 条中精选 9 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 77,
-    "total_items": 801,
+    "new_items": 79,
+    "total_items": 803,
     "selected_items": 9,
     "groups": 3,
     "events": 0,
@@ -590,6 +590,7 @@
    "ce97249404d9",
    "ce97f31e785c",
    "ce990503b443",
+   "ce9ab18a33c8",
    "ce9ee04dbdcb",
    "cea4bddf8ff3",
    "cea60ccd057c",
@@ -619,7 +620,8 @@
    "cef62bff845a",
    "cefc35dc7738",
    "cefe525252de",
-   "ceff049b83ff"
+   "ceff049b83ff",
+   "ceffa7d89bcf"
   ],
   "pool": [
    {
@@ -1928,6 +1930,40 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 7.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceffa7d89bcf",
+    "title": "SK bioscience 获批启动 RSV 预防性抗体 1b 期临床试验",
+    "original_title": "SK bioscience Secures Approval to Initiate a Phase 1b Clinical Trial for RSV Preventive Antibody",
+    "summary": "这是企业新闻稿，称 SK bioscience 已获得监管许可，可启动一款呼吸道合胞病毒（RSV）预防性抗体的 1b 期临床试验。材料中未披露分子名称、入组人群、主要终点，也未披露任何疗效或安全性数据。该条目只提供研发时间表信息，不能用于评估该抗体的临床价值。",
+    "url": "https://www.prnewswire.com/news-releases/sk-bioscience-secures-approval-to-initiate-a-phase-1b-clinical-trial-for-rsv-preventive-antibody-302972993.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceffa7d89bcf",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceffa7d89bcf.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T17:32:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce9ab18a33c8",
+    "title": "美国糖尿病协会分享节日期间兼顾糖尿病管理的 6 条实用建议",
+    "original_title": "La Asociación Americana de la Diabetes comparte 6 consejos prácticos para disfrutar de las comidas navideñas mientras cuidas tu diabetes",
+    "summary": "该报道来自 PR Newswire/Health 与产业资讯渠道，转述美国糖尿病协会（ADA）面向糖尿病患者及公众的节日饮食建议，属于生活方式科普。条目未提供试验数据、效应量或证据分级。这类内容不构成新增临床证据，也不改变现有糖尿病营养管理原则。",
+    "url": "https://www.prnewswire.com/news-releases/la-asociacion-americana-de-la-diabetes-comparte-6-consejos-practicos-para-disfrutar-de-las-comidas-navidenas-mientras-cuidas-tu-diabetes-825810649.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce9ab18a33c8",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce9ab18a33c8.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T17:27:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }

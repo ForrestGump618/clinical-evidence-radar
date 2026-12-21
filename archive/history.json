@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T17:30:20Z",
+ "updated_at": "2026-12-21T17:40:17Z",
  "items": {
+  "ceffa7d89bcf": {
+   "title": "SK bioscience Secures Approval to Initiate a Phase 1b Clinical Trial for RSV Preventive Antibody",
+   "title_zh": "SK bioscience 获批启动 RSV 预防性抗体 1b 期临床试验",
+   "item_type": "drug_news",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-21T17:32:00Z",
+   "first_seen_at": "2026-12-21T17:40:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/sk-bioscience-secures-approval-to-initiate-a-phase-1b-clinical-trial-for-rsv-preventive-antibody-302972993.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce9ab18a33c8": {
+   "title": "La Asociación Americana de la Diabetes comparte 6 consejos prácticos para disfrutar de las comidas navideñas mientras cuidas tu diabetes",
+   "title_zh": "美国糖尿病协会分享节日期间兼顾糖尿病管理的 6 条实用建议",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-21T17:27:00Z",
+   "first_seen_at": "2026-12-21T17:40:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/la-asociacion-americana-de-la-diabetes-comparte-6-consejos-practicos-para-disfrutar-de-las-comidas-navidenas-mientras-cuidas-tu-diabetes-825810649.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ced1aaa59bf4": {
    "title": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
    "title_zh": "诺华通过收购获得的免疫药物 ianalumab 在最新关键试验中受挫",
@@ -10035,8 +10067,8 @@
    "adds_new_evidence": "no"
   },
   "ce1aa8eaab95": {
-   "title": "SABCS 2026: Can ALND Be Omitted in Patients With Breast Cancer With Micrometastases After Neoadjuvant Chemotherapy?",
-   "title_zh": "SABCS 2026：乳腺癌新辅助化疗后前哨淋巴结微转移患者能否豁免ALND？（NEONOD2试验）",
+   "title": "SABCS 2026: Residual Nodal Micrometastases After Neoadjuvant Therapy: Is Axillary Lymph Node Dissection Necessary?",
+   "title_zh": "SABCS 2026：新辅助治疗后残留前哨淋巴结微转移是否仍需腋窝淋巴结清扫？",
    "item_type": "conference",
    "specialty_id": "oncology",
    "published_at": "2026-12-11T00:00:00Z",
@@ -10046,8 +10078,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-can-alnd-be-omitted-in-patients-with-breast-cancer-with-micrometastases-after-neoadjuvant-chemotherapy/",
-   "evidence_value_score": 58,
-   "clarity_level": "unclear",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce0dfdca2325": {
