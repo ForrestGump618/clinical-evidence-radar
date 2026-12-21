@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T16:21:04Z",
+"updated_at": "2026-12-21T16:30:26Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -31557,6 +31557,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T16:21:04Z"
+}
+},
+"cee04fa1cd21": {
+"hash": "89f6aeffdcd01dbe",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BRC Therapeutics 入选 FDA 化学、生产和控制（CMC）开发与就绪试点（CDRP）项目",
+"summary_zh": "这是一条企业新闻稿，宣布 BRC Therapeutics 被选中参与 FDA 的 CMC 开发与就绪试点（CDRP）项目。该消息只涉及生产、质量和申报准备等监管流程层面，未披露任何临床疗效、安全性数据或研究设计信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "信息仅为企业公告，无任何研究终点、样本量或结果数据，无法判断药物的临床价值与其监管获批前景。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "CDRP 入选属于监管沟通/CMC 就绪性事项，不构成疗效或安全性的循证证据；新闻稿亦无原始试验数据，证据价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "CMC 试点资格既非新临床试验结果，也非监管批准或指南更新，不改变任何标准治疗或既往证据基础。",
+"key_points": [
+"处于研发阶段的企业入选 FDA CMC 开发与就绪试点（CDRP）项目，属于监管流程层面的消息。",
+"发布内容摘要仅为“PRNewswire”，未见药物名称、适应症、研究设计或任何临床数据。",
+"该消息不能作为疗效或安全性的证据，也不能推断审批结果。"
+],
+"limitations": [
+"仅有新闻稿式公告，摘要几乎为空，缺乏可核实的药物与技术细节。",
+"未提供任何临床或非临床终点数据，也无同行评议来源。",
+"企业公告属于二手线索，不能视为新增循证医学证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本量或分析方法可评估，新闻稿不包含方法学信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "CMC 就绪性 announcement 不直接涉及患者结局或临床实践。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "对现有治疗证据无增量，仅提示该企业在生产/申报准备方面获监管认可。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露适应症、人群或给药方案，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，无法进行获益-风险评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:30:26Z"
 }
 }
 }
