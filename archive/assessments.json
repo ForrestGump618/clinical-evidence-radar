@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T19:20:34Z",
+"updated_at": "2026-12-21T19:33:19Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1853,31 +1853,58 @@
 }
 },
 "cee1e737dcbd": {
-"hash": "59d3bea78979d183",
+"hash": "6d8c242661dbb84a",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Depemokimab早期治疗伴2型炎症的中重度COPD的疗效与安全性评价（III期）",
-"summary_zh": "这是一项由GSK申办的III期随机、安慰剂对照研究，计划入组1196例伴2型炎症的中重度COPD患者，评估在标准治疗基础上早期加用Depemokimab（抗IL-5单抗）的疗效与安全性。登记状态为招募中，尚无结果。",
+"title_zh": "评价 Depemokimab 早期治疗 2 型炎症慢性阻塞性肺疾病（COPD）有效性和安全性的研究",
+"summary_zh": "GSK 登记的一项 III 期、安慰剂对照研究，计划入组 1196 例中重度 COPD 伴 2 型炎症患者，评估早期起始 Depemokimab 作为附加治疗的有效性和安全性。当前状态为招募中，尚无结果。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅见注册信息，主要终点未列出、无任何结果数据，无法判断疗效与安全性方向。",
+"clarity_reason_zh": "仅有注册信息，未列出主要终点和结果，无法判断早期使用 Depemokimab 的疗效。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 10,
-"evidence_value_reason_zh": "仅为研究设计登记，无结果；虽为III期大样本随机对照，但在结果发布前不构成可评价的循证证据。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "抗IL-5通路药物在COPD伴2型炎症中的既往证据主要来自美泊利单抗、本瑞利单抗等；Depemokimab（超长效）能否在此人群获益须待结果，目前无法判断是否新增证据。",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "注册信息仅说明研究设计方向和样本量，尚无结果，不能形成治疗证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果数据，当前不新增循证证据；未来结果可能影响 2 型炎症 COPD 的生物制剂治疗策略。",
 "key_points": [
-"III期、随机、安慰剂对照，计划入组1196例中重度COPD伴2型炎症患者",
-"干预为Depemokimab作为附加治疗，强调“早期启动”",
-"登记状态为招募中，无结果，主要终点未在输入信息中列出"
+"III 期、安慰剂对照，计划入组 1196 例",
+"人群为中重度 COPD 伴 2 型炎症，评估 Depemokimab 早期附加治疗",
+"目前招募中，无结果"
 ],
 "limitations": [
-"仅有注册信息，无疗效或安全性结果",
-"未提供主要终点定义、随访时长与统计分析计划",
-"招募中研究的结果外推性未知"
+"仅有注册信息，无结果",
+"2 型炎症的具体定义和主要终点未列出",
+"盲法、随机化和随访细节未知"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "注册摘要未明确随机化、盲法、主要终点和统计分析细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无疗效和安全性结果，无法判断对 COPD 实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无结果，无法判断相对于现有 COPD 治疗和生物制剂证据的增量价值。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "目标人群为中重度 COPD 伴 2 型炎症，但生物标志物阈值、国家分布和背景治疗未说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性和有效性数据，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:16:07Z"
+"assessed_at": "2026-12-21T19:32:06Z"
 }
 },
 "cec29aec1d97": {
@@ -32655,6 +32682,391 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T19:20:34Z"
+}
+},
+"cee3b7788b30": {
+"hash": "77d6ed5074549c7a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Dostarlimab 对比安慰剂用于局部晚期不可切除头颈部鳞癌放化疗后的研究",
+"summary_zh": "GSK 登记的一项 III 期、安慰剂对照研究，计划入组 864 例局部晚期不可切除头颈部鳞癌成人患者，评估放化疗后使用 Dostarlimab 的安全性和有效性。当前状态为招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，未列出主要终点和结果，无法判断疗效与安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "注册信息仅说明研究计划和入组规模，尚无任何结果数据，不能构成疗效或安全性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚未产生结果，当前不新增循证证据；未来公布数据后可能为免疫检查点抑制剂在放化疗后巩固治疗提供证据。",
+"key_points": [
+"III 期、安慰剂对照，计划入组 864 例",
+"人群为局部晚期不可切除头颈部鳞癌，干预为放化疗后 Dostarlimab",
+"目前招募中，无结果"
+],
+"limitations": [
+"仅有 ClinicalTrials.gov 注册信息，无结果",
+"主要终点、随机化与盲法细节未在材料中列出",
+"随访时长和既往治疗背景未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "注册摘要未明确随机化、盲法、主要终点及分析计划，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效和安全性结果，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无结果，无法判断相对于现有放化疗后治疗策略的增量价值。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "目标人群为局部晚期不可切除 HNSCC 成人，但放疗方案、PD-L1 状态和地区差异未说明，适用性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性和有效性数据，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:32:06Z"
+}
+},
+"cebc8f88e023": {
+"hash": "6f76b8f938c17326",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Hexaxim 与 Pentaxim 联合单价乙肝疫苗在中国健康婴儿中的比较研究",
+"summary_zh": "Sanofi 登记的一项 III 期研究，计划入组 720 名 HBsAg 阴性母亲所生健康中国婴儿，比较 2、4、6 月龄接种 Hexaxim 与接种 Pentaxim 联合单价乙肝疫苗（1 和 6 月龄）的安全性和免疫原性。当前状态为招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，未列出免疫原性主要终点和结果，无法判断两种接种方案是否等效或优效。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "注册信息描述了明确的婴幼儿疫苗比较设计，但无免疫原性或安全性结果，不能形成接种策略证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果数据，当前不新增循证证据；未来结果可能为中国婴儿联合疫苗接种程序提供局部证据。",
+"key_points": [
+"III 期，计划入组 720 名健康中国婴儿",
+"比较 Hexaxim 与 Pentaxim 联合单价乙肝疫苗",
+"目前招募中，无结果"
+],
+"limitations": [
+"仅有注册信息，无免疫原性和安全性结果",
+"主要终点、免疫原性判定标准和统计学非劣效界值未列出",
+"单国人群结果外推需谨慎"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "注册摘要未说明随机化、盲法、主要终点和非劣效/优效性设计，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无免疫原性和安全性结果，无法判断对婴儿免疫程序的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无结果，无法判断相对于现有中国婴儿联合疫苗程序的增量价值。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "研究人群明确为中国健康婴儿且母亲 HBsAg 阴性，但接种程序与全国免疫规划的衔接需结果支持。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疫苗免疫原性和不良反应数据，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:32:06Z"
+}
+},
+"ce9e61e24050": {
+"hash": "e0ac1d34a14152cd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "米诺环素治疗急性自发性脑出血的有效性和安全性研究",
+"summary_zh": "北京天坛医院牵头的一项前瞻性、多中心、随机、双盲、安慰剂对照 III 期试验，计划入组 1192 例发病 48 小时内的急性自发性脑出血患者，评估口服米诺环素的有效性和安全性。当前状态为招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "虽已明确随机双盲安慰剂对照设计，但仅有注册信息且无结果，无法判断疗效结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 16,
+"evidence_value_reason_zh": "注册信息显示设计较规范、样本量较大，但尚无任何结果，不能形成临床证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果数据，当前不新增循证证据；未来结果可能补充急性脑出血抗炎治疗的证据。",
+"key_points": [
+"多中心、随机、双盲、安慰剂对照 III 期试验，计划入组 1192 例",
+"发病 48 小时内急性自发性脑出血，口服米诺环素",
+"目前招募中，无结果"
+],
+"limitations": [
+"仅有注册信息，无主要疗效和安全性结果",
+"主要终点、随访时长和影像学/功能结局定义未列出",
+"单国多中心结果的外推性需结合当地脑出血救治体系判断"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "注册摘要明确为前瞻性、多中心、随机、双盲、安慰剂对照，设计基础较好，但主要终点和分析细节未列出。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无功能结局和安全性结果，无法判断对急性脑出血实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无结果，无法判断相对于现有脑出血支持治疗和既往抗炎研究的增量价值。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为发病 48 小时内急性自发性脑出血，干预为口服米诺环素，但需结果确认在常规救治背景下的可推广性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性和安全性数据，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:32:06Z"
+}
+},
+"ce27065e130f": {
+"hash": "474be83e5ab7a95c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Lunsekimig 对比安慰剂治疗以嗜酸性粒细胞表型为特征、控制不佳的成人 COPD 的疗效、安全性与耐受性研究",
+"summary_zh": "这是一项由 Sanofi 申办的随机、平行、3 组、双盲、安慰剂对照研究；标题中标注 Phase 2b/Phase 3，登记平台 phase 字段为 III。计划纳入 942 例 40–80 岁、控制不佳的嗜酸性粒细胞表型 COPD 患者，随机干预约 48 周，随后随访约 8 周，总时长最长约 60 周。当前状态为 Recruiting，尚未公布任何结果，也无主要终点信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，为招募中状态，has_results=false，且 primary_outcomes 为空，无法判断疗效与安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "尚无任何结果数据，注册状态不能作为疗效或安全性证据；仅能说明存在一项针对嗜酸性粒细胞表型 COPD 的大样本对照研究。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究未来可能针对嗜酸性粒细胞表型 COPD 提供新的 III 期对照证据，但目前没有任何数据发布，因此不能视为已新增循证证据。",
+"key_points": [
+"随机、安慰剂对照、3 组设计，计划 942 例，样本量在该领域较大",
+"目标人群为控制不佳的嗜酸性粒细胞表型 COPD，干预约 48 周",
+"招募中，无结果，主要终点未在登记信息中列出"
+],
+"limitations": [
+"仅有方案注册信息，无任何疗效或安全性结果",
+"标题与摘要标注 Phase 2b/Phase 3，与登记 phase 字段 III 不一致，分期依据需核对原文方案",
+"primary_outcomes 空白，无法评估主要终点的临床相关性与统计假设"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "随机、双盲、安慰剂对照且样本量大，但主要终点与随机化细节未列出，分期标注存在不一致。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性结果，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "针对嗜酸性粒细胞表型 COPD 的新型生物制剂 III 期研究，若阳性可能对现有生物制剂治疗格局形成增量，但目前只是潜在可能性。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "年龄 40–80 岁、嗜酸性粒细胞表型、控制不佳的 COPD 人群较为常见，若结果阳性适用面可能较广。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性结果，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:33:19Z"
+}
+},
+"ce105ebc31d1": {
+"hash": "e9a8fd7c422839a6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Orelabrutinib 治疗继发进展型多发性硬化（SPMS）的研究",
+"summary_zh": "这是一项由 Zenas BioPharma 申办的随机、双盲、平行组、多中心 III 期研究；Orelabrutinib 是可透过中枢神经系统的 BTK 抑制剂。该研究计划在全球纳入约 990 例非活动性 SPMS 患者，按 2:1 随机分配接受 orelabrutinib 或安慰剂，治疗约 24–60 个月，最短 12 个月。当前状态为 Recruiting，无结果，主要终点也未列出。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为招募中的注册信息，无任何结果数据，也缺少主要终点，无法给出结论性判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "没有结果发布，注册信息本身不构成疗效证据；仅显示这是针对非活动性 SPMS 的 BTK 抑制剂 III 期研究。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "BTK 抑制剂治疗 SPMS 是当前积极研究方向，但本研究尚无任何数据，是否新增证据尚不可知。",
+"key_points": [
+"CNS 可穿透 BTK 抑制剂 orelabrutinib 对比安慰剂，2:1 随机，计划纳入约 990 例",
+"人群为非活动性 SPMS，治疗时长 24–60 个月、最短 12 个月",
+"招募中，无结果，主要终点未在登记信息中提供"
+],
+"limitations": [
+"仅注册信息，无疗效或安全性数据",
+"未列出主要终点，无法评估终点选择与统计效能",
+"SPMS 进展缓慢，需要长期随访才能判断治疗效果，当前信息不足以判断可行性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 58.0,
+"reason": "随机、双盲、平行组、多中心设计，样本量约 990 例、2:1 分配，但主要终点与分层因素未提供。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无可依据的疗效或安全性结果。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "BTK 抑制剂用于 SPMS 代表潜在新机制路径，但与其他 BTK 抑制剂项目的差异化价值需待结果和同类研究对照确定。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "目标人群为非活动性 SPMS，是当前治疗选择有限的人群，但治疗周期长达 24–60 个月，实际可及性与依从性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，长期 BTK 抑制的风险尚不能评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:33:19Z"
+}
+},
+"ce0ec20b936d": {
+"hash": "b1cd6a9d3bc692dd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Duvakitug 用于中重度活动性克罗恩病维持治疗的疗效与安全性研究",
+"summary_zh": "这是一项由 Sanofi 申办的多中心、随机、双盲、安慰剂对照 III 期维持治疗研究，计划纳入 751 例中重度活动性克罗恩病患者。研究包含 40 周的关键维持治疗子研究，随后为 240 周开放标签延长（OLE），总研究时长最长约 286 周，治疗最长约 280 周。当前状态为 Recruiting，未公布结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，无任何疗效或安全性结果，主要终点未列出，无法判断结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "无结果数据；注册信息仅说明存在一项针对克罗恩病维持治疗的大样本长期 III 期研究。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若将来数据为阳性，可能为克罗恩病维持治疗提供新选择；但目前没有数据发布，不能视为新增证据。",
+"key_points": [
+"随机、双盲、安慰剂对照 III 期维持研究，计划 751 例",
+"40 周关键维持治疗与 240 周 OLE，长期安全性随访设计较充分",
+"招募中，无结果，主要终点信息缺失"
+],
+"limitations": [
+"仅方案注册信息，无疗效或安全性结果",
+"这属于维持治疗研究，依赖前置诱导研究结果，本登记未提供前置研究信息",
+"超长 OLE（240 周）的设计容易产生依从性和脱落偏倚，其实际数据质量有待验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "随机、双盲、安慰剂对照、多中心设计合理，并含长期 OLE，但主要终点、剂量与诱导期衔接方式未在登记信息中说明。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断对克罗恩病维持治疗实践的影响。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "克罗恩病生物制剂竞争激烈，维持治疗证据有价值，但增量意义取决于对照选择和阳性程度，目前未知。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "目标人群为中重度活动性克罗恩病，适用人群明确；但长达数年的治疗周期对真实世界可及性和依从性要求较高。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，长期用药获益风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:33:19Z"
+}
+},
+"ce004dc39bdc": {
+"hash": "15894983cc4aefc5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Saruparib（AZD5305）联合 Camizestrant 或内分泌治疗，对比 CDK4/6 抑制剂联合内分泌治疗或联合 Camizestrant 治疗 HR 阳性、HER2 阴性（IHC 0/1+/2+ 且 ISH 未扩增）、BRCA1/BRCA2 或 PALB2 突变的晚期乳腺癌",
+"summary_zh": "这是 AstraZeneca 申办的 III 期随机研究，计划纳入 788 例 HR 阳性、HER2 阴性且携带 BRCA1/BRCA2 或 PALB2 突变的晚期乳腺癌患者。主要目的为比较 saruparib（AZD5305）联合 camizestrant 与医生选择的 CDK4/6 抑制剂联合内分泌治疗。涉及干预药包括 abemaciclib、ribociclib、palbociclib 与 fulvestrant，当前处于 Recruiting 状态，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息与简短目的描述，无结果数据，主要终点和对照选择的细节未列出。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "无任何结果发布，注册信息不能作为疗效或安全性证据；仅反映以生物标志物为富集人群的研究方向。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该设计以 PARP1 靶向药物联合 camizestrant 对比 CDK4/6 联合内分泌治疗，若阳性有望改变突变人群治疗路径，但目前能确认的只有一项设计中的研究。",
+"key_points": [
+"以生物标志物为富集人群：HR 阳性、HER2 阴性且 BRCA1/2 或 PALB2 突变的晚期乳腺癌",
+"含 saruparib 联合 camizestrant 对比 CDK4/6 抑制剂联合内分泌治疗的多臂设计，计划纳入 788 例",
+"招募中，无结果，主要终点未在登记信息中列出"
+],
+"limitations": [
+"仅注册信息，无疗效或安全性数据",
+"人群由生物标志物严格富集，结果外推至未经选择的 HR 阳性晚期乳腺癌人群有限",
+"多臂、多对照设计使解读复杂，相关终点与统计学层次信息缺失"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "随机对照、样本量约 788 例，但多臂多对照且登记条目中主要终点与分层信息缺失，难以评价效能控制。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效数据，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "将 PARP1 选择性抑制剂与 SERD 联合前移至 CDK4/6 抑制剂对照之外，并用于携带 DNA 修复相关基因突变的 HR 阳性人群，属于潜在有意义的增量问题，但尚无数据。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "仅适用于携带 BRCA1/2 或 PALB2 突变的 HR 阳性、HER2 阴性晚期乳腺癌，属于较窄的富集人群。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与耐受性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T19:33:19Z"
 }
 }
 }
