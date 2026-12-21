@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T16:00:33Z",
+"updated_at": "2026-12-21T16:21:04Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -31283,6 +31283,280 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T16:00:33Z"
+}
+},
+"ce97f31e785c": {
+"hash": "7cf43a56db9a0d3a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ehlers-Danlos 综合征：期刊在强烈反对后撤下具争议的重分类论文",
+"summary_zh": "BMJ 报道称，《American Journal of Medical Genetics》在一期特刊中提出 EDS/HSD 分类更新（包括单基因型 EDS 采用“致病基因+临床类型”的二元分类、hEDS 与 HSD 合并为一个诊断类别、hEDS 与肌病型 EDS 不再归为 EDS 类型）。在患者组织和相关医生反对后，该刊撤下两篇论文。这是关于学术出版与命名分类争议的新闻报道，不包含任何临床疗效或诊断准确性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "期刊撤稿这一事件本身明确，但争议的分类提案目前状态未定，且没有给出任何临床数据或最终推荐，实际临床含义不明。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "仅为新闻报道，描述的是已撤下的命名/分类提案，无原始研究数据、无诊断准确性或预后证据；对临床实践不构成可直接引用的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为期刊撤稿与学界/患者团体争议的报道，未提供新的临床研究结果，也不改变既有 EDS/HSD 诊断与管理的证据基础。",
+"key_points": [
+"AJMG 撤回两篇关于 hEDS 重命名的争议论文，此前遭到患者组织与临床医生反对",
+"拟议的三项变更包括 hEDS 与 HSD 合并、hEDS 与 mEDS 不再列为 EDS 类型、单基因型采用基因+临床类型的二元分类",
+"事件提示分类命名变更需充分纳入患者与临床意见，但未提供可引用的临床证据"
+],
+"limitations": [
+"新闻报道，无原始研究设计、样本或结局数据",
+"所涉论文已撤回，相关分类建议不可作为指南或实践依据",
+"未涉及诊断标准验证或患者结局，临床影响无法评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻报道，不涉及可评价的研究方法学"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "撤稿事件本身确有依据，但分类争议与后续走向未定，无数据支撑"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "仅涉及疾病命名与分类框架，未提供影响诊断准确性或治疗的证据"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "未新增临床证据，反映的是学术出版与共识过程事件"
+},
+"applicability": {
+"score": 30.0,
+"reason": "对 EDS/HSD 相关诊疗团队有沟通与认知层面的参考意义，但无操作性的实践指导"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预或治疗数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:20:58Z"
+}
+},
+"cefc35dc7738": {
+"hash": "392d52001349a456",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：FDA 对 Praxis 试验提出偏倚担忧",
+"summary_zh": "仅有 STAT+ 付费通讯的导语与栏目预告，正文被付费墙遮挡，无法获知 Praxis 试验的具体设计、终点或 FDA 提出偏倚担忧的具体依据。不能据此判断该试验或相关监管关切的实际内容。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要仅含订阅提示与无关栏目内容，无研究结果或具体监管信息，无法判断结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "可获取信息仅标题，无研究设计、样本、终点或监管文件细节，不具备证据评估基础。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "标题提示可能涉及监管对试验偏倚的关切，但正文不可见，无法判断是否构成新证据或仅为二手报道。",
+"key_points": [
+"摘要内容仅为 STAT+ 订阅提示与活动预告，无实质信息",
+"标题提及 FDA 对某试验提出偏倚担忧，但具体试验设计与证据不可见"
+],
+"limitations": [
+"付费墙导致正文缺失，无法评估方法与结果",
+"新闻类二手报道，未经同行评议",
+"未提供监管文件或试验方案细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "正文不可见，无法评估研究设计或监管审查方法"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何可核验数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "试验适应证、终点与监管后果均未知，无法判断临床影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "内容不可见，无法判断相对既有证据的增量"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群或场景信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:20:58Z"
+}
+},
+"ce92bbdeb036": {
+"hash": "0f000bb82d363440",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "中国确认新增中东呼吸综合征（MERS）病例，引发传播疑问",
+"summary_zh": "摘要仅为 STAT 晨间通讯的导语与栏目预告，提到本期涉及阿尔茨海默病预防营销宣传、监狱慢性病等话题，但未给出 MERS 病例数、时间、地点、接触者追踪或测序信息。无法据此评估传播风险或防控影响。",
+"clarity_level": "pending",
+"clarity_reason_zh": "文摘无可评估的病例信息或流行病学数据，仅标题提示存在新增病例。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "无病例数量、检测方法、暴露史或基因组数据，不构成可用于风险评估的循证信息。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若确有新增病例并附流行病学与测序数据，可能具公共卫生意义，但当前可见材料不足以判断。",
+"key_points": [
+"标题提示中国新增 MERS 病例，但摘要未提供任何病例细节",
+"摘要内容主要为通讯栏目介绍，与标题主题不匹配",
+"缺乏接触者追踪、实验室确认方式与病毒序列信息"
+],
+"limitations": [
+"摘要为通讯导语，无实质流行病学数据",
+"二手新闻来源，未经同行评议或官方文件核验",
+"无法判断病例是否为输入性、传播链范围及公共卫生响应级别"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究或监测方法描述"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据可核验，确定性无法评价"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺乏病例严重程度、人群与传播信息，无法评估临床影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断是否补充既有 MERS 流行病学证据"
+},
+"applicability": {
+"score": null,
+"reason": "无地区、人群或时间细节"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预、疫苗或治疗相关数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:20:58Z"
+}
+},
+"cebc7a8eacfc": {
+"hash": "bce05a09dd625cb6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "早期视觉剥夺后整体运动知觉缺陷反映注意分配受损而非信息整合不良",
+"summary_zh": "Current Biology 研究（Orlov 等）显示，先天性白内障延迟治疗导致的长期视觉剥夺不影响整体运动知觉，但损害对主导局部运动信号的选择与增强。结合人群建模与行为学证据，作者将该缺陷归因于自上而下的特征性注意受损，而非运动信息整合异常。属基础视觉神经科学发现，未涉及临床诊疗结局或干预方案比较。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了明确的方向性结论与机制归因，但仅有文字概述，无样本量、效应量与统计细节，结论强度需依赖全文验证。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "为机制性基础研究（行为学+计算建模），可能修正对视觉剥夺后运动知觉缺陷的理论解释，但未提供干预方案、临床终点或患者管理相关证据，尚不改变临床实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对“运动整合缺陷”这一既有解释，该研究提出了注意分配受损的替代机制，对发育期视觉剥夺的神经机制认识提供增量证据，但不属治疗性证据增量。",
+"key_points": [
+"先天性白内障晚期治疗所致长期视觉剥夺未影响整体运动知觉",
+"缺陷定位于对主导局部运动信号的选择与增强环节",
+"人群建模与行为学证据共同支持自上而下、基于特征的注意受损机制"
+],
+"limitations": [
+"仅依据摘要，缺样本量、效应量与统计信息，未见完整同行评议全文内容",
+"机制性研究，未评估任何康复训练或干预的临床获益",
+"研究人群为先天性白内障患者，外推至其他视觉剥夺或成人群体需谨慎"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "摘要显示采用行为学测量与计算人群建模相互印证，但样本量、对照设置与模型假设未披露，无法充分评分"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "行为与建模证据方向一致，但缺具体数据与重复验证信息，确定性中等偏下"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "未评估治疗或康复终点，对临床决策无直接影响"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为视觉剥夺后运动知觉缺陷提供替代机制解释，对基础与转化研究有增量价值"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用面限于先天性白内障等早期视觉剥夺人群的机制研究，非广泛临床人群"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究不涉及干预，无从评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:20:58Z"
+}
+},
+"ce12dde4bb5b": {
+"hash": "be3c428439964f5f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "珊瑚组成的快速变化改变大规模白化的影响范围",
+"summary_zh": "McWilliam等在大堡礁的研究提示，近期珊瑚白化的严重程度与过去8年累积的气候压力及珊瑚群落组成变化有关。快速恢复的珊瑚群落更可能发生严重白化和死亡。摘要仅提供方向性结论，未给出研究设计、样本量、效应量或统计不确定性。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对关联方向表述较明确，但缺乏样本、方法、效应量和置信区间，无法判断结果的精确性与可重复性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "这是海洋生态学研究而非临床研究，不能直接为临床治疗、指南或患者决策提供循证医学证据；且仅有简短摘要，方法学与结果细节不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "相对临床标准治疗或既往临床证据，该研究不构成循证医学证据增量；其在生态学领域的增量需按生态学证据体系另行评估。",
+"key_points": [
+"近期大堡礁珊瑚白化严重程度与前8年累积气候压力相关。",
+"珊瑚群落组成变化可能改变白化影响范围；快速恢复群落更易出现严重白化和死亡。",
+"摘要未提供样本量、研究设计、效应量或统计不确定性。"
+],
+"limitations": [
+"非临床研究，不能外推至人类健康或临床实践。",
+"仅有摘要，缺乏方法学、样本量、统计分析和混杂控制等信息。",
+"摘要中的关联性结论不能等同于因果结论或最终实践建议。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅有摘要，未提供研究设计、样本量、采样方法、统计模型或混杂控制，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "缺乏效应量、置信区间和重复验证信息，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "研究对象为珊瑚礁生态系统，与临床实践、患者结局和医疗决策无直接关联。"
+},
+"incremental_value": {
+"score": null,
+"reason": "在临床循证医学框架下无增量；在生态学领域的增量因缺少方法与既往证据比较而无法判断。"
+},
+"applicability": {
+"score": 0.0,
+"reason": "不适用于临床人群、干预或诊疗场景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非临床干预研究，无法评估临床获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:21:04Z"
 }
 }
 }
