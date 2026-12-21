@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T17:10:36Z",
+ "updated_at": "2026-12-21T17:30:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T17:10:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 76 条；从当前候选池保留的 76 条中精选 9 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T17:30:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 77 条；从当前候选池保留的 77 条中精选 9 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 76,
-    "total_items": 800,
+    "new_items": 77,
+    "total_items": 801,
     "selected_items": 9,
     "groups": 3,
     "events": 0,
@@ -606,6 +606,7 @@
    "cecbde5f574e",
    "cecc9279dc81",
    "cecd41d1d75b",
+   "ced1aaa59bf4",
    "ced249071a4e",
    "ced52915e875",
    "ceda5fbee7f8",
@@ -1911,6 +1912,23 @@
     "type": "conference",
     "score": 40.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ced1aaa59bf4",
+    "title": "诺华通过收购获得的免疫药物 ianalumab 在最新关键试验中受挫",
+    "original_title": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+    "summary": "BioPharma Dive 报道称，ianalumab 虽已获批用于干燥综合征（Sjögren’s disease），但在免疫性血小板减少症（ITP）的最新关键试验中遭遇挫折。报道仅提及分析师认为该挫折可能降低药物商业潜力，未披露试验名称、设计、样本量、终点或具体结果数据。",
+    "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced1aaa59bf4",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced1aaa59bf4.html",
+    "source_name": "BioPharma Dive",
+    "venue": "BioPharma Dive",
+    "published_at": "2026-12-21T17:15:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 7.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

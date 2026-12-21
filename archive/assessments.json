@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T17:10:58Z",
+"updated_at": "2026-12-21T17:30:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -31968,6 +31968,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T17:10:58Z"
+}
+},
+"ced1aaa59bf4": {
+"hash": "4bce18cd300f521c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "诺华通过收购获得的免疫药物 ianalumab 在最新关键试验中受挫",
+"summary_zh": "BioPharma Dive 报道称，ianalumab 虽已获批用于干燥综合征（Sjögren’s disease），但在免疫性血小板减少症（ITP）的最新关键试验中遭遇挫折。报道仅提及分析师认为该挫折可能降低药物商业潜力，未披露试验名称、设计、样本量、终点或具体结果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有产业新闻摘要，说明 ITP 关键试验受挫及分析师观点，但缺少试验设计、样本量、主要终点、效应量和安全性数据，无法判断结果的具体含义与确定性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "该条目为药企/产业资讯二手线索，未提供原始试验数据或同行评议全文，不能作为疗效或安全性证据，仅提示需追踪后续正式披露。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "虽然报道了可能的阴性试验信号，但未给出可核验的数据或研究设计，不构成相对于既有证据的新增循证医学证据。",
+"key_points": [
+"ianalumab 已在干燥综合征获批，但 ITP 关键试验据报受挫。",
+"报道未提供 ITP 试验的设计、样本、终点或具体结果。",
+"分析师认为该挫折可能影响药物商业前景，尚不能据此评价临床实践影响。"
+],
+"limitations": [
+"仅为产业新闻摘要，无原始试验数据和完整同行评议报告。",
+"未说明 ITP 试验的人群、对照、主要终点、效应量及安全性。",
+"新闻中的分析师评论不能替代疗效与风险证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未报告试验设计、样本量、随机化、对照或终点定义，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无具体结果数据、置信区间或统计检验信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "报道仅提示药物商业前景可能受影响，对 ITP 临床实践的影响需原始试验数据。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅提供未经数据支撑的负面信号线索，未形成可评价的增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明 ITP 患者人群、疾病阶段、地区或合并治疗背景，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T17:30:33Z"
 }
 }
 }

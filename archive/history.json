@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T17:10:36Z",
+ "updated_at": "2026-12-21T17:30:20Z",
  "items": {
+  "ced1aaa59bf4": {
+   "title": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+   "title_zh": "诺华通过收购获得的免疫药物 ianalumab 在最新关键试验中受挫",
+   "item_type": "drug_news",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-21T17:15:00Z",
+   "first_seen_at": "2026-12-21T17:30:20Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/novartis-morphosys-ianalumab-immune-thrombocytopenia-results-first-line/886418/",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce82c18e456e": {
    "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
    "title_zh": "Amgen重金布局siRNA，与Soufflé达成重大合作",
