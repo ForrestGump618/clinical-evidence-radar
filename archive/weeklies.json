@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T10:40:17Z",
+ "updated_at": "2026-12-21T10:50:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T10:40:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 20 条；从当前候选池保留的 20 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T10:50:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 21 条；从当前候选池保留的 21 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 20,
-    "total_items": 744,
+    "new_items": 21,
+    "total_items": 745,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -137,6 +137,23 @@
        "tags": []
       },
       {
+       "id": "cef05ed378a0",
+       "title": "何时开始服用产前维生素？（2026）：Expert Consumers 评选 Needed 入选备孕至孕期配方",
+       "original_title": "When Should You Start Taking Prenatal Vitamins? (2026): Needed Selected for a Formula Designed for Preconception Through Pregnancy by Expert Consumers",
+       "summary": "这是一篇 PR Newswire 发布的产业资讯稿，内容为消费评测机构 Expert Consumers 在 2026 年关于“何时开始服用产前维生素”的评选中，将品牌 Needed 列入推荐，理由是配方具有临床依据、采用生物利用度较高的营养形式并提供灵活补充方案。全文未提供任何原始研究设计、样本量、临床终点或效果数据，属于企业/品牌相关的二手营销线索而非疗效研究。",
+       "url": "https://www.prnewswire.com/news-releases/when-should-you-start-taking-prenatal-vitamins-2026-needed-selected-for-a-formula-designed-for-preconception-through-pregnancy-by-expert-consumers-302972563.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef05ed378a0",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef05ed378a0.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-21T10:45:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 0.0,
+       "score_label": "信息不足",
+       "tags": []
+      },
+      {
        "id": "ceaf5ec7c59e",
        "title": "Sino Biological连续第二年获Scientist.com 2026年供应商认可奖",
        "original_title": "Sino Biological recibe el premio de reconocimiento a proveedores 2026 de Scientist.com",
@@ -147,23 +164,6 @@
        "source_name": "PR Newswire · Health",
        "venue": "PR Newswire · Health",
        "published_at": "2026-12-21T10:35:00Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 0.0,
-       "score_label": "信息不足",
-       "tags": []
-      },
-      {
-       "id": "cec87823bc27",
-       "title": "Ipsen 以最高 8.8 亿美元与 Corellia 达成血液肿瘤 ADC 授权合作，为其血液肿瘤领域第三笔交易",
-       "original_title": "Ipsen adds Corellia to blood cancer dealmaking in pact worth up to $880M",
-       "summary": "Endpoints News 报道，Ipsen 将向 Corellia 支付最高 8.8 亿美元，以获得一款血液肿瘤抗体偶联药物（ADC）的授权许可；这是 Ipsen 近年来在血液肿瘤领域的第三笔投资。报道未披露具体靶点、临床阶段、分子名称，也未披露任何疗效或安全性数据。",
-       "url": "https://endpoints.news/ipsen-extends-blood-cancer-deal-spree-with-corellia-pact-worth-up-to-880m/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec87823bc27",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec87823bc27.html",
-       "source_name": "Endpoints News",
-       "venue": "Endpoints News",
-       "published_at": "2026-12-21T06:30:53Z",
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 0.0,
@@ -540,6 +540,7 @@
    "cec18f593415",
    "cec87823bc27",
    "ceea2d78cf03",
+   "cef05ed378a0",
    "cefe525252de"
   ],
   "pool": [
@@ -879,6 +880,23 @@
     "published_at": "2026-12-21T00:00:00Z",
     "group": "研究证据",
     "type": "research",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cef05ed378a0",
+    "title": "何时开始服用产前维生素？（2026）：Expert Consumers 评选 Needed 入选备孕至孕期配方",
+    "original_title": "When Should You Start Taking Prenatal Vitamins? (2026): Needed Selected for a Formula Designed for Preconception Through Pregnancy by Expert Consumers",
+    "summary": "这是一篇 PR Newswire 发布的产业资讯稿，内容为消费评测机构 Expert Consumers 在 2026 年关于“何时开始服用产前维生素”的评选中，将品牌 Needed 列入推荐，理由是配方具有临床依据、采用生物利用度较高的营养形式并提供灵活补充方案。全文未提供任何原始研究设计、样本量、临床终点或效果数据，属于企业/品牌相关的二手营销线索而非疗效研究。",
+    "url": "https://www.prnewswire.com/news-releases/when-should-you-start-taking-prenatal-vitamins-2026-needed-selected-for-a-formula-designed-for-preconception-through-pregnancy-by-expert-consumers-302972563.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef05ed378a0",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef05ed378a0.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T10:45:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
     "tags": []

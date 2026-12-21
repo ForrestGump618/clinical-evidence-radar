@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T10:40:51Z",
+"updated_at": "2026-12-21T10:50:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -28756,6 +28756,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T10:40:51Z"
+}
+},
+"cef05ed378a0": {
+"hash": "6b3868ded8ac4bbc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "何时开始服用产前维生素？（2026）：Expert Consumers 评选 Needed 入选备孕至孕期配方",
+"summary_zh": "这是一篇 PR Newswire 发布的产业资讯稿，内容为消费评测机构 Expert Consumers 在 2026 年关于“何时开始服用产前维生素”的评选中，将品牌 Needed 列入推荐，理由是配方具有临床依据、采用生物利用度较高的营养形式并提供灵活补充方案。全文未提供任何原始研究设计、样本量、临床终点或效果数据，属于企业/品牌相关的二手营销线索而非疗效研究。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "资讯稿仅陈述第三方消费评测对某一品牌的入选结论，未给出推荐的具体临床依据、营养剂量、对照或结局指标，无法判断其实际推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于企业/公关稿性质的产业资讯，无研究设计、无人群数据、无临床结局，不构成可供临床决策参考的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为消费品评测与品牌宣传，未提供任何新的临床试验或系统评价数据，相对于围孕期叶酸/复合维生素补充的既有标准建议未新增证据。",
+"key_points": [
+"PR Newswire 公关稿，报道消费评测机构 Expert Consumers 将 Needed 品牌列入 2026 年产前维生素推荐。",
+"宣称强调“临床启发式配方”“高生物利用度营养形式”“灵活补充”，但未给出具体成分、剂量或对比数据。",
+"无原始研究、无临床终点、无同行评议，不能作为处方或补充方案依据。"
+],
+"limitations": [
+"仅为产业/公关资讯稿，无研究设计、样本量或结果数据。",
+"评测来自消费类机构，方法与评价标准未披露，属商业性推荐。",
+"未涉及具体围孕期补充时机、剂量及叶酸等关键成分的循证比较，不支持任何临床结论。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究方法、评测流程或数据来源，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 0.0,
+"reason": "无原始数据与结局指标，证据确定性极低，不宜视为疗效或有效性证据。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "品牌入选与临床处方、指南推荐无直接关联，几乎不产生实践影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "未新增相对既有围孕期营养补充证据的任何增量数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定适用人群、地域或具体补充时机，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何有效性或安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T10:50:29Z"
 }
 }
 }
