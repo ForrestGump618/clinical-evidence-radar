@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T00:10:45Z",
+"updated_at": "2026-12-21T00:20:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27986,6 +27986,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T00:10:45Z"
+}
+},
+"ce7094d6893f": {
+"hash": "68c4d45471854306",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ascletis宣布在美国启动ASC36_37o固定剂量复方制剂I期研究：一种潜在首创的每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，用于治疗肥胖",
+"summary_zh": "这是企业新闻稿，称Ascletis已在美国启动ASC36_37o固定剂量复方制剂的I期研究；该药为每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，拟用于肥胖治疗。输入材料没有研究设计、样本量、给药方案、终点或任何结果数据。所谓“潜在首创”为企业表述，尚不能据此得出疗效或安全性结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题及发布来源，未提供摘要、研究方案、入组情况或结果；I期研究刚启动，无法判断临床结果或推荐意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于产业资讯/企业公告，描述的是研究启动而非研究结果；无方法学细节、样本量、终点或安全性数据，不能作为疗效或指南推荐依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "当前材料仅说明一项I期研究启动，未产生可评估的临床结果，因此未新增可用于实践的循证医学证据；未来研究结果可能改变这一点。",
+"key_points": [
+"企业新闻稿称ASC36_37o固定剂量复方制剂的美国I期研究已启动。",
+"该药被描述为每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，拟用于肥胖。",
+"无任何临床结果、样本量、终点或安全性数据，不能形成疗效或风险结论。"
+],
+"limitations": [
+"仅有新闻稿题名和来源，缺少研究方案、样本量、主要终点和结果数据。",
+"“潜在首创”及机制优势为企业表述，未经同行评议的完整研究验证。",
+"I期研究刚启动，距离评估肥胖治疗中的疗效、安全性和临床定位仍很远。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本量、对照、终点或统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无临床结果，无法判断对肥胖治疗实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "仅研究启动公告，未提供相较现有GLP-1/GIP等治疗的新增证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供目标人群、剂量、疗程或入排标准，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或有效性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T00:20:27Z"
 }
 }
 }

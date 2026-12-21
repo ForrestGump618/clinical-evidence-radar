@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T00:10:37Z",
+ "updated_at": "2026-12-21T00:20:15Z",
  "items": {
+  "ce7094d6893f": {
+   "title": "Ascletis Announces Initiation of U.S. Phase I Study of ASC36_37o FDC, a Potentially First-in-Class Once-Weekly Oral Quadruple Peptide Agonist Targeting Amylin Receptor, GLP-1R, GIPR and GCGR, for the Treatment of Obesity",
+   "title_zh": "Ascletis宣布在美国启动ASC36_37o固定剂量复方制剂I期研究：一种潜在首创的每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，用于治疗肥胖",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-21T00:10:00Z",
+   "first_seen_at": "2026-12-21T00:20:15Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/ascletis-announces-initiation-of-us-phase-i-study-of-asc3637o-fdc-a-potentially-first-in-class-once-weekly-oral-quadruple-peptide-agonist-targeting-amylin-receptor-glp-1r-gipr-and-gcgr-for-the-treatment-of-obesity-302971744.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce1a0d288b5b": {
    "title": "Innovent Announces Strategic Acquisition of Puhe Biopharma to Strengthen Small-Molecule R&D Capabilities and Build a Cutting-Edge Pipeline Portfolio",
    "title_zh": "信达生物宣布战略收购普和生物，以强化小分子研发能力并构建前沿管线组合",

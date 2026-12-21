@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T00:10:37Z",
+ "updated_at": "2026-12-21T00:20:15Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T00:10:37Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 6 条；从当前候选池保留的 6 条中精选 6 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T00:20:15Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 7 条；从当前候选池保留的 7 条中精选 7 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 6,
-    "total_items": 730,
-    "selected_items": 6,
+    "new_items": 7,
+    "total_items": 731,
+    "selected_items": 7,
     "groups": 2,
     "events": 0,
     "sources_total": 110,
@@ -85,6 +85,23 @@
     {
      "name": "新药、监管与解读",
      "items": [
+      {
+       "id": "ce7094d6893f",
+       "title": "Ascletis宣布在美国启动ASC36_37o固定剂量复方制剂I期研究：一种潜在首创的每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，用于治疗肥胖",
+       "original_title": "Ascletis Announces Initiation of U.S. Phase I Study of ASC36_37o FDC, a Potentially First-in-Class Once-Weekly Oral Quadruple Peptide Agonist Targeting Amylin Receptor, GLP-1R, GIPR and GCGR, for the Treatment of Obesity",
+       "summary": "这是企业新闻稿，称Ascletis已在美国启动ASC36_37o固定剂量复方制剂的I期研究；该药为每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，拟用于肥胖治疗。输入材料没有研究设计、样本量、给药方案、终点或任何结果数据。所谓“潜在首创”为企业表述，尚不能据此得出疗效或安全性结论。",
+       "url": "https://www.prnewswire.com/news-releases/ascletis-announces-initiation-of-us-phase-i-study-of-asc3637o-fdc-a-potentially-first-in-class-once-weekly-oral-quadruple-peptide-agonist-targeting-amylin-receptor-glp-1r-gipr-and-gcgr-for-the-treatment-of-obesity-302971744.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7094d6893f",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7094d6893f.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-21T00:10:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 0.0,
+       "score_label": "信息不足",
+       "tags": []
+      },
       {
        "id": "ce1a0d288b5b",
        "title": "信达生物宣布战略收购普和生物，以强化小分子研发能力并构建前沿管线组合",
@@ -489,6 +506,7 @@
   "seen_ids": [
    "ce1a0d288b5b",
    "ce4da206e75f",
+   "ce7094d6893f",
    "ce8f2ef5817e",
    "cea4bddf8ff3",
    "cea72403cd7e",
@@ -591,6 +609,23 @@
     "source_name": "PR Newswire · Health",
     "venue": "PR Newswire · Health",
     "published_at": "2026-12-21T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce7094d6893f",
+    "title": "Ascletis宣布在美国启动ASC36_37o固定剂量复方制剂I期研究：一种潜在首创的每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，用于治疗肥胖",
+    "original_title": "Ascletis Announces Initiation of U.S. Phase I Study of ASC36_37o FDC, a Potentially First-in-Class Once-Weekly Oral Quadruple Peptide Agonist Targeting Amylin Receptor, GLP-1R, GIPR and GCGR, for the Treatment of Obesity",
+    "summary": "这是企业新闻稿，称Ascletis已在美国启动ASC36_37o固定剂量复方制剂的I期研究；该药为每周一次口服四重肽激动剂，靶向胰淀素受体、GLP-1R、GIPR和GCGR，拟用于肥胖治疗。输入材料没有研究设计、样本量、给药方案、终点或任何结果数据。所谓“潜在首创”为企业表述，尚不能据此得出疗效或安全性结论。",
+    "url": "https://www.prnewswire.com/news-releases/ascletis-announces-initiation-of-us-phase-i-study-of-asc3637o-fdc-a-potentially-first-in-class-once-weekly-oral-quadruple-peptide-agonist-targeting-amylin-receptor-glp-1r-gipr-and-gcgr-for-the-treatment-of-obesity-302971744.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7094d6893f",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7094d6893f.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T00:10:00Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 0.0,
