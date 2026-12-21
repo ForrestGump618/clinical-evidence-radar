@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T14:10:56Z",
+"updated_at": "2026-12-21T14:20:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -30184,6 +30184,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T14:10:56Z"
+}
+},
+"cea60ccd057c": {
+"hash": "3f7289bc94db4981",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Prenuvo 新发表研究称：全身 MRI 检出的癌症多数缺乏标准筛查手段",
+"summary_zh": "该条为 PR Newswire 发布的 Prenuvo 企业新闻稿，称其 Polaris 研究已发表并经同行评议，检出癌症中约 68% 属于无常规筛查选项的类型。所给摘要被截断，未提供样本量、灵敏度/特异度、假阳性与过度诊断、分期迁移或死亡率等关键数据。属企业主导的二手线索，不能据此认定全身 MRI 筛查的临床获益。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有企业新闻稿描述与“68%”这一单一比例，研究设计、入组人群、检出率分母、随访结局均缺失，无法判断该数字的临床含义。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "即使研究已同行评议，本材料仅为新闻稿摘要，未呈现方法学与结局数据；全身 MRI 人群筛查目前缺乏以死亡率或分期迁移为终点的随机对照证据，新闻稿不构成此类证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若 Polaris 确为同行评议的前瞻性队列，可能补充“筛查可发现无常规筛查路径的癌种”的描述性证据；但当前材料无法核实其设计、样本量与结局，无法确认相对既有证据的真实增量。",
+"key_points": [
+"企业新闻稿称 Polaris 研究已同行评议发表，约 68% 检出癌症为无常规筛查手段的类型。",
+"未披露灵敏度、特异度、阳性预测值、分期分布、过度诊断或生存结局。",
+"全身 MRI 用于无症状人群筛查的获益-风险（假阳性、偶然瘤、过度诊疗）仍未被本材料评估。"
+],
+"limitations": [
+"信息源为企业新闻稿（PR Newswire），属二手线索，可能存在选择性报告与商业倾向。",
+"摘要截断，缺少研究设计、样本量、随访时间与结局指标，无法评估方法学质量。",
+"未提供过度诊断、假阳性率及成本效益数据，无法判断对人群筛查路径的实际影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供研究设计、入组方式、样本量、盲法与随访，无法判断方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅单一比例数字，无置信区间与终点数据，证据确定性极低。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "若属实可提示筛查可发现无常规筛查路径的癌症，但缺少分期与生存结局，难以评估对实践的实质影响。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "属描述性发现，未与既有全身 MRI 筛查文献对比，增量价值不明确。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "未报告入组人群特征与医疗体系背景，人群适用性未知，且该服务模式可及性有限。"
+},
+"benefit_risk": {
+"score": 20.0,
+"reason": "未报告假阳性、偶然发现与过度诊断，获益-风险无法评估，此类筛查的主要风险恰在于此。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:20:28Z"
 }
 }
 }

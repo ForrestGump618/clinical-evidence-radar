@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T14:10:38Z",
+ "updated_at": "2026-12-21T14:20:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T14:10:38Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 46 条；从当前候选池保留的 46 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T14:20:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 47 条；从当前候选池保留的 47 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 46,
-    "total_items": 770,
+    "new_items": 47,
+    "total_items": 771,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -154,16 +154,16 @@
        "tags": []
       },
       {
-       "id": "ceff049b83ff",
-       "title": "FDA拒绝批准Hansa的imlifidase用于高度致敏肾移植患者",
-       "original_title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
-       "summary": "FDA拒绝了Hansa Biopharma的imlifidase用于高度致敏肾移植患者的上市申请；该药原本旨在让这类患者更容易获得肾移植。公开信息仅为被截断的新闻摘要，未提供审评依据、临床试验数据或完整结论。该信息属于监管动态，不能作为疗效或安全性的证据。",
-       "url": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceff049b83ff",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceff049b83ff.html",
-       "source_name": "Endpoints News",
-       "venue": "Endpoints News",
-       "published_at": "2026-12-21T12:12:03Z",
+       "id": "cea60ccd057c",
+       "title": "Prenuvo 新发表研究称：全身 MRI 检出的癌症多数缺乏标准筛查手段",
+       "original_title": "Newly Published Prenuvo Research Finds Most Cancers Detected by Whole-Body MRI Have No Standard Screening Test",
+       "summary": "该条为 PR Newswire 发布的 Prenuvo 企业新闻稿，称其 Polaris 研究已发表并经同行评议，检出癌症中约 68% 属于无常规筛查选项的类型。所给摘要被截断，未提供样本量、灵敏度/特异度、假阳性与过度诊断、分期迁移或死亡率等关键数据。属企业主导的二手线索，不能据此认定全身 MRI 筛查的临床获益。",
+       "url": "https://www.prnewswire.com/news-releases/newly-published-prenuvo-research-finds-most-cancers-detected-by-whole-body-mri-have-no-standard-screening-test-302972127.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea60ccd057c",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea60ccd057c.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-21T14:00:00Z",
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 25.5,
@@ -551,6 +551,7 @@
    "ce97249404d9",
    "ce990503b443",
    "cea4bddf8ff3",
+   "cea60ccd057c",
    "cea72403cd7e",
    "ceac43a18b42",
    "ceaccaf23991",
@@ -1349,6 +1350,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cea60ccd057c",
+    "title": "Prenuvo 新发表研究称：全身 MRI 检出的癌症多数缺乏标准筛查手段",
+    "original_title": "Newly Published Prenuvo Research Finds Most Cancers Detected by Whole-Body MRI Have No Standard Screening Test",
+    "summary": "该条为 PR Newswire 发布的 Prenuvo 企业新闻稿，称其 Polaris 研究已发表并经同行评议，检出癌症中约 68% 属于无常规筛查选项的类型。所给摘要被截断，未提供样本量、灵敏度/特异度、假阳性与过度诊断、分期迁移或死亡率等关键数据。属企业主导的二手线索，不能据此认定全身 MRI 筛查的临床获益。",
+    "url": "https://www.prnewswire.com/news-releases/newly-published-prenuvo-research-finds-most-cancers-detected-by-whole-body-mri-have-no-standard-screening-test-302972127.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea60ccd057c",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea60ccd057c.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T14:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

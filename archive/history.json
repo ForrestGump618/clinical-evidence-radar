@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T14:10:38Z",
+ "updated_at": "2026-12-21T14:20:17Z",
  "items": {
   "ceac43a18b42": {
    "title": "Asymchem Successfully Completes Its First EMA-Coordinated Pre-Approval Inspection for API Manufacturing at Tianjin 3 Site",
@@ -17,6 +17,22 @@
    "evidence_value_score": 8,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "cea60ccd057c": {
+   "title": "Newly Published Prenuvo Research Finds Most Cancers Detected by Whole-Body MRI Have No Standard Screening Test",
+   "title_zh": "Prenuvo 新发表研究称：全身 MRI 检出的癌症多数缺乏标准筛查手段",
+   "item_type": "drug_news",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-21T14:00:00Z",
+   "first_seen_at": "2026-12-21T14:20:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/newly-published-prenuvo-research-finds-most-cancers-detected-by-whole-body-mri-have-no-standard-screening-test-302972127.html",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ce990503b443": {
    "title": "ReviR Therapeutics Completes Dosing in Phase 1 Study of AI-Enabled Drug Candidate RTX-117 and Plans Phase 2 Study in Charcot-Marie-Tooth Disease",
