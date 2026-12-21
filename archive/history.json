@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T12:10:16Z",
+ "updated_at": "2026-12-21T12:20:37Z",
  "items": {
+  "ceff049b83ff": {
+   "title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
+   "title_zh": "FDA拒绝批准Hansa的imlifidase用于高度致敏肾移植患者",
+   "item_type": "drug_news",
+   "specialty_id": "nephrology",
+   "published_at": "2026-12-21T12:12:03Z",
+   "first_seen_at": "2026-12-21T12:20:37Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce146617048b": {
    "title": "Novartis’ ianalumab fails as frontline therapy for immune blood disorder",
    "title_zh": "诺华 ianalumab 一线治疗免疫性血小板减少症 III 期研究失败",

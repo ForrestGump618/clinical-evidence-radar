@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T12:10:16Z",
+ "updated_at": "2026-12-21T12:20:37Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T12:10:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 23 条；从当前候选池保留的 23 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T12:20:37Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 24 条；从当前候选池保留的 24 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 23,
-    "total_items": 747,
+    "new_items": 24,
+    "total_items": 748,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -120,6 +120,23 @@
        "tags": []
       },
       {
+       "id": "ceff049b83ff",
+       "title": "FDA拒绝批准Hansa的imlifidase用于高度致敏肾移植患者",
+       "original_title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
+       "summary": "FDA拒绝了Hansa Biopharma的imlifidase用于高度致敏肾移植患者的上市申请；该药原本旨在让这类患者更容易获得肾移植。公开信息仅为被截断的新闻摘要，未提供审评依据、临床试验数据或完整结论。该信息属于监管动态，不能作为疗效或安全性的证据。",
+       "url": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceff049b83ff",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceff049b83ff.html",
+       "source_name": "Endpoints News",
+       "venue": "Endpoints News",
+       "published_at": "2026-12-21T12:12:03Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 25.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      },
+      {
        "id": "ce71f9afbf7b",
        "title": "Orphalan宣布KIZFIZO®（替莫唑胺）口服混悬液获欧盟委员会上市许可，用于恶性胶质瘤",
        "original_title": "Orphalan Announces European Commission Marketing Authorisation for KIZFIZO® (temozolomide) Oral Suspension in Malignant Glioma",
@@ -147,23 +164,6 @@
        "source_name": "Endpoints News",
        "venue": "Endpoints News",
        "published_at": "2026-12-21T11:57:23Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 1.5,
-       "score_label": "信息不足",
-       "tags": []
-      },
-      {
-       "id": "cefe525252de",
-       "title": "中国生物药企信达生物拟以约2.24亿美元收购初创公司普和生物",
-       "original_title": "Innovent, a China biotech heavyweight, to buy startup Puhe Biopharma for $224M",
-       "summary": "Endpoints News报道，信达生物（Innovent Biologics）将以约15亿元人民币（约2.24亿美元）收购国内小型药物发现初创公司普和生物（Puhe Biopharma）。该报道属于产业并购资讯，摘要中未披露任何候选药物、临床阶段、疗效或安全性数据。",
-       "url": "https://endpoints.news/innovent-a-china-biotech-heavyweight-to-buy-startup-puhe-biopharma-for-224m/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefe525252de",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefe525252de.html",
-       "source_name": "Endpoints News",
-       "venue": "Endpoints News",
-       "published_at": "2026-12-21T03:12:44Z",
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 1.5,
@@ -543,7 +543,8 @@
    "cec87823bc27",
    "ceea2d78cf03",
    "cef05ed378a0",
-   "cefe525252de"
+   "cefe525252de",
+   "ceff049b83ff"
   ],
   "pool": [
    {
@@ -934,6 +935,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 31.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ceff049b83ff",
+    "title": "FDA拒绝批准Hansa的imlifidase用于高度致敏肾移植患者",
+    "original_title": "FDA rejects Hansa's imlifidase for highly sensitized kidney transplant patients",
+    "summary": "FDA拒绝了Hansa Biopharma的imlifidase用于高度致敏肾移植患者的上市申请；该药原本旨在让这类患者更容易获得肾移植。公开信息仅为被截断的新闻摘要，未提供审评依据、临床试验数据或完整结论。该信息属于监管动态，不能作为疗效或安全性的证据。",
+    "url": "https://endpoints.news/fda-rejects-hansas-imlifidase-for-highly-sensitized-kidney-transplant-patients/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceff049b83ff",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceff049b83ff.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-21T12:12:03Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 25.5,
     "score_label": "有限证据价值",
     "tags": []
    }

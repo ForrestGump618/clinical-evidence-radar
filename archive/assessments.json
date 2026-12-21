@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T12:10:30Z",
+"updated_at": "2026-12-21T12:20:50Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -28921,6 +28921,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T12:10:30Z"
+}
+},
+"ceff049b83ff": {
+"hash": "ff2d2b5bcae95d7e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA拒绝批准Hansa的imlifidase用于高度致敏肾移植患者",
+"summary_zh": "FDA拒绝了Hansa Biopharma的imlifidase用于高度致敏肾移植患者的上市申请；该药原本旨在让这类患者更容易获得肾移植。公开信息仅为被截断的新闻摘要，未提供审评依据、临床试验数据或完整结论。该信息属于监管动态，不能作为疗效或安全性的证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "标题明确给出FDA拒绝批准这一监管结论，但摘要被截断，缺少审评理由、关键试验结果及适用条件等细节。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "该信息属于药企或监管新闻类二手信息，不含原始研究设计、样本量或疗效安全性数据；拒绝批准虽反映监管结论，但不足以构成可评价的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "这只是监管拒绝批准的新闻，未提供新的试验数据或分析，不能相对现有标准治疗新增循证医学证据。",
+"key_points": [
+"FDA拒绝批准imlifidase用于高度致敏肾移植患者的上市申请",
+"该药的目标是降低高度致敏患者接受肾移植的障碍",
+"现有信息仅为新闻摘要，缺少审评文件与试验数据，无法评估疗效与安全性"
+],
+"limitations": [
+"新闻摘要被截断，未提供FDA审评理由、完整临床试验结果或安全性信息",
+"该信息属于药品新闻或监管动态类二手线索，未经同行评议的原始数据验证",
+"拒绝批准不等于否定机制价值，但也不能据此推断疗效或风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅为新闻摘要，没有研究设计、样本量、终点或统计方法信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有原始数据或审评细节，疗效与安全性的证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "拒绝批准意味着该药暂不能用于高度致敏肾移植患者，对当前临床实践基本无直接影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "这只是监管决定新闻，未提供新的疗效或安全性数据，增量证据价值很低。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群虽提及高度致敏肾移植患者，但缺少纳入标准、数据与批准状态细节，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺少疗效和安全性数据及审评意见，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:20:50Z"
 }
 }
 }
