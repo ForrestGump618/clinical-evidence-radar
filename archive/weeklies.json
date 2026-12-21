@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T00:40:37Z",
+ "updated_at": "2026-12-21T02:50:41Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T00:40:37Z",
+   "generated_at": "2026-12-21T02:50:41Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 7 条；从当前候选池保留的 7 条中精选 7 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 7,
@@ -65,9 +65,9 @@
       },
       {
        "id": "cec18f593415",
-       "title": "STAT+：美国国会通过重大卫生政策打包法案，并确认卫生总监与HHS多名人选",
+       "title": "STAT+：国会通过大型卫生立法包，并确认卫生总监与HHS高层任命",
        "original_title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-       "summary": "报道称美国参议院在凌晨通过一揽子卫生政策立法，内容包括控制药价、提高Medicare医师支付、增加社区卫生中心拨款，尚待总统签署。同时确认Nicole Saphier为卫生总监（surgeon general），Chris Klomp任HHS副部长、Ge Bai任助理部长等。全文需订阅，摘要未提供任何研究设计、样本或临床结局数据。",
+       "summary": "美国参议院在周日凌晨通过一项含多项卫生政策的立法包，内容包括提高医师Medicare支付、增加社区卫生中心经费及控制药价，并将提交总统签署；同时确认Nicole Saphier（纪念斯隆凯特琳癌症中心放射科医师）任卫生总监及多位HHS官员。该文为政策新闻，未提供临床研究设计、样本或疗效数据，且正文需付费阅读。",
        "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
        "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec18f593415",
        "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec18f593415.html",
@@ -76,7 +76,7 @@
        "published_at": "2026-12-20T19:56:40Z",
        "group": "研究证据",
        "type": "research",
-       "score": 0.0,
+       "score": 7.5,
        "score_label": "信息不足",
        "tags": []
       }
@@ -566,9 +566,9 @@
    },
    {
     "id": "cec18f593415",
-    "title": "STAT+：美国国会通过重大卫生政策打包法案，并确认卫生总监与HHS多名人选",
+    "title": "STAT+：国会通过大型卫生立法包，并确认卫生总监与HHS高层任命",
     "original_title": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
-    "summary": "报道称美国参议院在凌晨通过一揽子卫生政策立法，内容包括控制药价、提高Medicare医师支付、增加社区卫生中心拨款，尚待总统签署。同时确认Nicole Saphier为卫生总监（surgeon general），Chris Klomp任HHS副部长、Ge Bai任助理部长等。全文需订阅，摘要未提供任何研究设计、样本或临床结局数据。",
+    "summary": "美国参议院在周日凌晨通过一项含多项卫生政策的立法包，内容包括提高医师Medicare支付、增加社区卫生中心经费及控制药价，并将提交总统签署；同时确认Nicole Saphier（纪念斯隆凯特琳癌症中心放射科医师）任卫生总监及多位HHS官员。该文为政策新闻，未提供临床研究设计、样本或疗效数据，且正文需付费阅读。",
     "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec18f593415",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec18f593415.html",
@@ -577,7 +577,7 @@
     "published_at": "2026-12-20T19:56:40Z",
     "group": "研究证据",
     "type": "research",
-    "score": 0.0,
+    "score": 7.5,
     "score_label": "信息不足",
     "tags": []
    },

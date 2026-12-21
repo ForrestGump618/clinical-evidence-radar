@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T00:20:27Z",
+"updated_at": "2026-12-21T02:50:56Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27824,58 +27824,58 @@
 }
 },
 "cec18f593415": {
-"hash": "7cf8c4134983f121",
+"hash": "4b2c5a154ecd07bc",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "STAT+：美国国会通过重大卫生政策打包法案，并确认卫生总监与HHS多名人选",
-"summary_zh": "报道称美国参议院在凌晨通过一揽子卫生政策立法，内容包括控制药价、提高Medicare医师支付、增加社区卫生中心拨款，尚待总统签署。同时确认Nicole Saphier为卫生总监（surgeon general），Chris Klomp任HHS副部长、Ge Bai任助理部长等。全文需订阅，摘要未提供任何研究设计、样本或临床结局数据。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "摘要仅为立法进程与人事任命的新闻性叙述，未给出药价条款具体机制、Medicare支付增幅数值或任何临床/经济学结果，且正文被付费墙截断，无法判断其实质内容与影响是否明确。",
+"title_zh": "STAT+：国会通过大型卫生立法包，并确认卫生总监与HHS高层任命",
+"summary_zh": "美国参议院在周日凌晨通过一项含多项卫生政策的立法包，内容包括提高医师Medicare支付、增加社区卫生中心经费及控制药价，并将提交总统签署；同时确认Nicole Saphier（纪念斯隆凯特琳癌症中心放射科医师）任卫生总监及多位HHS官员。该文为政策新闻，未提供临床研究设计、样本或疗效数据，且正文需付费阅读。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "立法通过、人事确认等事实性内容表述明确，但具体条款细节被付费墙截断，且无任何临床结局或量化结果，故仅达中等清晰度。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 10,
-"evidence_value_reason_zh": "该条目被标注为research，但实质为政策/人事新闻报道，无研究设计、样本量、对照或结局指标，不构成可评价的临床证据，也不属于指南或系统评价。",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "属政策/人事新闻，非临床研究或指南；无研究设计、人群、终点与结果数据，无法构成可用于临床决策的循证证据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "内容为立法与人事动态，不涉及新的临床研究结果或疗效/安全性数据，相对于既有标准治疗证据无任何增量。",
+"new_evidence_reason_zh": "内容为卫生立法与人事任命动态，未提供任何新的临床疗效或安全性数据，不新增相对于现有标准治疗的循证证据。",
 "key_points": [
-"参议院通过包含控药价、Medicare医师支付上调、社区卫生中心追加拨款的一揽子卫生法案，待总统签署",
-"确认Nicole Saphier（MSKCC放射科医师）任卫生总监，Chris Klomp任HHS副部长，Ge Bai任助理部长等多名人选",
-"该条目为非同行评议的政策新闻报道，不含临床研究数据"
+"参议院通过卫生立法包，涉及医师Medicare支付、社区卫生中心经费与药价控制，待总统签署",
+"确认Nicole Saphier任卫生总监，并确认Chris Klomp、Ge Bai等HHS官员",
+"属政策新闻，无临床研究设计或结局数据"
 ],
 "limitations": [
-"非同行评议研究，属政策/人事新闻，标签type=research与内容不符",
-"全文付费墙，摘要缺失条款细节（药价机制、支付增幅、资金来源与时间表）",
-"无患者结局、卫生经济学评估或实施研究数据，不能作为诊疗或处方依据"
+"为新闻稿/政策报道，非同行评议研究或指南文件",
+"正文需付费阅读，关键条款与量化影响不可见",
+"未提供任何临床终点、样本量或统计结果，不能据此推断临床获益"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "未涉及任何研究设计、抽样、对照或统计方法，无法评价方法学质量。"
+"reason": "非研究性材料，无研究设计、随机化、对照或统计分析可供评估"
 },
 "certainty_of_evidence": {
-"score": null,
-"reason": "无临床或政策效果数据，立法可能带来的健康结局影响完全未知。"
+"score": 20.0,
+"reason": "立法与任命为可核查的公开事件，但报道内容被截断且无政策实施细则，确定性有限"
 },
 "clinical_impact": {
-"score": 10.0,
-"reason": "药价与医师支付条款可能间接影响可及性与费用，但未提供任何临床终点或实施效果数据，对临床实践的直接影响极低。"
+"score": 15.0,
+"reason": "政策层面可能间接影响支付与药品价格，但对具体诊疗方案无直接影响，缺乏结局数据"
 },
 "incremental_value": {
-"score": 5.0,
-"reason": "属立法与人事进程报道，非新增循证证据。"
+"score": 10.0,
+"reason": "相对于既有循证证据无增量，仅为卫生政策动态信息"
 },
 "applicability": {
-"score": 15.0,
-"reason": "仅适用美国Medicare/卫生体系语境，且摘要信息不足，难以转化为具体实践参考。"
+"score": 20.0,
+"reason": "主要适用于美国医疗政策与支付环境，与临床实践指南的直接适用性低且人群定位不清"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无干预、对照或安全性数据，获益与风险无法评估。"
+"reason": "未报告任何干预、暴露或获益/风险数据，无法评估"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-20T21:12:34Z"
+"assessed_at": "2026-12-21T02:50:56Z"
 }
 },
 "cea72403cd7e": {
