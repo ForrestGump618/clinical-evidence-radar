@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T16:50:53Z",
+"updated_at": "2026-12-21T17:00:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -31777,6 +31777,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T16:50:53Z"
+}
+},
+"cecd41d1d75b": {
+"hash": "cab3322e546374f5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AbbVie 以 22 亿美元交易引进 Zepbound 挑战者，扩充减重药物管线",
+"summary_zh": "BioPharma Dive 报道 AbbVie 与 Raynovent Biotech 达成约 22 亿美元授权交易，获得一款机制与礼来 Zepbound（tirzepatide）相似的减重候选药物。报道称该药物有望实现每两周给药一次，但全文未披露任何临床疗效、安全性、样本量或试验设计数据。该条属于企业交易/产业资讯，不含可供循证评价的原始研究结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "交易金额、合作方与“可能每两周给药一次”的定位表述清楚，但关于疗效、安全性、适用人群和开发阶段的关键信息完全缺失，无法对临床结果或实践意义作出任何明确判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "仅有交易公告与给药频次设想，无试验设计、样本量、终点或结果数据，无法评估方法学质量与疗效确定性；作为产业新闻不能作为处方或指南依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条只报告商业授权与研发意向，未产生相对于现有 GLP-1/GIP 类减重标准治疗的新增临床证据；“每两周给药”目前是设想而非已验证结果。",
+"key_points": [
+"AbbVie 与 Raynovent Biotech 达成约 22 亿美元授权交易，获得一款与 tirzepatide 机制相似的减重候选药。",
+"报道提及每两周给药一次的潜在优势，但无任何临床数据支持其疗效或安全性。",
+"属于产业交易资讯，未经同行评议的原始研究结果支撑，不应视为新增循证证据。"
+],
+"limitations": [
+"无试验设计、样本量、主要终点和疗效/安全性结果，无法进行方法学与证据确定性评价。",
+"来源为产业新闻稿性质报道，可能包含企业宣传口径，未经独立同行评议验证。",
+"未说明该候选药的研发阶段（临床前/早期临床）与已有临床数据，适用人群和获益风险无法判断。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "该条为企业交易报道，未涉及任何研究设计、对照设置或统计方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无疗效或安全性数据，无法判断证据确定性高低。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无临床结果，对当前减重治疗实践的影响无法评估。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供新的人体数据，仅在给药频次上提出待验证设想，相较现有证据增量极低。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露研究人群、剂量、开发阶段，适用人群无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺乏安全性与耐受性信息，获益风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T17:00:34Z"
 }
 }
 }

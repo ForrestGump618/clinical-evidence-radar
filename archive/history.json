@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T16:50:40Z",
+ "updated_at": "2026-12-21T17:00:21Z",
  "items": {
   "ce82c18e456e": {
    "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
@@ -16,6 +16,22 @@
    "url": "https://endpoints.news/amgen-leans-heavily-into-sirnas-with-major-souffle-deal/",
    "evidence_value_score": 8,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "cecd41d1d75b": {
+   "title": "AbbVie boosts obesity drug portfolio with $2.2B deal for Zepbound challenger",
+   "title_zh": "AbbVie 以 22 亿美元交易引进 Zepbound 挑战者，扩充减重药物管线",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-21T16:39:00Z",
+   "first_seen_at": "2026-12-21T17:00:21Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/abbvie-raynovent-obesity-drug-deal-china-GLP1-GIP/886425/",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ce23e6d3502d": {
