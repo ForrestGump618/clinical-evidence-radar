@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-20T21:54:05Z",
+ "updated_at": "2026-12-21T00:10:37Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-20T21:54:05Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 5 条；从当前候选池保留的 5 条中精选 5 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T00:10:37Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 6 条；从当前候选池保留的 6 条中精选 6 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 5,
-    "total_items": 729,
-    "selected_items": 5,
+    "new_items": 6,
+    "total_items": 730,
+    "selected_items": 6,
     "groups": 2,
     "events": 0,
     "sources_total": 110,
@@ -85,6 +85,23 @@
     {
      "name": "新药、监管与解读",
      "items": [
+      {
+       "id": "ce1a0d288b5b",
+       "title": "信达生物宣布战略收购普和生物，以强化小分子研发能力并构建前沿管线组合",
+       "original_title": "Innovent Announces Strategic Acquisition of Puhe Biopharma to Strengthen Small-Molecule R&D Capabilities and Build a Cutting-Edge Pipeline Portfolio",
+       "summary": "这是信达生物（HKEX:01801）发布的企业公告类新闻稿，宣布战略收购普和生物（Puhe Biopharma），意在补强小分子研发能力、扩展肿瘤/自免/代谢/心血管/眼科等领域的管线布局。文中仅为企业战略与交易层面的表述，未披露任何具体候选药物、临床试验设计、疗效或安全性数据。作为产业资讯，它属于二手线索，不构成新增临床循证证据。",
+       "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1a0d288b5b",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1a0d288b5b.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-21T00:00:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 0.0,
+       "score_label": "信息不足",
+       "tags": []
+      },
       {
        "id": "cea72403cd7e",
        "title": "10x Genomics 加大临床合作布局（与 UCSD Moores 癌症中心开展多年度研究合作）",
@@ -470,6 +487,7 @@
  "state": {
   "week_id": "2026-W52",
   "seen_ids": [
+   "ce1a0d288b5b",
    "ce4da206e75f",
    "ce8f2ef5817e",
    "cea4bddf8ff3",
@@ -556,6 +574,23 @@
     "source_name": "GEN · Genetic Engineering & Biotechnology News",
     "venue": "GEN · Genetic Engineering & Biotechnology News",
     "published_at": "2026-12-20T21:25:06Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce1a0d288b5b",
+    "title": "信达生物宣布战略收购普和生物，以强化小分子研发能力并构建前沿管线组合",
+    "original_title": "Innovent Announces Strategic Acquisition of Puhe Biopharma to Strengthen Small-Molecule R&D Capabilities and Build a Cutting-Edge Pipeline Portfolio",
+    "summary": "这是信达生物（HKEX:01801）发布的企业公告类新闻稿，宣布战略收购普和生物（Puhe Biopharma），意在补强小分子研发能力、扩展肿瘤/自免/代谢/心血管/眼科等领域的管线布局。文中仅为企业战略与交易层面的表述，未披露任何具体候选药物、临床试验设计、疗效或安全性数据。作为产业资讯，它属于二手线索，不构成新增临床循证证据。",
+    "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1a0d288b5b",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1a0d288b5b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-21T00:00:00Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 0.0,

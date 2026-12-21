@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T21:54:05Z",
+ "updated_at": "2026-12-21T00:10:37Z",
  "items": {
+  "ce1a0d288b5b": {
+   "title": "Innovent Announces Strategic Acquisition of Puhe Biopharma to Strengthen Small-Molecule R&D Capabilities and Build a Cutting-Edge Pipeline Portfolio",
+   "title_zh": "信达生物宣布战略收购普和生物，以强化小分子研发能力并构建前沿管线组合",
+   "item_type": "drug_news",
+   "specialty_id": "ophthalmology",
+   "published_at": "2026-12-21T00:00:00Z",
+   "first_seen_at": "2026-12-21T00:10:37Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cea72403cd7e": {
    "title": "10x Genomics Doubles Down on Clinical Collaborations",
    "title_zh": "10x Genomics 加大临床合作布局（与 UCSD Moores 癌症中心开展多年度研究合作）",

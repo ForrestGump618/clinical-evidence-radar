@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-20T21:54:18Z",
+"updated_at": "2026-12-21T00:10:45Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -27931,6 +27931,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-20T21:54:18Z"
+}
+},
+"ce1a0d288b5b": {
+"hash": "33f1d138ff4a532a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "信达生物宣布战略收购普和生物，以强化小分子研发能力并构建前沿管线组合",
+"summary_zh": "这是信达生物（HKEX:01801）发布的企业公告类新闻稿，宣布战略收购普和生物（Puhe Biopharma），意在补强小分子研发能力、扩展肿瘤/自免/代谢/心血管/眼科等领域的管线布局。文中仅为企业战略与交易层面的表述，未披露任何具体候选药物、临床试验设计、疗效或安全性数据。作为产业资讯，它属于二手线索，不构成新增临床循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "公告仅说明收购意向与研发能力整合目标，未给出交易金额、标的管线明细、任何临床或非临床结果，结果层面无法判断，需等待后续披露与试验数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "企业并购新闻稿不包含研究设计、样本量或临床终点结果，无法用于评估任何治疗措施的疗效与安全性；对临床实践与指南无直接证据贡献。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业收购属研发资源配置层面的商业事件，未提供新的临床对照数据或系统评价结果，相对于现有标准治疗证据无新增循证内容。",
+"key_points": [
+"信达生物宣布战略收购普和生物，意在强化小分子药物研发平台",
+"公告未披露交易细节、具体候选药物或任何临床数据",
+"属于企业新闻稿，需与后续监管文件、管线披露与原始试验数据区分"
+],
+"limitations": [
+"仅为新闻稿/企业公告，未经同行评议，也非原始研究数据",
+"无任何疗效、安全性、样本量或研究设计信息，无法进行证据质量评价",
+"收购能否转化为可及的有效疗法尚需长期验证，公告表述含企业推广倾向"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、对照、样本量或统计方法信息，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未报告任何结局数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "并购公告本身不改变任何临床决策，无诊疗路径相关内容。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅为研发能力与管线布局的商业信息，对现有临床证据体系增量极小。"
+},
+"applicability": {
+"score": null,
+"reason": "未明确目标人群、适应症或候选药物，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T00:10:45Z"
 }
 }
 }
