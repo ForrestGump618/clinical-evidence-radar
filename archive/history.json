@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T13:10:15Z",
+ "updated_at": "2026-12-21T13:20:20Z",
  "items": {
   "ceda5fbee7f8": {
    "title": "The American Diabetes Association Shares 6 Practical Tips for Enjoying Holiday Meals While Managing Diabetes",
@@ -64,6 +64,22 @@
    "url": "https://www.prnewswire.com/news-releases/systimmune-announces-first-patient-dosed-in-global-phase-3-trial-of-trastuzumab-brengitecan-in-second-line-metastatic-urothelial-cancer-302972358.html",
    "evidence_value_score": 10,
    "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce34b099de4a": {
+   "title": "cAMPfield Therapeutics and Salubris Announce Exclusive Worldwide License for Oral α4β7 Integrin Inhibitor",
+   "title_zh": "cAMPfield Therapeutics 与信立泰（Salubris）宣布就口服 α4β7 整合素抑制剂达成全球独家许可协议",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T13:00:00Z",
+   "first_seen_at": "2026-12-21T13:20:20Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/campfield-therapeutics-and-salubris-announce-exclusive-worldwide-license-for-oral-47-integrin-inhibitor-302972756.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "ce1ca7ee9897": {

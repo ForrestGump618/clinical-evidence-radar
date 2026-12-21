@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T13:10:38Z",
+"updated_at": "2026-12-21T13:20:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -29746,6 +29746,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T13:10:38Z"
+}
+},
+"ce34b099de4a": {
+"hash": "6fcb775dbb128ecd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "cAMPfield Therapeutics 与信立泰（Salubris）宣布就口服 α4β7 整合素抑制剂达成全球独家许可协议",
+"summary_zh": "该条为企业合作公告，仅说明 cAMPfield Therapeutics 与 Salubris（信立泰）就一款口服 α4β7 整合素抑制剂签署全球独家授权协议，未披露任何临床前或临床疗效、安全性数据、试验阶段或受试人群信息。属于商业交易资讯，不构成新的循证医学证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有授权交易标题与新闻稿来源，摘要正文为空（PRNewswire），无研究设计、样本量、终点或结果数据，无法判断该药物的疗效与安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "产业新闻/许可公告属于二手线索，不包含可评价的原始试验数据，未提供可核验的方法学信息，循证价值不足以支持任何临床判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "授权交易与开发计划本身不产生新的临床证据；即使后续存在相关试验，本条目也未提供数据，不能视为相对现有标准治疗的新增证据。",
+"key_points": [
+"cAMPfield Therapeutics 与 Salubris 就口服 α4β7 整合素抑制剂达成全球独家许可",
+"公告未披露临床阶段、适应症细节、疗效或安全性数据",
+"α4β7 通路为炎症性肠病等领域的研究方向，但本条未提供相关证据"
+],
+"limitations": [
+"仅为新闻稿/交易公告，无摘要正文与原始研究数据",
+"未说明药物代号、开发阶段、适应症与临床试验注册信息",
+"不能据此推断疗效、安全性或监管审批状态，不可作为处方依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本量、随机化或终点信息，方法学无从评价"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "商业授权公告不直接影响现有临床实践"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅提示未来可能有新药开发，相较现有证据无实质增量"
+},
+"applicability": {
+"score": null,
+"reason": "未披露适应症、人群与给药方案，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T13:20:29Z"
 }
 }
 }
