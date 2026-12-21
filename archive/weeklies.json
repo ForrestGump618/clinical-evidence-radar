@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T16:30:17Z",
+ "updated_at": "2026-12-21T16:40:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T16:30:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 71 条；从当前候选池保留的 71 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T16:40:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 73 条；从当前候选池保留的 73 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 71,
-    "total_items": 795,
+    "new_items": 73,
+    "total_items": 797,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -536,6 +536,7 @@
    "ce1c08803223",
    "ce1ca7ee9897",
    "ce228ea24914",
+   "ce23e6d3502d",
    "ce262467e930",
    "ce287689d7b3",
    "ce29aeaf9c15",
@@ -565,6 +566,7 @@
    "ce97249404d9",
    "ce97f31e785c",
    "ce990503b443",
+   "ce9ee04dbdcb",
    "cea4bddf8ff3",
    "cea60ccd057c",
    "cea72403cd7e",
@@ -1799,6 +1801,40 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce23e6d3502d",
+    "title": "本科生研究者通过蛋白质工程研究肺癌（SIRT7 突变体）",
+    "original_title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
+    "summary": "GEN 的一篇人物报道，讲述斯坦福大学本科生 Goldshtein 在实验室通过蛋白质工程构建 SIRT7 突变体，使其选择性地丧失对 H3K36ac 的去乙酰化酶活性，并借助 add-back 实验研究这些突变体与肺癌表型的关联。全文为科普性、教育性访谈，未给出任何实验结果、样本量或分析数据，也未涉及临床试验、疗效或安全性终点。",
+    "url": "https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce23e6d3502d",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce23e6d3502d.html",
+    "source_name": "GEN · Genetic Engineering & Biotechnology News",
+    "venue": "GEN · Genetic Engineering & Biotechnology News",
+    "published_at": "2026-12-21T16:29:51Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce9ee04dbdcb",
+    "title": "FDA 公布加快药物试验的新路径；Sarepta 精简领导团队",
+    "original_title": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+    "summary": "BioPharma Dive 的新闻摘要：FDA 提出一项拟议规则，拟削减启动临床研究的部分行政性工作；同日报道 Praxis 因收到措辞严于预期的药物拒绝函而股价大跌，Sarepta 精简管理层。内容为监管与产业动态汇编，未涉及具体试验数据、疗效或安全性结果。",
+    "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce9ee04dbdcb",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce9ee04dbdcb.html",
+    "source_name": "BioPharma Dive",
+    "venue": "BioPharma Dive",
+    "published_at": "2026-12-21T15:41:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

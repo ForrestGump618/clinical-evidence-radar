@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T16:30:17Z",
+ "updated_at": "2026-12-21T16:40:21Z",
  "items": {
+  "ce23e6d3502d": {
+   "title": "Undergrad Researcher Engineers Proteins to Study Lung Carcinoma",
+   "title_zh": "本科生研究者通过蛋白质工程研究肺癌（SIRT7 突变体）",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-21T16:29:51Z",
+   "first_seen_at": "2026-12-21T16:40:21Z",
+   "organization": "GEN",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.genengnews.com/topics/cancer/undergrad-researcher-engineers-proteins-to-study-lung-carcinoma/",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cee04fa1cd21": {
    "title": "BRC Therapeutics Selected for FDA's Chemistry, Manufacturing, and Controls Development and Readiness Pilot (CDRP) Program",
    "title_zh": "BRC Therapeutics 入选 FDA 化学、生产和控制（CMC）开发与就绪试点（CDRP）项目",
@@ -49,6 +65,22 @@
    "evidence_value_score": 24,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
+  },
+  "ce9ee04dbdcb": {
+   "title": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+   "title_zh": "FDA 公布加快药物试验的新路径；Sarepta 精简领导团队",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T15:41:00Z",
+   "first_seen_at": "2026-12-21T16:40:21Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/fda-rule-trials-sarepta-praxis-lohypto-veraxa-ipsen/886349/",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce8ce2664cb9": {
    "title": "Congress passes year-end healthcare bill benefitting biosimilars and generics",

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T16:30:26Z",
+"updated_at": "2026-12-21T16:40:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -31612,6 +31612,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T16:30:26Z"
+}
+},
+"ce23e6d3502d": {
+"hash": "938727691b894f57",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "本科生研究者通过蛋白质工程研究肺癌（SIRT7 突变体）",
+"summary_zh": "GEN 的一篇人物报道，讲述斯坦福大学本科生 Goldshtein 在实验室通过蛋白质工程构建 SIRT7 突变体，使其选择性地丧失对 H3K36ac 的去乙酰化酶活性，并借助 add-back 实验研究这些突变体与肺癌表型的关联。全文为科普性、教育性访谈，未给出任何实验结果、样本量或分析数据，也未涉及临床试验、疗效或安全性终点。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅是学生科研经历报道，研究对象为体外分子/细胞层面的 SIRT7 工具突变体，未报告任何研究结果、效应量或终点，因此无法判断结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于科普人物报道（二手资讯），内容是本科生的基础分子生物学实验工具构建；没有可核查的数据、对照或统计结果，不能作为循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章不含任何可评估的原研结果，只是对基础科研训练和思路的描述，未相对现有肺癌治疗证据提供增量。",
+"key_points": [
+"仅描述构建对 H3K36ac 去乙酰化活性选择性缺失的 SIRT7 突变体及 add-back 实验思路",
+"SIRT7 与衰老、代谢、基因组稳定性及肿瘤相关，但本文未提供相应数据",
+"属于科普/人物访谈，不是研究论文或临床证据"
+],
+"limitations": [
+"无摘要级结果数据、样本量或实验终点",
+"未经过同行评议全文验证，且是二手媒体叙述",
+"基础分子生物学工具研究，与临床决策距离远，不能外推到患者诊疗"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "报道未提供实验设计、对照、细胞模型或统计方法细节，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "无任何结果数据支持，仅有研究思路描述，证据确定性极低。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "为实验室工具突变体构建，无临床终点，对现行肺癌实践无直接影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "可能为 SIRT7 机制研究提供工具，但本文未报告结果，增量证据价值不成立。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明研究对象人群、模型系统或适用条件，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及任何干预或临床获益/风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:40:36Z"
+}
+},
+"ce9ee04dbdcb": {
+"hash": "cc20344b91824c82",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA 公布加快药物试验的新路径；Sarepta 精简领导团队",
+"summary_zh": "BioPharma Dive 的新闻摘要：FDA 提出一项拟议规则，拟削减启动临床研究的部分行政性工作；同日报道 Praxis 因收到措辞严于预期的药物拒绝函而股价大跌，Sarepta 精简管理层。内容为监管与产业动态汇编，未涉及具体试验数据、疗效或安全性结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "“拟议规则”（proposed rule）本身仍处于立法/规则制定流程，尚未定稿生效，具体条文和影响范围在摘要中未展开；但对“拟削减启动研究的行政负担”这一方向表述清晰。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于监管政策与产业资讯，不构成疗效/安全性证据；其潜在价值在于可能改变临床研究启动的行政流程与时间成本，需待规则文本和评估数据发布后才能进一步判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条为政策提案与公司动态的二手简报，未新增任何临床研究数据或对现行标准治疗证据的补充。",
+"key_points": [
+"FDA 拟议规则可能减少临床研究启动阶段的行政流程",
+"Praxis 收到药物拒绝函（CRL），措辞被投资者解读为严厉；Sarepta 调整管理层",
+"均为监管与产业动态，不含试验数据或疗效结论"
+],
+"limitations": [
+"仅为新闻摘要，未提供拟议规则条文、生效时间表或评估数据",
+"拒绝函与人事变动的具体医学理由未知，不能推断药物有效性问题",
+"属二手产业资讯，未经同行评议或完整原始数据验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "为新闻摘要，无研究设计或方法学内容可评价。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "规则仅为“拟议”状态，公司拒信与人事变动缺乏细节，结论均属未定。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "若规则落地，可能缩短研究启动时间、间接影响证据产出效率，但不直接改变治疗实践。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "属政策/产业线索，未补充现有标准治疗的疗效证据，增量仅限于流程层面。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用机构、研究类型与地区范围，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及任何干预的获益/风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T16:40:36Z"
 }
 }
 }
