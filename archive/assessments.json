@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T14:20:28Z",
+"updated_at": "2026-12-21T14:31:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -2021,31 +2021,58 @@
 }
 },
 "ce33f34f47ee": {
-"hash": "619e59a3d3a610ee",
+"hash": "8679e0f32d6535ba",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ASH 2026：维奈克拉三联方案在FLT3突变AML中诱导高完全缓解率",
-"summary_zh": "会议报道称，I/II期VICEROY试验中维奈克拉联合阿扎胞苷与吉列替尼，在不适合强化诱导化疗的新诊断FLT3突变阳性AML患者中取得较高缓解率。具体CR率、缓解持续时间及安全性数据未在摘要层面呈现。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "仅有会议摘要的定性描述（“robust response rates”），缺少CR率、MRD、生存与毒性等可量化数据，无法判断效应大小。",
+"title_zh": "ASH 2026：维奈克拉三药方案在FLT3突变AML中诱导高CR率",
+"summary_zh": "ASH 2026会议报道的I/II期VICEROY试验显示，维奈克拉+阿扎胞苷+吉特替尼（gilteritinib）三药联合在初诊、不适合强化诱导化疗的FLT3突变阳性急性髓系白血病（AML）患者中产生较高完全缓解率。该结果为早期单臂/剂量探索阶段的会议报告，未提供样本量、CR率精确数值、缓解持续时间或生存数据。属于有前景的早期联合治疗信号，而非确认性证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "联合方案与人群定义清楚、反应方向明确（高CR率），但缺少具体CR率、样本量与生存结果，强度信息不足",
 "evidence_value_level": "low",
-"evidence_value_score": 47,
-"evidence_value_reason_zh": "I/II期早期探索性研究，且为会议摘要；维奈克拉+阿扎胞苷已在非强化治疗AML中有基础证据，加用吉列替尼属增量探索，尚需随机数据支持。",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "I/II期早期、会议报道、无随机对照与成熟生存终点，仅有较高缓解率的方向性信号，属探索性增量证据",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "三联方案可能为不适合强化化疗的FLT3突变AML带来新的选择，但因缺少定量结果、对照及全文验证，是否构成实质性新增证据尚不确定。",
+"new_evidence_reason_zh": "维奈克拉+阿扎胞苷与吉特替尼各自在FLT3突变AML已有基础，但三药联合在该人群为较新探索；单臂早期数据未经随机验证，尚不确定是否构成新证据",
 "key_points": [
-"VICEROY（I/II期）：维奈克拉+阿扎胞苷+吉列替尼用于不适合强化诱导的新诊断FLT3突变AML。",
-"会议报道称缓解率较高，但未给出具体CR率与随访数据。",
-"三联方案的主要顾虑包括骨髓抑制与感染等叠加毒性，需完整安全性数据。"
+"I/II期VICEROY：维奈克拉+阿扎胞苷+吉特替尼用于不适合强化化疗的FLT3突变AML",
+"报道高完全缓解率，但无精确数值与生存数据",
+"会议报道、早期阶段，需随机研究验证"
 ],
 "limitations": [
-"会议摘要未经完整同行评议全文验证，不能作为处方依据。",
-"缺乏对照组与定量终点数据，无法评估相对现有方案的优势。",
-"随访时长与安全性细节缺失，缓解持久性未知。"
+"会议摘要级信息，未经完整同行评议全文验证",
+"早期单臂设计，缺少对照，历史对照偏倚与患者选择偏倚难以排除",
+"未提供缓解持续时间、OS、骨髓抑制等安全性累计数据"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "I/II期剂量探索/单臂设计，虽在患者选择上较聚焦，但无随机对照，样本量未披露"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "无精确CR率、置信区间与生存数据，会议摘要级证据确定性低"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "针对高需求的FLT3突变且不适合强化化疗人群，可能影响后续研究设计，但尚未改变标准实践"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "三药联合在FLT3突变AML的早期信号具有探索价值，但属增量而非确证性证据"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群为初诊且不适强化诱导化疗者，贴近老年/合并症患者；但分子检测条件与用药可及性未讨论"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "三药叠加可能增加骨髓抑制与毒性负担，材料未提供安全性数据，获益风险尚未量化"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:16:17Z"
+"assessed_at": "2026-12-21T14:31:35Z"
 }
 },
 "ce33395e11c4": {
@@ -6466,31 +6493,58 @@
 }
 },
 "ce199d11d68c": {
-"hash": "14084c3a5259a6f8",
+"hash": "172d52a52ee3d4bd",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ASH 2026：A041702试验长期结果显示伊布替尼（ibrutinib）在CLL中的获益",
-"summary_zh": "ASH 2026会议报告了III期Alliance A041702试验的10年随访结果：主要终点未达到，但在老年慢性淋巴细胞白血病（CLL）患者中，伊布替尼仍显示长期获益。会议摘要未展开具体终点、效应量及安全性数据。",
+"title_zh": "ASH 2026：A041702试验长期结果显示伊布替尼在CLL中的获益",
+"summary_zh": "ASH 2026会议报道的III期Alliance A041702试验10年随访结果称，尽管主要终点未达到，伊布替尼在老年慢性淋巴细胞白血病（CLL）患者中仍显示长期获益。该信息来自会议报道，未提供风险比、无进展生存或总生存的具体数值，也未明确对照组构成与‘长期获益’的量化定义。整体方向有参考价值，但结论表述本身存在内在张力（主要终点未达但称获益）。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "“主要终点未达到”这一表述方向明确，但“长期获益”具体指PFS、OS还是其他终点及效应量均未在摘要中说明，且仅有会议报告，细节尚不完整。",
+"clarity_reason_zh": "III期随机试验长期随访的方向性结果已披露，但‘主要终点未达到’与‘长期获益’并存，缺少效应量与统计量，方向可辨而强弱不明",
 "evidence_value_level": "moderate",
 "evidence_value_score": 58,
-"evidence_value_reason_zh": "III期随机试验的10年长期随访具有参考价值，但主要终点为阴性，且仅有会议摘要，属于增量或验证性证据，尚不足以改变实践。",
+"evidence_value_reason_zh": "随机III期设计的10年随访具有较高方法学潜力，但仅有会议摘要级信息、主要终点未达且无全文同行评议，尚不足以改变CLL标准治疗",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "伊布替尼在CLL中已是成熟的标准治疗，本研究主要终点未达到；长期随访可能补充耐久性与安全性信息，但会议摘要不足以确立其作为新增证据。",
+"new_evidence_reason_zh": "伊布替尼在老年初治CLL中已有既往III期证据（如以伊布替尼为基础的方案），本研究主要提供长期随访信息；在主要终点未达的前提下，是否构成新增获益证据需完整数据确认",
 "key_points": [
-"Alliance A041702为III期试验，本次报告10年长期随访结果。",
-"主要终点未达到。",
-"在老年CLL患者中，伊布替尼仍显示长期获益，但具体终点与数据未详。"
+"III期Alliance A041702的10年随访，人群为老年CLL",
+"报道明确主要终点未达到，但称伊布替尼仍具长期获益",
+"仅有会议报道，缺少PFS/OS数值与统计检验"
 ],
 "limitations": [
-"仅为会议摘要，未经完整同行评议全文验证，不能作为最终处方依据。",
-"主要终点未达到，长期获益的定义与统计显著性需查阅全文确认。",
-"研究人群为老年CLL患者，外推至其他人群需谨慎。"
+"会议报道未经完整同行评议全文验证，不能作为处方依据",
+"主要终点未达，长期获益缺少效应量与置信区间支撑",
+"未报道长期毒性/第二肿瘤等安全性累计数据"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "随机对照III期设计本身质量较高，但当前仅会议摘要级报告，缺少方案细节、盲法与统计分析信息"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "主要终点未达且未提供HR/CI/P值，方向性陈述的确定性有限"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "老年CLL一线治疗已有多种BTK抑制剂方案，本研究在主要终点未达情况下对实践影响有限，需等待完整数据"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "主要提供长期随访时段信息，属于增量/验证性而非新机制证据"
+},
+"applicability": {
+"score": 60.0,
+"reason": "老年初治CLL人群与临床常见就诊人群重合度高，适用性相对较好"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "10年随访提示长期获益可能性，但缺少不良反应与停药率数据，获益风险需完整报告"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T16:30:33Z"
+"assessed_at": "2026-12-21T14:31:35Z"
 }
 },
 "cea47140717a": {
@@ -30239,6 +30293,336 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T14:20:28Z"
+}
+},
+"cecc9279dc81": {
+"hash": "bacff515a30460c9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MERS：中国确诊三例病例，其中一例死亡",
+"summary_zh": "WHO通报中国国家疾控局于12月18日报告乌鲁木齐3例实验室确诊MERS-CoV感染，均为50岁以上且有基础疾病者，其中1例死亡、1例曾需重症监护但目前好转。这是中国自2015年以来首次报告MERS病例，WHO指出单峰骆驼为主要传播来源，乌鲁木齐亦存在双峰驼种群。该文属疫情监测通报，未提供病例对照、治疗效果或传播链定量数据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "病例数、实验室确诊状态、地点、年龄与基础疾病、死亡与重症情况均被明确陈述，信息本身清晰；但无治疗、暴露史细节与传播链数据。",
+"evidence_value_level": "low",
+"evidence_value_score": 26,
+"evidence_value_reason_zh": "属于官方监测/疫情通报型信息（BMJ新闻栏目转述WHO通报），非对照研究或系统评价，不提供疗效或比较效果数据；对公共卫生警戒与临床筛查有提示意义，但对标准治疗决策无直接证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新增的是疫情事件与监测信息，而非相对于既往标准治疗或既往证据的新增临床证据；未提供干预、对照或结局比较，不构成循证医学证据增量。",
+"key_points": [
+"中国自2015年以来首次报告MERS-CoV病例，共3例实验室确诊病例，均位于乌鲁木齐，1例死亡",
+"病例均为50岁以上且有基础疾病者，重症风险与既往MERS认识一致",
+"提示需关注单峰/双峰骆驼暴露史与呼吸道样本检测、感染控制与口岸监测"
+],
+"limitations": [
+"为新闻/监测通报，缺少暴露史、潜伏期、接触者追踪与病毒基因序列等关键流行病学细节",
+"无对照或干预设计，不能推断任何治疗或预防措施的有效性",
+"信息源于WHO通报的二次转述，未见完整技术报告或同行评议研究"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "为监测通报/新闻转述，无研究设计、抽样或统计方法可评估"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "实验室确诊与官方通报保障了病例事实的确定性，但缺乏流行病学与临床过程细节，无法评估传播与风险因素"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "主要影响筛查问诊（骆驼暴露史、旅行史）与感染控制警觉，不改变既有治疗方案"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅新增疫情监测信息，不构成相对于既往证据的临床证据增量"
+},
+"applicability": {
+"score": 40.0,
+"reason": "对中国尤其新疆地区临床与公卫人员的病例识别与报告有直接提示，对一般临床实践影响有限"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预研究，无法评估任何获益-风险关系"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:31:01Z"
+}
+},
+"cecbde5f574e": {
+"hash": "2e7aa9134c915ccb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "作者更正：APOE3 Christchurch 纯合子对常染色体显性阿尔茨海默病的抗性：病例报告",
+"summary_zh": "该条目仅为Nature Medicine对一篇已发表病例报告的作者更正（Author Correction）通知，除DOI与更正标识外无任何摘要内容。无法从材料判断更正涉及图表、数据还是作者信息，也未涉及新结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名与更正声明，未说明更正的具体内容、范围或对原结论的影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "更正通知本身不提供研究设计、样本或结果信息；且原始研究为单例病例报告，即使有全文其证据层级亦很低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "更正不涉及新增数据或新结论，不构成任何循证证据增量。",
+"key_points": [
+"条目为作者更正通知，非原始研究或新增数据",
+"原研究为单例病例报告（APOE3 Christchurch 纯合子携带者），证据层级本身很低",
+"更正内容与对原结论的影响无法从现有材料判断"
+],
+"limitations": [
+"缺少摘要与更正详情，无法评估更正是否影响原结论",
+"病例报告（n=1）不能用于推断人群层面的治疗或预防策略",
+"信息不足，不能作为临床决策依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "更正通知无研究设计可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据与结果信息，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无内容可用于判断临床实践影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "更正通知不构成循证证据增量"
+},
+"applicability": {
+"score": null,
+"reason": "未提供可适用的研究人群或结果信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预或结局数据，无法评估获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:31:01Z"
+}
+},
+"ceaf34c66557": {
+"hash": "9b51e3c276416f30",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "胶质瘤诱导的酸中毒促进血管周胶原沉积并限制CD8+ T细胞浸润（Nature Reviews Cancer 研究亮点）",
+"summary_zh": "该文为Nature Reviews Cancer对一项原始研究（Cheng、Huang、Liang、Han等）的研究亮点评述，指出胶质瘤诱导的酸中毒驱动血管周间隙胶原沉积，从而阻碍CD8+ T细胞进入肿瘤、限制抗肿瘤免疫。摘要未给出模型、样本量或效应量等定量信息，属机制性、多为临床前层面的发现。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "机制链条（酸中毒→血管周胶原沉积→CD8+ T细胞浸润受限→抗肿瘤免疫减弱）表述清晰，但无研究设计、样本、效应量与统计信息，结论方向明确而证据细节不明。",
+"evidence_value_level": "low",
+"evidence_value_score": 33,
+"evidence_value_reason_zh": "属二手研究亮点评述，揭示新的肿瘤免疫排斥机制，可能为未来联合治疗提供靶点思路；但缺乏人体数据、定量结果与完整方法学信息，尚不足以影响当前临床实践。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "提供的是生物学机制新知（临床前层面），并非相对于既往标准治疗的疗效或比较性临床证据，不构成循证医学证据增量。",
+"key_points": [
+"胶质瘤诱导的酸中毒与血管周胶原沉积相关，并限制CD8+ T细胞进入肿瘤",
+"提示基质/酸中毒微环境可能是免疫治疗耐药的机制之一",
+"为机制性发现，尚未提供人体或临床终点数据"
+],
+"limitations": [
+"为研究亮点评述（二次文献），未呈现原始研究的方法、样本量与效应量",
+"摘要未说明研究模型（细胞/动物）与是否存在人体样本验证",
+"无任何临床终点，不能据此调整患者诊疗"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "为评述性摘要，未提供原始研究的实验设计与统计方法，无法评分"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "机制性、推测多为临床前，缺乏定量结果与重复验证信息"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "距临床应用较远，目前无法改变胶质瘤诊疗决策"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "提供肿瘤免疫排斥的新机制线索，具假设生成价值但非临床证据增量"
+},
+"applicability": {
+"score": 10.0,
+"reason": "未提供适用人群或可干预靶点的具体转化路径"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预研究，无法评估获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:31:01Z"
+}
+},
+"cea8c21f69a1": {
+"hash": "11ea9c821e6c6447",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "虚拟现实针灸意象疗法治疗慢性腰痛的随机可行性试验",
+"summary_zh": "条目仅显示npj Digital Medicine发表了一项关于虚拟现实针灸意象疗法用于慢性腰痛的随机可行性试验（feasibility trial）题名，未提供摘要、样本量、主要结局或可行性指标结果。因此无法判断其招募/依从性/可接受性等可行性结论，更不能推断疗效。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名，无摘要与结果信息；可行性终点（招募率、依从性、盲法可行性）与任何临床结局均未呈现，结果状态悬而未决。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "材料仅有题名，虽显示为随机可行性试验设计，但缺少样本量、对照组设置与全部结果，按信息不足处理；可行性试验本身亦不足以支持疗效结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若结果为可行且信号积极，可为后续确证性RCT提供依据；但当前无任何结果可判断是否相对既往非药物疗法证据形成增量。",
+"key_points": [
+"研究设计为随机可行性试验，评价VR针灸意象疗法用于慢性腰痛",
+"条目无摘要与结果，可行性与临床结局均未知",
+"即便有可行性结果，也仅为探索性、不足以支持疗效推荐"
+],
+"limitations": [
+"材料仅有题名，缺摘要、样本量、主要终点与统计结果",
+"可行性试验非以疗效检验为设计目的，样本通常不足以支持有效性判断",
+"VR干预涉及设备可及性、盲法难以实施等偏倚风险，当前无从评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "题名提示随机可行性设计，但无随机化方式、盲法、对照与分析方法信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "无任何结果数据，证据确定性极低"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "慢性腰痛常见，但可行性研究即使在完成后亦难以直接改变实践"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "数字疗法/VR干预为较新方向，可能带来增量线索，但当前无法确认"
+},
+"applicability": {
+"score": 45.0,
+"reason": "慢性腰痛人群广泛、非药物需求高，但VR设备与实施资源决定实际可及性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或不良事件数据，无法评估获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:31:01Z"
+}
+},
+"ce6e032216f8": {
+"hash": "b9b306a6a9742bae",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "术后血浆ccfDNA甲基化与结直肠癌切除后复发风险相关",
+"summary_zh": "npj Precision Oncology在线发表的一篇研究，仅公开题名与DOI，提示术后血浆循环游离DNA（ccfDNA）甲基化标志与结直肠癌术后复发风险存在关联。公开信息未提供研究设计、样本量、检测平台、随访时长或效应量等任何结果细节。目前只能视为题目层面的线索，无法判断其为预后生物标志物的发现性研究还是验证性研究。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名与DOI，无摘要与结果数据，无法判断关联强度、统计显著性与临床可操作性，‘associated with’为弱因果表述",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "缺少研究设计、样本量、事件数、多因素校正与验证队列信息，属于信息不足，无法作为循证依据",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "术后ctDNA/甲基化用于结直肠癌微小残留病灶（MRD）检测已有较多既往研究，本研究是否提供增量（如特定甲基化谱、前瞻性验证）无法从题名判断",
+"key_points": [
+"仅题名可见：术后血浆ccfDNA甲基化与结直肠癌复发风险相关",
+"无摘要、无结果数据，设计与样本量未知",
+"属于预后/复发风险关联，不是治疗干预证据"
+],
+"limitations": [
+"仅有题名与DOI，abstract缺失，无法评估方法学质量",
+"预后标志物关联研究不能替代前瞻性临床效用验证",
+"关联性设计可能受残余混杂与检测时点影响，题名层面无法核实"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计（队列/巢式病例对照）、样本量、盲法、检测方法学均未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未披露效应量、置信区间或P值，证据确定性无法评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明是否能改变术后辅助治疗决策或随访策略，无法判断"
+},
+"incremental_value": {
+"score": null,
+"reason": "既有ctDNA MRD证据较多，增量需与既往甲基化/ctDNA研究对比，材料不足"
+},
+"applicability": {
+"score": null,
+"reason": "人群分期、地域、检测平台与可及性信息缺失"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床干预与安全性信息，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:31:35Z"
+}
+},
+"ce6db78be4bf": {
+"hash": "769d9e38b7f8cc8e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "敏感性谱分析揭示临床前神经母细胞瘤模型间一致的药物反应",
+"summary_zh": "npj Precision Oncology刊载的一项临床前研究，仅公开题名与DOI，提示在不同神经母细胞瘤临床前模型中进行药物敏感性谱分析可观察到较为一致的药物反应。公开信息未提供模型数量、药物种类、评价指标或与临床样本的关联。属于临床前探索性线索，不构成临床疗效或诊疗决策证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名，无模型体系、药物列表、一致性量化指标与结果数据，结论的明确性无法判断",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "临床前细胞/动物模型研究，且无摘要与结果数据，距离临床实践层级较远，信息不足以评分",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "神经母细胞瘤药物敏感性筛选已有较多既往模型研究，是否提供新靶点或可转化标志需摘要信息支持",
+"key_points": [
+"临床前神经母细胞瘤模型的药物敏感性谱分析",
+"仅题名可见，模型数量与药物清单未知",
+"临床前证据，不直接推导临床用药"
+],
+"limitations": [
+"无摘要与结果数据，方法学与效应量不可评估",
+"临床前模型一致性与患者体内疗效之间可能存在差距",
+"未说明与既往敏感性筛选研究的差异"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，模型类型（细胞系/类器官/PDX）、重复数与统计方法未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何量化的一致性结果"
+},
+"clinical_impact": {
+"score": null,
+"reason": "临床前研究，临床实践影响无法判断"
+},
+"incremental_value": {
+"score": null,
+"reason": "与既有神经母细胞瘤药物筛选研究的差异不可判断"
+},
+"applicability": {
+"score": null,
+"reason": "模型能否代表高危/复发神经母细胞瘤患者人群未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无人体用药剂量与安全性信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:31:35Z"
 }
 }
 }
