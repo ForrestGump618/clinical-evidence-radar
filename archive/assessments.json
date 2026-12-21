@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T12:20:50Z",
+"updated_at": "2026-12-21T12:31:12Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -28976,6 +28976,446 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T12:20:50Z"
+}
+},
+"ce228ea24914": {
+"hash": "63eb3a73d33676f8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Quantivly 完成750万美元A轮融资，以扩大医学影像服务可及性",
+"summary_zh": "Quantivly 宣布由 Health Enterprise Partners 领投的750万美元A轮融资，资金将用于扩展其AI影像运营平台，以把闲置的扫描仪时间转化为患者可及性与收入。该文属企业融资公告，未涉及任何临床研究设计、患者结局或疗效/安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "公告明确了融资金额与资金用途，但未提供任何临床或运营结局数据，无法据此判断其对影像服务可及性或患者结局的实际影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属企业融资新闻，无研究设计、样本、对照或结局指标，不能作为循证决策依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何原始数据或结局评估，不构成对现有影像运营或临床实践证据基础的补充。",
+"key_points": [
+"由 Health Enterprise Partners 领投的750万美元A轮融资",
+"资金用于扩展AI影像运营平台，提高扫描仪使用效率",
+"公告未披露任何临床或运营结局数据"
+],
+"limitations": [
+"产业/融资新闻稿，属二手线索，非同行评议研究",
+"无样本量、对照、结局指标与研究设计信息",
+"无法区分企业目标与已验证的临床或运营获益"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计或数据采集方法，无法评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无研究数据与结局指标，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅涉及影像运营效率与收入的商业目标，未测量患者层面临床结局。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供可比较的既往或新增数据，增量价值极低。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用机构类型、影像种类或人群，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效或风险数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:30:51Z"
+}
+},
+"ce1c08803223": {
+"hash": "8d0209efdfdb9b27",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Racura Oncology 公布 RC220 联合多柔比星 1 期 CPACS 试验进展，韩国中心推进第2队列",
+"summary_zh": "企业新闻稿称，两例患者已在80 mg/m² RC220联合方案下完成第1个联合周期，迄今未报告安全性事件；导入周期用于在多柔比星给药前筛除不耐受患者，第7家中心计划于2026年12月23日启动。该信息仅为早期1期试验的进度与极小样本安全性描述，未提供疗效数据或完整安全性数据库。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册/企业公告层面的进度与小样本安全性描述（n=2），缺乏剂量递增全貌、不良事件分级与疗效结果，结论尚待完整数据公布。",
+"evidence_value_level": "low",
+"evidence_value_score": 26,
+"evidence_value_reason_zh": "为1期剂量递增试验的新闻稿式进度报告，样本极小、无对照、无疗效终点，仅提示早期耐受性线索，距影响实践尚有距离。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能提供该联合方案的早期耐受性线索，但因样本量极小且未经同行评议全文验证，尚不能视为已确立的新增循证证据。",
+"key_points": [
+"2例患者在80 mg/m² RC220联合多柔比星方案下完成第1周期，未见报告的安全性事件",
+"导入周期用于在多柔比星给药前筛除不耐受患者",
+"第7家研究中心计划2026年12月23日启动第2队列"
+],
+"limitations": [
+"企业新闻稿，未经同行评议全文验证，未披露不良事件分级与实验室数据",
+"样本量极小（n=2），无对照，无法评估疗效或确立安全性特征",
+"未说明主要终点、剂量递增规则与患者入选标准"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "属1期剂量递增联合治疗设计，但未披露剂量递增规则、终点定义与安全性监测方案细节。"
+},
+"certainty_of_evidence": {
+"score": 12.0,
+"reason": "仅2例患者、无对照、无疗效数据，确定性很低。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "早期剂量探索阶段，尚未形成可用于临床决策的疗效或安全性结论。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "为该联合方案的首批人体耐受性线索之一，但信息量不足以构成实质性增量证据。"
+},
+"applicability": {
+"score": 18.0,
+"reason": "目标人群与瘤种/适应证在摘要中未明确，且仅在少数韩国中心开展，外推性有限。"
+},
+"benefit_risk": {
+"score": 12.0,
+"reason": "仅报告'未见安全性事件'，缺乏系统安全性采集与疗效信息，获益风险无法权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:30:51Z"
+}
+},
+"ce14855e8e51": {
+"hash": "26bcb95e6e0ddb92",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "GMC 就新冠疫苗相关言论对心脏病学家 Malhotra 发出正式警告但不再采取进一步行动",
+"summary_zh": "BMJ报道，英国医学总会（GMC）就 Aseem Malhotra 关于新冠疫苗的言论与社交媒体发文（包括称mRNA疫苗与英国王室成员癌症相关的说法）发出正式警告，但认定其执业适宜性未受损，并强调其'反省与补救'证据。报道亦提及最初投诉者对这一决定的批评。",
+"clarity_level": "clear",
+"clarity_reason_zh": "GMC的处理结论（正式警告、不认定执业适宜性受损、不再采取进一步行动）在报道中表述明确，属明确的监管决定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "该文为职业监管与学术言论争议报道，不包含任何临床研究设计、人群数据或疗效/安全性结果，对临床实践的证据基础无贡献。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为监管裁决与舆论反应，未提供疫苗疗效或安全性的新数据，不构成新增循证证据。",
+"key_points": [
+"GMC 就有害/不实的疫苗相关言论向 Malhotra 发出正式警告",
+"GMC 裁定其执业适宜性未受损，提及'反省与补救'",
+"投诉者对决定表示批评，认为监管处理不足"
+],
+"limitations": [
+"属监管与职业行为新闻，非临床研究，无法用于疗效或安全性推断",
+"未呈现被争议言论的原始数据或证据学评估",
+"涉及公开争议与多方立场，报道本身不构成证据等级体系中的任何级别"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无方法学可评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "不涉及可量化的临床证据，确定性不适用。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "对临床诊疗决策无直接影响，仅涉及专业传播与监管规范。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未新增任何临床数据或系统评价结果。"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群与临床场景不适用。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或风险数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:30:51Z"
+}
+},
+"ced52915e875": {
+"hash": "5e62d3ee6a217bbc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AACR 会议侧记：SABCS 2026 上人工智能与乳腺癌诊疗的'超级融合'",
+"summary_zh": "文章综述了2026年圣安东尼奥乳腺癌研讨会（SABCS，12月8-11日）上关于AI在乳腺癌研究与临床落地应用的专题讨论，包括分子分型驱动的精准肿瘤学、诊断到治疗模型及AI代理辅助研究等议题。全文属会议侧记/评论性报道，未提供具体研究的样本量、终点或结果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅概述会议专题与讲者观点，未给出任何具体研究的设计、样本或量化结果，无法形成明确的结果性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "为会议内容综述/评论，非原始研究或系统评价，缺少可提取的效应量与不确定性估计，不能作为实践改变的证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文中未报告新的试验数据或经同行评议的结果，仅传达会议观点，不构成新增循证证据。",
+"key_points": [
+"SABCS 2026 专题讨论AI在乳腺癌'从发现到床旁'的应用",
+"提及分子分型精准治疗需求与AI辅助诊断-治疗模型的潜力与局限",
+"报道未给出具体研究的样本、终点或结果数据"
+],
+"limitations": [
+"会议侧记/评论性文章，未经同行评议的原始数据支持",
+"将会议报告视为最终临床依据存在风险，缺乏外部验证信息",
+"未提供可评估的效应量、置信区间或适用人群界定"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未报道任何原始研究的方法学细节，无法评价。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "无量化结果与验证性数据，证据确定性低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "讨论AI在乳腺癌诊疗的应用前景，但尚无具体结果支撑临床实践改变。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "属观点与会议内容汇总，相较既有AI肿瘤学综述增量有限。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定患者人群、医疗环境与数据可得性要求，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供AI工具的效能与潜在风险数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:30:51Z"
+}
+},
+"cec755ca5e5f": {
+"hash": "f7986031a3d7f91f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Nature Reviews Cancer 研究亮点：Tu-stroma 血液 RNA 标志物用于卵巢癌早期检测",
+"summary_zh": "该条为 Nature Reviews Cancer 的研究亮点（highlight），转述 Wilhelm 等的工作：作者报告一种非侵入性血源性 RNA 标志物（Tu-stroma），用于检出癌前病变及早期高级别浆液性癌（HGSOC），并称其在敏感度和特异度上均优于 CA125。该条只提供编辑性摘要，未给出队列规模、对照设置、验证方式或具体性能数值。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向性结论（优于 CA125）清晰，但无样本量、敏感度/特异度数值、前瞻性验证与分期分布，无法判断是否适用于筛查场景。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属于期刊研究亮点的二次转述，未见原始数据、外部验证或前瞻性筛查队列；虽有潜在临床价值，但现阶段只能视为早期探索性线索，不能作为筛查策略依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "如果原始研究确实纳入了癌前病变和早期 HGSOC 的血样，并对 CA125 做了头对头比较，则可能构成增量诊断证据；但本条未提供可核查的性能数据和验证设计，尚不能确认其相对于既有 CA125/影像学路径新增了循证证据。",
+"key_points": [
+"Tu-stroma 为非侵入性血源性 RNA 标志物，目标为癌前病变与早期 HGSOC",
+"摘要宣称其在敏感度与特异度上均优于 CA125",
+"信息来自期刊研究亮点，非完整原始论文报告"
+],
+"limitations": [
+"仅为研究亮点式二次摘要，无样本量、研究设计、盲法与参考标准信息",
+"未报告绝对敏感度/特异度、阳性预测值及假阳性导致的过度诊断风险",
+"卵巢癌筛查已知存在低患病率下阳性预测值偏低的问题，本条无法评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本量、对照、盲法与验证队列，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "仅有单篇研究的编辑性转述且宣称优于 CA125，缺乏外部验证与统计量，确定性低"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "若性能属实，可能影响高危人群早期检测路径，但缺乏前瞻性筛查数据，短期难以改变实践"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "相对 CA125 的头对头改进在卵巢癌早检领域属有意义的增量方向，但需原始数据确认"
+},
+"applicability": {
+"score": 35.0,
+"reason": "目标人群（癌前病变/早期 HGSOC、是否高危筛查人群）未界定，外推性不明"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "血检本身创伤小，但假阳性、过度诊断与后续手术风险缺乏数据，获益-风险无法量化"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:31:12Z"
+}
+},
+"ceaccaf23991": {
+"hash": "5a3a8e3a3e34e67e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "儿童溃疡性结肠炎中微生物硫代谢与宿主 H2S 解毒蛋白的失衡",
+"summary_zh": "Butcher 等对初治儿童溃疡性结肠炎患者进行肠道微生物生物地理分析，发现沿回肠-结肠轴存在空间性菌群改变，且这些改变也见于临床未受累区域。蛋白组与代谢组进一步显示结肠特异的氨基酸代谢改变及与 H2S 解毒相关的蛋白变化，或可解释病变的解剖定位。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要只说明存在相关性观察（空间菌群改变、H2S 解毒蛋白改变），未给出效应量、样本量、因果验证或临床终点，机制解释为“可能”。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于机制性、假设生成型研究，对疾病定位和病理生理理解有增量价值，但不涉及治疗干预或诊断准确性验证，暂不能改变临床实践。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该研究增加的是病理生理机制层面的认识（硫代谢/H2S 解毒轴），而非相对于现有诊疗标准的疗效或诊断证据，不构成循证实践层面的新增证据。",
+"key_points": [
+"初治儿童 UC 中沿回肠-结肠轴存在空间性菌群改变，临床未受累区亦受累",
+"蛋白组/代谢组提示结肠特异氨基酸代谢与宿主 H2S 解毒蛋白改变",
+"机制性发现，可能解释病变定位，但无干预或临床终点"
+],
+"limitations": [
+"为横断面关联性多组学分析，无法确定因果方向",
+"摘要未提供样本量、对照构成与统计效应量",
+"儿童 UC 结果外推至成人 UC 需独立验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述样本量、对照设置、组学平台与多重比较校正，无法评估"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "观察性多组学关联，机制解释为推测性，确定性低"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "无治疗或诊断终点，短期内对临床决策影响有限"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为 UC 病变定位提供新的硫代谢/H2S 假说，属机制增量而非实践增量"
+},
+"applicability": {
+"score": 20.0,
+"reason": "人群限定为初治儿童 UC，且机制结论的转化路径未明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预性暴露或临床结局，获益-风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:31:12Z"
+}
+},
+"ce182cfe4ab6": {
+"hash": "3fbc6d6106ff9230",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "精神分裂症多基因风险与可变多聚腺苷酸化相关：或经突触基因受损介导",
+"summary_zh": "该研究对来自精神分裂症、双相障碍和重性抑郁障碍个体的 iPSC 衍生神经元进行多组学分析与功能实验，提示 3ʹ-UTR 可变多聚腺苷酸化可能是精神分裂症多基因风险评分相关的分子特征，并影响突触相关基因。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要用“suggest/putative”表述，未给出样本量、效应量、统计阈值与独立重复，结论定性为“可能相关”。",
+"evidence_value_level": "low",
+"evidence_value_score": 26,
+"evidence_value_reason_zh": "属于体外细胞模型的功能基因组学机制研究，对精神疾病分子机制有探索价值，但离临床应用（诊断、分层、治疗）距离远，且无独立队列验证信息。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该研究未提供诊疗干预或诊断准确性的新证据，只增加多基因风险与 RNA 加工（APA）之间关联的机制线索，不构成临床循证证据增量。",
+"key_points": [
+"使用 iPSC 衍生神经元，覆盖精神分裂症、双相障碍与重性抑郁障碍",
+"提示 3ʹ-UTR 可变多聚腺苷酸化与精神分裂症多基因风险评分相关",
+"影响突触相关基因，属机制性发现"
+],
+"limitations": [
+"体外 iPSC 神经元模型难以反映体内环路与发育时序",
+"摘要未说明样本量、重复性与独立验证队列",
+"为相关性/功能线索，未建立因果关系或临床可测标志物"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未交代样本规模、统计方法与功能实验设计，无法评估"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "体外模型的探索性关联，用词为 suggest/putative，确定性低"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "无诊断、预后或治疗终点，临床影响短期内极小"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "为精神分裂症多基因风险提供 APA 这一新分子层面解释，属机制增量"
+},
+"applicability": {
+"score": 10.0,
+"reason": "离体细胞模型的发现向患者诊疗转化路径不明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非干预研究，无获益-风险可评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:31:12Z"
+}
+},
+"ce14db97fb4c": {
+"hash": "e6b521b31b0cce9d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "全球人群多样性提升罕见病面部图像分析的诊断准确性",
+"summary_zh": "该研究指出，AI 辅助面部图像分析可支持罕见病诊断，但训练数据以欧洲血统个体为主会限制对代表性不足人群的性能。作者利用全球患者肖像资源显示，增加血统多样性可显著提高这些人群的诊断准确性。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向性结论明确（增加多样性提升欠代表人群的诊断准确性），但未说明纳入的疾病种类数、样本量、准确率提升幅度与验证方式。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "属于诊断算法性能与公平性研究，若数据成立对罕见病 AI 工具有实际意义，但本条缺乏具体性能指标、外部验证与前瞻临床影响评估，证据层级有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "针对“AI 面部表型分析在不同血统人群中的性能差异”这一具体问题，该研究可能提供新的量化证据；但缺少准确率数值、队列构成与前瞻验证细节，无法确认其是否足以改变现有诊断流程。",
+"key_points": [
+"AI 面部图像分析可辅助罕见病诊断，但训练集以欧洲血统为主导致人群间性能不均",
+"使用全球患者肖像资源增加血统多样性后，欠代表人群诊断准确性显著提升",
+"提示罕见病 AI 工具的公平性与泛化性依赖训练数据的祖源代表性"
+],
+"limitations": [
+"摘要未提供样本量、疾病谱、准确率绝对增幅与置信区间",
+"肖像数据来源与伦理/隐私处理未描述",
+"缺乏真实临床场景中的前瞻验证与对诊断路径的影响评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述数据集构成、划分方式、金标准与外部验证，无法评估"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "结论为数据集层面的性能比较，缺乏前瞻或独立临床验证信息"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "可能改善欠代表人群的罕见病识别与分诊，但缺少临床终点（确诊时间、错误诊断率）数据"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "直接针对 AI 表型分析的祖源偏倚问题，属有价值的增量证据方向"
+},
+"applicability": {
+"score": 40.0,
+"reason": "结论具全球相关性，但落地依赖各地肖像数据可及性与监管准入"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "潜在获益为更早识别罕见病；风险包括欠代表人群漏诊与误判，但本条未量化"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T12:31:12Z"
 }
 }
 }
