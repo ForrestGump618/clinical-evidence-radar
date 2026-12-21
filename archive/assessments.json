@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T20:12:34Z",
+"updated_at": "2026-12-21T20:40:45Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -34051,6 +34051,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T20:12:34Z"
+}
+},
+"cefdde464983": {
+"hash": "8cfb510af61a8cb7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Bemarituzumab联合化疗与Nivolumab对比化疗与Nivolumab治疗FGFR2b过表达的初治晚期胃癌及胃食管结合部癌",
+"summary_zh": "这是Amgen申办的III期随机对照试验（计划入组515例，FGFR2b过表达初治晚期胃癌/胃食管结合部腺癌），比较Bemarituzumab+化疗(mFOLFOX6或CAPOX)+Nivolumab与安慰剂+化疗+Nivolumab，主要疗效终点为总生存期。登记平台已列为Terminated，公开结果仅显示Part 1安全性导入期8例的数据（DLT 0例、TEAE 8例、治疗相关AE 8例），Part 2的OS对照结果未在结构中呈现。因此目前无法据此判断疗效优劣，终止原因也未在摘要中说明。",
+"clarity_level": "pending",
+"clarity_reason_zh": "登记状态为Terminated，且公开结果仅含Part 1小样本安全性数据（8例）；Part 2以OS为主要终点的组间比较结果、终止原因均未在可见信息中给出，疗效结论悬而未决。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "虽为III期随机双盲设计、样本量大，但试验已终止且公开数据仅8例安全性导入期结果，缺乏任何主要疗效终点对照数据，无法形成可用的循证结论；终止本身可能提示无效或安全性问题，但未证实。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在FGFR2b阳性胃癌中联合抗FGFR2b与免疫治疗本属探索性方向，但现仅有终止状态与极小样本安全性数据，不构成相对现有标准治疗的新增循证证据，也无法判断其是否验证或推翻既往信号。",
+"key_points": [
+"III期随机对照设计，计划515例，主要终点为总生存期",
+"登记状态为Terminated；公开结果仅Part 1安全性导入期8例（DLT 0、TEAE 8例）",
+"Part 2的OS组间比较数据未在可见记录中呈现，终止原因不明"
+],
+"limitations": [
+"仅有登记/结果结构摘要，无同行评议全文，终止原因未说明",
+"公开结果为极小样本（8例）安全性导入期数据，不足以评估安全性或疗效",
+"无组间疗效分析、无置信区间或检验结果，不能形成推荐"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "名义上为III期随机双盲、大样本设计，但已终止且可评估数据仅8例导入期人群，方法学优势无法兑现。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "无主要疗效终点数据，安全性数据样本极小，证据确定性极低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "未能提供可改变胃癌一线治疗实践的疗效证据。"
+},
+"incremental_value": {
+"score": 12.0,
+"reason": "除显示该联合方案试验被终止外，相对既往标准证据无实质增量。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "目标人群为FGFR2b过表达初治胃癌/GEJ癌，人群界定清晰，但试验未完成故适用范围无从落地。"
+},
+"benefit_risk": {
+"score": 15.0,
+"reason": "8例导入期未见DLT，但样本量过小且终止原因不明，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:40:41Z"
+}
+},
+"cef2cdaabed2": {
+"hash": "f9fece32afb67942",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "长效注射用丁丙诺啡与舌下丁丙诺啡在乡村地区治疗阿片类物质使用障碍的随机比较（RXR）",
+"summary_zh": "该研究将140例中重度阿片类物质使用障碍（OUD）乡村患者按2:1随机分配至注射用长效丁丙诺啡（XR-BUP，每4周128mg目标剂量）或舌下丁丙诺啡-纳洛酮（SL-BUP，16–24mg/日），干预期14周，以适应性与可接受性及尿药筛查阴性次数为指标。公开结果显示非处方阿片类尿检阴性的比较OR 0.56（95%CI 0.28–1.09，p=0.086），组间差异未达统计学显著；完成率数据显示XR-BUP组为83%对40%（p=0.819）。作者自述为“pilot trial”，样本量小且设计为探讨实施可行性。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "主要疗效比较的OR 0.56、95%CI跨1、p=0.086，方向与解释不确定；该试验规模小且被作者定位为探索可行性，故无法得出明确的优劣结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "随机对照头对头比较长效注射与舌下丁丙诺啡在乡村场景的应用具有现实价值，但样本仅140例、为试点性质、缺失数据按阳性填补（偏保守但可能引入偏倚），主要终点未达显著性，属早期探索性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "长效丁丙诺啡已在部分人群中获批，本研究提供乡村场景下的头对头随机数据尚属稀缺，但样本与效力不足，未能为“注射剂是否等效或更优”提供确定结论，故增量存疑。",
+"key_points": [
+"2:1随机，n=140，随访14周，比较XR-BUP与SL-BUP在乡村OUD人群",
+"主要终点（非处方阿片类尿检阴性）OR 0.56（95%CI 0.28–1.09，p=0.086），未达显著",
+"完成率提示XR-BUP组83%对SL-BUP组40%，但检验p=0.819，解释需谨慎"
+],
+"limitations": [
+"作者定位为试点研究，样本量与统计效力有限，非确证性设计",
+"缺失尿检结果按阳性填补，可能影响效应估计；各行数值与统计量的对应关系在登记摘要中不够清晰",
+"仅有登记结果摘要，未见同行评议全文，长期依从性与安全性数据不足"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "随机分组、客观尿检终点与实施性指标结合，但为试点规模、缺失值填补规则可能影响估计，统计效能不足。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "主要终点置信区间宽且跨1，结果不确定，难以支持等效或优效结论。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "若能证明长效剂型在乡村可及性，可能影响服务模式，但当前证据强度不足以改变处方实践。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "乡村人群头对头随机比较是相对空白的证据缺口，属有价值的探索性增量。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "研究直接入组乡村中重度OUD患者，场景与干预剂量贴近实际用药，外部适用性相对较高。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "两种均为已上市成熟制剂，但本研究未系统呈现安全性/不良事件数据，获益-风险无法在本记录中充分评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:40:41Z"
+}
+},
+"ced3c3f8fc74": {
+"hash": "7ebf09660e2dca30",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Fezolinetant改善接受内分泌治疗的乳腺癌患者血管舒缩症状的II期VENT试验",
+"summary_zh": "该II期随机安慰剂对照试验评估NK3受体拮抗剂Fezolinetant对接受内分泌治疗（ET）的乳腺癌患者潮热、盗汗等血管舒缩症状（VMS）的效果。已公开结果显示VMS每日频率较基线变化：Fezolinetant组-7.06（95%CI -10.47至-3.66），安慰剂组-1.52（95%CI -4.12至1.08），组间比较p=0.042。但试验登记状态为Terminated，实际入组仅9例，属小样本提前终止的初步信号。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "虽有名义上显著性的p=0.042与组间均值差，但入组仅9例且试验终止，未见样本量、随机化细节与随访完整性，效应估计极易受偶然性影响。",
+"evidence_value_level": "low",
+"evidence_value_score": 36,
+"evidence_value_reason_zh": "为随机对照II期设计、目标人群（乳腺癌ET相关VMS）临床需求明确且现有选择有限，但9例提前终止使其仅为假设生成的初步信号，远不足以支撑处方或指南推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "Fezolinetant在绝经后VMS中已有证据，但在乳腺癌内分泌治疗人群属新探索；该项9例终止试验只能视为新假设线索，尚不构成确证性的新增循证证据。",
+"key_points": [
+"II期随机安慰剂对照，评估Fezolinetant治疗乳腺癌内分泌治疗相关VMS",
+"VMS频率变化-7.06对-1.52，p=0.042，提示可能的短期获益信号",
+"实际仅入组9例且试验Terminated，不具备确证力"
+],
+"limitations": [
+"样本量极小（9例）且提前终止，统计效能与随机化平衡难以保证",
+"登记结果仅呈现主要终点，缺少安全性（含肝毒性）与内分泌治疗依从性数据",
+"无同行评议全文，适用人群（不同ET药物、绝经状态）界定不清"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "随机双盲安慰剂对照的思路合理，但n=9、提前终止导致方法学可靠性严重受限。"
+},
+"certainty_of_evidence": {
+"score": 22.0,
+"reason": "效应量虽较大但置信区间宽、事件数极少，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "若被更大样本验证，可能填补乳腺癌ET相关VMS的非激素治疗空白，但当前不能改变实践。"
+},
+"incremental_value": {
+"score": 38.0,
+"reason": "针对肿瘤治疗相关症状的新适应人群探索具有增量意义，但证据强度不足以确认增量。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "人群为I–III期乳腺癌接受ET者，临床常见，但激素受体状态与ET种类等关键亚组信息未披露。"
+},
+"benefit_risk": {
+"score": 25.0,
+"reason": "Fezolinetant已知存在肝损伤监测要求，本研究未报告肝脏安全性数据，乳腺癌人群中的获益-风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:40:41Z"
+}
+},
+"cea702cc808c": {
+"hash": "6777e45d27ceaa89",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MT-0551（Inebilizumab）治疗系统性硬化症的III期研究",
+"summary_zh": "该III期研究原计划在系统性硬化症（SSc）患者中评估MT-0551（Inebilizumab）对比安慰剂在第26周对改良Rodnan皮肤厚度评分（mRTSS）的优效性，并评估安全性与药代动力学。登记状态为Terminated，实际入组仅4例；公开结果仅零散列出安慰剂组（0、1.3、1.6）与开放标签期MT-0551组（-2.3、-4.7、-5.3）的mRTSS变化数值，无组间比较分析。",
+"clarity_level": "pending",
+"clarity_reason_zh": "研究提前终止且入组仅4例，公开结果仅有个别组别的零散数值、无统计分析与对照比较，无法得出任何疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "名义III期但仅4例入组即终止，无随机对照比较分析，数据量不足以支持任何方向的结论，属信息不足而非弱证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "目前无随机对照有效性数据，无法相对现有SSc治疗证据形成任何新增循证信息。",
+"key_points": [
+"名义III期、目标优效性比较mRTSS，但实际仅入组4例即终止",
+"结果仅列出个别组别的mRTSS变化数值，无组间统计比较",
+"无安全性、药代动力学或有效性可评估数据"
+],
+"limitations": [
+"入组4例即终止，样本量与统计分析均不可用",
+"登记结果仅为零散数值，组别对应与时间点信息不完整",
+"无同行评议全文，终止原因与任何安全性信号均未说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 10.0,
+"reason": "III期标签下实际执行规模为4例，随机对照与主要终点分析无法成立。"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "无任何可解释的对照分析，证据确定性近于无。"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "不可能对SSc皮肤纤维化治疗实践产生任何影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供相对现有免疫抑制治疗的增量信息。"
+},
+"applicability": {
+"score": 10.0,
+"reason": "目标人群为SSc，但样本量过小，无法推广到任何亚组。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未见安全性/不良事件数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:40:41Z"
+}
+},
+"cec314c2f834": {
+"hash": "c1a3313b2dd652fa",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Montefiore Einstein 获190万美元资助，用于培训布朗克斯学生参与癌症研究",
+"summary_zh": "这是 PR Newswire 发布的一则机构资助新闻稿：Montefiore Einstein 获得190万美元，用于培训布朗克斯地区学生参与癌症研究。全文没有提供任何临床试验、疗效、安全性或患者结局的数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该条目只是教育或培训类资助公告，不包含研究结果、监管决定或临床推荐，因此无法判断任何临床结局或推荐是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "内容为科研能力建设与教育培训资助，不涉及患者人群、干预或结局测量，因此不属于临床循证证据；仅可作为机构动态线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该公告未报告任何原始研究数据或临床终点，因此不会相对于现有标准治疗或既往证据新增循证医学证据。",
+"key_points": [
+"Montefiore Einstein 获得190万美元资助，用于培训布朗克斯学生开展癌症研究。",
+"该新闻稿仅说明教育培训和科研能力建设，不包含临床疗效或安全性数据。",
+"作为机构新闻稿，未经同行评议，也未提供可供评估的研究细节。"
+],
+"limitations": [
+"该条目是机构新闻稿（drug_news），不是同行评议研究或指南，因此不能作为临床处方或实践依据。",
+"缺少研究设计、样本量、结局指标及数据来源，因此无法评估其循证价值。",
+"教育培训类资助与患者获益之间没有直接因果链，因此不宜外推到临床决策。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "该条目是资助公告，不是研究，因此不存在可供评估的研究设计或方法学。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有报告任何数据、终点或统计结果，因此证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "内容为教育培训与能力建设，不涉及患者结局或临床实践改变。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不提供任何新的临床证据，相对于现有证据没有任何增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述患者人群、干预或适用场景，因此无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告疗效或安全性数据，因此获益风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T20:40:45Z"
 }
 }
 }
