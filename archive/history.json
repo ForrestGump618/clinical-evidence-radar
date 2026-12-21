@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T13:40:18Z",
+ "updated_at": "2026-12-21T14:00:19Z",
  "items": {
+  "ce0061a85baf": {
+   "title": "Fusion Hosts 7th Annual Holiday Event for Families of Pediatric Cancer Patients and Survivors",
+   "title_zh": "Fusion 举办第七届年度假日活动，服务儿童癌症患者及幸存者家庭",
+   "item_type": "drug_news",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-21T13:54:00Z",
+   "first_seen_at": "2026-12-21T14:00:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/fusion-hosts-7th-annual-holiday-event-for-families-of-pediatric-cancer-patients-and-survivors-302971941.html",
+   "evidence_value_score": 3,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce97249404d9": {
+   "title": "Dental Expert Dr. Scott Martinka Discusses What Patients Should Consider Before Getting Veneers in HelloNation",
+   "title_zh": "牙科专家 Dr. Scott Martinka 在 HelloNation 谈患者做牙贴面（veneers）前的注意事项",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T13:52:00Z",
+   "first_seen_at": "2026-12-21T14:00:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/dental-expert-dr-scott-martinka-discusses-what-patients-should-consider-before-getting-veneers-in-hellonation-302967686.html",
+   "evidence_value_score": 2,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cedd55deb729": {
    "title": "Applications Now Open for the 2027 Dr. Derrick Hasenour Scholarship for Medical Students",
    "title_zh": "2027年Dr. Derrick Hasenour医学生奖学金开放申请",

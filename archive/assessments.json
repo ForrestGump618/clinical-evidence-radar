@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T13:40:28Z",
+"updated_at": "2026-12-21T14:00:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -29856,6 +29856,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T13:40:28Z"
+}
+},
+"ce0061a85baf": {
+"hash": "e6cec3dc2d43412b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Fusion 举办第七届年度假日活动，服务儿童癌症患者及幸存者家庭",
+"summary_zh": "这是一则企业/机构公关稿件（PR Newswire 发布），内容是 Fusion 为儿童肿瘤患者及幸存者家庭举办第七届年度假日慈善活动。全文未提供任何研究设计、受试者数据、临床结局或监管信息，属于公益/品牌类公告。不能作为疗效、安全性或任何临床决策依据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与通讯社来源，摘要为空，无任何可评估的临床结果或推荐意见，明确性无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "属于企业公益活动的公关稿，不含原始研究数据、临床结局或监管批准信息，无循证医学证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容与疾病治疗、药物疗效或标准治疗变更无关，不构成相对既有证据的新增证据。",
+"key_points": [
+"PR Newswire 发布的机构公关稿，主题为儿童肿瘤家庭假日公益活动",
+"无研究设计、样本量、临床结局或安全性数据",
+"不涉及任何治疗推荐或监管决定"
+],
+"limitations": [
+"摘要为空，仅有标题与来源，信息严重不足",
+"公关稿非同行评议来源，存在机构宣传倾向",
+"活动信息与临床实践无直接关联"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无方法学可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或结论，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "主题为公益活动，对临床实践无直接影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不涉及治疗或诊断证据，相对既有证据无增量"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及具体人群的诊疗措施，适用性无法评估"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性信息，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:00:32Z"
+}
+},
+"ce97249404d9": {
+"hash": "502fec62b4de3872",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "牙科专家 Dr. Scott Martinka 在 HelloNation 谈患者做牙贴面（veneers）前的注意事项",
+"summary_zh": "这是一则 PR Newswire 发布的牙科医生科普/访谈类资讯，Dr. Scott Martinka 在 HelloNation 平台上就患者选择牙贴面（veneers）前应考虑的事项作出说明。全文为专家观点与患者教育内容，无临床研究数据、样本或结局指标。属于二手评论性线索，不构成循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与通讯社来源，摘要为空，无具体推荐条目或结果数据，无法评估结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 2,
+"evidence_value_reason_zh": "为医生个人观点的媒体科普稿，非系统评价、随机试验或指南，无可核验的方法学与数据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于对已有常识/临床经验的媒体转述，未提供新数据，不构成新增循证证据。",
+"key_points": [
+"PR Newswire 发布的牙科患者教育类资讯，内容为医生个人观点",
+"无研究设计、样本量、疗效或安全性数据",
+"属于评论/科普类二手线索，不能作为处方或操作依据"
+],
+"limitations": [
+"摘要为空，仅有标题与来源",
+"专家个人观点未经同行评议或系统评价验证",
+"无量化数据，无法判断与现有证据的一致性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，缺乏方法学描述"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据支持，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "患者教育类评论，对标准实践的潜在影响无法从材料判断"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "仅为观点转述，无新数据或新证据"
+},
+"applicability": {
+"score": null,
+"reason": "未提供具体人群或适应证信息，适用性无法评估"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与不良事件数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T14:00:32Z"
 }
 }
 }
