@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T02:50:56Z",
+"updated_at": "2026-12-21T03:20:25Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -28041,6 +28041,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T00:20:27Z"
+}
+},
+"cefe525252de": {
+"hash": "bf27572768e74ea8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "中国生物药企信达生物拟以约2.24亿美元收购初创公司普和生物",
+"summary_zh": "Endpoints News报道，信达生物（Innovent Biologics）将以约15亿元人民币（约2.24亿美元）收购国内小型药物发现初创公司普和生物（Puhe Biopharma）。该报道属于产业并购资讯，摘要中未披露任何候选药物、临床阶段、疗效或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "信息仅涉及企业并购；摘要被截断，未提及收购标的的管线资产、研发阶段或任何临床结果，无法判断对临床实践的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "该报道属于二手产业新闻，不包含研究设计、样本或疗效与安全性数据，不构成可评价的循证证据；对临床决策和指南没有直接意涵。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "并购交易本身既不提供新的疗效或安全性数据，也不改变现有标准治疗或既往证据体；仅可能作为未来管线布局的产业线索。",
+"key_points": [
+"信达生物拟以约15亿元人民币（约2.24亿美元）收购普和生物",
+"该消息属于产业并购报道，不是临床研究结果",
+"摘要未披露标的公司的管线、研发阶段或任何临床数据"
+],
+"limitations": [
+"摘要被截断且没有药物名称、靶点、适应证或临床阶段信息",
+"新闻稿/媒体报道属于二手线索，未经同行评议或监管文件核实",
+"并购金额与交易条款不能外推到临床疗效、可及性或获益风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本量或统计方法，该新闻不是临床研究，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有疗效或安全性终点数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "交易对临床实践的影响取决于尚未披露的管线资产与研发阶段，当前未知。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "相对既有标准治疗或指南证据，该报道未新增任何临床证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供目标人群、适应证或地区监管信息，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有药物层面的疗效或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T03:20:25Z"
 }
 }
 }
