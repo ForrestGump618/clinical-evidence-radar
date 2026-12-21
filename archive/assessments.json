@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T18:00:32Z",
+"updated_at": "2026-12-21T18:20:45Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -32215,6 +32215,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T18:00:32Z"
+}
+},
+"ce2bbf9b91bd": {
+"hash": "a5796ba5642825fa",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NIH 启动首个面向年轻人的长新冠药物试验（Brave-LC，低剂量纳曲酮）",
+"summary_zh": "美国 HHS/NIH 宣布启动 Brave-LC 试验，将在年轻长新冠人群中测试低剂量纳曲酮能否改善极度疲劳，属 RECOVER-TLC 计划下第二项长新冠试验、首个专门针对年轻人的试验。该报道仅披露试验启动与设计方向，未提供任何入组人数、终点或疗效结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅报道试验启动与拟验证的科学问题，尚无结果、样本量、主要终点定义或完成时间，无法判断方向与确定性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属于试验立项的新闻通报，非同行评议结果报告；既无数据也无效应估计，不构成可评价的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "启动试验本身不产生新证据，需待结果发表后才能评估其相对现有长新冠治疗证据的增量。",
+"key_points": [
+"Brave-LC 为 NIH RECOVER-TLC 框架下第二项长新冠试验，首个聚焦年轻人群",
+"干预为低剂量纳曲酮，目标症状为长新冠相关极度疲劳",
+"目前为零结果阶段，仅有立项/启动信息"
+],
+"limitations": [
+"无任何疗效或安全性结果，无法评估对实践的影响",
+"入组规模、对照设计、主要终点与随访时长均未披露",
+"来源为新闻报道，非同行评议全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未披露随机化、盲法、对照与样本量，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "仅试验启动公告，无数据，证据确定性极低。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无结果，无法推断对长新冠临床实践的影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "在长新冠治疗领域填补年轻人群空白具潜在价值，但目前未产生增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "纳入标准与人群界定未说明，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T18:20:39Z"
+}
+},
+"cef65eb6edcb": {
+"hash": "75bf6d39ddbd644f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "超越饮酒量：脂肪性肝病中的酒精使用障碍",
+"summary_zh": "Nature Reviews Gastroenterology & Hepatology 评论指出，代谢相关与酒精相关脂肪性肝病均以饮酒量定义，而非以饮酒是否构成问题行为界定，导致酒精使用障碍普遍被低估。作者主张临床医生应在肝病管理中常规筛查并治疗酒精使用障碍，并在临床试验中对其加以测量。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "观点与建议表述明确（筛查、在肝病照护中治疗、在试验中测量），但未给出具体筛查工具、干预方案或支持数据。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属评论/观点性综述，无原始数据或系统检索，建议合理但论证强度有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供新的试验或汇总数据，是对既有认识的再强调与框架性倡议，而非新增循证证据。",
+"key_points": [
+"现行肝病分类以饮酒量而非问题性饮酒界定，可能漏检酒精使用障碍",
+"酒精使用障碍是结局中最可干预的驱动因素之一",
+"倡议在肝病常规照护中筛查与治疗，并在试验中纳入测量"
+],
+"limitations": [
+"评论性文章，缺乏系统检索与定量证据支持",
+"未指明推荐筛查工具或治疗路径的具体实施方式",
+"摘要极简，无法判断证据基础与适用范围"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "评论/观点文章，无研究设计可评价。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "基于专家论述与既有认识，缺乏定量数据支持。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "若能推动肝病门诊常规筛查酒精使用障碍，可能影响流程，但需本地实施证据。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "整合已知概念并提出照护框架，增量有限。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "筛查与干预原则具备普适性，但缺乏具体工具与人群界定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及具体干预的获益-风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T18:20:39Z"
+}
+},
+"cea5c0e08d82": {
+"hash": "950ec43d0761679c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "从基础认知到临床研究：肠道微生物组领域交织前行的步伐",
+"summary_zh": "Nature Reviews 年度回顾概述 2026 年微生物组研究三大方向：共生菌演化史、肠道致敏 T 细胞支持抗肿瘤免疫的机制，以及用于减重维持的明确组分微生物治疗。文章强调三者相互关联，属领域综述性总结，未给出具体效应量。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅列举主题与研究方向，未呈现具体结果、样本或终点，",
+"evidence_value_level": "low",
+"evidence_value_score": 25,
+"evidence_value_reason_zh": "年度研究亮点/综述性介绍，无原始数据或定量结果，证据价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "为对已发表研究的二次概述，本身不构成新增循证证据。",
+"key_points": [
+"聚焦微生物组演化史、抗肿瘤免疫机制与微生物治疗三个方向",
+"提及以明确组分微生物制剂用于减重维持的临床探索",
+"强调基础与临床研究的双向衔接"
+],
+"limitations": [
+"无具体研究设计与结果数据",
+"未涉及临床终点与安全性信息",
+"二次概述，需回溯原始研究核实"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "综述/研究亮点，无原始研究设计可评价。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "无数据，仅为方向性描述。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未呈现临床终点结果，影响未知。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "提供领域全景，但不产生可直接引用的增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "人群、干预与场景均未说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T18:20:39Z"
+}
+},
+"ce7dc4eaa8e1": {
+"hash": "7d6ff53bb90ffb5c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "真菌脂肪酶经脂质重塑促植物病原菌抗真菌药物耐受",
+"summary_zh": "Nature Microbiology 研究在大丽轮枝菌（Verticillium dahliae）中鉴定出一个应激响应性脂肪酶，通过重塑膜脂质促进抗真菌药物耐受。RNA 干扰靶向该机制可提高杀菌剂效力，属植物病理学基础研究，非人体临床数据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "机制、靶点与干预方向表述明确：脂肪酶-膜脂重塑导致药物耐受，RNAi 干预可改善药效；但为实验室/植物病原体系，未涉及量化临床终点。",
+"evidence_value_level": "low",
+"evidence_value_score": 33,
+"evidence_value_reason_zh": "原始基础研究，方法学上属机制验证，临床转化距离远，对人群诊疗实践无直接影响。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在植物病原真菌耐药机制方向提供了新的原始实验证据，但不属于针对人类疾病的标准治疗证据增量。",
+"key_points": [
+"鉴定大丽轮枝菌应激响应性脂肪酶介导膜脂重塑与抗真菌药耐受",
+"RNA 干扰靶向该机制可提升杀菌剂效力",
+"为农业真菌病害防治提供新靶点，与人体临床实践无直接关系"
+],
+"limitations": [
+"摘要极简，缺少实验体系、重复次数与效应定量",
+"为植物病原体系，外推至人类真菌感染需谨慎",
+"未涉及田间/临床验证或安全性评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "机制研究设计（基因/RNAi 干预）逻辑清晰，但摘要不足以判断对照与统计严谨性。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "机制层面的实验证据较确凿，但缺乏外部验证与定量细节。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "植物病原体系，短期无人类临床实践影响。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "对真菌耐药机制研究有增量，但与人类抗真菌治疗的证据链尚远。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "适用对象为植物病原菌，人群适用性极低。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或获益-风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T18:20:39Z"
+}
+},
+"ce16da4d87a4": {
+"hash": "49b1a0ce590f62b9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Metabofon 从转录组特征推断肿瘤代谢组，用于绘制致癌易感性图谱",
+"summary_zh": "Karalis 等报道了一个机器学习平台 Metabofon，可根据基因表达推断肿瘤代谢物水平，并把代谢变化与致癌改变联系起来，以寻找潜在治疗靶点。摘要以携带 PIK3CA 突变的乳腺癌细胞对核苷酸合成的依赖为例，说明该平台可用于发现靶点。该研究属于临床前计算生物学与转化研究，摘要未给出模型性能、验证队列或患者结局数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅概述平台原理与一个乳腺癌 PIK3CA 突变示例，未提供模型性能、训练/验证数据、样本量或统计结果，结论稳健性无法判断。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于临床前计算/转化研究，核心价值在靶点发现与假设生成，缺乏前瞻性验证或患者结局证据，不能直接支持临床实践改变。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究提供从转录组推断代谢组的计算框架，可能新增机制性/临床前线索，但并非相对于现有标准治疗的临床循证证据，其增量价值尚待验证。",
+"key_points": [
+"Metabofon 为机器学习平台，可从转录组推断肿瘤代谢物水平并连接致癌改变。",
+"摘要提示 PIK3CA 突变乳腺癌细胞可能存在核苷酸合成依赖，作为靶点发现示例。",
+"目前仅有摘要级信息，缺少模型性能、外部验证及临床数据。"
+],
+"limitations": [
+"摘要信息极简，未报告训练/验证队列、样本量、模型准确性与外部验证结果。",
+"属临床前计算研究，未涉及患者疗效或安全性结局。",
+"示例性发现需独立实验与临床研究验证，不能据此形成治疗推荐。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未说明训练/验证数据来源、样本量、模型性能及外部验证，方法学质量无法判断。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅摘要级信息，缺少独立验证与临床数据，结论确定性低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "属靶点发现工具，距离临床应用与指南推荐尚远。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "提供转录组推断代谢组的计算框架，可能产生新假设，但相对现有临床证据的增量尚未证实。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适用场景为临床前研究与靶点筛选，患者选择、可及性与临床可操作性未说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及临床干预或患者结局，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T18:20:45Z"
 }
 }
 }

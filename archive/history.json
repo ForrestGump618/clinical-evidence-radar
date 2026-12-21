@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T18:00:21Z",
+ "updated_at": "2026-12-21T18:20:17Z",
  "items": {
   "ce1a13690fd7": {
    "title": "Germany’s plan to sweeten rebate divides drugmakers’ investment plans",
@@ -16,6 +16,22 @@
    "url": "https://endpoints.news/germanys-plan-to-sweeten-rebate-divides-drugmakers-investment-plans/",
    "evidence_value_score": 8,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce2bbf9b91bd": {
+   "title": "NIH launches first long Covid drug trial for young people",
+   "title_zh": "NIH 启动首个面向年轻人的长新冠药物试验（Brave-LC，低剂量纳曲酮）",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-21T17:53:08Z",
+   "first_seen_at": "2026-12-21T18:20:17Z",
+   "organization": "STAT News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.statnews.com/2026/12/21/nih-long-covid-clinical-trial-new-treatment-naltrexone/?utm_campaign=rss",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ceffa7d89bcf": {
@@ -914,6 +930,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "cef65eb6edcb": {
+   "title": "Beyond grams: alcohol use disorder in steatotic liver disease",
+   "title_zh": "超越饮酒量：脂肪性肝病中的酒精使用障碍",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-21T00:00:00Z",
+   "first_seen_at": "2026-12-21T18:20:17Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41575-026-01304-7",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ceea2d78cf03": {
    "title": "Boltz-1: democratizing biomolecular interaction modeling",
    "title_zh": "Boltz-1：让生物分子相互作用建模走向普惠",
@@ -1010,6 +1042,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cea5c0e08d82": {
+   "title": "From fundamental knowledge to clinical research: intertwined steps forward in the gut microbiome",
+   "title_zh": "从基础认知到临床研究：肠道微生物组领域交织前行的步伐",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-21T00:00:00Z",
+   "first_seen_at": "2026-12-21T18:20:17Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41575-026-01301-w",
+   "evidence_value_score": 25,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce90674abf74": {
    "title": "OnSight Pathology as a real time platform agnostic computational pathology companion for histopathology",
    "title_zh": "OnSight Pathology：用于组织病理学的实时、平台无关计算病理辅助平台",
@@ -1024,6 +1072,22 @@
    "url": "https://www.nature.com/articles/s41467-026-80658-7",
    "evidence_value_score": 18,
    "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce7dc4eaa8e1": {
+   "title": "A fungal lipase contributes to antifungal drug tolerance via lipid remodelling in a plant pathogen",
+   "title_zh": "真菌脂肪酶经脂质重塑促植物病原菌抗真菌药物耐受",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T00:00:00Z",
+   "first_seen_at": "2026-12-21T18:20:17Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41564-026-02556-4",
+   "evidence_value_score": 33,
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
   "ce791c25b55b": {
@@ -1137,6 +1201,22 @@
    "evidence_value_score": 26,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce16da4d87a4": {
+   "title": "Metabofon infers tumor metabolomes from transcriptomic signatures to map oncogenic vulnerabilities",
+   "title_zh": "Metabofon 从转录组特征推断肿瘤代谢组，用于绘制致癌易感性图谱",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-21T00:00:00Z",
+   "first_seen_at": "2026-12-21T18:20:17Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01596-2?rss=yes",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ce14db97fb4c": {
    "title": "Global population diversity improves facial image analysis in rare diseases",
@@ -3814,7 +3894,7 @@
    "title": "Observation-process features are associated with larger domain shift in sepsis mortality prediction: A cross-database evaluation using MIMIC-IV and eICU-CRD",
    "title_zh": "观察过程特征与脓毒症死亡率预测的更大域偏移相关：基于MIMIC-IV与eICU-CRD的跨数据库评估",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "surgery_critical",
    "published_at": "2026-12-17T14:00:00Z",
    "first_seen_at": "2026-12-17T19:50:26Z",
    "organization": "PLOS",
@@ -10998,7 +11078,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "nephrology",
+   "specialty_id": "immunology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
@@ -11510,7 +11590,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -12006,7 +12086,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
@@ -12486,7 +12566,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "public_health",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",
