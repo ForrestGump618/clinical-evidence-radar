@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T13:20:20Z",
+ "updated_at": "2026-12-21T13:40:18Z",
  "items": {
+  "cedd55deb729": {
+   "title": "Applications Now Open for the 2027 Dr. Derrick Hasenour Scholarship for Medical Students",
+   "title_zh": "2027年Dr. Derrick Hasenour医学生奖学金开放申请",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-21T13:34:00Z",
+   "first_seen_at": "2026-12-21T13:40:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/applications-now-open-for-the-2027-dr-derrick-hasenour-scholarship-for-medical-students-302972783.html",
+   "evidence_value_score": 2,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ceda5fbee7f8": {
    "title": "The American Diabetes Association Shares 6 Practical Tips for Enjoying Holiday Meals While Managing Diabetes",
    "title_zh": "美国糖尿病协会分享6条实用建议：糖尿病管理期间如何享用节日餐食",

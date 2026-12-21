@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T13:20:29Z",
+"updated_at": "2026-12-21T13:40:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -29801,6 +29801,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T13:20:29Z"
+}
+},
+"cedd55deb729": {
+"hash": "1879f7fae26446f7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "2027年Dr. Derrick Hasenour医学生奖学金开放申请",
+"summary_zh": "这是一则PR Newswire发布的教育类新闻稿，宣布面向美国准备从事医学与医疗健康职业的本科生开放2027年Dr. Derrick Hasenour医学生奖学金申请。该奖项由医学教育者、家庭医生Dr. Derrick设立。内容属于奖学金申请信息，不涉及任何临床研究设计、干预、结局或疗效数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文本非临床研究或指南，不含任何患者结局、疗效或推荐信息，无法据此判断任何临床结果的明确性；仅是一条行政/教育资助公告。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 2,
+"evidence_value_reason_zh": "产业/机构新闻稿，主题为奖学金申请，无研究设计、样本量、终点或统计结果，对临床实践与指南无循证贡献。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该内容不涉及治疗、诊断或预防证据，不能相对既有标准治疗或既往证据构成任何新增循证医学证据。",
+"key_points": [
+"内容为2027年医学生奖学金申请开放公告，非临床研究或指南",
+"发布方为PR Newswire Health，属机构新闻稿类二手线索",
+"无任何临床终点、样本或疗效数据可供评估"
+],
+"limitations": [
+"完全缺失临床研究方法学与结果信息",
+"新闻稿性质，未经同行评议，且非原始研究数据",
+"与患者诊疗、药物或器械决策无直接关联"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、无样本、无对照或统计分析，方法学维度无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结局数据，证据确定性无从谈起。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "奖学金申请信息与临床实践、诊断或治疗决策无任何关联。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不涉及疾病管理或治疗证据，相对于现有循证证据无增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "非临床干预或人群研究，适用人群与场景维度不适用。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，无法评估获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T13:40:28Z"
 }
 }
 }
