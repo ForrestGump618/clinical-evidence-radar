@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T17:00:34Z",
+"updated_at": "2026-12-21T17:10:58Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1965,31 +1965,58 @@
 }
 },
 "ce89c086cd62": {
-"hash": "4096ec7eb940726a",
+"hash": "de18790e46c4fdf9",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ASH 2026：共输注两种CAR-T细胞疗法治疗高度难治性B细胞ALL",
-"summary_zh": "会议报道称，一项I/II期试验在难治性B细胞急性淋巴细胞白血病（ALL）儿童及年轻成人患者中，联合输注分别靶向CD19和CD22的两种CAR-T产品，使较高比例患者的肿瘤获清除。目前仅有会议摘要层面的定性描述，未提供完全缓解率、无事件生存期、随访时长及毒性数据。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "仅有会议摘要，且为“high proportion”等定性表述，缺少可核查的缓解率、样本量、随访与安全性数值，无法判断效应大小及持久性。",
+"title_zh": "ASH 2026：双靶点 CAR T 细胞联合输注治疗高度难治性 B 细胞 ALL",
+"summary_zh": "一项 I/II 期研究报道，同时靶向 CD19 和 CD22 的双 CAR T 细胞产品，在儿童和青年难治性 B 细胞急性淋巴细胞白血病（ALL）中作为挽救治疗有效。摘要未给出缓解率、MRD 阴性率、样本量及细胞因子释放综合征/神经毒性等安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "治疗方向与人群明确（双靶点 CAR T 作为挽救治疗“有效”），但无任何量化疗效与毒性数据，具体获益幅度不可判定。",
 "evidence_value_level": "low",
-"evidence_value_score": 45,
-"evidence_value_reason_zh": "属于早期I/II期、单臂或小样本探索性研究，且仅有未经完整同行评议的会议摘要；双靶点共输注概念对难治性ALL有潜在意义，但尚不足以支撑实践改变。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "双靶点（CD19/CD22）联合CAR-T在难治性ALL中属探索性方向，可能形成增量证据；但因缺乏定量结果与全文验证，是否构成相对于既有CAR-T证据的新增循证依据尚不确定。",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "I/II 期早期研究、单臂为主、样本量小且仅会议摘要，属探索性证据；虽针对高度未满足需求人群，但不足以支撑临床决策或指南推荐。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "双靶点（CD19/CD22）联合输注在难治 B-ALL 中属新策略探索，可为后续随机研究提供早期信号，但尚不构成改变既有标准治疗的证据。",
 "key_points": [
-"I/II期试验：CD19与CD22双CAR-T产品联合输注，人群为难治性B-ALL儿童及年轻成人。",
-"会议报道仅描述“较高比例清除肿瘤细胞”，未给出具体疗效与安全性数值。",
-"双靶点策略理论上可降低抗原逃逸风险，但仍需完整数据验证。"
+"I/II 期研究：CD19/CD22 双靶点 CAR T 联合输注用于儿童/青年难治 B-ALL 挽救治疗",
+"作者报告“有效”，但未公布缓解率、MRD 与生存数据",
+"缺乏 CRS/ICANS 等安全性数据的量化信息"
 ],
 "limitations": [
-"会议摘要未经完整同行评议全文验证，不能作为最终治疗决策依据。",
-"缺少样本量、缓解率、随访时长、CAR-T相关毒性（如CRS/神经毒性）等关键数据。",
-"无对照臂，无法与单靶点CAR-T或现有标准治疗进行间接比较。"
+"会议摘要，未经完整同行评议全文验证",
+"早期小样本、无对照，疗效估计不稳定",
+"细胞治疗相关毒性（CRS、神经毒性、长期血细胞减少）信息缺失"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "I/II 期探索性设计、样本量小、无对照，且仅有会议摘要。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "无缓解率、置信区间与随访时长，效果估计高度不确定。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "难治 B-ALL 挽救治疗需求未满足，阳性早期信号有临床意义，但尚不能改变实践。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "双靶点联合输注为难治 B-ALL 提供新的探索方向，相较单靶点 CAR T 具有增量概念价值。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "仅限儿童/青年难治 B-ALL，且细胞制备与输注需要在专业中心，可推广性受限。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "摘要未见安全性结果，双靶点联合的毒性叠加风险无法评估。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:16:17Z"
+"assessed_at": "2026-12-21T17:10:58Z"
 }
 },
 "ce5308da7ede": {
@@ -2243,31 +2270,58 @@
 }
 },
 "ceefc39c2d9b": {
-"hash": "404a1eae2a9ba72d",
+"hash": "bd291be00d16f228",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ASH 2026：新型三特异性抗体方案治疗初诊多发性骨髓瘤显示“强劲早期信号”",
-"summary_zh": "该项报告介绍 II 期 GMMG-HD10/DSMM-XX/MajesTEC-5 试验的首次结果：ramantamig 联合 daratumumab 和 lenalidomide 的三药方案，用于适合移植的初诊多发性骨髓瘤患者，显示出早期安全性和疗效信号。当前可获取的信息仅为会议报道要点，未给出样本量、缓解率、随访时间或对照数据。",
+"title_zh": "ASH 2026：新型三特异性抗体（ramantamig）三联方案治疗新诊断多发性骨髓瘤显示“强烈早期信号”",
+"summary_zh": "II 期 GMMG-HD10/DSMM-XX/MajesTEC-5 试验首次报告，三特异性抗体 ramantamig 联合达雷妥尤单抗和来那度胺，在适合移植的新诊断多发性骨髓瘤患者中显示出早期安全性与疗效信号。摘要未提供缓解率、MRD 数据及安全性事件的具体数值。",
 "clarity_level": "unclear",
-"clarity_reason_zh": "仅有“强劲早期信号”这类定性描述，缺乏 ORR、MRD、PFS 和安全性分级等具体数值，也没有对照组或统计不确定性信息，因此无法判断效应大小和确证性。",
+"clarity_reason_zh": "仅有“早期安全有效”的定性表述，无任何数值、缺少对照，疗效与安全性结果均不可判断。",
 "evidence_value_level": "low",
 "evidence_value_score": 35,
-"evidence_value_reason_zh": "该证据来自单臂或早期 II 期探索性设计，且仅为会议摘要报道；虽涉及新机制三特异性抗体，但尚未经过同行评议全文验证，样本量和随访均有限，因此只能视为假设生成性证据。",
+"evidence_value_reason_zh": "II 期首次报告、非随机、无对照、仅会议摘要信息；属假设生成性早期证据，不能支撑实践或指南推荐。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "三特异性抗体联合标准骨架（Dara-Rd）在初诊患者中属新方向，但早期信号能否转化为可重复的疗效优势尚不确定，需等待完整数据和对照试验。",
+"new_evidence_reason_zh": "三特异性抗体进入一线联合方案属新机制探索，但缺乏对照与量化结果，是否形成有效增量证据需等待随机数据与全文发表。",
 "key_points": [
-"II 期 GMMG-HD10/DSMM-XX/MajesTEC-5 的首批安全性/疗效结果",
-"三药方案：ramantamig + daratumumab + lenalidomide，人群为适合移植的初诊骨髓瘤",
-"目前仅会议报道，无具体疗效数值"
+"II 期 GMMG-HD10/DSMM-XX/MajesTEC-5：ramantamig + 达雷妥尤单抗 + 来那度胺用于适合移植的新诊断骨髓瘤",
+"作者称“强烈早期信号”，但未公布缓解率、MRD 与安全性数值",
+"属首次人体/早期联合数据，非对照性证据"
 ],
 "limitations": [
-"仅有会议报道及定性描述，未经完整同行评议全文验证",
-"早期 II 期、无随机对照，样本量与随访时间未知",
-"缺乏安全性事件明细与统计不确定性区间"
+"会议摘要，未经完整同行评议全文验证",
+"无对照、样本量与随访不足，无法评估真实获益",
+"三特异性抗体相关毒性（细胞因子释放、感染、神经毒性）风险未报告"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "II 期单臂/早期联合探索，无随机对照，仅摘要。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "无任何量化结果，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "新机制一线联合有潜在前景，但现阶段不影响治疗选择。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "三特异性抗体联合标准双药属概念创新，但早期数据尚不构成可靠增量。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "仅限适合移植的新诊断骨髓瘤，且细胞因子类新药可及性与管理要求高。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "安全性只有“早期安全”定性表述，获益-风险比无法评估。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:16:54Z"
+"assessed_at": "2026-12-21T17:10:58Z"
 }
 },
 "cee7918f7145": {
@@ -2410,31 +2464,58 @@
 }
 },
 "ce27381e5538": {
-"hash": "2ae6c4550f7e3863",
+"hash": "d16eea9ed907c8b7",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ASH 2026：Iberdomide三联方案提高复发/难治性多发性骨髓瘤缓解率",
-"summary_zh": "III期EXCALIBER-RRMM试验显示，Iberdomide联合达雷妥尤单抗和地塞米松的完全缓解率约为标准达雷妥尤单抗+硼替佐米+地塞米松方案的两倍。该结果为会议报告，摘要未提供PFS/OS及安全性数据。",
+"title_zh": "ASH 2026：Iberdomide 三联方案改善复发/难治性多发性骨髓瘤缓解",
+"summary_zh": "III 期 EXCALIBER-RRMM 试验显示，iberdomide 联合达雷妥尤单抗和地塞米松（Iberdomide、达雷妥尤单抗、地塞米松组成的三联方案）相较标准达雷妥尤单抗+硼替佐米+地塞米松（DVd），在复发/难治性多发性骨髓瘤中改善了无进展生存期与微小残留病（MRD）结局。摘要未给出风险比、P 值、随访时长与安全性数据。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "方向性结论（CR率提高）明确，但终点为完全缓解率这一替代终点，缺乏PFS/OS与效应量细节，尚不能确认能否转化为长期生存获益。",
+"clarity_reason_zh": "随机 III 期、方向明确（PFS 与 MRD 均改善），但缺少效应量、置信区间与毒性信息，结论强度有限。",
 "evidence_value_level": "high",
-"evidence_value_score": 73,
-"evidence_value_reason_zh": "III期随机对照、针对标准D-Vd方案的阳性对照结果，但以替代终点CR率为主要报告指标，需等待生存数据支撑。",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "随机对照 III 期在复发/难治骨髓瘤中显示 PFS 与 MRD 双重终点获益，若数据在同行评议全文中得到确认，可能影响部分实践的联合方案选择；但本条目仅为会议摘要，故未达到 practice_changing 级别。",
 "adds_new_evidence": "yes",
-"new_evidence_reason_zh": "为Iberdomide（新一代CELMoD）三联方案在R/R MM中提供III期对照证据，属新增证据。",
+"new_evidence_reason_zh": "相较现有标准三联（DVd），该随机 III 期首次提供 iberdomide 三联在 PFS 与 MRD 上的直接对照证据，属新增循证证据（待全文确认）。",
 "key_points": [
-"III期EXCALIBER-RRMM：Iberdomide+Dara+地塞米松 vs D-Vd",
-"完全缓解率接近翻倍",
-"复发/难治性多发性骨髓瘤人群"
+"III 期 EXCALIBER-RRMM：iberdomide + 达雷妥尤单抗 + 地塞米松对比 DVd",
+"PFS 与 MRD 两项结局均优于标准对照组",
+"目前仅会议摘要，缺少 HR、P 值、随访与安全性数值"
 ],
 "limitations": [
-"会议摘要，未经同行评议全文验证",
-"主要报告为CR率替代终点，缺PFS/OS",
-"未提供样本量、统计检验细节与安全性/毒性比较"
+"会议报告未经完整同行评议全文验证，不能作为最终处方依据",
+"缺少效应量、置信区间及 OS 数据，无法判断临床意义大小",
+"未见安全性/耐受性（血液学毒性、感染）比较数据"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "随机 III 期对照设计、终点为 PFS 与 MRD，方法学层级高，但仅有摘要、缺统计细节。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "方向明确但无数值，需全文核对风险比与随访成熟度。"
+},
+"clinical_impact": {
+"score": 70.0,
+"reason": "若全文确认，可能改变部分复发/难治骨髓瘤的二线联合方案选择。"
+},
+"incremental_value": {
+"score": 75.0,
+"reason": "直接头对头优于当前标准 DVd 三联，属新增对照证据而非重复验证。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为复发/难治骨髓瘤，适用范围较广，但需考虑 iberdomide 可及性与既往治疗亚组。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "疗效方向有利，但摘要未提供不良反应对比，风险面尚不明确。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:18:16Z"
+"assessed_at": "2026-12-21T17:10:58Z"
 }
 },
 "ce1f4a322607": {
@@ -31832,6 +31913,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T17:00:34Z"
+}
+},
+"ce1022ba1327": {
+"hash": "cafd00774b9c993a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ASH 2026：A041702 试验长期结果——伊布替尼（ibrutinib）在 CLL 中的获益得到验证",
+"summary_zh": "这项 III 期 Alliance A041702 试验的 10 年随访结果显示，伊布替尼在老年慢性淋巴细胞白血病（CLL）患者中仍表现出长期获益；但摘要同时指出该研究主要终点未达到。这是会议摘要层面的报道，未提供效应量、对照设置与安全性细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要内部存在张力：主要终点未达到，却又宣称“长期获益得到验证”；未给出 PFS/OS、风险比、置信区间与对照臂信息，结论方向难以判定。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "研究本身为随机 III 期长期随访，设计层级较高；但目前仅有会议摘要、主要终点未达到且缺少数值，无法据此改变实践，只能作为既往已报告试验的长期随访补充信息。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "属同一已公开试验的长期随访更新，而非新治疗策略；由于主要终点未达到且无量化结果，是否带来相对于既有循证结论的实质增量尚不明确。",
+"key_points": [
+"III 期 A041702 的 10 年随访显示老年 CLL 患者中伊布替尼长期获益",
+"研究主要终点未达到，获益性质（主要终点 vs 次要/长期终点）需原文核实",
+"仅会议摘要，缺少效应量、样本量与安全性数据"
+],
+"limitations": [
+"会议报告未经完整同行评议全文验证，不能作为处方依据",
+"主要终点未达到，摘要结论表述与终点结果方向不完全一致",
+"无具体数值（HR、CI、P 值）与不良事件信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "随机 III 期试验设计、10 年长期随访，方法学层级较高，但仅有会议摘要，缺少样本量、终点定义与统计细节。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "主要终点未达到与“长期获益”的表述并列，且无数值，效果确定性低。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "伊布替尼已广泛用于 CLL，长期随访更新对当前实践影响有限。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为同一试验的随访更新，非新策略或新机制，增量价值有限。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群为老年 CLL 患者，适用面较广，但缺乏年龄/合并症亚组细节。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "摘要未报告长期毒性或停药数据，获益-风险无法量化评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T17:10:58Z"
 }
 }
 }

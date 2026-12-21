@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T17:00:21Z",
+ "updated_at": "2026-12-21T17:10:36Z",
  "items": {
   "ce82c18e456e": {
    "title": "Amgen leans heavily into siRNAs with major Soufflé deal",
@@ -7618,6 +7618,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce1022ba1327": {
+   "title": "ASH 2026: Long-Term Results of A041702 Trial Validate Ibrutinib Benefit in CLL",
+   "title_zh": "ASH 2026：A041702 试验长期结果——伊布替尼（ibrutinib）在 CLL 中的获益得到验证",
+   "item_type": "conference",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-16T00:00:00Z",
+   "first_seen_at": "2026-12-21T17:10:36Z",
+   "organization": "American Society of Hematology",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://ascopost.com/articles/2026/12-december/long-term-results-of-a041702-trial-validate-ibrutinib-benefit-in-cll/",
+   "evidence_value_score": 45,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ce01a0e9b47c": {
    "title": "MUC19 is a genetic factor for severe COVID-19 in individuals of East Asian ancestry",
    "title_zh": "MUC19 是东亚人群重症 COVID-19 的遗传易感/保护因素",
@@ -8500,7 +8516,7 @@
   },
   "ce89c086cd62": {
    "title": "ASH 2026: Co-Infusing Two CAR T-Cell Therapies in Highly Refractory B-Cell ALL",
-   "title_zh": "ASH 2026：共输注两种CAR-T细胞疗法治疗高度难治性B细胞ALL",
+   "title_zh": "ASH 2026：双靶点 CAR T 细胞联合输注治疗高度难治性 B 细胞 ALL",
    "item_type": "conference",
    "specialty_id": "hematology",
    "published_at": "2026-12-15T00:00:00Z",
@@ -8510,9 +8526,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/co-infusing-two-car-t-cell-therapies-in-highly-refractory-b-cell-all/",
-   "evidence_value_score": 45,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 40,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ce83aab4dcdc": {
    "title": "Author Correction: LIMIT is an immunogenic lncRNA in cancer immunity and immunotherapy",
@@ -9075,8 +9091,8 @@
    "adds_new_evidence": "no"
   },
   "ceefc39c2d9b": {
-   "title": "ASH 2026: ‘Strong Early Signal’ With Novel Trispecific Antibody Regimen in Newly Diagnosed Multiple Myeloma",
-   "title_zh": "ASH 2026：新型三特异性抗体方案治疗初诊多发性骨髓瘤显示“强劲早期信号”",
+   "title": "ASH 2026: 'Strong Early Signal' With Novel Trispecific Antibody Agent in Triplet Regimen for Newly Diagnosed Multiple Myeloma",
+   "title_zh": "ASH 2026：新型三特异性抗体（ramantamig）三联方案治疗新诊断多发性骨髓瘤显示“强烈早期信号”",
    "item_type": "conference",
    "specialty_id": "hematology",
    "published_at": "2026-12-14T00:00:00Z",
@@ -9444,7 +9460,7 @@
   },
   "ce27381e5538": {
    "title": "ASH 2026: Iberdomide Triplet Improves Responses in Patients With Relapsed/Refractory Multiple Myeloma",
-   "title_zh": "ASH 2026：Iberdomide三联方案提高复发/难治性多发性骨髓瘤缓解率",
+   "title_zh": "ASH 2026：Iberdomide 三联方案改善复发/难治性多发性骨髓瘤缓解",
    "item_type": "conference",
    "specialty_id": "hematology",
    "published_at": "2026-12-14T00:00:00Z",
@@ -9454,7 +9470,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/iberdomide-triplet-improves-responses-in-patients-with-relapsed-refractory-multiple-myeloma/",
-   "evidence_value_score": 73,
+   "evidence_value_score": 72,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },

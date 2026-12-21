@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-21T17:00:21Z",
+ "updated_at": "2026-12-21T17:10:36Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-21T17:00:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 75 条；从当前候选池保留的 75 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-21T17:10:36Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 76 条；从当前候选池保留的 76 条中精选 9 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 75,
-    "total_items": 799,
-    "selected_items": 8,
-    "groups": 2,
+    "new_items": 76,
+    "total_items": 800,
+    "selected_items": 9,
+    "groups": 3,
     "events": 0,
     "sources_total": 110,
     "sources_ok": 110
@@ -94,6 +94,28 @@
        "group": "研究证据",
        "type": "research",
        "score": 28.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      }
+     ]
+    },
+    {
+     "name": "会议前沿",
+     "items": [
+      {
+       "id": "ce1022ba1327",
+       "title": "ASH 2026：A041702 试验长期结果——伊布替尼（ibrutinib）在 CLL 中的获益得到验证",
+       "original_title": "ASH 2026: Long-Term Results of A041702 Trial Validate Ibrutinib Benefit in CLL",
+       "summary": "这项 III 期 Alliance A041702 试验的 10 年随访结果显示，伊布替尼在老年慢性淋巴细胞白血病（CLL）患者中仍表现出长期获益；但摘要同时指出该研究主要终点未达到。这是会议摘要层面的报道，未提供效应量、对照设置与安全性细节。",
+       "url": "https://ascopost.com/articles/2026/12-december/long-term-results-of-a041702-trial-validate-ibrutinib-benefit-in-cll/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1022ba1327",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1022ba1327.html",
+       "source_name": "The ASCO Post · 会议代表性成果",
+       "venue": "ASH Annual Meeting 2026",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "会议前沿",
+       "type": "conference",
+       "score": 40.5,
        "score_label": "有限证据价值",
        "tags": []
       }
@@ -525,6 +547,7 @@
    "ce00fcb2aa96",
    "ce02d3bf0a31",
    "ce0388deacb8",
+   "ce1022ba1327",
    "ce12dde4bb5b",
    "ce146617048b",
    "ce14855e8e51",
@@ -1871,6 +1894,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce1022ba1327",
+    "title": "ASH 2026：A041702 试验长期结果——伊布替尼（ibrutinib）在 CLL 中的获益得到验证",
+    "original_title": "ASH 2026: Long-Term Results of A041702 Trial Validate Ibrutinib Benefit in CLL",
+    "summary": "这项 III 期 Alliance A041702 试验的 10 年随访结果显示，伊布替尼在老年慢性淋巴细胞白血病（CLL）患者中仍表现出长期获益；但摘要同时指出该研究主要终点未达到。这是会议摘要层面的报道，未提供效应量、对照设置与安全性细节。",
+    "url": "https://ascopost.com/articles/2026/12-december/long-term-results-of-a041702-trial-validate-ibrutinib-benefit-in-cll/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1022ba1327",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1022ba1327.html",
+    "source_name": "The ASCO Post · 会议代表性成果",
+    "venue": "ASH Annual Meeting 2026",
+    "published_at": "2026-12-16T00:00:00Z",
+    "group": "会议前沿",
+    "type": "conference",
+    "score": 40.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
