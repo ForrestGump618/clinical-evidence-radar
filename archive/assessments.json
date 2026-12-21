@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-21T12:40:35Z",
+"updated_at": "2026-12-21T13:10:38Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -29526,6 +29526,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-21T12:40:35Z"
+}
+},
+"ceda5fbee7f8": {
+"hash": "7864a71bc478a92d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "美国糖尿病协会分享6条实用建议：糖尿病管理期间如何享用节日餐食",
+"summary_zh": "这是美国糖尿病协会（ADA）通过新闻稿发布的患者教育与生活方式提示类信息，主题为节日饮食管理。内容未提供研究设计、样本量或临床结局数据，属于健康传播信息而非原始研究。不能据此更新糖尿病治疗的循证证据体系。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅标题可见“6条实用建议”，摘要正文缺失，无法评估建议的具体内容、依据强度与适用条件。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "患者教育类新闻稿，无研究数据、无对照、无结局指标，不构成可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于既有糖尿病饮食管理知识的科普重申，未提供新的试验或系统评价数据。",
+"key_points": [
+"患者教育/生活方式提示类新闻稿，非研究性证据",
+"未提供研究设计、样本量或临床结局",
+"内容可用于健康传播，但不改变临床证据体系"
+],
+"limitations": [
+"摘要正文缺失，仅有标题",
+"未标注建议所依据的证据来源与证据等级",
+"新闻稿形式未经同行评议"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无方法学可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无具体建议内容与证据来源，确定性无法判断。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "仅为节日饮食科普，对临床实践影响极小。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供相较既有糖尿病营养管理证据的增量。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "面向糖尿病患者的一般性饮食建议，但具体内容未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T13:10:38Z"
+}
+},
+"ceed99bc61d7": {
+"hash": "056856b859212d03",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CareVet 2026临床结局报告：兽医在急症处理上一致，但在日常病例上存在分歧",
+"summary_zh": "这是CareVet发布的兽医临床结局报告类新闻稿，内容涉及兽医在急症与日常病例中的决策一致性。该信息属于兽医领域行业报告，与人类临床医学证据无关。未提供研究设计、样本量或统计细节，不构成人类诊疗证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题，摘要正文缺失，无法了解报告的方法、样本与具体结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "兽医行业报告新闻稿，无方法学与数据细节，且不涉及人类临床实践。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "与人类循证医学证据体系无直接关联，也未提供可评估的原始数据。",
+"key_points": [
+"兽医临床结局行业报告，非人类医学研究",
+"急症处理一致、日常病例存在分歧的结论未附方法学细节",
+"不构成人类临床证据"
+],
+"limitations": [
+"摘要正文缺失，仅有标题",
+"无样本量、研究设计与统计信息",
+"领域为兽医，外推至人类临床不适用"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "报告方法学细节完全缺失，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据与统计信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "兽医领域行业信息，对人类临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "与人类循证证据体系无关，增量价值极低。"
+},
+"applicability": {
+"score": 5.0,
+"reason": "目标人群为兽医及宠物诊疗，不适用于人类患者。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T13:10:38Z"
+}
+},
+"ce8c3fd157b7": {
+"hash": "e3dc8e8981c6f0b3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NeuroSense报告探索性Phase 2b ALS分析：早期PrimeC治疗使神经损伤生物标志物NfL降低35%（p<0.001）",
+"summary_zh": "企业新闻稿称，在探索性Phase 2b ALS分析中，较早接受PrimeC治疗与神经丝轻链（NfL）降低35%相关（p<0.001）。该结果为生物标志物层面的探索性分析，尚无完整同行评议论文或临床功能结局数据。属于早期信号，不能作为处方依据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "效应量与p值有明确报道，但为探索性分析、早期治疗亚组且来自企业新闻稿，缺乏样本量、分析计划与临床结局，明确性受限。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "探索性Phase 2b生物标志物分析，方法学与样本细节缺失，替代终点尚未证实与临床获益相关，属于早期探索性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能提供ALS早期治疗的生物标志物信号，但尚不足以构成确证性新证据，需完整数据与临床结局验证。",
+"key_points": [
+"探索性Phase 2b分析：早期PrimeC治疗与NfL降低35%相关（p<0.001）",
+"仅为生物标志物替代终点，无临床功能或生存结局",
+"企业新闻稿发布，未经完整同行评议全文验证"
+],
+"limitations": [
+"企业新闻稿，未经同行评议全文验证",
+"探索性/亚组分析，存在多重比较与偶然性风险",
+"NfL为替代终点，与临床获益的关联尚未证实，安全性数据未报告"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "探索性2b分析，新闻稿未提供样本量、随机化、盲法及预设分析计划，方法学细节不足。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "单一探索性生物标志物结果，多重比较校正信息未知，确定性低。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "仅替代终点NfL，无临床功能或生存结局，难以判断对实践的影响。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "为ALS早期治疗提供生物标志物线索，但相较现有证据的增量有限且不确定。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "ALS早期治疗亚组的定义与入排标准不清，外推受限。"
+},
+"benefit_risk": {
+"score": 20.0,
+"reason": "未报告安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T13:10:38Z"
+}
+},
+"ce7b9aabb4e1": {
+"hash": "6c42fcb657251c37",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SystImmune宣布trastuzumab brengitecan全球3期试验首例患者给药，用于二线转移性尿路上皮癌",
+"summary_zh": "企业公告称，HER2靶向抗体偶联药物（ADC）trastuzumab brengitecan在二线转移性尿路上皮癌的全球3期试验中完成首例患者给药。目前仅有试验启动信息，无疗效或安全性结果。属于研发进展公告，不构成新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有首例患者给药公告，无任何结果数据，无法评估疗效或安全性，结论待结果公布。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "仅为3期试验启动/首例给药信息，无结果、无设计细节，不构成可用的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无数据产出，不能视为新增证据；未来结果公布后才可能产生证据价值。",
+"key_points": [
+"trastuzumab brengitecan全球3期试验首例患者给药",
+"适应人群为二线转移性尿路上皮癌",
+"无疗效或安全性结果，仅为研发进展公告"
+],
+"limitations": [
+"仅有首例给药公告，无结果数据",
+"试验方案、样本量、终点与对照组信息缺失",
+"企业公告未经同行评议，不能作为疗效结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "尚无试验方案、样本量、终点与盲法信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性数据，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无数据产出，相较现有证据的增量无法评估。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "目标人群为二线转移性尿路上皮癌，但入排标准与HER2表达要求未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-21T13:10:38Z"
 }
 }
 }
