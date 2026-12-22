@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T12:40:28Z",
+"updated_at": "2026-12-22T13:00:44Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -36416,6 +36416,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T12:40:28Z"
+}
+},
+"ce358e5969b4": {
+"hash": "bcc08e555d1a010b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SpliSense宣布与AstraZeneca达成独家全球许可协议",
+"summary_zh": "SpliSense（临床阶段生物技术公司，开发吸入式RNA肺部疾病疗法）宣布与AstraZeneca达成总额最高约4.4亿美元的独家全球许可协议，以推进其一款呼吸系统疾病新疗法的进一步开发。该稿属于企业商业公告，未披露具体靶点、分子、临床阶段、患者人群或任何疗效/安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有交易金额与合作框架，未提供适应症、研发阶段、试验设计或任何结果信息，无法判断临床含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属企业许可公告，不含任何原始或汇总临床数据，不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "商业合作与资金安排不改变现有治疗证据基础，亦未公开新试验结果。",
+"key_points": [
+"交易总额最高约4.4亿美元，为吸入式RNA疗法的进一步开发提供资金",
+"涉及呼吸系统疾病，但未披露具体适应症或研发阶段",
+"无任何临床疗效或安全性数据公布"
+],
+"limitations": [
+"企业新闻稿属二手线索，未经同行评议",
+"未说明分子机制、给药方案、入组人群与试验设计",
+"交易金额并非临床终点或疗效指标"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本量或测量方法信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "仅为资金与开发推进，短期内不改变任何临床实践"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相较既有治疗证据无增量，属产业动态"
+},
+"applicability": {
+"score": null,
+"reason": "未披露适应症、人群与地区，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益-风险无法判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:00:44Z"
+}
+},
+"ce227bbc5ba6": {
+"hash": "7b1cb7ed19926938",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Sanofi的CABLIVI®在美国获批用于成人aTTP/iTTP，可联合或不联合血浆置换",
+"summary_zh": "企业公告称，CABLIVI（caplacizumab）在美国获批扩展适应症，用于成人获得性/免疫介导血栓性血小板减少性紫癜（aTTP/iTTP），可在联合免疫抑制治疗时使用、且不要求血浆置换。公告称MAYARI研究支持该标签扩展，并称此举有助于血浆置换可及性受限的机构。摘要未列出MAYARI的研究设计细节、缓解率、复发率或出血等安全性数据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "获批事件与人群（成人aTTP/iTTP、可不用血浆置换）表述明确；但支持性数据的具体指标未在摘要中呈现。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "属监管批准转述的企业新闻稿，指向真实监管变化，但缺少研究设计、样本量与结果数值，无法独立评估证据强度；其基础数据（MAYARI）此前已公布，本次为标签人群/使用方式扩展。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该公告本身不新增原始证据；MAYARI研究证据在获批前已存在，本条提供的是监管性标签扩展与可及性信息，而非新数据。",
+"key_points": [
+"FDA标签扩展至成人aTTP/iTTP，允许在无血浆置换条件下与免疫抑制治疗联合使用",
+"公告称MAYARI研究支持该扩展，但未给出缓解、复发或出血等具体数值",
+"潜在实践影响在于血浆置换可及性受限情境下的治疗选择"
+],
+"limitations": [
+"企业新闻稿未列研究设计、样本量、终点定义与统计结果，未经同行评议全文验证",
+"未呈现出血风险等关键安全性数据（caplacizumab已知的出血信号）",
+"美国监管适用范围不直接外推至其他地区与特殊人群（如儿童、妊娠）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供MAYARI设计（是否单臂、对照设置）、样本量与终点定义，无法评估"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "获批提示监管机构已完成审评，但材料未呈现数据；若如公告所述以MAYARI为主要支持，证据多为小样本、开放标签性质，确定性有限"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "标签允许不作血浆置换用药，对血浆置换可及性受限的中心具有实际临床与流程影响"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "caplacizumab在iTTP的疗效证据此前已存在，新增为使用场景（是否联合血浆置换）与标签范围扩展，属增量而非突破"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用于美国成人iTTP人群；是否适用于资源充足地区及儿童、妊娠等特殊人群未在材料中说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "公告未提供缓解率与出血等安全性数据，获益-风险无法量化评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:00:44Z"
 }
 }
 }

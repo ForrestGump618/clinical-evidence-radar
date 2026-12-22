@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T12:40:18Z",
+ "updated_at": "2026-12-22T13:00:25Z",
  "items": {
+  "ce358e5969b4": {
+   "title": "SpliSense Announces Exclusive Global Licensing Agreement with AstraZeneca",
+   "title_zh": "SpliSense宣布与AstraZeneca达成独家全球许可协议",
+   "item_type": "drug_news",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-22T13:00:00Z",
+   "first_seen_at": "2026-12-22T13:00:25Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/splisense-announces-exclusive-global-licensing-agreement-with-astrazeneca-302973449.html",
+   "evidence_value_score": 10,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce227bbc5ba6": {
+   "title": "Sanofi's CABLIVI® approved in the US for aTTP/iTTP with or without plasma exchange in adults",
+   "title_zh": "Sanofi的CABLIVI®在美国获批用于成人aTTP/iTTP，可联合或不联合血浆置换",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T13:00:00Z",
+   "first_seen_at": "2026-12-22T13:00:25Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/sanofis-cablivi-approved-in-the-us-for-attpittp-with-or-without-plasma-exchange-in-adults-302973110.html",
+   "evidence_value_score": 45,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
+  },
   "cec2226342ad": {
    "title": "Allucent Selected as Qualified Research Institution for U.S. FDA Expedited Investigational New Drug (IND) Pilot Program",
    "title_zh": "Allucent 入选美国 FDA 加速 IND 试点项目合格研究机构",
