@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T12:00:31Z",
+"updated_at": "2026-12-22T12:10:38Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -36086,6 +36086,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T12:00:31Z"
+}
+},
+"cee8ae7d54a9": {
+"hash": "d97f629cc5e83b1a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Gilead的CAR-T（anito-cel）获批，将在多发性骨髓瘤领域与Carvykti正面竞争",
+"summary_zh": "Endpoints News报道称，FDA已批准Gilead的一款多发性骨髓瘤细胞疗法anito-cel；该药预计将挑战J&J与Legend Biotech的Carvykti的市场领先地位。该报道属于产业资讯，目前只确认了监管批准这一事实；摘要未提供支持批准的试验设计、样本量、缓解率、无进展生存（PFS）或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报道对“FDA已批准该药、该药将参与竞争”这一事实表述清楚，但涉及疗效与安全性的结局信息完全缺失，临床层面的结果明确性不足。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "原文只报道监管批准，未报告关键试验的设计、样本量、终点和安全性，因此无法判断疗效幅度及与Carvykti等现有BCMA CAR-T的相对获益；所以该资讯对临床决策的循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "获批本身意味着存在获批依据的数据，但本文未展示这些数据，也没有与现有标准治疗的头对头比较结果，因此无法据此判断它是否带来了新增循证证据。",
+"key_points": [
+"FDA批准Gilead的anito-cel用于多发性骨髓瘤，它将与Carvykti竞争",
+"摘要未给出有效率、PFS、安全性等关键数据",
+"该文属于产业新闻，不能作为处方或指南依据"
+],
+"limitations": [
+"仅有新闻摘要，缺少试验设计、样本量和终点等原始数据",
+"未引用同行评议全文或FDA审评文件中的具体数据",
+"是产业报道（drug_news），并非原始研究，不能视为新增循证证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻未描述任何试验的方法学（随机方式、对照、盲法、终点定义），因此无法评分"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "只知道监管已批准，缺少获益幅度、随访时长和对照数据，因此证据确定性无法确认"
+},
+"clinical_impact": {
+"score": 42.0,
+"reason": "多发性骨髓瘤后线治疗可能新增一种选择，但没有相对现有CAR-T的疗效或安全性比较"
+},
+"incremental_value": {
+"score": 22.0,
+"reason": "现有BCMA CAR-T和双抗已有多项证据，本报道未提供任何增量数据"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用人群（既往治疗线数、BCMA靶点状态等）未在摘要中说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提及CRS、神经毒性、感染等风险信息，因此无法评估获益风险比"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T12:10:38Z"
+}
+},
+"ce2aa2f91d41": {
+"hash": "db9b47d272288ac8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AstraZeneca从以色列初创公司SpliSense获得吸入式RNA疗法许可",
+"summary_zh": "Endpoints News报道，SpliSense称已解决把特定类型RNA疗法递送至肺部的难题，AstraZeneca以最高约4.4亿美元获得其中一个临床前候选药物的许可。该报道属于商业授权资讯，不包含人体试验数据或疗效结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "授权交易与金额表述明确，但没有临床开发阶段、适应症和任何可评价的临床结局，因此临床层面的结果或推荐不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "候选药物处于临床前阶段，这是技术平台授权新闻，完全没有人体数据，因此无法形成任何临床循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "临床前授权交易不构成相对于现有标准治疗的新增循证证据，该交易仅代表研发管线布局和企业公告信息。",
+"key_points": [
+"AstraZeneca以最高4.4亿美元许可SpliSense的吸入RNA候选药",
+"候选药物处于临床前阶段，没有人体数据",
+"吸入递送技术宣称的优势尚未经临床验证"
+],
+"limitations": [
+"属于临床前阶段，没有有效性与安全性数据",
+"交易金额最高值包含里程碑付款，不代表疗效证据",
+"是产业授权新闻（drug_news），未经同行评议验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "没有研究设计或试验方法信息可供评价"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "临床前平台授权，尚未进行任何临床验证"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "若成功可能改变吸入RNA递送方式，但目前没有临床影响"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "仅为企业管线公告，相对于现有治疗没有新增循证证据"
+},
+"applicability": {
+"score": 5.0,
+"reason": "适应症、目标人群与给药方案均未说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有人体安全性和耐受性数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T12:10:38Z"
+}
+},
+"ce96db47fc80": {
+"hash": "5b504ab60816f1e8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "三项数字说明：如果中国生物科技交易受限制，将影响哪些方面",
+"summary_zh": "BioPharma Dive以三组数字梳理中国生物科技授权交易规模，并指出美国联邦官员正在考虑新的投资限制，可能重塑或收缩数十亿美元级的交易热潮。这是政策和资本层面的产业报道，不涉及任何临床研究结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属于宏观产业与政策分析，没有临床结局或推荐可判断，因此临床层面的结论明确性无法确定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "该报道只讨论交易金额与监管政策风险，与患者结局和临床证据没有直接关系，因此循证医学价值为零。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "政策和资本分析不构成任何临床或治疗学的新增证据。",
+"key_points": [
+"美国正在考虑限制对中国生物科技的投资与授权交易",
+"报道用三组数字说明交易规模及潜在影响",
+"这是产业和政策报道，没有临床数据"
+],
+"limitations": [
+"没有临床研究、患者结局或监管审评数据",
+"仅属二手产业评论（drug_news），不能作为临床证据",
+"数据来源与统计方法未在摘要中呈现"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究类报道，没有方法学信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "不涉及临床证据，无法评价确定性"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "可能影响未来药物可及性，但没有可量化的临床影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "属于政策与资本分析，不增加临床证据"
+},
+"applicability": {
+"score": null,
+"reason": "没有目标人群或适应症"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有患者层面的获益风险信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T12:10:38Z"
 }
 }
 }
