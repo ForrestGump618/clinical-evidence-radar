@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T18:50:21Z",
+ "updated_at": "2026-12-22T19:10:14Z",
  "items": {
+  "ceb7230fbb89": {
+   "title": "StrongHolt Therapeutics and Franklin Biolabs Chosen for the FDA Expedited Investigational New Drug (IND) Pilot Program",
+   "title_zh": "StrongHolt Therapeutics 与 Franklin Biolabs 入选 FDA 加快 IND（新药临床试验申请）审评试点项目",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T19:00:00Z",
+   "first_seen_at": "2026-12-22T19:10:14Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/strongholt-therapeutics-and-franklin-biolabs-chosen-for-the-fda-expedited-investigational-new-drug-ind-pilot-program-302973877.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce9322d7ef59": {
    "title": "NIH testing addiction med naltrexone as a long Covid remedy",
    "title_zh": "NIH 启动试验：评估成瘾治疗药物纳曲酮（naltrexone）用于儿童及年轻长新冠患者",
