@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T22:10:35Z",
+"updated_at": "2026-12-22T23:30:58Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41307,6 +41307,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T22:10:35Z"
+}
+},
+"ce5e5e8d9d07": {
+"hash": "295ce258e29c4107",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA作出决定后，DEA须重新对致幻剂进行列管（NPR报道）",
+"summary_zh": "NPR的一则健康新闻称，psilocybin（裸盖菇素）可能很快作为获批医疗手段进入市场，但对该物质的管制限制变化幅度可能不及业内部分人士期待。全文未提供试验设计、样本量、疗效或安全性数据，也未说明具体的FDA决定内容与时间表，属于监管动态转述而非研究结果报告。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有单句摘要式表述，未给出FDA具体决定、适用适应症、DEA列管调整方案或时间节点，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "虽标注为research类型，实为新闻/政策动态报道，无原始研究设计、无对照、无结局数据，不构成可评价的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容仅涉及监管列管与上市前景的新闻性描述，未提供任何新的疗效或安全性数据，相对于已发表的psilocybin临床试验证据无新增循证信息。",
+"key_points": [
+"psilocybin可能作为获批医疗手段上市，但管制限制可能变化有限",
+"摘要未提供FDA决定的具体内容与适应症",
+"无研究设计、样本量或疗效/安全性数据"
+],
+"limitations": [
+"仅为新闻性转述，非同行评议研究全文，无法核验细节",
+"无任何原始数据或定量结果，不能支持疗效或安全性结论",
+"监管状态与列管安排的描述未引述官方文件，时效性与准确性不可核验"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、无对照、无样本与结局指标，材料中不存在可评价的方法学内容。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未报告任何结果数据，证据确定性无法在该材料范围内评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明具体适应症、监管路径或临床实施方案，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "仅为监管动态转述，未新增原始数据，无法据此评估相对既有证据的增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "未给出目标人群、给药方案或适用场景，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未包含任何疗效或安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T23:30:58Z"
 }
 }
 }

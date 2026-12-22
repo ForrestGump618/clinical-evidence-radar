@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T22:10:21Z",
+ "updated_at": "2026-12-22T23:30:36Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T22:10:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 244 条；从当前候选池保留的 244 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T23:30:36Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 245 条；从当前候选池保留的 245 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 244,
-    "total_items": 968,
+    "new_items": 245,
+    "total_items": 969,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
     "sources_total": 110,
-    "sources_ok": 110
+    "sources_ok": 109
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 16.2,
+     "heat": 15.6,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -778,6 +778,7 @@
    "ce5d8af73f41",
    "ce5db4c10e48",
    "ce5dce04d594",
+   "ce5e5e8d9d07",
    "ce5f45817dd6",
    "ce5f4866377f",
    "ce5feae4761d",
@@ -5077,6 +5078,23 @@
     "type": "drug_news",
     "score": 23.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce5e5e8d9d07",
+    "title": "FDA作出决定后，DEA须重新对致幻剂进行列管（NPR报道）",
+    "original_title": "DEA has to reschedule psychedelics after an FDA decision",
+    "summary": "NPR的一则健康新闻称，psilocybin（裸盖菇素）可能很快作为获批医疗手段进入市场，但对该物质的管制限制变化幅度可能不及业内部分人士期待。全文未提供试验设计、样本量、疗效或安全性数据，也未说明具体的FDA决定内容与时间表，属于监管动态转述而非研究结果报告。",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5e5e8d9d07",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5e5e8d9d07.html",
+    "source_name": "NPR Topics: Health",
+    "venue": "NPR Topics: Health",
+    "published_at": "2026-12-22T22:05:36Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
