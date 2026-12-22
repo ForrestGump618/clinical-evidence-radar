@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T19:31:53Z",
+"updated_at": "2026-12-22T20:36:14Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -40813,6 +40813,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T19:31:53Z"
+}
+},
+"cebd5aa94d51": {
+"hash": "4c7492aff8d7f323",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "卫星RNA hL3-4模拟CMV RNA3结构元件减轻病毒致病性",
+"summary_zh": "该研究通过RNA-RNA结合实验和结构探测，发现CMV卫星RNA satCMV TA-Tb中的hL3-4元件可同时与CMV RNA3基因间区的UL1和RR1基序配对；破坏该“1对2”相互作用会消除症状减轻效应，而补偿突变可恢复病毒抑制。研究提示卫星RNA通过RNA结构耦合重编程辅助病毒基因表达，为植物病毒病控制提供潜在靶点。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对分子相互作用和表型因果关系描述较清晰，但仅有摘要、无具体效应量和统计信息，且未核对完整同行评议全文细节。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属植物病毒学机制研究，非临床研究；虽提供新的RNA结构机制证据，但无转化或临床终点，不足以改变临床实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究增加了卫星RNA与辅助病毒RNA结构耦合的新机制知识，但不构成相对于既有临床标准治疗的新增循证医学证据，且缺乏转化数据。",
+"key_points": [
+"hL3-4与CMV RNA3的UL1、RR1形成“1对2”RNA-RNA配对，是症状减轻的关键。",
+"破坏该配对可取消减毒效应，补偿突变可恢复病毒抑制。",
+"提示卫星RNA可作为植物病毒病防控的潜在工具，但尚属机制研究。"
+],
+"limitations": [
+"仅依据摘要评估，未核对全文、图表及统计细节。",
+"研究为植物病毒体外/植株机制实验，非临床研究，不能直接外推人类。",
+"缺乏田间应用数据及安全性评价。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "采用RNA-RNA结合实验、结构探测及突变/补偿突变验证机制，但摘要缺少定量与重复细节。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "机制证据链较完整，但仅为体外和植物水平，独立重复及完整全文数据未知。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "面向植物病毒病防控，非人类临床实践，尚无临床转化应用。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "揭示卫星RNA-辅助病毒RNA结构耦合的新机制，具有一定增量知识价值。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适用对象为CMV/植物病毒体系，不能直接外推人类疾病诊疗。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供任何临床或田间应用的安全性及获益风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T20:36:14Z"
+}
+},
+"cebbd9842fdc": {
+"hash": "8130d186d70237b4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BATF2是IFN-I应答的正向调控因子及RNA病毒的拮抗靶点",
+"summary_zh": "该研究显示BATF2直接结合IKKε，抑制其K48连接泛素化及蛋白酶体降解，从而稳定IKKε并促进I型干扰素产生；Batf2-/-小鼠在多种RNA病毒感染模型中病情加重、抗病毒细胞因子减少。以FMDV为模型，病毒结构蛋白VP1可招募E3泛素连接酶TRAF7促进BATF2降解，实现免疫逃逸。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对分子机制和动物表型的描述较清楚，但缺少样本量、效应量和统计细节，且仅依据摘要未核对全文。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "属临床前机制与动物研究，揭示BATF2在IFN-I通路中的新作用及FMDV免疫逃逸机制；缺乏人体数据，对临床实践影响有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究补充了BATF2正向调控IFN-I及病毒VP1-TRAF7降解BATF2的新机制证据，但尚非相对于临床标准治疗的新增循证医学证据。",
+"key_points": [
+"BATF2通过稳定IKKε正向调控IFN-I通路。",
+"Batf2缺失小鼠在RNA病毒感染中病情更重、抗病毒细胞因子减少。",
+"FMDV VP1招募TRAF7降解BATF2以实现免疫逃逸，提示潜在抗病毒靶点。"
+],
+"limitations": [
+"仅依据摘要评估，缺少样本量、统计方法和完整全文验证。",
+"为小鼠/细胞临床前研究，尚无人体感染或治疗数据。",
+"BATF2作为治疗靶点的安全性、可成药性及获益风险未知。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "结合蛋白互作、泛素化、基因敲除小鼠及多种RNA病毒模型，机制链较完整；但摘要缺乏样本量、对照和统计细节。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "体外与小鼠体内证据支持BATF2作用，但无人类数据，重复性和效应量未知。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "为抗RNA病毒免疫治疗提供潜在靶点，但处于临床前早期，距离临床决策较远。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "补充BATF2正向调控IFN-I及FMDV VP1-TRAF7免疫逃逸机制，属增量机制证据。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "主要基于小鼠和细胞模型，外推至人类感染或治疗需进一步验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无人体疗效或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T20:36:14Z"
 }
 }
 }
