@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T01:40:18Z",
+ "updated_at": "2026-12-22T01:50:26Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T01:40:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 129 条；从当前候选池保留的 129 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T01:50:26Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 130 条；从当前候选池保留的 130 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 129,
-    "total_items": 853,
+    "new_items": 130,
+    "total_items": 854,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -761,6 +761,7 @@
    "ceaf34c66557",
    "ceaf5ec7c59e",
    "ceb37ddf3bde",
+   "ceba5a4d4063",
    "cebc4048d946",
    "cebc7a8eacfc",
    "cebc8f88e023",
@@ -2994,6 +2995,23 @@
     "type": "research",
     "score": 82.5,
     "score_label": "高证据价值",
+    "tags": []
+   },
+   {
+    "id": "ceba5a4d4063",
+    "title": "口服 ASTX030（cedazuridine 与阿扎胞苷复方）对比皮下注射阿扎胞苷治疗 MDS、CMML 或 AML 的多阶段剂量递增+开放标签随机交叉研究（含 ASTX030 联合 Venetoclax 的 II 期部分）",
+    "original_title": "A Multi-phase, Dose-Escalation followed by an Open-label, Randomized, Crossover Study of Oral ASTX030 (Cedazuridine and Azacitidine Given in Combination) Versus Subcutaneous Azacitidine in Subjects with Myelodysplastic Syndromes (MDS), Chronic Myelomonocytic Leukemia (CMML), or Acute Myeloid Leukemia (AML)",
+    "summary": "该条目为 EU CTIS 登记的 II/III 期整合研究（申办方 Taiho Oncology，计划入组 588 例），在 MDS、CMML 或 AML 患者中比较口服 ASTX030 与皮下阿扎胞苷，并设 ASTX030 联合 Venetoclax 的 II 期药代/安全性/疗效部分。主要终点包括 TEAE/SAE、LINE-1 去甲基化率变化、MDS/CMML 的临床缓解率、无 AML 生存、缓解持续时间、OS、起效时间与输血独立性等。登记记录未显示任何结果，且 primary_outcomes 字段为空，…",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-515098-93-00",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceba5a4d4063",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceba5a4d4063.html",
+    "source_name": "EU CTIS · 欧盟临床试验信息系统",
+    "venue": "EU CTIS",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "关键临床试验",
+    "type": "trial",
+    "score": 4.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

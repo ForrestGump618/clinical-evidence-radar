@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T01:40:18Z",
+ "updated_at": "2026-12-22T01:50:26Z",
  "items": {
   "cef05c4f50d7": {
    "title": "[Expert consensus statement on gene therapy for spinal muscular atrophy (2026 edition)].",
@@ -1473,6 +1473,22 @@
    "evidence_value_score": 14,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ceba5a4d4063": {
+   "title": "A Multi-phase, Dose-Escalation followed by an Open-label, Randomized, Crossover Study of Oral ASTX030 (Cedazuridine and Azacitidine Given in Combination) Versus Subcutaneous Azacitidine in Subjects with Myelodysplastic Syndromes (MDS), Chronic Myelomonocytic Leukemia (CMML), or Acute Myeloid Leukemia (AML)",
+   "title_zh": "口服 ASTX030（cedazuridine 与阿扎胞苷复方）对比皮下注射阿扎胞苷治疗 MDS、CMML 或 AML 的多阶段剂量递增+开放标签随机交叉研究（含 ASTX030 联合 Venetoclax 的 II 期部分）",
+   "item_type": "trial",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-21T00:00:00Z",
+   "first_seen_at": "2026-12-22T01:50:26Z",
+   "organization": "Taiho Oncology Inc.",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-515098-93-00",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ceaf34c66557": {
    "title": "When life gives you lemons",

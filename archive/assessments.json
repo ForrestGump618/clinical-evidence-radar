@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T01:40:33Z",
+"updated_at": "2026-12-22T01:50:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -34931,6 +34931,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T00:10:37Z"
+}
+},
+"ceba5a4d4063": {
+"hash": "6c39c29f690cb029",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "口服 ASTX030（cedazuridine 与阿扎胞苷复方）对比皮下注射阿扎胞苷治疗 MDS、CMML 或 AML 的多阶段剂量递增+开放标签随机交叉研究（含 ASTX030 联合 Venetoclax 的 II 期部分）",
+"summary_zh": "该条目为 EU CTIS 登记的 II/III 期整合研究（申办方 Taiho Oncology，计划入组 588 例），在 MDS、CMML 或 AML 患者中比较口服 ASTX030 与皮下阿扎胞苷，并设 ASTX030 联合 Venetoclax 的 II 期药代/安全性/疗效部分。主要终点包括 TEAE/SAE、LINE-1 去甲基化率变化、MDS/CMML 的临床缓解率、无 AML 生存、缓解持续时间、OS、起效时间与输血独立性等。登记记录未显示任何结果，且 primary_outcomes 字段为空，目前仅为在研究方案信息，不构成疗效或安全性结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有关键信息登记与终点描述，has_results 为 false、primary_outcomes 为空，未提供任何可解读的疗效或安全性数据，因此无法对结果或推荐作出明确性判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属于尚未公开结果的干预性试验注册信息：无样本量分层结果、无效应估计、无置信区间，不能作为支持或否定某疗法的循证依据；其证据价值将在结果完整披露后（尤其同行评议全文）才可评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "研究本身（III 期、开放标签随机交叉、含联合 Venetoclax 的药代/疗效部分）具备未来产生新增证据的潜力，但在无结果的前提下，目前相对于现有标准治疗（含皮下/静脉阿扎胞苷及已上市口服低甲基化制剂）没有新增任何循证证据。",
+"key_points": [
+"EU CTIS 登记的 II/III 期整合研究，计划 588 例，涵盖 MDS、CMML 与 AML 三类髓系肿瘤人群。",
+"主要终点以安全性（TEAE/SAE）、药效学（LINE-1 去甲基化率）及临床终点（缓解率、AML-free survival、DOR、OS、输血独立）为主，并设 ASTX030 联合 Venetoclax 的 II 期药代/CR+CRh 部分。",
+"当前为无结果的注册信息，只能说明研究方向，不能用作决策或指南变更依据。"
+],
+"limitations": [
+"仅有注册信息，无结果数据，不能评估实际疗效、安全性与获益-风险。",
+"primary_outcomes 字段为空，主要终点的确切定义、统计假设与分析计划不明确。",
+"开放标签、随机交叉设计用于缓解率和 OS 等临床终点可能存在交叉污染与报告偏倚（交叉设计对临床性终点适用性需方案层面确认）。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "登记显示为随机、开放标签、交叉设计并包含剂量递增阶段及联合 Venetoclax 的药代子研究，设计本身有结构；但仅凭登记无法评估随机方法、交叉处理对生存类终点的偏倚控制及统计计划细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有任何结果或效应估计，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效/安全性数据，对临床实践的影响未知。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "口服低甲基化制剂替代皮下给药已有同类先例，本研究的增量可能体现在“阿扎胞苷+cedazuridine”这一具体组合的 III 期确证性证据及与 Venetoclax 联用的药代数据；但在结果缺失时增量尚未实现。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群覆盖 MDS、CMML 与 AML，样本量 588 例，与血液肿瘤常规诊疗人群高度重叠；但入排标准、患者年龄与体能状态、地域分布等未在登记中给出，适用性细节待明确。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "登记中仅列出将以 TEAE/SAE 作为评估内容，但无安全性结果数据，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T01:50:40Z"
 }
 }
 }
