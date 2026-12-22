@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T20:35:08Z",
+ "updated_at": "2026-12-22T20:50:14Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T20:35:08Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 237 条；从当前候选池保留的 237 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T20:50:14Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 239 条；从当前候选池保留的 239 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 237,
-    "total_items": 961,
+    "new_items": 239,
+    "total_items": 963,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
     "sources_total": 110,
-    "sources_ok": 108
+    "sources_ok": 109
    },
    "sections": [
     {
@@ -193,6 +193,23 @@
        "tags": []
       },
       {
+       "id": "ce5f45817dd6",
+       "title": "医院入院数据在预测COVID-19大流行期间医疗负担中的价值",
+       "original_title": "The value of hospital admission data for forecasting healthcare burden during the COVID-19 pandemic",
+       "summary": "研究使用12类数据源构建多变量Poisson广义线性模型，比较纳入与不纳入医院入院数据时的预测精度。按预测时间跨度分别优化后，纳入入院数据的模型在1、2、3周时点的RMSE分别降低57%、36%、16%；仅用入院数据的单变量模型在1–2周时点优于所有未纳入入院数据的多变量模型，最优模型结合入院数据、检测阳性率、确诊病例、急诊和门诊就诊。",
+       "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014144",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5f45817dd6",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5f45817dd6.html",
+       "source_name": "PLOS Computational Biology",
+       "venue": "PLOS Computational Biology",
+       "published_at": "2026-12-22T14:00:00Z",
+       "group": "研究证据",
+       "type": "research",
+       "score": 63.5,
+       "score_label": "中等证据价值",
+       "tags": []
+      },
+      {
        "id": "ce3dc5c3ffb4",
        "title": "用于绝经后女性经阴道超声卵巢癌诊断的三阶段计算机视觉流程",
        "original_title": "Three-stage computer-vision pipeline for ovarian carcinoma diagnosis from transvaginal ultrasound in postmenopausal women",
@@ -223,23 +240,6 @@
        "group": "研究证据",
        "type": "research",
        "score": 61.5,
-       "score_label": "中等证据价值",
-       "tags": []
-      },
-      {
-       "id": "ce1de8a919e1",
-       "title": "分析显示近半数英国癌症患者未在NHS诊断时限内确诊",
-       "original_title": "Almost half of patients with cancer not diagnosed within NHS target, analysis finds",
-       "summary": "BMJ报道，Nuffield Trust智库分析显示，自2021年英格兰引入“快速诊断标准”（28天内排除或确诊癌症）以来，2021年4月至2026年9月期间在28天内确诊的癌症患者比例从62%降至56%，44%未达标；同期79%的患者被及时排除癌症。数据提示，排除癌症的表现较好，但确诊环节超时比例上升。",
-       "url": "http://www.bmj.com/content/395/bmj-2026-101802.short?rss=1",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1de8a919e1",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1de8a919e1.html",
-       "source_name": "BMJ · Recent Articles",
-       "venue": "BMJ · Recent Articles",
-       "published_at": "2026-12-22T12:51:22Z",
-       "group": "研究证据",
-       "type": "research",
-       "score": 58.5,
        "score_label": "中等证据价值",
        "tags": []
       }
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 16.9,
+     "heat": 16.8,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -776,6 +776,7 @@
    "ce5d8af73f41",
    "ce5db4c10e48",
    "ce5dce04d594",
+   "ce5f45817dd6",
    "ce5f4866377f",
    "ce5feae4761d",
    "ce62b48048c7",
@@ -821,6 +822,7 @@
    "ce96db47fc80",
    "ce97249404d9",
    "ce97f31e785c",
+   "ce9890dcd9c2",
    "ce990503b443",
    "ce9ab18a33c8",
    "ce9b1646d204",
@@ -4951,6 +4953,40 @@
     "type": "research",
     "score": 40.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce9890dcd9c2",
+    "title": "整合网络药理学与转录组荟萃分析识别与HIV潜伏相关的链格孢（Alternaria alternata）代谢物及宿主靶点",
+    "original_title": "Integrated network pharmacology and transcriptomic meta-analysis identifies Alternaria alternata metabolites and host targets relevant to HIV latency",
+    "summary": "本研究为纯计算研究，先对GC–MS鉴定的27种链格孢真菌代谢物做类药性筛选，再结合GeneCards潜伏相关宿主靶点、GO/KEGG富集、STRING蛋白互作网络和分子对接，构建并排序可能作用于HIV潜伏的代谢物-靶点网络。摘要未给出任何湿实验或临床验证结果，也未报告具体候选化合物与靶点的排序结论。",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015034",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce9890dcd9c2",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce9890dcd9c2.html",
+    "source_name": "PLOS Computational Biology",
+    "venue": "PLOS Computational Biology",
+    "published_at": "2026-12-22T14:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 25.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce5f45817dd6",
+    "title": "医院入院数据在预测COVID-19大流行期间医疗负担中的价值",
+    "original_title": "The value of hospital admission data for forecasting healthcare burden during the COVID-19 pandemic",
+    "summary": "研究使用12类数据源构建多变量Poisson广义线性模型，比较纳入与不纳入医院入院数据时的预测精度。按预测时间跨度分别优化后，纳入入院数据的模型在1、2、3周时点的RMSE分别降低57%、36%、16%；仅用入院数据的单变量模型在1–2周时点优于所有未纳入入院数据的多变量模型，最优模型结合入院数据、检测阳性率、确诊病例、急诊和门诊就诊。",
+    "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014144",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5f45817dd6",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5f45817dd6.html",
+    "source_name": "PLOS Computational Biology",
+    "venue": "PLOS Computational Biology",
+    "published_at": "2026-12-22T14:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 63.5,
+    "score_label": "中等证据价值",
     "tags": []
    }
   ]

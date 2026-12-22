@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T20:36:14Z",
+"updated_at": "2026-12-22T20:50:38Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -40923,6 +40923,115 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T20:36:14Z"
+}
+},
+"ce9890dcd9c2": {
+"hash": "cdf9b64eee43d6e8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "整合网络药理学与转录组荟萃分析识别与HIV潜伏相关的链格孢（Alternaria alternata）代谢物及宿主靶点",
+"summary_zh": "本研究为纯计算研究，先对GC–MS鉴定的27种链格孢真菌代谢物做类药性筛选，再结合GeneCards潜伏相关宿主靶点、GO/KEGG富集、STRING蛋白互作网络和分子对接，构建并排序可能作用于HIV潜伏的代谢物-靶点网络。摘要未给出任何湿实验或临床验证结果，也未报告具体候选化合物与靶点的排序结论。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要详细说明了方法学流程，但由于文本被截断，缺少结果、候选分子与靶点的优先排序、对接分值等关键信息，无法判断是否得出明确结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于纯计算机模拟的网络药理学、转录组和分子对接整合分析，缺乏实验验证、样本数据和临床终点，只能提供假设生成层面的线索，不足以支撑疗效或安全性的证据判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "相对于当前HIV潜伏逆转剂（LRA）的标准证据体系，本研究未产生新的实验或临床数据，也未进行评估LRA效力和安全性的实证研究；它只提出待验证的候选靶点或代谢物假设，不构成新增循证医学证据。",
+"key_points": [
+"以27种链格孢真菌GC–MS代谢物为起点，采用SwissADME做类药性筛选",
+"整合GeneCards潜伏相关靶点、GO/KEGG富集、STRING/CytoHubba网络与分子对接",
+"属假设生成型计算研究，未见实验验证与临床结果"
+],
+"limitations": [
+"摘要截断，缺少结果与结论，无法评估候选靶点或代谢物的具体发现",
+"纯计算预测，无体外、动物或临床验证，假阳性风险高",
+"网络药理学与对接参数、阈值和多重比较控制等细节不可见"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 38.0,
+"reason": "多数据库整合的计算框架较为规范，但无实验验证，且摘要截断导致关键参数与结果不可核查"
+},
+"certainty_of_evidence": {
+"score": 22.0,
+"reason": "仅为计算机预测与数据库关联，证据等级低，无法排除数据库偏倚与假阳性"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "距离临床应用很远，尚无LRA效力、安全性与潜伏逆转读出"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "为真菌来源代谢物抗HIV潜伏提供新假设和优先级清单，属早期探索性增量"
+},
+"applicability": {
+"score": 20.0,
+"reason": "未定义适用人群、暴露方式或剂量，无法评估临床适用性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无体内外实验或人体数据，获益与风险均未知，无法评分"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T20:50:38Z"
+}
+},
+"ce5f45817dd6": {
+"hash": "4057afbb5da8e7f4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "医院入院数据在预测COVID-19大流行期间医疗负担中的价值",
+"summary_zh": "研究使用12类数据源构建多变量Poisson广义线性模型，比较纳入与不纳入医院入院数据时的预测精度。按预测时间跨度分别优化后，纳入入院数据的模型在1、2、3周时点的RMSE分别降低57%、36%、16%；仅用入院数据的单变量模型在1–2周时点优于所有未纳入入院数据的多变量模型，最优模型结合入院数据、检测阳性率、确诊病例、急诊和门诊就诊。",
+"clarity_level": "clear",
+"clarity_reason_zh": "结果以明确的RMSE相对降幅和模型比较呈现，结论（入院数据对短期预测有增量价值）具体且可核查。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "这是方法学严谨的预测建模研究，可量化医院入院监测数据的增量信息价值；但它属于回顾性预测研究，不直接涉及临床疗效或患者结局，也不是完整随机或前瞻性验证。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增了关于监测数据（医院入院报告）对短期预测增量价值的方法学证据，这可影响公共卫生监测与应急准备政策；但它不改变个体化临床实践或治疗指南，是否视为“新增循证医学证据”取决于评价范畴。",
+"key_points": [
+"纳入入院数据的模型在1/2/3周时点RMSE分别降低57%/36%/16%",
+"仅用入院数据的单变量模型在1–2周优于所有不含入院数据的多变量模型",
+"最优组合为入院数据+检测阳性率+确诊病例+急诊+门诊就诊"
+],
+"limitations": [
+"美国州级回顾性数据，受报告延迟、口径变化和数据质量影响",
+"预测精度依赖数据可及性与报告持续性，向其他国家或地区的外推性有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "多数据源、按预测时间跨度分别建模并做有无入院数据的对照，设计合理；但属回顾性观察性建模，缺少前瞻性外部验证"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "结果一致且方向明确，但受数据质量、报告延迟与地区差异影响，证据确定性中等"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "主要影响公共卫生监测、医疗负荷预测与应急准备，而非床旁诊疗决策"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "量化入院数据在短期预测中的增量贡献，对监测政策具有可操作意义"
+},
+"applicability": {
+"score": 55.0,
+"reason": "结论适用于具备持续入院报告系统的地区，数据可及性差异会限制推广"
+},
+"benefit_risk": {
+"score": null,
+"reason": "本研究为预测方法学评价，不涉及干预或患者获益-风险，无法评分"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T20:50:38Z"
 }
 }
 }

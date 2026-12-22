@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T20:35:08Z",
+ "updated_at": "2026-12-22T20:50:14Z",
  "items": {
   "ceb7230fbb89": {
    "title": "StrongHolt Therapeutics and Franklin Biolabs Chosen for the FDA Expedited Investigational New Drug (IND) Pilot Program",
@@ -466,6 +466,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce9890dcd9c2": {
+   "title": "Integrated network pharmacology and transcriptomic meta-analysis identifies Alternaria alternata metabolites and host targets relevant to HIV latency",
+   "title_zh": "整合网络药理学与转录组荟萃分析识别与HIV潜伏相关的链格孢（Alternaria alternata）代谢物及宿主靶点",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-22T14:00:00Z",
+   "first_seen_at": "2026-12-22T20:50:14Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015034",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce851eed410f": {
    "title": "Research Triangle Park: A closer look at North Carolina’s burgeoning biotech hub",
    "title_zh": "Research Triangle Park：北卡罗来纳州生物科技产业聚集区观察",
@@ -497,6 +513,22 @@
    "evidence_value_score": 12,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce5f45817dd6": {
+   "title": "The value of hospital admission data for forecasting healthcare burden during the COVID-19 pandemic",
+   "title_zh": "医院入院数据在预测COVID-19大流行期间医疗负担中的价值",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-22T14:00:00Z",
+   "first_seen_at": "2026-12-22T20:50:14Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014144",
+   "evidence_value_score": 60,
+   "clarity_level": "clear",
+   "adds_new_evidence": "uncertain"
   },
   "ce5c23fda7e3": {
    "title": "Laboratory adaptation and first genome assembly of a Ghana strain of the human hookworm Necator americanus",
