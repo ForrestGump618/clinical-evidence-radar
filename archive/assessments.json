@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T20:50:38Z",
+"updated_at": "2026-12-22T21:31:02Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41032,6 +41032,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T20:50:38Z"
+}
+},
+"cec2c9f793cc": {
+"hash": "67c1563a2c18ac6b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "高保真合成临床数据的伦理与法律管理",
+"summary_zh": "这是 npj Digital Medicine 官网在线的条目，只有题名与 DOI，未提供摘要、研究设计、数据来源或结论。从题名看，该文讨论合成临床数据的伦理与法律治理，属于规范性或政策层面的论述，而非疗效或安全性研究。目前无法从中提取任何结果或实践推荐。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名和在线发表信息，无摘要、无研究设计、无结果；论文是原创研究、综述还是政策评论尚不能确定，因此结论无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "材料只显示题名与期刊来源，缺少设计与结果；即使该文是规范的治理框架文章，也不构成临床干预效果证据，无法支持任何实践推荐。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "从题名看，该文属于伦理/法律治理层面的论述性内容，并非新的人体或其他临床结果数据，不构成相对于现有标准治疗的临床循证证据增量；但因没有摘要，需保留不确定性。",
+"key_points": [
+"仅题名和 DOI 可见，无摘要与结果数据。",
+"题名显示讨论合成临床数据的高保真生成及其伦理/法律管理问题。",
+"属规范性论述范畴，不能作为临床实践或治疗决策依据。"
+],
+"limitations": [
+"缺少摘要、研究设计与方法学细节，无法评估论证质量。",
+"未说明数据来源、监管框架与适用司法辖区，适用性未知。",
+"条目类型标为 research，但题名更像评论或政策论述，实际文体待核实。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与方法学信息，无法评估论证或研究质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果与结论信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "这是治理/伦理主题的论述，对临床结局的影响无法从现有材料判断。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "从题名判断属于伦理法律框架讨论，不直接新增临床结果证据，增量价值有限。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用的监管体系、数据类型或使用场景，适用人群/场景未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T21:31:02Z"
+}
+},
+"ce3f7cb29d8b": {
+"hash": "2628f89577128b53",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "抗体被动免疫：回顾 120 年的进展",
+"summary_zh": "这是 npj Vaccines 官网在线的条目，仅有题名与 DOI，无摘要正文。从题名看，该文是对抗体被动免疫 120 年发展历程的回顾性论述。现有材料无法确认其纳入研究的方法、证据范围或结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名和在线发表日期，缺少摘要、综述方法及结论，无法判断核心信息是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "可能是历史性回顾综述，缺少摘要、检索策略和纳入标准，不能作为疗效或安全性证据；也不构成新的一手临床数据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若该文只是沿革性综述，通常属于对既有证据的梳理，不新增循证证据；但若其中含新分析或系统评价，则可能具有增量价值。仅在题名下无法确定。",
+"key_points": [
+"仅可见题名与期刊出处，无摘要和正文数据。",
+"题名提示该文以回顾性方式综述抗体被动免疫百年历史。",
+"历史回顾类文章一般不是新增临床证据，不能直接作为处方或指南依据。"
+],
+"limitations": [
+"无摘要，无法评估文献检索与证据综合方法。",
+"未说明适用范围，例如院感、疫苗接种后或免疫缺陷人群中的被动免疫。",
+"回顾性论述容易受选择性引用影响，需读全文才能评估偏倚风险。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，无法判断是叙述性综述还是结构化系统评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "缺少结果与结论，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "被动免疫的临床环节宽泛，仅凭题名无法判断其对实践的影响程度。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "从题名看属于历史回顾性综述，可能梳理既有证据但未必带来新的循证增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明面向的人群与场景，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无具体干预与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T21:31:02Z"
 }
 }
 }
