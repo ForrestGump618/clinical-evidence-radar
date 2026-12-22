@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T15:41:09Z",
+"updated_at": "2026-12-22T15:51:03Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -39219,6 +39219,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T15:41:09Z"
+}
+},
+"cea734f07175": {
+"hash": "7b7d881f914f216c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Centanafadine 治疗青少年注意缺陷多动障碍的疗效与安全性试验",
+"summary_zh": "III期随机双盲对照试验（n=459），评估每日一次缓释胶囊 Centanafadine 治疗13–17岁青少年 ADHD 的疗效与安全性。第6周 ADHD-RS-5 总评分变化：164.4 mg 组 −15.45、328.8 mg 组 −18.50、安慰剂组 −14.15；高剂量组较安慰剂差异 −4.35（95%CI −6.83~−1.87，p=0.0006），低剂量组差异 −1.30（p=0.3016）无统计学意义。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "登记结果显示主要终点呈剂量相关：高剂量组有统计学意义，低剂量组未达统计学意义，结论需分剂量表述；安全性数据、脱落率、完整统计模型与临床意义边界均未在登记摘要中呈现，因此结果只能算部分明确。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "这是样本量充足的III期随机对照试验，已有主要终点结果，属较高等级证据；但目前只是 ClinicalTrials.gov 登记结果，未获同行评议全文，且仅一个剂量达到统计学意义、差异幅度中等（约4.35分），总体属中等增量。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为 Centanafadine（去甲肾上腺素再摄取抑制剂）在青少年 ADHD 人群提供首个III期随机对照数据，是新增证据；但仅限登记结果，且尚不能替代已有的兴奋剂类、托莫西汀和维洛沙嗪等标准治疗证据。",
+"key_points": [
+"高剂量 328.8 mg 组 ADHD-RS-5 变化优于安慰剂（差异 −4.35，p=0.0006）",
+"低剂量 164.4 mg 组与安慰剂无显著差异（差异 −1.30，p=0.3016）",
+"仅6周短期终点，安全性数据在本登记摘要中未呈现"
+],
+"limitations": [
+"仅有登记结果摘要，无全文同行评议及完整安全性数据",
+"观察期仅6周，长期疗效与安全性未知",
+"低剂量未达主要终点，最佳剂量与剂量-效应关系需进一步确认"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 68.0,
+"reason": "这是III期随机、含安慰剂对照、n=459 的多中心试验，设计可靠；但仅有登记摘要，缺少盲法实施、脱落、统计分析计划等细节。"
+},
+"certainty_of_evidence": {
+"score": 62.0,
+"reason": "高剂量组的统计学差异明确，但低剂量组阴性、随访仅6周，且数据未经全文核验。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若能获批，将为青少年 ADHD 提供非兴奋剂口服选择，但当前疗效幅度中等，尚不足以改变既有药物治疗路径。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "新分子在青少年人群的首个III期RCT结果属增量证据，但现有兴奋剂及非兴奋剂治疗已有成熟证据。"
+},
+"applicability": {
+"score": 58.0,
+"reason": "这是13–17岁 ADHD 患者，人群适用性明确；但6周疗程、剂量分层和真实世界依从性尚不清楚。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "疗效信号存在但幅度中等，登记摘要未提供不良事件发生率和停药率，获益-风险尚不能充分评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:51:03Z"
+}
+},
+"cea37ee39f32": {
+"hash": "b248253369c13c01",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "镰状细胞病患者服用 Voxelotor 后躯体功能评估研究",
+"summary_zh": "这是一个II期、单臂、单中心研究，纳入10例贫血的镰状细胞病患者。在 Voxelotor 治疗6个月前后测量6分钟步行距离，数值分别为375.3米和441.98米。但研究未设对照组，也未报告统计学检验。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "样本仅10例且为单臂自身前后比较，未报告任何假设检验、变异度解释或缺失数据处理，无法判断距离变化是否超出测量误差或自然波动。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "样本量极小、无对照、未做统计分析，只能作为探索性假设生成的线索，不足以支持疗效或功能获益结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究补充了 Voxelotor 对6分钟步行距离这一功能性终点的初步数值描述，但方法学强度低、缺少对照与统计推断，尚不能视为新增的确证性证据。",
+"key_points": [
+"这是一个单臂、10例患者的II期探索性研究，评价6分钟步行距离",
+"6个月后，6分钟步行距离的均值从约375米升至约442米，但未做统计学检验",
+"研究对象为镰状细胞病贫血患者，而药剂相关疗效与安全性背景已有更大型研究"
+],
+"limitations": [
+"样本量仅10例，无对照组，无法排除自然波动、练习效应和安慰剂效应",
+"未报告置信区间或p值，也无脱落与安全性数据",
+"仅有登记结果摘要，缺乏同行评议全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 22.0,
+"reason": "单臂、单中心、n=10、无对照且未报告统计分析，方法学强度很低。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "数值变化缺乏变异性度量和假设检验，证据确定性极低。"
+},
+"clinical_impact": {
+"score": 22.0,
+"reason": "即使功能终点有改善信号，也因设计缺陷无法改变临床实践。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为功能终点提供少量描述性补充，但相较已有的血红蛋白与溶血终点研究增量有限。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "样本极小且人群限定为贫血的镰状细胞病患者，外推性受限。"
+},
+"benefit_risk": {
+"score": 20.0,
+"reason": "登记摘要未提供不良事件数据；鉴于该药在其他人群中已有安全性争议，目前风险判断不足。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:51:03Z"
+}
+},
+"ce5feae4761d": {
+"hash": "dcb12e5d779cd22e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Mitazalimab 联合化疗治疗转移性胰腺癌的安全性与疗效研究",
+"summary_zh": "Ib/II期开放标签、非随机研究（n=95）：Mitazalimab 联合 mFOLFIRINOX 的剂量爬坡阶段中，450 µg/kg 组 DLT 为0例，900 µg/kg 组为1例；在900 µg/kg 扩展队列中，ORR 为42.1%（90%CI 33.2~NA，p=0.035，比较对象为历史对照）；450 µg/kg 队列的 ORR 为22.7%（95%CI 9.4~42.0）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "疗效与安全性数值在登记结果中较清晰，但 ORR 主要与历史对照比较，剂量间仅作描述性对比，且部分置信区间缺失（上限记为 NA）。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "这是一项早期、单臂、无同期对照的Ib/II期研究，42.1% 的 ORR 仅与历史对照率比较，且置信区间不完整、两队列入组时间不同、450 µg/kg 队列样本小，尚不能作为确证性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "作为 CD40 激动性抗体联合化疗的早期信号，可能为后续随机试验提供依据，但开放标签、无同期对照的设计，决定了其不能确证相对现有标准治疗（mFOLFIRINOX 等）的新增获益。",
+"key_points": [
+"在900 µg/kg 剂量下，DLT 仅1例，安全性特征初步可耐受",
+"900 µg/kg 队列的 ORR 为42.1%，但仅为历史对照比较（p=0.035）",
+"450 µg/kg 队列的 ORR 为22.7%，置信区间宽（9.4–42.0），样本量小"
+],
+"limitations": [
+"研究为开放标签、非随机、无同期对照，ORR 与历史对照比较",
+"各剂量队列的入组时间跨度不同（2021–2023与2024），随访时长不均一",
+"数据截止2025年7月，且部分置信区间缺失，剂量间仅有描述性比较"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "Ib/II期单臂设计，无同期对照、开放标签，剂量比较为描述性，方法学强度有限。"
+},
+"certainty_of_evidence": {
+"score": 28.0,
+"reason": "主要疗效结论基于历史对照，缺乏盲法与同期随机对照，偏倚风险高。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "若后续随机试验能验证该信号，可能影响转移性胰腺癌的一线策略，但目前不具备改变实践的信息强度。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "为 CD40 免疫激动策略联合 mFOLFIRINOX 提供早期疗效信号，属于增量探索性证据。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "研究对象为转移性胰导管腺癌患者，人群与临床实践相关；但该研究来自单一研究方案，且缺乏同期对照，外推性受限。"
+},
+"benefit_risk": {
+"score": 38.0,
+"reason": "DLT 发生率低，但免疫联合化疗的长期毒性与获益尚无完整安全性报告。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:51:03Z"
+}
+},
+"ce2dc18f3cd9": {
+"hash": "e39fd8894027e46e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Teclistamab 联合皮下注射达雷妥尤单抗（Tec-Dara）对比 DPd/DVd 治疗复发难治性多发性骨髓瘤的III期研究",
+"summary_zh": "III期随机研究（n=587），比较 Tec-Dara 与皮下注射达雷妥尤单抗联合泊马度胺及地塞米松（DPd）或皮下注射达雷妥尤单抗联合硼替佐米及地塞米松（DVd）。独立审查委员会评估的无进展生存期为：Tec-Dara 组中位数未达到，对照组为18.10个月（95%CI 14.55–22.80），HR 0.17（95%CI 0.12–0.23，p<0.0001）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点由独立审查委员会评估，设置了同期标准治疗对照，效应量和统计显著性均非常明确（HR 0.17，p<0.0001），结果方向清晰无歧义。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "这是一项设计规范的III期随机对照试验，效应量大且高度显著，具备影响复发难治性骨髓瘤治疗格局的潜力；但目前仅有登记结果，试验仍在活动状态，尚无全文同行评议和成熟安全性数据，因此未达到 practice_changing 的证据价值水平。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "这提供了 Tec-Dara 双特异性抗体联合方案对比当前标准方案（DPd/DVd）的首个III期随机对照证据，较既往单臂或早期研究属实质性新增证据。",
+"key_points": [
+"Tec-Dara 组中位无进展生存期尚未达到，对照组为18.10个月",
+"无进展生存期 HR 为 0.17（95%CI 0.12–0.23，p<0.0001）",
+"试验仍在进行中（Active Not Recruiting），安全性与总生存数据尚未成熟"
+],
+"limitations": [
+"仅有 ClinicalTrials.gov 登记结果，无同行评议全文，试验尚未最终完成",
+"试验组中位无进展生存期未达到，事件数不成熟，总生存与安全性数据缺失",
+"登记摘要未呈现双臂不良事件、细胞因子释放综合征与感染等关键安全性信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 74.0,
+"reason": "III期随机对照、设置同期标准治疗对照、独立审查委员会评估无进展生存期，样本量587例，设计规范；但是结果数据尚未成熟，且仅为登记摘要。"
+},
+"certainty_of_evidence": {
+"score": 72.0,
+"reason": "效应量极大且置信区间窄（HR 0.17，0.12–0.23），结果方向明确，但数据未经全文核验，试验仍在进行。"
+},
+"clinical_impact": {
+"score": 85.0,
+"reason": "若结果在全文中得到确认，双特异性抗体联合方案可能取代或前置复发难治性骨髓瘤的标准三药方案。"
+},
+"incremental_value": {
+"score": 80.0,
+"reason": "相较单臂 Tec 数据及已有的双抗相关证据，本研究首次以III期随机对照方式提供对照标准治疗的高级别证据。"
+},
+"applicability": {
+"score": 74.0,
+"reason": "研究对象为复发难治性多发性骨髓瘤患者，与当前临床实践人群相近；但各亚组与既往暴露史的影响尚未呈现。"
+},
+"benefit_risk": {
+"score": 66.0,
+"reason": "疗效获益确切但登记摘要未提供细胞因子释放综合征、感染等关键不良事件数据，风险层面仍需全文确认。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:51:03Z"
 }
 }
 }

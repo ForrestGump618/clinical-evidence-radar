@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T15:40:18Z",
+ "updated_at": "2026-12-22T15:50:18Z",
  "items": {
   "ce2b6065290d": {
    "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
@@ -900,7 +900,7 @@
   },
   "cea734f07175": {
    "title": "A Trial of Centanafadine Efficacy and Safety in Adolescents With Attention- Deficit/Hyperactivity Disorder",
-   "title_zh": "",
+   "title_zh": "Centanafadine 治疗青少年注意缺陷多动障碍的疗效与安全性试验",
    "item_type": "trial",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-22T00:00:00Z",
@@ -910,9 +910,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05257265",
-   "evidence_value_score": 72,
+   "evidence_value_score": 62,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "cea594d7d200": {
    "title": "Transcriptional phenotypes in basal keratinocytes are associated with immunotherapy response in squamous cell carcinoma",
@@ -932,7 +932,7 @@
   },
   "cea37ee39f32": {
    "title": "Assessing Physical Function in Sickle Cell Patients Taking Voxelotor",
-   "title_zh": "",
+   "title_zh": "镰状细胞病患者服用 Voxelotor 后躯体功能评估研究",
    "item_type": "trial",
    "specialty_id": "hematology",
    "published_at": "2026-12-22T00:00:00Z",
@@ -942,8 +942,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06023199",
-   "evidence_value_score": 62,
-   "clarity_level": "moderate",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cea267e1b378": {
@@ -1092,7 +1092,7 @@
   },
   "ce5feae4761d": {
    "title": "Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients",
-   "title_zh": "",
+   "title_zh": "Mitazalimab 联合化疗治疗转移性胰腺癌的安全性与疗效研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-22T00:00:00Z",
@@ -1102,7 +1102,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04888312",
-   "evidence_value_score": 58,
+   "evidence_value_score": 42,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1204,7 +1204,7 @@
   },
   "ce2dc18f3cd9": {
    "title": "A Study of Teclistamab in Combination With Daratumumab Subcutaneously (SC) (Tec-Dara) Versus Daratumumab SC, Pomalidomide, and Dexamethasone (DPd) or Daratumumab SC, Bortezomib, and Dexamethasone (DVd) in Participants With Relapsed or Refractory Multiple Myeloma",
-   "title_zh": "",
+   "title_zh": "Teclistamab 联合皮下注射达雷妥尤单抗（Tec-Dara）对比 DPd/DVd 治疗复发难治性多发性骨髓瘤的III期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-22T00:00:00Z",
@@ -1214,9 +1214,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05083169",
-   "evidence_value_score": 72,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 78,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce2d412d343d": {
    "title": "Study to Evaluate the Effect of Balcinrenone/Dapagliflozin in Patients With Heart Failure and Impaired Kidney Function",

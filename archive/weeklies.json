@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T15:40:18Z",
+ "updated_at": "2026-12-22T15:50:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T15:40:18Z",
+   "generated_at": "2026-12-22T15:50:18Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 210 条；从当前候选池保留的 210 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 210,
@@ -30,27 +30,10 @@
      "name": "关键临床试验",
      "items": [
       {
-       "id": "cea734f07175",
-       "title": "A Trial of Centanafadine Efficacy and Safety in Adolescents With Attention- Deficit/Hyperactivity Disorder",
-       "original_title": "A Trial of Centanafadine Efficacy and Safety in Adolescents With Attention- Deficit/Hyperactivity Disorder",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
-       "url": "https://clinicaltrials.gov/study/NCT05257265",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea734f07175",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea734f07175.html",
-       "source_name": "ClinicalTrials.gov · 近期结果",
-       "venue": "ClinicalTrials.gov",
-       "published_at": "2026-12-22T00:00:00Z",
-       "group": "关键临床试验",
-       "type": "trial",
-       "score": 82.0,
-       "score_label": "高证据价值 · 规则预评",
-       "tags": []
-      },
-      {
        "id": "ce2dc18f3cd9",
-       "title": "A Study of Teclistamab in Combination With Daratumumab Subcutaneously (SC) (Tec-Dara) Versus Daratumumab SC, Pomalidomide, and Dexamethasone (DPd) or Daratumumab SC, Bortezomib, and Dexamethasone (DVd) in Participants With Relapsed or Refractory Multiple Myeloma",
+       "title": "Teclistamab 联合皮下注射达雷妥尤单抗（Tec-Dara）对比 DPd/DVd 治疗复发难治性多发性骨髓瘤的III期研究",
        "original_title": "A Study of Teclistamab in Combination With Daratumumab Subcutaneously (SC) (Tec-Dara) Versus Daratumumab SC, Pomalidomide, and Dexamethasone (DPd) or Daratumumab SC, Bortezomib, and Dexamethasone (DVd) in Participants With Relapsed or Refractory Multiple Myeloma",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+       "summary": "III期随机研究（n=587），比较 Tec-Dara 与皮下注射达雷妥尤单抗联合泊马度胺及地塞米松（DPd）或皮下注射达雷妥尤单抗联合硼替佐米及地塞米松（DVd）。独立审查委员会评估的无进展生存期为：Tec-Dara 组中位数未达到，对照组为18.10个月（95%CI 14.55–22.80），HR 0.17（95%CI 0.12–0.23，p<0.0001）。",
        "url": "https://clinicaltrials.gov/study/NCT05083169",
        "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2dc18f3cd9",
        "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2dc18f3cd9.html",
@@ -59,8 +42,8 @@
        "published_at": "2026-12-22T00:00:00Z",
        "group": "关键临床试验",
        "type": "trial",
-       "score": 82.0,
-       "score_label": "高证据价值 · 规则预评",
+       "score": 89.5,
+       "score_label": "高证据价值",
        "tags": []
       },
       {
@@ -81,20 +64,37 @@
        "tags": []
       },
       {
-       "id": "cea37ee39f32",
-       "title": "Assessing Physical Function in Sickle Cell Patients Taking Voxelotor",
-       "original_title": "Assessing Physical Function in Sickle Cell Patients Taking Voxelotor",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
-       "url": "https://clinicaltrials.gov/study/NCT06023199",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea37ee39f32",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea37ee39f32.html",
+       "id": "cea734f07175",
+       "title": "Centanafadine 治疗青少年注意缺陷多动障碍的疗效与安全性试验",
+       "original_title": "A Trial of Centanafadine Efficacy and Safety in Adolescents With Attention- Deficit/Hyperactivity Disorder",
+       "summary": "III期随机双盲对照试验（n=459），评估每日一次缓释胶囊 Centanafadine 治疗13–17岁青少年 ADHD 的疗效与安全性。第6周 ADHD-RS-5 总评分变化：164.4 mg 组 −15.45、328.8 mg 组 −18.50、安慰剂组 −14.15；高剂量组较安慰剂差异 −4.35（95%CI −6.83~−1.87，p=0.0006），低剂量组差异 −1.30（p=0.3016）无统计学意义。",
+       "url": "https://clinicaltrials.gov/study/NCT05257265",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea734f07175",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea734f07175.html",
        "source_name": "ClinicalTrials.gov · 近期结果",
        "venue": "ClinicalTrials.gov",
        "published_at": "2026-12-22T00:00:00Z",
        "group": "关键临床试验",
        "type": "trial",
-       "score": 67.0,
-       "score_label": "中等证据价值 · 规则预评",
+       "score": 68.5,
+       "score_label": "中等证据价值",
+       "tags": []
+      },
+      {
+       "id": "ced604b423a3",
+       "title": "Seralutinib治疗成人肺动脉高压的疗效与安全性（PROSERA）",
+       "original_title": "Efficacy and Safety of Seralutinib in Adult Subjects With PAH (PROSERA)",
+       "summary": "III期随机安慰剂对照研究（390例，WHO第1组PAH，功能分级II–III），评估吸入型seralutinib 90 mg对运动耐量的影响。24周6分钟步行距离变化：seralutinib组+28.2 m，安慰剂组+13.5 m，治疗差异+13.298 m（97.5%CI −0.574至27.169），p=0.0320。",
+       "url": "https://clinicaltrials.gov/study/NCT05934526",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced604b423a3",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced604b423a3.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-22T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 64.5,
+       "score_label": "中等证据价值",
        "tags": []
       }
      ]
@@ -3759,9 +3759,9 @@
    },
    {
     "id": "cea734f07175",
-    "title": "A Trial of Centanafadine Efficacy and Safety in Adolescents With Attention- Deficit/Hyperactivity Disorder",
+    "title": "Centanafadine 治疗青少年注意缺陷多动障碍的疗效与安全性试验",
     "original_title": "A Trial of Centanafadine Efficacy and Safety in Adolescents With Attention- Deficit/Hyperactivity Disorder",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "III期随机双盲对照试验（n=459），评估每日一次缓释胶囊 Centanafadine 治疗13–17岁青少年 ADHD 的疗效与安全性。第6周 ADHD-RS-5 总评分变化：164.4 mg 组 −15.45、328.8 mg 组 −18.50、安慰剂组 −14.15；高剂量组较安慰剂差异 −4.35（95%CI −6.83~−1.87，p=0.0006），低剂量组差异 −1.30（p=0.3016）无统计学意义。",
     "url": "https://clinicaltrials.gov/study/NCT05257265",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea734f07175",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea734f07175.html",
@@ -3770,15 +3770,15 @@
     "published_at": "2026-12-22T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 82.0,
-    "score_label": "高证据价值 · 规则预评",
+    "score": 68.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "cea37ee39f32",
-    "title": "Assessing Physical Function in Sickle Cell Patients Taking Voxelotor",
+    "title": "镰状细胞病患者服用 Voxelotor 后躯体功能评估研究",
     "original_title": "Assessing Physical Function in Sickle Cell Patients Taking Voxelotor",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "这是一个II期、单臂、单中心研究，纳入10例贫血的镰状细胞病患者。在 Voxelotor 治疗6个月前后测量6分钟步行距离，数值分别为375.3米和441.98米。但研究未设对照组，也未报告统计学检验。",
     "url": "https://clinicaltrials.gov/study/NCT06023199",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea37ee39f32",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea37ee39f32.html",
@@ -3787,8 +3787,8 @@
     "published_at": "2026-12-22T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 26.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
@@ -3810,9 +3810,9 @@
    },
    {
     "id": "ce5feae4761d",
-    "title": "Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients",
+    "title": "Mitazalimab 联合化疗治疗转移性胰腺癌的安全性与疗效研究",
     "original_title": "Safety and Efficacy of Mitazalimab in Combination With Chemotherapy in Pancreatic Cancer Patients",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "Ib/II期开放标签、非随机研究（n=95）：Mitazalimab 联合 mFOLFIRINOX 的剂量爬坡阶段中，450 µg/kg 组 DLT 为0例，900 µg/kg 组为1例；在900 µg/kg 扩展队列中，ORR 为42.1%（90%CI 33.2~NA，p=0.035，比较对象为历史对照）；450 µg/kg 队列的 ORR 为22.7%（95%CI 9.4~42.0）。",
     "url": "https://clinicaltrials.gov/study/NCT04888312",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5feae4761d",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5feae4761d.html",
@@ -3821,8 +3821,8 @@
     "published_at": "2026-12-22T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 63.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 40.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
@@ -3861,9 +3861,9 @@
    },
    {
     "id": "ce2dc18f3cd9",
-    "title": "A Study of Teclistamab in Combination With Daratumumab Subcutaneously (SC) (Tec-Dara) Versus Daratumumab SC, Pomalidomide, and Dexamethasone (DPd) or Daratumumab SC, Bortezomib, and Dexamethasone (DVd) in Participants With Relapsed or Refractory Multiple Myeloma",
+    "title": "Teclistamab 联合皮下注射达雷妥尤单抗（Tec-Dara）对比 DPd/DVd 治疗复发难治性多发性骨髓瘤的III期研究",
     "original_title": "A Study of Teclistamab in Combination With Daratumumab Subcutaneously (SC) (Tec-Dara) Versus Daratumumab SC, Pomalidomide, and Dexamethasone (DPd) or Daratumumab SC, Bortezomib, and Dexamethasone (DVd) in Participants With Relapsed or Refractory Multiple Myeloma",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "III期随机研究（n=587），比较 Tec-Dara 与皮下注射达雷妥尤单抗联合泊马度胺及地塞米松（DPd）或皮下注射达雷妥尤单抗联合硼替佐米及地塞米松（DVd）。独立审查委员会评估的无进展生存期为：Tec-Dara 组中位数未达到，对照组为18.10个月（95%CI 14.55–22.80），HR 0.17（95%CI 0.12–0.23，p<0.0001）。",
     "url": "https://clinicaltrials.gov/study/NCT05083169",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2dc18f3cd9",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2dc18f3cd9.html",
@@ -3872,8 +3872,8 @@
     "published_at": "2026-12-22T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 82.0,
-    "score_label": "高证据价值 · 规则预评",
+    "score": 89.5,
+    "score_label": "高证据价值",
     "tags": []
    },
    {
