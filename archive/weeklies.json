@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T11:50:17Z",
+ "updated_at": "2026-12-22T12:00:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T11:50:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 148 条；从当前候选池保留的 148 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T12:00:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 150 条；从当前候选池保留的 150 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 148,
-    "total_items": 872,
+    "new_items": 150,
+    "total_items": 874,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -723,6 +723,7 @@
    "ce506f6a93cf",
    "ce567d5b0b68",
    "ce5761fe0362",
+   "ce577583058b",
    "ce5ac6e724a1",
    "ce5b80e4f7a7",
    "ce5d8af73f41",
@@ -786,6 +787,7 @@
    "cec314c2f834",
    "cec755ca5e5f",
    "cec87823bc27",
+   "cecbcf73f5b6",
    "cecbde5f574e",
    "cecc9279dc81",
    "cecd41d1d75b",
@@ -3336,6 +3338,40 @@
     "type": "research",
     "score": 19.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "cecbcf73f5b6",
+    "title": "抗生素耐药市场预计到2031年达127.2亿美元——耐药感染推动抗菌药物创新（Mordor Intelligence）",
+    "original_title": "Antibiotic Resistance Market to Reach USD 12.72 Billion by 2031 as Drug-Resistant Infections Drive Antimicrobial Innovation | Mordor Intelligence",
+    "summary": "该条为PR Newswire发布的产业市场资讯，内容为Mordor Intelligence关于抗生素耐药（AMR）相关市场规模到2031年将达127.2亿美元的预测性报告摘要。输入材料仅有标题与“PRNewswire”字样，无研究设计、样本、数据来源或方法学细节，也未呈现任何临床疗效或安全性结果。属于二手产业线索，而非同行评议研究或指南证据。",
+    "url": "https://www.prnewswire.com/news-releases/antibiotic-resistance-market-to-reach-usd-12-72-billion-by-2031-as-drug-resistant-infections-drive-antimicrobial-innovation--mordor-intelligence-302973577.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cecbcf73f5b6",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cecbcf73f5b6.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T11:58:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce577583058b",
+    "title": "Everest Medicines（云顶新耀）宣布将于第45届J.P. Morgan医疗健康大会进行展示",
+    "original_title": "Everest Medicines to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+    "summary": "该条为Everest Medicines（HKEX 1952.HK）发布的公司公告，宣布其总裁将在第45届J.P. Morgan医疗健康大会上做展示，公司业务涵盖创新疗法的发现、临床开发、生产与商业化。输入内容在公司总裁姓名处被截断，未包含任何试验数据、监管进展或疗效结果。属纯公司参会公告类二手资讯。",
+    "url": "https://www.prnewswire.com/news-releases/everest-medicines-to-present-at-the-45th-annual-jp-morgan-healthcare-conference-302973595.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce577583058b",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce577583058b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T11:55:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T11:50:58Z",
+"updated_at": "2026-12-22T12:00:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -35976,6 +35976,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T11:50:58Z"
+}
+},
+"cecbcf73f5b6": {
+"hash": "9e420c433fe1914d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "抗生素耐药市场预计到2031年达127.2亿美元——耐药感染推动抗菌药物创新（Mordor Intelligence）",
+"summary_zh": "该条为PR Newswire发布的产业市场资讯，内容为Mordor Intelligence关于抗生素耐药（AMR）相关市场规模到2031年将达127.2亿美元的预测性报告摘要。输入材料仅有标题与“PRNewswire”字样，无研究设计、样本、数据来源或方法学细节，也未呈现任何临床疗效或安全性结果。属于二手产业线索，而非同行评议研究或指南证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有市场预测标题和极简摘要，缺少报告方法、数据来源、预测模型假设，无法判断结论的依据与稳健性；且市场预测本身不是临床结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "市场研究/商业预测不构成循证医学证据（非试验、非指南、非系统评价），不能支持任何治疗或实践决策；仅在说明抗菌药物研发的商业环境时有背景参考价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该资讯未提供任何原始临床数据或系统评价结果，不改变既有抗菌药物耐药防控与新型抗菌药研发的证据现状。",
+"key_points": [
+"属产业市场预测资讯（Mordor Intelligence），非临床研究或指南",
+"缺乏方法学、数据来源与预测模型假设等可评估信息",
+"不能作为抗菌药物研发或临床用药决策的循证依据"
+],
+"limitations": [
+"仅有标题与“PRNewswire”摘要，信息严重不足",
+"市场规模预测属商业分析，未经同行评议，且受假设影响大",
+"无法从中区分原始试验数据、监管批准与企业/机构观点"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供市场报告的方法、样本与假设，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无原始数据或统计结果，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "对临床实践无直接影响，仅在宏观背景下间接提示抗微生物研发投入方向"
+},
+"incremental_value": {
+"score": 3.0,
+"reason": "属商业预测，相较既有AMR证据体系无实质增量"
+},
+"applicability": {
+"score": null,
+"reason": "未限定人群、地区或临床场景，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及治疗干预，获益/风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T12:00:31Z"
+}
+},
+"ce577583058b": {
+"hash": "884ffb2bda438b4d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Everest Medicines（云顶新耀）宣布将于第45届J.P. Morgan医疗健康大会进行展示",
+"summary_zh": "该条为Everest Medicines（HKEX 1952.HK）发布的公司公告，宣布其总裁将在第45届J.P. Morgan医疗健康大会上做展示，公司业务涵盖创新疗法的发现、临床开发、生产与商业化。输入内容在公司总裁姓名处被截断，未包含任何试验数据、监管进展或疗效结果。属纯公司参会公告类二手资讯。",
+"clarity_level": "pending",
+"clarity_reason_zh": "内容仅为参会安排公告，摘要中途截断，无研究结果、终点或数据可供判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "企业会议参会公告不包含任何临床或方法学信息，不构成循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "无任何新增试验、监管批准或系统评价数据，不改变现有证据格局。",
+"key_points": [
+"仅为公司参会/路演公告，非研究或监管信息",
+"未披露任何疗效、安全性或试验数据",
+"属企业公告类二手线索，不应作为证据引用"
+],
+"limitations": [
+"摘要被截断，信息不完整",
+"企业公告存在选择性披露与传播偏向",
+"无方法学、样本或结果信息可评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计与方法描述，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "参会公告对临床实践无影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "无新增循证信息"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及特定人群或临床场景"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T12:00:31Z"
 }
 }
 }
