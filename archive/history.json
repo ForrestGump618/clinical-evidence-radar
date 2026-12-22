@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T13:00:25Z",
+ "updated_at": "2026-12-22T13:10:18Z",
  "items": {
+  "ced2552fae80": {
+   "title": "Nektar Therapeutics Announces Start of Phase 3 ZENITH AA Study Evaluating Rezpegaldesleukin in Severe-to-Very-Severe Alopecia Areata",
+   "title_zh": "Nektar Therapeutics 宣布启动 3 期 ZENITH AA 研究，评估 Rezpegaldesleukin 治疗重度至极重度斑秃",
+   "item_type": "drug_news",
+   "specialty_id": "dermatology",
+   "published_at": "2026-12-22T13:04:00Z",
+   "first_seen_at": "2026-12-22T13:10:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/nektar-therapeutics-announces-start-of-phase-3-zenith-aa-study-evaluating-rezpegaldesleukin-in-severe-to-very-severe-alopecia-areata-302973631.html",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "cecd34b19903": {
+   "title": "AbbVie Announces Resubmission of TrenibotulinumtoxinE (trenibotE) Biologics License Application to U.S. Food and Drug Administration",
+   "title_zh": "AbbVie 宣布向美国 FDA 重新提交 TrenibotulinumtoxinE（trenibotE）生物制品许可申请",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T13:00:00Z",
+   "first_seen_at": "2026-12-22T13:10:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/abbvie-announces-resubmission-of-trenibotulinumtoxine-trenibote-biologics-license-application-to-us-food-and-drug-administration-302972982.html",
+   "evidence_value_score": 28,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce358e5969b4": {
    "title": "SpliSense Announces Exclusive Global Licensing Agreement with AstraZeneca",
    "title_zh": "SpliSense宣布与AstraZeneca达成独家全球许可协议",

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T13:00:44Z",
+"updated_at": "2026-12-22T13:10:39Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -36526,6 +36526,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T13:00:44Z"
+}
+},
+"ced2552fae80": {
+"hash": "3665f33c7af9ae5f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Nektar Therapeutics 宣布启动 3 期 ZENITH AA 研究，评估 Rezpegaldesleukin 治疗重度至极重度斑秃",
+"summary_zh": "该新闻稿仅宣布一项 3 期随机研究（ZENITH AA）启动，评估 IL-2 偶联药物 rezpegaldesleukin 用于重度至极重度斑秃（alopecia areata）。材料中没有任何入组规模、主要终点、时间表或疗效/安全性结果，无法据此评估疗效或安全性。属于企业公告而非同行评议研究结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有研究启动的企业公告，未披露设计细节、样本量、终点或任何结果，无法得出方向性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "企业新闻稿发布研究启动信息，不构成疗效或安全性证据；无数据、无结果、无同行评议。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅说明一项 3 期研究开始，未提供任何新数据；相对于已有斑秃治疗证据（如 JAK 抑制剂），未新增循证证据。",
+"key_points": [
+"这是 3 期 ZENITH AA 研究启动公告，不是结果报告。",
+"Rezpegaldesleukin 为 IL-2 通路调节性 T 细胞导向的偶联药物，此处适应证为重度至极重度斑秃。",
+"无样本量、主要终点或时间信息，无法判断研究把握度或临床意义。"
+],
+"limitations": [
+"企业新闻稿属二手线索，未经同行评议全文验证。",
+"无任何疗效/安全性结果数据，不能作为处方或指南依据。",
+"缺少研究设计、样本量、终点定义与对照设置等关键方法学信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未披露随机化、盲法、样本量、主要终点等方法学细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "研究尚未产出结果，对当前临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "仅提示未来可能新增证据方向，目前相对既有斑秃证据无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未公布入组标准、人群构成与研究中心分布，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或耐受性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:10:39Z"
+}
+},
+"cecd34b19903": {
+"hash": "466c62fca73d72e9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AbbVie 宣布向美国 FDA 重新提交 TrenibotulinumtoxinE（trenibotE）生物制品许可申请",
+"summary_zh": "新闻稿称 trenibotE 为同类首个 E 型肉毒神经毒素，具有起效快、作用持续时间短的特点，已在美国以外 33 个国家以 Boey® 品牌获批，并正就 BLA 向 FDA 重新提交。材料未提供任何关键性试验的疗效或安全性数据，也未说明此前未获批或重新提交的具体原因。",
+"clarity_level": "pending",
+"clarity_reason_zh": "属监管提交进度公告，FDA 审评结论尚未作出；未披露试验数据与重新提交的具体依据，无法判断其临床价值。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "监管里程碑信息可反映已有数据包存在且已在部分国家获批，但本次材料未提供可核查的试验结果，不能直接提升证据等级。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "重新提交 BLA 是对既有数据的监管性递交，本次公告本身未呈现新的试验数据或分析结果。",
+"key_points": [
+"trenibotE 为 E 型肉毒神经毒素，宣称起效快、作用持续短，已在 33 个美国以外国家以 Boey® 获批。",
+"AbbVie 已向 FDA 重新提交 BLA，审评与批准状态仍待定。",
+"公告未包含关键试验的疗效、安全性或与 A 型肉毒毒素的头对头比较数据。"
+],
+"limitations": [
+"企业新闻稿属二手线索，宣称的“起效快、作用短”未在材料中附带数据支持。",
+"未说明初始 BLA 未获批准或需重新提交的具体原因（如生产或数据问题）。",
+"无同行评议全文或 FDA 审评文件可核对，不能作为处方依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供关键试验设计、样本量或终点信息，方法学质量无法评估。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅有监管递交与境外获批事实，缺乏可评估的疗效/安全性数据，确定性很低。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "若最终获批，短效 E 型毒素可能为需快速恢复的场景提供选择，但当前尚无美国可用性。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "首个 E 型肉毒毒素具潜在差异化，但本材料未提供相对现有 A 型毒素的增量数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明拟申报适应证、剂量方案与目标人群，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据显示，获益风险无法评估；境外获批仅提示已有一定数据审评基础。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:10:39Z"
 }
 }
 }
