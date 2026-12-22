@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T22:00:16Z",
+ "updated_at": "2026-12-22T22:10:21Z",
  "items": {
+  "ceb595233ce1": {
+   "title": "Viatris Receives FDA Approval of KLADGLO™ for Adults with Moderate-to-Severe Acute Pain, Strengthening Its Leadership Position in Non-Opioid Pain Management",
+   "title_zh": "Viatris 宣布 KLADGLO™ 获 FDA 批准用于成人中重度急性疼痛，强化其在非阿片类镇痛领域的地位",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T22:00:00Z",
+   "first_seen_at": "2026-12-22T22:10:21Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "cea5b5801847": {
    "title": "10 Years After the First SMA Treatment, SMA Is No Longer the Leading Genetic Cause of Infant Death",
    "title_zh": "首款SMA治疗问世10年后，SMA已不再是婴儿死亡的首要遗传病因",

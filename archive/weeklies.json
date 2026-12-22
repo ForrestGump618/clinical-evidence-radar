@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T22:00:16Z",
+ "updated_at": "2026-12-22T22:10:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T22:00:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 243 条；从当前候选池保留的 243 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T22:10:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 244 条；从当前候选池保留的 244 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 243,
-    "total_items": 967,
+    "new_items": 244,
+    "total_items": 968,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
@@ -853,6 +853,7 @@
    "ceb3725c8ecf",
    "ceb37ddf3bde",
    "ceb552cf5088",
+   "ceb595233ce1",
    "ceb67d2f3a97",
    "ceb7230fbb89",
    "ceba5a4d4063",
@@ -5059,6 +5060,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceb595233ce1",
+    "title": "Viatris 宣布 KLADGLO™ 获 FDA 批准用于成人中重度急性疼痛，强化其在非阿片类镇痛领域的地位",
+    "original_title": "Viatris Receives FDA Approval of KLADGLO™ for Adults with Moderate-to-Severe Acute Pain, Strengthening Its Leadership Position in Non-Opioid Pain Management",
+    "summary": "这是一篇企业新闻稿，宣布 FDA 已批准 Viatris 的 KLADGLO™ 用于成人中重度急性疼痛，并将其定位为非阿片类疼痛管理产品线的一部分。稿件没有提供任何关键研究数据，包括试验设计、样本量、主要终点、效应量、对照设置或安全性信息。因此，目前只能确认这是监管批准事件，针对疗效和获益-风险的循证结论仍不明确。",
+    "url": "https://www.prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb595233ce1",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb595233ce1.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T22:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 23.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
