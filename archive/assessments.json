@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T19:10:23Z",
+"updated_at": "2026-12-22T19:31:53Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -39881,58 +39881,58 @@
 }
 },
 "cedf6ada5d3b": {
-"hash": "e694ae50b82045cb",
+"hash": "b6a9e943ed089ef8",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "STAT：CDC 再次发布消除麻疹计划，但称需数年",
-"summary_zh": "美国 CDC 发布再次消除麻疹的计划，围绕防范与暴发应对、社区参与与重建信任、重建人群免疫、疾病监测与特征分析、全球预防与控制五大支柱展开。CDC 主任 Erica Schwartz 表示，遏制传播并恢复消除状态可能需 3 至 7 年。全文需 STAT+ 订阅，摘要中未给出具体病例数、疫苗覆盖率目标或时间节点指标。",
+"title_zh": "STAT+：CDC发布再次消除麻疹的计划，但称需数年",
+"summary_zh": "CDC发布了再次消除美国麻疹的计划，五大支柱包括准备与暴发应对、社区参与与建立信任、重建人群免疫、疾病检测与特征刻画、全球预防与控制。CDC主任Erica Schwartz表示，遏制麻疹并恢复消除状态可能需要3至7年。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "计划的五大支柱与 3 至 7 年的时间预期表述明确，但缺少可量化目标、资源投入与评价指标，政策落地路径仍不清晰。",
-"evidence_value_level": "low",
-"evidence_value_score": 30,
-"evidence_value_reason_zh": "这是公共卫生政策与实施计划报道，不是研究性证据；麻疹疫苗与消除策略已有成熟证据基础，本材料未新增疗效数据，且属新闻而非同行评议文件。",
+"clarity_reason_zh": "五大支柱与3–7年时间预期表述明确，但缺乏病例阈值、疫苗覆盖率目标、资源投入与各阶段量化指标。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 16,
+"evidence_value_reason_zh": "为机构计划公布与官员表述，无研究设计、无结果数据，属政策信息而非疗效证据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "内容为机构计划与官员表态，未提供新的疫苗效力、免疫策略或干预效果数据；相对既有麻疹防控证据无增量。",
+"new_evidence_reason_zh": "计划重申既有免疫与监测策略，未提供新的干预效果数据；3–7年时间预期为主观判断，非基于新试验或建模结果。",
 "key_points": [
-"CDC 提出五大支柱的麻疹消除计划",
-"官方估计需 3 至 7 年恢复消除状态",
-"报道属政策新闻，未提供量化目标或评价指标"
+"CDC提出再次消除麻疹的五大支柱路径",
+"官方称恢复消除状态需3至7年",
+"强调社区参与、信任重建与人群免疫"
 ],
 "limitations": [
-"实时新闻与付费墙截断，缺少完整计划文本与具体指标",
-"无研究设计、数据来源或效果评估方法",
-"政策承诺不等同于干预有效性证据"
+"无量化目标、预算与评估指标",
+"时间预期为官员表述，未说明依据或模型",
+"付费墙限制，无法核验计划全文"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "无研究设计或数据收集方法描述，无法评价方法学质量。"
+"reason": "政策计划，无研究方法学信息"
 },
 "certainty_of_evidence": {
-"score": 20.0,
-"reason": "仅机构表态与时间估计，无数据支撑，确定性低。"
+"score": null,
+"reason": "无数据、无模型描述，证据确定性无法判断"
 },
 "clinical_impact": {
-"score": 35.0,
-"reason": "若落实可影响人群免疫与暴发应对，但属于公共卫生政策层面，个体临床决策影响间接。"
+"score": 20.0,
+"reason": "指向疫苗接种与暴发应对等公共卫生介入，但未给出具体实施规格以改变临床操作"
 },
 "incremental_value": {
-"score": 20.0,
-"reason": "重申既有麻疹防控支柱，未提供新的有效性或实施性证据。"
+"score": 18.0,
+"reason": "确认政策方向，相对于既有麻疹防控标准不构成新增循证证据"
 },
 "applicability": {
-"score": 40.0,
-"reason": "针对美国公共卫生体系，其他国家或地区的可迁移性有限，且缺少资源与执行细节。"
+"score": 20.0,
+"reason": "面向全美公共卫生体系，具体适用条件与资源配比未说明"
 },
 "benefit_risk": {
 "score": null,
-"reason": "材料未涉及具体干预的安全性、不良事件或风险权衡数据。"
+"reason": "未提供获益风险或成本效果的量化信息"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-22T17:31:50Z"
+"assessed_at": "2026-12-22T19:31:40Z"
 }
 },
 "ce4b6baf0aa9": {
@@ -40483,6 +40483,336 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T19:10:23Z"
+}
+},
+"ceae2c218190": {
+"hash": "ec99185a47d40ac3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CDC发布麻疹应对计划，但细节不足",
+"summary_zh": "NPR报道称CDC发布了一份麻疹应对计划，重点在准备、疫苗接种和境外疫情追踪；报道同时指出计划缺乏具体细节。该报道还提到，美国在一个月前失去了麻疹传播已消除国家的地位。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻性摘要，提到计划聚焦方向，但明确指其“short on specifics”，无具体指标、时间表、预算或可核查的执行条款。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属政策/新闻性报道，非研究设计，无结果数据、无评价指标，不能作为疗效或干预效果证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "报道的是行政应对计划框架，未提供新的临床或流行病学效果数据；麻疹消除状态丧失本身是既有监测事实，非新增证据。",
+"key_points": [
+"CDC麻疹应对计划聚焦准备与疫苗接种、境外疫情追踪",
+"报道明确指计划细节不足",
+"背景为美国失去麻疹消除状态"
+],
+"limitations": [
+"新闻摘要，无原始计划文本与可核查指标",
+"无结果数据，无法评估计划有效性",
+"未经同行评议的学术验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻摘要无研究设计或方法学信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据与效应量，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "仅指向公共卫生政策方向，未给出可改变临床实践的干预细节"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "反映消除状态丧失与政策回应这一公共卫生背景，但不构成新的循证证据"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群、地区与实施条件细节"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预效果或安全性数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T19:31:40Z"
+}
+},
+"ce5af26797d5": {
+"hash": "2d499af427c3733a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：FTC迫使Welsh Carson支持的麻醉巨头缩减得州业务",
+"summary_zh": "美国联邦贸易委员会与U.S. Anesthesia Partners（USAP）达成和解，要求其解除休斯敦与达拉斯共10家医院的独占麻醉服务合同（其中7家为HCA旗下）。和解还要求USAP释放245名医生及其他临床人员的竞业限制条款，且未来麻醉学集团收购需获FTC事先批准。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "和解核心条款（终止独占合同、解除竞业限制、收购事先审批）表述较具体，但部分内容仍处于封存状态，且全文需付费解锁。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属反垄断执法与市场结构新闻，无患者层面临床结局、无对照研究，不能作为临床循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "执法和解改变的是市场结构与合同安排，未提供关于麻醉服务临床质量或患者结局的新证据。",
+"key_points": [
+"要求终止休斯敦与达拉斯共10家医院的独占麻醉合同",
+"要求释放245名医生的竞业限制",
+"未来麻醉学集团收购需FTC事先批准"
+],
+"limitations": [
+"部分和解内容封存，信息不完整",
+"无临床结局或价格效应的量化数据",
+"付费墙限制，摘要外内容不可核验"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "执法和解文本，不适用研究质量评价"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床或经济学效应估计值可判断确定性"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "可能间接影响麻醉服务供给侧竞争，但未报告对患者结局的影响"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "对卫生政策/市场监管有参考价值，但对临床循证证据库无增量"
+},
+"applicability": {
+"score": 20.0,
+"reason": "仅在得克萨斯州特定医院与合同范围内适用"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告干预带来的获益或风险数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T19:31:40Z"
+}
+},
+"cefe431167f5": {
+"hash": "f50908717c838ab5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "面向消费者的健康语言模型独立评价的结构性障碍",
+"summary_zh": "该观点文章认为，独立评价消费者健康语言模型依赖获取患者所用产品及版本变更记录。这些信息与个性化测试所需信息由开发者掌控，而这种掌控（而非科学难度）才是主要障碍。作者提出应纳入合同披露与版本记录、受保护的研究访问权限以及监测义务，并指出资金与发表独立性仍需另行保障。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "问题诊断与三项治理建议（合同披露与版本记录、受保护研究访问、监测义务）表述清晰，但未给出具体实施规格、评估指标与实际效果验证。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "为治理与政策分析类观点文章，非实证研究，摘要中无样本、方法与结果数据；提出的是可讨论的制度设计方向而非经验性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "文章系统化提出信息不对称这一结构性障碍及治理路径，具有方法与规范层面的增量价值；但未提供实证或干预效果数据，是否构成新增证据取决于后续验证。",
+"key_points": [
+"独立评价的关键障碍是产品与版本记录访问权，而非科学难度",
+"建议合同披露、版本记录、受保护研究访问与监测义务",
+"资金与发表独立性仍需单独保障"
+],
+"limitations": [
+"观点/评论性文章，摘要中无实证数据与方法",
+"治理建议未经过可行性或效果检验",
+"未经真实世界案例或监管实践的应用验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "属观点与政策分析文章，摘要未报告研究设计或方法学"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "论证具逻辑性但缺乏经验数据，结论确定性有限"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "关注健康AI评价治理，对临床实践间接影响，短期内不改变诊疗行为"
+},
+"incremental_value": {
+"score": 38.0,
+"reason": "将信息访问与版本透明度确立为独立评价的核心瓶颈，框定问题有意义，但尚非新证据数据"
+},
+"applicability": {
+"score": 25.0,
+"reason": "面向监管者与开发者层面的制度设计，应用依赖具体法域与合同机制，未给出落地条件"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预效果、安全性或风险量化数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T19:31:40Z"
+}
+},
+"ce5c23fda7e3": {
+"hash": "180b931323ae47b9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "人钩虫 Necator americanus 加纳株的实验室驯化与首个基因组组装",
+"summary_zh": "该研究将分离自加纳 Beposo 的 N. americanus 非洲株在地塞米松处理的叙利亚金仓鼠体内连续传代 9 代，实现实验室适应性维持。药敏实验显示该地方株对甲苯咪唑/阿苯达唑尚敏感，β-tubulin 基因未见已知耐药突变；COX1 与微卫星分析提示加纳/多哥株与南美、亚洲株有遗传分化，并显示奠基群体内存在较大遗传变异。作者用单条雄虫 DNA 通过 Oxford Nanopore 技术生成该株的杂交草图基因组。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要以描述性结果明确报告传代代数、耐药基因检测、群体遗传与基因组组装等硬终点，无疗效或临床结局的模糊表述。",
+"evidence_value_level": "low",
+"evidence_value_score": 46,
+"evidence_value_reason_zh": "属于寄生虫学基础研究与实验室模型/基因组资源，方法学规范且数据可共享，但不涉及临床诊疗结局，对临床实践无直接影响，证据价值限于科研支撑。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了首个非洲来源 N. americanus 的实验室可持续株与草图基因组，属新增的基础科学资源性证据，而非新增临床疗效证据。",
+"key_points": [
+"加纳 Beposo 株在仓鼠体内连续传代 9 代成功建株，为钩虫研究提供可获取虫源",
+"β-tubulin isotype 1 未检出已知耐药突变，体外药敏未提示耐药",
+"生成单雄虫来源的杂交草图基因组，并揭示非洲株与南美/亚洲株的遗传分化"
+],
+"limitations": [
+"仅提供摘要，基因组组装完整度、注释质量与传代稳定性细节不可评估",
+"为动物模型/体外实验，不能外推至人体感染或临床治疗",
+"样本来源仅为单一地区（加纳 Beposo），地理代表性有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 68.0,
+"reason": "传代、药敏、序列与微卫星分析流程规范，但摘要未见技术重复、定量限与对照细节"
+},
+"certainty_of_evidence": {
+"score": 65.0,
+"reason": "株系构建与测序属可重复的描述性观察，确定性较高，但受摘要信息截断限制"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "不涉及临床终点、诊断或治疗决策，对患者管理无直接影响"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "首次为非洲流行株提供可传代虫株与基因组资源，填补研究工具空白"
+},
+"applicability": {
+"score": 40.0,
+"reason": "仅适用于寄生虫学/抗蠕虫药研发实验室环境，需相应动物设施与生物安全条件"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "为实验室资源，无直接人体获益风险评估；仓鼠传代后虫株生物学特性变化仍需验证"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T19:31:53Z"
+}
+},
+"ce4405a00b5b": {
+"hash": "fa7482556a990ccb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "总氧化状态与超氧化物歧化酶活性作为西班牙南美移民恰加斯病心脏型与不定型的鉴别生物标志物",
+"summary_zh": "该研究入组 40 例恰加斯病不确定型（CD-IND）、慢性心脏型（CHD）患者及血清阴性对照（健康对照与慢性心衰患者），比较 10 项氧化应激标志物。结果显示 CHD 与慢性心衰组总氧化状态高于健康对照与 CD-IND；CHD 组 SOD 活性显著高于其他各组，而仅 CD-IND 组 GPx 活性高于健康对照与慢性心衰组。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "结果方向与组间差异描述明确，但样本量小、缺乏诊断效能（敏感度/特异度/AUC）与阈值数据，结论方向性可读但尚不确定。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "单中心、每组仅约 10 例的小样本横断面比较，多标志物探索性分析且未做多重比较校正或独立验证，属假设生成阶段，不足以支撑临床决策。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为氧化应激与恰加斯病心肌病关系的增量探索数据，但样本小、无诊断准确性验证，是否构成对既有证据的实质增补尚不确定。",
+"key_points": [
+"CHD 与心衰对照组 TOS/PCO 升高，提示氧化应激与心肌损伤相关而非仅由 T. cruzi 感染决定",
+"SOD 活性在 CHD 组显著升高，与其余各组区分；仅 CD-IND 组 GPx 活性升高",
+"氧化应激标志物或可作为区分疾病阶段的研究线索，但尚需诊断效能验证"
+],
+"limitations": [
+"样本量极小（40 例分层为多组），统计效能与稳健性受限",
+"横断面设计，无法确定氧化应激变化与疾病进展的因果先后",
+"仅提供摘要，缺少阈值、ROC 与多标志物模型等关键诊断学信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "病例对照/横断面设计合理但样本小，多标志物比较未见校正与验证计划"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "组间差异在均值层面明确，但精确度与效应量置信区间未知"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "潜在用于分期鉴别线索，但距离改变诊断或治疗路径仍远"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "在已知氧化应激与恰加斯心肌病关联基础上增加宿主阶段特异性提示"
+},
+"applicability": {
+"score": 35.0,
+"reason": "适用于移民人群筛查背景，但检测项目多、平台依赖高，基层可及性受限"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "仅外周血/尿检测，患者风险低；错误分类导致的过度分期风险需诊断效能数据支持"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T19:31:53Z"
+}
+},
+"ce3dc5c3ffb4": {
+"hash": "c5a6de0336907e46",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "用于绝经后女性经阴道超声卵巢癌诊断的三阶段计算机视觉流程",
+"summary_zh": "研究在 260 例绝经后女性的 1082 张经阴道超声图像上开发三阶段视觉流程（正常/异常分诊、囊肿定位、结合形态特征与 CNN 嵌入的良恶性分类），采用患者级数据划分。形态特征融合配置在留出测试集达到患者级准确度 0.952、AUC 0.964（95% CI 0.873–1.000），未漏诊恶性病例；与三名妇科医生在 21 例上的评分（0.524–0.714）为试点比较。代码与去标识数据已公开。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点（患者级准确度与 AUC 及置信区间）与模型配置报告清楚，作者亦明确医生对照仅为 21 例试点对比需进一步确认。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "单中心回顾性数据、患者级严格划分并公开代码数据，属较扎实的开发与内部验证，但外部队列验证和前瞻性评估缺失，尚不足以改变筛查或诊断路径。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "将 O-RADS/IOTA/ADNEX 之外的自动化流程与形态学特征融合并公开数据，构成 AI 辅助卵巢肿块判读的增量技术证据，但属开发阶段。",
+"key_points": [
+"三阶段流水线实现分诊—定位—良恶性分类，测试集 AUC 0.964、无恶性漏诊",
+"与医生判读的比较仅为 21 例试点，性能对比尚不可下结论",
+"提供可解释性分析（Grad-CAM、SHAP）并公开代码与去标识数据支持外部验证"
+],
+"limitations": [
+"单一医疗中心回顾性影像，缺乏外部多中心验证",
+"医生对照样本仅 21 例且为阅片试验，非临床结局对照",
+"仅提供摘要，未报告假阳性率、校准度及对工作流/结局的实际影响"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "患者级划分避免数据泄漏、含消融与可解释性分析，但回顾性单中心且对照规模过小"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "内部测试集效能高但置信区间宽（0.873–1.000），不确定性较大"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "若能外部验证，可作为影像判读分诊辅助，减少漏诊与医师间差异，但目前仅为潜在影响"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "在已有卵巢影像 AI 研究中引入形态特征融合与全公开数据，具可重复性增量"
+},
+"applicability": {
+"score": 45.0,
+"reason": "目标人群（绝经后女性）与设备场景明确，但跨中心、跨设备泛化性未知"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "作为辅助工具无直接患者风险，主要风险为假阳性导致的过度检查与高分级病变漏诊需独立验证"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T19:31:53Z"
 }
 }
 }
