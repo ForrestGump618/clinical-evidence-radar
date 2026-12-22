@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T06:00:40Z",
+"updated_at": "2026-12-22T07:40:58Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -35151,6 +35151,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T06:00:40Z"
+}
+},
+"ce95ff984c7d": {
+"hash": "74ca78380156fdab",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "volrustomig临床开发项目进展更新",
+"summary_zh": "阿斯利康新闻中心发布一则关于volrustomig临床开发项目进展的更新，标题未披露具体研究、终点或数据。该条目属于企业公告类二手信息，无任何疗效或安全性结果可供评估。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题“Update on volrustomig clinical development programme”，无适应症、研究阶段、终点结果或安全性信息，无法判断其明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "纯企业公告标题，无研究设计、样本量、终点或数值结果，不能作为循证依据，也不构成对既往证据的增量。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何新的试验数据或监管决定信息，仅提示存在开发项目更新，无法认定新增循证证据。",
+"key_points": [
+"阿斯利康以新闻稿形式发布volrustomig开发项目进展更新。",
+"标题未披露适应症、研究阶段、终点或任何疗效/安全性数据。",
+"属于企业公告类二手线索，需等待原始试验数据或同行评议全文。"
+],
+"limitations": [
+"仅有题名，无摘要、无数据、无研究设计信息。",
+"企业新闻稿可能带有商业倾向，未经同行评议。",
+"无法判断该更新是否涉及新的注册研究或已终止/调整的项目。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本量、对照设置等任何方法学信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明适应症与结果，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "标题未说明更新内容，无法判断相较现有证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群与疾病阶段，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T07:40:58Z"
+}
+},
+"ceceaae894b5": {
+"hash": "742366425e358209",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Saphnelo（anifrolumab）LAVENDER III期试验在皮肤型红斑狼疮中达到主要终点及全部关键次要终点",
+"summary_zh": "阿斯利康新闻稿称，Saphnelo（anifrolumab）的LAVENDER III期试验在皮肤型红斑狼疮（CLE）中达到主要终点和全部关键次要终点，并宣称结果具有统计学显著性和“高度临床意义”。但该条目仅为企业新闻稿的标题性表述，未给出效应量、置信区间、样本量或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向性结论明确（III期达到主要终点及全部关键次要终点），但缺少效应量、绝对差异、安全性和研究人群定义，无法判断临床意义的量级，故为中等而非明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "虽为III期试验的顶线阳性结果，且若成立可拓展anifrolumab在CLE这一新适应症的定位，但信息来源仅为药企新闻稿，缺乏数值结果、研究设计与安全性信息，未经同行评议全文验证，目前只宜作为线索而非证据基础。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "anifrolumab已在SLE获批，但CLE为不同适应症人群；顶线阳性提示可能新增证据，但因无具体数据与完整方法学披露，尚不能确认其相对现有治疗（如抗疟药、局部/系统激素、免疫抑制剂）的实际增量。",
+"key_points": [
+"新闻稿称LAVENDER III期在皮肤型红斑狼疮中达到主要终点及全部关键次要终点。",
+"未披露效应量、样本量、研究设计细节及安全性数据。",
+"声明中的“高度临床意义”为企业表述，需以完整数据核实。"
+],
+"limitations": [
+"仅有企业新闻稿标题性内容，无摘要数据、无效应量与置信区间。",
+"未经同行评议全文或监管审评验证，属二手线索。",
+"CLE的疾病活动评价工具、入组人群与对照选择未说明，难以判断可推广性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅标注为III期试验，随机化方式、盲法、对照、样本量、终点定义均未披露。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "顶线阳性表述来自药企新闻稿，无具体数值与统计细节，确定性受限。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若结果经完整报告证实，可能为CLE提供新的系统治疗选择，影响部分临床决策；但目前无法评估效应量。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "anifrolumab在SLE已有证据，CLE为新适应症方向，属有潜在意义的增量，但相对现有CLE治疗的实际优势未知。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "CLE人群异质性强，新闻稿未说明入组标准与既往治疗背景，适用人群界定不清。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告安全性数据，获益风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T07:40:58Z"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T06:00:16Z",
+ "updated_at": "2026-12-22T07:40:40Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T06:00:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 133 条；从当前候选池保留的 133 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T07:40:40Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 135 条；从当前候选池保留的 135 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 133,
-    "total_items": 857,
+    "new_items": 135,
+    "total_items": 859,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -288,6 +288,23 @@
        "tags": []
       },
       {
+       "id": "ceceaae894b5",
+       "title": "Saphnelo（anifrolumab）LAVENDER III期试验在皮肤型红斑狼疮中达到主要终点及全部关键次要终点",
+       "original_title": "Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus",
+       "summary": "阿斯利康新闻稿称，Saphnelo（anifrolumab）的LAVENDER III期试验在皮肤型红斑狼疮（CLE）中达到主要终点和全部关键次要终点，并宣称结果具有统计学显著性和“高度临床意义”。但该条目仅为企业新闻稿的标题性表述，未给出效应量、置信区间、样本量或安全性数据。",
+       "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceceaae894b5",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceceaae894b5.html",
+       "source_name": "AstraZeneca · 新闻中心",
+       "venue": "AstraZeneca · 新闻中心",
+       "published_at": "2026-12-22T07:00:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 37.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      },
+      {
        "id": "cedfb59c1dce",
        "title": "Dupixent（度普利尤单抗）获日本批准用于儿童慢性自发性荨麻疹",
        "original_title": "Dupixent secures Japan approval for paediatric CSU",
@@ -301,23 +318,6 @@
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 37.5,
-       "score_label": "有限证据价值",
-       "tags": []
-      },
-      {
-       "id": "ce8c3fd157b7",
-       "title": "NeuroSense报告探索性Phase 2b ALS分析：早期PrimeC治疗使神经损伤生物标志物NfL降低35%（p<0.001）",
-       "original_title": "NeuroSense Reports 35% Lower Nerve-Damage Biomarker NfL (p<0.001) with Earlier PrimeC Treatment in Exploratory Phase 2b ALS Analysis",
-       "summary": "企业新闻稿称，在探索性Phase 2b ALS分析中，较早接受PrimeC治疗与神经丝轻链（NfL）降低35%相关（p<0.001）。该结果为生物标志物层面的探索性分析，尚无完整同行评议论文或临床功能结局数据。属于早期信号，不能作为处方依据。",
-       "url": "https://www.prnewswire.com/news-releases/neurosense-reports-35-lower-nerve-damage-biomarker-nfl-p0-001-with-earlier-primec-treatment-in-exploratory-phase-2b-als-analysis-302972731.html",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce8c3fd157b7",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce8c3fd157b7.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-21T13:00:00Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 33.5,
        "score_label": "有限证据价值",
        "tags": []
       }
@@ -744,6 +744,7 @@
    "ce90674abf74",
    "ce92bbdeb036",
    "ce93f272b931",
+   "ce95ff984c7d",
    "ce97249404d9",
    "ce97f31e785c",
    "ce990503b443",
@@ -777,6 +778,7 @@
    "cecc9279dc81",
    "cecd41d1d75b",
    "cece92ab7f0a",
+   "ceceaae894b5",
    "ced1aaa59bf4",
    "ced1b1be4dc0",
    "ced249071a4e",
@@ -3065,6 +3067,40 @@
     "group": "研究证据",
     "type": "research",
     "score": 25.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce95ff984c7d",
+    "title": "volrustomig临床开发项目进展更新",
+    "original_title": "Update on volrustomig clinical development programme",
+    "summary": "阿斯利康新闻中心发布一则关于volrustomig临床开发项目进展的更新，标题未披露具体研究、终点或数据。该条目属于企业公告类二手信息，无任何疗效或安全性结果可供评估。",
+    "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/update-volrustomig-development-programme.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce95ff984c7d",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce95ff984c7d.html",
+    "source_name": "AstraZeneca · 新闻中心",
+    "venue": "AstraZeneca · 新闻中心",
+    "published_at": "2026-12-22T07:05:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceceaae894b5",
+    "title": "Saphnelo（anifrolumab）LAVENDER III期试验在皮肤型红斑狼疮中达到主要终点及全部关键次要终点",
+    "original_title": "Saphnelo LAVENDER Phase III trial met primary endpoint and all key secondary endpoints with statistically significant and highly clinically meaningful results in cutaneous lupus erythematosus",
+    "summary": "阿斯利康新闻稿称，Saphnelo（anifrolumab）的LAVENDER III期试验在皮肤型红斑狼疮（CLE）中达到主要终点和全部关键次要终点，并宣称结果具有统计学显著性和“高度临床意义”。但该条目仅为企业新闻稿的标题性表述，未给出效应量、置信区间、样本量或安全性数据。",
+    "url": "https://www.astrazeneca.com/content/astraz/media-centre/press-releases/2026/saphnelo-met-primary-endpoint-lavender-phiii-cle-trial.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceceaae894b5",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceceaae894b5.html",
+    "source_name": "AstraZeneca · 新闻中心",
+    "venue": "AstraZeneca · 新闻中心",
+    "published_at": "2026-12-22T07:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 37.5,
     "score_label": "有限证据价值",
     "tags": []
    }
