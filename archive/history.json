@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T01:50:26Z",
+ "updated_at": "2026-12-22T04:40:18Z",
  "items": {
   "cef05c4f50d7": {
    "title": "[Expert consensus statement on gene therapy for spinal muscular atrophy (2026 edition)].",
@@ -12913,6 +12913,22 @@
    "evidence_value_score": 10,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce15b29a6b8e": {
+   "title": "The IgG4ward! Foundation guidelines on the treatment of IgG4-related disease.",
+   "title_zh": "IgG4ward!基金会IgG4相关性疾病治疗指南",
+   "item_type": "guideline",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-09T00:00:00Z",
+   "first_seen_at": "2026-12-22T04:40:18Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43003101",
+   "doi": "10.1016/s2665-9913(26)00312-7",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43003101/",
+   "evidence_value_score": 74,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce12dde4bb5b": {
    "title": "Rapid change in coral composition alters the footprint of mass bleaching",

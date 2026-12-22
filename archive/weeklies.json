@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T01:50:26Z",
+ "updated_at": "2026-12-22T04:40:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T01:50:26Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 130 条；从当前候选池保留的 130 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T04:40:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 131 条；从当前候选池保留的 131 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 130,
-    "total_items": 854,
+    "new_items": 131,
+    "total_items": 855,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -86,6 +86,23 @@
      "name": "临床指南与共识",
      "items": [
       {
+       "id": "ce15b29a6b8e",
+       "title": "IgG4ward!基金会IgG4相关性疾病治疗指南",
+       "original_title": "The IgG4ward! Foundation guidelines on the treatment of IgG4-related disease.",
+       "summary": "IgG4ward!基金会发布IgG4相关性疾病治疗指南，由15个国家62名多学科人员（含患者和照护者）制定，经系统文献检索形成28条治疗声明，其中22条达到>80%共识，并按2011 Oxford CEBM分级。指南指出近两年两项3期随机安慰剂对照试验推动证据进步，但多数声明仍基于低级别证据，摘要未列出具体推荐内容。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43003101/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce15b29a6b8e",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce15b29a6b8e.html",
+       "source_name": "PubMed · 最新临床指南",
+       "venue": "The Lancet. Rheumatology",
+       "published_at": "2026-11-09T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 82.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
        "id": "cea89e2e039b",
        "title": "焦磷酸钙沉积病（CPPD）诊疗指南（2026版）",
        "original_title": "[Guideline for the diagnosis and treatment of calcium pyrophosphate deposition disease (2026 edition)].",
@@ -127,29 +144,12 @@
        "url": "https://pubmed.ncbi.nlm.nih.gov/43199233/",
        "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce76a0dd3d60",
        "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce76a0dd3d60.html",
-       "source_name": "PubMed · 最新临床指南",
+       "source_name": "PubMed · 中国指南与共识",
        "venue": "Zhonghua yi xue za zhi",
        "published_at": "2026-12-22T00:00:00Z",
        "group": "临床指南与共识",
        "type": "guideline",
        "score": 61.5,
-       "score_label": "中等证据价值",
-       "tags": []
-      },
-      {
-       "id": "ce5d8af73f41",
-       "title": "协调空间分割放射治疗（SFRT）的临床实施：ESTRO工作会议共识与路线图",
-       "original_title": "Harmonizing spatially fractionated radiation therapy: consensus and roadmap from an ESTRO workshop.",
-       "summary": "ESTRO 2025物理工作会议召集来自欧洲、美国、中国和澳大利亚的28名多学科专家，通过结构化共识讨论，识别出SFRT临床实施中的五大系统性障碍：剂量记录与报告规范不一致、小野非均匀剂量下的调试与质控方法变异、运动管理与解剖变化时的几何稳健性不确定、多中心数据基础设施碎片化，以及协调治理和标准化机制不足。会议形成共识建议，并提出带有可衡量里程碑的分阶段路线图。该文件是实施流程的整合（harmonization），并未提供SFRT的疗效或安全性新数据。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/42906638/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5d8af73f41",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5d8af73f41.html",
-       "source_name": "PubMed · 中国指南与共识",
-       "venue": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
-       "published_at": "2026-10-21T00:00:00Z",
-       "group": "临床指南与共识",
-       "type": "guideline",
-       "score": 59.5,
        "score_label": "中等证据价值",
        "tags": []
       }
@@ -686,6 +686,7 @@
    "ce14db97fb4c",
    "ce156e154284",
    "ce15756c3e42",
+   "ce15b29a6b8e",
    "ce16da4d87a4",
    "ce182cfe4ab6",
    "ce1a0d288b5b",
@@ -2937,7 +2938,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43199233/",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce76a0dd3d60",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce76a0dd3d60.html",
-    "source_name": "PubMed · 最新临床指南",
+    "source_name": "PubMed · 中国指南与共识",
     "venue": "Zhonghua yi xue za zhi",
     "published_at": "2026-12-22T00:00:00Z",
     "group": "临床指南与共识",
@@ -3012,6 +3013,23 @@
     "type": "trial",
     "score": 4.5,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce15b29a6b8e",
+    "title": "IgG4ward!基金会IgG4相关性疾病治疗指南",
+    "original_title": "The IgG4ward! Foundation guidelines on the treatment of IgG4-related disease.",
+    "summary": "IgG4ward!基金会发布IgG4相关性疾病治疗指南，由15个国家62名多学科人员（含患者和照护者）制定，经系统文献检索形成28条治疗声明，其中22条达到>80%共识，并按2011 Oxford CEBM分级。指南指出近两年两项3期随机安慰剂对照试验推动证据进步，但多数声明仍基于低级别证据，摘要未列出具体推荐内容。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43003101/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce15b29a6b8e",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce15b29a6b8e.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "The Lancet. Rheumatology",
+    "published_at": "2026-11-09T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 82.5,
+    "score_label": "高证据价值",
     "tags": []
    }
   ]

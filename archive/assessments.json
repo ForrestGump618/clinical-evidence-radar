@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T01:50:40Z",
+"updated_at": "2026-12-22T04:40:39Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -34986,6 +34986,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T01:50:40Z"
+}
+},
+"ce15b29a6b8e": {
+"hash": "20882203d4ea6165",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "IgG4ward!基金会IgG4相关性疾病治疗指南",
+"summary_zh": "IgG4ward!基金会发布IgG4相关性疾病治疗指南，由15个国家62名多学科人员（含患者和照护者）制定，经系统文献检索形成28条治疗声明，其中22条达到>80%共识，并按2011 Oxford CEBM分级。指南指出近两年两项3期随机安慰剂对照试验推动证据进步，但多数声明仍基于低级别证据，摘要未列出具体推荐内容。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确报告28条治疗声明、22条达到>80%共识及证据分级框架，但未展示各条推荐内容、推荐强度和6条未达共识声明的处理，故推荐明确性中等。",
+"evidence_value_level": "high",
+"evidence_value_score": 74,
+"evidence_value_reason_zh": "国际多学科指南，采用系统文献检索、Oxford CEBM分级和>80%共识阈值，并纳入两项3期RCT；但多数声明仍为低级别证据，6/28未达共识，摘要未列出具体推荐，故不足以判定为改变实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "指南本身不是新的原始研究数据；其增量在于系统整合近期两项3期RCT并形成共识推荐，但摘要未说明与2015年国际共识的具体差异，难以判断是否构成新增循证证据。",
+"key_points": [
+"国际多学科指南，15国62人参与，含患者和照护者代表",
+"系统检索后形成28条治疗声明，22条达到>80%共识",
+"近两年两项3期RCT提升证据基础，但多数声明仍为低级别证据"
+],
+"limitations": [
+"仅见摘要，未提供28条推荐的具体内容、推荐强度和证据等级分布",
+"6/28条声明未达预设共识阈值，处理方式未说明",
+"多数推荐基于低级别证据，摘要未含成本效益、特殊人群或安全性细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 78.0,
+"reason": "系统检索、CEBM分级、多学科62人参与及80%共识阈值，方法学较规范；但摘要未说明检索策略、偏倚控制及投票细节。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "多数声明基于低级别证据，虽纳入两项3期RCT但仅覆盖部分问题，且6/28未达共识。"
+},
+"clinical_impact": {
+"score": 72.0,
+"reason": "首个专门针对IgG4相关性疾病治疗的基金会指南，可能影响治疗决策；但具体推荐内容未在摘要中展示。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "较2015年国际共识更新并整合近期3期RCT，增量在于系统整合与共识推荐，而非新的原始数据。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "覆盖15国、多专科及患者代表，适用面较广；但未提供资源条件、特殊人群及实施细节。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "共识推荐通常需平衡获益风险，但摘要未含具体安全性数据或推荐强度，无法细化判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T04:40:39Z"
 }
 }
 }
