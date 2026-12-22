@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T18:30:19Z",
+ "updated_at": "2026-12-22T18:50:21Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T18:30:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 227 条；从当前候选池保留的 227 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T18:50:21Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 228 条；从当前候选池保留的 228 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 227,
-    "total_items": 951,
+    "new_items": 228,
+    "total_items": 952,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
     "sources_total": 110,
-    "sources_ok": 107
+    "sources_ok": 108
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 18.0,
+     "heat": 17.8,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -808,6 +808,7 @@
    "ce8ff86badf9",
    "ce90674abf74",
    "ce92bbdeb036",
+   "ce9322d7ef59",
    "ce9326974d1a",
    "ce93f272b931",
    "ce94df1ad788",
@@ -4770,6 +4771,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce9322d7ef59",
+    "title": "NIH 启动试验：评估成瘾治疗药物纳曲酮（naltrexone）用于儿童及年轻长新冠患者",
+    "original_title": "NIH testing addiction med naltrexone as a long Covid remedy",
+    "summary": "Endpoints News 报道，美国 NIH 已在儿童与年轻长新冠（long Covid）人群中启动纳曲酮试验，并将其纳入更大范围的长新冠疗法研发计划。该报道属于试验启动消息，未提供样本量、剂量、主要终点或任何疗效/安全性结果。",
+    "url": "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce9322d7ef59",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce9322d7ef59.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-22T18:47:11Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 1.5,
     "score_label": "信息不足",
     "tags": []
    }

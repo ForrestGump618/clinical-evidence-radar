@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T18:30:30Z",
+"updated_at": "2026-12-22T18:50:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -40373,6 +40373,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T18:30:30Z"
+}
+},
+"ce9322d7ef59": {
+"hash": "a1237fcf1c5cf67e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NIH 启动试验：评估成瘾治疗药物纳曲酮（naltrexone）用于儿童及年轻长新冠患者",
+"summary_zh": "Endpoints News 报道，美国 NIH 已在儿童与年轻长新冠（long Covid）人群中启动纳曲酮试验，并将其纳入更大范围的长新冠疗法研发计划。该报道属于试验启动消息，未提供样本量、剂量、主要终点或任何疗效/安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有试验启动的新闻信息，摘要截断且无设计与结果数据，无法判断研究问题的明确程度或结论方向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "这是一项试验启动公告（二手线索），没有可评估的方法学细节与任何结果数据，不构成可用于临床决策的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅报告研究启动，尚未产生新数据；相对于现有长新冠治疗证据，不构成新增循证证据，只是研发管线信息。",
+"key_points": [
+"NIH 启动纳曲酮用于儿童及年轻长新冠患者的临床试验。",
+"该试验是 NIH 长新冠治疗研发整体布局的一部分。",
+"报道未披露样本量、剂量、终点或任何结果。"
+],
+"limitations": [
+"仅为新闻稿/企业或机构公告层面的信息，未经同行评议全文验证。",
+"摘要被截断，缺乏研究设计、样本量、主要终点与随访时长等关键要素。",
+"纳曲酮在长新冠中的使用属超说明书探索性应用，获益与风险尚无数据支持。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "报道未提供随机化、对照、盲法、样本量或终点等任何设计信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "当前对临床实践无直接影响，仅提示未来可能出现的研究方向。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相对既往证据无新增数据，仅增加一条在研试验信息。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "目标人群明确为儿童及年轻长新冠患者，但无入排标准与给药方案，外推性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，儿童人群使用纳曲酮的风险信息缺失，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T18:50:34Z"
 }
 }
 }

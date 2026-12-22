@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T18:30:19Z",
+ "updated_at": "2026-12-22T18:50:21Z",
  "items": {
+  "ce9322d7ef59": {
+   "title": "NIH testing addiction med naltrexone as a long Covid remedy",
+   "title_zh": "NIH 启动试验：评估成瘾治疗药物纳曲酮（naltrexone）用于儿童及年轻长新冠患者",
+   "item_type": "drug_news",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-22T18:47:11Z",
+   "first_seen_at": "2026-12-22T18:50:21Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/nih-testing-addiction-med-naltrexone-as-a-long-covid-remedy/",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce10ea189eff": {
    "title": "Saint Francis Hospital Nurses to Gain Powerful Voice for their Practice and Patients by Filing for Union Election to Join MNA",
    "title_zh": "Saint Francis Hospital 护士拟提交工会选举申请以加入 MNA，争取执业与患者权益话语权",
