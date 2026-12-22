@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T13:23:32Z",
+"updated_at": "2026-12-22T13:30:46Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -37405,6 +37405,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T13:23:32Z"
+}
+},
+"cefea64a8948": {
+"hash": "bc53b3754b47871d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "生酮饮食联合二甲双胍治疗胶质母细胞瘤的初步研究：可行性与代谢成像",
+"summary_zh": "单中心II期初步研究（实际入组18例，已提前终止），评估高级别胶质瘤患者采用生酮饮食联合二甲双胍的可行性与耐受性。登记结果显示89%患者可达到并维持酮症（≥1.5 mmol/L），100%可耐受二甲双胍。研究为单臂可行性设计，未报告疗效（生存、影像或代谢反应）结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要可行性终点有明确数值（酮症达成率0.89、二甲双胍耐受率1.0），但为单臂、小样本且提前终止，无对照组与疗效终点，临床意义方向不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "注册结果仅提供单臂可行性/耐受性数据，样本18例且提前终止，无法评估疗效或与他汀类/标准治疗比较，仅可为后续随机研究提供假设生成。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "生酮饮食联合二甲双胍在胶质母细胞瘤中并非全新概念，本条目只增加可行性/耐受性数据，不构成改变标准治疗的新增证据。",
+"key_points": [
+"89%患者可达到并维持酮症（≥1.5 mmol/L）",
+"100%患者可耐受联合二甲双胍（CTC标准评估）",
+"单臂设计、入组18例、研究已终止，无疗效终点结果"
+],
+"limitations": [
+"单臂无对照，无法区分饮食/药物效应与自然病程",
+"样本量小且提前终止，可能存在选择偏倚与报告不完整",
+"登记摘要未提供生存、影像或代谢成像疗效数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "单臂、无对照、18例小样本且提前终止，仅以可行性终点为评价。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "可行性结果方向一致但样本极小、缺乏对照，确定性很低。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "仅评估耐受性/酮症达成，未评估疗效终点，对临床决策影响有限。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为代谢干预策略补充可行性线索，但并非改变实践的增量证据。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "需营养师指导的自备餐饮食方案、单中心人群，外推性受限。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "报告耐受性尚可，但生酮饮食在脑肿瘤患者中的代谢与体重风险未量化。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:30:46Z"
+}
+},
+"ced8b4a4ad5b": {
+"hash": "4e6dbc99acbaf0af",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Fostamatinib治疗COVID-19的双盲、随机、安慰剂对照、多中心III期研究",
+"summary_zh": "随机双盲安慰剂对照III期研究，实际随机280例（计划308例），评估SYK抑制剂fostamatinib 150 mg每日两次联合标准治疗14天对COVID-19住院患者的疗效。主要终点为第1至29天内处于氧疗状态的天数：fostamatinib组4.8天（95%CI 2.67–6.96）对比安慰剂组7.6天（5.34–9.86），p=0.0136。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点达到统计学显著差异（氧疗天数减少约2.8天，p=0.0136），但登记摘要未给出疗效差的置信区间与多重性校正，且入组未达计划样本量，需完整报告确认。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 68,
+"evidence_value_reason_zh": "随机双盲安慰剂对照III期设计，方法学框架可靠且主要终点达标；但入组不足计划、p值处于边界、仅有登记结果而无同行评议全文，且现行COVID-19标准治疗（抗病毒/激素/免疫调节）已变化，影响证据的现时适用性。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了fostamatinib在COVID-19住院患者中随机对照III期的主要终点数据，相对于既往小样本II期/SYK抑制剂证据属新增的较高等级证据，但需全文与亚组数据验证。",
+"key_points": [
+"主要终点：氧疗天数4.8天 vs 7.6天，p=0.0136（优效性检验）",
+"280例随机、双盲安慰剂对照、随访至第29天",
+"入组提前结束（计划308例），5例随机后未接受治疗"
+],
+"limitations": [
+"登记结果未提供效应差CI与多重性控制细节",
+"样本量未达计划、部分亚组与氧合指标例数少",
+"缺乏同行评议全文，标准治疗背景已较试验设计时改变"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "随机双盲安慰剂对照、预设主要终点与缺失值多重插补，但样本量未达计划、终点定义复杂需核查。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "p=0.0136处于边界且无效应量CI，单一III期登记结果不足以高确定度定论。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若成立可缩短氧疗天数约2.8天，具备中等临床意义，但需结合现行SOC再评估。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "为SYK抑制剂用于COVID-19提供随机对照III期数据，属增量而非颠覆性证据。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "研究人群为需氧疗的住院患者，现时疫苗/抗病毒/免疫调节背景差异大，外推受限。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "短疗程14天口服方案，主要终点提示获益；登记结果未系统呈现不良事件与出血等风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:30:46Z"
+}
+},
+"ced604b423a3": {
+"hash": "e3aa702e073eb2e0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Seralutinib治疗成人肺动脉高压的疗效与安全性（PROSERA）",
+"summary_zh": "III期随机安慰剂对照研究（390例，WHO第1组PAH，功能分级II–III），评估吸入型seralutinib 90 mg对运动耐量的影响。24周6分钟步行距离变化：seralutinib组+28.2 m，安慰剂组+13.5 m，治疗差异+13.298 m（97.5%CI −0.574至27.169），p=0.0320。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点名义上达到统计学显著（p=0.032），但97.5%CI下限跨0（−0.574），效应量约13 m低于常用临床重要阈值，且登记结果未呈现时间至临床恶化等次要终点。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "III期随机对照设计、样本390例、人群定义清晰，方向性阳性但统计学处于边界、效应量小；属验证性/增量证据，尚不足以支持改变PAH治疗路径。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "首次提供吸入型seralutinib的III期随机对照数据，但效应量小、CI跨0且仅有登记结果，是否构成可靠的新增循证证据需等待同行评议全文与次要终点（临床恶化）数据。",
+"key_points": [
+"Δ6MWD：seralutinib +28.2 m vs 安慰剂 +13.5 m，差异13.3 m",
+"p=0.0320，97.5%CI −0.574至27.169，下限跨0",
+"390例WHO第1组PAH、FC II–III，吸入给药24周"
+],
+"limitations": [
+"效应量低于公认临床重要阈值（约30 m），临床意义存疑",
+"登记结果未报告时间至临床恶化、NT-proBNP、WHO功能分级等关键次要终点",
+"数据来自登记摘要，未经同行评议全文核查，安全性细节有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "随机、安慰剂对照、样本量390例，但主要终点为替代终点且统计边界性。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "CI下限跨0、p值边界，结论脆弱，需全文与敏感性分析验证。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "6MWD差异约13 m小于常用最小临床重要差异，对症状与预后的实际影响待确认。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为吸入靶向治疗PAH新增III期随机数据，属增量证据。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为标准WHO第1组PAH FC II–III，吸入干粉装置便于外推，但长期依从性与肺安全性未知。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "吸入给药局部/全身安全性数据有限，获益幅度小使风险-获益平衡尚不明确。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:30:46Z"
+}
+},
+"ceb3725c8ecf": {
+"hash": "5083d798b9e09b57",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "病毒黏膜重编程机制研究（RG-RV16接种）",
+"summary_zh": "单中心、开放标签、机制性研究，拟在健康对照、猫皮屑过敏的变应性鼻炎及过敏性哮喘患者中接种研究级鼻病毒RG-RV16，评估气道上皮黏膜基因表达（ZEB-1、III型干扰素、PD-L1）与气道重塑。研究已终止、实际入组24例，因入组不足未达到检测所需批次量，计划中的实验室检测未实施，主要终点均无数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "登记显示有结果，但所有主要终点（ZEB-1、III型干扰素、PD-L1表达）均无数值，且研究提前终止、检测未开展，无法形成任何方向性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "无任何可用结果数据，机制假设未被检验；对临床实践与证据体系均无贡献。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "因检测未实施、无终点数据，未产生可供评价的新增循证证据。",
+"key_points": [
+"机制性研究：鼻病毒接种后气道上皮基因表达与气道重塑",
+"已终止，实际入组24例（计划约75例）",
+"因样本量不足未达批次检测要求，所有主要终点无数据"
+],
+"limitations": [
+"研究提前终止且无任何主要终点结果",
+"开放标签、单中心、无对照设计的机制研究，外推性有限",
+"仅登记信息，缺少不良事件与研究实施细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 10.0,
+"reason": "开放标签、单中心、机制性设计，且计划检测未执行，无结果可评价。"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "无数据输出，证据确定性无从建立。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "无结果，对变应性鼻炎/哮喘临床决策无影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未产出可用的新增机制或临床证据。"
+},
+"applicability": {
+"score": null,
+"reason": "无结果数据，无法判断是否适用于任何人群。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告安全性或免疫反应数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:30:46Z"
 }
 }
 }

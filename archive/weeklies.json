@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T13:20:19Z",
+ "updated_at": "2026-12-22T13:30:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T13:20:19Z",
+   "generated_at": "2026-12-22T13:30:19Z",
    "overview": "2026-12-21 至 2026-12-27，本周累计收录 181 条；从当前候选池保留的 181 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 181,
@@ -29,40 +29,6 @@
     {
      "name": "关键临床试验",
      "items": [
-      {
-       "id": "ced8b4a4ad5b",
-       "title": "Double-Blind, Randomized, Placebo-Controlled, Multi-Center Phase 3 Study to Evaluate the Efficacy and Safety of Fostamatinib in COVID-19 Subjects",
-       "original_title": "Double-Blind, Randomized, Placebo-Controlled, Multi-Center Phase 3 Study to Evaluate the Efficacy and Safety of Fostamatinib in COVID-19 Subjects",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
-       "url": "https://clinicaltrials.gov/study/NCT04629703",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced8b4a4ad5b",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced8b4a4ad5b.html",
-       "source_name": "ClinicalTrials.gov · 近期结果",
-       "venue": "ClinicalTrials.gov",
-       "published_at": "2026-12-22T00:00:00Z",
-       "group": "关键临床试验",
-       "type": "trial",
-       "score": 82.0,
-       "score_label": "高证据价值 · 规则预评",
-       "tags": []
-      },
-      {
-       "id": "ced604b423a3",
-       "title": "Efficacy and Safety of Seralutinib in Adult Subjects With PAH (PROSERA)",
-       "original_title": "Efficacy and Safety of Seralutinib in Adult Subjects With PAH (PROSERA)",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
-       "url": "https://clinicaltrials.gov/study/NCT05934526",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced604b423a3",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced604b423a3.html",
-       "source_name": "ClinicalTrials.gov · 近期结果",
-       "venue": "ClinicalTrials.gov",
-       "published_at": "2026-12-22T00:00:00Z",
-       "group": "关键临床试验",
-       "type": "trial",
-       "score": 82.0,
-       "score_label": "高证据价值 · 规则预评",
-       "tags": []
-      },
       {
        "id": "cea734f07175",
        "title": "A Trial of Centanafadine Efficacy and Safety in Adolescents With Attention- Deficit/Hyperactivity Disorder",
@@ -95,6 +61,40 @@
        "type": "trial",
        "score": 82.0,
        "score_label": "高证据价值 · 规则预评",
+       "tags": []
+      },
+      {
+       "id": "ced8b4a4ad5b",
+       "title": "Fostamatinib治疗COVID-19的双盲、随机、安慰剂对照、多中心III期研究",
+       "original_title": "Double-Blind, Randomized, Placebo-Controlled, Multi-Center Phase 3 Study to Evaluate the Efficacy and Safety of Fostamatinib in COVID-19 Subjects",
+       "summary": "随机双盲安慰剂对照III期研究，实际随机280例（计划308例），评估SYK抑制剂fostamatinib 150 mg每日两次联合标准治疗14天对COVID-19住院患者的疗效。主要终点为第1至29天内处于氧疗状态的天数：fostamatinib组4.8天（95%CI 2.67–6.96）对比安慰剂组7.6天（5.34–9.86），p=0.0136。",
+       "url": "https://clinicaltrials.gov/study/NCT04629703",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced8b4a4ad5b",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced8b4a4ad5b.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-22T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 74.5,
+       "score_label": "中等证据价值",
+       "tags": []
+      },
+      {
+       "id": "cea37ee39f32",
+       "title": "Assessing Physical Function in Sickle Cell Patients Taking Voxelotor",
+       "original_title": "Assessing Physical Function in Sickle Cell Patients Taking Voxelotor",
+       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+       "url": "https://clinicaltrials.gov/study/NCT06023199",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea37ee39f32",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea37ee39f32.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-22T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 67.0,
+       "score_label": "中等证据价值 · 规则预评",
        "tags": []
       }
      ]
@@ -3611,9 +3611,9 @@
    },
    {
     "id": "cefea64a8948",
-    "title": "A Pilot Study of Ketogenic Diet and Metformin in Glioblastoma: Feasibility and Metabolic Imaging",
+    "title": "生酮饮食联合二甲双胍治疗胶质母细胞瘤的初步研究：可行性与代谢成像",
     "original_title": "A Pilot Study of Ketogenic Diet and Metformin in Glioblastoma: Feasibility and Metabolic Imaging",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "单中心II期初步研究（实际入组18例，已提前终止），评估高级别胶质瘤患者采用生酮饮食联合二甲双胍的可行性与耐受性。登记结果显示89%患者可达到并维持酮症（≥1.5 mmol/L），100%可耐受二甲双胍。研究为单臂可行性设计，未报告疗效（生存、影像或代谢反应）结果。",
     "url": "https://clinicaltrials.gov/study/NCT04691960",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefea64a8948",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefea64a8948.html",
@@ -3622,8 +3622,8 @@
     "published_at": "2026-12-22T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 28.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
@@ -3645,9 +3645,9 @@
    },
    {
     "id": "ced8b4a4ad5b",
-    "title": "Double-Blind, Randomized, Placebo-Controlled, Multi-Center Phase 3 Study to Evaluate the Efficacy and Safety of Fostamatinib in COVID-19 Subjects",
+    "title": "Fostamatinib治疗COVID-19的双盲、随机、安慰剂对照、多中心III期研究",
     "original_title": "Double-Blind, Randomized, Placebo-Controlled, Multi-Center Phase 3 Study to Evaluate the Efficacy and Safety of Fostamatinib in COVID-19 Subjects",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "随机双盲安慰剂对照III期研究，实际随机280例（计划308例），评估SYK抑制剂fostamatinib 150 mg每日两次联合标准治疗14天对COVID-19住院患者的疗效。主要终点为第1至29天内处于氧疗状态的天数：fostamatinib组4.8天（95%CI 2.67–6.96）对比安慰剂组7.6天（5.34–9.86），p=0.0136。",
     "url": "https://clinicaltrials.gov/study/NCT04629703",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced8b4a4ad5b",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced8b4a4ad5b.html",
@@ -3656,15 +3656,15 @@
     "published_at": "2026-12-22T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 82.0,
-    "score_label": "高证据价值 · 规则预评",
+    "score": 74.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "ced604b423a3",
-    "title": "Efficacy and Safety of Seralutinib in Adult Subjects With PAH (PROSERA)",
+    "title": "Seralutinib治疗成人肺动脉高压的疗效与安全性（PROSERA）",
     "original_title": "Efficacy and Safety of Seralutinib in Adult Subjects With PAH (PROSERA)",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "III期随机安慰剂对照研究（390例，WHO第1组PAH，功能分级II–III），评估吸入型seralutinib 90 mg对运动耐量的影响。24周6分钟步行距离变化：seralutinib组+28.2 m，安慰剂组+13.5 m，治疗差异+13.298 m（97.5%CI −0.574至27.169），p=0.0320。",
     "url": "https://clinicaltrials.gov/study/NCT05934526",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced604b423a3",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced604b423a3.html",
@@ -3673,8 +3673,8 @@
     "published_at": "2026-12-22T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 82.0,
-    "score_label": "高证据价值 · 规则预评",
+    "score": 64.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
@@ -3713,9 +3713,9 @@
    },
    {
     "id": "ceb3725c8ecf",
-    "title": "Viral Mucosal Reprogramming",
+    "title": "病毒黏膜重编程机制研究（RG-RV16接种）",
     "original_title": "Viral Mucosal Reprogramming",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "单中心、开放标签、机制性研究，拟在健康对照、猫皮屑过敏的变应性鼻炎及过敏性哮喘患者中接种研究级鼻病毒RG-RV16，评估气道上皮黏膜基因表达（ZEB-1、III型干扰素、PD-L1）与气道重塑。研究已终止、实际入组24例，因入组不足未达到检测所需批次量，计划中的实验室检测未实施，主要终点均无数据。",
     "url": "https://clinicaltrials.gov/study/NCT05331170",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb3725c8ecf",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb3725c8ecf.html",
@@ -3724,8 +3724,8 @@
     "published_at": "2026-12-22T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 63.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 0.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T13:20:19Z",
+ "updated_at": "2026-12-22T13:30:19Z",
  "items": {
   "ce53e62b7f9d": {
    "title": "VolitionRx Issues 2026 Letter to Stakeholders from Group CEO Cameron Reynolds",
@@ -356,7 +356,7 @@
   },
   "cefea64a8948": {
    "title": "A Pilot Study of Ketogenic Diet and Metformin in Glioblastoma: Feasibility and Metabolic Imaging",
-   "title_zh": "",
+   "title_zh": "生酮饮食联合二甲双胍治疗胶质母细胞瘤的初步研究：可行性与代谢成像",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-22T00:00:00Z",
@@ -366,7 +366,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04691960",
-   "evidence_value_score": 62,
+   "evidence_value_score": 30,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -420,7 +420,7 @@
   },
   "ced8b4a4ad5b": {
    "title": "Double-Blind, Randomized, Placebo-Controlled, Multi-Center Phase 3 Study to Evaluate the Efficacy and Safety of Fostamatinib in COVID-19 Subjects",
-   "title_zh": "",
+   "title_zh": "Fostamatinib治疗COVID-19的双盲、随机、安慰剂对照、多中心III期研究",
    "item_type": "trial",
    "specialty_id": "infectious",
    "published_at": "2026-12-22T00:00:00Z",
@@ -430,13 +430,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04629703",
-   "evidence_value_score": 72,
-   "clarity_level": "clear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 68,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ced604b423a3": {
    "title": "Efficacy and Safety of Seralutinib in Adult Subjects With PAH (PROSERA)",
-   "title_zh": "",
+   "title_zh": "Seralutinib治疗成人肺动脉高压的疗效与安全性（PROSERA）",
    "item_type": "trial",
    "specialty_id": "respiratory",
    "published_at": "2026-12-22T00:00:00Z",
@@ -446,8 +446,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05934526",
-   "evidence_value_score": 72,
-   "clarity_level": "clear",
+   "evidence_value_score": 58,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ceceb480408c": {
@@ -484,7 +484,7 @@
   },
   "ceb3725c8ecf": {
    "title": "Viral Mucosal Reprogramming",
-   "title_zh": "",
+   "title_zh": "病毒黏膜重编程机制研究（RG-RV16接种）",
    "item_type": "trial",
    "specialty_id": "respiratory",
    "published_at": "2026-12-22T00:00:00Z",
@@ -494,9 +494,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05331170",
-   "evidence_value_score": 58,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "cea89e2e039b": {
    "title": "[Guideline for the diagnosis and treatment of calcium pyrophosphate deposition disease (2026 edition)].",
