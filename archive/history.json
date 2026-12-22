@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T16:10:17Z",
+ "updated_at": "2026-12-22T16:50:20Z",
  "items": {
+  "ceacc7b1bd7f": {
+   "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
+   "title_zh": "BioAge达到心血管终点但股价下跌；Incyte皮肤数据表现不一",
+   "item_type": "drug_news",
+   "specialty_id": "dermatology",
+   "published_at": "2026-12-22T16:49:14Z",
+   "first_seen_at": "2026-12-22T16:50:20Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/bioage-meets-cardio-endpoint-but-stock-falls-incyte-skin-data-are-uneven/",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ce5afb0d357a": {
    "title": "Cullinan reports neurological event in autoimmune trial, stock tumbles",
    "title_zh": "Cullinan 报告自身免疫病试验出现神经系统事件，股价下跌",

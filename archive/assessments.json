@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T16:10:39Z",
+"updated_at": "2026-12-22T16:50:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -39658,6 +39658,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T16:10:39Z"
+}
+},
+"ceacc7b1bd7f": {
+"hash": "de73db88c5862ec6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BioAge达到心血管终点但股价下跌；Incyte皮肤数据表现不一",
+"summary_zh": "Endpoints News报道称，BioAge的口服NLRP3抑制剂BGE-102在2期QUELL-CV研究中达到主要终点，但公司股价下跌；文中还提及Incyte皮肤数据表现不一及其他公司动态。该信息仅为产业新闻摘要，未提供样本量、效应量、统计学细节或安全性数据，不能据此判断临床获益。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“达到主要终点”的新闻性表述，缺少主要终点的具体定义、效应量、置信区间、统计学显著性和安全性结果，无法判断结果的临床意义与稳健性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "该条目属于药企/产业资讯，为二手线索；仅提及2期研究达到主要终点，无原始试验数据、完整同行评议报告或监管批准信息，不足以构成循证实践证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能提示BGE-102在2期心血管研究中有初步信号，但缺乏可核验的原始结果，无法判断其相对于现有证据是否构成新增循证证据。",
+"key_points": [
+"Endpoints News报道：BioAge口服NLRP3抑制剂BGE-102在2期QUELL-CV研究中达到主要终点。",
+"报道同时称BioAge股价下跌，但股价反应不是疗效或安全性证据。",
+"未提供样本量、主要终点具体结果、统计学显著性或安全性信息。"
+],
+"limitations": [
+"仅为产业新闻摘要，非同行评议全文或监管审评资料。",
+"缺少研究设计、样本量、效应量、置信区间及安全性数据。",
+"会议/新闻中的“达到主要终点”不能等同于临床获益或改变实践。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供随机化、盲法、对照设置、样本量或统计分析等研究设计信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅有主要终点是否达到的简短新闻表述，缺少效应量与不确定性数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告临床终点效应量、患者人群及安全性，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未与本领域既有证据或标准治疗进行比较，增量价值未知。"
+},
+"applicability": {
+"score": null,
+"reason": "研究人群、入排标准、研究场所和干预剂量均未在可见摘要中说明，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效效应量和不良事件/安全性信息，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T16:50:35Z"
 }
 }
 }
