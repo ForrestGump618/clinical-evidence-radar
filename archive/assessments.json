@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T07:40:58Z",
+"updated_at": "2026-12-22T07:50:42Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -35261,6 +35261,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T07:40:58Z"
+}
+},
+"ce8bf9df0f96": {
+"hash": "f47d74294d3f2d29",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "患者特异性通气多路复用系统在危机情境下实现安全有效的双患者通气",
+"summary_zh": "该条目仅为 npj Digital Medicine 在线发表的论文题名与 DOI（10.1038/s41746-026-03407-6），未见摘要、研究设计、样本量或结果数据。题名提示作者报告了一种“患者特异性通气多路复用系统”，用于在呼吸机资源极度紧张的危机情境下让两名患者共用一台呼吸机并实现安全有效的通气。由于缺乏任何可核查的方法与结局信息，目前无法判断其证据强度，也无法据此作出疗效或安全性结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "条目仅提供题名与 DOI，abstract 字段仅重复题名，无研究设计、样本、对照、主要终点及结果数据，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "仅题名信息，无法评估方法学质量、终点选择、样本量与统计；尽管发表在同行评议期刊，但无摘要可供核查，不足以支撑任何临床或指南层面的推断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "双患者共用呼吸机（ventilator splitting/multiplexing）在既往危机期已有工程学与病例系列报道，但本条未提供数据，无法判断是否在既往证据之上有实质增量，故为不确定。",
+"key_points": [
+"题名显示为危机情境下双患者通气多路复用系统，属于应急资源分配类设备/工程研究。",
+"仅见题名与 DOI，无摘要、设计与结果，无法评估安全性与有效性。",
+"期刊为 npj Digital Medicine（Nature Portfolio），但期刊层级不能替代对研究本身的评估。"
+],
+"limitations": [
+"仅有题名与 DOI，缺少摘要、方法、样本量与结果数据，无法评分其方法学与确定性。",
+"双患者共用呼吸机涉及高度个体化的参数匹配、监测与责任划分，其适用性受设备型号、监管与伦理条件限制。",
+"未获取全文前不得将此类危机应急方案视作常规通气实践或指南推荐。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与正文方法信息，研究类型（仿真/动物/临床）、对照设置、样本量均未知，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未报告任何终点、效应量或不确定性区间，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺乏结果数据，无法评估对危机情境下通气资源配置实践的影响；仅能确认主题属于应急资源分配领域。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断相较于既往共用呼吸机/多路复用报道的增量，需全文对照既往文献。"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群、适用呼吸机型号、监测与人员配置要求均未描述，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "题名强调安全有效，但未给出不良事件、气压伤、交叉感染或脱机失败等风险数据，获益风险无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T07:50:42Z"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T07:40:40Z",
+ "updated_at": "2026-12-22T07:50:23Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T07:40:40Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 135 条；从当前候选池保留的 135 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T07:50:23Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 136 条；从当前候选池保留的 136 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 135,
-    "total_items": 859,
+    "new_items": 136,
+    "total_items": 860,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -738,6 +738,7 @@
    "ce82c18e456e",
    "ce89da2edf2a",
    "ce8aa19d587e",
+   "ce8bf9df0f96",
    "ce8c3fd157b7",
    "ce8ce2664cb9",
    "ce8f2ef5817e",
@@ -3102,6 +3103,23 @@
     "type": "drug_news",
     "score": 37.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce8bf9df0f96",
+    "title": "患者特异性通气多路复用系统在危机情境下实现安全有效的双患者通气",
+    "original_title": "Patient-specific ventilation multiplexing system enables safe and effective dual-patient ventilation in crisis settings",
+    "summary": "该条目仅为 npj Digital Medicine 在线发表的论文题名与 DOI（10.1038/s41746-026-03407-6），未见摘要、研究设计、样本量或结果数据。题名提示作者报告了一种“患者特异性通气多路复用系统”，用于在呼吸机资源极度紧张的危机情境下让两名患者共用一台呼吸机并实现安全有效的通气。由于缺乏任何可核查的方法与结局信息，目前无法判断其证据强度，也无法据此作出疗效或安全性结论。",
+    "url": "https://www.nature.com/articles/s41746-026-03407-6",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce8bf9df0f96",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce8bf9df0f96.html",
+    "source_name": "npj Digital Medicine · Nature Portfolio",
+    "venue": "npj Digital Medicine · Nature Portfolio",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 4.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
