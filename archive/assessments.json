@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T11:11:40Z",
+"updated_at": "2026-12-22T11:50:58Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -35646,6 +35646,336 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T11:11:40Z"
+}
+},
+"ceb552cf5088": {
+"hash": "8ace381ab1e3ee62",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Merck与Moderna的mRNA癌症疫苗或于明年夏季获首个批准",
+"summary_zh": "Endpoints News报道，FDA已授予Merck与Moderna的mRNA肿瘤疫苗intismeran autogene优先审评资格，用于黑色素瘤辅助治疗，目标审评决定日期为2027年6月28日。该条目属于监管进展类产业新闻，摘要未提供疗效或安全性数据，也未说明关键试验设计与样本量。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "审评资格与时间节点表述清楚，但临床获益、关键研究设计与数据细节均未呈现，无法据此判断结果明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "仅为监管审评状态报道，未提供原始试验数据、统计结果或同行评议全文，不能作为疗效或安全性证据使用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "优先审评资格属于监管程序信息，并非相对于现有黑色素瘤辅助治疗标准的新增临床证据。",
+"key_points": [
+"FDA授予intismeran autogene优先审评，适应症为黑色素瘤辅助治疗",
+"PDUFA目标决定日期为2027年6月28日，可能成为首个获批的mRNA癌症疫苗",
+"摘要无疗效、安全性及试验设计信息，不能视为临床证据"
+],
+"limitations": [
+"属企业/媒体二手资讯，非同行评议原始研究报告",
+"未披露关键试验设计、样本量、终点与统计结果",
+"监管审评状态不能等同于疗效或获批结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿式报道，无研究设计、对照或统计方法信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅有监管审评节点，无任何临床结果数据支撑"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若最终获批可能影响黑色素瘤辅助治疗格局，但目前仅为潜在影响"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "未提供新的疗效或安全性数据，增量信息限于监管时间表"
+},
+"applicability": {
+"score": 35.0,
+"reason": "目标人群为黑色素瘤辅助治疗，但入组标准、分期与联合方案未在摘要中说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未见疗效与安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T11:50:45Z"
+}
+},
+"cec1cd79ed5f": {
+"hash": "1c04d33741d4420a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "世界尽头处的医学",
+"summary_zh": "BMJ刊发的评论/特写文章，讨论2026年生成式AI在医疗与社会的快速普及及随之而来的文化反弹，并引用斯坦福AI指数与美国医学会调查数据（如80%以上医生已使用AI）。文章属观点性内容，未提出问题、研究设计或可评价的临床结局。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章为评论/特写，无明确研究假设与结局指标，所引统计为二手转述，无法按临床研究标准判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属观点性评论，非原始研究、系统评价或指南，不提供可评价的临床证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为对既有趋势与调查数据的评论解读，不构成新增循证医学证据。",
+"key_points": [
+"讨论生成式AI在医疗中的普及与争议",
+"引用调查数据但属二手转述",
+"无临床研究设计或患者结局数据"
+],
+"limitations": [
+"评论/特写体裁，非原始研究",
+"引用数据未给出方法学细节与可核查来源",
+"无法据此评估任何诊疗干预的效果"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文章，无方法学可评分"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "观点与二手统计引用，证据确定性极低"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "仅讨论AI应用趋势，未提供可改变具体临床实践的干预证据"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "属评论性解读，无新增原始数据"
+},
+"applicability": {
+"score": 15.0,
+"reason": "未针对特定疾病人群或诊疗场景，适用性无法界定"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，获益风险不可评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T11:50:45Z"
+}
+},
+"cef643e38257": {
+"hash": "06decff1ea60f101",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "利用潜在特征采样解锁多样化分子结合模式",
+"summary_zh": "Nature Machine Intelligence在线发表DynaHelix框架，利用生物分子结构预测模型的潜在特征引导采样多样化结合模式。作者报告该方法提升了抗体-抗原、蛋白-蛋白和蛋白-DNA复合物的结构精度，并将计算采样预算降低约一个数量级。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方法学目标与主要性能改善描述较清晰，但摘要未给出基准数据集、对照方法与统计细节，临床相关性未验证。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属计算方法学研究，显示结构预测性能改进，但未涉及临床终点或患者层面结局，证据价值限于方法学层面。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "为临床前计算工具进展，不构成相对于现有标准诊疗的患者层面循证证据。",
+"key_points": [
+"DynaHelix利用结构预测模型潜在特征采样多样化结合模式",
+"报告对抗体-抗原、蛋白-蛋白、蛋白-DNA复合物结构精度提升",
+"计算采样预算降低约一个数量级"
+],
+"limitations": [
+"摘要未提供数据集规模、基线对照与统计检验细节",
+"无湿实验或临床验证结果",
+"计算预测性能不能直接外推为临床获益"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "为计算框架研究，方法思路清晰，但摘要缺乏基准设置与统计细节"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "仅有摘要层面的性能宣称，缺少可核查的基准与复现信息"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "目前无临床终点，对诊疗决策的影响尚不确定"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "在结构预测采样效率与多样性上具方法学新颖性"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适用于结构生物学/药物发现研究场景，患者适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性数据，获益风险不适用"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T11:50:45Z"
+}
+},
+"ce72a74319b8": {
+"hash": "ca048967edc59ca6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "淋巴瘤选择性小分子通过靶向MIMS1破坏线粒体结构",
+"summary_zh": "Nature Chemical Biology在线发表研究，鉴定出吡唑并噻唑类化合物可直接靶向线粒体蛋白MIMS1，并避开其旁系同源蛋白MIMS2。研究在缺乏MIMS2但依赖MIMS1存活的淋巴瘤细胞中识别出合成致死脆弱性。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "化合物类别、靶点与合成致死概念表述清楚，但摘要未给出具体杀伤数据、动物模型结果或人体数据。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属早期临床前靶点与化合物发现研究，具转化潜力，但尚无体内或临床验证，证据价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "为细胞/分子水平机制研究，尚未提供可改变临床实践的循证证据。",
+"key_points": [
+"吡唑并噻唑类化合物直接靶向MIMS1并避开MIMS2",
+"在缺乏MIMS2、依赖MIMS1的淋巴瘤细胞中显示合成致死脆弱性",
+"属早期临床前靶点发现，尚未进入临床验证"
+],
+"limitations": [
+"摘要信息有限，未报道体内模型与药代/毒性数据",
+"无患者或临床试验数据",
+"需独立重复与选择性、安全性验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "具备化合物筛选与机制验证要素，但摘要未述模型细节与统计"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "临床前体外结果，尚无体内或临床确认"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "距临床应用较远，短期不改变诊疗实践"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "提出MIMS1靶向与合成致死新概念，具一定新颖性"
+},
+"applicability": {
+"score": 15.0,
+"reason": "目前仅限淋巴瘤细胞模型，人体适用性与人群界定未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与治疗窗数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T11:50:45Z"
+}
+},
+"ce567d5b0b68": {
+"hash": "15d1ab30af2f6676",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "新热带山地森林沿海拔梯度树木死亡率随温度升高而增加",
+"summary_zh": "该Nature Communications研究整合了7个新热带国家180个长期森林样地的数据，显示树木死亡率随海拔升高而下降，低海拔温暖森林以及资源获取型性状群落中的死亡率更高。研究提示温度与功能性状组成共同影响森林周转与碳平衡。摘要中未给出效应量、置信区间或模型构建细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究方向与结论方向（死亡率随海拔下降、随温度升高）表述明确，但摘要未提供效应量、统计不确定性及混杂因素控制，因此可判断方向但难以量化确定性。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "这是一项多国、180个长期样地设计、有方法学价值的观察性生态学研究，但研究对象为森林生态系统，而非患者或人群健康结局，不构成临床循证医学证据；本条目在临床适用性和干预参考价值上都很低。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对生态学既往研究，该大尺度长期样地数据补充了海拔梯度上的死亡率与性状组成证据；但相对临床标准治疗或医学指南证据体系，它不构成新增的循证医学证据。摘要信息不足以判断其对既有生态学证据有多少增量。",
+"key_points": [
+"研究基于7国180个长期森林样地的大尺度观察数据",
+"树木死亡率随海拔升高而下降，温暖的低海拔森林死亡率更高",
+"低海拔资源获取型性状群落与高海拔资源保守型群落之间存在明显差异"
+],
+"limitations": [
+"摘要中未提供效应量、时间趋势分析或不确定性估计",
+"观察性设计无法区分温度、物种组成与历史抽样等因素的因果贡献",
+"该研究属于生态系统生态学，不能直接外推为人群或临床结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "采用横跨7国180个长期样地的标准化调查，规模与随访基础较好，但摘要未描述死亡率估算方法、海拔梯度控制与统计模型。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "方向性观察结论一致度较高，但缺少效应量、区间估计与混杂控制信息，确定性有限。"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "结果不涉及任何临床干预、诊断或患者结局，仅有潜在的远期环境健康关联。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "相对生态学既有证据提供了跨梯度大样本数据增量，但相对医学证据体系增量为零。"
+},
+"applicability": {
+"score": null,
+"reason": "研究人群、临床场景或诊疗流程与本研究不匹配，无法在医学适用人群中评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床干预或暴露相关的获益-风险评估信息，无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T11:50:58Z"
+}
+},
+"ce201442f124": {
+"hash": "e73f7afaf178524f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HIC1通过抑制效应分化程序强化CD8+T细胞耗竭状态",
+"summary_zh": "Nature Immunology刊发的研究由Cui团队报告，转录抑制因子HIC1在促进CD8+T细胞进入耗竭状态中发挥作用。摘要仅有一句话，未说明所用模型、干预手段及效应大小。该发现属于基础免疫机制研究，距临床应用尚远。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅陈述“发现HIC1在促进CD8+T细胞耗竭中具有作用”，未提供实验模型、样本量、效应量或因果证据细节，结果明确性不足。",
+"evidence_value_level": "low",
+"evidence_value_score": 24,
+"evidence_value_reason_zh": "内容属于临床前基础免疫机制研究，信息源仅为期刊摘要，没有人群或临床结局数据，证据价值限于机制层面，尚不足以影响临床实践或指南。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "对T细胞耗竭调控机制而言，HIC1是新报道的候选节点，可能为未来免疫治疗靶点提供线索；但尚无任何临床或转化数据，相对现行标准治疗不构成新增循证医学证据。",
+"key_points": [
+"转录抑制因子HIC1被报道与CD8+T细胞耗竭状态的维持有关",
+"可能涉及对效应分化程序的抑制",
+"仅为基础机制发现，尚无临床转化数据"
+],
+"limitations": [
+"摘要只有一句话，无法评估实验设计、模型类型与样本量",
+"属于基础机制研究，未提供人群或临床结局证据",
+"预印本和摘要不替代完整同行评议全文，结论需要全文核实"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 38.0,
+"reason": "摘要未描述实验模型（如小鼠或人源细胞）、基因操作方式、对照设置及重复次数，方法学质量无法确认。"
+},
+"certainty_of_evidence": {
+"score": 28.0,
+"reason": "只有方向性的机制陈述，缺少定量结果、统计支持和独立验证信息，确定性低。"
+},
+"clinical_impact": {
+"score": 14.0,
+"reason": "仅提示耗竭调控的潜在靶点，无临床干预或患者结局数据，短期实践影响有限。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "耗竭调控因子的新机制节点具有一定生物学新颖性，但与现有临床证据体系几乎无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述适用人群、疾病模型或临床场景，无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "尚无干预性研究或安全性数据，无法进行获益-风险判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T11:50:58Z"
 }
 }
 }
