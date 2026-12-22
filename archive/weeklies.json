@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T07:50:23Z",
+ "updated_at": "2026-12-22T09:10:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T07:50:23Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 136 条；从当前候选池保留的 136 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T09:10:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 137 条；从当前候选池保留的 137 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 136,
-    "total_items": 860,
+    "new_items": 137,
+    "total_items": 861,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -736,6 +736,7 @@
    "ce7dc4eaa8e1",
    "ce815e8f511b",
    "ce82c18e456e",
+   "ce896b16f0ed",
    "ce89da2edf2a",
    "ce8aa19d587e",
    "ce8bf9df0f96",
@@ -3119,6 +3120,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce896b16f0ed",
+    "title": "Harbour BioMed 合作方 Solstice Oncology 在 porustobart 联合 pembrolizumab 新辅助治疗 MSS 结肠癌的 2 期试验中完成首例患者给药",
+    "original_title": "Harbour BioMed's Partner, Solstice Oncology, Doses First Patient in Phase 2 Trial of Porustobart in Combination with Pembrolizumab for Neoadjuvant Treatment of MSS Colon Cancer",
+    "summary": "这是企业新闻稿，宣布一款抗 CTLA-4（或相关免疫检查点）抗体 porustobart 联合 PD-1 抑制剂 pembrolizumab 用于 MSS（微卫星稳定）结肠癌新辅助治疗的 2 期试验已完成首例患者给药。文稿仅提供试验启动/入组起始信息，未披露样本量、主要终点、疗效或安全性数据。该信息属于研发进展公告，不构成疗效或安全性证据。",
+    "url": "https://www.prnewswire.com/news-releases/harbour-biomeds-partner-solstice-oncology-doses-first-patient-in-phase-2-trial-of-porustobart-in-combination-with-pembrolizumab-for-neoadjuvant-treatment-of-mss-colon-cancer-302973510.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce896b16f0ed",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce896b16f0ed.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T09:01:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 1.5,
     "score_label": "信息不足",
     "tags": []
    }

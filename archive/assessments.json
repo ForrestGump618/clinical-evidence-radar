@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T07:50:42Z",
+"updated_at": "2026-12-22T09:10:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -35316,6 +35316,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T07:50:42Z"
+}
+},
+"ce896b16f0ed": {
+"hash": "43dcb22e37b1ad7a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Harbour BioMed 合作方 Solstice Oncology 在 porustobart 联合 pembrolizumab 新辅助治疗 MSS 结肠癌的 2 期试验中完成首例患者给药",
+"summary_zh": "这是企业新闻稿，宣布一款抗 CTLA-4（或相关免疫检查点）抗体 porustobart 联合 PD-1 抑制剂 pembrolizumab 用于 MSS（微卫星稳定）结肠癌新辅助治疗的 2 期试验已完成首例患者给药。文稿仅提供试验启动/入组起始信息，未披露样本量、主要终点、疗效或安全性数据。该信息属于研发进展公告，不构成疗效或安全性证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿层面的“首例患者给药”信息，没有研究设计细节（样本量、终点、随机化、对照）、结果数据或时间表，无法对疗效或安全性作出任何确定性判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属于产业新闻稿/研发进展，非同行评议完整报告，无任何结果数据；MSS 结肠癌新辅助免疫联合策略虽为临床关注方向，但本条信息本身不提供可评估的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "“首例患者给药”只说明试验开始入组，未产生任何新的疗效或安全性数据，相对现有证据（MSS 结直肠癌免疫单药疗效有限、新辅助免疫联合尚在探索）无增量证据贡献；未来结果需待正式发表或会议报告。",
+"key_points": [
+"porustobart 联合 pembrolizumab 用于 MSS 结肠癌新辅助治疗的 2 期试验已首例给药",
+"MSS 结直肠癌对单纯 PD-1 抑制反应有限，联合策略属探索方向",
+"该公告为研发进展，不含样本量、终点或任何结果数据"
+],
+"limitations": [
+"企业新闻稿（drug_news）属二手信息，未经同行评议，不能作为处方或实践依据",
+"无试验设计细节、无疗效/安全性结果、无随访时间与终点定义",
+"未说明监管状态，首例给药不等于任何疗效或获批信号"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿未描述随机化、对照、样本量、终点定义与统计计划，方法学质量无从评估"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "仅确认试验已启动入组，对疗效/安全性确定性贡献极低"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "尚无数据可影响 MSS 结肠癌新辅助治疗实践，现行标准仍以手术±辅助化疗为主"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅为研发管线进展，相较既有 MSS 结直肠癌免疫治疗证据无新增数据"
+},
+"applicability": {
+"score": 25.0,
+"reason": "目标人群为 MSS 结肠癌新辅助治疗，人群规模较大，但适应人群界定、生物标志物选择未在文中说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性事件或不良事件数据，获益风险无法判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T09:10:32Z"
 }
 }
 }
