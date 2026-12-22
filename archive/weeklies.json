@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T12:20:15Z",
+ "updated_at": "2026-12-22T12:30:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T12:20:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 154 条；从当前候选池保留的 154 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T12:30:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 155 条；从当前候选池保留的 155 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 154,
-    "total_items": 878,
+    "new_items": 155,
+    "total_items": 879,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -756,6 +756,7 @@
    "ce8f2ef5817e",
    "ce90674abf74",
    "ce92bbdeb036",
+   "ce9326974d1a",
    "ce93f272b931",
    "ce95ff984c7d",
    "ce96db47fc80",
@@ -3443,6 +3444,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce9326974d1a",
+    "title": "InstaMed Pharmaceuticals 宣布同比增长170%、业务覆盖全国、完成经IRB批准的人体临床研究并组建七人科学顾问委员会",
+    "original_title": "InstaMed Pharmaceuticals Reports 170% Growth Over Last Year, Nationwide Reach, Completes IRB-Approved Human Clinical Study, and Forms Seven-Member Scientific Advisory Board",
+    "summary": "该稿件为企业新闻稿，内容以公司业绩增长、全国业务覆盖、组建科学顾问委员会等经营信息为主，并提及“已完成一项经IRB批准的人体临床研究”。稿件未披露该研究的药名、适应症、设计、样本量、终点或任何结果数据。属于二手产业资讯，不构成新增循证证据。",
+    "url": "https://www.prnewswire.com/news-releases/instamed-pharmaceuticals-reports-170-growth-over-last-year-nationwide-reach-completes-irb-approved-human-clinical-study-and-forms-seven-member-scientific-advisory-board-302972154.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce9326974d1a",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce9326974d1a.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T12:28:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }

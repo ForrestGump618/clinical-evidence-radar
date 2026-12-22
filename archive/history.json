@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T12:20:15Z",
+ "updated_at": "2026-12-22T12:30:16Z",
  "items": {
+  "ce9326974d1a": {
+   "title": "InstaMed Pharmaceuticals Reports 170% Growth Over Last Year, Nationwide Reach, Completes IRB-Approved Human Clinical Study, and Forms Seven-Member Scientific Advisory Board",
+   "title_zh": "InstaMed Pharmaceuticals 宣布同比增长170%、业务覆盖全国、完成经IRB批准的人体临床研究并组建七人科学顾问委员会",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T12:28:00Z",
+   "first_seen_at": "2026-12-22T12:30:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/instamed-pharmaceuticals-reports-170-growth-over-last-year-nationwide-reach-completes-irb-approved-human-clinical-study-and-forms-seven-member-scientific-advisory-board-302972154.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce288a2891c5": {
    "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
    "title_zh": "AstraZeneca 与 MacroGenics 终止 PD-1×CTLA-4 双特异性抗体项目开发",
