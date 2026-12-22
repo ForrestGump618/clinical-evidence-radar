@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T21:50:50Z",
+"updated_at": "2026-12-22T22:00:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41197,6 +41197,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T21:50:50Z"
+}
+},
+"cea5b5801847": {
+"hash": "1a81162a6b469585",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "首款SMA治疗问世10年后，SMA已不再是婴儿死亡的首要遗传病因",
+"summary_zh": "这是一则企业/公关新闻稿（PR Newswire Health）的标题性信息，宣称在首个脊髓性肌萎缩症（SMA）治疗获批约10年后，SMA已不再是婴儿死亡的首要遗传病因。条目摘要字段仅有“PRNewswire”字样，未提供研究设计、数据来源、人群、统计指标或具体结果。因此该表述目前只能视为行业宣传性说法，无法据此评估疗效、流行病学变化幅度或因果归因。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题式断言，无任何可核查的数据、研究设计或统计口径（如发病率、死亡率、时间段、地区），无法判断该结论的具体含义与可靠性，故结果明确性为不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "信息仅为新闻稿标题，缺摘要正文、缺原始研究或监测数据，不能作为循证证据使用；按评分锚点属信息不足（0-24）。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业/公关新闻稿属二手线索，即便所述流行病学趋势真实，也基于既往已发表的新生儿筛查与疾病修饰治疗数据，并非新增原始研究证据；且本条目未呈现任何新数据，无法确认其来源研究。",
+"key_points": [
+"条目为PR Newswire Health发布的新闻稿，仅含标题，无研究数据或方法学信息。",
+"所述结论涉及SMA在婴儿遗传性死亡病因中排位的变化，属流行病学层面的宣称，而非治疗疗效结论。",
+"必须以原始监测数据或同行评议研究核实后，才可用于临床或公共卫生判断。"
+],
+"limitations": [
+"摘要字段仅有“PRNewswire”，无正文、无数据、无研究设计，无法评估证据等级。",
+"新闻稿属企业/机构传播材料，非同行评议完整报告，存在选择性表述与宣传偏倚风险。",
+"缺乏地域、时间跨度与统计口径，无法判断该流行病学变化是否可外推或归因于治疗普及。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计、数据来源或分析方法信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据、无样本量、无置信区间或监测体系说明，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅涉及疾病负担/流行病学排位表述，未报告治疗结局或实践路径变化，临床影响无法评估。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "作为公关新闻稿叙述，相对于已有的SMA新生儿筛查与疾病修饰治疗证据无明确增量，且未提供新数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明国家/地区、人群与时间范围，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及任何干预的获益或风险数据，无法评估获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T22:00:34Z"
 }
 }
 }

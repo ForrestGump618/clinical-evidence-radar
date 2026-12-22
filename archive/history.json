@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T21:50:19Z",
+ "updated_at": "2026-12-22T22:00:16Z",
  "items": {
+  "cea5b5801847": {
+   "title": "10 Years After the First SMA Treatment, SMA Is No Longer the Leading Genetic Cause of Infant Death",
+   "title_zh": "首款SMA治疗问世10年后，SMA已不再是婴儿死亡的首要遗传病因",
+   "item_type": "drug_news",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-22T21:50:00Z",
+   "first_seen_at": "2026-12-22T22:00:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/10-years-after-the-first-sma-treatment-sma-is-no-longer-the-leading-genetic-cause-of-infant-death-302973994.html",
+   "evidence_value_score": 10,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce54632d411e": {
    "title": "AstraZeneca axes bispecific cancer drug in research setback",
    "title_zh": "阿斯利康因研究受挫，放弃双特异性抗癌药 volrustomig",
