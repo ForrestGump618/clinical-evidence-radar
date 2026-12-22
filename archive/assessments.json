@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T16:00:38Z",
+"updated_at": "2026-12-22T16:10:39Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -39494,6 +39494,170 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T16:00:38Z"
+}
+},
+"ce5afb0d357a": {
+"hash": "f5e48157b5e26a71",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Cullinan 报告自身免疫病试验出现神经系统事件，股价下跌",
+"summary_zh": "Cullinan Therapeutics 称其 T 细胞衔接器在三种自身免疫病中显示“令人鼓舞的”早期疗效信号，但一名类风湿关节炎患者出现神经系统不良事件（摘要中分级信息被截断），投资者情绪因此受挫、股价下跌。该信息来自公司公告式新闻报道，未见样本量、疗效数值、试验阶段或完整安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有公司口径的“早期疗效信号”与一例神经系统事件描述，摘要截断、缺少样本量、剂量、疗效指标与事件分级等关键信息，无法判断结果的确定性。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于早期探索性 T 细胞衔接器的人体数据，经企业新闻稿/媒体报道二次传递，无同行评议全文或量化结果，仅能作为安全性信号线索，不能支撑疗效结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "T 细胞衔接器用于自身免疫病尚属早期方向，该报道提示潜在疗效与神经系统安全性信号，但缺乏可核验数据，是否构成相对于既往证据的新增循证证据尚不明确。",
+"key_points": [
+"T 细胞衔接器在三种自身免疫病中报告早期疗效信号，但无量化数据",
+"一名类风湿关节炎患者出现神经系统不良事件，细节未披露",
+"信息源自企业公告式媒体报道，非同行评议研究全文"
+],
+"limitations": [
+"仅有新闻稿式二手信息，缺少研究设计、样本量、剂量与疗效终点数据",
+"安全性事件的分级、可逆性及与药物的因果关系未说明",
+"早期试验数据不能外推为疗效或安全性结论，也不能作为处方依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "报道未提供试验阶段、设计、样本量与终点定义，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅有企业口径的定性描述且摘要截断，结果确定性很低"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "早期信号若被验证可能影响自身免疫病治疗格局，但目前不足以改变实践"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "T 细胞衔接器用于自身免疫病属探索性方向，可能提供增量线索，但缺乏可核验数据"
+},
+"applicability": {
+"score": 20.0,
+"reason": "未说明入组人群特征、疾病亚型与合并用药，适用性无法判断"
+},
+"benefit_risk": {
+"score": 20.0,
+"reason": "出现神经系统不良事件而疗效数据不完整，获益-风险平衡目前不明确"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T16:10:39Z"
+}
+},
+"ce94df1ad788": {
+"hash": "6d38641db84fa2b6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "耳鼻喉手术后年轻患者重获嗓音与自信",
+"summary_zh": "这是 PR Newswire Health 发布的一则患者故事型新闻稿，讲述一名年轻患者接受耳鼻喉（ENT）手术后恢复发声与生活信心。内容为个案叙事，不含研究设计、样本或疗效数据，不构成临床证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题级患者叙事，摘要为空（PRNewswire 占位），无手术方式、病种与结局信息，无法形成可评估的结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "患者故事属宣传性叙事，非研究或指南信息，不提供可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "个案叙事不构成相对于既有证据的新增循证医学证据。",
+"key_points": [
+"为患者故事型新闻稿，非临床研究",
+"无研究设计、样本或结局数据"
+],
+"limitations": [
+"仅为宣传性个案叙事，无法核验",
+"缺少病种、术式与客观结局指标",
+"不能作为临床决策或指南依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计信息，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "仅为个案叙事，证据确定性极低"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "不提供可用于改变实践的临床数据"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "对既有循证证据无增量贡献"
+},
+"applicability": {
+"score": 10.0,
+"reason": "未说明患者特征与术式，适用性无法判断"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效与安全性数据，无法评估获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T16:10:39Z"
+}
+},
+"cee5f3744258": {
+"hash": "e1e2a16ce9df6167",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Point32Health 通过事前授权改革、新提供方门户与强化照护协调，持续减轻医生行政负担",
+"summary_zh": "Point32Health 宣布一系列旨在减少医生行政负担的举措，包括调整事前授权（prior authorization）流程、上线新的提供方门户，并加强照护协调。这是支付方发布的行政与运营公告，不含临床研究数据或患者结局。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "公告仅描述行政流程调整方向，未给出具体规则变化、覆盖范围或效果评估数据，无法判断其对临床实践的实际影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属支付方运营公告，非研究或指南；可作为管理与政策线索，但不构成临床循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "行政流程公告不提供临床疗效或安全性证据，也未评估对患者结局的影响。",
+"key_points": [
+"支付方宣布事前授权流程调整与新提供方门户上线",
+"属行政/运营公告，不含临床研究数据",
+"对临床实践的影响取决于具体规则与执行情况，目前未量化"
+],
+"limitations": [
+"无临床结局或实施效果数据，无法评估实际影响",
+"未披露具体事前授权规则变化与适用范围",
+"企业公告属二手信息，非同行评议证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或评估方法信息，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "仅为企业行政公告，结果与效果均未验证"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "事前授权调整可能间接影响诊疗流程与可及性，但未量化"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "对临床循证证据无增量贡献，仅提供管理层面线索"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适用范围限于该支付方覆盖人群，具体细则未披露"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何临床或安全性数据，无法评估获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T16:10:39Z"
 }
 }
 }
