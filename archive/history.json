@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T12:30:16Z",
+ "updated_at": "2026-12-22T12:40:18Z",
  "items": {
+  "cec2226342ad": {
+   "title": "Allucent Selected as Qualified Research Institution for U.S. FDA Expedited Investigational New Drug (IND) Pilot Program",
+   "title_zh": "Allucent 入选美国 FDA 加速 IND 试点项目合格研究机构",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T12:30:00Z",
+   "first_seen_at": "2026-12-22T12:40:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/allucent-selected-as-qualified-research-institution-for-us-fda-expedited-investigational-new-drug-ind-pilot-program-302973214.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce9326974d1a": {
    "title": "InstaMed Pharmaceuticals Reports 170% Growth Over Last Year, Nationwide Reach, Completes IRB-Approved Human Clinical Study, and Forms Seven-Member Scientific Advisory Board",
    "title_zh": "InstaMed Pharmaceuticals 宣布同比增长170%、业务覆盖全国、完成经IRB批准的人体临床研究并组建七人科学顾问委员会",

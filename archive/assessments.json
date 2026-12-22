@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T12:30:27Z",
+"updated_at": "2026-12-22T12:40:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -36361,6 +36361,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T12:30:27Z"
+}
+},
+"cec2226342ad": {
+"hash": "a296451fe5d0983e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Allucent 入选美国 FDA 加速 IND 试点项目合格研究机构",
+"summary_zh": "该条为 PR Newswire 发布的企业公告，称 Allucent 被选为美国 FDA“加速 IND（研究性新药申请）试点项目”的合格研究机构。全文未提供任何临床试验设计、样本量、疗效或安全性数据，也未涉及具体药物或适应症。属于产业/监管流程类信息线索，不能作为疗效或治疗决策证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有机构入选监管试点的公告性信息，无研究问题、终点、结果或推荐意见，无法判断任何临床结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "内容为企业公告与监管流程资格认定，不含原始研究数据、对照、终点或统计结果，不构成可供评价的临床证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何新的疗效/安全性数据或对现有标准治疗的比较，仅为监管通道与服务能力信息，不增加循证医学证据。",
+"key_points": [
+"Allucent 被列为 FDA 加速 IND 试点项目的合格研究机构",
+"内容属企业公告/监管流程信息，非研究结果报告",
+"未涉及具体药物、适应症或患者结局数据"
+],
+"limitations": [
+"仅有新闻稿标题与来源信息，摘要字段为“PRNewswire”，无正文细节",
+"无研究设计、样本量、终点或统计结果，无法进行方法学评价",
+"企业公告属二手线索，未经同行评议，不能作为处方或指南依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、对照组、样本量或统计分析信息，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结局数据或效应估计，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "属监管流程与服务能力信息，对具体患者治疗选择或临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相对既有标准治疗证据无增量，仅为 IND 提交通道相关信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用疾病领域、人群或药物，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T12:40:28Z"
 }
 }
 }
