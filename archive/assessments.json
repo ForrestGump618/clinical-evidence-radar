@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T15:21:23Z",
+"updated_at": "2026-12-22T15:34:12Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -37683,58 +37683,58 @@
 }
 },
 "ce1de8a919e1": {
-"hash": "153b91bae0455abd",
+"hash": "eb4556a03146fbea",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "分析显示：英格兰不足一半癌症患者在 NHS 28 天诊断目标内被确诊",
-"summary_zh": "BMJ 报道 Nuffield Trust 分析指出，英格兰自 2021 年引入 NHS“更快诊断标准”（28 天内排除或确诊癌症）以来，2021 年 4 月至 2026 年 9 月间，在 28 天内获得癌症诊断的患者比例由 62% 降至 56%，约 44% 的患者未在目标内确诊；同期 79% 的患者按时被排除癌症。该发现属于卫生服务绩效与质量监测数据，并非治疗性干预研究。",
+"title_zh": "分析显示近半数英国癌症患者未在NHS诊断时限内确诊",
+"summary_zh": "BMJ报道，Nuffield Trust智库分析显示，自2021年英格兰引入“快速诊断标准”（28天内排除或确诊癌症）以来，2021年4月至2026年9月期间在28天内确诊的癌症患者比例从62%降至56%，44%未达标；同期79%的患者被及时排除癌症。数据提示，排除癌症的表现较好，但确诊环节超时比例上升。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "报道给出比例与时间区间，具有数据清晰性；但它是基于监测数据的描述性趋势分析，因果归因（因引入新目标导致延迟）不明确。",
-"evidence_value_level": "low",
-"evidence_value_score": 42,
-"evidence_value_reason_zh": "这是大样本常规监测数据，可反映英国医疗服务绩效，对诊疗路径与转诊质量有提示价值；但它不属于疗效研究，未调整病例构成等混杂，且经新闻转述而非完整同行评议报告，对临床治疗决策的直接影响有限。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "它提供的是医疗体系绩效监测新数据，可补充服务层面证据；但对治疗方案或指南推荐不构成新增临床疗效证据。",
+"clarity_reason_zh": "核心指标（44%未达标、确诊比例62%→56%、排除率79%）表述明确，但摘要未提供数据来源、方法学细节、病例构成或统计校正信息。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "这是基于全国常规数据的卫生服务绩效分析，对诊断路径与卫生政策具有参考价值，但不评估任何诊疗干预的效果，且公开发表内容仅为新闻摘要。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了Faster Diagnosis Standard实施以来跨年度的系统层面趋势数据，属于卫生服务绩效的新监测证据；但它并不新增治疗或筛查干预有效性的临床证据。",
 "key_points": [
-"2021 年 4 月至 2026 年 9 月，28 天内确诊比例从 62% 降至 56%",
-"约 44% 的癌症患者未在 28 天目标内确诊",
-"同期 79% 的患者按时排除癌症"
+"在28天内确诊的癌症患者比例由62%降至56%，44%未在28天NHS目标内确诊。",
+"同期79%的患者被及时排除癌症，说明排除环节表现优于确诊环节。",
+"研究基于Nuffield Trust对2021年以来英格兰常规数据的分析。"
 ],
 "limitations": [
-"为智库分析，经新闻转述，未提供完整方法与调整分析",
-"属于描述性趋势监测，无法进行因果推断",
-"结果仅适用于英格兰 NHS 体系，外推性有限"
+"仅为BMJ新闻摘要，未给出分析方法的细节、分母定义及置信区间。",
+"属于观察性、描述性数据，无法推断原因或因果关系。",
+"结论适用于英格兰NHS体系，外推性有限。"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": 45.0,
-"reason": "使用全国常规监测数据描述趋势，但缺少混杂调整与对照设计，且仅经新闻转述"
+"reason": "智库基于常规数据的描述性趋势分析，摘要未披露方法学细节与偏倚控制。"
 },
 "certainty_of_evidence": {
-"score": 60.0,
-"reason": "样本量大、来源为全国性监测体系，但为该新闻摘要可见的汇总比例，口径与调整细节未知"
+"score": 55.0,
+"reason": "全国常规数据覆盖面广、指标定义明确，但缺统计不确定性与分层信息。"
 },
 "clinical_impact": {
-"score": 30.0,
-"reason": "影响疾病诊断路径与转诊效率，而非治疗疗效决策，属服务性证据"
+"score": 45.0,
+"reason": "影响诊断路径与服务能力配置，但不直接改变具体治疗决策。"
 },
 "incremental_value": {
-"score": 50.0,
-"reason": "提供新时段的绩效趋势数据，但与既有监测同源，增量有限"
+"score": 55.0,
+"reason": "提供目标实施后5年间的纵向绩效趋势，属于对现有监测证据的有价值补充。"
 },
 "applicability": {
 "score": 70.0,
-"reason": "明确限定于英格兰 NHS 体系，不可直接外推至其他医疗体系"
+"reason": "直接适用于英格兰NHS医疗机构与转诊路径，对其他体系仅有参考价值。"
 },
 "benefit_risk": {
-"score": null,
-"reason": "无干预性获益/风险数据可供评估"
+"score": 20.0,
+"reason": "属体系层面绩效监测，几乎不涉及个体治疗获益-风险。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-22T13:41:52Z"
+"assessed_at": "2026-12-22T15:33:38Z"
 }
 },
 "cee7079e7945": {
@@ -38889,6 +38889,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T15:21:23Z"
+}
+},
+"ce5c38c33286": {
+"hash": "f489743562bf96ab",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：HHS监察长办公室就“信息封锁”问题调查Epic",
+"summary_zh": "STAT Health Tech通讯报道，美国卫生与公众服务部监察长办公室（HHS OIG）正在调查Epic Systems是否实施了“信息封锁”，即阻止患者或第三方技术厂商获取电子健康信息。报道明确提示，此类调查可能不会导致违规认定，且全文内容需付费订阅才能查看。本条目属于行业新闻通讯，不属于研究原始数据或疗效证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅为新闻通讯片段：未披露调查阶段、指控细节、涉及产品，也没有任何违规认定结论，并明确提示“调查未必导致违规认定”。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "这属于监管调查新闻，并非临床研究或指南，不含疗效/安全性数据，对临床实践的证据价值极低，仅作为健康信息技术政策背景线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报道不涉及治疗或诊断效果，未提供相对现有标准治疗的新证据，只是监管动态报道。",
+"key_points": [
+"HHS OIG正在调查Epic是否构成信息封锁。",
+"调查结果尚未知，报道明确调查未必导致违规认定。",
+"全文需订阅，公开摘要信息量有限。"
+],
+"limitations": [
+"仅有新闻通讯片段，关键事实与调查依据不可核验。",
+"没有研究设计、样本量或任何量化数据。",
+"属于媒体报道，不能作为临床或政策结论依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "不属于研究，没有可评估的方法学。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有结果性证据，仅有未定论的调查动态。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "可能影响EHR信息互操作政策，但不直接改变临床诊疗。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅增加监管动态信息，没有增量临床证据。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "涉及美国Epic用户的电子健康信息获取场景，与临床治疗决策无关。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及治疗获益或风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:33:38Z"
+}
+},
+"ceb2d13f0498": {
+"hash": "90e80c876b1ff523",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+ Pharmalittle：Gilead CAR-T获FDA批准、GSK暂停mo-rez ADC试验入组等",
+"summary_zh": "新闻汇总称，FDA经加速批准程序批准Gilead的CAR-T（anito-cel，商品名Zenddmya）用于至少接受过三线治疗的多发性骨髓瘤，定价61.8万美元，将与Carvykti竞争。同时GSK因B7-H4 ADC mo-rez试验中出现脓毒症（含致死病例），暂停其全部5项3期卵巢癌/子宫内膜癌研究的入组，以重新评估给药方案。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "两条事件性质明确（一项监管批准、一项试验暂停），但摘要未给出任何疗效或安全性定量数据（缓解率、PFS、脓毒症发生率等）。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "条目本体为药企/监管新闻汇编；虽然FDA加速批准是事实性里程碑，但缺乏支撑性临床试验数据，无法据此评估疗效与安全性，且GSK入组暂停提示明确的安全信号。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "加速批准代表新的治疗可及性，但摘要没有显示与现有BCMA CAR-T的头对头或对照数据；mo-rez为安全性警戒，属于风险信号，未构成新增疗效证据。",
+"key_points": [
+"Anito-cel获FDA加速批准用于≥3线治疗的多发性骨髓瘤，需确证性试验验证临床获益。",
+"GSK的B7-H4 ADC mo-rez在卵巢癌/子宫内膜癌5项3期试验中全面暂停入组，涉及脓毒症致死病例。",
+"摘要未提供任何疗效或安全性定量数据，需查阅完整处方信息与试验报告。"
+],
+"limitations": [
+"新闻摘要无试验设计、样本量和结果数据。",
+"加速批准不等于确证性获益证据，需上市后确证试验。",
+"mo-rez安全性信号细节（发生率、因果关系）未披露。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未呈现任何研究设计或数据来源，无法评估方法学。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "批准与暂停入组属于监管、企业事实性事件，但缺数据支持因果与效应量判断。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "为复发难治多发性骨髓瘤增加一个CAR-T选项；同时ADC安全性问题直接影响相关3期试验的入组和剂量设计。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "新增可及疗法属于增量变化，但未显示优于既有BCMA CAR-T的证据；mo-rez事件属于风险信号。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "anito-cel适用于既往多线治疗的MM患者；mo-rez目前仅限卵巢癌/子宫内膜癌试验人群。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "mo-rez存在脓毒症致死风险信号，获益-风险需重新评估；anito-cel的加速批准依赖持续确证数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:33:38Z"
+}
+},
+"cefb9ff3e1ef": {
+"hash": "9cb0fd5b3aacdcec",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "靶向p38α重塑肿瘤免疫格局并与免疫检查点治疗协同抑制转移性乳腺癌（npj Precision Oncology）",
+"summary_zh": "npj Precision Oncology在线发表一项研究，题名提示靶向p38α可重塑肿瘤免疫微环境，并与免疫检查点治疗协同抑制转移性乳腺癌。公开记录仅有标题与DOI，无摘要、无样本量或结果数据可供评估。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名和期刊信息，缺乏研究设计、模型类型（动物或人体）、样本量和结果，无法判断结论的可靠性与明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "条目仅有题名，没有研究设计或结果，也无法判断是否为人源数据；通常这类主题多为临床前模型研究，但材料不足以确认，故证据价值不足以支撑任何实践推断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "从题名来看，p38α抑制联合免疫检查点治疗属于探索性机制方向，但缺乏可见数据，无法判断它是否相对既有证据有实质增量。",
+"key_points": [
+"主题为p38α靶向与免疫检查点治疗的协同作用机制。",
+"公开记录仅有题名，无摘要与结果数据。",
+"尚无法判断是临床前模型还是人体研究。"
+],
+"limitations": [
+"没有摘要、样本信息和结果数据，无法评估方法学质量。",
+"极可能属于早期临床前研究，距离临床应用路径较长（本材料不足以确认）。",
+"期刊记录尚未提供同行评议后的具体数据细节可供核验。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与研究设计信息，无法评估方法学。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅有题名，缺乏任何结果与统计信息，确定性极低。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "转移性乳腺癌免疫联合策略具有潜在意义，但目前无法估计临床影响。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "p38α调控肿瘤免疫已有文献背景，本题名提示增量方向，但无法量化。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "适用人群、模型类型与联合方案均未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有疗效或安全性数据可供判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:33:38Z"
+}
+},
+"ceddb5fc9f1e": {
+"hash": "6272060788427071",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肿瘤内定植的枯草芽孢杆菌通过抑制MAPK通路和代谢重编程抑制鼻咽癌进展",
+"summary_zh": "该记录概述鼻咽癌肿瘤内芽孢杆菌丰度与临床结局相关，并以枯草芽孢杆菌168为模型，在实验模型中观察到抗肿瘤效应，提示MAPK/JNK信号抑制与肿瘤代谢改变可能参与机制。但摘要未提供模型、样本量、效应量或人体数据，不能据此推断临床疗效。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有亮点式摘要，未给出实验模型类型、样本量、对照、统计方法和效应量，也无临床终点，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "记录为第三方概述式摘要，缺少原始研究设计与定量结果；即使存在实验模型证据，也属于早期临床前机制线索，不足以评价临床循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能提供鼻咽癌微生物-代谢机制的新线索，但该记录不是完整原始报告，且无临床证据，不能认定为新增循证医学证据。",
+"key_points": [
+"肿瘤内芽孢杆菌丰度与鼻咽癌临床结局存在关联（摘要性表述）。",
+"枯草芽孢杆菌168在实验模型中显示抗肿瘤效应，机制线索为MAPK/JNK抑制和代谢重编程。",
+"无人体数据或定量结果，临床转化证据不足。"
+],
+"limitations": [
+"摘要为第三人称概述/亮点式文字，未呈现原始研究设计、样本量、对照、统计和效应量。",
+"仅实验模型与机制推断，缺乏人体安全性和疗效验证。",
+"无法判断其相对于既有鼻咽癌证据的增量。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供实验设计、样本量、对照与统计方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 18.0,
+"reason": "仅为实验模型与机制概述，无定量结果或独立验证，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "无人体疗效或安全性数据，对当前临床实践几乎无直接影响。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "提供鼻咽癌微生物-代谢机制线索，但摘要无法确认相对既往研究的增量。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "适用人群未定义，仅限实验模型，向鼻咽癌患者外推不确定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未见人体获益或风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:34:12Z"
+}
+},
+"cea267e1b378": {
+"hash": "9aa315f8fe88bb2c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "超越癌症风险：微胶质细胞端粒缩短驱动衰老相关认知下降",
+"summary_zh": "该记录是对同期Neuron论文的评述：Liu等研究微胶质细胞端粒缩短与衰老及脑内转录组改变的关系，并发现衰老微胶质细胞分泌的DLK1可损伤少突胶质细胞和神经元功能。属于基础机制研究摘要，未涉及人体干预或临床结局。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "为评述性摘要，仅给出机制方向，没有样本、模型、效应量或临床终点，结果明确性不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "明确为对同期论文的评述，未呈现原始数据；内容属基础神经科学机制，不能作为临床实践证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "评述性摘要未提供原始数据，无法认定新增循证证据；仅提示基础机制研究方向。",
+"key_points": [
+"微胶质细胞端粒缩短与衰老相关认知下降的机制被讨论。",
+"DLK1被描述为衰老微胶质细胞分泌的新型衰老配体，可能损害少突胶质细胞和神经元功能。",
+"无临床数据或治疗干预结果。"
+],
+"limitations": [
+"摘要明确为“In this issue of Neuron”评述性文字，并非原始研究全文；期刊字段与摘要表述不一致。",
+"无样本、模型、统计和效应量，无法评价方法学质量。",
+"基础机制发现，不能推导临床干预或认知下降防治结论。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "评述性摘要未描述原始研究设计、样本与统计方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 12.0,
+"reason": "仅为机制评述，无原始定量结果或独立验证，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "无人体干预或临床结局数据，对临床实践影响极低。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "提示DLK1等衰老相关机制方向，但摘要不足以确认相对既往证据的增量。"
+},
+"applicability": {
+"score": 10.0,
+"reason": "适用人群和临床场景未定义，仅为基础衰老脑机制研究。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预及人体安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:34:12Z"
 }
 }
 }
