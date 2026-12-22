@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T17:10:21Z",
+ "updated_at": "2026-12-22T17:20:28Z",
  "items": {
+  "cee0564961f2": {
+   "title": "FDA acting chief of staff to resign next month",
+   "title_zh": "FDA代理幕僚长将于下月离职",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T17:19:32Z",
+   "first_seen_at": "2026-12-22T17:20:28Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/fda-chief-of-staff-to-resign-next-month/",
+   "evidence_value_score": 6,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
+  },
   "ceec9fce3914": {
    "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
    "title_zh": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
