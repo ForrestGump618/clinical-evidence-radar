@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T09:51:05Z",
+"updated_at": "2026-12-22T11:11:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -35591,6 +35591,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T09:51:05Z"
+}
+},
+"ce21756399b7": {
+"hash": "0d9bea5c377db10a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HiRO 祝贺 TRUESIMPLE BIO 的 DB-727（PD-1/IL-2Rα 偏向性双功能融合蛋白）IND 申请获中国 CDE 受理",
+"summary_zh": "这是一篇来自 PR Newswire 的企业新闻稿，称 2026 年 12 月 21 日中国 CDE 受理了 TRUESIMPLE BIO 自主研发的 DB-727（PD-1/IL-2Rα 偏向性双功能融合蛋白）的临床试验申请（IND）。文中未给出任何临床前或临床疗效、安全性数据、研究设计或样本信息，仅报道审评受理这一监管节点。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有 IND 获受理的监管状态信息，无研究设计、样本量或任何结果数据，无法判断疗效与安全性，结论处于待定状态。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "IND 受理属于监管流程信息，不构成疗效或安全性的循证证据；摘要中无数据，无法评价方法学与证据强度。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报道仅说明监管申报进入审评阶段，未新增任何相对于现有标准治疗或既往证据的临床数据；其价值限于提示未来可能有试验启动，属于研发管线线索而非循证证据。",
+"key_points": [
+"DB-727 为 PD-1/IL-2Rα 偏向性双功能融合蛋白，IND 获中国 CDE 受理。",
+"无临床前或临床结果、研究设计或入组人群信息。",
+"属企业新闻稿性质，仅反映监管受理状态，不能据此推断疗效或安全性。"
+],
+"limitations": [
+"新闻稿来源，为二手线索，未提供可核查的研究方案或数据。",
+"IND 受理不等于获批开展试验，也不代表任何有效性与安全性结论。",
+"无同行评议全文、无临床试验注册号或结果报告可供核验。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未披露任何研究设计、方法或数据，无法评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无研究结果可评估，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "仅报道监管受理，对当前临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "仅提示一条在研管线，未提供相较于 PD-1/IL-2 类既有分子的任何新增数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明拟研究人群、适应症或剂量，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T11:11:40Z"
 }
 }
 }

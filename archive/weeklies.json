@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T09:50:40Z",
+ "updated_at": "2026-12-22T11:10:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T09:50:40Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 141 条；从当前候选池保留的 141 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T11:10:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 142 条；从当前候选池保留的 142 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 141,
-    "total_items": 865,
+    "new_items": 142,
+    "total_items": 866,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -697,6 +697,7 @@
    "ce1c08803223",
    "ce1ca7ee9897",
    "ce216456a014",
+   "ce21756399b7",
    "ce228ea24914",
    "ce23e6d3502d",
    "ce25af579ba7",
@@ -3210,6 +3211,23 @@
     "type": "research",
     "score": 58.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce21756399b7",
+    "title": "HiRO 祝贺 TRUESIMPLE BIO 的 DB-727（PD-1/IL-2Rα 偏向性双功能融合蛋白）IND 申请获中国 CDE 受理",
+    "original_title": "HiRO Congratulates TRUESIMPLE BIO on China's CDE Acceptance of DB-727 IND Application",
+    "summary": "这是一篇来自 PR Newswire 的企业新闻稿，称 2026 年 12 月 21 日中国 CDE 受理了 TRUESIMPLE BIO 自主研发的 DB-727（PD-1/IL-2Rα 偏向性双功能融合蛋白）的临床试验申请（IND）。文中未给出任何临床前或临床疗效、安全性数据、研究设计或样本信息，仅报道审评受理这一监管节点。",
+    "url": "https://www.prnewswire.com/news-releases/hiro-congratulates-truesimple-bio-on-chinas-cde-acceptance-of-db-727-ind-application-302973314.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce21756399b7",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce21756399b7.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T11:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
