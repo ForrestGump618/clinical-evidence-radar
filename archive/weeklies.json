@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T04:40:18Z",
+ "updated_at": "2026-12-22T06:00:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T04:40:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 131 条；从当前候选池保留的 131 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T06:00:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 133 条；从当前候选池保留的 133 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 131,
-    "total_items": 855,
+    "new_items": 133,
+    "total_items": 857,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -678,6 +678,7 @@
    "ce02d3bf0a31",
    "ce0388deacb8",
    "ce0ec20b936d",
+   "ce0fbc203c05",
    "ce1022ba1327",
    "ce105ebc31d1",
    "ce12dde4bb5b",
@@ -751,6 +752,7 @@
    "ce9e61e24050",
    "ce9ee04dbdcb",
    "cea4bddf8ff3",
+   "cea594d7d200",
    "cea5c0e08d82",
    "cea60ccd057c",
    "cea702cc808c",
@@ -3030,6 +3032,40 @@
     "type": "guideline",
     "score": 82.5,
     "score_label": "高证据价值",
+    "tags": []
+   },
+   {
+    "id": "cea594d7d200",
+    "title": "基底角质形成细胞的转录表型与鳞状细胞癌免疫治疗应答相关",
+    "original_title": "Transcriptional phenotypes in basal keratinocytes are associated with immunotherapy response in squamous cell carcinoma",
+    "summary": "这是 npj Precision Oncology 在线发表的一篇研究论文，目前只能看到标题和 DOI，摘要正文没有提供研究设计、样本量或结果数据。从题名可以推测，该研究探讨基底角质形成细胞的转录表型与鳞状细胞癌免疫治疗应答之间的关联，但结果是否可靠、可推广到什么程度，均无法从现有信息中判断。",
+    "url": "https://www.nature.com/articles/s41698-026-01882-4",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea594d7d200",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea594d7d200.html",
+    "source_name": "npj Precision Oncology · Nature Portfolio",
+    "venue": "npj Precision Oncology · Nature Portfolio",
+    "published_at": "2026-12-22T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce0fbc203c05",
+    "title": "金黄色葡萄球菌与皮肤的相互作用",
+    "original_title": "Interactions between Staphylococcus aureus and the skin",
+    "summary": "这是 Cell Reports 发表的一篇综述，Enroth 等总结了金黄色葡萄球菌在健康皮肤定植过程中如何抵抗并克服皮肤天然抗菌特性，并为侵袭性感染做准备。该文只提供一段描述性摘要，没有涉及临床终点、干预或患者结局的数据。",
+    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01637-2?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0fbc203c05",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0fbc203c05.html",
+    "source_name": "Cell Reports · Cell Press",
+    "venue": "Cell Reports · Cell Press",
+    "published_at": "2026-12-21T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

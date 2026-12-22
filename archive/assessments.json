@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T04:40:39Z",
+"updated_at": "2026-12-22T06:00:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -35041,6 +35041,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T04:40:39Z"
+}
+},
+"cea594d7d200": {
+"hash": "8abb098a2da96f5c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基底角质形成细胞的转录表型与鳞状细胞癌免疫治疗应答相关",
+"summary_zh": "这是 npj Precision Oncology 在线发表的一篇研究论文，目前只能看到标题和 DOI，摘要正文没有提供研究设计、样本量或结果数据。从题名可以推测，该研究探讨基底角质形成细胞的转录表型与鳞状细胞癌免疫治疗应答之间的关联，但结果是否可靠、可推广到什么程度，均无法从现有信息中判断。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅提供标题和数字对象标识符（DOI），没有摘要、研究设计、样本量、终点或统计结果，因此无法判断结果是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "缺乏任何可供评估的方法学与结果信息，只有题名，不足以评估其方法学质量与临床价值，按评分规则归为信息不足（0-24）。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示，该研究可能提供免疫治疗应答的生物标志物线索；但由于没有设计、样本与结果信息，无法判断它相对于现有证据是新增证据还是重复验证。",
+"key_points": [
+"研究主题为基底角质形成细胞转录表型与鳞状细胞癌免疫治疗应答的关联",
+"该文发表于 npj Precision Oncology（Nature Portfolio），2026-12-22 在线",
+"目前只能获得题名与 DOI，没有可评估的内容"
+],
+"limitations": [
+"没有摘要与结果数据，研究设计、样本量和终点都未知",
+"无法判断是回顾性、前瞻性、单中心，还是多组学分析设计",
+"尚未评估是否经同行评议全文验证，因此不能视为任何临床推荐的依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要；研究设计、样本来源、对照组及统计方法均未知，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "除题名外，没有效应量、置信区间或验证队列信息，无法判断确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "可能涉及免疫治疗应答这一预测性生物标志物，但还没有任何结果数据，无法估计临床影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚不清楚是否重复验证已有生物标志物，还是首次报告新表型，因此无法判断增量价值"
+},
+"applicability": {
+"score": null,
+"reason": "研究对象、疾病部位（皮肤还是头颈鳞状细胞癌）及检测方法都未提供，无法评估适用性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究不涉及干预性试验，没有数据可用于判断获益与风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T06:00:40Z"
+}
+},
+"ce0fbc203c05": {
+"hash": "587a8191c47e35d2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "金黄色葡萄球菌与皮肤的相互作用",
+"summary_zh": "这是 Cell Reports 发表的一篇综述，Enroth 等总结了金黄色葡萄球菌在健康皮肤定植过程中如何抵抗并克服皮肤天然抗菌特性，并为侵袭性感染做准备。该文只提供一段描述性摘要，没有涉及临床终点、干预或患者结局的数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要只说明综述范围，介绍定植机制方面的总结，没有具体结论、数据或可操作的临床含义，因此表述难以判定为明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "该文属于机制性基础研究综述，不是系统综述，也没有临床结局；它可能加深对定植和感染发生机制的理解，但无法提供面向实践的疗效或安全性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文提供机制性整合观点，但没有新增临床试验或流行病学证据；相对于现有的感染防治标准实践，它不构成新的循证医学证据。",
+"key_points": [
+"综述主题为金黄色葡萄球菌与健康皮肤的相互作用及定植机制",
+"强调细菌抵抗并克服皮肤固有的抗菌能力，为侵袭性感染做准备",
+"不含有临床结局、干预或治疗比较数据"
+],
+"limitations": [
+"摘要极简，只有范围描述，未说明文献检索策略与纳入标准",
+"综述类基础机制研究，无法映射到临床决策或指南推荐",
+"未涉及患者结局、耐药或干预效果，因此外推至临床应用受限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "明确为叙述性综述，摘要未提及系统检索、纳入排除标准或偏倚评估流程"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "机制性综述，证据来自基础与转化研究整合，未见临床数据，也不清楚证据是否分级"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "没有临床终点或干预比较，短期内难以据此改变临床实践"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "对定植抵抗机制的整合，可提供对皮肤屏障与细菌适应性的机制性补充，但不是临床证据增量"
+},
+"applicability": {
+"score": 25.0,
+"reason": "涉及健康皮肤定植与侵袭性感染准备，潜在适用场景（如感染预防、去定植）未在摘要中体现"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非干预性综述，无获益-风险数据可评"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T06:00:40Z"
 }
 }
 }

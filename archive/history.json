@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T04:40:18Z",
+ "updated_at": "2026-12-22T06:00:16Z",
  "items": {
   "cef05c4f50d7": {
    "title": "[Expert consensus statement on gene therapy for spinal muscular atrophy (2026 edition)].",
@@ -32,6 +32,22 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43199234/",
    "evidence_value_score": 65,
    "clarity_level": "clear",
+   "adds_new_evidence": "uncertain"
+  },
+  "cea594d7d200": {
+   "title": "Transcriptional phenotypes in basal keratinocytes are associated with immunotherapy response in squamous cell carcinoma",
+   "title_zh": "基底角质形成细胞的转录表型与鳞状细胞癌免疫治疗应答相关",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-22T00:00:00Z",
+   "first_seen_at": "2026-12-22T06:00:16Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41698-026-01882-4",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce9b1646d204": {
@@ -1937,6 +1953,22 @@
    "evidence_value_score": 15,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce0fbc203c05": {
+   "title": "Interactions between Staphylococcus aureus and the skin",
+   "title_zh": "金黄色葡萄球菌与皮肤的相互作用",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-21T00:00:00Z",
+   "first_seen_at": "2026-12-22T06:00:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01637-2?rss=yes",
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce0ec20b936d": {
    "title": "A Maintenance Study to Investigate the Efficacy and Safety of Duvakitug in Participants With Moderately to Severely Active Crohn's Disease",
@@ -11734,7 +11766,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "nephrology",
+   "specialty_id": "immunology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
@@ -12278,7 +12310,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -12774,7 +12806,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
@@ -13286,7 +13318,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "public_health",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",
