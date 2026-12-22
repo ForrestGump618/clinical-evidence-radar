@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T09:10:32Z",
+"updated_at": "2026-12-22T09:51:05Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -35371,6 +35371,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T09:10:32Z"
+}
+},
+"ce40b716a551": {
+"hash": "8830fdf838d5e741",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：在特朗普俱乐部，权势人物争相吸引RFK Jr.注意并试图影响卫生政策",
+"summary_zh": "这是一篇STAT News的现场报道，描述MEHA Institute首届峰会筹款晚宴上，产业高管、医生与活动人士向卫生部长Robert F. Kennedy Jr.游说医保政策、行业监管与MAHA议程的情形。文中未报道任何临床研究设计、样本、终点或疗效数据。本质上，这则新闻反映的是政策与产业互动，不属于循证医学证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属于新闻特写/政治报道，没有研究问题、设计、样本或可评估的结果，无法形成任何临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "没有任何原始研究数据、系统综述或指南推荐内容，仅有会议与筹款场景描述，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "报道的是政策游说与人脉活动，未提供任何新的疗效、安全性或比较效果证据。",
+"key_points": [
+"这是STAT News对一场筹款晚宴的现场报道，涉及产业界向卫生部长游说，不属于研究性证据",
+"无研究设计、样本量、终点或统计分析等循证要素",
+"对临床实践或指南不产生证据增量"
+],
+"limitations": [
+"属于政治与产业新闻，没有循证医学证据形态",
+"即便将其视为观点性材料，其利益相关性与选择性叙述也会带来显著偏倚",
+"不应作为任何治疗或政策推荐依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 5.0,
+"reason": "新闻报道，无系统方法学、对照或预先设定分析。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床结局数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 2.0,
+"reason": "未涉及患者结局或诊疗流程的可测量改变。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不构成相对于既有证据的新增循证信息。"
+},
+"applicability": {
+"score": null,
+"reason": "不针对特定患者人群，适用性不适用。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T09:51:05Z"
+}
+},
+"ce4008775395": {
+"hash": "ed949288c6caac0f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "家长与医生正就新型药物与青少年展开的对话",
+"summary_zh": "该STAT News特写以一例家长在冰箱中发现标注“仅供研究用”的合成肽类灰色市场注射剂为引子，讨论青少年使用非正规渠道药物时家长的应对。全文为新闻叙述，未见研究设计、样本、统计或结局数据。不能据此得出任何疗效或安全性结论。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属于新闻特写/个案叙述，缺乏可评估的研究方法、人群与结局，仅有个体轶事。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "仅为个案与特征性报道，未提供系统数据或对照，无法估计合成肽在青少年中使用的流行率或危害程度。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "个案轶事不构成新增循证证据，仅提示存在灰色市场暴露这一公共卫生线索，需监测数据或正式研究验证。",
+"key_points": [
+"报道以单个家庭发现灰色市场合成肽的个案为切入点",
+"未提供研究设计、样本量或结局数据",
+"可作为药品安全监管线索，而非临床证据"
+],
+"limitations": [
+"个案轶事，代表性严重不足",
+"合成肽成分、剂量、纯度与暴露人群均不明",
+"灰色市场产品未经质量与安全监管，不能推导临床获益"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 8.0,
+"reason": "新闻叙述与个案，无研究设计或方法学控制。"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "证据强度最低档，仅有轶事性描述。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "可能引起临床医生对青少年灰色市场用药的警觉，但无量化实践影响。"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "提示监测需求，但不提供可量化的新增证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定目标人群与干预剂量，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益与风险均无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T09:51:05Z"
+}
+},
+"ce5761fe0362": {
+"hash": "05d754138c0f4403",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI驱动的动态磁共振成像用于直肠癌分期与治疗计划",
+"summary_zh": "这是npj Precision Oncology接收的文章题录，提示研究方向为AI辅助动态MRI用于直肠癌分期与放疗/治疗计划。当前仅有题名与DOI，缺少摘要、样本量、参照标准与主要结果。因此，其方法学质量与诊断准确性均无法评估。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有题名与DOI，没有摘要、研究设计、样本、参考标准或结果数据，无法判断结论是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "同侪评议期刊来源有一定可信度，但仅题名信息无法评估诊断准确性、可重复性及临床效用，尚不足以构成循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "方向可能补充直肠癌MRI分期与治疗计划的影像学工具，但在缺少设计与结果的情况下无法判断是否真正新增证据。",
+"key_points": [
+"AI辅助动态MRI用于直肠癌分期与治疗计划的探索性研究题录",
+"缺少摘要与结果，无法评估诊断准确性或对治疗决策的影响",
+"需等待全文或至少结构化摘要后再做证据分级"
+],
+"limitations": [
+"仅有题名，属信息不足（insufficient）",
+"未见参考标准、样本量、外部验证与前瞻性设计信息",
+"诊断工具的研究不能等同于临床结局改善证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、盲法与参考标准均未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评分。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告对分期准确性或治疗计划改变的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法与既有直肠癌MRI分期证据进行比较。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群、设备或中心信息，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性、假阳性/过度治疗等风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T09:51:05Z"
+}
+},
+"ce2f41afb5e1": {
+"hash": "dc2a96f940d139cb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "特瑞普利单抗联合化疗一线治疗复发或转移性鼻咽癌：JUPITER-02研究6年生存随访与生活质量",
+"summary_zh": "该条目为J Clin Oncol在线预出版题录，报告JUPITER-02研究中特瑞普利单抗联合化疗一线治疗复发/转移性鼻咽癌的6年生存随访和生活质量。该研究原为随机III期研究，长期随访可评估获益持久性，但本条仅见题名，未提供HR、OS率、QoL量表结果等数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有期刊与标题信息，缺少摘要与具体数值（OS/PFS、HR、QoL评分等），无法判断结论明确程度。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "原研究为随机对照III期，发表于JCO，可信度高；但本条属于长期随访与生活质量的分析，通常为增量证据，且缺少可读结果，因此需要等到全文后再提升评级。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "6年生存随访可增加对疗效持久性的信心，但属既有III期研究的随访更新，而非全新机制或新对照证据；在无结果数据时无法量化其增量。",
+"key_points": [
+"JUPITER-02是一项针对复发/转移性鼻咽癌一线治疗的随机III期研究，本条为6年随访与生活质量报告",
+"长期随访可评估免疫联合化疗获益的持久性",
+"缺少具体随访数值，当前只能作为待验证线索"
+],
+"limitations": [
+"仅有题录，无摘要与结局数据，无法核实OS/PFS/QoL结果",
+"长期随访分析存在后续治疗与交叉影响等混杂因素",
+"研究人群以亚洲鼻咽癌（EBV相关）为主，外推需谨慎"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "原研究为随机对照III期，期刊同侪评议，但本条未提供摘要，随访方法细节不可见。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "III期长期随访一般提供较稳健证据，但缺少具体数值与置信区间，当前确定性有限。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "长期获益持久性可支持一线免疫联合化疗的既有推荐，但预计为强化而非改变实践。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "相对既往JUPITER-02报告，属于疗效持久性与生活质量方面的增量信息。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "复发/转移性鼻咽癌一线人群明确，但以亚洲人群为主需考虑外推性。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "较长的随访有助于评估免疫治疗长期毒性，但没有数据无法量化。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T09:51:05Z"
 }
 }
 }
