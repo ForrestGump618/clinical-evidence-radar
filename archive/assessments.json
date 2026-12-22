@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T14:11:40Z",
+"updated_at": "2026-12-22T15:11:30Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -38614,6 +38614,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T14:11:40Z"
+}
+},
+"ce5f4866377f": {
+"hash": "3dd178efcfd8e1b7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "国际合作旨在改善危地马拉的癌症诊疗（德文版新闻稿）",
+"summary_zh": "这是 PR Newswire Health 发布的一条德语企业/机构新闻稿，标题称国际合作将改善危地马拉的肿瘤诊疗。摘要字段仅显示“PRNewswire”，未提供任何研究设计、数据、合作方细节或结果信息。该条目属于二手产业资讯线索，不构成新增循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题，无摘要正文、无具体结果或可核查细节，无法判断其内容与结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "为公关新闻稿，无研究设计、样本、终点或统计结果，不能提供可评价的循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为合作意向/项目 announcement，非临床试验或系统评价数据，未相对现有标准治疗新增任何疗效或安全性证据。",
+"key_points": [
+"PR Newswire Health 发布的德语新闻稿，内容为改善危地马拉癌症诊疗的国际合作。",
+"摘要字段仅为“PRNewswire”，无研究数据、样本量或终点信息。",
+"属于产业/公关二手线索，需等原始报告或监管文件核实。"
+],
+"limitations": [
+"仅有标题，无全文或可核查细节，无法评估项目内容与实际影响。",
+"新闻稿未经同行评议，不能作为处方或指南依据。",
+"与其他三条（捷文、斯洛伐克文、法文）为同一稿件语言版本，非独立信息源。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本或方法学描述可评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供患者结局或临床实践相关信息，影响未知。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "纯公关公告，无原始数据，相对于既有证据无增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群、机构或实施细节，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:11:30Z"
+}
+},
+"ce47c47f4964": {
+"hash": "8c9debfde3163df6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "国际合作旨在改善危地马拉的癌症诊疗（捷克文版新闻稿）",
+"summary_zh": "捷克文版本的 PR Newswire Health 新闻稿，标题称国际合作将改善危地马拉的肿瘤诊疗。摘要仅显示“PRNewswire”，无研究设计、数据或结果。属二手产业资讯，不构成新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "除标题外无实质内容，无法判断具体合作内容、目标与结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "无研究方法、样本和结果数据，不能支撑任何循证结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "为合作意向性公关稿件，未提供临床或流行病学数据，未新增循证证据。",
+"key_points": [
+"PR Newswire Health 捷克文新闻稿，主题为危地马拉肿瘤诊疗的国际合作。",
+"摘要字段仅为“PRNewswire”，无可提取数据。",
+"属二手线索，需原始报告或监管/学术来源核实。"
+],
+"limitations": [
+"信息仅为标题，无法评估项目实际内容与成效。",
+"新闻稿未经同行评议，不可作为临床决策依据。",
+"与同批其他语言版本重复，缺乏独立增量信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无方法学信息可评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及患者结局或诊疗路径细节，影响未知。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "公关公告无原始数据，无增量证据价值。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群、机构或实施细节，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:11:30Z"
+}
+},
+"ce2ad65cb064": {
+"hash": "72ebe9cb102cbb49",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "国际合作旨在改善危地马拉的肿瘤诊疗（斯洛伐克文版新闻稿）",
+"summary_zh": "斯洛伐克文版本的 PR Newswire Health 新闻稿，称国际合作旨在改善危地马拉的癌症诊疗。摘要字段仅显示“PRNewswire”，无任何研究或结果信息。属产业二手资讯，不构成新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题，缺少正文与结果信息，明确性无法判定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "无研究设计、样本量、终点或统计结果，循证价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为合作项目宣传，未报告临床数据，相对于现有证据无新增。",
+"key_points": [
+"PR Newswire Health 斯洛伐克文新闻稿，聚焦危地马拉癌症诊疗国际合作。",
+"摘要仅“PRNewswire”，无可核查数据。",
+"属二手线索，需等待原始研究或官方文件验证。"
+],
+"limitations": [
+"无实质内容，无法评估项目目标与可及性。",
+"新闻稿未经同行评议，不能作为处方或指南依据。",
+"与同批语言版本重复，非独立信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无方法学描述可评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告患者结局，临床影响未知。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "纯宣传性公告，无原始数据，无增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群与实施细节未说明，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益/风险信息可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:11:30Z"
+}
+},
+"ce0e52fe654d": {
+"hash": "89124410b02376f1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "国际合作旨在改善危地马拉的癌症诊疗（法文版新闻稿）",
+"summary_zh": "法文版本的 PR Newswire Health 新闻稿，标题称国际合作旨在改善危地马拉的肿瘤诊疗。摘要字段仅“PRNewswire”，无研究设计、样本或结果信息。属产业二手资讯，不构成新增循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题，无正文、数据或结论细节，明确性无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "公关新闻稿无研究方法与结果数据，无法评价循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "为合作意向公告，未报告临床或流行病学结果，未新增循证证据。",
+"key_points": [
+"PR Newswire Health 法文新闻稿，主题为危地马拉癌症诊疗国际合作。",
+"摘要仅“PRNewswire”，无可提取研究信息。",
+"属二手线索，需以原始学术报告或监管文件核实。"
+],
+"limitations": [
+"信息量仅限标题，项目内容与成效不可评估。",
+"新闻稿未经同行评议，不可作为临床或处方依据。",
+"与其他三条为同一稿件语言版本，信息重复。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究方法学信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供临床结局或实践改变信息。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "宣传性公告无原始数据，无增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "人群、机构与实施细节未说明，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益风险数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:11:30Z"
 }
 }
 }
