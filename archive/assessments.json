@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T13:30:46Z",
+"updated_at": "2026-12-22T13:42:14Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -37625,6 +37625,500 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T13:30:46Z"
+}
+},
+"cec8d4f45c26": {
+"hash": "d365669961558790",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Consano Bio 获美国成分与治疗方法专利：C-1101（血小板衍生生物制剂，用于慢性腰骶神经根病/慢性坐骨神经痛）",
+"summary_zh": "企业新闻稿称，Consano Bio 已获得 C-1101 的美国成分专利与治疗方法专利；C-1101 是一种血小板衍生生物制剂，开发方向为慢性腰骶神经根病（慢性坐骨神经痛）。该条目仅有标题与来源信息（摘要字段仅“PRNewswire”），未提供任何研究设计、样本量、疗效或安全性数据。专利授权属于知识产权事件，并不等于临床疗效或安全性证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有专利授权这一事实，缺少任何患者数据、研究结果或研究设计描述，无法判断其临床结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "专利公告不属于临床研究或监管批准；它没有疗效、安全性数据，也未经过同行评议，因此循证价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "专利授权不构成相对于现有标准治疗的新增临床证据；它只是企业知识产权动态。",
+"key_points": [
+"Consano Bio 获得 C-1101 美国成分与治疗方法专利",
+"C-1101 为血小板衍生生物制剂，目标适应证为慢性腰骶神经根病/坐骨神经痛",
+"无疗效、安全性与研究设计信息"
+],
+"limitations": [
+"仅有标题与来源，摘要字段为空",
+"专利授权不等于临床有效性或监管批准",
+"缺乏同行评议或试验注册信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息可供评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "专利事件对临床处方实践无直接影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供相对于现有治疗的新证据"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群、给药方案均未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或获益数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:41:52Z"
+}
+},
+"ce1de8a919e1": {
+"hash": "153b91bae0455abd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "分析显示：英格兰不足一半癌症患者在 NHS 28 天诊断目标内被确诊",
+"summary_zh": "BMJ 报道 Nuffield Trust 分析指出，英格兰自 2021 年引入 NHS“更快诊断标准”（28 天内排除或确诊癌症）以来，2021 年 4 月至 2026 年 9 月间，在 28 天内获得癌症诊断的患者比例由 62% 降至 56%，约 44% 的患者未在目标内确诊；同期 79% 的患者按时被排除癌症。该发现属于卫生服务绩效与质量监测数据，并非治疗性干预研究。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "报道给出比例与时间区间，具有数据清晰性；但它是基于监测数据的描述性趋势分析，因果归因（因引入新目标导致延迟）不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "这是大样本常规监测数据，可反映英国医疗服务绩效，对诊疗路径与转诊质量有提示价值；但它不属于疗效研究，未调整病例构成等混杂，且经新闻转述而非完整同行评议报告，对临床治疗决策的直接影响有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "它提供的是医疗体系绩效监测新数据，可补充服务层面证据；但对治疗方案或指南推荐不构成新增临床疗效证据。",
+"key_points": [
+"2021 年 4 月至 2026 年 9 月，28 天内确诊比例从 62% 降至 56%",
+"约 44% 的癌症患者未在 28 天目标内确诊",
+"同期 79% 的患者按时排除癌症"
+],
+"limitations": [
+"为智库分析，经新闻转述，未提供完整方法与调整分析",
+"属于描述性趋势监测，无法进行因果推断",
+"结果仅适用于英格兰 NHS 体系，外推性有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "使用全国常规监测数据描述趋势，但缺少混杂调整与对照设计，且仅经新闻转述"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "样本量大、来源为全国性监测体系，但为该新闻摘要可见的汇总比例，口径与调整细节未知"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "影响疾病诊断路径与转诊效率，而非治疗疗效决策，属服务性证据"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "提供新时段的绩效趋势数据，但与既有监测同源，增量有限"
+},
+"applicability": {
+"score": 70.0,
+"reason": "明确限定于英格兰 NHS 体系，不可直接外推至其他医疗体系"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预性获益/风险数据可供评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:41:52Z"
+}
+},
+"cee7079e7945": {
+"hash": "fc8c5700e93f12e2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：FDA 批准吉利德多发性骨髓瘤细胞疗法 Zenddmya（anito-cel）",
+"summary_zh": "STAT 报道称，FDA 以加速批准方式批准吉利德 CAR-T 疗法 anito-cel（商品名 Zenddmya），用于既往已接受至少三线治疗的多发性骨髓瘤患者，标价为 61.8 万美元。报道指出，该药将与 2022 年上市的 Carvykti 竞争，并提到骨髓瘤领域新疗法持续增多。报道摘要未提供关键试验的缓解率、生存数据或安全性数据，需注意加速批准通常基于替代终点，且完整文章需订阅。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管获批、适应证人群（≥3 线治疗）与价格信息明确，但缺少疗效、安全性数值与处方信息（如 CRS/神经毒性、REM​​S 要求）细节。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "监管批准表明已有提交审评的临床数据支持，本条目提供了一项新的治疗选择与适应证信息，具有实践参考价值；但摘要未呈现关键试验的有效性与安全性数据，且属新闻稿件，因此不能作为疗效判定或指南推荐依据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "Anito-cel 作为新的 BCMA 靶向 CAR-T 进入临床，为三线以上复发难治骨髓瘤患者提供了相对于现有疗法的额外选择，构成监管层面的新增证据；但具体增量幅度需依据试验数据确认。",
+"key_points": [
+"FDA 加速批准 anito-cel（Zenddmya）用于≥3 线治疗的骨髓瘤",
+"标价 61.8 万美元，将直接与 Carvykti 竞争",
+"摘要未报告关键试验的疗效与安全性数据"
+],
+"limitations": [
+"仅有新闻摘要，缺少关键试验设计与结果数据",
+"加速批准提示基于替代终点，确证性结局待观察",
+"未呈现 CAR-T 相关毒性、制造与可及性信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述关键试验设计、样本量或终点，无法评分"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "监管批准提供一定背书，但为加速批准且摘要未给出效应量与置信区间"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "为≥3 线骨髓瘤增加一个可用 CAR-T 选项，可能影响后线治疗排布"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "同类已有 Carvykti，anito-cel 为新的竞争者，增量取决于头对头或跨试比较数据（摘要未提供）"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用人群为美国已接受≥3 线治疗的患者，费用高且可及性/支付限制未知"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "CAR-T 类已知细胞因子释放综合征与神经毒性风险，但本摘要未报告具体安全性数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:41:52Z"
+}
+},
+"cecb83d7cdf9": {
+"hash": "24be98c4a66c8965",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "作者更正：国际动脉粥样硬化学会《高甘油三酯血症患者心血管风险评估与管理共识声明》",
+"summary_zh": "Nature Reviews Cardiology 发布了国际动脉粥样硬化学会高甘油三酯血症共识声明的作者更正（Author Correction）。条目仅有题名与 DOI 信息，摘要未说明更正的具体内容或范围，因此无法判断更正对原共识推荐的影响。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有更正通知的题名与 DOI，未提供更正内容，无法判断结论或推荐的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "作者更正属于出版流程事件，不包含新的研究数据或推荐变更信息，本身不构成循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "更正声明未呈现新数据或推荐变化（更正内容未知），不构成新增证据。",
+"key_points": [
+"为 IAS 高甘油三酯血症共识声明的作者更正通知",
+"摘要未描述更正的具体内容",
+"无法据此判断原推荐是否受影响"
+],
+"limitations": [
+"更正内容未知，需查阅原文核对",
+"无任何研究数据或推荐变更描述"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "更正通知不涉及研究设计"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无可评估的证据内容"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "除非更正涉及实质推荐改动，否则对实践无直接影响（目前未知）"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "无新增数据"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适用人群信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及获益或风险数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:41:52Z"
+}
+},
+"cec988cee4f9": {
+"hash": "ef1273410e1f8e2d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "大语言模型驱动的具身智能系统实现自主机器人超声的大规模临床验证",
+"summary_zh": "IS-MAN 是一套基于具身多智能体架构的机器人超声系统，宣称可实现从患者分诊到诊断与管理建议的全流程自动化超声检查。该文发表于 Nature Biomedical Engineering，但可见摘要仅为一句系统描述，未给出研究设计、样本量、对照设置、主要终点或任何结果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "标题称“大规模临床验证”，但摘要没有可用信息，无法判断验证性研究的设计、人群、终点与结果，因此无法判断结论明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "发表于高影响力工程/生物医学工程期刊，主题（LLM 驱动具身多智能体机器人超声的全流程自动化）具备潜在实践意义；但当前可见摘要仅为一句系统描述，缺少设计、样本和结果信息，循证价值受限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若原文确为大规模前瞻性临床验证并显示诊断准确性/安全性非劣于人工超声，可能构成新增证据；但在缺乏结果数据前，无法确认其相对现有超声工作流的增量证据贡献。",
+"key_points": [
+"IS-MAN 为具身多智能体架构的自主机器人超声系统，覆盖分诊—扫查—诊断—管理建议流程",
+"来源为同行评议期刊正式发表（Nature Biomedical Engineering），但摘要无具体数据",
+"当前信息不足以评估其诊断准确性、安全性与工作流影响"
+],
+"limitations": [
+"可见摘要仅一句话，无可提取的设计、样本量与结局数据",
+"无法确认“large-scale clinical validation”的具体规模、对照与终点定义",
+"自动化管理建议涉及临床决策责任与监管边界，摘要未涉及安全性/伦理评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供研究设计、样本量、对照或盲法信息，未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估效应量与置信区间，未知"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "若成立可能影响超声检查流程与人力配置，但缺少准确性/安全性结果，仅属潜在影响"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "机器人超声与智能体系统已有早期探索，本文增量取决于未公开的验证数据"
+},
+"applicability": {
+"score": null,
+"reason": "未描述入组人群、疾病谱与使用场景，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告不良事件、误诊率或失败模式，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:42:08Z"
+}
+},
+"ce76ce9f3dde": {
+"hash": "79b8199e5d6164e4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ZNF217 促进卵巢癌中受体酪氨酸激酶可塑性与 AXL-ERK 依赖",
+"summary_zh": "该研究提示转录因子 ZNF217 可驱动卵巢癌受体酪氨酸激酶（RTK）谱系可塑性，并使肿瘤细胞产生对 AXL-ERK 通路的依赖性。摘要与标题基本一致，未提供模型体系、样本量或具体结果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅重复标题，未呈现实验模型、样本和定量结果，无法判断结论强度与明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属于临床前机制/靶点发现类研究，可为 AXL-ERK 联合或序贯策略提供假设，但尚未提供临床疗效或安全性证据，对当前实践的直接影响有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能新增关于 RTK 可塑性与 AXL 依赖的机制性证据，但当前材料未提供可核验数据，且不构成临床实践层面的新增证据。",
+"key_points": [
+"ZNF217 被提出为卵巢癌 RTK 可塑性的驱动因素",
+"提示 AXL-ERK 轴可能成为耐药/旁路激活下的潜在依赖点",
+"证据层级为临床前机制研究，尚未进入临床验证"
+],
+"limitations": [
+"摘要与标题实质相同，无可评估的方法与结果细节",
+"未说明细胞/动物模型、样本量与统计学处理",
+"靶点发现与临床可用治疗之间仍有较大转化距离"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供实验设计、模型与样本量信息，未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无定量结果可核验，证据确定性未知"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "仅提供机制假设，短期内难以直接改变卵巢癌治疗决策"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "RTK 可塑性/AXL 依赖在耐药研究中已有报道，本文增量需全文数据支持"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用亚型、既往治疗背景或生物标志物定义，未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预性数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:42:08Z"
+}
+},
+"ce5c9f273349": {
+"hash": "3e0f47c672c3c788",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "绘制全球大流行科学研究暴露于美国公共资金收缩与削减的图谱",
+"summary_zh": "该研究分析了全球传染病/大流行科学研究对美国公共资金的依赖程度，并识别出在资金持续收缩下尤其脆弱的疾病领域。结论指向研究管线可能受到长期扰动。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要以定性方式清晰给出主要发现（全球高度依赖美国资助、若干疾病领域暴露度高），但未提供依赖度指标、数据来源与量化估计，结论方向明确、精度有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于科研政策与经费计量分析，并非临床疗效或安全性证据；对卫生政策研究者有价值，但不改变临床实践或治疗标准。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "虽然在科研资助政策层面可能提供新的量化视角，但相对既有临床标准治疗/临床证据体系并无新增循证医学证据。",
+"key_points": [
+"全球大流行科学研究对美国公共资金存在显著依赖",
+"部分疾病领域对资金收缩尤为脆弱，研究管线面临长期扰动风险",
+"该分析属科研政策证据，不直接提供临床疗效或安全性结论"
+],
+"limitations": [
+"摘要未说明数据来源、时间窗与依赖度量化方法",
+"无法核验“substantial reliance”的具体阈值与不确定性范围",
+"结论对临床诊疗与指南的直接可转化性有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述数据来源、指标定义与敏感性分析，方法学质量未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅有定性表述，无估计值与区间，确定性未知"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "不涉及患者结局或治疗决策，对临床直接影响很小"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "为科研经费脆弱性提供分析视角，但非临床证据增量"
+},
+"applicability": {
+"score": 50.0,
+"reason": "适用于科研政策制定与国际资助布局讨论，不适用于患者层面"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非干预性政策分析，无获益风险结构可评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:42:08Z"
+}
+},
+"ce529f371859": {
+"hash": "401fe469d94a00c4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "预防细菌性病原体感染的疫苗平台与创新",
+"summary_zh": "该文发表于 npj Vaccines，题为预防细菌性病原体感染的疫苗平台与技术创新。可见摘要与标题完全相同，未提供综述范围、纳入研究或任何数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅为标题重复，无法判断文章类型（综述/观点/原始研究）、覆盖范围与结论，信息严重不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "缺少任何可评估的研究设计、样本或结果信息，且从标题看更可能是综述或技术评述，难以作为独立新增循证证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "在仅有标题/一句话摘要的条件下，无法识别其为新的原始数据或系统性评价，暂不视为新增循证证据。",
+"key_points": [
+"主题为细菌性病原体感染的疫苗平台与技术创新",
+"摘要内容与标题一致，无方法与结果信息",
+"可能为综述或技术评述，需查阅全文确认"
+],
+"limitations": [
+"摘要缺失实质性内容，无法评估纳入文献与检索策略",
+"无法判断是否包含原始数据或系统评价方法",
+"不能作为任何疫苗处方或接种策略的依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未说明文献检索、纳入排除标准或研究设计，未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果可评估，确定性未知"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "从标题看属技术平台综述范畴，短期对具体接种决策影响有限"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "缺少内容支持，无法确认相对现有细菌疫苗知识的增量"
+},
+"applicability": {
+"score": null,
+"reason": "未指明目标病原体、人群或地区，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或免疫原性数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:42:08Z"
+}
+},
+"ce08dbff2206": {
+"hash": "8402dee9d4d43bdc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于人工智能的临床决策支持系统在儿科医疗中的应用：一项系统评价",
+"summary_zh": "这是 npj Digital Medicine（Nature Portfolio）在线发表的一篇系统评价，题目显示其评估基于人工智能的临床决策支持系统（AI-CDSS）在儿科诊疗中的应用。当前仅有题名/刊物信息和 DOI（10.1038/s41746-026-03621-2），没有提供摘要正文，因此无法获知纳入研究数量、检索策略、结局指标与结论方向。所登记时间为 2026-12-22，晚于常规出版时点，是否为预排或元数据异常也需要核实。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名、刊物与 DOI，摘要字段仅重复标题，未提供检索范围、纳入排除标准、风险偏倚评估或主要结果，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "系统评价设计本身有较高证据层级潜力，但在缺少摘要与结果的条件下无法核实方法学质量与结论，仅凭题名不足以判断其对儿科 AI-CDSS 实践的证据贡献，属于信息不足。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "系统评价可整合现有 AI-CDSS 儿科证据，但未提供任何结果内容，无法判断它是否相对既有标准治疗或既往综述新增了结论性证据。",
+"key_points": [
+"设计类型为系统评价，主题是儿科场景下的 AI 临床决策支持系统",
+"当前可用于评估的信息仅为题名与 DOI，无摘要正文和结果数据",
+"发表时间登记为 2026-12-22，需核实是否为预排或元数据错误"
+],
+"limitations": [
+"摘要内容缺失，无法评估检索策略、纳入研究的偏倚风险与异质性处理",
+"未给出任何定量结果或结论，不能作为临床决策或指南推荐依据",
+"AI-CDSS 类系统评价通常纳入研究设计异质，不能仅凭题名推断其结论稳健性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供方法学细节（数据库、检索式、PRISMA 遵循、风险偏倚评估、GRADE 等），无法判断。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有摘要正文与主要结果，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告任何对儿科临床流程、诊断/治疗决策影响的结局，无法评估。"
+},
+"incremental_value": {
+"score": null,
+"reason": "缺少研究结果与既往综述对比信息，无法判断增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明纳入人群年龄范围、临床场景与地域设置，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告 AI-CDSS 的效能、误判风险或临床安全性数据，获益/风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:42:14Z"
 }
 }
 }
