@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T15:50:18Z",
+ "updated_at": "2026-12-22T16:00:18Z",
  "items": {
+  "ceb67d2f3a97": {
+   "title": "Rhythm’s $10.1B deal spotlights interest in once ‘blackballed’ MC4R",
+   "title_zh": "Rhythm 101亿美元交易凸显对曾被“打入冷宫”的MC4R靶点的兴趣",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-22T15:53:40Z",
+   "first_seen_at": "2026-12-22T16:00:18Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce2b6065290d": {
    "title": "Gilead acquires a Tentarix drug and Formation does another licensing deal",
    "title_zh": "Gilead收购Tentarix一款在研药物，Formation Bio再达成一项授权交易",

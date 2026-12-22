@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T15:51:03Z",
+"updated_at": "2026-12-22T16:00:38Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -39439,6 +39439,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T15:51:03Z"
+}
+},
+"ceb67d2f3a97": {
+"hash": "1fc5151fc1984cd6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Rhythm 101亿美元交易凸显对曾被“打入冷宫”的MC4R靶点的兴趣",
+"summary_zh": "Endpoints News的产业报道称，Rhythm Pharmaceuticals围绕下丘脑黑皮质素-4受体（MC4R）通路的遗传性肥胖药物取得的商业成功，带动了资本对该靶点的重新关注，并出现约101亿美元规模的交易。全文为并购/产业动态与背景叙述，未提供新的临床试验设计、样本量、疗效或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道核心是交易金额与产业兴趣，并非临床结果或监管结论；文中未给出任何可评估的疗效/安全性终点、研究人群或统计结果，无法判断其对临床实践的明确含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于产业新闻/二手线索，既非同行评议原始研究，也非指南或监管批准文件；不含可核查的临床数值，循证价值仅为提示该领域研发活跃度的背景信息。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "MC4R通路在遗传性肥胖中的疗效证据来自既往已发表的关键研究与监管审评，该报道未新增任何原始数据，仅复述既有成功案例与资本动向。",
+"key_points": [
+"内容为并购交易与靶点热度报道，不含原始临床数据",
+"MC4R（下丘脑食欲/能量调控通路）为既有研究热点，本文未提供增量证据",
+"交易规模反映产业预期，不能等同于疗效或安全性证据"
+],
+"limitations": [
+"新闻稿/产业报道属二手线索，未经同行评议全文验证",
+"未披露研究设计、样本量、终点与统计结果，无法做方法学评价",
+"商业交易金额与临床获益之间无因果关联，易被误读为疗效信号"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "为商业新闻报道，无研究设计、随机化、盲法或统计分析可供评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未报告任何临床终点或安全性数据，证据确定性无从谈起。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "文中未提供可影响处方或治疗路径的临床结果信息。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅反映产业与资本动向，相较既有MC4R疗效证据无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定具体人群、剂量或用药场景，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供获益或不良事件数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T16:00:38Z"
 }
 }
 }
