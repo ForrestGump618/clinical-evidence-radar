@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T13:10:39Z",
+"updated_at": "2026-12-22T13:23:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1964,31 +1964,58 @@
 }
 },
 "ce9c60081012": {
-"hash": "3f4379491c38810a",
+"hash": "4d3a74faf7dad8c0",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "四价脑膜炎球菌结合疫苗在中国健康婴幼儿中的免疫原性与安全性研究（III期）",
-"summary_zh": "赛诺菲申办的III期研究，在中国健康婴幼儿中比较MenQuadfi（MenACYW-TT结合疫苗）与本地已上市Menhycia（ACYW135-CRM197结合疫苗）的免疫原性与安全性，计划入组4568例。当前为招募中，尚无结果。",
+"title_zh": "四价脑膜炎球菌结合疫苗（MenQuadfi®）在中国健康婴幼儿中的免疫原性与安全性研究",
+"summary_zh": "赛诺菲登记的III期研究计划纳入4568名中国健康婴幼儿与学步儿童，评估MenACYW结合疫苗（MenQuadfi®）的安全性与免疫原性，并与国内已上市的ACYW135脑膜炎球菌结合疫苗（Menhycia®，CRM197载体）进行比较。研究按多个队列采用不同免疫程序，并包含末次接种后6个月的安全性随访。目前处于招募状态，无结果。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有注册信息与分组/随访安排描述，无免疫原性或安全性结果，无法判断比较结论。",
+"clarity_reason_zh": "仅有注册信息，无免疫原性或安全性结果，主要终点未列出；无法判断与本地疫苗的比较结论。",
 "evidence_value_level": "insufficient",
 "evidence_value_score": 12,
-"evidence_value_reason_zh": "属注册中研究的桥接/对照性免疫原性评估，尚无数据；即便完成，多属区域注册与免疫原性桥接证据，少见直接改变国际实践。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "可能为中国婴幼儿MenACYW结合疫苗的免疫原性与安全性提供本地数据，但无结果，无法判断是否构成新增证据。",
+"evidence_value_reason_zh": "无结果数据，不能提供关于免疫原性比较或安全性的循证结论；仅反映研究计划。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚处于招募阶段，未产出任何数据，未新增循证证据。",
 "key_points": [
-"III期、计划入组4568例中国健康婴幼儿",
-"比较MenQuadfi（MenACYW-TT）与本地Menhycia（ACYW135-CRM197）",
-"含多队列不同免疫程序与6个月安全性随访，当前招募中"
+"III期、4568例中国健康婴幼儿/学步儿童，招募中",
+"以国内已上市ACYW135结合疫苗（CRM197载体）为对照，比较免疫原性与安全性",
+"含多队列免疫程序及6个月安全性随访，尚无结果"
 ],
 "limitations": [
-"招募中，无任何免疫原性或安全性结果",
-"摘要文本截断，主要终点与免疫原性判定标准不完整",
-"以免疫原性/安全性为主要评价，缺乏临床终点"
+"无结果数据，主要终点与免疫原性判定标准未列出",
+"研究以免疫原性/安全性为主要目的，不评价对脑膜炎发病的效力",
+"对照疫苗载体不同（TT vs CRM197），比较解释需谨慎"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "III期、大样本、活性对照、含系统安全性随访，但随机化/盲法与统计分析细节未在材料中呈现。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无数据，无法判断对国内婴幼儿脑膜炎球菌免疫策略的实际影响。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "若显示与非同载体本地疫苗相当，可为进口产品本土适用性提供数据，但属验证性/注册性证据。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "中国健康婴幼儿人群，直接对应当地免疫规划适用对象。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T08:16:07Z"
+"assessed_at": "2026-12-22T13:22:47Z"
 }
 },
 "ce89c086cd62": {
@@ -5704,31 +5731,58 @@
 }
 },
 "ce5ff5a098c9": {
-"hash": "9791a0664dc10cb1",
+"hash": "585f57cf62bc0a3b",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Tulisokibart（MK-7240）治疗中重度克罗恩病的 III 期研究（MK-7240-008）",
-"summary_zh": "Merck 申办的 III 期项目，包含两项研究、合计计划入组约 1200 例中重度活动性克罗恩病患者，比较静脉和皮下 Tulisokibart 与安慰剂。主要假设包括第 12 周与第 52 周的临床缓解（按 CDAI<150 或排便频率＋腹痛评分）及内镜应答。目前招募中，无结果公开。",
+"title_zh": "评估Tulisokibart（MK-7240）在中重度克罗恩病患者中的疗效与安全性的研究（MK-7240-008）",
+"summary_zh": "这是一项在ClinicalTrials.gov注册的III期研究，计划入组1200例中重度活动性克罗恩病患者，评估静脉或皮下注射Tulisokibart对比安慰剂的疗效与安全性。主要假设涉及第12周和第52周的临床缓解（FDA采用CDAI<150，EMA采用排便频率与腹痛评分）及内镜应答。目前状态为招募中，尚无结果。",
 "clarity_level": "pending",
-"clarity_reason_zh": "信息来自注册记录，无结果数据；终点定义与时间点较清晰，但疗效、安全性和主要终点是否达到完全未知。",
+"clarity_reason_zh": "仅有注册信息，无结果数据、无主要结局统计，无法判断疗效与安全性。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 13,
-"evidence_value_reason_zh": "尚无任何结果公布，注册状态不构成疗效证据；但针对新机制（抗 TL1A）的大样本 III 期对克罗恩病治疗格局有潜在影响。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "在结果公布前不新增循证证据；若临床缓解与内镜应答双终点均达成，可能为抗 TNF 失败或不耐受人群提供新机制选择。",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "III期大样本注册研究具有潜在价值，但尚无任何结果，不能作为循证依据；注册状态不等于疗效结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "当前未产生可评估结果，不构成新增循证证据；未来结果发表后再评估。",
 "key_points": [
-"两项 III 期研究、合计约 1200 例中重度活动性克罗恩病。",
-"主要终点含第 12 周与第 52 周临床缓解及内镜应答，给药含 IV 与 SC 两种途径。",
-"注册状态为招募中，has_results=false。"
+"III期、计划入组1200例、招募中",
+"评估IV/SC Tulisokibart对比安慰剂",
+"主要假设包括第12/52周临床缓解与内镜应答，兼顾FDA/EMA标准"
 ],
 "limitations": [
-"无结果输出，无法评估抗 TL1A 机制在 III 期中的效应量与安全性。",
-"摘要文本在末尾被截断，Study 2 的完整终点与设计信息不全。",
-"缺乏与现有生物制剂（抗 TNF、抗 IL-23 等）的头对头比较信息。"
+"无结果数据，无法评估疗效与安全性",
+"注册摘要未提供随机化、盲法、分析集与缺失数据处理等关键方法学信息",
+"注册信息不能替代同行评议全文或监管审评结论"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "注册摘要未提供随机化、盲法、样本量假设、缺失数据处理等关键方法学信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性结果，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无数据，无法判断相较现有克罗恩病治疗证据的增量。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为中重度活动性克罗恩病、样本量1200例、终点兼顾FDA/EMA，潜在适用性较好，但无结果验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或安全性结果，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T13:21:45Z"
+"assessed_at": "2026-12-22T13:23:19Z"
 }
 },
 "ce5e6180f5ef": {
@@ -36636,6 +36690,721 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T13:10:39Z"
+}
+},
+"ce29018f043a": {
+"hash": "6c2275a1db0b54a7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "INF904（izicopan）在中重度慢性自发性荨麻疹或化脓性汗腺炎受试者中的安全性与药代动力学评估",
+"summary_zh": "这是一项开放标签、多中心IIa期篮式研究，评估口服INF904（izicopan）不同多剂量方案28天治疗中重度慢性自发性荨麻疹（CSU）或化脓性汗腺炎（HS）的安全性与PK，共入组73例，目前登记状态为已终止。登记结果显示仅报告了主要终点TEAE/SAE的描述性计数（如CSU三臂TEAE分别为2、3、2例，SAE分别为0、1、0例；HS三臂TEAE分别为5、4、3例，SAE分别为0、0、2例）。疗效终点为探索性、描述性分析，CSU Arm 3仅入组4/15例即因招募提前终止。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "安全性主要终点的分组计数结果可直接读取，但无对照组、无统计检验，且疗效为探索性描述分析；研究提前终止、部分队列入组不足，故对疗效与获益-风险的结论明确的把握有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属于早期（IIa期）、开放标签、无对照的安全性/PK探索研究，样本量小（73例）、疗程仅28天、部分队列因招募提前终止，仅能产生假设、不足以改变实践；但对新靶点口服药物在CSU/HS中的早期安全性信号有参考价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究为该在研口服药物在CSU/HS人群中的早期人体安全性/PK数据，可能填补既往证据空白；但缺乏对照与疗效终点支持，且未提供与现有标准治疗（如抗IgE、JAK抑制剂等）的比较，难以确认为改变实践的增量证据。",
+"key_points": [
+"开放标签IIa期篮式设计，73例CSU/HS受试者接受28天口服INF904，研究已终止",
+"结果仅报告TEAE/SAE描述性计数，未见系统性疗效结论",
+"CSU Arm 3仅入组4/15例，PK采样稀疏且个体间变异大"
+],
+"limitations": [
+"开放标签、无对照、无统计检验，安全性计数无法排除背景疾病活动与报告偏倚",
+"疗效终点为探索性描述分析，不能作为疗效证据",
+"招募提前终止、部分队列入组不足，PK采样稀疏且个体间变异高，限制剂量-暴露解释"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "开放标签、无对照的IIa期篮式设计，结果以描述性计数呈现，且研究因招募提前终止、队列入组不足，方法学严谨性有限。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "样本量小、疗程短、无对照与统计推断，PK采样稀疏且个体间变异大，证据确定性低。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "仅提供早期安全性/PK数据，无疗效结论，短期难以影响CSU/HS的临床实践或指南。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "为该在研口服药物在CSU/HS人群的首次/早期人体数据，具有一定增量信息，但未与现有标准治疗形成对照。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "人群限定为中重度CSU/HS、疗程28天，样本量小且部分队列未按计划入组，外推至常规诊疗人群受限。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "仅可见TEAE/SAE的分组计数（HS高剂量组见2例SAE），缺乏疗效对照与暴露-反应分析，无法完成获益-风险权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:22:28Z"
+}
+},
+"ce53e62b7f9d": {
+"hash": "6a1a782018e8934d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "VolitionRx发布2026年致股东信（集团CEO Cameron Reynolds）",
+"summary_zh": "该条目为PR Newswire Health发布的企业公告，内容涉及VolitionRx（NYSE AMERICAN: VNRX）2026年在临床验证、成本控制与减债方面的进展，以及2027年以Nu.Q®平台授权为核心的战略重点。内容属于公司经营与战略表述，未提供具体研究设计、样本量、终点或监管批准细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅为股东信形式的企业战略与经营表述，未给出可核查的临床研究数据、终点或监管结论，无法判断任何临床效应。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属企业公告类二手信息，不含原始试验数据或监管批准文件，不能作为循证医学证据或实践依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "股东信为经营与战略沟通，不构成新增的临床疗效或安全性证据；所提及的平台价值需以同行评议的原始研究或监管批件核实。",
+"key_points": [
+"内容为VolitionRx致股东信，涉及2026年经营与临床验证进展及2027年授权战略",
+"未披露研究设计、样本、终点或监管批准信息",
+"属企业公告类二手线索，不构成循证证据"
+],
+"limitations": [
+"无原始试验数据、无终点定义、无统计信息",
+"企业自述存在选择性报告与利益相关偏倚风险",
+"未提供可核查的同行评议全文或监管文件链接"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、样本或统计方法可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何可量化结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅为企业战略与经营表述，无临床实践影响的可评估信息。"
+},
+"incremental_value": {
+"score": null,
+"reason": "企业公告不构成相对于现有证据的增量临床证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定目标人群或使用场景，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告安全性或有效性数据，无法进行获益-风险权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:22:28Z"
+}
+},
+"ceff836f519a": {
+"hash": "5fafa34395aeb275",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "9价人乳头瘤病毒重组疫苗在中国9–19岁女性中的免疫桥接研究",
+"summary_zh": "该条目为注册于ClinicalTrials.gov的III期研究，申办方为上海博唯生物，计划在中国9–19岁（摘要同时提及9–45岁）女性中评估9价HPV重组疫苗的免疫原性与安全性，登记入组1200例，状态为已完成，但登记平台尚未公开结果。研究对象与设计为免疫桥接，尚无终点数据可供评估。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息与研究概要，状态为已完成但尚未公开结果，主要终点数据缺失，无法判断免疫原性是否达到非劣效/桥接成功或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "HPV疫苗免疫桥接设计本身具较高公共卫生与注册价值，但在无结果、无终点定义与方案细节的情况下，无法评估其证据强度，当前只能视为待结果的研究条目。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "国产9价HPV疫苗在低龄女孩中的免疫桥接数据若公布，可能补充分年龄段接种的证据基础；但当前登记无结果，尚不能确认相对既有证据的增量。",
+"key_points": [
+"III期免疫桥接设计，入组1200例中国女性，状态为已完成但无结果公开",
+"评估9价HPV重组疫苗的免疫原性与安全性",
+"主要终点与具体免疫原性指标未在登记中列出"
+],
+"limitations": [
+"无结果与主要终点定义，仅有注册信息",
+"摘要中年龄范围（9–19岁与9–45岁）表述不一致，人群界定不清",
+"免疫桥接研究依赖血清学替代终点，不能直接等同于宫颈病变保护效力"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "登记未提供随机化、盲法、免疫原性终点定义与桥接统计标准等方案细节，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚未公开任何结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果数据，无法评估对接种策略或指南的潜在影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "需待结果公布并与现有9价HPV疫苗（含进口产品）免疫原性数据比较后方可判断增量。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群限定为中国女性，但登记内年龄范围表述不一致，适用性暂难确定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与免疫原性结果，无法进行获益-风险权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:22:28Z"
+}
+},
+"cef7deb5e90f": {
+"hash": "8959c371dcafe521",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "四价HPV疫苗在中国9–19岁健康女性受试者中的免疫原性与安全性",
+"summary_zh": "该条目为第三方注册的III期研究，申办方为上海博唯生物，评估四价HPV重组疫苗在中国9–26岁女性中的免疫原性与安全性，比较9–14岁2剂程序与9–19岁、20–26岁3剂程序，登记入组1347例，状态为已完成，但尚无结果公开。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅提供注册信息与概要，无主要终点定义与结果数据，无法判断2剂与3剂程序的免疫原性比较结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "研究设计（2剂vs 3剂免疫原性比较）具潜在注册与公共卫生意义，但在结果未公开、方案细节缺失时，无法形成可评估的循证价值判断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若结果显示9–14岁2剂程序非劣于3剂程序，将支持减少接种剂次的证据；但当前登记无结果，增量尚不能确认。",
+"key_points": [
+"III期研究，入组1347例，比较2剂与3剂程序，状态已完成但无结果公开",
+"目标人群为中国9–26岁女性，聚焦免疫原性与安全性",
+"尚无主要终点定义与统计比较结果"
+],
+"limitations": [
+"未公开结果，无主要终点与统计假设信息",
+"免疫原性替代终点不能直接外推至宫颈病变与生殖器疣保护效力",
+"登记摘要中人群年龄范围（9–19岁与9–26岁）表述不完全一致"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅有注册概要，缺乏随机化、盲法、免疫原性终点与非劣效界值等细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据公开，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "结果未知，无法判断对接种程序或指南的潜在影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "需待2剂vs 3剂免疫原性比较结果公布后，与既有四价HPV疫苗证据对照方可判断增量。"
+},
+"applicability": {
+"score": null,
+"reason": "人群限中国女性且年龄范围表述不一致，适用性暂无法确定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与免疫原性数据，无法进行获益-风险权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:22:28Z"
+}
+},
+"ceceb480408c": {
+"hash": "9eac2b0fa50d30f7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估9价HPV重组疫苗（汉逊酵母）在中国20-45岁健康女性中的效力、免疫原性与安全性（III期）",
+"summary_zh": "这是一项登记于ClinicalTrials.gov的III期随机对照研究，计划纳入8000名20-45岁中国女性，评价由上海博沃生物（Shanghai Bovax）采用汉逊酵母表达的9价HPV重组疫苗（覆盖6、11、16、18、31、33、45、52、58型）。对照组为已上市的GARDASIL®，目标条件包括宫颈癌、外阴癌、阴道癌及CIN1/2/3。该登记目前仅有方案描述，无结果数据，属于证据尚未产生的条目。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有注册信息，has_results=false，primary_outcomes 字段为空，无任何疗效或免疫原性数据，因此无法对疫苗效力或安全性作出结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "尚无结果发布，注册信息本身不提供可评估的效应量或安全性数据，对现有标准实践不构成证据支持；仅提示未来可能产生证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "注册登记本身不新增循证证据；新冠疫苗的国产9价HPV疫苗在20-45岁女性的效力数据目前尚未产出。",
+"key_points": [
+"III期、8000例、20-45岁中国女性，对照组为GARDASIL®",
+"国产汉逊酵母表达的9价HPV疫苗，覆盖9个型别",
+"登记处于Active Not Recruiting，尚无结果"
+],
+"limitations": [
+"仅有注册信息，无结果，未列出主要终点",
+"随机化、盲法、终点定义（如CIN2+或持续感染）等关键方法学细节不可见",
+"登记状态不代表疗效或安全性结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "登记显示为III期、大样本、以已上市9价疫苗为阳性对照，具备基本方法学基础；但随机化、盲法、终点判定与统计假设未在材料中列出。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效数据，无法判断对临床实践的实际影响；仅从设计看属于上市前验证性研究。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "国产9价HPV疫苗在中国20-45岁女性中的效力数据有潜在增量价值，但尚待结果证实，目前对既有证据无增量。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为中国20-45岁女性，与国内接种人群直接相关，若获批适用性较好。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:22:47Z"
+}
+},
+"cebcb2572f44": {
+"hash": "2b99b1d10b72af7b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "9价HPV疫苗在中国男性中的效力、免疫原性与安全性III期研究",
+"summary_zh": "该III期安慰剂对照研究计划纳入9000名18-45岁中国男性，评价汉逊酵母表达的9价HPV重组疫苗（6/11/16/18/31/33/45/52/58型）的效力、免疫原性与安全性。研究主要假设是该疫苗相较安慰剂可降低疫苗型别相关尖锐湿疣的发生率，目标条件还包括阴茎癌、肛门癌及PIN1-3。当前仅有注册信息，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册登记，无结果数据，主要终点字段为空，无法判断效力与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "尚无任何结果公布，不构成可评估的新证据；因中国目前无获批的男性HPV疫苗适应证，其未来潜在价值较高，但目前仍属证据空白。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "登记本身不产生证据；男性HPV疫苗在中国人群的数据尚待研究完成。",
+"key_points": [
+"III期、安慰剂对照、9000例18-45岁中国男性",
+"主要假设为降低疫苗型别相关尖锐湿疣发生率",
+"处于Active Not Recruiting，无结果"
+],
+"limitations": [
+"无结果数据，主要终点未在材料中列出",
+"随机化、盲法、终点判定标准等细节不可见",
+"登记状态不能解读为疗效或安全性结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "III期、大样本、安慰剂对照、设硬终点（尖锐湿疣），设计层次较好；但方法学细节在注册材料中缺失。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断实际临床影响；若阳性可能支持男性适应证扩展。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "中国男性HPV疫苗适应证尚属空白，该研究如产出结果将填补人群证据缺口，但当前无增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群为中国18-45岁男性，适用性较好；但男性接种政策与可及性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:22:47Z"
+}
+},
+"ce951ab297bb": {
+"hash": "eba8d8560f8aa62a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Enicepatide用于超重/肥胖合并心血管疾病人群的III期心血管结局研究",
+"summary_zh": "罗氏登记的III期研究计划纳入8200名超重或肥胖且已确诊心血管疾病的成人（含或不含2型糖尿病），评价GLP-1/GIP双受体激动剂enicepatide对比安慰剂降低主要不良心血管事件（MACE）风险的有效性与安全性。目前处于招募状态，未公布任何结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息与目的陈述，无主要终点具体定义、随访时长或任何结果数据，无法判断对MACE的影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "尚无结果，登记不能作为疗效或安全性证据；鉴于MACE硬终点与8000例以上样本量，一旦完成可能有较高潜在价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "招募阶段，无数据产出；目前不改变任何既有证据格局。",
+"key_points": [
+"III期、8200例、安慰剂对照，人群为超重/肥胖合并已确诊CVD（含或不含T2DM）",
+"干预药为GLP-1/GIP双受体激动剂enicepatide，主要目标为降低MACE风险",
+"处于Recruiting，无结果公布"
+],
+"limitations": [
+"无结果数据，MACE定义、随访时长与统计假设未列出",
+"无安全性/耐受性信息，无法比较同类药物已知胃肠道不良反应外的风险",
+"注册状态仅为研究计划，不构成疗效或指南推荐依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "III期、大样本、安慰剂对照、以硬终点MACE为目标，设计层次较高；但细节（盲法、事件驱动样本量假设）在材料中不可见。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无数据，无法判断实际临床影响；若阳性则可能影响肥胖/CVD合并人群的治疗选择。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "GLP-1/GIP双激动剂在CVD二级预防的结局数据具潜在增量，但同类药物CVOT证据已存在，需结果才能确定增量大小。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群为超重/肥胖合并确诊CVD，与国内外心血管高危人群相符；但不含无CVD人群，外推有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:22:47Z"
+}
+},
+"ce47ad563301": {
+"hash": "4dbc5adbadad427a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Sacituzumab Tirumotecan（Sac-TMT，MK-2870）单药及联合帕博利珠单抗治疗三阴性乳腺癌的III期研究（MK-2870-011/TroFuse-011）",
+"summary_zh": "该注册研究为III期、计划入组1000例三阴性乳腺癌患者，比较Sac-TMT单药或联合Pembrolizumab与化疗的总生存期和无进展生存期。目前状态为招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅见注册信息，无结果或统计分析，无法判断疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "研究设计具潜在临床意义，但当前无结果，不能形成循证结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果数据，当前不构成新增循证证据；需待完整结果。",
+"key_points": [
+"III期、计划入组1000例TNBC、招募中",
+"Sac-TMT单药或联合Pembrolizumab对比化疗",
+"主要目标为总生存期和无进展生存期"
+],
+"limitations": [
+"无结果数据",
+"注册摘要未说明随机化、盲法、PD-L1分层及统计假设",
+"不能将注册状态解读为疗效或安全性结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供随机化、盲法、分层因素与统计分析细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效数据，无法判断对TNBC实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无数据，无法判断相较现有TNBC治疗证据的增量。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为TNBC、样本量1000例，对照为化疗，潜在适用性较好但无结果验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或安全性结果，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:23:19Z"
+}
+},
+"ce469bf3d483": {
+"hash": "6d76de863d18ba52",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Sacituzumab Tirumotecan（MK-2870）单药及联合帕博利珠单抗对比研究者选择治疗HR+/HER2-不可切除局部晚期或转移性乳腺癌的III期研究（MK-2870-010）",
+"summary_zh": "这是一项III期注册研究，计划入组1320例HR+/HER2-不可切除局部晚期或转移性乳腺癌患者，比较Sac-TMT单药或联合Pembrolizumab与研究者选择治疗。主要假设为经BICR评估的PFS在全人群及PD-L1 CPS≥1人群中优于对照。目前为活跃但不招募，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息与主要假设，无结果数据，无法判断疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "III期大样本、终点与对照设计较明确，但无结果，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "当前无结果，不构成新增循证证据；需待研究结果发表。",
+"key_points": [
+"III期、计划入组1320例、活跃但不招募",
+"比较Sac-TMT单药或联合Pembrolizumab与研究者选择治疗",
+"主要终点为BICR评估的PFS，含全人群及PD-L1 CPS≥1人群"
+],
+"limitations": [
+"无结果数据",
+"注册摘要未提供盲法、分层、交叉治疗及安全性细节",
+"注册信息不能替代同行评议全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供随机化、盲法、分层与统计分析细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无PFS/OS或安全性结果，无法判断实践影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无数据，无法判断相较现有HR+/HER2-乳腺癌治疗证据的增量。"
+},
+"applicability": {
+"score": 62.0,
+"reason": "目标人群为HR+/HER2-晚期乳腺癌、样本量1320例、对照为研究者选择治疗，潜在适用性较好但无结果验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或安全性结果，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:23:19Z"
+}
+},
+"ce2d412d343d": {
+"hash": "a9c982f25d36cbc0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估Balcinrenone/Dapagliflozin对心力衰竭伴肾功能不全患者影响的研究",
+"summary_zh": "这是一项III期、国际多中心、随机、双盲、双模拟、阳性对照、事件驱动研究，计划入组4020例近期发生心衰事件且伴肾功能不全的慢性心衰患者。研究比较Balcinrenone/Dapagliflozin与Dapagliflozin在标准治疗基础上对心血管死亡和心衰事件的影响。目前为活跃但不招募，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅见注册信息，无事件数或疗效结果，无法判断对心血管死亡和心衰事件的影响。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "设计描述较完整、样本量大，具潜在高循证价值，但当前无结果，不能形成结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果数据，当前不构成新增循证证据；需待完整结果。",
+"key_points": [
+"III期、随机双盲双模拟阳性对照、计划入组4020例",
+"人群为近期心衰事件且伴肾功能不全的慢性心衰患者",
+"主要比较Balcinrenone/Dapagliflozin与Dapagliflozin对CV死亡和心衰事件的影响"
+],
+"limitations": [
+"无结果数据",
+"注册摘要未提供主要终点事件数、随访时长、统计假设与安全性信息",
+"注册信息不能替代同行评议全文或监管结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "注册摘要明确为随机、双盲、双模拟、阳性对照、事件驱动III期研究，方法学框架较清晰，但缺具体统计与实施细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无CV死亡或心衰事件结果，无法判断对实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无数据，无法判断相较Dapagliflozin标准治疗的增量价值。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "人群为近期心衰事件伴肾功能不全的慢性心衰患者、样本量4020例，阳性对照贴近标准治疗，潜在适用性较好。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或安全性结果，无法评估联合方案的获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:23:19Z"
+}
+},
+"ce2c7884d985": {
+"hash": "bb57812cc1cae617",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "vYF 儿童黄热病疫苗 III 期对照研究（安全性与免疫原性）",
+"summary_zh": "Sanofi 注册的一项 III 期随机对照研究，计划入组约 2440 名 9 月龄至 5 岁儿童，比较在研黄热病疫苗 vYF 与已上市 Stamaril、YF-VAX 的安全性及免疫原性，并评估 11–15 月龄婴儿与麻腮风（MMR）疫苗同时接种，以及第 3 年部分受试者的加强针应答。登记状态为 Active Not Recruiting，尚无结果发布。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有 ClinicalTrials.gov 注册信息，has_results=false，主要终点字段为空，无法判断疗效/免疫原性优劣或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "III 期随机、阳性对照（两种已上市疫苗）设计本身具潜在价值，但当前条目仅为注册记录、无任何结果数据，按锚点归为信息不足。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "vYF 若在免疫原性/安全性上非劣于已上市黄热病疫苗则属增量证据，但结果尚未产出，目前不构成新增循证证据。",
+"key_points": [
+"9 月龄–5 岁儿童，vYF:Stamaril:YF-VAX = 2:1:1 随机分组，计划约 2440 人",
+"另设 11–15 月龄组评估 vYF 与 MMR 同时接种",
+"第 3 年对 120 名 9–24 月龄受试者开展加强针亚组评估"
+],
+"limitations": [
+"无结果数据，主要终点未在注册信息中列出",
+"同时接种组样本量与评价时点等关键方法细节未在摘要可见",
+"注册信息不等于同行评议完整报告，不能据此形成用药结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "注册信息显示 III 期随机、阳性对照设计，但主要终点、盲法与统计分析计划未呈现，仅能给予较低的方法学评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估效应量或确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "结果未知，对儿童黄热病免疫策略的影响无法判断。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无数据判断相对现有 Stamaril/YF-VAX 的增量价值。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "目标人群为 9 月龄–5 岁儿童，可外推范围明确但需依赖尚不可得的结果；仅部分国家使用 YF-VAX/Stamaril，适用性受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "安全性数据未报告，无法权衡获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:23:32Z"
+}
+},
+"ce24476d0486": {
+"hash": "4f102af790f569ea",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "替奈普酶用于发病超过 4.5 小时（含醒后卒中）急性缺血性卒中的 III 期研究",
+"summary_zh": "Boehringer Ingelheim 注册的 III 期随机研究，计划入组 1325 例发病或最后正常时间超过 4.5 小时、影像提示存在可挽救脑组织且不计划行取栓的急性缺血性卒中成人，比较静脉替奈普酶与标准内科治疗。登记状态为 Recruiting，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅注册信息，未发布结果；主要终点字段为空，无法判断替奈普酶在晚时间窗的疗效与出血风险。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "该问题（4.5 小时以上、含醒后卒中的静脉溶栓）具有潜在改写实践的价值，但当前条目无任何结果，无法作为证据使用。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若结果为阳性，将补充晚时间窗溶栓证据；目前只是待完成的试验注册，尚未新增循证证据。",
+"key_points": [
+"入组标准包含最后正常时间 >4.5 小时、存在可挽救脑组织、不计划机械取栓",
+"随机 1:1 静脉替奈普酶 vs 标准内科治疗，随访约 3 个月",
+"计划入组 1325 人，目前 Recruiting"
+],
+"limitations": [
+"无结果数据，主要终点（如功能结局、症状性颅内出血）未列出",
+"影像筛选标准、替奈普酶剂量等关键方案细节未在摘要呈现",
+"注册信息不能替代同行评议的完整结果报告"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "注册摘要显示随机对照、III 期设计，但终点定义、盲法与统计假设不可见，方法学质量仅能低分估计。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果，无法评估确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "若阳性可能影响晚时间窗再灌注策略，但结果未知，无法判断影响大小。"
+},
+"incremental_value": {
+"score": null,
+"reason": "相对 EXTEND 等晚时间窗溶栓证据的增量需依赖结果。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "人群限定为不取栓、影像筛选阳性的晚时间窗患者，适用性较窄且需影像条件支持。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无出血与疗效数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:23:32Z"
+}
+},
+"ce0ef2bb9cfa": {
+"hash": "5fd487762cb8a637",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "含 Matrix-M 佐剂的高剂量流感灭活疫苗与 SARS-CoV-2 重组刺突蛋白疫苗联合接种 III 期研究（≥60 岁）",
+"summary_zh": "Sanofi 注册的 III 期研究，计划入组 6000 名 60 岁及以上成人，评估佐剂新冠疫苗 NVXC19 与高剂量流感灭活疫苗 IIV-HD 联合接种，对比两者分别单独接种及安慰剂对照的安全性、免疫原性。参与者每人于第 1 天分别在两侧三角肌各接种 1 针，随访约 12 个月；状态为 Recruiting，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅见注册记录且无结果；主要免疫原性与安全性终点未列出，无法判断联合接种是否达到非劣效/优效。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "设计规模大、含安慰剂对照与观察者盲法，具潜在价值，但当前无任何数据产出，按锚点属信息不足。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "联合接种的免疫原性/反应原性数据若公布可补充老年人群证据，但目前无结果，不构成新增证据。",
+"key_points": [
+"≥60 岁成人，计划 6000 人，四臂：联合、IIV-HD 单用、NVXC19 单用、安慰剂",
+"双三角肌各 1 针以维持观察者盲法",
+"随访约 12 个月，评估安全性与免疫原性"
+],
+"limitations": [
+"无结果数据，主要终点未列出",
+"未说明联合接种的免疫原性非劣效界值与判定标准",
+"企业注册记录不能替代完整同行评议结果"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "注册信息显示随机、含安慰剂对照并采用观察者盲法以控制注射次数偏倚，但终点定义与统计分析细节不可见。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "是否影响老年人群联合接种推荐取决于未公布结果。"
+},
+"incremental_value": {
+"score": null,
+"reason": "与现有分开接种实践相比的增量无法判断。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "人群为 60 岁以上成人，适用范围广，但 NVXC19 的地区上市状态与疫苗株匹配影响外推。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "反应原性与安全性数据缺失，无法权衡联合接种的获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:23:32Z"
 }
 }
 }
