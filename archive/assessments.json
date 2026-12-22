@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T00:00:40Z",
+"updated_at": "2026-12-22T00:10:37Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -34766,6 +34766,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T00:00:40Z"
+}
+},
+"ce9b1646d204": {
+"hash": "2a10e3faea4edd89",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "信达生物宣布 NMPA 受理 SINTBILO®（托莱西单抗）用于高脂血症一线单药治疗的新适应证申请",
+"summary_zh": "PR Newswire 转发企业公告：NMPA 已受理 SINTBILO® 用于高脂血症一线单药治疗的新适应证上市申请。该文仅说明监管受理状态，未披露支持该申请的试验设计、人群基线或疗效安全性数据。受理并不等于批准，也不能据此判断临床获益。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为监管受理（acceptance）公告，非批准、非说明书变更，且摘要内容被截断，无任何疗效/安全性结果或推荐措辞。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "企业新闻稿属于二手线索，不构成新增循证证据；缺少原始研究数据与同行评议全文，信息量不足以支撑任何临床或指南层面的判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "注册申报受理是监管流程节点，并未报告新的试验结果，相对既有 PCSK9 抑制剂及他汀类标准治疗证据无增量。",
+"key_points": [
+"NMPA 受理 SINTBILO®（PCSK9 单抗）高脂血症一线单药治疗的新适应证申请",
+"未披露支撑性研究的样本、终点、降脂幅度或安全性数据",
+"受理≠批准，尚无该适应证获批与价格/可及性信息"
+],
+"limitations": [
+"信息源为企业公告经通讯社转发，非同行评议研究",
+"摘要被截断，无法获取适应证范围、给药方案与数据来源",
+"未引用关键注册研究结果，不能作为处方或指南依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿未提供任何研究设计、对照或统计方法信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "仅监管受理，尚未改变获批适应证与现有降脂治疗路径"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "无新数据披露，相对既有 PCSK9 抑制剂证据无增量"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群定义、剂量与联合/单药条件未在材料中说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效与安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T00:10:37Z"
+}
+},
+"cece92ab7f0a": {
+"hash": "6df53fe179150e7a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "《柳叶刀·风湿病学》评论：妊娠期是否应继续使用 TNF 抑制剂",
+"summary_zh": "该文为评论（Comment），指出炎症性关节炎育龄女性在妊娠前后疾病控制影响母胎结局，但临床常一经确认妊娠即停用 TNF 抑制剂。作者强调支持或反对该做法的证据长期稀缺，主要因妊娠人群难以开展随机对照试验。属背景与观点性论述，未提供原始数据或明确推荐。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘录为问题背景与证据空白陈述，未给出明确立场、推荐强度或量化结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "评论/观点文章本身不产生原始数据，其循证价值依赖于所评论的同期刊原始研究；作为独立条目不足以支撑实践改变。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "评论仅综述既有认识与证据缺口，未报告新的人群数据。",
+"key_points": [
+"炎症性关节炎在育龄女性常见，妊娠前后疾病控制影响母胎结局",
+"临床常因二、三孕期胎盘转运与婴儿感染顾虑而妊娠确诊后停用 TNF 抑制剂",
+"作者指出该做法缺乏充分证据，且妊娠人群 RCT 难以实施"
+],
+"limitations": [
+"为评论性文章，非系统评价或原始研究",
+"摘要片段无引用证据的量化综合（如汇总 OR/RR）",
+"未给出具体药物、停药孕周或分层建议"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "评论文章无预设研究方法学（检索策略、偏倚评估均未描述）"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "观点性论述，未被材料支撑其结论的证据强度可评估"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "仅提出问题与证据缺口，不提供可执行改变实践的方案"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "为同期原始研究提供背景框架，本身无新增数据"
+},
+"applicability": {
+"score": null,
+"reason": "未限定具体疾病亚型、TNF 抑制剂种类或孕周策略"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未作获益与风险的定量权衡"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T00:10:37Z"
+}
+},
+"ce27c5868f3e": {
+"hash": "a57165f6095e4c08",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "法国全国性模拟目标试验：炎症性关节炎女性确认妊娠后继续与停用 TNF 抑制剂的妊娠、母体及婴儿结局",
+"summary_zh": "该研究采用全国数据库进行模拟目标试验（emulated target trial），比较炎症性关节炎女性在确认妊娠后继续与停用 TNF 抑制剂的结局。结果显示：继续用药未增加不良妊娠结局或婴儿不良结局；在脊柱关节炎亚组中继续用药者糖皮质激素使用更少，母体感染相关住院风险也更低，但作者提示该感染结果事件数少、可能存在残余混杂，需谨慎解读。摘要未给出效应量与置信区间。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究方向性结论明确（继续用药未见妊娠与婴儿不良结局增加，并有糖皮质激素用量与感染的次要获益信号），但摘要未提供效应量、置信区间与绝对风险，且作者已自限感染结果的解读。",
+"evidence_value_level": "high",
+"evidence_value_score": 74,
+"evidence_value_reason_zh": "针对妊娠人群无法行 RCT 的关键临床问题，采用全国性、模拟目标试验设计提供较强观察性证据，可能支持指南对“妊娠确认后继续 TNF 抑制剂”的措辞更新；但因观察性设计、残余混杂与摘要缺少效应量，未达改变标准的最高等级。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "直接回应了“妊娠确认后是否必须停药”这一长期证据空白，提供了以继续用药为新策略对照的全国性人群比较数据，属新增循证信息。",
+"key_points": [
+"全国性数据库模拟目标试验：确认妊娠后继续 vs 停用 TNF 抑制剂",
+"继续用药未见妊娠/婴儿不良结局风险升高",
+"脊柱关节炎亚组继续用药者糖皮质激素使用更少，母体感染相关住院风险更低（事件数少，需谨慎）"
+],
+"limitations": [
+"观察性模拟目标试验，存在残余混杂与适应证偏倚（如病情较重者更倾向继续用药）",
+"摘要未报告样本量、效应量（OR/HR）与置信区间，无法评估效应精度",
+"感染相关住院事件数少，亚组结论不稳定；且未提供具体 TNF 抑制剂与停药孕周的分层信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "全国性人群数据库+模拟目标试验设计可减少永生时间偏倚与适应证错分，但本质为观察性、依赖处方/住院编码，调整不完全"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "方向一致且效应量级保守，但摘要缺效应量与区间，残余混杂使确定性只能达中等"
+},
+"clinical_impact": {
+"score": 76.0,
+"reason": "若能复现，可支持妊娠确认后继续 TNF 抑制剂、减少糖皮质激素暴露，直接影响风湿科与产科处理流程"
+},
+"incremental_value": {
+"score": 80.0,
+"reason": "填补妊娠人群随机试验不可行情形的证据空白，优于既往小样本登记数据或专家意见"
+},
+"applicability": {
+"score": 72.0,
+"reason": "法国全国人群可外推至类似医疗体系的炎症性关节炎育龄女性，但具体药物种类、孕周与剂量细节未披露"
+},
+"benefit_risk": {
+"score": 70.0,
+"reason": "继续用药未见妊娠/婴儿风险增加且可能减少激素与感染住院，但二、三孕期胎盘转运与婴儿感染风险的长期安全性仍需监测数据补充"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T00:10:37Z"
 }
 }
 }
