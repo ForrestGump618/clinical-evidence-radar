@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T12:10:18Z",
+ "updated_at": "2026-12-22T12:20:15Z",
  "items": {
+  "ce288a2891c5": {
+   "title": "AstraZeneca, MacroGenics abandon PD-1xCTLA-4 bispecifics",
+   "title_zh": "AstraZeneca 与 MacroGenics 终止 PD-1×CTLA-4 双特异性抗体项目开发",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-22T12:13:21Z",
+   "first_seen_at": "2026-12-22T12:20:15Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/astrazeneca-macrogenics-abandon-pd-1xctla-4-bispecifics/",
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cee8ae7d54a9": {
    "title": "Gilead's CAR-T approval sets up battle with Carvykti in multiple myeloma",
    "title_zh": "Gilead的CAR-T（anito-cel）获批，将在多发性骨髓瘤领域与Carvykti正面竞争",

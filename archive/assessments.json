@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T12:10:38Z",
+"updated_at": "2026-12-22T12:20:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -36251,6 +36251,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T12:10:38Z"
+}
+},
+"ce288a2891c5": {
+"hash": "0f9b1d80178676dd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AstraZeneca 与 MacroGenics 终止 PD-1×CTLA-4 双特异性抗体项目开发",
+"summary_zh": "Endpoints News 报道称，AstraZeneca 与 MacroGenics 分别终止各自用于肿瘤的 PD-1×CTLA-4 双特异性抗体开发，其中 AstraZeneca 停止 volrustomig 的进一步推进。该报道仅为企业研发决策层面的二手资讯，未提供任何试验设计、样本量、疗效或安全性数据，也未说明终止所依据的具体数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "信息仅为 truncated 摘要（\"dropping volrustomig based ...\" 被截断），仅明确\"终止开发\"这一企业决策，未给出终止原因、涉及的具体适应症/试验、是否因无效性或安全性信号，因此对临床实践的含义不清晰。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属产业新闻/企业公告转述，无原始试验数据、无对照组、无统计结果与安全性信息，不构成可用于评估疗效或风险的循证证据；仅可作为领域研发动向的线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该项目终止前未曾因本报道产生新的临床结局数据；终止公告本身不提供相对于既往证据的新疗效/安全性证据，也不改变现有标准治疗或指南推荐。",
+"key_points": [
+"AstraZeneca 与 MacroGenics 分别终止 PD-1×CTLA-4 双特异性抗体的肿瘤开发项目，涉及 volrustomig。",
+"报道未给出终止的具体原因（疗效不足、安全性信号或战略/商业考量均有可能），也无试验数据支撑。",
+"该事件仅反映研发管线变化，不能据此推断整个 PD-1×CTLA-4 双抗类别的疗效或安全性结论。"
+],
+"limitations": [
+"仅有企业公告式报道且摘要被截断，缺少适应症、试验分期、注册号及任何量化结果。",
+"无同行评议全文或监管文件支持，未经独立数据验证。",
+"终止决定可能受商业与研发策略影响，不能直接等同于药物无效或安全的循证结论。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻报道未涉及研究设计，无可评估的方法学要素（无对照、无样本、无终点）。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "仅为企业研发决策的事实陈述，来源单一且摘要截断，对任何临床问题均无确定性支持。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "不改变当前临床处方或指南；仅在学科研管线层面提示该类双抗开发受挫，且对在研同类分子无明确可推广含义。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "相较既往已发表的 PD-1×CTLA-4 双抗临床数据，本报道未新增任何疗效或安全性证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群、瘤种或治疗线数，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与不良事件数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T12:20:27Z"
 }
 }
 }
