@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T15:34:12Z",
+"updated_at": "2026-12-22T15:41:09Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -39164,6 +39164,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T15:34:12Z"
+}
+},
+"ce2b6065290d": {
+"hash": "f58c0f31596434df",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Gilead收购Tentarix一款在研药物，Formation Bio再达成一项授权交易",
+"summary_zh": "Gilead Sciences以8000万美元从圣地亚哥小型生物技术公司Tentarix Biotherapeutics收购一款处于临床前阶段的蛋白类治疗药物；同期Formation Bio也宣布了另一项授权合作。该报道属于产业交易资讯，仅涉及管线布局与商业条款，未披露任何临床前或临床疗效、安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道仅说明交易金额、交易双方及资产处于临床前阶段，未给出靶点、适应证、研究设计或任何疗效/安全性结果，无法判断其临床结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "仅为产业并购/授权新闻，资产处于临床前阶段，无同行评议数据、无监管批准信息，也未提供原始试验结果，不构成可评估的循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "交易本身不产生新的疗效或安全性证据；相对于现有标准治疗与既往证据，未新增任何可用于临床决策的循证信息。",
+"key_points": [
+"Gilead以8000万美元收购Tentarix一款临床前蛋白类治疗药物",
+"Formation Bio同期宣布另一项授权交易，属管线扩张行为",
+"报道未披露靶点、适应证及任何研究数据"
+],
+"limitations": [
+"仅为二手产业资讯（Endpoints News报道），非原始研究或监管文件",
+"资产处于临床前阶段，距临床证据与指南推荐尚远",
+"未提供任何方法学、样本量或结局数据，无法评估临床价值"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本或统计方法可供评估，报道未涉及任何试验。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "临床前资产收购对当前临床实践几乎无直接影响，仅反映企业中长期管线布局。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相对既有治疗证据无增量，仅是商业交易信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露适应证、人群或给药方案，适用人群无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:41:09Z"
 }
 }
 }
