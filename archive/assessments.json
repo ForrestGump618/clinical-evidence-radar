@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T17:20:39Z",
+"updated_at": "2026-12-22T17:32:13Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -39823,6 +39823,501 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T17:20:39Z"
+}
+},
+"ce3473610151": {
+"hash": "1848f031fa89ac69",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Vertex 肌营养不良症新药在华尔街反响不一",
+"summary_zh": "BioPharma Dive 报道称，分析师在解读 Vertex 强直性肌营养不良 1 型（DM1）疗法的早期阶段数据后对该药前景看法分歧，同时指出该领域竞争者众多。报道未披露具体疗效或安全性数值、样本量或研究设计。属于产业与资本市场视角的二手解读，而非同行评议的试验报告。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“分析师看法分歧”的定性描述，无具体终点结果、效应量、样本量或统计信息，无法判断疗效与安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "该材料是媒体对早期数据的市场评论，未提供可核查的原始结果，既无研究设计细节也无安全性数据，不能作为循证判断依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未呈现新数据本身，仅转述分析师对早期阶段资产的反应；不构成相对于现有 DM1 治疗的疗效或安全性新证据。",
+"key_points": [
+"Vertex 的 DM1 早期数据引发华尔街分歧，但报道未列出任何具体结果",
+"该领域存在多家竞争者，市场竞争格局被重点讨论",
+"信息属于媒体二手解读，未经完整同行评议数据验证"
+],
+"limitations": [
+"缺少疗效、安全性、样本量与研究设计等可核查数据",
+"早期阶段数据样本通常很小，难以外推至临床实践",
+"未说明数据来源（会议摘要、新闻稿抑或完整报告）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "报道未描述任何研究设计、对照设置或分析方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无终点数据、置信区间或统计学结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "仍处早期研发阶段且结论未定，短期内对 DM1 临床实践几无影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "未提供可引用的新数据，相较既有 DM1 证据无实质增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明研究人群、入排标准或给药方案，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "完全缺少安全性/耐受性信息，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:31:50Z"
+}
+},
+"cedf6ada5d3b": {
+"hash": "e694ae50b82045cb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT：CDC 再次发布消除麻疹计划，但称需数年",
+"summary_zh": "美国 CDC 发布再次消除麻疹的计划，围绕防范与暴发应对、社区参与与重建信任、重建人群免疫、疾病监测与特征分析、全球预防与控制五大支柱展开。CDC 主任 Erica Schwartz 表示，遏制传播并恢复消除状态可能需 3 至 7 年。全文需 STAT+ 订阅，摘要中未给出具体病例数、疫苗覆盖率目标或时间节点指标。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "计划的五大支柱与 3 至 7 年的时间预期表述明确，但缺少可量化目标、资源投入与评价指标，政策落地路径仍不清晰。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "这是公共卫生政策与实施计划报道，不是研究性证据；麻疹疫苗与消除策略已有成熟证据基础，本材料未新增疗效数据，且属新闻而非同行评议文件。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为机构计划与官员表态，未提供新的疫苗效力、免疫策略或干预效果数据；相对既有麻疹防控证据无增量。",
+"key_points": [
+"CDC 提出五大支柱的麻疹消除计划",
+"官方估计需 3 至 7 年恢复消除状态",
+"报道属政策新闻，未提供量化目标或评价指标"
+],
+"limitations": [
+"实时新闻与付费墙截断，缺少完整计划文本与具体指标",
+"无研究设计、数据来源或效果评估方法",
+"政策承诺不等同于干预有效性证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或数据收集方法描述，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅机构表态与时间估计，无数据支撑，确定性低。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "若落实可影响人群免疫与暴发应对，但属于公共卫生政策层面，个体临床决策影响间接。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "重申既有麻疹防控支柱，未提供新的有效性或实施性证据。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "针对美国公共卫生体系，其他国家或地区的可迁移性有限，且缺少资源与执行细节。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未涉及具体干预的安全性、不良事件或风险权衡数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:31:50Z"
+}
+},
+"ce4b6baf0aa9": {
+"hash": "829345c0c45e76f0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT：金钱、准入与权力——MEHA 峰会侧记",
+"summary_zh": "这是 STAT 政策通讯《D.C. Diagnosis》的网页版，主要描述 MEHA 研究所在特朗普国际高尔夫俱乐部举办峰会的人物与花絮，以及订阅提示。全文被付费墙截断，未见任何研究数据、政策分析结论或临床信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "内容为通讯导语与会议花絮，无可提取的科学或政策结论，无法形成明确判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属新闻通讯/评论性内容，无研究设计、人群或结果数据，证据价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告任何试验、政策评估或监管决定，不构成新增循证证据。",
+"key_points": [
+"内容为政策通讯的导语与现场花絮",
+"未包含研究数据或政策评估结果",
+"全文受付费墙限制"
+],
+"limitations": [
+"无任何研究或政策分析内容",
+"不具备可核查的循证信息",
+"与临床实践和指南制定无直接关联"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究或分析方法描述。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无可评估的证据体，确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "与临床决策或诊疗标准无直接关联。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "属新闻评论，对任何临床或政策证据均无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及具体人群或干预，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:31:50Z"
+}
+},
+"ce7b0572cca0": {
+"hash": "85c49a08e27e73fa",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Carr-Hill 公式与全科医生经费：评估建议进行重大改革",
+"summary_zh": "BMJ 报道，一项受英国卫生与社会保障部委托、由曼彻斯特大学与约克大学研究者完成的 Carr-Hill 公式评估建议大幅改革英格兰全科诊所的核心经费分配。建议逐步转向“条件加权人头费模型”，将拨款与患者测得的健康需求及需求是否被满足挂钩，并更好体现社会经济剥夺、多病共存与健康不平等。报告称现行模型已过时，主张分阶段、渐进式过渡并与 NHS 关于健康不平等和疾病预防的优先事项对齐。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "改革方向与模型名称明确，但摘要未给出定量效应（如经费重分配幅度、对可及性或结局的预计影响）与实施时间表，结论明确性受限。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "属卫生服务与筹资政策评估建议，非临床疗效研究；虽为政府委托的学术评估且方向明确，但摘要未呈现方法学细节与量化结果，且建议尚未实施，对临床实践证据体系贡献有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "本材料提供的是资金分配公式的政策改革建议，不涉及诊疗干预的疗效/安全性，未相对现有标准治疗新增临床证据；其政策证据价值需待完整报告与实施评估验证。",
+"key_points": [
+"评估建议以“条件加权人头费模型”替代现行 Carr-Hill 公式",
+"拨款应与测得的患者需求及需求满足情况挂钩，体现剥夺与多病共存",
+"主张分阶段过渡并对齐 NHS 健康不平等与疾病预防优先事项"
+],
+"limitations": [
+"摘要缺少方法学细节（数据来源、模型假设、模拟结果）",
+"建议尚未实施，缺乏对可及性、质量或健康结局影响的实证估计",
+"研究对象为英格兰初级保健筹资体系，外部适用性有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "为政府委托、两所大学完成的评估，但摘要未呈现数据来源、建模方法与敏感性分析。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "方向性推荐明确，但缺量化结果与不确定性评估，确定性受限。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "通过经费分配可能间接影响全科服务供给与健康不平等，但非直接诊疗证据，且影响需数年显现。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "对英格兰全科筹资政策有更新价值（长期等待的评估），但对临床标准治疗证据无增量。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "高度依赖英格兰 NHS 制度背景，其他卫生体系难以直接套用。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供改革可能带来的收益与风险（如过渡期经费波动）量化信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:31:50Z"
+}
+},
+"ce8ff86badf9": {
+"hash": "e019914716f935dd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "高亲和力抑制剂抑制人NTCP的机制",
+"summary_zh": "Nature Communications 刊文报道，一种高亲和力选择性小分子抑制剂可将牛磺胆酸钠共转运蛋白（NTCP）锁定于内向开放构象，从而同时阻断胆汁酸转运和HBV/HDV病毒结合。属结构生物学/药理机制层面的临床前研究，摘要仅给出定性机制描述，未提供定量活性数据或人体结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅描述“锁定内向构象、阻断转运与病毒结合”的机制性结论，无化合物名称、亲和力/IC50数值、实验体系（细胞/类器官/动物）及任何临床终点，结论方向可读但证据细节不明。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属早期机制性研究，可能为抗HBV/HDV进入抑制剂和胆汁酸转运相关药物设计提供线索，但无临床终点、无人体数据，不构成对现有诊疗标准的直接证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在分子机制层面新增了对NTCP抑制构象的认识；但NTCP作为HBV/HDV进入受体及干预靶点已有既有证据（如bulevirtide类进入抑制剂），本文并未提供新的临床疗效或安全性证据，循证增量停留在基础科学层面。",
+"key_points": [
+"高亲和力小分子抑制剂将NTCP锁定于内向开放构象",
+"同时阻断胆汁酸转运与HBV/HDV病毒结合",
+"为靶向NTCP的药物设计提供结构机制依据"
+],
+"limitations": [
+"仅有期刊摘要，无全文方法学、定量活性与选择性数据",
+"纯临床前机制研究，无人体药代、有效性或安全性数据",
+"未与现有NTCP/病毒进入抑制剂进行头对头比较，增量有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未交代结构解析手段（冷冻电镜/晶体学）、化合物结构与实验体系，无法评分"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "单篇机制性体外研究，结论定性，缺乏定量与重复验证信息"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "目前无临床终点数据，短期不改变临床实践，仅可能影响早期药物发现"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "对NTCP抑制构象机制有新增认识，但靶点本身并非新发现，临床增量有限"
+},
+"applicability": {
+"score": 15.0,
+"reason": "未涉及人群、剂量或给药方案，适用人群完全未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或安全性数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:32:06Z"
+}
+},
+"ce8f41b241f4": {
+"hash": "26165281d2167bf8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "共包封佐剂的磷脂酰丝氨酸类脂质体鼻用mRNA疫苗平台诱导黏膜与全身免疫",
+"summary_zh": "npj Vaccines 刊出，仅提供题名，提示一种共包封佐剂的磷脂酰丝氨酸脂质体（lipidoid）鼻用mRNA疫苗平台可诱导黏膜与全身免疫应答。缺少摘要正文，无法评估抗原、动物模型、免疫原性滴度与保护效力数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名，无摘要正文、研究设计与结果，无法判断结论明确程度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "信息仅限于题名，属于临床前疫苗平台早期研究，无可核实的样本、对照与结果数据，不足以支撑任何循证判断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "鼻用mRNA疫苗与脂质载体佐剂共递送已有较多临床前文献；本文是否提供了超越既往的免疫原性或保护效力数据无从判断。",
+"key_points": [
+"鼻用mRNA疫苗平台，采用磷脂酰丝氨酸类脂质体载体",
+"佐剂与mRNA共包封，目标是同时诱导体液/细胞及黏膜免疫",
+"信息仅限题名，结果不可核实"
+],
+"limitations": [
+"无摘要正文，缺乏研究设计、样本量与数据",
+"临床前平台研究，距人体有效性与安全性证据尚远",
+"黏膜疫苗的递送效率、佐剂安全性与可规模化性未在可见信息中体现"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、对照设置与检测方法均未知"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "仅题名信息，无法评估证据确定性"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "临床前平台探索，短期无临床实践影响"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "鼻用mRNA+脂质佐剂方向已有同类探索，增量未知"
+},
+"applicability": {
+"score": null,
+"reason": "无人群或动物模型信息，适用性无法判断"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无免疫原性与安全性数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:32:06Z"
+}
+},
+"ce5db4c10e48": {
+"hash": "9ee193860bd3508e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肝细胞癌中空间分辨的氧化应激异质性与单细胞信息指导的预后分层",
+"summary_zh": "npj Precision Oncology 刊出，仅提供题名，主题为肝细胞癌（HCC）氧化应激的空间异质性，并结合单细胞信息构建预后分层。无摘要正文，无法判断队列规模、检测平台与预后模型的效能。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名，无研究设计、样本量、终点与统计结果，结论明确性无法评估。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 16,
+"evidence_value_reason_zh": "仅题名信息，属转化/生物标志物探索性研究，缺乏可核实的效能数据，无法评估其对HCC预后判断的增量价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "空间组学与单细胞衍生的HCC预后标志物已有大量报道；本文是否提供独立外部验证或优于现有分期（如BCLC）的增量信息无从判断。",
+"key_points": [
+"聚焦HCC氧化应激的空间异质性",
+"结合单细胞信息进行预后分层",
+"信息仅限题名，效能与新意不可核实"
+],
+"limitations": [
+"无摘要，队列来源、样本量与随访信息缺失",
+"预后模型通常需外部验证，可见信息中未见验证证据",
+"转化型生物标志物研究，距改变临床分层实践尚远"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，空间组学平台、单细胞数据处理与统计方法未知"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "仅题名，无法评估证据确定性或模型效能"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "若成立可辅助预后分层，但当前无数据支持实践改变"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "同类氧化应激/空间组学预后研究较多，增量不可判断"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群、分期与检测可及性信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预或临床决策相关获益风险评估数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:32:06Z"
+}
+},
+"ce5c1db62212": {
+"hash": "171268a867401c3b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "利用有创血流动力学波形的人工智能用于主动脉瓣狭窄的诊断与风险分层",
+"summary_zh": "npj Digital Medicine 刊出，仅提供题名，提示应用人工智能分析有创血流动力学波形，用于主动脉瓣狭窄的诊断与风险分层。无摘要正文，无法判断数据来源、模型算法、验证队列与诊断性能指标。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有题名，缺少研究设计、样本量、参考标准与性能数据，无法判断结论明确程度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "AI辅助诊断方向具有潜在临床意义，但当前仅有题名，缺乏可核实的诊断准确性/预后效能数据，不能作为循证依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "AI解析心导管或血流动力学波形用于瓣膜病评估已有探索性报道；本文是否提供前瞻性、多中心外部验证无从判断，故不能确认新增循证证据。",
+"key_points": [
+"AI分析有创血流动力学波形，用于主动脉瓣狭窄诊断与风险分层",
+"属数字医学/诊断算法研究，可能辅助导管室决策",
+"信息仅限题名，性能与验证情况不可核实"
+],
+"limitations": [
+"无摘要，缺乏样本量、参考标准、AUC等性能指标",
+"算法类研究需外部与前瞻验证，可见信息中未见",
+"有创血流动力学采集具侵入性，可能限制推广与普适性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，队列设计、金标准与模型验证方式未知"
+},
+"certainty_of_evidence": {
+"score": 12.0,
+"reason": "仅题名信息，无法评估诊断准确性或校准度"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "若验证充分可影响瓣膜病导管评估流程，但目前无数据支撑"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "AI+有创血流动力学方向已有早期研究，增量不可判断"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群、设备与中心信息，适用性无法判断"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性、误诊风险或临床结局数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:32:06Z"
+}
+},
+"ce00ad22a21d": {
+"hash": "2de7126db7dcea99",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "DNMT3A深度突变扫描揭示一种自组装“保护机制”",
+"summary_zh": "该研究（Nature Chemical Biology，2026-12-22在线发表）采用大规模突变定位（深度突变扫描）策略，对DNMT3A进行系统性变异功能图谱绘制。摘要称，一个与癌症相关的DNMT3A突变会解除机体限制蛋白过度自组装的“保护机制”，具体机制为某一特定位点的正电荷可阻止异常寡聚化。该发现属于基础/机制层面的分子生物学结果，未报告临床终点、患者样本结局或治疗干预效应。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出明确的方向性机制结论（特定位点正电荷可阻止异常寡聚化、癌症相关突变解除该保护机制），但仅一句话概括，缺少突变数量、定量效应值、验证实验与统计信息，故结论清晰度只能评为中等。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属基础研究（体外/分子层面的深度突变扫描），方法学本身有较大规模变异图谱价值，但与临床实践、诊疗指南或患者结局无直接关联；仅有摘要级信息，无法评估定量可靠性与外部验证，因此循证价值位于“有限/早期”区间。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对于既有关于DNMT3A突变（如血液肿瘤、克隆性造血相关位点）的既往证据，本研究以大规模突变扫描方式新增了蛋白自组装调控的机制性数据，补充了变异功能解释层面的证据；但不构成相对于现行标准治疗或指南推荐的新临床证据。",
+"key_points": [
+"采用大规模突变扫描（deep mutational scanning）系统绘制DNMT3A变异功能图谱",
+"发现一个癌症相关突变破坏限制蛋白过度自组装的“保护机制”",
+"机制提示单一位点的正电荷是防止异常寡聚化的关键决定因素"
+],
+"limitations": [
+"仅获取到一句话摘要，缺少样本/突变数目、定量结果与验证性实验细节",
+"为基础机制研究，无患者队列、临床终点或干预获益-风险数据",
+"从机制发现到临床解释（如变异致病性分类或治疗选择）尚需独立验证与功能分层研究"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "深度突变扫描属高通量、系统性的变异功能学方法，具备方法学优势，但摘要未提供文库覆盖度、重复性、定量标准与正交验证，故只能给中等评分。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "机制性结论方向明确，但仅一句摘要支撑，缺少效应量、统计与独立重复信息，确定性受限。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "未见任何临床终点、患者样本或治疗干预结果，对诊疗决策的直接影响极低。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "提供了DNMT3A变异的机制性功能注释信息，对变异意义解读和相关基础研究有增量价值，但非临床实践增量。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "适用场景主要为分子生物学、变异致病性机制研究与转化探索，而非临床人群的诊疗应用。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预措施或临床获益-风险数据，该维度无法从现有材料判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:32:13Z"
 }
 }
 }

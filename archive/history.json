@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T17:20:28Z",
+ "updated_at": "2026-12-22T17:30:42Z",
  "items": {
+  "ce3473610151": {
+   "title": "Vertex’s muscular dystrophy drug receives mixed reception on Wall Street",
+   "title_zh": "Vertex 肌营养不良症新药在华尔街反响不一",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T17:20:00Z",
+   "first_seen_at": "2026-12-22T17:30:42Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cee0564961f2": {
    "title": "FDA acting chief of staff to resign next month",
    "title_zh": "FDA代理幕僚长将于下月离职",
@@ -34,6 +50,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
+  "cedf6ada5d3b": {
+   "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+   "title_zh": "STAT：CDC 再次发布消除麻疹计划，但称需数年",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-22T17:01:52Z",
+   "first_seen_at": "2026-12-22T17:30:42Z",
+   "organization": "STAT News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles/?utm_campaign=rss",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ceacc7b1bd7f": {
    "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
    "title_zh": "BioAge达到心血管终点但股价下跌；Incyte皮肤数据表现不一",
@@ -49,6 +81,22 @@
    "evidence_value_score": 15,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce4b6baf0aa9": {
+   "title": "STAT+: Money, access, power: The MEHA summit",
+   "title_zh": "STAT：金钱、准入与权力——MEHA 峰会侧记",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T16:14:29Z",
+   "first_seen_at": "2026-12-22T17:30:42Z",
+   "organization": "STAT News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.statnews.com/2026/12/22/meha-summit-rfk-jr-congress-passes-health-bill-dc-diagnosis/?utm_campaign=rss",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ce5afb0d357a": {
    "title": "Cullinan reports neurological event in autoimmune trial, stock tumbles",
@@ -112,6 +160,22 @@
    "url": "https://endpoints.news/rhythms-10-1b-deal-spotlights-interest-in-once-blackballed-mc4r/",
    "evidence_value_score": 8,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce7b0572cca0": {
+   "title": "Carr-Hill formula and GP funding: review recommends major overhaul",
+   "title_zh": "Carr-Hill 公式与全科医生经费：评估建议进行重大改革",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-22T15:51:18Z",
+   "first_seen_at": "2026-12-22T17:30:42Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://www.bmj.com/content/395/bmj-2026-101804.short?rss=1",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "ce2b6065290d": {
@@ -1122,6 +1186,38 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "ce8ff86badf9": {
+   "title": "Mechanism of human NTCP inhibition by high-affinity inhibitor",
+   "title_zh": "高亲和力抑制剂抑制人NTCP的机制",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-22T00:00:00Z",
+   "first_seen_at": "2026-12-22T17:30:42Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41467-026-80910-0",
+   "evidence_value_score": 38,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce8f41b241f4": {
+   "title": "Phosphatidylserine lipidoid nasal mRNA vaccine platform with coencapsulated adjuvant elicits mucosal systemic immunity",
+   "title_zh": "共包封佐剂的磷脂酰丝氨酸类脂质体鼻用mRNA疫苗平台诱导黏膜与全身免疫",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-22T00:00:00Z",
+   "first_seen_at": "2026-12-22T17:30:42Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41541-026-01647-x",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ce8bf9df0f96": {
    "title": "Patient-specific ventilation multiplexing system enables safe and effective dual-patient ventilation in crisis settings",
    "title_zh": "患者特异性通气多路复用系统在危机情境下实现安全有效的双患者通气",
@@ -1218,6 +1314,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce5db4c10e48": {
+   "title": "Spatially resolved oxidative stress heterogeneity and single-cell-informed prognostic stratification in hepatocellular carcinoma",
+   "title_zh": "肝细胞癌中空间分辨的氧化应激异质性与单细胞信息指导的预后分层",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-22T00:00:00Z",
+   "first_seen_at": "2026-12-22T17:30:42Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41698-026-01837-9",
+   "evidence_value_score": 16,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ce5c9f273349": {
    "title": "Mapping the exposure of global Pandemic Sciences Research to US public funding contraction and cuts",
    "title_zh": "绘制全球大流行科学研究暴露于美国公共资金收缩与削减的图谱",
@@ -1233,6 +1345,22 @@
    "evidence_value_score": 30,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce5c1db62212": {
+   "title": "Artificial intelligence for diagnosis and risk stratification of aortic stenosis using invasive hemodynamic waveforms",
+   "title_zh": "利用有创血流动力学波形的人工智能用于主动脉瓣狭窄的诊断与风险分层",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T00:00:00Z",
+   "first_seen_at": "2026-12-22T17:30:42Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41746-026-03561-x",
+   "evidence_value_score": 20,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ce5761fe0362": {
    "title": "AI-enabled dynamic magnetic resonance imaging for rectal cancer staging and treatment planning",
@@ -1441,6 +1569,22 @@
    "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce00ad22a21d": {
+   "title": "Deep mutational scanning of DNMT3A reveals a self-assembly safeguard",
+   "title_zh": "DNMT3A深度突变扫描揭示一种自组装“保护机制”",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-22T00:00:00Z",
+   "first_seen_at": "2026-12-22T17:30:42Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41589-026-02412-w",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "cebc4048d946": {
    "title": "USAP Joins FTC in Seeking Court Approval of Final Settlement Terms",
@@ -13110,7 +13254,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "nephrology",
+   "specialty_id": "immunology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
@@ -13654,7 +13798,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -14150,7 +14294,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
@@ -14662,7 +14806,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "public_health",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",
