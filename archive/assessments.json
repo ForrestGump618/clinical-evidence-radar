@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T15:11:30Z",
+"updated_at": "2026-12-22T15:21:23Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -38834,6 +38834,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T15:11:30Z"
+}
+},
+"ce8028ad0481": {
+"hash": "90046f42af9647f1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "国际合作旨在改善危地马拉的癌症诊疗",
+"summary_zh": "这是 PR Newswire 发布的企业/机构新闻稿条目，仅有标题，摘要字段仅显示“PRNewswire”，未提供任何研究设计、样本量、干预措施或结局数据。内容属于国际合作项目的公告性信息，不构成可评估的临床证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿标题，无摘要正文、无具体机构名单、无项目内容或结局指标，无法判断该合作的性质（培训、筛查、药物可及性还是临床研究）及结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该条目为二手新闻线索，缺乏任何原始数据、研究方法或结果描述，不满足循证证据的最低信息要求，无法对诊疗实践产生影响。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "合作意向/能力建设类公告不提供相对于既有标准治疗的新疗效或安全性数据，不构成新增循证医学证据；其真实内容仍需以正式项目报告或研究发表为准。",
+"key_points": [
+"属于 PR Newswire 健康类新闻稿，二手信息来源，仅有标题。",
+"国际合作/能力建设主题，未提供任何临床或流行病学数据。",
+"无法据此评估对危地马拉癌症诊疗实践的增量价值。"
+],
+"limitations": [
+"摘要内容缺失（仅“PRNewswire”字样），无法评估方法学与结果。",
+"新闻稿属产业/机构传播材料，未经同行评议，也不等同于监管批准或原始试验数据。",
+"发布日期为 2026-12-22，属远期/预发布信息，真实性与最终内容待核实。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计、抽样或分析方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据或终点描述，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明对诊疗路径、可及性或结局的具体影响，无法评分。"
+},
+"incremental_value": {
+"score": null,
+"reason": "相对既有证据的增量无法从公告性文本中提取。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群、机构或实施范围细节，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何获益或风险数据，无法进行获益-风险评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T15:21:23Z"
 }
 }
 }
