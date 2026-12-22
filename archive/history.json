@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T13:50:27Z",
+ "updated_at": "2026-12-22T14:00:18Z",
  "items": {
+  "ce18351837f5": {
+   "title": "Physical Therapy Expert Paul Dye Details What to Expect Physical Therapy for Back Pain in HelloNation",
+   "title_zh": "物理治疗专家 Paul Dye 在 HelloNation 介绍下背痛物理治疗的预期内容",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-22T13:56:00Z",
+   "first_seen_at": "2026-12-22T14:00:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/physical-therapy-expert-paul-dye-details-what-to-expect-physical-therapy-for-back-pain-in-hellonation-302968945.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ced2341e64cc": {
+   "title": "Chonnam National University Researchers Explore Combined Exercise and miRNA Therapy for Stroke Recovery",
+   "title_zh": "韩国全南国立大学研究者探索运动联合 miRNA 疗法用于卒中康复",
+   "item_type": "drug_news",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-22T13:53:00Z",
+   "first_seen_at": "2026-12-22T14:00:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/chonnam-national-university-researchers-explore-combined-exercise-and-mirna-therapy-for-stroke-recovery-302972872.html",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "cefed2d5d6cc": {
    "title": "Handwave achieves ISO/IEC 27001 certification for its palm-payment technology",
    "title_zh": "Handwave 掌纹支付技术通过 ISO/IEC 27001 认证",

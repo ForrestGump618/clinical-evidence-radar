@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T13:51:42Z",
+"updated_at": "2026-12-22T14:01:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -38229,6 +38229,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T13:51:42Z"
+}
+},
+"ce18351837f5": {
+"hash": "d42db39d4c4e036a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "物理治疗专家 Paul Dye 在 HelloNation 介绍下背痛物理治疗的预期内容",
+"summary_zh": "这是一篇由 PR Newswire 发布的产业/科普类新闻稿，内容是物理治疗师 Paul Dye 向公众解释下背痛物理治疗的过程与预期。稿件仅标明来源为 PRNewswire 通讯稿，未提供任何研究设计、样本量、对照或疗效数据。属于二手科普线索，不构成新增循证证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题与通讯稿来源，正文未提供可核实的推荐依据、疗效数据或适用条件，无法判断其结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属患者教育/专家观点型新闻稿，无原始研究、无系统评价、无指南方法学，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为已有物理治疗常识的公众科普与专家访谈，未报告任何新试验、新数据或新的证据综合。",
+"key_points": [
+"内容主题为下背痛物理治疗的患者预期说明，属科普性质",
+"来源为 PR Newswire 通讯稿，非同行评议研究或指南",
+"未提供任何疗效、样本或比较性数据"
+],
+"limitations": [
+"无摘要正文与研究方法，无法评估信息来源强度",
+"专家个人观点未经系统评价或指南共识验证",
+"新闻稿属产业/公关渠道，可能存在宣传偏向"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本或分析方法的描述，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何证据引用或数据，确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "为避免公众教育性内容，无临床结局指标，无法评估对实践的影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "为既有物理治疗常识的科普复述，相较现有康复证据无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群、病程或禁忌，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性或不良事件信息，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T14:01:34Z"
+}
+},
+"ced2341e64cc": {
+"hash": "e6a578c221ada681",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "韩国全南国立大学研究者探索运动联合 miRNA 疗法用于卒中康复",
+"summary_zh": "PR Newswire 通讯稿称韩国全南国立大学研究者正在探索将运动训练与 miRNA 疗法联合用于卒中后恢复。稿件未给出研究阶段、动物或人体模型、样本量、干预细节或任何结果数据。该线索仅提示一个早期探索方向，尚不能支持临床结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅描述研究方向与机构，未披露研究设计、模型与结果，当前无法对结论作出明确判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "为机构研究进展类新闻稿，无摘要、无数据，可能处于临床前或早期阶段，不满足循证证据的最低报告要求。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若为临床前或探索性研究，暂不构成对卒中康复临床实践的新增循证证据；因未见原始数据，无法确认其是否提供新的证据增量。",
+"key_points": [
+"主题为运动联合 miRNA 疗法促进卒中康复的探索性研究",
+"无研究阶段、样本或结局数据披露",
+"属机构研究进展型新闻稿，非同行评议完整报告"
+],
+"limitations": [
+"无研究设计与样本信息，无法判断是临床前还是临床研究",
+"未报告任何安全性或有效性结果",
+"新闻稿来源可能存在机构宣传性放大，需等待原始论文或注册信息核实"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、模型类型、对照设置或统计方法，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果与效应量报告，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺乏临床结局数据，无法评估对卒中康复实践的影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "miRNA 联合运动康复属早期探索性方向，或提示未来研究线索，但当前无实质证据增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明人群、卒中分期或给药途径，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告不良事件或干预安全性信息，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T14:01:34Z"
 }
 }
 }
