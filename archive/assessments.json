@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T00:10:37Z",
+"updated_at": "2026-12-22T01:40:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26720,58 +26720,58 @@
 }
 },
 "ce900e0e89a3": {
-"hash": "bfee168fbb47aa0d",
+"hash": "ce72b0d632cd8386",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "MK-2870单药对比医师选择治疗方案用于铂类化疗及抗PD-(L)1治疗后进展的复发/转移性宫颈癌的III期随机、开放、多中心研究（TroFuse-020/GOG-3101/ENGOT-cx20）",
-"summary_zh": "这是一项由MSD申办的III期、随机、开放、活性对照、多中心研究，在含铂双药化疗和抗PD-1/PD-L1治疗进展后的复发/转移性宫颈癌患者中，比较MK-2870（sacituzumab tirumotecan）单药与医师选择治疗（拓扑替康、吉西他滨、长春瑞滨、培美曲塞、伊立替康或tisotumab vedotin等）。规划入组268例，主要终点包括PFS、OR、DOR，以及AE、因AE停药、TTD和EORTC QLQ-C30生活质量指标。目前无结果数据。",
+"title_zh": "MK-2870单药对比医生选择方案二线治疗复发/转移性宫颈癌的III期随机开放标签研究（TroFuse-020/GOG-3101/ENGOT-cx20）",
+"summary_zh": "该登记为Merck Sharp & Dohme申办的III期随机、活性对照、开放标签、多中心研究，计划入组268例在铂类双药化疗及抗PD-1/PD-L1治疗后进展的复发/转移性宫颈癌患者，比较MK-2870单药与医生选择方案。登记列出PFS、OR、DOR、AE、生活质量等终点，但当前无结果数据。仅有注册信息，不能据此判断疗效或安全性优劣。",
 "clarity_level": "pending",
-"clarity_reason_zh": "为EU CTIS登记条目，状态“已获授权”且无结果，无法给出方向性结论；只能确认研究人群、对照与终点设置。",
+"clarity_reason_zh": "仅有试验注册信息且has_results为false，主要终点字段为空，尚无任何疗效或安全性结果，无法形成明确结论。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 20,
-"evidence_value_reason_zh": "注册信息本身不会产生疗效或安全性证据；该条目的价值在于标注了一项针对后线宫颈癌未满足需求人群的III期随机对照试验，但其证据价值须待结果发表。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "无任何结果读出，目前不构成新增循证证据；若未来在PFS/OS或生活质量上显示优势，可能为后线宫颈癌增加新的治疗选择证据。",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属于尚未公布结果的III期试验注册记录，设计信息有限，不能作为疗效或安全性证据使用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "注册信息本身不构成新增循证证据；该研究未来可能填补铂类及PD-1/PD-L1经治宫颈癌二线治疗证据空白，但需待结果发布。",
 "key_points": [
-"人群为铂类双药化疗及抗PD-(L)1治疗后进展的复发/转移性宫颈癌，属明确未满足需求的后线场景。",
-"设计为随机、开放标签、多中心III期，对照为医师选择治疗，计划入组268例，主要终点包含PFS、OR、DOR及安全性/QoL指标。",
-"仅有登记信息、无结果，尚不能判断MK-2870是否优于现有后线化疗或tisotumab vedotin。"
+"III期随机、活性对照、开放标签、多中心设计，计划入组268例。",
+"目标人群为铂类双药化疗及抗PD-1/PD-L1治疗后进展的复发/转移性宫颈癌。",
+"比较MK-2870单药与医生选择方案，当前无结果，无法评价疗效和安全性。"
 ],
 "limitations": [
-"尚无结果，疗效与安全性未知。",
-"开放标签设计可能影响ORR等主观成分及生活质量终点的判读（PFS由影像评估部分缓解），但登记未提供盲态独立评审细节。",
-"注册信息未给出统计假设、既往治疗线数与对照分配比例等关键设计参数。"
+"无结果数据，主要终点字段为空，无法评估疗效与安全性。",
+"开放标签设计可能影响主观终点和生活质量终点的解读。",
+"仅见注册摘要，缺少完整入排标准、统计假设、盲法及安全性监测细节。"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 55.0,
-"reason": "为随机、活性对照、多中心III期研究，样本量268，终点涵盖PFS、ORR、DOR、安全性及QoL，方向合理；但为开放标签且缺少盲态评审与统计分析计划细节。"
+"score": 60.0,
+"reason": "III期随机活性对照多中心设计具备一定方法学基础，但为开放标签且仅登记摘要，缺少样本量假设、统计计划和盲法细节。"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "无结果数据，无法评估证据确定性。"
+"reason": "尚无结果数据，无法评价疗效或安全性的证据确定性。"
 },
 "clinical_impact": {
 "score": null,
-"reason": "尚无结果，无法判断对后线宫颈癌治疗路径的影响。"
+"reason": "结果未公布，无法判断对复发/转移性宫颈癌二线治疗实践的影响。"
 },
 "incremental_value": {
 "score": null,
-"reason": "相对于拓扑替康/吉西他滨等后线化疗及tisotumab vedotin的增量价值，需要疗效数据才能判断。"
+"reason": "无结果数据，无法判断相较现有医生选择方案是否具有增量证据价值。"
 },
 "applicability": {
-"score": 60.0,
-"reason": "目标人群（铂类及抗PD-(L)1治疗后进展）与当前临床后线场景一致，对照为医师选择治疗，具有较好的实践对齐度；但登记地为欧盟、缺乏入排细节，能否外推至其他地区尚不确定。"
+"score": 55.0,
+"reason": "目标人群明确为铂类及抗PD-1/PD-L1经治的复发/转移性宫颈癌，与未满足需求相关，但研究中心地区及完整入排标准未展示。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无实际AE与因AE停药数据，获益-风险无法评估。"
+"reason": "无疗效和不良事件结果，获益风险无法评估。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-19T01:40:43Z"
+"assessed_at": "2026-12-22T01:40:33Z"
 }
 },
 "ce91efb4a7bd": {
