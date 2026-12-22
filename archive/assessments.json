@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T14:01:34Z",
+"updated_at": "2026-12-22T14:11:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -38339,6 +38339,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T14:01:34Z"
+}
+},
+"ce715a43c46a": {
+"hash": "c170132bcf6d051d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Team Novo 与格拉茨大学启动多年期项目：聚焦1型糖尿病职业自行车队",
+"summary_zh": "该新闻稿宣布由企业赞助方与格拉茨大学合作开展多年期项目，研究对象为长期接受胰岛素治疗的1型糖尿病职业自行车运动员。内容属于合作框架与项目启动公告，未提供研究设计、样本量、干预措施或任何结局数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有合作启动信息，无研究方案、终点或结果，无法判断任何临床或运动医学结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "仅为产业/机构合作公告，非同行评议研究，无数据可供循证评估。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何新的疗效、安全性或生理学数据，不构成新增循证证据。",
+"key_points": [
+"企业与高校的多年期合作项目公告",
+"对象为1型糖尿病职业自行车运动员",
+"未披露研究设计、样本或结局指标"
+],
+"limitations": [
+"新闻稿来源，未经同行评议",
+"无研究方案、样本量或结果信息",
+"不能作为运动管理或胰岛素方案调整的依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述研究设计，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或结论，证据确定性不可评"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提出临床或运动实践改变"
+},
+"incremental_value": {
+"score": null,
+"reason": "无数据，无法与既往证据比较"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群与场景未界定"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及干预与风险信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T14:11:36Z"
+}
+},
+"ceda6e42b5ac": {
+"hash": "bef876f9b00027d9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "DIFF Biotech 鼻喷流感疫苗 DIFF-flu Ⅰ期试验完成首例受试者给药",
+"summary_zh": "浙江宜福生物（DIFF Biotech）公告其鼻喷三价减毒活流感疫苗候选药物 DIFF-flu 在Ⅰ期临床试验中完成首例受试者给药。新闻稿强调该候选药物基于其自有病毒工程平台，但未披露Ⅰ期试验设计、样本量、免疫原性/安全性结果或时间表。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为首例给药里程碑公告，尚无任何安全性或免疫原性数据，结论待结果公布。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "Ⅰ期刚启动、无结果披露；虽属早期临床开发节点，但当前不构成可用于实践的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "作为新候选疫苗进入人体试验属于早期研发进展，但尚无数据支撑其为现有流感疫苗证据体系带来增量。",
+"key_points": [
+"国产鼻喷三价减毒活流感疫苗候选进入人体试验",
+"仅为首例受试者给药里程碑，无结果",
+"试验设计、样本量与终点未披露"
+],
+"limitations": [
+"企业新闻稿，未经同行评议",
+"无安全性、免疫原性或有效性数据",
+"Ⅰ期阶段数据外推至临床实践的能力有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "试验方案、随机化与对照设置未披露"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "Ⅰ期启动阶段对临床实践尚无影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "无数据，无法评估相较现有流感疫苗的增量"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群（年龄、免疫状态）未说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益风险不可评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T14:11:36Z"
+}
+},
+"ce851eed410f": {
+"hash": "28890e893989193c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Research Triangle Park：北卡罗来纳州生物科技产业聚集区观察",
+"summary_zh": "该文介绍美国北卡罗来纳州 Research Triangle Park 生命科学与生物技术生态的形成与特点，属于产业园区与行业观察类报道。文中不含临床研究、患者结局或治疗学证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "为非临床的产业综述类文章，不存在可判断的结果或推荐。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "产业生态观察，与任何临床问题无直接关联，不具备循证医学价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "非研究性内容，不涉及任何临床证据增量。",
+"key_points": [
+"产业园区/生物科技生态介绍",
+"无临床研究或结局数据",
+"与诊疗实践无直接关系"
+],
+"limitations": [
+"行业媒体评论性内容",
+"无研究设计与数据",
+"无法用于任何临床或政策证据判断"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文章，无方法学可评"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无证据性结论"
+},
+"clinical_impact": {
+"score": null,
+"reason": "与临床实践无关"
+},
+"incremental_value": {
+"score": null,
+"reason": "不涉及临床证据增量"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群不适用"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与风险信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T14:11:36Z"
+}
+},
+"ce7b641d9cb8": {
+"hash": "fe82e1b0716f34c5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Insilico Medicine 发布 AI 驱动的环肽工程、设计与生产自动化平台",
+"summary_zh": "Insilico Medicine 宣布将其干湿实验闭环平台（Peptide42 与 LifeStar3）整合，用于环肽的工程化设计、设计与生产，目标针对代谢性与免疫性疾病的未满足需求。属技术平台发布公告，未提供候选分子的临床前或临床数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "企业技术平台公告，无具体分子数据、研究设计或疗效/安全性结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属产业技术平台发布，非临床研究，无可评估的结局数据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何临床前或临床结果，不构成新增循证证据。",
+"key_points": [
+"AI+干湿实验闭环用于环肽设计生产",
+"目标适应症为代谢与免疫疾病",
+"未披露任何候选分子的实验或临床数据"
+],
+"limitations": [
+"企业新闻稿，缺少可核查数据",
+"无同行评议或临床试验信息",
+"不能据此判断平台实际有效性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "平台描述不含实验设计或对照信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据，确定性无法评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无临床阶段产出，对实践无影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法评估相较既有环肽研发路径的增量"
+},
+"applicability": {
+"score": null,
+"reason": "适用适应症仅泛泛提及，人群未界定"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性及风险信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T14:11:36Z"
+}
+},
+"ce0313b539a3": {
+"hash": "49804f055a7b1906",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Legacy Education 在 Contra Costa Medical Career College 增设三个新获批项目",
+"summary_zh": "这是一则企业新闻稿，内容为 Legacy Education 宣布其下属 Contra Costa Medical Career College 新增三个获监管批准的教育/培训项目。该信息属于职业教育与机构运营动态，不涉及任何临床试验、疗效数据或治疗推荐。摘要仅标注“PRNewswire”，无可提取的研究设计、样本或结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿标题与发布来源，摘要字段仅为“PRNewswire”，未提供项目名称、批准机构、课程内容及任何临床或教育效果数据，无法判断其实质内容与结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 0,
+"evidence_value_reason_zh": "该内容为教育机构项目获批的产业公告，不属于临床研究、系统评价或指南，与患者结局或临床实践无直接关联，不能构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该信息不涉及任何疗效、安全性或诊疗路径的比较数据，相对于既有标准治疗或既往临床证据无新增证据价值。",
+"key_points": [
+"内容为职业教育机构新增三个获批培训项目的企业公告。",
+"不含任何临床试验、疗效或安全性结果数据。",
+"与临床诊疗实践及指南推荐无直接关联。"
+],
+"limitations": [
+"摘要字段仅标注“PRNewswire”，缺少正文与可核实的具体信息。",
+"属于企业自行发布的公关材料，未经独立同行评议或监管文件原文核实。",
+"与循证医学证据链条无关，无法用于临床决策评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、样本量或统计方法可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无可提取的临床结果或数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "内容为教育培训项目获批公告，对临床实践或患者结局无直接影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不含疗效或安全性比较数据，较既有临床证据无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群或课程适用对象，对临床人群适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及任何干预措施的获益或风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T14:11:40Z"
 }
 }
 }
