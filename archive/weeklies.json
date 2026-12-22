@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T13:40:17Z",
+ "updated_at": "2026-12-22T13:50:27Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T13:40:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 190 条；从当前候选池保留的 190 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-22T13:50:27Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 192 条；从当前候选池保留的 192 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 190,
-    "total_items": 914,
+    "new_items": 192,
+    "total_items": 916,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
@@ -795,6 +795,7 @@
    "cea734f07175",
    "cea89e2e039b",
    "cea8c21f69a1",
+   "ceac241ade62",
    "ceac43a18b42",
    "ceaccaf23991",
    "ceaf34c66557",
@@ -859,6 +860,7 @@
    "cefe295378a8",
    "cefe525252de",
    "cefea64a8948",
+   "cefed2d5d6cc",
    "ceff049b83ff",
    "ceff836f519a",
    "ceffa7d89bcf"
@@ -4091,6 +4093,40 @@
     "group": "研究证据",
     "type": "research",
     "score": 9.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cefed2d5d6cc",
+    "title": "Handwave 掌纹支付技术通过 ISO/IEC 27001 认证",
+    "original_title": "Handwave achieves ISO/IEC 27001 certification for its palm-payment technology",
+    "summary": "这是一则企业新闻稿，宣布拉脱维亚金融科技公司 Handwave 的掌纹生物识别与支付授权服务通过了独立的 ISO/IEC 27001 信息安全认证，旨在向银行、收单机构和商户提供数据保护层面的可信保证。该信息属于产业/合规类公告，未涉及临床研究、患者结局或诊疗推荐。",
+    "url": "https://www.prnewswire.com/news-releases/handwave-achieves-isoiec-27001-certification-for-its-palm-payment-technology-302973657.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefed2d5d6cc",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefed2d5d6cc.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:46:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceac241ade62",
+    "title": "Inner Method 在芝加哥 River North 开设提供 TMS 与神经反馈治疗的诊所",
+    "original_title": "Inner Method Opens in Chicago's River North, Offering TMS Therapy and Neurofeedback for Depression, Anxiety and Burnout",
+    "summary": "这是一则开业新闻稿，宣布 Inner Method 在芝加哥 River North 开设门诊，提供用于抑郁、焦虑与职业倦怠的经颅磁刺激（TMS）治疗与神经反馈服务。内容为服务宣传与门诊信息，未提供任何研究数据、样本、结局或与标准治疗对比的结果。",
+    "url": "https://www.prnewswire.com/news-releases/inner-method-opens-in-chicagos-river-north-offering-tms-therapy-and-neurofeedback-for-depression-anxiety-and-burnout-302973170.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceac241ade62",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceac241ade62.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T13:40:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }

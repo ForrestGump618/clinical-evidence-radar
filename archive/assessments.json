@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T13:42:14Z",
+"updated_at": "2026-12-22T13:51:42Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -38119,6 +38119,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T13:42:14Z"
+}
+},
+"cefed2d5d6cc": {
+"hash": "a9c490e17674c443",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Handwave 掌纹支付技术通过 ISO/IEC 27001 认证",
+"summary_zh": "这是一则企业新闻稿，宣布拉脱维亚金融科技公司 Handwave 的掌纹生物识别与支付授权服务通过了独立的 ISO/IEC 27001 信息安全认证，旨在向银行、收单机构和商户提供数据保护层面的可信保证。该信息属于产业/合规类公告，未涉及临床研究、患者结局或诊疗推荐。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "公告中关于认证本身的说法明确，但不涉及任何临床结果或医疗建议；而且认证范围、审计机构和整改事项未披露，因此无法据此评估任何医学或疗效层面的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "这是产业合规类新闻稿，不是原始研究、系统评价或指南；既没有研究设计、样本或结局指标，也没有与任何现有诊疗标准进行对比，因此不能作为循证医学证据使用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "ISO/IEC 27001 属于信息安全管理体系认证，不改变任何临床实践或治疗推荐，因此相对现有临床证据没有任何增量。",
+"key_points": [
+"Handwave 的掌纹支付/生物识别服务通过 ISO/IEC 27001 认证",
+"面向银行、收单机构与商户的数据保护合规披露",
+"没有临床研究数据，也没有患者结局或诊疗推荐"
+],
+"limitations": [
+"来源为企业新闻稿，属于二手线索，不能视为同行评议证据",
+"未披露认证机构、审核范围与具体技术细节",
+"与临床医学、药物或器械疗效无关，不能外推为疗效或安全性结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "这是企业公告，没有研究设计、样本量或统计分析可评估；认证依据也没有披露。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "不存在可评估的临床或健康结局证据，因此无法判断确定性。"
+},
+"clinical_impact": {
+"score": 2.0,
+"reason": "与诊疗流程、患者管理或临床决策没有直接关联。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "合规认证不增加任何临床循证医学证据。"
+},
+"applicability": {
+"score": 5.0,
+"reason": "内容只涉及支付数据处理合规，在临床诊疗中适用性极低。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及健康获益或风险数据，无法评价。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:51:42Z"
+}
+},
+"ceac241ade62": {
+"hash": "1874e3a54853c126",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Inner Method 在芝加哥 River North 开设提供 TMS 与神经反馈治疗的诊所",
+"summary_zh": "这是一则开业新闻稿，宣布 Inner Method 在芝加哥 River North 开设门诊，提供用于抑郁、焦虑与职业倦怠的经颅磁刺激（TMS）治疗与神经反馈服务。内容为服务宣传与门诊信息，未提供任何研究数据、样本、结局或与标准治疗对比的结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "公告只宣传开设门诊和提供哪些服务，没有疗效、缓解率、安全性或适应人群的具体数据，因此无法判断其对临床结果或推荐层面的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "这是机构营销类新闻稿，不属于研究或指南；TMS 治疗抑郁虽然已有既有证据，但本条信息没有新增试验或数据，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该信息只是服务可及性与机构开业消息，没有提供新的终点、样本或随访数据，因此对既有标准治疗证据链没有增量。",
+"key_points": [
+"Inner Method 在芝加哥 River North 开设门诊，提供 TMS 与神经反馈服务",
+"适应证宣传涉及抑郁、焦虑与倦怠，但没有研究数据支撑",
+"属于服务通知/营销类信息，不是临床证据"
+],
+"limitations": [
+"来源为企业新闻稿，属于二手宣传线索；即使涉及既有疗法，也不构成原始数据",
+"未注明 TMS 方案参数、设备型号、治疗次数、疗效与安全性结局",
+"神经反馈与职业倦怠等拓展适应证没有附证据，不能作为处方或转诊依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "没有研究设计、对照组、样本量或统计方法，因此无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "公告未提供任何结局数据，证据确定性无法评价。"
+},
+"clinical_impact": {
+"score": 6.0,
+"reason": "只涉及局部服务可及性信息，对整体临床决策影响力有限。"
+},
+"incremental_value": {
+"score": 1.0,
+"reason": "没有新增数据集或结果，对现有 TMS 证据链没有增量。"
+},
+"applicability": {
+"score": 12.0,
+"reason": "可能对芝加哥本地患者的就医选择有一定信息价值，但缺乏可推广的临床参数。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告疗效或安全性/不良事件信息，无法权衡获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T13:51:42Z"
 }
 }
 }
