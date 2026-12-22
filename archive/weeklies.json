@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T17:30:42Z",
+ "updated_at": "2026-12-22T18:30:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T17:30:42Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 226 条；从当前候选池保留的 226 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T18:30:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 227 条；从当前候选池保留的 227 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 226,
-    "total_items": 950,
+    "new_items": 227,
+    "total_items": 951,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 18.5,
+     "heat": 18.0,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -699,6 +699,7 @@
    "ce0fbc203c05",
    "ce1022ba1327",
    "ce105ebc31d1",
+   "ce10ea189eff",
    "ce12dde4bb5b",
    "ce146617048b",
    "ce14855e8e51",
@@ -4753,6 +4754,23 @@
     "type": "research",
     "score": 30.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce10ea189eff",
+    "title": "Saint Francis Hospital 护士拟提交工会选举申请以加入 MNA，争取执业与患者权益话语权",
+    "original_title": "Saint Francis Hospital Nurses to Gain Powerful Voice for their Practice and Patients by Filing for Union Election to Join MNA",
+    "summary": "这是 PR Newswire 发布的一则产业/机构新闻稿，内容为 Saint Francis Hospital 护士计划向全国劳资关系委员会提交工会选举申请，以加入马萨诸塞州护士协会（MNA）。该信息属于劳资关系与护理执业组织动态，不涉及任何临床研究设计、患者结局或疗效数据。原文仅有标题与来源，无摘要正文可供评估。",
+    "url": "https://www.prnewswire.com/news-releases/saint-francis-hospital-nurses-to-gain-powerful-voice-for-their-practice-and-patients-by-filing-for-union-election-to-join-mna-302973858.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce10ea189eff",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce10ea189eff.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-22T18:23:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

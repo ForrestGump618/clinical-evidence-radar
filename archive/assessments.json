@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T17:32:13Z",
+"updated_at": "2026-12-22T18:30:30Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -40318,6 +40318,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T17:32:13Z"
+}
+},
+"ce10ea189eff": {
+"hash": "fc9b2194339c5b7e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Saint Francis Hospital 护士拟提交工会选举申请以加入 MNA，争取执业与患者权益话语权",
+"summary_zh": "这是 PR Newswire 发布的一则产业/机构新闻稿，内容为 Saint Francis Hospital 护士计划向全国劳资关系委员会提交工会选举申请，以加入马萨诸塞州护士协会（MNA）。该信息属于劳资关系与护理执业组织动态，不涉及任何临床研究设计、患者结局或疗效数据。原文仅有标题与来源，无摘要正文可供评估。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿标题，缺少正文、时间线和具体诉求细节；且内容属劳资/组织事务，与临床证据明确性无关，无法判断任何临床层面的明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "该条目为机构新闻稿，主题是护士工会选举，既非原始研究也非指南或系统评价，未提供任何可评估的方法学、样本量或患者结局数据，对临床循证决策不构成证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告任何新试验数据、监管批准或指南更新，不构成相对于既有标准治疗的新增循证医学证据；仅为护理人力/组织层面的行业动态线索。",
+"key_points": [
+"PR Newswire 新闻稿：Saint Francis Hospital 护士拟提交工会选举申请加入 MNA",
+"内容属劳资关系与护理执业组织事务，无临床结局或疗效数据",
+"仅有标题与来源，无摘要正文，无法评估任何研究方法学信息"
+],
+"limitations": [
+"仅为新闻稿标题，缺少正文细节，无法核实具体诉求、时间表与投票结果",
+"属非临床主题（工会/人力），不能作为诊疗或指南推荐的证据依据",
+"新闻稿属二手线索，未经同行评议或独立验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、样本或统计方法可供评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何临床结局或定量结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "护士工会选举不直接改变患者诊疗方案或临床结局指标，临床影响不适用。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "未提供任何可叠加于现有证据体系的新数据，增量价值为零。"
+},
+"applicability": {
+"score": null,
+"reason": "涉及特定机构（Saint Francis Hospital）与特定州护士协会的劳资事务，适用人群与场景无法从材料判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床干预与结局数据，获益/风险无法评估；工会化对护理人力与患者结局的潜在影响本材料未提供证据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T18:30:30Z"
 }
 }
 }
