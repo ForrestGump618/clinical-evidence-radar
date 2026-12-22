@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T21:31:02Z",
+"updated_at": "2026-12-22T21:50:50Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41142,6 +41142,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T21:31:02Z"
+}
+},
+"ce54632d411e": {
+"hash": "8ca5130acf285abe",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "阿斯利康因研究受挫，放弃双特异性抗癌药 volrustomig",
+"summary_zh": "BioPharma Dive 报道称，阿斯利康决定放弃双特异性抗癌药 volrustomig；该药曾被预测为潜在重磅产品。报道指出，这一决定令外界更加关注该公司在其他下一代肿瘤疗法上的投入；分析师也持这一看法。该信息来自企业管线决策的二手报道，未提供任何试验设计、疗效或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道只说明企业停止开发该药的事实，以及分析师的评论；但未说明是哪个适应证、基于哪项试验，也未给出该决策是源于无效、安全性还是战略调整，因此结果含义不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "这属于产业新闻或企业管线调整消息，既无原始试验数据，也无同行评议全文；因此不能据此推断该药的疗效或安全性，也不构成可用于临床决策的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该消息只反映研发决策与管线变化，没有新增临床终点、对照或安全性数据，因此不构成相对于现有标准治疗的循证医学证据增量。",
+"key_points": [
+"阿斯利康停止开发双特异性抗肿瘤药 volrustomig，该药曾被预测为潜在重磅产品；",
+"报道未披露具体适应证、终止所依据的试验及原因（疗效、安全性或战略）；",
+"信息仅是二手报道，属于产业动态，而非临床证据。"
+],
+"limitations": [
+"没有提供任何试验设计、样本量、终点或统计结果；",
+"未说明终止原因及适应症范围，无法评估安全性或无效性信号；",
+"属于媒体二手报道，未经同行评议的原始数据验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "这是一则新闻或产业动态报道，不包含研究设计，因此无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有提供任何数据或试验结果，证据确定性无法评估；也不能把“停止开发”当作疗效或安全性的结论。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "只影响该药研发管线，不改变现有标准治疗或临床实践；对已上市疗法的选择也无直接影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "没有提供新的临床数据，只是信息层面的管线更新。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群和适应证，因此无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未披露获益或风险数据，无法进行获益风险权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T21:50:50Z"
 }
 }
 }

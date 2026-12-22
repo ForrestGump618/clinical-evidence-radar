@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T21:30:38Z",
+ "updated_at": "2026-12-22T21:50:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T21:30:38Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 241 条；从当前候选池保留的 241 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-22T21:50:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 242 条；从当前候选池保留的 242 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 241,
-    "total_items": 965,
+    "new_items": 242,
+    "total_items": 966,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
     "sources_total": 110,
-    "sources_ok": 109
+    "sources_ok": 110
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 16.5,
+     "heat": 16.3,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -763,6 +763,7 @@
    "ce506f6a93cf",
    "ce529f371859",
    "ce53e62b7f9d",
+   "ce54632d411e",
    "ce567d5b0b68",
    "ce5761fe0362",
    "ce577583058b",
@@ -5022,6 +5023,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 3.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce54632d411e",
+    "title": "阿斯利康因研究受挫，放弃双特异性抗癌药 volrustomig",
+    "original_title": "AstraZeneca axes bispecific cancer drug in research setback",
+    "summary": "BioPharma Dive 报道称，阿斯利康决定放弃双特异性抗癌药 volrustomig；该药曾被预测为潜在重磅产品。报道指出，这一决定令外界更加关注该公司在其他下一代肿瘤疗法上的投入；分析师也持这一看法。该信息来自企业管线决策的二手报道，未提供任何试验设计、疗效或安全性数据。",
+    "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce54632d411e",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce54632d411e.html",
+    "source_name": "BioPharma Dive",
+    "venue": "BioPharma Dive",
+    "published_at": "2026-12-22T21:16:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }
