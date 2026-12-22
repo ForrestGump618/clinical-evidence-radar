@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T16:50:20Z",
+ "updated_at": "2026-12-22T17:10:21Z",
  "items": {
+  "ceec9fce3914": {
+   "title": "Gilead’s multiple myeloma cell therapy approved by FDA",
+   "title_zh": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-22T17:06:00Z",
+   "first_seen_at": "2026-12-22T17:10:21Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ceacc7b1bd7f": {
    "title": "BioAge meets cardio endpoint but stock falls; Incyte skin data are uneven",
    "title_zh": "BioAge达到心血管终点但股价下跌；Incyte皮肤数据表现不一",

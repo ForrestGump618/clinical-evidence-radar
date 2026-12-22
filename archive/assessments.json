@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-22T16:50:35Z",
+"updated_at": "2026-12-22T17:10:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -39713,6 +39713,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-22T16:50:35Z"
+}
+},
+"ceec9fce3914": {
+"hash": "dc6bee453b41a8a5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
+"summary_zh": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有“获FDA批准”这一监管事实和竞争格局评论，缺少获批适应证（几线治疗、是否BCMA既往暴露）、关键试验名称与疗效/安全性结果，无法据此判断该疗法的临床定位与结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "本文属产业新闻（drug_news）二手线索，正文仅为批准事件与商业竞争评论，未呈现任何原始试验数据、样本量、终点或统计结果；监管批准本身不等同于可直接评估的循证证据，无法支撑方法学或效应量判断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "批准意味着存在支持性注册试验，但这些数据很可能已以既往会议/期刊数据形式存在；本文未提供新数据，其“新增证据”只能体现为监管接受度，且可能已因既往数据而非增量证据。",
+"key_points": [
+"FDA批准Gilead多发性骨髓瘤CAR-T疗法Zenddmya，系近80亿美元收购获得",
+"报道强调其与同类领先产品Carvykti的商业竞争压力",
+"未披露适应证线数、关键试验及疗效/安全性数据"
+],
+"limitations": [
+"无研究设计、样本量、终点与统计结果，无法评估疗效与安全性",
+"新闻中的“竞争质疑”属商业/产业判断，非临床证据",
+"未说明是否基于已发表试验数据或是否附有条件批准/上市后要求"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述任何研究设计、对照、样本量或终点，方法学质量无法判断。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与置信区间，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 28.0,
+"reason": "新增一个获批疗法可能丰富多发性骨髓瘤治疗选择，但缺乏适应证线与对比数据，对现有实践的即时影响不明确。"
+},
+"incremental_value": {
+"score": 18.0,
+"reason": "仅报道监管批准事件，未提供相较既往BCMA CAR-T数据的增量临床证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明获批适应证线数、既往治疗要求及适用人群，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何疗效或安全性（如CRS、神经毒性、感染）数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-22T17:10:36Z"
 }
 }
 }
