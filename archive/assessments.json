@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T17:10:46Z",
+"updated_at": "2026-12-23T18:50:41Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -43671,6 +43671,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T17:10:46Z"
+}
+},
+"ce82cc435461": {
+"hash": "cde4afdfcc628bec",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "结核分枝杆菌肉芽肿空间转录组图谱揭示分枝杆菌特异性微环境异质性",
+"summary_zh": "该研究在Mtb感染的BALB/c小鼠慢性肺结核模型中构建了空间转录组图谱，将肉芽肿炎症域细分为五个转录组学各异的微环境（淋巴样、炎性巨噬细胞、APC样巨噬细胞、重塑肺泡、反应性肺泡）。整合细菌与宿主转录组显示，Mtb定植部位的宿主反应呈微环境依赖（白细胞黏附、干扰素信号、病原识别等程序）；并将小鼠Mtb相关特征映射到患者数据集，提出空间受限的分子标志物。属于基础/资源型研究，为宿主导向治疗研究提供框架，但摘要未提供样本量、统计量或验证性能指标。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要按“构建图谱—分域—整合细菌/宿主—映射人群数据”清晰描述了定性结论，但无具体样本量、效应量、统计显著性或多重验证细节，且摘要文本在结尾处被截断（'host-directed therapies a…'），故结论方向明确但量化确定性中等。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属小鼠模型的空间转录组描述性图谱研究，提供机制与资源价值而非患者结局证据；跨物种映射到人数据仅为探索性关联，未呈现诊断/预测性能或干预效果，无法直接支撑临床决策或指南。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对既往肉芽肿组织学/bulk转录组研究，它在空间分辨与微环境分层上增加了新的机制性知识；但并未新增关于治疗选择或患者结局的循证医学证据，其增量价值需在完整全文及独立人体验证后判断。",
+"key_points": [
+"小鼠慢性肺结核肉芽肿被划分为5个空间微环境域，核心与周边微环境在免疫激活与肺泡重塑/代谢程序上分工不同。",
+"Mtb定位与宿主局部转录反应相关，提示病原分布而非仅病灶体积决定局部免疫表型。",
+"小鼠特征可映射至人结核数据，提示空间受限的候选标志物，但属假设生成层面。"
+],
+"limitations": [
+"仅BALB/c小鼠模型单一菌株/品系，摘要未报告动物数量、感染剂量与重复实验设计，外推至人结核受限。",
+"为人数据映射的探索性生物信息学关联，无独立队列验证、无诊断或预测效能指标。",
+"摘要文本截断且无定量结果，无法评估统计把握度；不属于临床干预研究，不产生治疗推荐。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "采用空间转录组+空间聚类+细菌/宿主转录组整合，设计在临床前研究中较合理；但摘要未交代样本量、重复、批次控制与统计方法，无法核实方法学稳健性。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "单物种、单模型、描述性图谱结论，人群数据仅映射验证，缺乏独立复现与量化确定性估计，整体为机制假设层面的确定性。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "未评估任何临床干预或诊断策略；仅可作为未来宿主导向治疗靶点发现的探索起点，对当下实践影响甚微。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "在肉芽肿空间微环境分层上较传统组织学/bulk转录组有所推进，但对既有结核诊疗证据体系无直接增量。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "结论基于BALB/c小鼠慢性感染模型，与人肺结核在菌株、免疫背景、病程与病灶结构上存在差异，适用性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究不涉及治疗或诊断性干预，无获益-风险数据可评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T18:50:41Z"
+}
+},
+"ced575f95234": {
+"hash": "db400b822b3d8662",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "iE3UbL：无结构域端到端序列学习揭示E3泛素连接酶隐藏图谱",
+"summary_zh": "npj Precision Oncology在线发表的计算生物学论文，题名提示开发了不依赖蛋白结构域的端到端序列学习模型（iE3UbL）用于识别/刻画E3泛素连接酶。当前仅有题名与doi信息，无摘要、无数据、无性能指标，无法评估其方法学、准确度或临床/科研应用价值。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与出版信息，摘要完全缺失，研究设计、数据集、模型性能与结论均不可见，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "缺少摘要与任何结果信息，不能判断研究质量、验证方式（如独立测试集、湿实验验证）或实用性；题名中的'hidden landscape'属宣传性表述，不构成证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "作为生物信息学工具类论文，其潜在增量在于E3连接酶注释与靶点发现，但在无摘要与验证信息的情况下无法确认相较既有结构域基方法的真实增益。",
+"key_points": [
+"题名显示为一种去除结构域依赖、基于序列的E3泛素连接酶端到端学习框架。",
+"发表载体为npj Precision Oncology，指向肿瘤精准医学相关应用场景。",
+"摘要缺失，无可核实的数据、基准比较或实验验证结果。"
+],
+"limitations": [
+"无摘要与结果数据，任何关于性能、覆盖度或临床价值的结论均不可得出。",
+"工具类研究通常依赖公开数据库标注，数据质量与标签噪声风险未知。",
+"未经独立复现前，不宜作为靶点注释或临床决策依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与全文可见信息，模型架构、训练/测试划分、基准与消融实验均未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "缺乏任何结果或统计指标，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未见临床验证或应用场景描述，无法判断实践影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法与既有E3连接酶预测工具比较，增量未知。"
+},
+"applicability": {
+"score": null,
+"reason": "适用数据范围、物种与肿瘤类型覆盖情况未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非干预性研究且信息不足，无获益-风险可评。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T18:50:41Z"
+}
+},
+"ce3f6d100471": {
+"hash": "5ba061023862e400",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肿瘤测序揭示遗传性平滑肌瘤病和肾细胞癌中的胚系FH突变",
+"summary_zh": "npj Precision Oncology在线发表的研究，题名提示通过肿瘤测序识别出与遗传性平滑肌瘤病及肾细胞癌（HLRCC）相关的胚系FH突变。当前仅有题名与doi，无摘要与数据，无法得知队列规模、突变检出率、临床表型谱及家系验证情况。若全文证实，其潜在意义在于提示肿瘤测序可兼顾HLRCC这类罕见遗传性肾癌的胚系筛查，但现阶段仅为不足信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要缺失，仅题名可见，研究人群、测序策略、检出率与验证方法均无从判断，无法评价结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "无摘要与结果数据，无法评估样本量、检测方法学、胚系/体系变异区分与家系验证；题名虽指向具有临床意义的遗传性肾癌识别，但尚不构成可引用的证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若完整研究显示在常规肿瘤测序中可系统性识别HLRCC的胚系FH突变，可能补充现有遗传性肾癌筛查路径；但在无摘要、无检出率与验证数据前，无法确认其相对于既有FH基因检测共识的增量。",
+"key_points": [
+"题名提示肿瘤测序可发现HLRCC相关的胚系FH突变，属肿瘤测序兼作胚系筛查的应用方向。",
+"HLRCC为罕见遗传性肾癌综合征，识别具有家系随访与治疗（如抗血管生成联合方案）选择的潜在意义。",
+"当前仅有题名，队列、检出率与验证证据均不可得。"
+],
+"limitations": [
+"摘要缺失，无法评估在肿瘤测序中区分胚系与体系突变的方法学可靠性（如肿瘤纯度、等位基因频率）。",
+"无检出率、家系验证与临床结局数据，不能推断筛查获益或诊疗流程图改变。",
+"遗传咨询与胚系确认仍需独立流程，题名层面的信息不足以支持任何实践建议。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，测序平台、队列构成、胚系确认与统计方法均未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果与量化数据，确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "虽主题涉及遗传性肾癌识别，但缺乏检出率与结局数据，无法判断对诊疗流程的实际影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法与既有FH突变检测与遗传性肾癌共识比较，增量未知。"
+},
+"applicability": {
+"score": null,
+"reason": "研究人群、肿瘤类型构成与检测场景未描述，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "属诊断/筛查类研究且信息不足，无法评估获益与误判风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T18:50:41Z"
 }
 }
 }

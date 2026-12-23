@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T17:10:33Z",
+ "updated_at": "2026-12-23T18:50:18Z",
  "items": {
   "ceaa4c363a0f": {
    "title": "The FDA's end-of-year trial modernization push",
@@ -129,6 +129,22 @@
    "evidence_value_score": 6,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce82cc435461": {
+   "title": "Spatial transcriptome atlas of tuberculosis granulomas reveals Mycobacterium -specific microenvironment heterogeneity",
+   "title_zh": "结核分枝杆菌肉芽肿空间转录组图谱揭示分枝杆菌特异性微环境异质性",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-23T14:00:00Z",
+   "first_seen_at": "2026-12-23T18:50:18Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1014861",
+   "evidence_value_score": 32,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce53b91e9867": {
    "title": "Apiject Announces FDA Approval Advancing its Plan for Broader Use of Blow-Fill-Seal in Drug Packaging and Delivery",
@@ -418,6 +434,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ced575f95234": {
+   "title": "iE3UbL: domain-free end-to-end sequence learning uncovers the hidden landscape of E3 ubiquitin ligases",
+   "title_zh": "iE3UbL：无结构域端到端序列学习揭示E3泛素连接酶隐藏图谱",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-23T00:00:00Z",
+   "first_seen_at": "2026-12-23T18:50:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41698-026-01842-y",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "cec98bca44f3": {
    "title": "Artificial intelligence for differential diagnosis of testicular torsion and malignant tumors based on ultrasound images",
    "title_zh": "基于超声图像的人工智能用于睾丸扭转与恶性肿瘤的鉴别诊断",
@@ -545,6 +577,22 @@
    "evidence_value_score": 38,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce3f6d100471": {
+   "title": "Tumor sequencing uncovers germline FH mutations in hereditary leiomyomatosis and renal cell carcinoma",
+   "title_zh": "肿瘤测序揭示遗传性平滑肌瘤病和肾细胞癌中的胚系FH突变",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-23T00:00:00Z",
+   "first_seen_at": "2026-12-23T18:50:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41698-026-01858-4",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ce3acadd7c55": {
    "title": "A clinically translatable Tet-On-controlled dimerizable Caspase9 safety switch enables rapid termination of CAR-T cell activity",
@@ -14198,7 +14246,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "nephrology",
+   "specialty_id": "immunology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
@@ -14742,7 +14790,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -15238,7 +15286,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
