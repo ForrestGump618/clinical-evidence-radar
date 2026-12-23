@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T21:10:19Z",
+ "updated_at": "2026-12-23T22:10:15Z",
  "items": {
+  "ce38236fa385": {
+   "title": "Concord Medical Files Amendment No. 1 to Annual Report on Form 20-F for the Fiscal Year 2025",
+   "title_zh": "Concord Medical 就2025财年20-F年度报告提交第1号修订",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-23T22:00:00Z",
+   "first_seen_at": "2026-12-23T22:10:15Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/concord-medical-files-amendment-no-1-to-annual-report-on-form-20-f-for-the-fiscal-year-2025-302974464.html",
+   "evidence_value_score": 3,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cef624d7f6a0": {
    "title": "Refresh Shares Patient Guide to 2027 Med Spa Trends in Florida",
    "title_zh": "Refresh 发布《2027年佛罗里达州医疗美容（Med Spa）趋势患者指南》",

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T21:10:32Z",
+"updated_at": "2026-12-23T22:10:25Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44111,6 +44111,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T21:10:32Z"
+}
+},
+"ce38236fa385": {
+"hash": "32b211eeaca087f7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Concord Medical 就2025财年20-F年度报告提交第1号修订",
+"summary_zh": "这是 PR Newswire 发布的企业公告：肿瘤医疗服务公司 Concord Medical（NYSE: CCM）宣布已向美国 SEC 提交 2025 财年 20-F 年度报告的第 1 号修订（Amendment No. 1）。该信息属于上市公司信息披露事务，不包含任何临床研究设计、患者数据或疗效/安全性结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅说明提交了监管文件修订，未披露修订内容、财务数据或任何临床/产品相关信息，无法判断其医学含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "SEC 年报修订公告属于公司治理与信息披露，不构成临床证据，也不涉及干预效果或指南推荐；对循证医学实践无直接价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "既无原始试验数据，也无系统评价或指南更新，仅为证券监管文件提交事实，相对于既有标准治疗证据无任何增量。",
+"key_points": [
+"公司向 SEC 提交 2025 财年 20-F 年度报告的第 1 号修订",
+"属企业信息披露，非临床研究或监管批准的疗效声明",
+"未提供任何患者、干预、结局数据"
+],
+"limitations": [
+"无研究设计、样本量或结局指标可评估",
+"新闻稿口径的公司公告，未经同行评议",
+"未说明修订的具体内容，医学与临床影响未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何结果数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "内容为证券文件提交公告，对临床实践无任何直接影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不包含新数据或新结论，无循证增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及人群、干预或适应证，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T22:10:25Z"
 }
 }
 }
