@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T15:00:18Z",
+ "updated_at": "2026-12-23T15:10:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T15:00:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 277 条；从当前候选池保留的 277 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-23T15:10:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 278 条；从当前候选池保留的 278 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 277,
-    "total_items": 1001,
+    "new_items": 278,
+    "total_items": 1002,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -341,7 +341,7 @@
      "event_id": "evt-7f7c71f40a49",
      "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
      "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
-     "heat": 14.5,
+     "heat": 14.4,
      "importance": 0,
      "participant_count": 2,
      "update_count": 1,
@@ -840,6 +840,7 @@
    "ce8f2ef5817e",
    "ce8f41b241f4",
    "ce8ff86badf9",
+   "ce904450b0e8",
    "ce90674abf74",
    "ce90dd670781",
    "ce92bbdeb036",
@@ -5682,6 +5683,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce904450b0e8",
+    "title": "杜氏肌营养不良药物研发何去何从？",
+    "original_title": "Where does Duchenne drug research go from here?",
+    "summary": "BioPharma Dive的一篇产业评论文章指出，Capricor的细胞疗法再次遭遇高关注度的挫折，但杜氏肌营养不良（DMD）研发管线中仍有更多创新在推进。该文属于行业新闻与观点性盘点，未提供任何具体试验设计、样本量、疗效或安全性数据。",
+    "url": "https://www.biopharmadive.com/news/where-does-duchenne-drug-research-go-from-here/886698/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce904450b0e8",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce904450b0e8.html",
+    "source_name": "BioPharma Dive",
+    "venue": "BioPharma Dive",
+    "published_at": "2026-12-23T15:01:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 4.5,
     "score_label": "信息不足",
     "tags": []
    }

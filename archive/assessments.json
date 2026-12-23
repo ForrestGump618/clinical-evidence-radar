@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T15:00:33Z",
+"updated_at": "2026-12-23T15:10:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -43121,6 +43121,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T15:00:33Z"
+}
+},
+"ce904450b0e8": {
+"hash": "a3d50b67dcb7d3ff",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "杜氏肌营养不良药物研发何去何从？",
+"summary_zh": "BioPharma Dive的一篇产业评论文章指出，Capricor的细胞疗法再次遭遇高关注度的挫折，但杜氏肌营养不良（DMD）研发管线中仍有更多创新在推进。该文属于行业新闻与观点性盘点，未提供任何具体试验设计、样本量、疗效或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有一条概括性摘要和标题，既未指明具体药物、试验阶段、终点或结果，也未说明所谓“挫折”的具体性质与数据，无法形成任何明确的结果或推荐结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "该文属于产业新闻或评论（drug_news），只有标题和一句摘要，无研究设计、样本、终点或量化结果，不能作为循证证据来源；其价值仅限于提示管线动态与线索检索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章为管线现状与观点综述，未报告新的原始试验数据，也未提供可核验的疗效或安全性结果，相对于既有DMD标准治疗证据未增加循证医学证据。",
+"key_points": [
+"文章称Capricor细胞疗法遭遇又一次高关注度挫折，但未披露具体数据或失败环节。",
+"摘要提到DMD研发管线仍有其他创新项目在推进，但未列举药物、机制或阶段。",
+"属于二手产业资讯，不能作为疗效或安全性结论的依据。"
+],
+"limitations": [
+"只有标题与一句摘要，缺少药物名称、试验阶段、终点与量化结果。",
+"产业新闻或评论未经同行评议，通常转述企业公告或会议信息，存在选择性披露风险。",
+"未提供与现有标准治疗（如糖皮质激素、外显子跳跃疗法等）的对照或增量比较信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻评论无研究设计、样本量、随机或盲法、统计分析等可评估的方法学要素。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未报告任何可核验的数据或结果，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及具体终点或效应量，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅作为管线动态的线索提示，相对于既有DMD证据几乎无增量信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群、分期或治疗线数，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何疗效或安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T15:10:32Z"
 }
 }
 }
