@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T23:30:36Z",
+ "updated_at": "2026-12-23T01:20:36Z",
  "items": {
+  "ceb1f7179ba7": {
+   "title": "胡大一：为什么治疗冠心病劳力型心绞痛和收缩功能不良的慢性心力衰竭用的药物都有减慢心率或（和）降低收缩压的作用？",
+   "title_zh": "胡大一：冠心病劳力型心绞痛与收缩功能不良慢性心衰用药为何多有减慢心率/降低收缩压作用（微信科普评论）",
+   "item_type": "commentary",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-23T00:00:00Z",
+   "first_seen_at": "2026-12-23T01:20:36Z",
+   "organization": "胡大一谈医说病",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530952&idx=1&sn=b8789d8a26ad2eb5657db3d029d8d3c1",
+   "evidence_value_score": 25,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce5e5e8d9d07": {
    "title": "DEA has to reschedule psychedelics after an FDA decision",
    "title_zh": "FDA作出决定后，DEA须重新对致幻剂进行列管（NPR报道）",

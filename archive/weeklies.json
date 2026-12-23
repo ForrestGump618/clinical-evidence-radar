@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-22T23:30:36Z",
+ "updated_at": "2026-12-23T01:20:36Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-22T23:30:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 245 条；从当前候选池保留的 245 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T01:20:36Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 246 条；从当前候选池保留的 246 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 245,
-    "total_items": 969,
+    "new_items": 246,
+    "total_items": 970,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
     "sources_total": 110,
-    "sources_ok": 109
+    "sources_ok": 107
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 15.6,
+     "heat": 14.8,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -850,6 +850,7 @@
    "ceae2c218190",
    "ceaf34c66557",
    "ceaf5ec7c59e",
+   "ceb1f7179ba7",
    "ceb2d13f0498",
    "ceb3725c8ecf",
    "ceb37ddf3bde",
@@ -5095,6 +5096,23 @@
     "type": "research",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceb1f7179ba7",
+    "title": "胡大一：冠心病劳力型心绞痛与收缩功能不良慢性心衰用药为何多有减慢心率/降低收缩压作用（微信科普评论）",
+    "original_title": "胡大一：为什么治疗冠心病劳力型心绞痛和收缩功能不良的慢性心力衰竭用的药物都有减慢心率或（和）降低收缩压的作用？",
+    "summary": "这是一篇微信公众号科普评论，用“率压积=心率×收缩压”解释β受体阻滞剂、伊伐布雷定、硝酸酯类、沙库巴曲/缬沙坦、螺内酯等药物通过降低心率/收缩压来减轻心脏负荷的生理学理由，并给出小剂量起始、缓慢滴定、目标静息心率50–60次/分等用药提示。文中还包含“无症状多年心率偏慢无需起搏器”的强烈个人观点，但未提供文献引用或证据等级。作为专家科普/评论，属二手线索，不构成新增循证证据。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530952&idx=1&sn=b8789d8a26ad2eb5657db3d029d8d3c1",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb1f7179ba7",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb1f7179ba7.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-23T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 20.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
