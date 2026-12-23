@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T01:20:55Z",
+"updated_at": "2026-12-23T01:30:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41417,6 +41417,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T01:20:55Z"
+}
+},
+"ce9a2e78315b": {
+"hash": "117d7c3cc25060ae",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ribo 就 FXI siRNA 药物 RBD1119 用于卒中二级预防向欧盟提交 II 期临床试验申请（ORBIT-XI-Stroke）",
+"summary_zh": "企业新闻稿称，Ribo 已向欧盟监管机构提交 RBD1119（靶向凝血因子 XI 的小干扰 RNA）用于卒中二级预防的 II 期临床试验申请（CTA），研究代号 ORBIT-XI-Stroke。该条目仅披露监管申报动作，未提供任何疗效、安全性、样本量、终点或对照设计数据。这是产业资讯或监管进程信息，不是研究结果报告，也不是新增循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“已提交 II 期 CTA”这一监管动作信息，无入组、终点、剂量、对照或任何结果数据，无法判断临床意义；试验尚未开展或刚获批，结论明确性只能记为待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "条目属于企业新闻稿层面的监管申报信息，不含任何原始数据或同行评议报告；按评分锚点，信息不足只能归入 insufficient（0-24）。FXI 抑制用于卒中二级预防的方向虽有临床关注度，但本条仅证明“有一个 II 期研究正在申报”，不能支持疗效或安全性判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "监管申报（CTA）既非结果数据也非监管批准，不构成相对于现有抗栓标准治疗的新增循证证据；其证据贡献仅在“研究管线登记”层面。",
+"key_points": [
+"Ribo 向欧盟提交 RBD1119（FXI siRNA）用于卒中二级预防的 II 期 CTA，研究名 ORBIT-XI-Stroke",
+"FXI 抑制属于“抗栓不减或较少增加出血”的探索性机制方向，但本条未提供该药任何疗效或安全性数据",
+"信息完全来自企业新闻稿，无同行评议全文、无摘要数据、无试验方案细节"
+],
+"limitations": [
+"仅 PR Newswire 企业新闻稿，摘要字段几乎为空，无研究设计、样本量、主要终点、对照、随访时长等关键信息",
+"CTA 提交或受理不等于获批，更不等于临床试验结果；不能据此推断疗效或安全性",
+"产业资讯属二手线索，存在选择性披露与宣传性表述风险；需待 ClinicalTrials.gov/EU CTR 登记细节或后续同行评议结果验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未披露任何方法学要素（随机化、盲法、样本量、终点定义、对照设置），仅有“II 期”字样，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据或中期分析，证据确定性无法评估；当前状态为试验申报阶段。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "若 FXI siRNA 能在不显著增加颅内出血的前提下降低卒中复发，潜在影响较大；但本条仅报道申报动作，对当前实践的即时影响可忽略。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅新增“一条管线推进至欧盟 II 期申报”的产业信息，不构成对既有抗栓证据体系的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露目标人群的入选标准（卒中类型、时间窗、是否合并房颤、出血风险分层等），适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无任何疗效或出血事件数据，获益风险比无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T01:30:32Z"
 }
 }
 }

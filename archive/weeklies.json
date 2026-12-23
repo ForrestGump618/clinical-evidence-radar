@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T01:20:36Z",
+ "updated_at": "2026-12-23T01:30:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T01:20:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 246 条；从当前候选池保留的 246 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T01:30:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 247 条；从当前候选池保留的 247 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 246,
-    "total_items": 970,
+    "new_items": 247,
+    "total_items": 971,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
     "sources_total": 110,
-    "sources_ok": 107
+    "sources_ok": 108
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 14.8,
+     "heat": 14.7,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -827,6 +827,7 @@
    "ce97f31e785c",
    "ce9890dcd9c2",
    "ce990503b443",
+   "ce9a2e78315b",
    "ce9ab18a33c8",
    "ce9b1646d204",
    "ce9e61e24050",
@@ -5113,6 +5114,23 @@
     "type": "commentary",
     "score": 20.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce9a2e78315b",
+    "title": "Ribo 就 FXI siRNA 药物 RBD1119 用于卒中二级预防向欧盟提交 II 期临床试验申请（ORBIT-XI-Stroke）",
+    "original_title": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke)",
+    "summary": "企业新闻稿称，Ribo 已向欧盟监管机构提交 RBD1119（靶向凝血因子 XI 的小干扰 RNA）用于卒中二级预防的 II 期临床试验申请（CTA），研究代号 ORBIT-XI-Stroke。该条目仅披露监管申报动作，未提供任何疗效、安全性、样本量、终点或对照设计数据。这是产业资讯或监管进程信息，不是研究结果报告，也不是新增循证医学证据。",
+    "url": "https://www.prnewswire.com/news-releases/ribo-submits-eu-phase-2-cta-for-fxi-sirna-rbd1119-in-secondary-stroke-prevention-orbit-xi-stroke-302974092.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce9a2e78315b",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce9a2e78315b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T01:19:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
