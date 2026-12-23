@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T10:50:31Z",
+"updated_at": "2026-12-23T11:01:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41967,6 +41967,445 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T10:50:31Z"
+}
+},
+"ceee0bd8e71f": {
+"hash": "526cebe2f17d86e4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "大麻使用与跌倒风险：BMJ 述评解读 Myran 等的人群队列研究",
+"summary_zh": "该文为 BMJ 述评，评述 Myran 等在加拿大安大略省开展的基于人群的队列研究：因大麻相关急诊就诊的 ≥50 岁成人，随后发生跌倒急诊就诊的风险与因其他原因急诊者相比较；分析校正了其他物质使用与多种慢性疾病等因素。述评强调大麻在老年人群中暴露比例上升（美国 ≥65 岁过去月使用率由 2021 年 4.8% 升至 2023 年 7.0%），需明确其潜在伤害。摘要未给出效应量或置信区间，仅提供述评性描述。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "输入仅为述评正文片段，方向性提示“大麻相关急诊与随后跌倒相关”，但无效应量、置信区间、随访时长或暴露定义，无法判定结果的方向与大小时的明确性。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "被评述的是大人群、基于常规数据的队列研究，比较组设置与多因素校正是其优点，但观察性设计无法排除残余混杂（跌倒风险本身可与慢性病/合用药物共存），且暴露基于“急诊就诊”属较严重暴露的替代指标，信息来自述评而非原始结果，故定位为中等价值的增量观察证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究在老年（≥50 岁）人群中新增了“大麻相关严重暴露事件—后续跌倒”的人群水平关联证据，属于既往证据中较缺乏的年龄段与结局；但新增的是观察性关联证据，而非因果或疗效证据，述评本身不构成原始证据。",
+"key_points": [
+"≥50 岁成人中，因大麻相关急诊就诊者后续因跌倒就诊的风险被作为主要研究问题，对照为因其他原因急诊者。",
+"美国 ≥65 岁人群过去月大麻使用率由 2021 年 4.8% 升至 2023 年 7.0%，暴露基数扩大提升该问题的临床与公共卫生意义。",
+"属观察性关联证据，只能支持风险提示与进一步研究，不能用于推断因果或制定用药许可规则。"
+],
+"limitations": [
+"仅提供述评性片段，缺少原始研究的效应量、CI、随访时间、暴露与结局的具体编码定义。",
+"观察性设计存在残余混杂（合并用药、跌倒史、虚弱、酒精等）与反向因果可能。",
+"暴露以急诊就诊定义，可能低估一般门诊/自行使用人群的风险，外推受限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "所依据研究为大样本、有对照与多因素校正的队列研究，但暴露依赖急诊就诊编码、为观察性设计；而当前材料本身是述评，无原始方法学细节，故方法学评分取中低。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "仅有方向性表述、无效应量与置信区间，且为不可排除残余混杂的观察性关联，确定性偏低。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "可提示老年患者（尤其合并多种慢病或镇静药物者）的大麻相关跌倒风险，可能影响用药咨询与跌倒风险评估，但不改变治疗推荐。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "针对 ≥50 岁人群、以跌倒这一严重临床结局为终点，补充了老年人群的暴露-风险证据空白，属增量观察证据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "数据来自加拿大安大略省单一公共医疗体系的 ≥50 岁急诊人群，暴露定义特殊，向门诊/社区使用者和不同监管环境外推需谨慎。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "材料仅提示伤害信号（跌倒/急诊），未提供任何止痛等医疗获益证据，无法在同一人群中完成获益-风险权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T11:00:59Z"
+}
+},
+"ce9caa3159ec": {
+"hash": "4fc03f4ff4bc1271",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NPR 报道：迷幻药（裸盖菇素）上市前，美国 DEA 需放宽监管限制",
+"summary_zh": "NPR 报道指出，裸盖菇素（psilocybin）可能即将作为获批医疗治疗进入市场，但该物质的多项监管限制可能仍然保留。文中无临床试验数据、疗效或安全性结果，核心是监管流程与可及性问题。",
+"clarity_level": "pending",
+"clarity_reason_zh": "内容为监管前景的新闻描述，既无疗效/安全性数据，也未给出具体的批准决定或时间表，属未定论信息。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属新闻/政策评论类二手信息，无研究设计、样本、结局数据，不能作为循证证据来源；仅可作为监管背景线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报道任何原始试验或系统评价结果，仅讨论监管框架与潜在可及性，不新增疗效或安全性证据。",
+"key_points": [
+"裸盖菇素可能进入获批医疗产品阶段，但 DEA 相关管制可能依然存在。",
+"无临床数据呈现，仅描述监管与可及性前景。",
+"可作为政策/审批动态线索，不构成临床证据。"
+],
+"limitations": [
+"新闻类二手报道，无研究设计、样本量与结果数据。",
+"未区分企业公告、监管决定与原始试验数据。",
+"无法评估适用人群、获益风险与临床影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无研究方法可评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或明确结论，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及临床结局或实践路径的具体变化，未知。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅提供监管议程层面的背景信息，几乎无增量科学证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定人群或适应证范围，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与不良事件数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T11:00:59Z"
+}
+},
+"ce79fab2bcc1": {
+"hash": "41aa16a504abb826",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "UKHSA 发布 B 群脑膜炎球菌（MenB）限时接种通知函",
+"summary_zh": "英国卫生安全局（UKHSA）发布关于 B 群脑膜炎球菌（MenB）限时疫苗接种供应的信息性信函，用于向相关机构传达该限时接种项目的实施安排。摘要仅为一句说明，未包含疫苗方案、目标人群、覆盖率或效果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "属公共卫生行政实施类通知，摘录内容未说明具体人群、时间窗或依据，无法判断其具体推荐内容与明确程度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "为项目管理/沟通文件，非研究或指南推荐证据；无效果、安全性或覆盖率数据，循证价值有限，仅提示存在限时接种政策安排。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "通知可能反映接种政策或供应安排的调整，但材料中无任何数据支持其基于新证据；因此是否带来新增循证证据无法判断。",
+"key_points": [
+"UKHSA 就 MenB 限时接种发布信息性通知函。",
+"摘要缺乏目标人群、实施时间与依据，无法评估推荐内容。",
+"属实施/沟通类文件，不是原始研究或系统评价。"
+],
+"limitations": [
+"摘要过短，未提供接种对象、剂量、时间窗或政策理由。",
+"无覆盖率、有效性或安全性数据。",
+"非同行评议研究证据，不能作为临床决策依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "行政通知文件，无研究方法可评。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "可能反映接种项目安排的变化，但缺乏具体内容，潜在实践影响有限且不明确。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "未见任何新增研究数据，仅属实施信息。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "明确限于英国国家免疫体系语境，且未给出适用人群细节。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疫苗效益或安全性数据，无法权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T11:00:59Z"
+}
+},
+"ce7ee5b2f99b": {
+"hash": "5bc549ec73442b82",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT 观点文章：AI 记录的健康史，患者能否随身携带？",
+"summary_zh": "STAT 观点文章讨论医疗可及性痛点与 AI 健康工具的普及：援引数据称每 1000 人中每月约 200–250 人就医，但近 800 人有症状或患病；波士顿地区调查中部分诊所不接收新患者或预约等待超 6 个月。文章指出约三分之一美国成人过去一年用 AI 聊天机器人获取健康信息，其中 44% 部分因缺乏固定医生或约不到号，18% 以此为主要原因，并主张健康数据/记忆的可携带性。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属观点评论，引用的是描述性流行病学与可及性调查数据，未提出可验证的临床问题、干预或结局，也无数据可携带性的效果证据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "为评论类二手文本，引用的数据为背景性描述统计（部分来源为媒体调查），非同行评议研究，未提供任何干预效果、安全性或比较性结果。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告原始研究或系统评价结果，仅以既有统计和媒体调查支持观点，不构成新增循证医学证据。",
+"key_points": [
+"结论指向初级保健可及性不足与 AI 健康咨询使用的快速增长。",
+"引用的可及性调查（如波士顿诊所调查）为媒体调查，非同行评议研究。",
+"关于健康数据/AI 记忆可携带性的主张属政策与设计倡议，缺少效果证据。"
+],
+"limitations": [
+"评论/观点体裁，存在选择性引用与利益立场可能。",
+"所引数据多为描述性统计或媒体调查，缺少方法学细节与偏倚评估。",
+"无干预效果、临床结局或安全性数据，不能支持任何临床推荐。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 15.0,
+"reason": "非研究性观点文章，引用数据来源与抽样方法未交代，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅描述性统计与媒体调查，无法确立任何因果或效果结论，确定性低。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "讨论可及性与数据可携带性等系统层面议题，对具体临床决策无直接影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "未提供新数据，属对既有现象的解读与倡议。"
+},
+"applicability": {
+"score": null,
+"reason": "面向美国医疗体系语境，且无明确目标人群或干预定义，适用性无法判定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未评估 AI 健康咨询或数据可携带性的获益与风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T11:00:59Z"
+}
+},
+"ce63a721c526": {
+"hash": "1e335d641e256b4f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "观点：STAT+：日本在再生医学监管上的高风险实验并非美国范本",
+"summary_zh": "这是一篇STAT News观点评论，指出日本约12年前启动的再生医学监管改革允许医师主导的、尚未证实的干细胞疗法经委员会审查后用于临床并收费，部分未经充分数据验证的疗法还获得政府批准。作者认为，这一体系不仅对日本患者有风险，还会对包括FDA在内的全球监管产生外溢影响，因此不应作为美国范本。该文全文需付费，因此输入材料仅有开头部分。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "评论的立场（日本模式风险高、不宜效仿）表述明确，但论证细节被付费墙截断，且属于政策观点而非有数据支撑的明确结论或推荐。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 16,
+"evidence_value_reason_zh": "这是观点或评论类二手文章，未提供原始研究设计、样本量或结果数据，不构成可评估的临床证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章属于政策评论与观点表达，未报告新试验数据或系统评价结果，因此不会新增循证医学证据。",
+"key_points": [
+"指出日本再生医学监管有两条路径，其中“医疗行为”路径允许在数据要求较宽松的委员会审查后使用未证实干细胞疗法并收费。",
+"认为部分未充分验证的疗法获得政府批准，会给患者带来风险，并对FDA等国际监管产生外溢影响。",
+"主张日本模式不应成为美国监管范本。"
+],
+"limitations": [
+"属于观点或评论文章，输入材料未提供可核查的原始数据或文献引用细节。",
+"全文需付费，当前只有部分开篇内容，无法评估其论证完整性。",
+"内容涉及监管政策讨论，并非临床疗效或安全性证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "这是评论性文章，没有可评估的研究设计或统计方法。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "这是基于观点的论证，当前可见材料中没有数据支持。"
+},
+"clinical_impact": {
+"score": 18.0,
+"reason": "讨论集中在监管政策和制度层面，不涉及患者层面的临床结局。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "这是二手评述，不提供新的原始证据。"
+},
+"applicability": {
+"score": 28.0,
+"reason": "内容面向监管政策讨论，与具体诊疗决策的适用性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未提供任何获益或风险的量化数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T11:01:33Z"
+}
+},
+"ceb833e95660": {
+"hash": "00dd7c2b576389c4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Tau-PET识别疑似进行性核上性麻痹患者的临床进展轨迹",
+"summary_zh": "《Nature Communications》在线发表的这项研究提示，Tau-PET有助于识别临床诊断尚不确定的进行性核上性麻痹（PSP）患者中那些未来更可能出现明确临床特征的人群。作者认为，这可能支持更早诊断并提高试验入组效率。当前可见内容只有期刊提供的一句话编辑概述，没有样本量、研究设计细节或效应值。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "目前只有一句话的研究概述，没有报告样本量、随访时长、预测准确性（如敏感度、特异度、AUC）或置信区间，因此无法判断该结论是否明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "该研究来自同行评议期刊，针对的是PSP这一诊断困难、需求未满足的领域，方向有临床意义；但当前可见材料只有编辑概述，无法评估设计、样本量和结果强度，因此证据价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "这看起来是一项新的原始影像学生物标志物研究，可能带来增量信息；但当前材料没有报告可以量化的研究结论，因此无法确认它相对于既往Tau-PET研究实际新增了什么。",
+"key_points": [
+"Tau-PET可能帮助识别临床表现尚不典型、但日后会出现明确特征的疑似PSP患者。",
+"研究者提出，这种影像学信息有望支持更早诊断，并提高临床试验入组效率。",
+"当前可见证据仅为期刊编辑概述，没有可量化的预测性能数据。"
+],
+"limitations": [
+"当前材料没有样本量、随访时间、参考标准或效应量，不足以评估诊断准确性。",
+"研究摘要声称能预测“未来更明确的临床特征”，但缺乏外部验证信息和时间窗说明。",
+"它属于影像学诊断或预后研究，距离改变PSP诊疗路径还需要独立验证和可及性评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "这是同行评议期刊的研究，但当前材料缺少设计、样本量、盲法和统计方法细节。"
+},
+"certainty_of_evidence": {
+"score": 32.0,
+"reason": "没有给出效应值和置信区间，只有一个方向性陈述。"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "如果得到验证，可能有助于PSP的早期识别和试验入组，但临床路径的改变尚不确定。"
+},
+"incremental_value": {
+"score": 48.0,
+"reason": "PSP目前缺乏可靠的体内生物标志物，因此该方向有增量意义；但当前材料不足以判断其增量大小。"
+},
+"applicability": {
+"score": 38.0,
+"reason": "Tau-PET的可及性和费用有限，实际应用可能集中在专科中心和试验场景。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "PET属于无创检查，材料和逻辑上可能有益；但当前材料未报告安全性、费用或辐射相关信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T11:01:33Z"
+}
+},
+"ceb73ee67078": {
+"hash": "960d5d1a4ef44ee1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于生物学信息的变分推断实现可解释的细胞表型分析与发现（NetworkVI）",
+"summary_zh": "《Nature Machine Intelligence》刊载的Arnoldt等研究提出深度学习模型NetworkVI，该模型将生物学知识嵌入其架构，用于整合单细胞多组学数据。研究声称它能揭示免疫细胞亚状态、衰老特征和CRISPR扰动效应。它属于计算生物学方法学论文，当前材料未涉及临床终点或患者结局。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "描述只停留在模型定位，即把生物学知识融入架构并整合多组学数据；当前材料没有基准性能、对比方法和数据规模，无法判断其结果的明确程度。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "研究属于方法学或工具开发类论文，尚未涉及临床结局或患者层面的疗效；在当前材料中，看不到可用于实践决策的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "研究提供的是计算分析方法的增量能力，并非临床疗效或诊断证据，因此不构成相对于现有标准诊疗的新增循证医学证据。",
+"key_points": [
+"提出NetworkVI模型，将生物学先验知识纳入变分推断架构，以整合单细胞多组学数据。",
+"据称能够识别免疫细胞的亚状态、衰老相关特征和CRISPR扰动效应。",
+"属于计算方法学论文，当前材料未涉及临床结局。"
+],
+"limitations": [
+"当前材料没有报告基准测试指标、对比模型、数据规模和复现信息。",
+"研究属于生物信息工具，距离临床或转化应用仍需独立验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "这是同行评议期刊的方法学论文，但当前材料缺少性能比较和验证方法的细节。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "描述停留在对功能声称的概述，没有量化指标或统计不确定性。"
+},
+"clinical_impact": {
+"score": 18.0,
+"reason": "研究涉及单细胞组学分析工具，未报告患者层面的结局。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "为可解释的多组学整合提供新的方法学能力，但当前材料不足以判断其相对于已有工具的增量大小。"
+},
+"applicability": {
+"score": 22.0,
+"reason": "它的应用依赖高质量的组学数据和生物信息分析能力，离常规临床使用较远。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未涉及任何临床获益或风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T11:01:33Z"
+}
+},
+"ce826e6207c6": {
+"hash": "f23872d9627305c0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "单细胞遗传学识别跨复杂性状与疾病的细胞类型特异性效应基因",
+"summary_zh": "《Nature Genetics》在线发表的这项研究利用免疫单细胞调控遗传学，识别出影响疾病风险的具体细胞类型和基因。作者认为，这有助于理解疾病生物学并为潜在治疗靶点提供线索。当前材料缺少样本量、队列或组织来源，以及统计显著性阈值等信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "当前材料只有方向性结论（识别出细胞类型和效应基因），没有具体基因数、效应量或多重检验校正信息，因此无法判断结论明确到何种程度。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "该研究来自高影响力同行评议期刊，具有一定的生物学可信度和靶点发现上的增量；但它仍属于机制或靶点发现阶段，未提供治疗干预结果，因此尚不构成临床实践证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "其产出是疾病生物学与靶点线索，而非对现有诊疗方案的疗效或安全性比较；在没有后续功能或临床验证之前，不构成新增临床循证证据。",
+"key_points": [
+"利用免疫细胞的单细胞调控遗传学，将疾病风险信号对应到具体细胞类型和效应基因。",
+"研究结果有助于理解疾病机制，并为潜在治疗靶点提供线索。",
+"当前是遗传学或机制学证据，尚未涉及临床干预验证。"
+],
+"limitations": [
+"当前材料没有报告样本量、队列或组织来源、显著性与效应量，无法评估稳健性。",
+"靶点发现结果尚未经过功能实验或临床干预验证。",
+"适用范围受限于免疫相关性状，向其他疾病的外推有限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 42.0,
+"reason": "这是同行评议期刊的遗传学研究，但当前材料缺少样本量、统计方法和校正策略的细节。"
+},
+"certainty_of_evidence": {
+"score": 32.0,
+"reason": "当前只有方向性陈述，没有具体效应量与不确定性估计。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "研究提供的是潜在治疗靶点线索，尚未产生临床决策影响。"
+},
+"incremental_value": {
+"score": 42.0,
+"reason": "细胞类型分辨率下的效应基因映射为现有GWAS证据提供精细化的增量。"
+},
+"applicability": {
+"score": 22.0,
+"reason": "它的应用要依赖后续转化与试验验证，离临床场景较远。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未涉及任何干预，因此无法评估获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T11:01:33Z"
 }
 }
 }
