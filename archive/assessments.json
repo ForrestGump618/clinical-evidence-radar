@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T17:00:42Z",
+"updated_at": "2026-12-23T17:10:46Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -43561,6 +43561,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T17:00:42Z"
+}
+},
+"ceaa4c363a0f": {
+"hash": "08d74a09e605dfee",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA年终推动临床试验现代化",
+"summary_zh": "Endpoints News报道称，FDA在年末密集出台多项旨在改进临床试验政策的举措，并称这是该机构全年持续关注的方向。摘要内容被截断，未披露具体政策文件、实施时间表或任何研究数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有政策动向概述，摘要截断且未说明具体法规名称、适用范围或监管决定，无法判断明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属行业媒体报道的监管政策动态，既非同行评议研究也非正式监管指南文本，缺乏可评估的方法学与结果数据，不能作为临床证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "监管流程改进新闻不构成对现有标准治疗或既往临床证据的增量证据，未提供任何疗效、安全性或实施效果数据。",
+"key_points": [
+"FDA年末集中推进临床试验相关政策改革",
+"报道仅描述监管动向，未给出具体政策文本与数据",
+"属二手行业资讯，非同行评议研究或正式指南"
+],
+"limitations": [
+"摘要被截断，缺乏具体政策内容与实施细节",
+"未提供任何临床结果、样本或评价指标",
+"媒体二手报道，应回溯FDA官方公告核实"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计与方法学可供评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未呈现任何数据或结论，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "政策若落地可能影响试验流程，但材料未说明具体内容，无法判断临床实践影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅传递监管动向线索，未提供任何新增临床或方法学证据数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用试验类型、疾病领域或实施范围，无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及干预措施的获益或风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T17:10:46Z"
+}
+},
+"ce0f7f1485d4": {
+"hash": "a2f40e2af82cfa40",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Center for Vein Restoration将在全国会议上聚焦血栓与新型静脉治疗",
+"summary_zh": "PR Newswire发布的企业新闻稿称，Center for Vein Restoration将在全国性会议上重点介绍血栓相关问题和新型静脉治疗技术。摘要仅有“PRNewswire”字样，未提供会议名称、报告内容、研究设计或任何数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题与来源，无实质内容，无法判断其传达的具体结论或推荐。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "属企业宣传性新闻稿，无研究设计、样本、结果或同行评议信息，摘要为空，不具备可评估的循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业宣传稿件及会议展示预告未披露任何原始数据，不能视为对现有静脉疾病诊疗证据的新增补充。",
+"key_points": [
+"企业新闻稿，预告在全国会议上的展示主题",
+"摘要缺失，无会议名称、研究设计与结果数据",
+"涉及静脉血栓与静脉治疗技术，但无任何可评估信息"
+],
+"limitations": [
+"摘要仅有来源标记，实质内容完全缺失",
+"企业新闻稿具宣传性质，不可作为疗效或安全性依据",
+"若有会议摘要数据，仍需追溯原始报告或全文以评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或结论，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未披露干预内容与效果，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅为会议展示预告，未提供任何新增证据数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明患者人群、疾病范围或机构条件，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险相关数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T17:10:46Z"
 }
 }
 }
