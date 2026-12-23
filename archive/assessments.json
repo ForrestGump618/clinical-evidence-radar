@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T18:50:41Z",
+"updated_at": "2026-12-23T20:50:47Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -43836,6 +43836,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T18:50:41Z"
+}
+},
+"cee976c5f136": {
+"hash": "5cd64804ae1e72bb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "小鼠试验中的新型疫苗或可预防胃癌",
+"summary_zh": "STAT News 报道一项靶向幽门螺杆菌（H. pylori）关键蛋白的疫苗研究，在小鼠模型中测试，研究者的出发点是一部分感染者长期不出现症状的保护机制。该文为媒体报道，摘要被截断（“Read the rest…”），未提供研究设计细节、样本量、免疫原性或保护效力数据。目前属于临床前早期探索线索，而非临床疗效证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻导语式描述（小鼠、靶向 H. pylori 蛋白），无具体试验设计、终点、结果数值与统计信息，全文被截断，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "来源为媒体对动物实验的报道而非同行评议论文摘要；无样本量、无保护效力数据、无安全性信息，且从动物模型到人体胃癌预防存在巨大转化距离，不构成可用于临床决策的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "小鼠临床前疫苗探索性数据不能作为新增临床循证证据；幽门螺杆菌根除治疗已有成熟循证基础，该线索尚未进入人体验证阶段。",
+"key_points": [
+"靶点为幽门螺杆菌关键蛋白，研究尚处于小鼠临床前阶段",
+"幽门螺杆菌是胃癌的主要风险因素，全球约半数人口感染",
+"报道未给出任何疗效或安全性数值"
+],
+"limitations": [
+"信息来源为 STAT News 报道，无法确认是否已有对应同行评议全文",
+"摘要被截断，缺乏研究设计、样本量、终点与统计结果",
+"动物模型结果不能外推至人群胃癌预防效果与安全性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供动物实验设计、随机化、对照组、样本量等信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅媒体转述的临床前结果，结论确定性极低。"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "距离人体应用与指南推荐极远，短期不改变任何胃癌预防实践。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "提供潜在的疫苗靶点线索，但未形成可量化的增量证据。"
+},
+"applicability": {
+"score": 10.0,
+"reason": "小鼠模型与人群（尤其不同 H. pylori 流行区）之间转化适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何免疫原性、保护效力或不良事件数据，无法权衡获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T20:50:47Z"
+}
+},
+"cee1be91ae47": {
+"hash": "9d298e9e25ff9e8d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "研究显示一种手术或可让假肢感觉像身体的自然延伸",
+"summary_zh": "STAT News 报道一项手术干预，可能帮助截肢者将假肢感知为身体的一部分（embodiment，具身感），而具身感与假肢使用率相关。摘要仅为科普性导语且被截断，未说明手术方式、研究设计、样本量及任何测量结果。属于信息不足的早期报道，无法评估其对康复实践的指导意义。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有概念性描述（具身感的重要性），无研究设计、受试者数、干预方式与结局数据，全文被截断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "无任何可核对的研究方法或结果信息，且来源为媒体报道而非同行评议摘要，无法判断证据等级或效应大小。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "因缺乏可评估的研究设计与结果，无法判断其相对既有假肢康复与神经接口证据是否有实质增量。",
+"key_points": [
+"关注点为假肢的具身感，而非单纯功能学指标",
+"具身感较强与假肢使用率更高相关",
+"报道未提供手术方式、样本量与结局数据"
+],
+"limitations": [
+"信息来源为 STAT News 报道，非同行评议研究摘要",
+"摘要被截断，缺少研究设计、样本量、终点与统计结果",
+"无法判断受试者人群、随访时长与安全性（如神经损伤、再次手术风险）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究类型、对照设置、样本量等，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "无任何结果数据，结论确定性无法建立。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "若成立可影响假肢康复与神经接口方向，但目前无可用结果支持。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅为线索性报道，相对既有假肢康复证据的增量无法确认。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "截肢人群异质性大（截肢平面、时间、神经瘤等），适用条件完全未说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "手术侵入性与获益均未报告，无法权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T20:50:47Z"
+}
+},
+"ce051bcc2a9a": {
+"hash": "958eadfc8ea7a862",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "整合实验室数据与连续远程监测以改进早期预警评分",
+"summary_zh": "该研究基于 SWITCH 队列（2023 年使用 Healthdot 监测的成人肿瘤外科患者）开展探索性事后二次分析，将心率、呼吸频率等连续可穿戴数据与常规实验室指标（白细胞、CRP）整合构建 CLUE 评分，预测 Clavien–Dindo ≥II 级术后并发症。完整病例数据集为 155 例患者的 198 次观测，心率+白细胞+CRP 是最常被选择的组合（46.2% 的 bootstrap 迭代）；CLUE 中位 AUC 0.72，高于 CREWS 的 0.58。该结果仅经 bootstrap 内部验证，摘要末尾被截断。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究设计（事后二次分析）、数据来源、样本量、预测因子筛选与主要区分度指标均有报告，但摘要末尾被截断，未见校准度、置信区间与外部验证信息。",
+"evidence_value_level": "low",
+"evidence_value_score": 44,
+"evidence_value_reason_zh": "属于探索性事后二次分析、单中心小样本（155 人/198 次观测），仅用 bootstrap 内部验证，AUC 0.72 提示中等区分度且未报告校准与临床净获益，尚需外部验证与前瞻性影响研究，故证据价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对既有连续远程早期预警评分（CREWS），加入常规实验室指标显示区分度提升（0.72 vs 0.58），具有增量信号；但为小样本探索性事后分析且无外部验证，是否构成稳定的新增循证证据尚不确定。",
+"key_points": [
+"连续可穿戴体征 + 白细胞 + CRP 的组合在 46.2% 的 bootstrap 迭代中被选中",
+"CLUE 评分中位 AUC 0.72，优于 CREWS 的 0.58（内部袋外样本评估）",
+"为探索性事后二次分析，样本仅 155 例患者/198 次观测"
+],
+"limitations": [
+"事后二次分析、单队列小样本，存在过拟合与选择偏倚风险",
+"仅内部 bootstrap 验证，缺乏外部人群验证与校准度报告",
+"摘要被截断，未报告临床净获益、预警负荷与假阳性影响"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "采用 bootstrap 迭代与袋外评估有一定规范性，但为事后探索性分析、样本量小、无外部验证且缺少校准评估。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "AUC 提升仅基于内部验证、样本仅 198 次观测，效应估计不确定。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "若能外部验证，或可减少 EWS 假阳性并及时识别术后并发症，但本阶段无临床结局或干预影响研究。"
+},
+"incremental_value": {
+"score": 52.0,
+"reason": "把常规实验室指标纳入连续监测 EWS 具有明确增量思路，且对照 CREWS 显示更好区分度。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "限于单中心成人肿瘤外科患者与特定可穿戴设备（Healthdot），向普通病房与其他人群外推性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告增加实验室指标后的报警频率、假阳性负担与临床处置信息，获益风险无法量化。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T20:50:47Z"
+}
+},
+"cefc1b0f34ac": {
+"hash": "391361076a7afb2b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ICU中平均体循环充盈压与心脏效率的实时测量",
+"summary_zh": "发表于 Nature Communications 的方法学研究，通过常规采集的压力波形估算平均体循环充盈压，并在心脏外科术后重症人群中展示其风险分层能力与不同生理表型的区分能力。摘要仅为期刊一句话式简介，未提供样本量、参考方法、验证方式与预测效能数据。需查看全文才能评估其方法学质量与临床价值。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有期刊简介式描述（方法来源、目标人群、用途宣称），缺少样本量、金标准比较、验证队列与任何效能数值，无法判断结论强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "思路具有生理学价值（从已有压力波形无创估算平均体循环充盈压），但所给信息不足以评估准确度、可重复性与临床效用；单一人群（心脏外科术后）也是探索性应用，尚不足以改变血流动力学监测实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若方法在独立队列中与参考标准一致并能改善结局，或为增量证据；仅凭现有简介无法确认其相对既有血流动力学评估手段的实际增量。",
+"key_points": [
+"从常规采集的压力波形估算平均体循环充盈压",
+"在心脏外科术后 ICU 人群展示风险分层与生理表型识别",
+"摘要为期刊简介，未给出样本量、验证方法与效能数据"
+],
+"limitations": [
+"摘要信息极简，缺少样本量、参考标准与准确性/校准度数据",
+"未见外部验证或与既有血流动力学指标的头对头比较",
+"单一人群（心脏外科术后）结果外推至内科 ICU 人群不确定"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "为方法学开发研究，但仅一句话摘要，无法判断波形采集条件、金标准对照与验证流程。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "无任何统计效能或验证数据可核对，结论确定性低。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "若能实时准确估算体循环充盈压，或可辅助休克分型与容量决策，但目前未展示对治疗或结局的影响。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "将估算方法建立在已有压力波形上具备推广潜力，增量价值有待全文数据验证。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "人群限于心脏外科术后重症患者，依赖特定压力波形采集与算法，跨场景适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无创估算理论上风险较低，但未报告误判导致临床调整的潜在风险，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T20:50:47Z"
 }
 }
 }

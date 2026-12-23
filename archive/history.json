@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T18:50:18Z",
+ "updated_at": "2026-12-23T20:50:17Z",
  "items": {
+  "cee976c5f136": {
+   "title": "New vaccine tested in mice may prevent stomach cancer",
+   "title_zh": "小鼠试验中的新型疫苗或可预防胃癌",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-23T19:00:00Z",
+   "first_seen_at": "2026-12-23T20:50:17Z",
+   "organization": "STAT News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.statnews.com/2026/12/23/thomas-boren-h-pylori-stomach-cancer-vaccine-qa/?utm_campaign=rss",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "cee1be91ae47": {
+   "title": "Scientists show a surgery could help prosthetics feel like a natural extension of the body",
+   "title_zh": "研究显示一种手术或可让假肢感觉像身体的自然延伸",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-23T19:00:00Z",
+   "first_seen_at": "2026-12-23T20:50:17Z",
+   "organization": "STAT News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/?utm_campaign=rss",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ceaa4c363a0f": {
    "title": "The FDA's end-of-year trial modernization push",
    "title_zh": "FDA年终推动临床试验现代化",
@@ -161,6 +193,22 @@
    "evidence_value_score": 10,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce051bcc2a9a": {
+   "title": "Integrating laboratory data and continuous telemonitoring to improve early warning scores",
+   "title_zh": "整合实验室数据与连续远程监测以改进早期预警评分",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-23T14:00:00Z",
+   "first_seen_at": "2026-12-23T20:50:17Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001150",
+   "evidence_value_score": 44,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "cea11dcee652": {
    "title": "In HelloNation, Insurance Expert Chris Semans Shares Life Insurance Planning Strategies",
@@ -401,6 +449,22 @@
    "evidence_value_score": 10,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "cefc1b0f34ac": {
+   "title": "Real-time measurement of mean systemic filling pressure and cardiac efficiency in the intensive care unit",
+   "title_zh": "ICU中平均体循环充盈压与心脏效率的实时测量",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-23T00:00:00Z",
+   "first_seen_at": "2026-12-23T20:50:17Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41467-026-80717-z",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "cefbfcc6ef3f": {
    "title": "Conformal prediction as a framework for evaluating uncertainty in real world clinical AI",
