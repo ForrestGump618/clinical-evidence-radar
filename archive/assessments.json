@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T22:10:25Z",
+"updated_at": "2026-12-23T22:40:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44166,6 +44166,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T22:10:25Z"
+}
+},
+"ce3224167771": {
+"hash": "0d6151cf718545bc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ELSO/AAST 2026 创伤患者体外膜氧合（ECMO）GRADE 共识指南（与欧洲创伤与急诊外科学会 ESTES 合作制定）",
+"summary_zh": "该文件为 ELSO 与 AAST（联合 ESTES）发布的创伤患者体外生命支持（ECLS）/ECMO 应用 GRADE 共识临床实践指南，发表于同行评议期刊《Journal of Trauma and Acute Care Surgery》（2026-12）。但可见摘要全文仅为教育用途说明与免责声明，未包含任何具体 PICO 问题、证据总结、推荐条目或推荐强度。因此无法据此评估其推荐内容、证据确定性及其对当前创伤 ECMO 实践的潜在影响。",
+"clarity_level": "pending",
+"clarity_reason_zh": "输入信息仅含指南标题与通篇免责声明式摘要，无任何推荐意见、证据分级或结局数据，无法判断推荐明确性，故标记为 pending（信息不足）。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "标题提示采用 GRADE 方法且由 ELSO/AAST/ESTES 等权威学会联合制定，理论上具有较高潜在循证价值；但可见材料未提供任何推荐内容、证据表、共识流程或方法学细节，无法核验其证据基础与结论强度，按信息不足处理，不能赋予高循证等级。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "因未提供推荐条目与证据总结，无法判断其相对既有创伤 ECMO/ECLS 证据或既有学会立场文件是否新增证据或改变推荐；需查阅指南全文及其中引用的研究清单后才能判断。",
+"key_points": [
+"ELSO/AAST 与 ESTES 合作发布的 GRADE 共识临床实践指南，主题为创伤患者 ECLS/ECMO 的临床应用，发表于同行评议期刊（2026-12）。",
+"可获取摘要仅为教育用途声明与免责条款，未包含任何推荐意见、证据等级或临床结局信息。",
+"在无全文推荐内容的情况下，无法判断其对创伤 ECMO 适应证、时机、转运或撤机等实践的影响。"
+],
+"limitations": [
+"仅有题录与免责声明式摘要，缺乏 PICO 问题、系统检索策略、证据等级表、推荐强度及患者代表参与情况，无法进行方法学质量评价。",
+"指南自述为教育用途、不构成标准治疗，且不承诺更新，解读需结合全文与当地 ECMO 中心资质条件。",
+"未提供任何支持推荐的患者结局或安全性数据来源，不能作为临床处方依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "题名提示采用 GRADE 方法并有学会联合制定，但材料未提供检索策略、证据合成、共识与投票流程等细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要未呈现任何研究数量、样本、偏倚风险或证据确定性评级结果，未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无推荐内容，无法评估其对创伤患者 ECMO 启动时机、适应证选择等临床决策的影响，未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "缺少与既往 ELSO/AAST 或创伤 ECMO 证据的对照信息，无法判断增量价值，未知。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群为创伤患者，但摘要未说明适用场景、资源要求与实施条件，且指南自述不构成标准治疗，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要无任何疗效或安全性结局数据，获益风险无法评估，未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T22:40:40Z"
+}
+},
+"ceb23cbf07e5": {
+"hash": "809cd01a5348bab2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "数据安全事件通知（myLaurel，Nobis, LLC 及其关联医疗机构）",
+"summary_zh": "该稿件为 PR Newswire 发布的产业/企业公告，内容为 Nobis, LLC（以 myLaurel 名义经营）就一起数据安全事件发布通知，称可能存在未经授权访问部分个人信息的风险。全文与疾病治疗、药物疗效或临床结局无关，属于非临床的健康资讯类公告。",
+"clarity_level": "clear",
+"clarity_reason_zh": "公告性质明确：为企业发布的数据安全/隐私事件通知，内容指向清晰，不涉及临床疗效或诊疗推荐，其性质本身可判定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "该条目既非临床试验、系统评价，也非诊疗指南或监管批准文件，不含任何患者结局、干预措施或风险-获益数据，对临床循证决策无证据价值贡献，故评为 insufficient。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "企业数据安全事件通知不属于新的临床研究证据，也不改变任何标准治疗或指南推荐，相对既有循证证据体系无增量。",
+"key_points": [
+"PR Newswire 发布的企业公告，内容为 myLaurel（Nobis, LLC 及关联医疗机构）个人信息安全事件通知。",
+"不涉及任何药物、器械、临床干预、疗效或安全性结局数据。",
+"对临床实践与指南推荐无证据增量。"
+],
+"limitations": [
+"属于企业公告/新闻稿类二手资讯，未经同行评议，且非临床研究设计。",
+"未提供经核实的受影响人群规模、数据类别及监管处置结论。",
+"与临床诊疗决策无关，不应纳入医学证据评估或处方依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非医学研究设计，无研究人群、对照或结局评价方法可评述，不适用。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "非临床证据，无证据确定性概念可评分。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "内容与患者诊疗、给药或手术决策无关，无法评估临床实践影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "非临床研究或监管批准信息，不具备相较现有诊疗证据的增量价值，无法评分。"
+},
+"applicability": {
+"score": null,
+"reason": "面向个人信息受影响的个人与相关机构，非临床适用人群，不适用。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无任何临床疗效或安全性数据，获益风险不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T22:40:40Z"
 }
 }
 }

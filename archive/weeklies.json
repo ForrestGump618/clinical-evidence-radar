@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T22:10:15Z",
+ "updated_at": "2026-12-23T22:40:17Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T22:10:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 296 条；从当前候选池保留的 296 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-23T22:40:17Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 298 条；从当前候选池保留的 298 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 296,
-    "total_items": 1020,
+    "new_items": 298,
+    "total_items": 1022,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
     "sources_total": 110,
-    "sources_ok": 109
+    "sources_ok": 110
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 8.1,
+     "heat": 8.0,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -341,7 +341,7 @@
      "event_id": "evt-7f7c71f40a49",
      "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
      "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
-     "heat": 11.8,
+     "heat": 11.6,
      "importance": 0,
      "participant_count": 2,
      "update_count": 1,
@@ -763,6 +763,7 @@
    "ce2dc18f3cd9",
    "ce2f41afb5e1",
    "ce313d5b8136",
+   "ce3224167771",
    "ce341499c9e8",
    "ce3473610151",
    "ce34b099de4a",
@@ -897,6 +898,7 @@
    "ceaf34c66557",
    "ceaf5ec7c59e",
    "ceb1f7179ba7",
+   "ceb23cbf07e5",
    "ceb2d13f0498",
    "ceb3725c8ecf",
    "ceb37ddf3bde",
@@ -6024,6 +6026,40 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceb23cbf07e5",
+    "title": "数据安全事件通知（myLaurel，Nobis, LLC 及其关联医疗机构）",
+    "original_title": "Notice of Data Security Incident",
+    "summary": "该稿件为 PR Newswire 发布的产业/企业公告，内容为 Nobis, LLC（以 myLaurel 名义经营）就一起数据安全事件发布通知，称可能存在未经授权访问部分个人信息的风险。全文与疾病治疗、药物疗效或临床结局无关，属于非临床的健康资讯类公告。",
+    "url": "https://www.prnewswire.com/news-releases/notice-of-data-security-incident-302974604.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb23cbf07e5",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb23cbf07e5.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T22:34:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce3224167771",
+    "title": "ELSO/AAST 2026 创伤患者体外膜氧合（ECMO）GRADE 共识指南（与欧洲创伤与急诊外科学会 ESTES 合作制定）",
+    "original_title": "ELSO/AAST 2026 GRADE Consensus Guideline on Extracorporeal Membrane Oxygenation for Trauma Patients: Developed in collaboration with the European Society for Trauma and Emergency Surgery.",
+    "summary": "该文件为 ELSO 与 AAST（联合 ESTES）发布的创伤患者体外生命支持（ECLS）/ECMO 应用 GRADE 共识临床实践指南，发表于同行评议期刊《Journal of Trauma and Acute Care Surgery》（2026-12）。但可见摘要全文仅为教育用途说明与免责声明，未包含任何具体 PICO 问题、证据总结、推荐条目或推荐强度。因此无法据此评估其推荐内容、证据确定性及其对当前创伤 ECMO 实践的潜在影响。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191224/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce3224167771",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce3224167771.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "The journal of trauma and acute care surgery",
+    "published_at": "2026-12-15T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 9.5,
     "score_label": "信息不足",
     "tags": []
    }
