@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T09:10:59Z",
+"updated_at": "2026-12-23T10:10:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41802,6 +41802,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T09:10:59Z"
+}
+},
+"ce59a5251bdc": {
+"hash": "c590b3e1f0a86482",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NEJM Evidence 发表病例报告：Cellenkos 的 CXCR4 富集脐带血 Treg（CK0804）成功挽救治疗多线难治性急性胃肠道 GVHD",
+"summary_zh": "企业新闻稿称，NEJM Evidence 发表了 1 例经多线治疗失败的急性胃肠道移植物抗宿主病（GI-GVHD）患者，使用 CXCR4 富集脐带血调节性 T 细胞产品 CK0804 后获得“成功挽救治疗”的病例报告。该条目为企业自行发布的二手资讯，正文未提供患者基线、既往治疗线数、GVHD 分级、缓解判定标准、随访时长或安全性数据。单例病例报告仅属假说生成性线索，不能作为疗效结论或处方依据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿标题与一句话内容，缺摘要、患者特征、具体结局指标（如 GI-GVHD 缓解率、激素减量、生存随访）与不良事件信息，无法判断“成功挽救”的定义和持久性。",
+"evidence_value_level": "low",
+"evidence_value_score": 26,
+"evidence_value_reason_zh": "载体为同行评议期刊的病例报告，但研究设计为 n=1 无对照观察，且当前可见信息仅为产业新闻稿转述，缺关键数据与终点定义，属早期探索性/假说生成层面证据，不足以支撑疗效或指南层面结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "对 CXCR4 富集脐带血 Treg 治疗难治性 GI-GVHD 而言，该病例仅增加一个有限的人体安全性/有效性信号，未提供系统性对照数据，无法判断其相对现有二线/三线方案（如芦可替尼、ECP、间充质干细胞等）是否构成新增循证证据。",
+"key_points": [
+"企业与媒体新闻稿称 NEJM Evidence 发表 CK0804（CXCR4 富集脐带血 Treg）治疗多线难治性急性 GI-GVHD 的病例报告。",
+"研究层面仅为单例病例观察，无对照、无明确结局定义与随访信息可核。",
+"属早期探索性线索，不能推断疗效、剂量方案或改变现有 GVHD 治疗路径。"
+],
+"limitations": [
+"仅有新闻稿文本，无摘要/全文数据，患者基线、既往治疗、GVHD 分级与随访均不可知。",
+"n=1 病例报告，存在发表偏倚与选择偏倚，无法区分药物效应、自然病程或其他合并治疗贡献。",
+"信息源为企业发布的产业资讯，存在利益相关倾向，尚未经独立解读或监管审评确认。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 15.0,
+"reason": "单例病例报告，无对照、无预设终点与盲法，方法学强度为最低级别观察性描述。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "新闻稿未提供任何可核验的定量结果与随访数据，效应估计确定性极低。"
+},
+"clinical_impact": {
+"score": 14.0,
+"reason": "若成立可能为难治性 GI-GVHD 提供新思路，但目前仅单例，对临床决策几无直接影响。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "为该细胞产品增加一个有限的人体使用记录，相对既往临床前或早期数据属小幅增量。"
+},
+"applicability": {
+"score": 10.0,
+"reason": "适用人群极窄（多线难治急性 GI-GVHD），且缺乏可推广的患者选择标准与产品可及性信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "新闻稿未报告任何不良事件、感染、复发或 CRS 等风险信息，获益/风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T10:10:36Z"
 }
 }
 }
