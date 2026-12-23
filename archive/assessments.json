@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T01:40:36Z",
+"updated_at": "2026-12-23T02:00:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41472,6 +41472,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T01:30:32Z"
+}
+},
+"cebd8ff79808": {
+"hash": "72362868c3e09442",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ribo 向欧盟提交 FXI siRNA 药物 RBD1119 用于卒中二级预防的 II 期临床试验申请（ORBIT-XI-Stroke）",
+"summary_zh": "Ribo（瑞博生物）通过新闻稿宣布已向欧盟监管机构提交 RBD1119（靶向凝血因子 XI 的 siRNA）用于卒中二级预防的 II 期临床试验申请（CTA），研究代号 ORBIT-XI-Stroke。该稿件仅披露注册申报这一监管动作，未提供任何疗效、安全性、给药方案或样本量数据。属于企业公告性质的一手登记进展信息，不构成新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有 CTA 提交这一监管动作的公告，无研究设计细节、样本量、主要终点或任何结果数据，疗效与安全性结论完全待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "信息仅为药物新闻稿中的临床试验申请进展，无同行评议数据、无结果、无对照信息，证据价值属信息不足级；不能据此形成任何临床或指南层面的推断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "按定义的证据增量评估，该条目不含任何新增疗效/安全性数据；FXI 抑制用于卒中二级预防已有多个在研项目（如 FXI 抑制剂与 siRNA 类）处于 II/III 期，因此本条目既未产生数据也未改变现有证据格局。",
+"key_points": [
+"Ribo 宣布向欧盟提交 RBD1119（FXI siRNA）用于卒中二级预防的 II 期 CTA，研究代号 ORBIT-XI-Stroke。",
+"稿件未披露样本量、终点、剂量方案或任何疗效/安全性数据。",
+"属于企业公告/申报进展，不构成新增循证医学证据。"
+],
+"limitations": [
+"仅为药企新闻稿的监管申报动作，无结果数据，无法评估疗效与出血安全性。",
+"无研究设计、对照设置与入组人群信息，方法学质量无法评价。",
+"同时包含企业与传播平台利益相关，表述可能存在选择性披露；需以 ClinicalTrials.gov/EU CTR 登记和后续同行评议全文核实。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "尚未公开研究设计、随机化、对照、样本量与终点定义，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据，证据确定性无从谈起，属 pending。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "仅为临床试验获批前申报环节，距离临床实践决策极远，目前无任何实践影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "FXI 通路及 siRNA 抑制策略在卒中二级预防中已有多个在研项目，本条为进入欧盟 II 期的进展信息，增量主要为研发进度而非证据增量。"
+},
+"applicability": {
+"score": null,
+"reason": "入组人群、地区、卒中类型与既往治疗背景未披露，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "尚无人源疗效与出血风险数据，获益-风险无法评估；FXI 抑制理论上出血风险较低但未被本条数据证实。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T02:00:36Z"
 }
 }
 }

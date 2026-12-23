@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T01:40:17Z",
+ "updated_at": "2026-12-23T02:00:23Z",
  "items": {
+  "cebd8ff79808": {
+   "title": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke)",
+   "title_zh": "Ribo 向欧盟提交 FXI siRNA 药物 RBD1119 用于卒中二级预防的 II 期临床试验申请（ORBIT-XI-Stroke）",
+   "item_type": "drug_news",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-23T01:57:00Z",
+   "first_seen_at": "2026-12-23T02:00:23Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/ribo-submits-eu-phase-2-cta-for-fxi-sirna-rbd1119-in-secondary-stroke-prevention-orbit-xi-stroke-302974114.html",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce9a2e78315b": {
    "title": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke)",
    "title_zh": "Ribo 就 FXI siRNA 药物 RBD1119 用于卒中二级预防向欧盟提交 II 期临床试验申请（ORBIT-XI-Stroke）",
