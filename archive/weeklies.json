@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T11:00:20Z",
+ "updated_at": "2026-12-23T12:40:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T11:00:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 264 条；从当前候选池保留的 264 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T12:40:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 265 条；从当前候选池保留的 265 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 264,
-    "total_items": 988,
+    "new_items": 265,
+    "total_items": 989,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
     "sources_total": 110,
-    "sources_ok": 110
+    "sources_ok": 109
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 11.2,
+     "heat": 10.6,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -718,6 +718,7 @@
    "ce1c0683628a",
    "ce1c08803223",
    "ce1ca7ee9897",
+   "ce1d649b4074",
    "ce1de8a919e1",
    "ce201442f124",
    "ce216456a014",
@@ -5437,6 +5438,23 @@
     "type": "research",
     "score": 33.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce1d649b4074",
+    "title": "基石药业宣布舒格利单抗（CEJEMLY®）全球商业化里程碑之年",
+    "original_title": "CStone Delivers Landmark Year of Global Commercialization for Sugemalimab (CEJEMLY®)",
+    "summary": "基石药业通过企业新闻稿公布舒格利单抗（sugemalimab，CEJEMLY®）的全球商业化进展：已在40余个国家获得监管批准、在8个国家取得报销资格、上半年实现首张处方，并将商业合作伙伴扩展至5家、覆盖60余个市场。该稿件为产业资讯/企业公告，未提供任何新的临床试验疗效或安全性数据，也未说明所指适应症、批准所依据的试验或监管机构清单。",
+    "url": "https://www.prnewswire.com/news-releases/cstone-delivers-landmark-year-of-global-commercialization-for-sugemalimab-cejemly-302974346.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1d649b4074",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1d649b4074.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T12:36:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
