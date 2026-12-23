@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T01:30:19Z",
+ "updated_at": "2026-12-23T01:40:17Z",
  "items": {
   "ce9a2e78315b": {
    "title": "Ribo Submits EU Phase 2 CTA for FXI siRNA RBD1119 in Secondary Stroke Prevention (ORBIT-XI-Stroke)",
@@ -15,6 +15,22 @@
    "doi": null,
    "url": "https://www.prnewswire.com/news-releases/ribo-submits-eu-phase-2-cta-for-fxi-sirna-rbd1119-in-secondary-stroke-prevention-orbit-xi-stroke-302974092.html",
    "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ceba5a4d4063": {
+   "title": "A Multi-phase, Dose-Escalation followed by an Open-label, Randomized, Crossover Study of Oral ASTX030 (Cedazuridine and Azacitidine Given in Combination) Versus Subcutaneous Azacitidine in Subjects with Myelodysplastic Syndromes (MDS), Chronic Myelomonocytic Leukemia (CMML), or Acute Myeloid Leukemia (AML)",
+   "title_zh": "口服ASTX030（cedazuridine联合阿扎胞苷）对比皮下注射阿扎胞苷治疗MDS、CMML或AML的多阶段剂量递增+开放随机交叉研究（II/III期整合）",
+   "item_type": "trial",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-23T00:00:00Z",
+   "first_seen_at": "2026-12-22T01:50:26Z",
+   "organization": "Taiho Oncology Inc.",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-515098-93-00",
+   "evidence_value_score": 15,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
@@ -1503,6 +1519,22 @@
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07918846",
    "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce900e0e89a3": {
+   "title": "A Phase 3 Randomized, Active-controlled, Open-label, Multicenter Study to Compare the Efficacy and Safety of MK-2870 Monotherapy Versus Treatment of Physician’s Choice as Second-line Treatment for Participants with Recurrent or Metastatic Cervical Cancer (TroFuse-020/GOG-3101/ENGOT-cx20)",
+   "title_zh": "MK-2870单药对比医生选择治疗用于铂类化疗及抗PD-1/PD-L1治疗后复发或转移性宫颈癌二线治疗的III期随机对照研究（TroFuse-020/GOG-3101/ENGOT-cx20）",
+   "item_type": "trial",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-22T00:00:00Z",
+   "first_seen_at": "2026-12-19T01:40:19Z",
+   "organization": "Merck Sharp & Dohme LLC",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2023-508323-12-00",
+   "evidence_value_score": 18,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
@@ -3346,22 +3378,6 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
-  "ceba5a4d4063": {
-   "title": "A Multi-phase, Dose-Escalation followed by an Open-label, Randomized, Crossover Study of Oral ASTX030 (Cedazuridine and Azacitidine Given in Combination) Versus Subcutaneous Azacitidine in Subjects with Myelodysplastic Syndromes (MDS), Chronic Myelomonocytic Leukemia (CMML), or Acute Myeloid Leukemia (AML)",
-   "title_zh": "口服 ASTX030（cedazuridine 与阿扎胞苷复方）对比皮下注射阿扎胞苷治疗 MDS、CMML 或 AML 的多阶段剂量递增+开放标签随机交叉研究（含 ASTX030 联合 Venetoclax 的 II 期部分）",
-   "item_type": "trial",
-   "specialty_id": "oncology",
-   "published_at": "2026-12-21T00:00:00Z",
-   "first_seen_at": "2026-12-22T01:50:26Z",
-   "organization": "Taiho Oncology Inc.",
-   "nct_id": null,
-   "pmid": null,
-   "doi": null,
-   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-515098-93-00",
-   "evidence_value_score": 15,
-   "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
-  },
   "ceaf34c66557": {
    "title": "When life gives you lemons",
    "title_zh": "胶质瘤诱导的酸中毒促进血管周胶原沉积并限制CD8+ T细胞浸润（Nature Reviews Cancer 研究亮点）",
@@ -3473,22 +3489,6 @@
    "evidence_value_score": 18,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
-  },
-  "ce900e0e89a3": {
-   "title": "A Phase 3 Randomized, Active-controlled, Open-label, Multicenter Study to Compare the Efficacy and Safety of MK-2870 Monotherapy Versus Treatment of Physician’s Choice as Second-line Treatment for Participants with Recurrent or Metastatic Cervical Cancer (TroFuse-020/GOG-3101/ENGOT-cx20)",
-   "title_zh": "MK-2870单药对比医生选择方案二线治疗复发/转移性宫颈癌的III期随机开放标签研究（TroFuse-020/GOG-3101/ENGOT-cx20）",
-   "item_type": "trial",
-   "specialty_id": "oncology",
-   "published_at": "2026-12-21T00:00:00Z",
-   "first_seen_at": "2026-12-19T01:40:19Z",
-   "organization": "Merck Sharp & Dohme LLC",
-   "nct_id": null,
-   "pmid": null,
-   "doi": null,
-   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2023-508323-12-00",
-   "evidence_value_score": 12,
-   "clarity_level": "pending",
-   "adds_new_evidence": "no"
   },
   "ce815e8f511b": {
    "title": "Two-Part Study for Dose Determination of Vesleteplirsen (SRP-5051) (Part A), Then Dose Expansion (Part B) in Participants With Duchenne Muscular Dystrophy Amenable to Exon 51-Skipping Treatment",

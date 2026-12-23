@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T01:30:32Z",
+"updated_at": "2026-12-23T01:40:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -26774,58 +26774,58 @@
 }
 },
 "ce900e0e89a3": {
-"hash": "ce72b0d632cd8386",
+"hash": "0ba78d2ae8a64e98",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "MK-2870单药对比医生选择方案二线治疗复发/转移性宫颈癌的III期随机开放标签研究（TroFuse-020/GOG-3101/ENGOT-cx20）",
-"summary_zh": "该登记为Merck Sharp & Dohme申办的III期随机、活性对照、开放标签、多中心研究，计划入组268例在铂类双药化疗及抗PD-1/PD-L1治疗后进展的复发/转移性宫颈癌患者，比较MK-2870单药与医生选择方案。登记列出PFS、OR、DOR、AE、生活质量等终点，但当前无结果数据。仅有注册信息，不能据此判断疗效或安全性优劣。",
+"title_zh": "MK-2870单药对比医生选择治疗用于铂类化疗及抗PD-1/PD-L1治疗后复发或转移性宫颈癌二线治疗的III期随机对照研究（TroFuse-020/GOG-3101/ENGOT-cx20）",
+"summary_zh": "MSD登记的III期、随机、活性对照、开放标签、多中心研究，计划入组268例经铂类双药化疗及抗PD-1/PD-L1治疗后进展的复发或转移性宫颈癌患者，比较MK-2870单药与医生选择治疗（含替索单抗维多汀、吉西他滨、长春瑞滨、培美曲塞、伊立替康、拓扑替康等）。主要终点为PFS、OR、缓解持续时间及安全性、生活质量等，目前无结果披露。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有试验注册信息且has_results为false，主要终点字段为空，尚无任何疗效或安全性结果，无法形成明确结论。",
+"clarity_reason_zh": "仅有注册信息与终点列表，未公布任何疗效或安全性结果，无法就MK-2870在二线宫颈癌中的价值给出结论。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 12,
-"evidence_value_reason_zh": "属于尚未公布结果的III期试验注册记录，设计信息有限，不能作为疗效或安全性证据使用。",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "登记信息显示为设计合理的III期随机活性对照研究（含PFS/OR、安全性、生活质量及TTD终点），但无结果数据，证据价值暂不可评估；若阳性结果公布，可能对该高未满足需求人群的二线选择产生实质影响。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "注册信息本身不构成新增循证证据；该研究未来可能填补铂类及PD-1/PD-L1经治宫颈癌二线治疗证据空白，但需待结果发布。",
+"new_evidence_reason_zh": "当前仅为登记状态，无结果披露，尚未新增循证证据；其潜在增量在于抗PD-1/PD-L1治疗失败后宫颈癌二线人群的随机对照数据。",
 "key_points": [
-"III期随机、活性对照、开放标签、多中心设计，计划入组268例。",
-"目标人群为铂类双药化疗及抗PD-1/PD-L1治疗后进展的复发/转移性宫颈癌。",
-"比较MK-2870单药与医生选择方案，当前无结果，无法评价疗效和安全性。"
+"III期随机、开放标签、活性对照、多中心，计划268例，人群为铂类及抗PD-1/PD-L1治疗后进展的复发/转移性宫颈癌",
+"主要终点包括PFS、客观缓解、缓解持续时间、AE及停药、TTD与EORTC QLQ-C30生活质量",
+"对照组为医生选择治疗，包含替索单抗维多汀、吉西他滨、长春瑞滨、培美曲塞、伊立替康、拓扑替康等"
 ],
 "limitations": [
-"无结果数据，主要终点字段为空，无法评估疗效与安全性。",
-"开放标签设计可能影响主观终点和生活质量终点的解读。",
-"仅见注册摘要，缺少完整入排标准、统计假设、盲法及安全性监测细节。"
+"仅注册信息，无疗效/安全性结果，不能作为治疗选择依据",
+"开放标签设计与生活质量等主观终点存在潜在偏倚，需完整方案与盲态评估细节",
+"摘要未说明PD-L1状态分层、既往治疗线数及MK-2870剂量方案细节"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 60.0,
-"reason": "III期随机活性对照多中心设计具备一定方法学基础，但为开放标签且仅登记摘要，缺少样本量假设、统计计划和盲法细节。"
+"score": 45.0,
+"reason": "题名与摘要明确随机、活性对照、多中心III期设计及PFS/OR等硬终点，但为开放标签、无可评估的统计假设与盲态评估细节。"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "尚无结果数据，无法评价疗效或安全性的证据确定性。"
+"reason": "无结果数据，无法评估证据确定性。"
 },
 "clinical_impact": {
 "score": null,
-"reason": "结果未公布，无法判断对复发/转移性宫颈癌二线治疗实践的影响。"
+"reason": "结果未公布，对二线宫颈癌实践的影响未知。"
 },
 "incremental_value": {
-"score": null,
-"reason": "无结果数据，无法判断相较现有医生选择方案是否具有增量证据价值。"
+"score": 35.0,
+"reason": "抗PD-1/PD-L1治疗失败后的复发/转移性宫颈癌二线治疗选择有限，随机对照数据具潜在增量价值，但目前尚未产生。"
 },
 "applicability": {
-"score": 55.0,
-"reason": "目标人群明确为铂类及抗PD-1/PD-L1经治的复发/转移性宫颈癌，与未满足需求相关，但研究中心地区及完整入排标准未展示。"
+"score": 60.0,
+"reason": "目标人群定义清晰（铂类双药及抗PD-1/PD-L1治疗后进展的复发/转移性宫颈癌），对照为医生选择治疗，与临床实际较贴近；但人群异质性（既往治疗线数与药物可及性）未知。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无疗效和不良事件结果，获益风险无法评估。"
+"reason": "无安全性数据（AE/停药仅为计划终点），获益-风险无法评估。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-22T01:40:33Z"
+"assessed_at": "2026-12-23T01:40:36Z"
 }
 },
 "ce91efb4a7bd": {
@@ -34988,58 +34988,58 @@
 }
 },
 "ceba5a4d4063": {
-"hash": "6c39c29f690cb029",
+"hash": "485714d46914ee64",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "口服 ASTX030（cedazuridine 与阿扎胞苷复方）对比皮下注射阿扎胞苷治疗 MDS、CMML 或 AML 的多阶段剂量递增+开放标签随机交叉研究（含 ASTX030 联合 Venetoclax 的 II 期部分）",
-"summary_zh": "该条目为 EU CTIS 登记的 II/III 期整合研究（申办方 Taiho Oncology，计划入组 588 例），在 MDS、CMML 或 AML 患者中比较口服 ASTX030 与皮下阿扎胞苷，并设 ASTX030 联合 Venetoclax 的 II 期药代/安全性/疗效部分。主要终点包括 TEAE/SAE、LINE-1 去甲基化率变化、MDS/CMML 的临床缓解率、无 AML 生存、缓解持续时间、OS、起效时间与输血独立性等。登记记录未显示任何结果，且 primary_outcomes 字段为空，目前仅为在研究方案信息，不构成疗效或安全性结论。",
+"title_zh": "口服ASTX030（cedazuridine联合阿扎胞苷）对比皮下注射阿扎胞苷治疗MDS、CMML或AML的多阶段剂量递增+开放随机交叉研究（II/III期整合）",
+"summary_zh": "Taiho Oncology在EU CTIS登记的II/III期整合研究，计划入组588例MDS/CMML/AML患者，比较口服ASTX030与皮下阿扎胞苷；III期部分主要终点包括TEAE/SAE、LINE-1去甲基化变化率及MDS/CMML的临床缓解率、无AML生存、缓解持续时间、OS等；II期部分探索ASTX030联合venetoclax的药代动力学与CR+CRh/CR+CRi率。目前仅为注册信息，未披露任何结果。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有关键信息登记与终点描述，has_results 为 false、primary_outcomes 为空，未提供任何可解读的疗效或安全性数据，因此无法对结果或推荐作出明确性判断。",
+"clarity_reason_zh": "仅有EU CTIS注册信息与部分终点文字（主要终点描述在摘要中被截断），无结果数据，无法判断疗效与安全性优劣。",
 "evidence_value_level": "insufficient",
 "evidence_value_score": 15,
-"evidence_value_reason_zh": "属于尚未公开结果的干预性试验注册信息：无样本量分层结果、无效应估计、无置信区间，不能作为支持或否定某疗法的循证依据；其证据价值将在结果完整披露后（尤其同行评议全文）才可评估。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "研究本身（III 期、开放标签随机交叉、含联合 Venetoclax 的药代/疗效部分）具备未来产生新增证据的潜力，但在无结果的前提下，目前相对于现有标准治疗（含皮下/静脉阿扎胞苷及已上市口服低甲基化制剂）没有新增任何循证证据。",
+"evidence_value_reason_zh": "登记状态为“已获授权”，has_results为false，无任何可评估的疗效或安全性数据；口服低甲基化药物替代皮下给药属于给药途径优化，需等待随机对照结果才能判断其循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "目前仅登记、无结果，尚未相对于皮下阿扎胞苷这一既有标准治疗新增循证证据；若未来公布随机对照结果，可能在给药便利性/暴露一致性方面产生增量证据。",
 "key_points": [
-"EU CTIS 登记的 II/III 期整合研究，计划 588 例，涵盖 MDS、CMML 与 AML 三类髓系肿瘤人群。",
-"主要终点以安全性（TEAE/SAE）、药效学（LINE-1 去甲基化率）及临床终点（缓解率、AML-free survival、DOR、OS、输血独立）为主，并设 ASTX030 联合 Venetoclax 的 II 期药代/CR+CRh 部分。",
-"当前为无结果的注册信息，只能说明研究方向，不能用作决策或指南变更依据。"
+"设计为剂量递增后开放、随机、交叉比较口服ASTX030与皮下阿扎胞苷，计划588例MDS/CMML/AML患者",
+"III期主要终点含安全性、LINE-1去甲基化药效学指标及MDS/CMML临床缓解率、无AML生存、OS等",
+"II期部分探索ASTX030联合venetoclax的PK与CR+CRh/CR+CRi率"
 ],
 "limitations": [
-"仅有注册信息，无结果数据，不能评估实际疗效、安全性与获益-风险。",
-"primary_outcomes 字段为空，主要终点的确切定义、统计假设与分析计划不明确。",
-"开放标签、随机交叉设计用于缓解率和 OS 等临床终点可能存在交叉污染与报告偏倚（交叉设计对临床性终点适用性需方案层面确认）。"
+"仅注册信息，无结果，任何疗效/安全性结论均不成立",
+"主要终点文字在公开摘要中被截断，终点定义与统计假设不可核验",
+"开放标签、交叉设计与剂量递增阶段并存，方法学细节与偏倚控制需完整方案才能评估"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 50.0,
-"reason": "登记显示为随机、开放标签、交叉设计并包含剂量递增阶段及联合 Venetoclax 的药代子研究，设计本身有结构；但仅凭登记无法评估随机方法、交叉处理对生存类终点的偏倚控制及统计计划细节。"
+"score": 30.0,
+"reason": "题名与摘要可见随机、开放标签、交叉及剂量递增设计框架，但无随机化比例、交叉安排、样本量假设等细节，且主要终点描述不完整。"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "没有任何结果或效应估计，证据确定性无法判断。"
+"reason": "无结果数据，无法评估证据确定性。"
 },
 "clinical_impact": {
 "score": null,
-"reason": "无疗效/安全性数据，对临床实践的影响未知。"
+"reason": "尚无疗效/安全性数据，对临床实践的影响未知。"
 },
 "incremental_value": {
-"score": 45.0,
-"reason": "口服低甲基化制剂替代皮下给药已有同类先例，本研究的增量可能体现在“阿扎胞苷+cedazuridine”这一具体组合的 III 期确证性证据及与 Venetoclax 联用的药代数据；但在结果缺失时增量尚未实现。"
+"score": 20.0,
+"reason": "口服cedazuridine+阿扎胞苷属于给药途径优化，现有皮下/静脉阿扎胞苷已有标准证据，本品增量价值待随机对照结果验证。"
 },
 "applicability": {
-"score": 60.0,
-"reason": "人群覆盖 MDS、CMML 与 AML，样本量 588 例，与血液肿瘤常规诊疗人群高度重叠；但入排标准、患者年龄与体能状态、地域分布等未在登记中给出，适用性细节待明确。"
+"score": 55.0,
+"reason": "目标人群（MDS/CMML/AML）与临床常见适应症一致，但入组标准、地区分布与分层因素在摘要中未明示。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "登记中仅列出将以 TEAE/SAE 作为评估内容，但无安全性结果数据，获益风险无法判断。"
+"reason": "无安全性数据（TEAE/SAE仅为计划终点），获益-风险无法判断。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-22T01:50:40Z"
+"assessed_at": "2026-12-23T01:40:36Z"
 }
 },
 "ce15b29a6b8e": {
