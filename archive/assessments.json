@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T02:00:36Z",
+"updated_at": "2026-12-23T03:21:04Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41527,6 +41527,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T02:00:36Z"
+}
+},
+"ce3acadd7c55": {
+"hash": "3e48ab37dd7d6828",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "临床可转化的Tet-On调控二聚化Caspase9安全开关可快速终止CAR-T细胞活性",
+"summary_zh": "该Nature Communications论文报道了一种多西环素（Tet-On）调控的二聚化Caspase-9自杀开关，可在需要时快速清除CAR-T细胞。摘要称，该开关在小鼠中能够防止致死性毒性，针对实体瘤CAR-T的on-target/off-tumor毒性问题。目前可见信息仅为期刊摘要性介绍，无样本量、效应量及人体数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对研究方向的表述明确（小鼠体内可快速清除CAR-T并防止致死性毒性），但未给出动物数量、给药方案、清除效率、对肿瘤控制的影响等具体数值，也未涉及人体数据，因此结果明确性只能算中等。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属临床前（小鼠）概念验证研究，且仅能看到期刊摘要性简介，无法评估对照设置、样本量、盲法及统计；现有的iCasp9等自杀开关已进入临床研究，本研究主要是在可控性（Tet-On诱导）上做技术增量。结论尚未在人体验证，不足以支撑实践改变。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "对安全开关这一技术方向而言，它增加了新的临床前方法学证据（可诱导、二聚化Caspase9），但相对于现有临床标准治疗或已有自杀开关的临床证据，并未新增可改变临床决策的循证证据；价值取决于后续非人灵长类及早期人体试验。",
+"key_points": [
+"开发多西环素（Tet-On）诱导的二聚化Caspase-9安全开关，用于快速终止CAR-T细胞活性",
+"小鼠实验中该开关可快速清除CAR-T细胞并防止致死性毒性，针对实体瘤on-target/off-tumor毒性",
+"定位为临床可转化的安全开关设计，目前为临床前概念验证"
+],
+"limitations": [
+"仅有期刊摘要性简介，缺少样本量、对照组、清除效率与肿瘤控制等具体结果数据",
+"证据层级为小鼠临床前研究，尚无人或非人灵长类安全性/有效性数据",
+"Tet-On调控依赖多西环素给药，存在诱导剂依从性、免疫原性及CAR-T被提前清除导致疗效损失等未被本摘要回答的问题"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供实验设计细节（动物数量、随机/盲法、对照设置、统计方法），无法从材料判断，故不评分。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅为小鼠临床前概念验证，且信息来自摘要性介绍，确定性低。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "若未来在人体验证，可提升CAR-T安全性管理能力，但目前无人体数据，对当前临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "相较已用于临床研究的iCasp9等自杀开关，主要增量在于小分子诱导的可控性与二聚化设计，属技术性而非循证层面的增量。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "研究对象为小鼠，向人体（尤其是实体瘤CAR-T患者）的适用性、诱导剂剂量与清除动力学均未知。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "潜在获益是可控地终止CAR-T以规避致死性毒性；潜在风险包括误诱导或诱导不足、清除CAR-T导致抗肿瘤疗效丧失、诱导系统免疫原性，均未在可见信息中量化。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T03:21:04Z"
 }
 }
 }
