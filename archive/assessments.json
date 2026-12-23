@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T12:40:33Z",
+"updated_at": "2026-12-23T13:01:14Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -42461,6 +42461,391 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T12:40:33Z"
+}
+},
+"ce9b11c7cb59": {
+"hash": "bb63c335ba0ba0db",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI 是否将重蹈全球健康领域的覆辙：原则先行，可及性永远缺席？",
+"summary_zh": "这是一篇 BMJ 评论/分析文章，以“2025年5月世界卫生大会通过 WHO 大流行协议、原则容易达成但对知识持有者的可执行共享义务难以落实”为类比，警示 AI 领域的重大发现集中于私营实验室、层层设限。文中借黎曼假设证明的传闻性案例展开论述，没有提供任何具体研究设计、样本或结果数据。其核心主张是：应建立对知识持有者的可强制执行的共享义务，而不是只停留在原则宣言。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属观点/评论性文章而非研究或指南，未给出可量化结果或可操作的推荐条目，论点明确但无法转化为明确的实践结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "无原始数据、无系统检索方法、无对照或结局评估，仅属规范性论证与评论观点；在循证价值分级中不具备可采信的直接证据力。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文未产生新的临床或流行病学数据，也未整合系统证据，仅提出政策与治理层面的观点，不构成相对于现有标准治疗/证据的新增循证证据。",
+"key_points": [
+"讨论 AI 时代知识生产集中于私营主体所致的可及性与治理风险。",
+"以 WHO 大流行协议的经验类比：原则易达成、可执行义务难落实。",
+"未提供任何原始数据或结果指标。"
+],
+"limitations": [
+"评论/观点文章，无研究方法学与数据来源。",
+"摘要被截断，无法评估论证完整性与引用证据质量。",
+"不涉及临床结局，不能作为诊疗或政策决策的直接证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文章，无研究设计、样本、统计学或偏倚控制可供评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "属论证性观点，不存在可评估的证据确定性（无数据、无置信度）。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "不涉及具体临床干预或结局，对临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅提供治理与政策视角的观点增量，非循证证据增量。"
+},
+"applicability": {
+"score": 10.0,
+"reason": "面向政策与治理层面讨论，对具体诊疗场景不可直接适用。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未评估任何干预的获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T13:00:58Z"
+}
+},
+"ceae04242e7b": {
+"hash": "3db076ad88f616bb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "超越主动脉：Marfan 综合征作为一种弥漫性动脉病变",
+"summary_zh": "该文为 Heart 期刊的评论文章，引用 Abdul Nabi 等的多中心队列（783 例 Marfan 综合征患者），指出 32% 存在非夹层的主动脉外动脉瘤、超过 5% 发生不依赖于主动脉根部病变的主动脉外夹层。作者据此主张 MFS 不应仅被视为主动脉根部疾病，而是弥漫性全身动脉病变，随访与影像评估范围可能需要相应调整。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "结论方向明确（MFS 为弥漫性动脉病变），但文中仅给出二手汇总的患病率数字，未交代筛查影像方式、随访方案或临床终点，尚不能直接形成可执行的推荐。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "基于大样本多中心队列（783 例）的描述性患病率数据，对该概念具支持价值，但为观察性、无对照设计，且此处仅为评论性二次摘要，尚不足以改变指南推荐的筛查策略。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了主动脉外动脉瘤（32%）与主动脉外夹层（>5%）的具体患病率估计，较既往“仅关注胸主动脉”的认知属新增描述性证据；但该证据来自其引用的队列，本文仅为二手概述。",
+"key_points": [
+"783 例多中心 MFS 队列：32% 存在非夹层性主动脉外动脉瘤，>5% 出现主动脉外夹层。",
+"提示主动脉外血管事件可独立于主动脉根部病变，支持“弥漫性动脉病变”概念。",
+"可能提示需要扩展影像学筛查与随访范围，但本文未给出具体方案。"
+],
+"limitations": [
+"为评论文章，未报告队列的方法学细节（影像筛查方式、随访时间、事件判定与失访情况）。",
+"观察性描述数据，无法区分患病率与发生率，也不能证明筛查的临床获益。",
+"需查阅原始队列全文方能评价偏倚风险与外部适用性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "引用的大型多中心队列是方法学优势，但评论未交代筛查方法、事件判定标准与偏倚控制，无法充分评估。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "单一大样本观察性队列的一致性描述数据，具有一定确定性但缺乏验证队列与因果推断能力。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "若成立，可能影响 MFS 患者的全血管影像评估频率与随访范围，但缺乏获益-危害及成本效果数据。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "将关注点从主动脉根部扩展至全血管床，提供了较新的患病率数据，属概念与描述性证据增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群为多中心 MFS 专科队列，可外推至专科随访人群，但基层及一般人群适用性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "文中未报告扩展筛查与干预的获益与危害数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T13:00:58Z"
+}
+},
+"ce3bfc2fa37e": {
+"hash": "15d5a064ffd43981",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "合并心力衰竭的主动脉瓣狭窄患者：绝非良性",
+"summary_zh": "该文为 Heart 期刊评论，针对同期 Heitzinger 等《主动脉瓣狭窄在心力衰竭全谱中的影响与预后意义：一项队列研究》进行述评。文中指出 AS 与 HF 在病理生理上相互交织、互为恶化，并援引 ESC 与 ACC/AHA 指南中将主动脉瓣置换称为重度症状性 AS 或无症状且 LVEF<50% 患者的 I 类推荐。摘要本身未给出该队列的具体结果或效应量。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "诊评仅阐述背景与指南现状，未在摘要中报告被评队列的关键结果，无法判断其对具体临床决策（如干预阈值、时机）的影响。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属针对观察性队列的评论类文章，摘要未含任何结果数据，证据价值依赖其引用的原始队列；本文自身不产生可直接引用的新增证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "被评队列（AS 在 HF 全谱中的预后意义）可能提供预后分层的新数据，但摘要未呈现结果，本评论本身亦未新增数据，故无法确认证据增量。",
+"key_points": [
+"强调 AS 与 HF 在血流动力学与病理生理上的双向恶化关系。",
+"援引现行指南：重度症状性 AS 或无症状且 LVEF<50% 为 AVR 的 I 类推荐。",
+"摘要未呈现被评队列的具体结果，仅定义问题与背景。"
+],
+"limitations": [
+"仅为评论，摘要中无样本量、随访时长与效应量。",
+"无法评估被评队列的混杂控制、AS 严重度分级标准等关键方法学。",
+"未提供可直接用于改变实践的数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "评论本身无独立方法学；被评队列的设计细节在摘要中不可见，无法评估。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "仅能确认存在一项队列研究及其主题；结果数据缺失，证据确定性无法判断而偏低。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "涉及 AS 合并 HF 的干预时机与阈值等实际决策点，但摘要未提供可支持改变实践的数据。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "所提指南推荐为既有标准，评论部分未见超出现有证据的新增内容。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "面向老年人群常见共病场景，临床适用面广，但具体人群定义取决于未呈现的队列结果。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告干预获益与风险比较数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T13:00:58Z"
+}
+},
+"cee34a3b8fb8": {
+"hash": "9a933edd6978ac39",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "人类监督下的智能体 AI 用于药物重定位的假设生成与实验辅助",
+"summary_zh": "该条目为 npj Digital Medicine 的在线发表记录，仅提供题名与 DOI，未提供摘要内容。从题名可推测研究主题是“人类监督下的智能体 AI 在药物重定位中用于假设生成和实验辅助”，但具体设计、样本、模型评价方式与结果均不可见。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与 DOI，无摘要、无结果，无法对研究结论的明确性作出任何判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "除题名外无任何可评估信息，无法判断研究设计、终点与偏倚风险，按信息不足处理；题名层面的AI方法学论文通常属早期探索性研究。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无摘要可循，无法确认是否提供了前瞻性验证、真实世界药物重定位命中率或对照比较；不能将其视为已确立的新增循证证据。",
+"key_points": [
+"npj Digital Medicine 在线发表，仅题名可见。",
+"主题为人类监督的智能体 AI 辅助药物重定位假设生成与实验操作。",
+"无摘要，无法获取研究设计、样本与结果。"
+],
+"limitations": [
+"摘要缺失，题名不足以评估研究质量与结论强度。",
+"AI 方法学论文的早期结果多为计算或临床前验证，尚需外部验证。",
+"无法确认是否经过前瞻性临床验证或同行评议的完整数据支持。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、数据来源、对照设置与评价指标均未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果信息，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无法判断该 AI 方法是否产生可临床落地的药物重定位结果。"
+},
+"incremental_value": {
+"score": null,
+"reason": "缺乏结果数据，无法与既有计算药物重定位证据比较增量。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、应用场景与技术可及性均未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或危害相关数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T13:00:58Z"
+}
+},
+"cec186b83d33": {
+"hash": "a99cce6d61527a6e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ivosidenib 在新诊断 AML 患者中有效",
+"summary_zh": "这是《Nature Reviews Clinical Oncology》刊出的一则研究亮点（Research Highlight），标题指出 IDH1 抑制剂 ivosidenib 在新诊断急性髓系白血病（AML）中有效。所给材料只有标题和 DOI，未提供研究设计、样本量、对照组、缓解率或生存数据，也未说明所对应的是哪项原始试验。因此，目前无法评估其疗效证据的强度，也不能据此改变对 ivosidenib 的临床定位。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要字段只有标题性表述（“effective”），没有可核查的终点数据、研究设计或人群定义，结果方向可推测但强度无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "这属于期刊的二次研究亮点，并非完整的原始研究报告；现有信息仅有标题和 DOI，缺少设计、样本和结果，不具备循证评估所需的要素。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该文本身是二次解读，不构成新增数据；如果其所指的底层试验是一项新发表的前瞻性随机研究，则底层试验可能带来新增证据，但当前材料无法确认底层研究是否为新的或仅为既往试验的随访/汇总。",
+"key_points": [
+"这是期刊研究亮点，并非原始论文全文",
+"仅提示 ivosidenib 在新诊断 AML 中“有效”，没有可核查的疗效数据",
+"目前无法确定所依托的底层试验及其设计"
+],
+"limitations": [
+"缺少研究设计、样本量、对照组、终点和随访时间",
+"未标注 IDH1 突变状态、联合方案（如阿扎胞苷或强化疗）与年龄亚组，而适用人群不明就无法外推",
+"未提供安全性、耐受性和获益-风险信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "材料未披露底层研究的方法学细节，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无效应量与置信区间信息，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "如果底层研究是随机对照研究，且针对新诊断 IDH1 突变 AML，则可能有影响；但当前只有标题，无法量化"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法确认这是新增数据，还是对既往证据的二次转述"
+},
+"applicability": {
+"score": null,
+"reason": "缺少突变筛选、联合方案与人群特征的信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未报告不良事件、分化综合征或安全性信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T13:01:14Z"
+}
+},
+"ce97ba32ea91": {
+"hash": "7411307ca622fc93",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "血小板源性细胞外囊泡中具有强抑瘤功能的亚群可实现靶向治疗递送",
+"summary_zh": "《Nature Biomedical Engineering》报道，活化血小板来源的小细胞外囊泡可选择性靶向肿瘤细胞，并递送抑瘤 microRNA，在多种肿瘤模型中抑制肿瘤进展。该研究属于临床前递送技术验证，提示了一种潜在的靶向给药载体策略，但尚无人体药代动力学、剂量或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确给出了机制方向（活化血小板来源的 sEV、选择性靶向、递送抑瘤 miRNA）和模型层面的结果，但未给出具体瘤种、载药效率或效应量。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "这属于临床前概念验证的报道，距离临床实践和指南推荐较远，当前只能视为转化线索而非循证治疗证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "其新增的是临床前机制与递送技术证据，而非临床疗效证据；对现有肿瘤治疗标准实践没有直接增量。",
+"key_points": [
+"活化血小板来源的小细胞外囊泡能够选择性靶向肿瘤细胞",
+"装载抑瘤 microRNA 后在多种肿瘤模型中抑制进展",
+"属于临床前递送平台概念验证，尚未进入人体研究"
+],
+"limitations": [
+"无人体数据、药代动力学与安全性资料",
+"摘要未说明瘤种范围、动物模型数量和效应量",
+"细胞外囊泡制品的规模化生产、批次一致性和监管路径不明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "在多个肿瘤模型中进行验证是优点，但摘要未披露具体方法、对照设计和样本量"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "临床前模型的结果外推至人体时不确定性高，缺乏剂量-效应与重复性信息"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "目前没有临床终点数据，短期内不改变任一瘤种的治疗实践"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "提出了血小板来源 sEV 亚群选择性靶向这一新概念，对递送领域有增量，但不属于临床证据增量"
+},
+"applicability": {
+"score": 20.0,
+"reason": "适用瘤种、给药途径和可制造性均未说明，临床可及性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有报告安全性、免疫原性或脱靶效应数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T13:01:14Z"
+}
+},
+"ce06123a9b0f": {
+"hash": "5780ed522d382f9d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肠道微生物组调节肌萎缩侧索硬化（ALS）的进展",
+"summary_zh": "《Nature Microbiology》研究分析 ALS 患者肠道微生物组，发现 Phocaeicola vulgatus 的一个菌株与疾病进展较慢相关，并在 ALS 小鼠模型中复制出该表型。该结果提示微生物组与 ALS 进展存在关联，并指向潜在的干预靶点，但仍属于人群关联加动物验证的机制性证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确给出关联菌种和模型验证，但未报告队列样本量、效应量、混杂校正或干预试验结果。",
+"evidence_value_level": "low",
+"evidence_value_score": 36,
+"evidence_value_reason_zh": "这是观察性关联研究加动物机制验证，可为后续干预试验提供假设，但尚不足以形成 ALS 临床管理或指南推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增的是微生物组-ALS 进展关联与菌株层面机制证据，属于假设生成阶段；尚无干预试验证明调节该菌可改变临床进程。",
+"key_points": [
+"ALS 患者肠道中 Phocaeicola vulgatus 的特定菌株与疾病进展较慢相关",
+"该表型在 ALS 小鼠模型中得到复制，支持其机制相关性",
+"属于假设生成性证据，尚不能据此推荐微生物组干预"
+],
+"limitations": [
+"观察性关联无法排除反向因果与饮食、用药等混杂",
+"摘要未提供队列规模、随访时间、效应量及统计校正信息",
+"动物模型到人体的转化不确定性高，缺乏干预性临床数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "人类菌群分析结合小鼠表型复制是较完整的设计，但摘要缺少样本量、混杂控制和盲法等关键细节"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "这属于关联性证据，并且只有动物模型层面的机制验证，因果性仍不明确"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "没有干预试验或临床终点数据，对 ALS 现有治疗实践影响有限"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "把特定菌株与 ALS 进展速度联系起来，提供了可检验的新假设"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用人群（ALS 亚型、病程阶段）、地域与饮食背景未界定，外推受限"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及任何干预措施的安全性或获益-风险数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T13:01:14Z"
 }
 }
 }
