@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T20:50:47Z",
+"updated_at": "2026-12-23T21:10:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44056,6 +44056,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T20:50:47Z"
+}
+},
+"cef624d7f6a0": {
+"hash": "5ff369c9a87fd140",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Refresh 发布《2027年佛罗里达州医疗美容（Med Spa）趋势患者指南》",
+"summary_zh": "这是一条来自 PR Newswire 的企业新闻稿，仅宣布 Refresh 面向患者发布了关于2027年佛罗里达州医疗美容（Med Spa）趋势的科普/导览指南。摘要仅有“PRNewswire”字样，未包含任何研究设计、样本量、结局指标或监管批准信息。该内容属于面向消费者的行业趋势与营销类资讯，不构成临床证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿标题与发布方，没有任何可核查的临床结果、推荐意见或数据，无法判断其具体主张与明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该材料为企业新闻稿，报道的是面向消费者的医疗美容趋势指南，没有研究设计、数据、对照或监管批准信息，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为患者科普/营销导览，不涉及新试验结果、系统评价或指南更新，因此未新增任何相对于现有标准实践的循证证据。",
+"key_points": [
+"企业新闻稿，宣布发布面向患者的 Med Spa 趋势指南",
+"无研究设计、样本量、结局数据或监管批准信息",
+"属消费级科普与营销内容，非临床证据"
+],
+"limitations": [
+"仅有标题与发布方，摘要正文缺失，无法核实任何具体内容",
+"PR Newswire 属付费新闻发布渠道，未经同行评议或独立核实",
+"未说明是否涉及具体治疗项目、适应证、安全性或监管状态"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无任何可评估的研究设计、方法或偏倚控制信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据、无结局、无来源说明，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "面向消费者的医疗美容趋势导览，不提供临床决策信息，对实践几乎无影响。"
+},
+"incremental_value": {
+"score": 3.0,
+"reason": "属营销/科普性质的行业资讯，相较现有临床证据无增量价值。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "仅涉及佛罗里达州医疗美容消费场景，与常规临床诊疗人群及路径不相关。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提及任何干预、适应证或安全性信息，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T21:10:32Z"
 }
 }
 }
