@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T16:10:34Z",
+"updated_at": "2026-12-23T17:00:42Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -42025,58 +42025,58 @@
 }
 },
 "ce9caa3159ec": {
-"hash": "4fc03f4ff4bc1271",
+"hash": "7730736425355b9c",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "NPR 报道：迷幻药（裸盖菇素）上市前，美国 DEA 需放宽监管限制",
-"summary_zh": "NPR 报道指出，裸盖菇素（psilocybin）可能即将作为获批医疗治疗进入市场，但该物质的多项监管限制可能仍然保留。文中无临床试验数据、疗效或安全性结果，核心是监管流程与可及性问题。",
-"clarity_level": "pending",
-"clarity_reason_zh": "内容为监管前景的新闻描述，既无疗效/安全性数据，也未给出具体的批准决定或时间表，属未定论信息。",
+"title_zh": "裸盖菇素类药物接近FDA获批，但严格限制可能仍将保留",
+"summary_zh": "这是一则NPR新闻报道，指出裸盖菇素（psilocybin）可能即将作为获批医疗手段上市，但相关物质的使用限制可能仍将保留。摘要仅为图片说明，未提供任何试验数据、审批文件或监管决定细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻导语式描述（“可能即将”“限制可能保留”），无具体审批状态、适应症、疗效或安全性数据，无法判断结论明确性。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 10,
-"evidence_value_reason_zh": "属新闻/政策评论类二手信息，无研究设计、样本、结局数据，不能作为循证证据来源；仅可作为监管背景线索。",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于大众媒体报道而非同行评议研究全文，且无研究设计、样本量或结果数据可评估，不能作为循证依据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "未报道任何原始试验或系统评价结果，仅讨论监管框架与潜在可及性，不新增疗效或安全性证据。",
+"new_evidence_reason_zh": "新闻转述未提供原始试验数据或监管批准文件，不构成相对既有证据的新增循证医学证据。",
 "key_points": [
-"裸盖菇素可能进入获批医疗产品阶段，但 DEA 相关管制可能依然存在。",
-"无临床数据呈现，仅描述监管与可及性前景。",
-"可作为政策/审批动态线索，不构成临床证据。"
+"裸盖菇素可能作为获批治疗进入市场，但配套使用限制可能保留",
+"摘要仅为图片说明，未含监管决定或试验结果细节",
+"属大众媒体二手报道，非同行评议原始研究"
 ],
 "limitations": [
-"新闻类二手报道，无研究设计、样本量与结果数据。",
-"未区分企业公告、监管决定与原始试验数据。",
-"无法评估适用人群、获益风险与临床影响。"
+"无研究设计、样本、疗效或安全性数据",
+"媒体解读，可能存在简化或时间线不确定",
+"无法核实所涉监管状态的具体依据"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "非研究性报道，无研究方法可评价。"
+"reason": "非原始研究，无方法学信息可评估"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "无任何数据或明确结论，证据确定性无法评估。"
+"reason": "仅有新闻性表述，无数据支撑确定性"
 },
 "clinical_impact": {
 "score": null,
-"reason": "未涉及临床结局或实践路径的具体变化，未知。"
+"reason": "未提供适应症与疗效数据，无法判断对临床实践的影响"
 },
 "incremental_value": {
-"score": 10.0,
-"reason": "仅提供监管议程层面的背景信息，几乎无增量科学证据。"
+"score": null,
+"reason": "未呈现相对既有证据的增量信息"
 },
 "applicability": {
 "score": null,
-"reason": "未界定人群或适应证范围，适用性未知。"
+"reason": "目标人群、给药条件与限制内容均未描述"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无疗效与不良事件数据，获益风险无法评估。"
+"reason": "无获益或风险评估数据"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-23T11:00:59Z"
+"assessed_at": "2026-12-23T17:00:37Z"
 }
 },
 "ce79fab2bcc1": {
@@ -43341,6 +43341,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T16:10:34Z"
+}
+},
+"cefbfcc6ef3f": {
+"hash": "7ac2b175bb5838f3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "共形预测作为评估真实世界临床AI不确定性的框架",
+"summary_zh": "npj Digital Medicine在线发表一篇方法学文章，题为将共形预测（conformal prediction）作为评估真实世界临床AI不确定性的框架。可见信息仅限标题与DOI，摘要正文缺失。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅提供题名与发表信息，无摘要、研究设计或结果描述，无法评估明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "信息仅为题名，缺少方法细节、验证队列与性能指标，无法评估方法学质量与临床价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "共形预测在临床AI中的应用可能具有方法学增量，但因无摘要内容，无法确认其相对既有校准/不确定性量化方法的实际新增证据。",
+"key_points": [
+"主题为共形预测用于临床AI不确定性评估的方法学框架",
+"归为期刊研究类，但仅见标题与DOI",
+"无摘要、数据或验证结果可供评估"
+],
+"limitations": [
+"摘要缺失，仅题名不足以判断研究质量",
+"未说明数据来源、队列规模与评估指标",
+"方法学框架类文章，是否经外部验证未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，无法评估研究设计与验证方法"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果信息，确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未描述对临床决策或流程的影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "相对现有不确定性量化方法的增量未知"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用场景、数据模态与人群"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床获益或风险信息"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T17:00:37Z"
+}
+},
+"cec98bca44f3": {
+"hash": "d4d635fdbbead868",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于超声图像的人工智能用于睾丸扭转与恶性肿瘤的鉴别诊断",
+"summary_zh": "npj Digital Medicine在线发表一项研究，题为利用人工智能基于超声图像鉴别睾丸扭转与恶性肿瘤。当前仅见标题与DOI，缺少摘要、样本量、模型性能与验证方式等信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名，无研究设计、数据来源与诊断性能指标，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "临床问题（急性阴囊鉴别诊断）具潜在价值，但缺少摘要与任何性能数据，无法评估方法学质量、偏倚风险与临床可用性。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若为多中心前瞻验证可构成增量证据，但现有信息仅题名，无法确认是否相对既有超声判读与AI模型存在新增证据。",
+"key_points": [
+"主题为AI辅助超声鉴别睾丸扭转与睾丸恶性肿瘤",
+"仅见题名与发表信息，无摘要",
+"缺乏样本量、参考标准与诊断准确性数据"
+],
+"limitations": [
+"摘要缺失，无法评估敏感度/特异度等诊断性能",
+"参考标准、数据来源与是否存在外部验证均未知",
+"单中心回顾性设计或频谱偏倚风险无法排除"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、样本与参考标准未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "鉴别睾丸扭转属急症决策，但缺性能数据无法评估实际影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "相对既有影像AI研究的增量未知"
+},
+"applicability": {
+"score": null,
+"reason": "未说明人群、设备、采集条件与部署环境"
+},
+"benefit_risk": {
+"score": null,
+"reason": "误诊（漏诊扭转）风险与获益无数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T17:00:37Z"
+}
+},
+"ce313d5b8136": {
+"hash": "90ed45cbd6d51834",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "RBA1的趋同进化调控耳念珠菌（Candidozyma auris）宿主适应",
+"summary_zh": "Nature Communications发表Doorley等人的研究：来自多个耳念珠菌（C. auris）谱系的临床分离株携带转录因子基因突变，可增强黏附、生物膜形成和毒力。摘要描述耳念珠菌为高定植倾向的新发医疗相关真菌病原体。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确陈述了研究发现（特定转录因子突变与黏附、生物膜、毒力增强相关），但为机制性描述，未给出具体效应量或临床结局。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属基础/转化微生物学研究，可提示耳念珠菌定植与毒力机制的生物学线索，但无临床疗效、感染结局或干预数据，尚不足以直接影响临床实践或指南。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "就真菌致病机制与宿主适应领域可能提供新知识，但相对临床标准治疗与感控实践的循证证据增量不明确。",
+"key_points": [
+"多个耳念珠菌谱系临床分离株存在转录因子（RBA1相关）趋同突变",
+"突变与黏附增强、生物膜形成和毒力提高相关",
+"属机制性基础研究，未报告临床结局或干预效果"
+],
+"limitations": [
+"摘要未提供样本量、菌株数量、体外/动物模型细节",
+"无临床感染结局或感控干预数据，临床外推有限",
+"需完整全文核实实验设计与统计方法"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "摘要提及多谱系临床分离株与功能实验（黏附、生物膜、毒力），但缺具体设计细节，无法充分评分"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "摘要层面陈述了方向一致的机制发现，但无效应量与重复验证信息"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "可能对感控与抗真菌策略提供机制线索，但无直接临床结局证据"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "为耳念珠菌宿主适应与毒力机制提供新知识，但临床循证增量有限"
+},
+"applicability": {
+"score": 30.0,
+"reason": "结果局限于菌株与实验模型层面，向患者管理转化尚需验证"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无临床或干预性获益-风险数据可评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T17:00:37Z"
+}
+},
+"ce14dd07b6a4": {
+"hash": "75279d2d70cad3ac",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "干扰素与干燥综合征中的持续性自身免疫",
+"summary_zh": "这是《Nature Reviews Rheumatology》的一篇研究亮点/综述性短文，概述三项2026年发表的机制研究，指出这些研究从分子特征进一步揭示免疫失调、炎症放大和内源性干扰素产生的机制。文中还提到B细胞靶向治疗的阳性III期试验，表示干燥综合征的治疗格局正在变化，但摘要未给出具体疗效数据。该文属于对他人原始研究的二次总结，没有展示新的原始数据或完整方法学。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有约100词的编辑性摘要，未描述任何具体研究设计、样本量、终点或效应量；仅笼统提及“III期试验阳性”和“三项机制研究”，无法据此判断结论的明确程度。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "这属于期刊研究亮点/叙述性总结，不是原始研究全文；机制层面的信息可能具有启发性，但缺乏可核查的数据、效应量和偏倚评估，因此证据价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文未报告新的原始数据，只是对既有机制研究和已报道III期试验的概括评论；相对既有证据，没有新增循证证据，原始证据应由被引用的三项研究及B细胞靶向治疗III期试验论文提供。",
+"key_points": [
+"该文为期刊研究亮点/综述性短文，总结三项2026年关于干扰素相关自身免疫的机制研究",
+"机制层面强调免疫失调、炎症放大与内源性干扰素产生，超越单纯的分子特征描述",
+"提及B细胞靶向治疗阳性III期试验，提示干燥综合征治疗格局变化，但未给出具体疗效或安全性数据"
+],
+"limitations": [
+"仅有编辑性摘要，无研究设计、样本量、终点或统计结果等可评价信息",
+"作为二次总结，无法替代被引用的三项原始机制研究和III期试验全文",
+"未涉及安全性、适用人群界定或与现有标准治疗的对比，不能作为处方或指南依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述任何方法学要素（研究设计、样本、检测手段、统计分析），无法评估。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅为编辑性概述，无具体数据或效应量，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "机制性描述可能启发研究，但摘要未提供可直接改变临床决策的疗效或安全性结果。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "作为对既有机制研究与已报道III期试验的整合性评论，有一定信息梳理价值但非新增证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述目标人群、疾病亚型或生物标志物分层，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何疗效或不良事件数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T17:00:42Z"
 }
 }
 }
