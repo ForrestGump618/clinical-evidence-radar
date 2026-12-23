@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T04:40:55Z",
+"updated_at": "2026-12-23T09:10:59Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41692,6 +41692,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T04:40:55Z"
+}
+},
+"ce90dd670781": {
+"hash": "14a5c26b4f537c46",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "导管原位癌的手术切缘宽度与再次切除",
+"summary_zh": "仅有《Journal of Clinical Oncology》在线预发表的标题与出版状态，摘要正文缺失；题名提示该研究关注导管原位癌（DCIS）保乳手术中切缘宽度与再次切除手术之间的关系。无法从现有材料获知研究设计、样本量、切缘阈值定义或主要结局结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "输入信息仅含刊名、在线预发表时间与标题，无摘要、无结果数据，无法判断研究结论或推荐倾向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅有题名与出版状态，缺乏研究设计、样本量、终点定义与效应量等可评估要素，不能作为循证依据引用。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "DCIS切缘与再切除已是SSO/ASTRO/ASCO联合指南讨论过的议题；但本条无结果信息，无法判断其相对既有证据是补充、验证还是改变实践。",
+"key_points": [
+"仅有标题与《Journal of Clinical Oncology》在线预发表状态，摘要内容缺失",
+"题名指向DCIS保乳切缘宽度与再次切除的临床决策问题",
+"不可据此判断疗效、切缘阈值推荐或对指南的影响"
+],
+"limitations": [
+"无摘要正文，研究设计（队列/RCT/二次分析）未知",
+"无样本量、随访时间、终点定义（同侧复发、再次切除率）等关键信息",
+"在线预发表文章尚未完成卷期定稿，内容可能变动；不可把题名当作结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "缺少摘要，无法评估研究类型、偏倚控制、混杂调整或统计方法。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与置信区间信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未知具体结局，无法评估对再切除决策与患者负担的潜在影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断相较SSO/ASTRO/ASCO切缘指南的增量贡献。"
+},
+"applicability": {
+"score": null,
+"reason": "缺少人群、术式与切缘测量方式描述，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未呈现复发风险与再手术风险数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T09:10:59Z"
+}
+},
+"ce06999d6fb8": {
+"hash": "196898da4b93742c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "那位并未患癌的患者",
+"summary_zh": "仅有《Journal of Clinical Oncology》在线预发表标题与出版状态，摘要缺失，无法判断文章体裁（病例述评、人文学科评论或原创研究）。题名提示内容可能涉及过度诊断、误诊或癌症诊断沟通等主题，但无从核实。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅题名与出版状态，缺乏摘要与任何可核对的研究要素，无法归类为可评价的研究证据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "题名少见明确研究设计或数据要素，且无摘要；即便为病例述评类文章，也不属于可量化的一级证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无法确认是否包含原始数据或仅属观点/教学述评，故不能判定是否新增循证证据。",
+"key_points": [
+"仅有标题与在线预发表状态，摘要内容缺失",
+"题名疑似为病例叙述或观点类文章，而非明确设计的研究报告",
+"不具备评估诊断准确性、干预效果或指南建议的信息基础"
+],
+"limitations": [
+"体裁（原创研究/病例报告/述评）不明，无法适用证据分级体系",
+"无样本量、终点定义或定量结果可供核验",
+"不可将题名暗示的临床含义当作诊断或诊疗建议引用"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "体裁与研究设计均未知，方法学质量无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或结局信息，确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "内容未知，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断是否提供新数据或仅为观点性内容。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群与临床情境未描述，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局信息，获益-风险不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T09:10:59Z"
 }
 }
 }
