@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T13:00:17Z",
+ "updated_at": "2026-12-23T13:30:27Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T13:00:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 272 条；从当前候选池保留的 272 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T13:30:27Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 273 条；从当前候选池保留的 273 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 272,
-    "total_items": 996,
+    "new_items": 273,
+    "total_items": 997,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
     "sources_total": 110,
-    "sources_ok": 109
+    "sources_ok": 110
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 10.5,
+     "heat": 10.4,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -692,6 +692,7 @@
    "ce02d3bf0a31",
    "ce0313b539a3",
    "ce0388deacb8",
+   "ce03f574de37",
    "ce06123a9b0f",
    "ce06999d6fb8",
    "ce08dbff2206",
@@ -5581,6 +5582,23 @@
     "type": "research",
     "score": 31.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce03f574de37",
+    "title": "安全性争议盖过 Cullinan 数据；FDA 启动对 Merck、Moderna 疫苗的审评",
+    "original_title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
+    "summary": "BioPharma Dive 的产业简讯称，一项免疫药物研究中出现了严重神经系统不良反应，引发投资者担忧，并盖过了 Cullinan 的数据表现；同时 FDA 开始审评 Merck 与 Moderna 的疫苗，Regeneron 展示了 Soliris 的竞品，Incyte 报告了两项皮肤疾病试验的混合结果。全文为事件罗列，未给出具体药物名称、研究设计、样本量或疗效/安全性数据。",
+    "url": "https://www.biopharmadive.com/news/cullinan-bispecific-autoimmune-intismeran-fda-regeneron-pnh-incyte/886540/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce03f574de37",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce03f574de37.html",
+    "source_name": "BioPharma Dive",
+    "venue": "BioPharma Dive",
+    "published_at": "2026-12-23T12:42:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
