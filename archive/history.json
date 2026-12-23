@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T10:10:18Z",
+ "updated_at": "2026-12-23T10:40:32Z",
  "items": {
   "ce59a5251bdc": {
    "title": "NEJM Evidence Publishes Clinical Case Report Highlighting Successful Salvage Treatment of Multi-Line Refractory Acute GI-GVHD with Cellenkos' CXCR4-Enriched Cord Blood Tregs (CK0804)",
@@ -14738,6 +14738,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "ce08f032847c": {
+   "title": "GLADEL-PANLAR clinical practice guidelines for the management of systemic lupus erythematosus: 2025 update.",
+   "title_zh": "GLADEL-PANLAR 系统性红斑狼疮管理临床实践指南：2025更新",
+   "item_type": "guideline",
+   "specialty_id": "immunology",
+   "published_at": "2026-11-12T00:00:00Z",
+   "first_seen_at": "2026-12-23T10:40:32Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43020872",
+   "doi": "10.1038/s41584-026-01422-1",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43020872/",
+   "evidence_value_score": 74,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce2f87d59b61": {
    "title": "[Comment] Ending the global neglect of pneumonia: from awareness to accountability",
    "title_zh": "[评论] 终结全球对肺炎的忽视：从意识提升到问责落实",
@@ -15238,7 +15254,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "infectious",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",

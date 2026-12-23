@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T10:10:18Z",
+ "updated_at": "2026-12-23T10:40:32Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T10:10:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 254 条；从当前候选池保留的 254 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T10:40:32Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 255 条；从当前候选池保留的 255 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 254,
-    "total_items": 978,
+    "new_items": 255,
+    "total_items": 979,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
@@ -120,6 +120,23 @@
        "tags": []
       },
       {
+       "id": "ce08f032847c",
+       "title": "GLADEL-PANLAR 系统性红斑狼疮管理临床实践指南：2025更新",
+       "original_title": "GLADEL-PANLAR clinical practice guidelines for the management of systemic lupus erythematosus: 2025 update.",
+       "summary": "拉丁美洲狼疮研究组（GLADEL）与泛美抗风湿联盟（PANLAR）对2018版系统性红斑狼疮管理指南进行更新，纳入新获批药物与近期随机对照试验证据，按器官受累（尤其狼疮肾炎、肌肉骨骼与皮肤领域）给出治疗算法，支持在适当时机更早整合生物制剂。指南强化达标治疗策略（缓解或低疾病活动度为目标，持续缓解为最佳长期结局），强调个体化管理、选择性联合治疗与尽量减少糖皮质激素暴露，并要求在拉美医疗资源可及性差异的现实条件下落地。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43020872/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce08f032847c",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce08f032847c.html",
+       "source_name": "PubMed · 最新临床指南",
+       "venue": "Nature reviews. Rheumatology",
+       "published_at": "2026-11-12T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 82.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
        "id": "ce15b29a6b8e",
        "title": "IgG4ward!基金会IgG4相关性疾病治疗指南",
        "original_title": "The IgG4ward! Foundation guidelines on the treatment of IgG4-related disease.",
@@ -150,23 +167,6 @@
        "group": "临床指南与共识",
        "type": "guideline",
        "score": 68.5,
-       "score_label": "中等证据价值",
-       "tags": []
-      },
-      {
-       "id": "cef05c4f50d7",
-       "title": "脊髓性肌萎缩症（SMA）基因治疗专家共识（2026版）",
-       "original_title": "[Expert consensus statement on gene therapy for spinal muscular atrophy (2026 edition)].",
-       "summary": "由中华医学会儿科学分会神经学组等多个学会联合发起、多学科专家制定的共识，针对国内尚无SMA基因治疗产品获批上市的现状，就治疗时机、患者选择、治疗前评估、治疗策略、安全性监测与长期随访等提出规范化推荐。共识声明采用牛津循证医学中心（OCEBM）证据分级与推荐强度体系，但摘要未列出具体推荐条目、证据等级或疗效/安全性数据。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43199235/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef05c4f50d7",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef05c4f50d7.html",
-       "source_name": "PubMed · 中国指南与共识",
-       "venue": "Zhonghua yi xue za zhi",
-       "published_at": "2026-12-22T00:00:00Z",
-       "group": "临床指南与共识",
-       "type": "guideline",
-       "score": 65.5,
        "score_label": "中等证据价值",
        "tags": []
       }
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 11.4,
+     "heat": 11.3,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -694,6 +694,7 @@
    "ce0388deacb8",
    "ce06999d6fb8",
    "ce08dbff2206",
+   "ce08f032847c",
    "ce0e52fe654d",
    "ce0ec20b936d",
    "ce0ef2bb9cfa",
@@ -5257,6 +5258,23 @@
     "type": "drug_news",
     "score": 21.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce08f032847c",
+    "title": "GLADEL-PANLAR 系统性红斑狼疮管理临床实践指南：2025更新",
+    "original_title": "GLADEL-PANLAR clinical practice guidelines for the management of systemic lupus erythematosus: 2025 update.",
+    "summary": "拉丁美洲狼疮研究组（GLADEL）与泛美抗风湿联盟（PANLAR）对2018版系统性红斑狼疮管理指南进行更新，纳入新获批药物与近期随机对照试验证据，按器官受累（尤其狼疮肾炎、肌肉骨骼与皮肤领域）给出治疗算法，支持在适当时机更早整合生物制剂。指南强化达标治疗策略（缓解或低疾病活动度为目标，持续缓解为最佳长期结局），强调个体化管理、选择性联合治疗与尽量减少糖皮质激素暴露，并要求在拉美医疗资源可及性差异的现实条件下落地。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43020872/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce08f032847c",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce08f032847c.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "Nature reviews. Rheumatology",
+    "published_at": "2026-11-12T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 82.5,
+    "score_label": "高证据价值",
     "tags": []
    }
   ]
