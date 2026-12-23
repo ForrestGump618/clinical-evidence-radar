@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T15:40:19Z",
+ "updated_at": "2026-12-23T16:10:17Z",
  "items": {
+  "ce985b0e30ad": {
+   "title": "MediciNova's stock falls on ALS result; Grail offering raises $403M",
+   "title_zh": "MediciNova 股价因 ALS 试验结果下跌；Grail 融资 4.03 亿美元",
+   "item_type": "drug_news",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-23T16:03:07Z",
+   "first_seen_at": "2026-12-23T16:10:17Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/medicinovas-stock-falls-on-als-result-grail-offering-raises-403m/",
+   "evidence_value_score": 10,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "cef6912ca6e6": {
+   "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+   "title_zh": "Compass 备受关注的致幻剂疗法获 FDA 加速审评通道",
+   "item_type": "drug_news",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-23T16:01:00Z",
+   "first_seen_at": "2026-12-23T16:10:17Z",
+   "organization": "BioPharma Dive",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce1372b2224b": {
    "title": "Ribo dépose une demande d'essai clinique de phase 2 dans l'UE pour le siRNA anti-FXI RBD1119 en prévention secondaire de l'AVC (ORBIT-XI-Stroke)",
    "title_zh": "Ribo 在欧盟提交抗FXI siRNA药物RBD1119用于卒中二级预防的2期临床试验申请（ORBIT-XI-Stroke）",
@@ -100,7 +132,7 @@
   },
   "ce03f574de37": {
    "title": "Safety debate overshadows Cullinan data; FDA begins review of Merck, Moderna vaccine",
-   "title_zh": "安全性争议盖过 Cullinan 数据；FDA 启动对 Merck、Moderna 疫苗的审评",
+   "title_zh": "安全性争议掩盖 Cullinan 数据；FDA 启动对 Merck、Moderna 疫苗的审评",
    "item_type": "drug_news",
    "specialty_id": "neurology",
    "published_at": "2026-12-23T12:42:00Z",
@@ -532,7 +564,7 @@
   },
   "ce54632d411e": {
    "title": "AstraZeneca axes bispecific cancer drug in research setback",
-   "title_zh": "阿斯利康因研究受挫，放弃双特异性抗癌药 volrustomig",
+   "title_zh": "AstraZeneca 因研发受挫放弃双特异性抗癌药",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-12-22T21:16:00Z",
@@ -542,8 +574,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
-   "evidence_value_score": 10,
-   "clarity_level": "unclear",
+   "evidence_value_score": 25,
+   "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "ceb7230fbb89": {

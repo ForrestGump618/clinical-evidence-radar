@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T15:40:32Z",
+"updated_at": "2026-12-23T16:10:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41145,58 +41145,58 @@
 }
 },
 "ce54632d411e": {
-"hash": "8ca5130acf285abe",
+"hash": "1237a0f59f0f6ff0",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "阿斯利康因研究受挫，放弃双特异性抗癌药 volrustomig",
-"summary_zh": "BioPharma Dive 报道称，阿斯利康决定放弃双特异性抗癌药 volrustomig；该药曾被预测为潜在重磅产品。报道指出，这一决定令外界更加关注该公司在其他下一代肿瘤疗法上的投入；分析师也持这一看法。该信息来自企业管线决策的二手报道，未提供任何试验设计、疗效或安全性数据。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "报道只说明企业停止开发该药的事实，以及分析师的评论；但未说明是哪个适应证、基于哪项试验，也未给出该决策是源于无效、安全性还是战略调整，因此结果含义不明确。",
-"evidence_value_level": "insufficient",
-"evidence_value_score": 10,
-"evidence_value_reason_zh": "这属于产业新闻或企业管线调整消息，既无原始试验数据，也无同行评议全文；因此不能据此推断该药的疗效或安全性，也不构成可用于临床决策的证据。",
+"title_zh": "AstraZeneca 因研发受挫放弃双特异性抗癌药",
+"summary_zh": "BioPharma Dive 报道，AstraZeneca 决定终止 volrustomig（曾被视为潜在重磅炸弹的双特异性抗体）的开发，分析师认为这会加大对该公司其他下一代肿瘤治疗投资的影响。报道未披露终止的具体试验数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "终止决策本身表述清楚，但缺乏支撑该决策的疗效/安全性数据和试验阶段信息。",
+"evidence_value_level": "low",
+"evidence_value_score": 25,
+"evidence_value_reason_zh": "属于企业研发决策新闻与分析师评论，可提示管线变化，但不提供可评估的研究数据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "该消息只反映研发决策与管线变化，没有新增临床终点、对照或安全性数据，因此不构成相对于现有标准治疗的循证医学证据增量。",
+"new_evidence_reason_zh": "终止开发公告不等于新增证据；相关试验的结果仍需等待注册或同行评议报告。",
 "key_points": [
-"阿斯利康停止开发双特异性抗肿瘤药 volrustomig，该药曾被预测为潜在重磅产品；",
-"报道未披露具体适应证、终止所依据的试验及原因（疗效、安全性或战略）；",
-"信息仅是二手报道，属于产业动态，而非临床证据。"
+"AstraZeneca 终止双特异性抗体 volrustomig 的开发",
+"该药曾被预期成为潜在重磅产品",
+"分析师认为公司下一代肿瘤管线压力上升"
 ],
 "limitations": [
-"没有提供任何试验设计、样本量、终点或统计结果；",
-"未说明终止原因及适应症范围，无法评估安全性或无效性信号；",
-"属于媒体二手报道，未经同行评议的原始数据验证。"
+"未说明终止的试验阶段、原因或具体数据",
+"分析师的判断属于观点，非证据",
+"可能涉及未公开数据，存在信息不完整风险"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "这是一则新闻或产业动态报道，不包含研究设计，因此无法评估方法学质量。"
+"reason": "无研究设计和数据可评估"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "没有提供任何数据或试验结果，证据确定性无法评估；也不能把“停止开发”当作疗效或安全性的结论。"
+"reason": "仅企业决策信息，无法评估确定性"
 },
 "clinical_impact": {
-"score": 15.0,
-"reason": "只影响该药研发管线，不改变现有标准治疗或临床实践；对已上市疗法的选择也无直接影响。"
+"score": 20.0,
+"reason": "研发终止可能影响未来治疗的可及性，但当前无临床数据"
 },
 "incremental_value": {
-"score": 10.0,
-"reason": "没有提供新的临床数据，只是信息层面的管线更新。"
+"score": 20.0,
+"reason": "提示研发信号，但不构成循证证据增量"
 },
 "applicability": {
 "score": null,
-"reason": "未说明目标人群和适应证，因此无法评估适用性。"
+"reason": "未说明目标适应症和人群"
 },
 "benefit_risk": {
 "score": null,
-"reason": "未披露获益或风险数据，无法进行获益风险权衡。"
+"reason": "无安全性或有效性数据，无法评估"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-22T21:50:50Z"
+"assessed_at": "2026-12-23T16:10:34Z"
 }
 },
 "cea5b5801847": {
@@ -42849,58 +42849,58 @@
 }
 },
 "ce03f574de37": {
-"hash": "a8d739f54946dcad",
+"hash": "e81fa662ce83d2ea",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "安全性争议盖过 Cullinan 数据；FDA 启动对 Merck、Moderna 疫苗的审评",
-"summary_zh": "BioPharma Dive 的产业简讯称，一项免疫药物研究中出现了严重神经系统不良反应，引发投资者担忧，并盖过了 Cullinan 的数据表现；同时 FDA 开始审评 Merck 与 Moderna 的疫苗，Regeneron 展示了 Soliris 的竞品，Incyte 报告了两项皮肤疾病试验的混合结果。全文为事件罗列，未给出具体药物名称、研究设计、样本量或疗效/安全性数据。",
+"title_zh": "安全性争议掩盖 Cullinan 数据；FDA 启动对 Merck、Moderna 疫苗的审评",
+"summary_zh": "BioPharma Dive 报道，一项免疫药物研究中出现严重神经系统副作用引发投资者担忧，成为当日焦点。同篇简述 Regeneron 的 Soliris 竞品进展以及 Incyte 两项皮肤病试验结果不一。",
 "clarity_level": "unclear",
-"clarity_reason_zh": "仅为题名式事件汇总，未指明受累免疫药物的名称、研究阶段、神经系统不良事件的性质与发生率，也未给出 Cullinan、Regeneron、Incyte 任何试验的具体数值，无法判断这些结果的明确性。",
+"clarity_reason_zh": "摘要仅为多则简讯汇总，未明确药物名称、试验阶段、严重神经事件发生率或 Incyte 结果的量化细节。",
 "evidence_value_level": "insufficient",
 "evidence_value_score": 12,
-"evidence_value_reason_zh": "属产业新闻综述（二手线索），无原始试验数据、无同行评议全文、无监管审评文件细节，不构成可评价的循证证据；仅可作为后续追踪原始资料的线索。",
+"evidence_value_reason_zh": "多为股市反应和公司消息的二手汇总，缺乏可用于评估的研究数据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "内容为对已发生事件和公司披露的转述，未提供新的对照试验结果或可核验的效应量，因此相对于既有标准治疗证据不构成新增循证证据；FDA 启动审评本身属于监管流程信息，不是疗效或安全性结论。",
+"new_evidence_reason_zh": "简讯汇总未提供新的同行评议研究数据，安全信号需回到原始试验或监管数据库核实。",
 "key_points": [
-"免疫药物研究中的严重神经系统不良反应被报道，但药物身份、发生率和研究设计均未披露，无法评估因果关系。",
-"FDA 对 Merck、Moderna 疫苗启动审评，属于监管程序进展，不代表获批或疗效结论。",
-"Regeneron 的 Soliris 竞品与 Incyte 两项皮肤疾病试验被描述为“混合结果”，但没有任何可量化的数据。"
+"某免疫药物出现严重神经系统不良事件，引发市场担忧",
+"FDA 启动对 Merck/Moderna 疫苗的审评",
+"Regeneron 展示 Soliris 竞品，Incyte 两项皮肤试验结果不一"
 ],
 "limitations": [
-"新闻简讯缺乏药物名称、样本量、对照设置、主要终点等关键信息，无法进行方法学评价。",
-"报道带有市场反应视角（“投资者担忧”），可能存在选择性强调负面或正面信号的倾向。",
-"未区分企业公告、监管批准文件与原始试验数据，属未经同行评议的二手信息。"
+"未指明药物名、试验阶段和事件发生率",
+"无安全性数据的因果判断依据",
+"多条简讯混排，难以对应具体研究"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "未提及任何研究设计、对照、盲法、样本量或统计方法，无法评分。"
+"reason": "无法判断研究设计与安全性上报方式"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "无具体效应量与置信区间，神经系统不良事件的因果关联无法判断，确定性未知。"
+"reason": "仅有摘要性描述，无法评估确定性"
 },
 "clinical_impact": {
-"score": null,
-"reason": "未指明受累药物或适应症，无法评估对临床实践的影响。"
+"score": 25.0,
+"reason": "安全信号可能影响相关药物评估，但信息过于粗略"
 },
 "incremental_value": {
-"score": null,
-"reason": "仅为事件转述，无新增可核验数据，增量价值无法量化。"
+"score": 10.0,
+"reason": "属于市场与产业快讯，不构成循证证据增量"
 },
 "applicability": {
 "score": null,
-"reason": "目标人群、给药方案与适用场景均未描述，适用性未知。"
+"reason": "未说明人群、适应症或试验阶段"
 },
 "benefit_risk": {
-"score": null,
-"reason": "虽提及严重神经系统不良反应，但无发生率、严重程度分级或获益数据，无法进行获益-风险权衡。"
+"score": 20.0,
+"reason": "提到严重神经学不良事件，可能存在潜在获益风险失衡，但无发生率或因果关系数据"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-23T13:30:43Z"
+"assessed_at": "2026-12-23T16:10:34Z"
 }
 },
 "cea11dcee652": {
@@ -43231,6 +43231,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T15:40:32Z"
+}
+},
+"ce985b0e30ad": {
+"hash": "d7edc9dd2b4b473a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MediciNova 股价因 ALS 试验结果下跌；Grail 融资 4.03 亿美元",
+"summary_zh": "这是一篇产业新闻摘要，报道 MediciNova 其最先进临床试验（一项 2 期试验）在 ALS（肌萎缩侧索硬化）中的失败导致股价下挫，并附带多家药企的简讯。文中未给出具体疗效数据、样本量或终点结果，仅有标题与股价反应信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题与摘要开头，缺少试验名称、样本量、主要终点及具体数据，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "产业新闻摘要，未提供原始研究设计、统计结果或同行评议全文；无法作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于二手产业报道与股价评论，不构成新增循证医学证据；具体试验数据需查原始注册/发表记录。",
+"key_points": [
+"MediciNova 最先进 ALS 临床试验失败导致股价下跌",
+"报道仅提供摘要级信息，无疗效/安全性数据",
+"同篇还包含多家企业的简讯，非独立研究报道"
+],
+"limitations": [
+"缺少样本量、主要终点、效应量等关键信息",
+"新闻摘要未经同行评议，含市场与投资视角",
+"未提示是否有完整试验报告或监管文件可查"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、随机化、盲法、统计方法等信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无原始结果数据，无法评估证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "试验失败方向明确但无具体数据，无法评估临床实践影响"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "作为失败信号有情报价值，但不构成循证证据增量"
+},
+"applicability": {
+"score": null,
+"reason": "未说明入选人群、病程阶段或治疗线数，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/有效性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T16:10:34Z"
+}
+},
+"cef6912ca6e6": {
+"hash": "a4429daaf04327b2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Compass 备受关注的致幻剂疗法获 FDA 加速审评通道",
+"summary_zh": "BioPharma Dive 报道，Compass 的 COMP360（合成裸盖菇素）用于难治性抑郁的上市申请进入加速审评，FDA 的审评决定预计最迟于 7 月 4 日作出。该信息来源为企业信息和监管流程报道。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管审评路径与时间点表述较明确（加速审评、预计 7 月 4 日前出结果），但未提供疗效/安全性数据，且未说明是正式监管批准。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "新闻仅报道审评状态变化，审评启动不等于疗效或监管批准的结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "审评状态为监管程序新闻，而非新增的研究证据；相关试验（包括 2b 期和 2 期结果）已有公开报道。",
+"key_points": [
+"COMP360 为合成裸盖菇素，用于难治性抑郁",
+"获 FDA 加速审评，预计 7 月 4 日前给出审评决定",
+"审评启动不代表获批或疗效确认"
+],
+"limitations": [
+"无疗效、安全性、样本量及对照信息",
+"新闻未经同行评议，可能混入企业宣传",
+"审评期限和审议路径存在不确定性，需关注后续审评文件"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提及任何研究设计或统计信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅有监管流程信息，无法评估证据确定性"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "若获批可能影响难治性抑郁的治疗选择，但现有材料不足以证明"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "审评进展属于监管程序信息，非研究证据的增量"
+},
+"applicability": {
+"score": null,
+"reason": "难治性抑郁人群定义与适用人群未说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与效应数据，需关注致幻剂相关监管风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T16:10:34Z"
 }
 }
 }
