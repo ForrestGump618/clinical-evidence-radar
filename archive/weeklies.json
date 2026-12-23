@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T10:40:32Z",
+ "updated_at": "2026-12-23T10:50:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T10:40:32Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 255 条；从当前候选池保留的 255 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T10:50:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 256 条；从当前候选池保留的 256 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
    "stats": {
-    "new_items": 255,
-    "total_items": 979,
+    "new_items": 256,
+    "total_items": 980,
     "selected_items": 16,
     "groups": 5,
     "events": 1,
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 11.3,
+     "heat": 11.2,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -871,6 +871,7 @@
    "cebc7a8eacfc",
    "cebc8f88e023",
    "cebcb2572f44",
+   "cebd38cde42b",
    "cebd5aa94d51",
    "cebd8ff79808",
    "cec18f593415",
@@ -5275,6 +5276,23 @@
     "type": "guideline",
     "score": 82.5,
     "score_label": "高证据价值",
+    "tags": []
+   },
+   {
+    "id": "cebd38cde42b",
+    "title": "Needed 产前维生素评测（2027）：Expert Consumers 强调成分、获益与性价比",
+    "original_title": "Needed Prenatal Vitamins Review (2027): Ingredients, Benefits and Value Highlighted by Expert Consumers",
+    "summary": "这是一则 PR Newswire 发布的产业新闻稿，转述消费评测机构 Expert Consumers 对 Needed 品牌产前维生素的 2027 年评测，强调其“研究导向成分”“经临床研究的营养素剂量”和“灵活剂型”。文中未提供任何原始研究设计、样本量、对照或临床终点数据，本质为品牌宣传性内容。",
+    "url": "https://www.prnewswire.com/news-releases/needed-prenatal-vitamins-review-2027-ingredients-benefits-and-value-highlighted-by-expert-consumers-302974142.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebd38cde42b",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebd38cde42b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T10:45:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T10:40:50Z",
+"updated_at": "2026-12-23T10:50:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -41912,6 +41912,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T10:40:50Z"
+}
+},
+"cebd38cde42b": {
+"hash": "d002cc1a5555b272",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Needed 产前维生素评测（2027）：Expert Consumers 强调成分、获益与性价比",
+"summary_zh": "这是一则 PR Newswire 发布的产业新闻稿，转述消费评测机构 Expert Consumers 对 Needed 品牌产前维生素的 2027 年评测，强调其“研究导向成分”“经临床研究的营养素剂量”和“灵活剂型”。文中未提供任何原始研究设计、样本量、对照或临床终点数据，本质为品牌宣传性内容。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿导语，未给出任何具体研究结果、剂量对比或临床终点，无法判断该评测基于何种方法（是否系统检索、是否同行评议），结论指向不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属企业/产业资讯与消费评测转述，不含原始试验数据或经同行评议的研究报告，不能作为产前营养干预的疗效或安全性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "产前维生素补充（叶酸、铁、碘、DHA 等）已有长期既定证据与指南推荐；本条目未报告任何新的对照研究或临床结局，仅重复品牌营销叙事，未新增循证证据。",
+"key_points": [
+"内容为 PR Newswire 新闻稿，转述 Expert Consumers 对 Needed 品牌产前维生素的评测",
+"提及“研究导向成分”“临床研究剂量水平”“灵活剂型”，但未披露具体研究或数据",
+"无临床终点、无对照、无样本量信息"
+],
+"limitations": [
+"属产业/营销性资讯，非同行评议研究或指南文件",
+"未提供原始试验设计、样本、结局指标或统计结果",
+"评测机构的方法学与利益冲突未披露，存在商业推广偏向的可能"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究方法或数据来源，无法评估评测所依据的方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无研究结果与效应量呈现，证据确定性无从判断"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "未报告任何临床结局或实践改变信息，无法对临床实践产生影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "仅品牌宣传，未提供相较既有产前营养证据的增量信息"
+},
+"applicability": {
+"score": null,
+"reason": "未界定适用人群、剂量或用药场景，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效或安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T10:50:31Z"
 }
 }
 }

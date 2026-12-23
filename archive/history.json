@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T10:40:32Z",
+ "updated_at": "2026-12-23T10:50:16Z",
  "items": {
+  "cebd38cde42b": {
+   "title": "Needed Prenatal Vitamins Review (2027): Ingredients, Benefits and Value Highlighted by Expert Consumers",
+   "title_zh": "Needed 产前维生素评测（2027）：Expert Consumers 强调成分、获益与性价比",
+   "item_type": "drug_news",
+   "specialty_id": "obgyn",
+   "published_at": "2026-12-23T10:45:00Z",
+   "first_seen_at": "2026-12-23T10:50:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/needed-prenatal-vitamins-review-2027-ingredients-benefits-and-value-highlighted-by-expert-consumers-302974142.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce59a5251bdc": {
    "title": "NEJM Evidence Publishes Clinical Case Report Highlighting Successful Salvage Treatment of Multi-Line Refractory Acute GI-GVHD with Cellenkos' CXCR4-Enriched Cord Blood Tregs (CK0804)",
    "title_zh": "NEJM Evidence 发表病例报告：Cellenkos 的 CXCR4 富集脐带血 Treg（CK0804）成功挽救治疗多线难治性急性胃肠道 GVHD",
