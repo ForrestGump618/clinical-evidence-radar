@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T15:10:20Z",
+ "updated_at": "2026-12-23T15:40:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T15:10:20Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 278 条；从当前候选池保留的 278 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-23T15:40:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 279 条；从当前候选池保留的 279 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 278,
-    "total_items": 1002,
+    "new_items": 279,
+    "total_items": 1003,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 9.9,
+     "heat": 9.8,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -341,7 +341,7 @@
      "event_id": "evt-7f7c71f40a49",
      "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
      "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
-     "heat": 14.4,
+     "heat": 14.2,
      "importance": 0,
      "participant_count": 2,
      "update_count": 1,
@@ -717,6 +717,7 @@
    "ce105ebc31d1",
    "ce10ea189eff",
    "ce12dde4bb5b",
+   "ce1372b2224b",
    "ce146617048b",
    "ce14855e8e51",
    "ce14db97fb4c",
@@ -5700,6 +5701,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce1372b2224b",
+    "title": "Ribo 在欧盟提交抗FXI siRNA药物RBD1119用于卒中二级预防的2期临床试验申请（ORBIT-XI-Stroke）",
+    "original_title": "Ribo dépose une demande d'essai clinique de phase 2 dans l'UE pour le siRNA anti-FXI RBD1119 en prévention secondaire de l'AVC (ORBIT-XI-Stroke)",
+    "summary": "Ribo（瑞博生物）通过新闻稿宣布，已在欧盟提交抗凝血因子XI（FXI）小干扰RNA药物RBD1119的2期临床试验申请，针对卒中二级预防，研究代号 ORBIT-XI-Stroke。该条目目前只有一份企业新闻稿，未披露研究设计、样本量、剂量方案、主要终点或任何疗效与安全性结果。因此，它属于企业研发进展公告（监管申报节点），并非临床证据报告。",
+    "url": "https://www.prnewswire.com/news-releases/ribo-depose-une-demande-dessai-clinique-de-phase-2-dans-lue-pour-le-sirna-anti-fxi-rbd1119-en-prevention-secondaire-de-lavc-orbit-xi-stroke-302974427.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1372b2224b",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1372b2224b.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-23T15:35:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T15:10:20Z",
+ "updated_at": "2026-12-23T15:40:19Z",
  "items": {
+  "ce1372b2224b": {
+   "title": "Ribo dépose une demande d'essai clinique de phase 2 dans l'UE pour le siRNA anti-FXI RBD1119 en prévention secondaire de l'AVC (ORBIT-XI-Stroke)",
+   "title_zh": "Ribo 在欧盟提交抗FXI siRNA药物RBD1119用于卒中二级预防的2期临床试验申请（ORBIT-XI-Stroke）",
+   "item_type": "drug_news",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-23T15:35:00Z",
+   "first_seen_at": "2026-12-23T15:40:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/ribo-depose-une-demande-dessai-clinique-de-phase-2-dans-lue-pour-le-sirna-anti-fxi-rbd1119-en-prevention-secondaire-de-lavc-orbit-xi-stroke-302974427.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce904450b0e8": {
    "title": "Where does Duchenne drug research go from here?",
    "title_zh": "杜氏肌营养不良药物研发何去何从？",

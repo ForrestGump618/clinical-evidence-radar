@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T15:10:32Z",
+"updated_at": "2026-12-23T15:40:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -43176,6 +43176,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T15:10:32Z"
+}
+},
+"ce1372b2224b": {
+"hash": "f5cebe0823edc871",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ribo 在欧盟提交抗FXI siRNA药物RBD1119用于卒中二级预防的2期临床试验申请（ORBIT-XI-Stroke）",
+"summary_zh": "Ribo（瑞博生物）通过新闻稿宣布，已在欧盟提交抗凝血因子XI（FXI）小干扰RNA药物RBD1119的2期临床试验申请，针对卒中二级预防，研究代号 ORBIT-XI-Stroke。该条目目前只有一份企业新闻稿，未披露研究设计、样本量、剂量方案、主要终点或任何疗效与安全性结果。因此，它属于企业研发进展公告（监管申报节点），并非临床证据报告。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“已提交CTA（临床试验申请）”这一申报事实，没有研究设计细节、入组计划、终点定义或任何数据结果；对于能否开展、如何开展及疗效如何，均未确定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "该条目只是2期试验的CTA申报公告；既没有结果数据，也没有同行评议的方法学信息，无法为疗效或安全性判断和临床实践提供证据支持，因此属于证据价值最低的一档。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "申报节点本身不产生新的临床证据；在RBD1119公布人体（包括1期、2期）数据之前，相对现有卒中二级预防标准治疗（抗血小板、部分患者抗凝）没有新增循证证据。",
+"key_points": [
+"Ribo宣布在欧盟提交抗FXI siRNA药物RBD1119的2期临床试验申请，适应症为卒中二级预防，研究代号 ORBIT-XI-Stroke。",
+"条目内容仅为企业新闻稿，没有公开试验设计、样本量、终点或任何疗效、安全性数据。",
+"抗FXI路径属于抗凝领域的新机制探索；其能否在卒中二级预防中兼顾疗效与出血风险，尚需正式研究验证。"
+],
+"limitations": [
+"信息来源是企业新闻稿（PR Newswire），属于二手线索，尚未经过同行评议，也未发布完整研究报告。",
+"没有披露任何临床或非临床数据，因此无法评估方法学质量、效应量和安全性。",
+"申报（CTA）不等于获批，也不等于试验已启动；注册状态和申报状态不能当作疗效结论。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究方案、随机化、盲法、对照设置、样本量或终点等任何方法学信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有任何结果数据，连疗效和安全性的方向都无法判断，证据确定性无从评估。"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "目前对处方和指南没有任何即时影响；仅在试验真正启动并产出数据后，才可能影响抗凝策略。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅表示企业管线新增一个2期申报节点，相对已发表的FXI抑制路径证据和现有卒中二级预防证据，没有新增信息量。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露目标人群的纳入和排除标准、卒中类型（缺血、出血）、种族和地域及合并用药，因此适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有疗效或出血事件数据，无法评估获益与风险平衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T15:40:32Z"
 }
 }
 }
