@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-23T14:10:18Z",
+ "updated_at": "2026-12-23T15:00:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-23T14:10:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 275 条；从当前候选池保留的 275 条中精选 16 条，覆盖 5 个学科与证据类型，整理 1 个多来源事件。",
+   "generated_at": "2026-12-23T15:00:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 277 条；从当前候选池保留的 277 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 275,
-    "total_items": 999,
+    "new_items": 277,
+    "total_items": 1001,
     "selected_items": 16,
     "groups": 5,
-    "events": 1,
+    "events": 2,
     "sources_total": 110,
-    "sources_ok": 110
+    "sources_ok": 109
    },
    "sections": [
     {
@@ -329,13 +329,25 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 10.2,
+     "heat": 9.9,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
      "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceec9fce3914",
      "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceec9fce3914.html",
      "url": "https://www.biopharmadive.com/news/fda-approves-gilead-multiple-myeloma-zenddmya-anito-cel/886551/"
+    },
+    {
+     "event_id": "evt-7f7c71f40a49",
+     "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
+     "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
+     "heat": 14.5,
+     "importance": 0,
+     "participant_count": 2,
+     "update_count": 1,
+     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce968e3c4f43",
+     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce968e3c4f43.html",
+     "url": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss"
     }
    ],
    "config": {
@@ -752,6 +764,7 @@
    "ce358e5969b4",
    "ce3acadd7c55",
    "ce3bfc2fa37e",
+   "ce3d93144b42",
    "ce3dc5c3ffb4",
    "ce3f7cb29d8b",
    "ce4008775395",
@@ -836,6 +849,7 @@
    "ce94df1ad788",
    "ce951ab297bb",
    "ce95ff984c7d",
+   "ce968e3c4f43",
    "ce96b88522ff",
    "ce96db47fc80",
    "ce97249404d9",
@@ -5633,6 +5647,40 @@
     "published_at": "2026-12-23T14:00:00Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce968e3c4f43",
+    "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
+    "original_title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
+    "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
+    "url": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce968e3c4f43",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce968e3c4f43.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-23T14:43:37Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce3d93144b42",
+    "title": "STAT+ Pharmalittle：罗氏重返德国投资、辉瑞与艾伯维在华交易等要闻",
+    "original_title": "STAT+: Pharmalittle: We’re reading about Roche re-investing in Germany, Pfizer and AbbVie deals in China, and more",
+    "summary": "STAT News的每日产业要闻汇编，涵盖罗氏因德国政策转向而在巴伐利亚Penzberg厂区投资约2.13亿美元、辉瑞与艾伯维在中国的交易，以及美国国防部拟要求采购符合最高质量标准药品的立法动向。内容为政策与商业动态综述，不含任何临床研究或疗效结果。",
+    "url": "https://www.statnews.com/pharmalot/2026/12/23/roche-reinvesting-in-germany-pfizer-abbvie-china-deals/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce3d93144b42",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce3d93144b42.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-23T14:27:50Z",
+    "group": "研究证据",
+    "type": "research",
     "score": 0.0,
     "score_label": "信息不足",
     "tags": []

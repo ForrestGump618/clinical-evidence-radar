@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T14:10:31Z",
+"updated_at": "2026-12-23T15:00:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -43011,6 +43011,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T14:10:31Z"
+}
+},
+"ce968e3c4f43": {
+"hash": "4512706b64b50cc9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
+"summary_zh": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“临床前RNA疗法+授权交易”这一产业信息，无临床结果或审评结论，无法判断疗效与安全性，属于信息不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "临床前阶段资产的商业授权公告，无原始研究数据、无同行评议全文、无临床终点，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条内容只是交易公告，不包含任何新增的临床或方法学证据，不构成相对于标准治疗的循证增量。",
+"key_points": [
+"阿斯利康从SpliSense授权引进一款临床前RNA疗法，用于呼吸系统疾病",
+"属于管线拓展类商业交易，尚无人体数据",
+"全文在付费墙后，摘要仅为新闻简报语言"
+],
+"limitations": [
+"无研究设计、样本量、终点或任何疗效/安全性数据",
+"标的处于临床前，距临床证据与指南推荐阶段很远",
+"新闻/产业资讯属二手线索，不能当作同行评议证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计可评（非研究性报道，且无摘要数据）"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "临床前资产，尚无对现有实践的潜在影响信息"
+},
+"incremental_value": {
+"score": null,
+"reason": "未提供该RNA疗法与现有呼吸疾病疗法比较的任何数据，增量未知"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标适应症人群、给药方式或研究人群"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或有效性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T15:00:33Z"
+}
+},
+"ce3d93144b42": {
+"hash": "095b9d2ba649d52c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+ Pharmalittle：罗氏重返德国投资、辉瑞与艾伯维在华交易等要闻",
+"summary_zh": "STAT News的每日产业要闻汇编，涵盖罗氏因德国政策转向而在巴伐利亚Penzberg厂区投资约2.13亿美元、辉瑞与艾伯维在中国的交易，以及美国国防部拟要求采购符合最高质量标准药品的立法动向。内容为政策与商业动态综述，不含任何临床研究或疗效结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该条为多条产业与政策消息的摘要，主题分散且均无研究数据；个别条目（如国防部药品质量法案）提及“独立分析发现超过十分之一药品存在风险”，但未给出分析设计、药物范围与结果指标，结论不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "产业与政策资讯汇编，非同行评议研究，缺少原始数据、方法与可核查终点，不能为临床决策提供循证支持。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为投资、交易与立法动向，不包含新增临床证据；即便提及药品质量风险分析，也仅有二手转述而无原始方法学信息。",
+"key_points": [
+"罗氏因德国取消部分强制折扣上调政策，将向Penzberg厂区投资约2.13亿美元",
+"辉瑞与艾伯维在中国的交易被列入要闻",
+"美国国会拟要求国防部检测药品质量并优先采购低风险药物；文中提到一项独立分析称超十分之一药品存在风险，但细节缺失"
+],
+"limitations": [
+"多条新闻汇编，各条均无研究设计、样本量或定量结果",
+"法规/质量相关表述来自二手转述（Bloomberg/Reuters），未提供原始分析的方法与指标",
+"付费墙限制，无法核对完整报道内容"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，未描述任何纳入/排除、抽样或统计方法"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无可核查的定量结果，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "涉及产业投资与采购立法，未提供对临床实践影响的直接证据"
+},
+"incremental_value": {
+"score": null,
+"reason": "未提供与既有证据对照的新数据，增量价值无法评估"
+},
+"applicability": {
+"score": null,
+"reason": "“药品质量风险”分析未说明药物类别、机构场景或适用人群"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及具体干预的疗效或安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T15:00:33Z"
 }
 }
 }
