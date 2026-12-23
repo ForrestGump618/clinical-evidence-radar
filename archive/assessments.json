@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T13:30:43Z",
+"updated_at": "2026-12-23T14:00:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -42901,6 +42901,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T13:30:43Z"
+}
+},
+"cea11dcee652": {
+"hash": "df2eec27d1d30951",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HelloNation 刊载保险专家 Chris Semans 分享寿险规划策略",
+"summary_zh": "该条目为 PR Newswire 发布的产业/资讯类稿件，内容为保险专家在 HelloNation 上分享人寿保险规划策略，属于个人理财与保险规划话题，不涉及药物、器械、临床试验或患者结局。摘要仅有“PRNewswire”字样，无任何研究设计、样本量或结果数据可供评估。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与来源标识，摘要内容为空，无法判断该文的具体论点、数据来源或结论强度；且主题本身不属于临床证据范畴。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 4,
+"evidence_value_reason_zh": "该文为保险规划类商业/科普资讯，非同行评议研究、非注册临床试验、非指南或系统评价，不构成任何临床循证证据；摘要缺失进一步使可评估信息近乎为零。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "人寿保险规划策略与疾病诊疗标准、药物疗效或患者结局无关联，无法在临床证据体系中构成新增证据，亦不影响任何标准治疗或指南推荐。",
+"key_points": [
+"内容为寿险规划策略分享，属个人理财/保险话题，与临床诊疗无关。",
+"来源为 PR Newswire 通讯稿，非同行评议文献，摘要无实质信息。",
+"不涉及任何干预、对照、结局指标或统计数据。"
+],
+"limitations": [
+"主题与临床医学无关，不适用于循证医学证据评估框架。",
+"摘要缺失，仅有标题，无法核实内容与论点来源。",
+"企业/公关通讯稿属二手线索，不能作为疗效或安全性证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文献，无研究设计、样本或统计方法可评估，信息不足。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据或结论性陈述，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "主题为保险规划，不涉及临床实践、治疗决策或患者结局，临床影响为零。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "与既往临床证据体系无交集，不产生增量循证价值。"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群为保险消费者/理财读者，与患者人群及临床场景无可对应性，无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及任何医疗干预的获益或风险数据，无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T14:00:34Z"
 }
 }
 }
