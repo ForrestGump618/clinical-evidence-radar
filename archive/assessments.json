@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T14:00:34Z",
+"updated_at": "2026-12-23T14:10:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -42956,6 +42956,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T14:00:34Z"
+}
+},
+"ce53b91e9867": {
+"hash": "d3e25b2d64e2af29",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Apiject 宣布获 FDA 批准，推进吹灌封（BFS）技术在药品包装与给药领域的更广泛应用",
+"summary_zh": "这是一则企业新闻稿（PR Newswire），仅说明 Apiject 宣布获得 FDA 一项批准，用于推进吹灌封（blow-fill-seal, BFS）工艺在药品包装与给药方面更广泛的应用。稿件未披露批准的具体范围、所涉产品、监管路径（如 NDA/BLA、器械许可或工艺变更）、任何临床终点或可比性数据，摘要字段仅为“PRNewswire”。因此无法据此形成任何疗效或安全性判断。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题与“PRNewswire”占位摘要，缺少批准文件类型、适用产品、适应证、数据来源及关键结果，无法界定这项批准具体覆盖什么，也无法判断临床含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "该稿属于产业公告/监管批准类二手信息，不含研究设计、样本量、终点或统计结果，无法按循证医学证据分级；对临床实践的证据贡献极低，只能作为后续检索原始监管文件的线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "吹灌封（BFS）为已长期使用的无菌灌装工艺，本稿未提供任何新的临床对照数据或疗效/安全性结果，只涉及生产工艺与包装方式的监管批准，不构成相对于标准治疗的新增循证医学证据。",
+"key_points": [
+"Apiject 公告获得 FDA 批准，目标为扩大 BFS 吹灌封工艺在药品包装与给药中的应用。",
+"摘要中无任何临床终点、对照数据或具体产品/适应证信息。",
+"属企业新闻稿，未经同行评议全文或独立专家核验。"
+],
+"limitations": [
+"摘要仅“PRNewswire”，实质信息缺失，无法评估获批内容与数据基础。",
+"企业自发新闻稿存在选择性表述与宣传倾向，不能替代监管审评文件或同行评议研究。",
+"未说明是否涉及已上市产品的工艺变更、可比性研究或稳定性数据，无法推断患者获益或风险变化。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计、对照、样本或统计方法信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，仅有批准公告性表述，无法判断效应确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及临床终点、给药途径改变或患者结局，临床影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未说明与现有 BFS 工艺或既有包装方式的差异，增量价值无法判断。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露适用药品、剂型或人群，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或获益数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-23T14:10:31Z"
 }
 }
 }

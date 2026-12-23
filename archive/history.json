@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T14:00:20Z",
+ "updated_at": "2026-12-23T14:10:18Z",
  "items": {
+  "ce53b91e9867": {
+   "title": "Apiject Announces FDA Approval Advancing its Plan for Broader Use of Blow-Fill-Seal in Drug Packaging and Delivery",
+   "title_zh": "Apiject 宣布获 FDA 批准，推进吹灌封（BFS）技术在药品包装与给药领域的更广泛应用",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-23T14:00:00Z",
+   "first_seen_at": "2026-12-23T14:10:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/apiject-announces-fda-approval-advancing-its-plan-for-broader-use-of-blow-fill-seal-in-drug-packaging-and-delivery-302973853.html",
+   "evidence_value_score": 10,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cea11dcee652": {
    "title": "In HelloNation, Insurance Expert Chris Semans Shares Life Insurance Planning Strategies",
    "title_zh": "HelloNation 刊载保险专家 Chris Semans 分享寿险规划策略",
