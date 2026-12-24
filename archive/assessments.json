@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T10:01:13Z",
+"updated_at": "2026-12-24T11:50:49Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -45266,6 +45266,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T10:01:13Z"
+}
+},
+"ce578d18936c": {
+"hash": "9cf65dc91d51e75f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ionis退出Wainua合作，AstraZeneca将计提3.74亿美元减值",
+"summary_zh": "Endpoints News报道称，Ionis披露了退出与AstraZeneca共同开发并销售的基因沉默药物Wainua（罕见病领域）的合作条款，AstraZeneca将因此计提3.74亿美元费用。报道提及该药此前的临床试验失败，但摘要未给出试验名称、结果数据或退出对该药获批与供应的影响。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅说明合作终止与财务影响，未提供所谓“临床试验失败”的具体试验、终点数据、患者人群或监管影响，核心临床信息缺失。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "属于企业合作终止的商业资讯，不含任何临床研究设计、结果或安全性数据，不能作为疗效或安全性证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为企业与联盟关系变化的新闻性披露，不构成相对于既有标准治疗的新临床证据。",
+"key_points": [
+"Ionis退出与AstraZeneca的Wainua合作，AstraZeneca将计提3.74亿美元",
+"报道提及该药此前出现临床试验失败，但未给具体数据",
+"属于商业合作与财务层面的消息"
+],
+"limitations": [
+"无试验结果、终点或安全性数据，无法评估“试验失败”的性质",
+"摘要截断，未说明药物类别、获批状态及患者可及性影响",
+"新闻稿性质，非同行评议研究或监管文件"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无方法学可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "除企业披露外无统计或试验结果依据，无法判断确定性"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "可能影响药物供应或开发项目持续性，但摘要未给出对临床实践的直接证据"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "商业动态，不构成对临床证据体系的增量"
+},
+"applicability": {
+"score": null,
+"reason": "未明确受影响的人群、地区或临床场景"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，无法权衡获益与风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T11:50:49Z"
+}
+},
+"ce471c7e8635": {
+"hash": "bd33d8ba90749101",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "塔利班撤换女性脊灰疫苗接种员：一名接种员的反应与公共卫生影响",
+"summary_zh": "NPR健康栏目报道称，塔利班下令仅允许男性担任脊灰疫苗接种员，一位女性接种员讲述了自己的情绪反应。文章提到，女性接种员曾更容易被允许进入家庭。这是一篇人物访谈与公共卫生政策报道，而非临床研究。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道描述了一项政策变化及其个体影响，但没有可量化的接种覆盖、病例数或研究设计信息，因此无法作出临床层面的确定性判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "类型被标注为research，但内容为新闻访谈，无研究设计、样本与结果，不能作为临床或循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "它只是关于免疫规划政策与执行情况的公共卫生新闻，未提供接种覆盖率或病例数据的对照或定量证据。",
+"key_points": [
+"塔利班禁止女性担任脊灰疫苗接种员，仅允许男性担任",
+"报道通过个体接种员的观察，反映家庭可及性与政策影响",
+"属于公共卫生与社会层面的报道，不是临床研究"
+],
+"limitations": [
+"无接种覆盖率、病例数或干预效果数据",
+"非同行评议研究，纯新闻报道",
+"无研究设计与样本定义"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无方法学可评"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "为个案叙述与政策描述，无法形成定量确定性"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "免疫规划执行层的政策变化可能间接影响脊灰防控效果，但报道未提供效果数据"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "对临床证据无增量，仅提供公共卫生执行层面的背景线索"
+},
+"applicability": {
+"score": 15.0,
+"reason": "仅适用于阿富汗及其脊灰免疫规划背景，外推性极有限"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，无法评估获益/风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T11:50:49Z"
+}
+},
+"ce7bb53f12ca": {
+"hash": "1b3d9cf5740ebacf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "用于追踪2.3.4.4b分支H5N1抗原进化的全人源单抗组合",
+"summary_zh": "该研究生成19株针对H5N1的人源单克隆抗体，并建立经结构表征的32株抗体参考组合。该组合显示，近期B3.13与D1.1人感染分离株的抗体逃逸模式不同；研究将HA突变演化与循环H5N1病毒间的抗原差异相联系。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要清楚交代了研究目的、抗体数量与主要发现方向，但未给出具体滴度、逃逸位点或统计量，结果细节需查阅全文核实。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "属于病毒学与免疫学基础研究，对疫苗株选择与抗原监测可提供工具价值，但不提供临床疗效或安全性结局，对临床实践影响有限。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对于既有H5N1血清学监测方法，提供了一套结构表征齐全、可跨实验室使用的单抗参考组合，属于监测工具层面的新方法学贡献。",
+"key_points": [
+"生成19株抗H5N1人源单抗，并建立32株抗体参考组合",
+"该组合揭示B3.13与D1.1人感染分离株存在不同抗体逃逸模式",
+"将HA突变演化与循环H5N1病毒抗原差异关联"
+],
+"limitations": [
+"仅据摘要：无具体滴度、结构与逃逸位点数据",
+"体外抗原性数据外推至人群疫苗保护力需额外的临床与血清学验证",
+"摘要未说明抗体来源、筛选方法细节与潜在利益冲突"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "采用结构表征的抗体组合与分离株分层，方法学设计合理，但仅凭摘要无法评估对照与重复性"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "体外抗原性结果较为明确，但缺乏独立重复与临床验证"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "主要指向抗原监测与疫苗株评估，短期内不直接改变临床诊疗"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "标准化抗体参考组合在跨株抗原比较上较既往血清学方法更具可比性"
+},
+"applicability": {
+"score": 40.0,
+"reason": "适用于H5N1监测与疫苗研发机构，但需本地HA毒株与专业实验室条件"
+},
+"benefit_risk": {
+"score": null,
+"reason": "该研究不涉及治疗性干预，无法评估临床获益/风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T11:50:49Z"
+}
+},
+"ce5ad7264ca5": {
+"hash": "7d505ba68bc7d9e3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "细胞自主免疫错误攻击线粒体或为烟雾病病因",
+"summary_zh": "《Nature Communications》在线发表的文章提出，长期被探寻的脑血管烟雾病病因，可能在于细胞防御机制从针对入侵病原体转向针对结构完整的线粒体。摘要仅给出这一概念性假说，未提供样本量、分子通路细节或临床验证数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要为假说式表述，没有具体人群、实验模型、关键分子或统计结果，无法判断证据的确定程度。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属于基础机制探索性研究，可能提示新的病因学方向，但摘要缺乏数据，且尚无临床诊断或治疗验证。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若全文证实，则属于病因学新假说，但基于摘要无法判断相对既往遗传与血流动力学证据的增量大小。",
+"key_points": [
+"提出烟雾病可能是细胞自主免疫机制错误靶向完整线粒体所致",
+"文章发表于《Nature Communications》，仅有概念性摘要",
+"该机制方向可能解释此前病因不明的病理过程"
+],
+"limitations": [
+"摘要未报告模型类型、样本量与关键实验数据",
+"缺乏人体病理或生物标志物的独立验证信息",
+"摘要未报告同行评议之外的数据可重复性信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "摘要未描述实验模型、对照与统计方法，方法学质量无法细致评估"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅有机制假说性表述，无定量结果支撑"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "目前对烟雾病的诊断与血运重建治疗无直接改变"
+},
+"incremental_value": {
+"score": 32.0,
+"reason": "若被验证可提供新病因方向，但摘要层面信息有限"
+},
+"applicability": {
+"score": 20.0,
+"reason": "尚未定义目标人群、分期或生物标志物，临床可转化为时尚早"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及治疗干预，无法评估获益/风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T11:50:49Z"
 }
 }
 }

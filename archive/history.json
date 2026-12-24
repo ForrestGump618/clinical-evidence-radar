@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T10:00:20Z",
+ "updated_at": "2026-12-24T11:50:20Z",
  "items": {
+  "ce578d18936c": {
+   "title": "AstraZeneca to take $374M hit as Ionis withdraws from Wainua pact",
+   "title_zh": "Ionis退出Wainua合作，AstraZeneca将计提3.74亿美元减值",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-24T11:42:29Z",
+   "first_seen_at": "2026-12-24T11:50:20Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/astrazeneca-to-take-374m-hit-as-ionis-withdraws-from-wainua-pact/",
+   "evidence_value_score": 14,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce471c7e8635": {
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "title_zh": "塔利班撤换女性脊灰疫苗接种员：一名接种员的反应与公共卫生影响",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-24T10:00:00Z",
+   "first_seen_at": "2026-12-24T11:50:20Z",
+   "organization": "NPR",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cef69b852b94": {
    "title": "BioMap Outlines \"Virtualizing All of Biology\" Strategy, Highlighting Virtual Monkey for AI-Powered Drug Safety Assessment",
    "title_zh": "BioMap公布“虚拟化全部生物学”战略，重点介绍用于AI药物安全性评估的“虚拟猴”（Virtual Monkey）",
@@ -162,6 +194,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
+  "ce7bb53f12ca": {
+   "title": "A panel of human monoclonal antibodies for tracking the antigenic evolution of clade 2.3.4.4b H5N1 influenza",
+   "title_zh": "用于追踪2.3.4.4b分支H5N1抗原进化的全人源单抗组合",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-24T00:00:00Z",
+   "first_seen_at": "2026-12-24T11:50:20Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01645-1?rss=yes",
+   "evidence_value_score": 45,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ce6223471aa9": {
    "title": "Auditory synaptopathy and neuropathy",
    "title_zh": "听神经突触病与听神经病（Auditory synaptopathy and neuropathy）疾病综述",
@@ -177,6 +225,22 @@
    "evidence_value_score": 32,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce5ad7264ca5": {
+   "title": "Cell-autonomous immunity targets mitochondria in moyamoya disease",
+   "title_zh": "细胞自主免疫错误攻击线粒体或为烟雾病病因",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-24T00:00:00Z",
+   "first_seen_at": "2026-12-24T11:50:20Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41467-026-80809-w",
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ceb23cbf07e5": {
    "title": "Notice of Data Security Incident",
