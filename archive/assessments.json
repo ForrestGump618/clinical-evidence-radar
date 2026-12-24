@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T06:20:45Z",
+"updated_at": "2026-12-24T07:20:53Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44716,6 +44716,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T06:20:45Z"
+}
+},
+"ce4133209997": {
+"hash": "25d6aeed5d6fc2fc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "当生物技术创造圣诞奇迹：第三版",
+"summary_zh": "Labiotech 的产业人文类专栏文章，讲述生物技术使患者生活获益的故事，属于面向大众的叙事性内容。摘要中未提供任何研究设计、样本、终点或疗效数据，仅为企业/产业媒体的编辑性报道。该文不具备可评估的循证医学证据要素。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有栏目式导语和版权声明，无具体研究问题、干预、人群或结果，无法形成任何明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属于产业媒体的人文叙事/评论性报道，非原始试验、非系统评价、非监管批准或指南文件，缺少可核查的方法学与结果数据，循证价值不足以支撑任何实践判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告新的试验数据、注册结果或监管行动，也不呈现对照或统计信息，相对于既有治疗标准不构成新增循证证据。",
+"key_points": [
+"产业媒体的患者故事类专题报道，非研究性文献。",
+"摘要无研究设计、样本量、终点或结果数据。",
+"属于二手线索，不能作为处方或治疗决策依据。"
+],
+"limitations": [
+"仅有栏目导语，缺少可核查的原始数据来源。",
+"未提供同行评议、试验注册号或监管审批信息。",
+"叙事性个案易产生选择偏倚，无法推断群体疗效或安全性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文章，无方法学可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果或数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "内容为患者获益故事汇编，不含可影响临床实践的数据。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "未报告新试验或新数据，相对现有证据无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未限定疾病、人群或干预，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效与安全性信息，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T07:20:53Z"
 }
 }
 }

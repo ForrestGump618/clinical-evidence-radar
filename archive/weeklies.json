@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T06:20:18Z",
+ "updated_at": "2026-12-24T07:20:40Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T06:20:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 306 条；从当前候选池保留的 306 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T07:20:40Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 307 条；从当前候选池保留的 307 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 306,
-    "total_items": 1030,
+    "new_items": 307,
+    "total_items": 1031,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
     "sources_total": 110,
-    "sources_ok": 96
+    "sources_ok": 110
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 6.4,
+     "heat": 6.2,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -341,7 +341,7 @@
      "event_id": "evt-7f7c71f40a49",
      "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
      "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
-     "heat": 9.3,
+     "heat": 9.0,
      "importance": 0,
      "participant_count": 2,
      "update_count": 1,
@@ -777,6 +777,7 @@
    "ce3f7cb29d8b",
    "ce4008775395",
    "ce40b716a551",
+   "ce4133209997",
    "ce422d02456f",
    "ce4405a00b5b",
    "ce46608a6327",
@@ -6205,6 +6206,23 @@
     "type": "research",
     "score": 37.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce4133209997",
+    "title": "当生物技术创造圣诞奇迹：第三版",
+    "original_title": "When biotech makes Christmas miracles happen: third edition",
+    "summary": "Labiotech 的产业人文类专栏文章，讲述生物技术使患者生活获益的故事，属于面向大众的叙事性内容。摘要中未提供任何研究设计、样本、终点或疗效数据，仅为企业/产业媒体的编辑性报道。该文不具备可评估的循证医学证据要素。",
+    "url": "https://www.labiotech.eu/trends-news/biotech-miracle-3/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce4133209997",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce4133209997.html",
+    "source_name": "Labiotech",
+    "venue": "Labiotech",
+    "published_at": "2026-12-23T10:15:48Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
