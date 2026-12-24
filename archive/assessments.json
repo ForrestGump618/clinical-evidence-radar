@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T11:50:49Z",
+"updated_at": "2026-12-24T13:10:49Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -45486,6 +45486,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T11:50:49Z"
+}
+},
+"ce2ed8219ce2": {
+"hash": "07364f6aa7f91cc3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Doctors, Inc. 在美国推出 Arbitra Health，为患者对接日本医疗机构",
+"summary_zh": "这是一则由 PR Newswire 发布的产业新闻稿，内容仅为 Doctors, Inc. 宣布在美国上线 Arbitra Health 服务，用于帮助患者对接日本的医院。摘要中没有出现任何研究设计、样本量、临床终点或疗效与安全性数据，因此它属于商业服务上线信息，而非临床研究或监管批准文件。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题和来源（PRNewswire），缺少可供评估的结果信息，无法判断疗效、安全性或推荐意见，因此只能标记为待补充。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "这是企业服务上线的商业公告，并非同行评议研究、监管批准或指南文件，也未提供任何临床数据；它不能作为循证证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条目未提供原始试验数据或系统评价结果，它只是商业服务发布的二手线索，不构成对既有治疗标准的新增循证证据。",
+"key_points": [
+"Doctors, Inc. 宣布在美国上线 Arbitra Health，用于跨境患者转诊或对接日本医院",
+"新闻稿未披露任何临床研究设计、样本、终点或结果数据",
+"属于产业资讯/商业公告，非监管批准文件，也不是原始研究数据"
+],
+"limitations": [
+"摘要仅显示来源名 “PRNewswire”，没有实质内容，无法评估方法学质量",
+"未提供疗效、安全性与获益风险信息，也无法判断适用范围与费用可及性",
+"新闻稿属于企业公告性质，未经同行评议，不能作为处方或转诊决策的循证依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本量或分析方法信息，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何有效数据或结果报告，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告临床终点或患者结局，临床实践影响未知"
+},
+"incremental_value": {
+"score": null,
+"reason": "仅为服务上线公告，无法判断相较既有跨境医疗转诊路径的增量价值"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标患者人群、病种、支付方式与可及性，适用性信息缺失"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何获益或风险数据，无法进行获益风险评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T13:10:49Z"
 }
 }
 }
