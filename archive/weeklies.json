@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T13:20:21Z",
+ "updated_at": "2026-12-24T15:40:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T13:20:21Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 322 条；从当前候选池保留的 322 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-24T15:40:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 324 条；从当前候选池保留的 324 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 322,
-    "total_items": 1046,
+    "new_items": 324,
+    "total_items": 1048,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 110,
-    "sources_ok": 105
+    "sources_ok": 100
    },
    "sections": [
     {
@@ -796,6 +796,7 @@
    "ce6223471aa9",
    "ce62b48048c7",
    "ce63a721c526",
+   "ce66f62782a9",
    "ce6c3589850a",
    "ce6d44509500",
    "ce6db78be4bf",
@@ -838,6 +839,7 @@
    "ce904450b0e8",
    "ce90674abf74",
    "ce90dd670781",
+   "ce91a3d1e79a",
    "ce92bbdeb036",
    "ce9322d7ef59",
    "ce9326974d1a",
@@ -6468,6 +6470,40 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce91a3d1e79a",
+    "title": "基因治疗架构：癫痫领域的创新（Cell Preview述评）",
+    "original_title": "Architectures of genetic therapy: Innovation in epilepsy",
+    "summary": "Cell的述评文章介绍Dai等人在NEJM Correspondence中报道的首个人体试验：海马内注射AAV编码的抑制性化学遗传学受体，3例成人颞叶癫痫患者癫痫发作频率降低92.6%。本文为第三方评论视角，将该研究置于癫痫基因治疗的整体背景中讨论。",
+    "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01456-X?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce91a3d1e79a",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce91a3d1e79a.html",
+    "source_name": "Cell · Cell Press",
+    "venue": "Cell · Cell Press",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 27.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce66f62782a9",
+    "title": "抗肿瘤CD8⁺ T细胞的维生素检查点",
+    "original_title": "A vitamin checkpoint for antitumor CD8+ T cells",
+    "summary": "Cell同期评述介绍Chen等人的研究：维生素B2（VB2）竞争构成肿瘤代谢免疫逃逸机制。肿瘤细胞与CD8⁺ T细胞间VB2转运蛋白表达差异限制了T细胞对营养的摄取，削弱抗氧化防御并增加铁死亡易感性，提示潜在的支持抗肿瘤免疫的新策略。",
+    "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01455-8?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce66f62782a9",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce66f62782a9.html",
+    "source_name": "Cell · Cell Press",
+    "venue": "Cell · Cell Press",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 23.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

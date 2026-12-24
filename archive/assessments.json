@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T13:20:34Z",
+"updated_at": "2026-12-24T15:40:37Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -10258,58 +10258,58 @@
 }
 },
 "ce676390a59b": {
-"hash": "fdb7009d3cb32d60",
+"hash": "1dad08b9892cd003",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "英国UKHSA发布最新每周冬季呼吸道病毒监测数据",
-"summary_zh": "英国卫生安全局（UKHSA）发布2026至2027季节的呼吸道病毒监测周报，用于持续监测冬季呼吸道病毒流行态势。条目摘要仅有一句“报告2026至2027季节呼吸道病毒监测”，未列出具体病毒种类、阳性率或住院数据。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "摘要极简，未给出任何监测指标、数值或时间趋势，无法判断本周期流行态势的具体变化。",
-"evidence_value_level": "low",
-"evidence_value_score": 30,
-"evidence_value_reason_zh": "常规公共卫生监测周报具有标准化的数据采集体系，属于真实世界监测信息，但非对照研究或系统评价，通常不改变既有临床或免疫实践，仅提供流行病学态势参考。",
+"title_zh": "英国最新每周冬季病毒监测数据",
+"summary_zh": "英国卫生安全局（UKHSA）发布的2026—2027季呼吸道病毒监测周报，题名与摘要仅说明监测对象与季节，未给出任何具体病原学、病例数或趋势数据。属于常规公共卫生监测发布，而非前瞻性研究或指南推荐。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有发布标题与一句监测说明，无任何可核对的结果数值，无法判断监测发现或结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "无研究设计、样本、对照或效应量信息，仅提示存在周报；监测数据本身不构成疗效或干预证据，且摘要不足以评估数据质量。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "属于例行季节性监测数据的周期性更新，不构成相对于既往证据的新增循证医学证据（非新干预或新人群研究）。",
+"new_evidence_reason_zh": "常规季节性监测更新不构成相对于既有标准治疗或既往证据的新增循证证据；摘要中亦无可提取的新发现。",
 "key_points": [
-"UKHSA发布2026至2027季节每周呼吸道病毒监测报告",
-"属例行公共卫生监测，可用于了解冬季病毒活动态势",
-"摘要未包含具体病毒阳性率、住院或重症数据"
+"UKHSA每周冬季呼吸道病毒监测（2026—2027季）",
+"摘要无任何具体数据或结果",
+"属常规公共卫生监测发布，非干预性研究"
 ],
 "limitations": [
-"摘要仅一句，未提供任何可评估指标",
-"监测数据为描述性，无对照、无因果推断能力",
-"未说明覆盖地区、实验室口径与报告延迟情况"
+"摘要过短，无任何可核对的监测结果或方法学描述",
+"监测报告非同行评议研究，不能用于疗效或推荐判断",
+"发布日期为2026年12月，属时点性信息，无随访或对照"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 40.0,
-"reason": "基于常规监测系统，采集与报告流程相对标准化，但属描述性监测，无研究设计与偏倚控制信息"
+"score": null,
+"reason": "摘要未描述监测方法、采样范围、检测手段或数据来源，无法评分。"
 },
 "certainty_of_evidence": {
-"score": 35.0,
-"reason": "监测数据反映流行概况，缺乏具体数值与置信区间，确定性有限"
+"score": null,
+"reason": "无任何结果数据，确定性无法评估。"
 },
 "clinical_impact": {
-"score": 25.0,
-"reason": "可为公共卫生与门急诊负荷预警提供参考，但通常不直接改变个体诊疗决策"
+"score": null,
+"reason": "未提供可转化为临床或公共卫生决策的具体结果。"
 },
 "incremental_value": {
-"score": 15.0,
-"reason": "属于周期性数据更新，非新研究或新证据体系"
+"score": 0.0,
+"reason": "常规季节监测周报，无新增循证价值。"
 },
 "applicability": {
-"score": 40.0,
-"reason": "适用于英国公共卫生与临床防控参考，其他地区外推需谨慎"
+"score": null,
+"reason": "目标人群/地区限于英国，且具体适用范围未描述。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "材料未涉及任何干预的获益或风险信息"
+"reason": "监测数据不涉及干预获益或风险。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T15:51:17Z"
+"assessed_at": "2026-12-24T15:40:37Z"
 }
 },
 "cee2ef057271": {
@@ -45596,6 +45596,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T13:20:34Z"
+}
+},
+"ce91a3d1e79a": {
+"hash": "7ea9b26658da2925",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基因治疗架构：癫痫领域的创新（Cell Preview述评）",
+"summary_zh": "Cell的述评文章介绍Dai等人在NEJM Correspondence中报道的首个人体试验：海马内注射AAV编码的抑制性化学遗传学受体，3例成人颞叶癫痫患者癫痫发作频率降低92.6%。本文为第三方评论视角，将该研究置于癫痫基因治疗的整体背景中讨论。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "述评给出了明确的方向与效应量（92.6%发作频率下降），但仅有3例开放标签病例，且本文属对他人通信文章的评论而非原始数据报告，细节（随访时长、基线、安全性）不可核对。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "首次人体、n=3、单臂、无对照的早期探索性结果，属概念验证级别；且当前为Cell Preview（二手评论）转述NEJM Correspondence，未提供完整方法学，不足以支持指南或实践改变。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "作为首个AAV化学遗传学受体海马内给药治疗成人颞叶癫痫的人体数据，属新增的早期探索性证据；但为概念验证层级，不改变现有标准治疗。",
+"key_points": [
+"AAV注射海马内递送抑制性化学遗传学受体，首个人体试验",
+"3例成人颞叶癫痫，发作频率下降92.6%（单臂、开放标签）",
+"为Cell述评转述NEJM Correspondence，非全文原始报告"
+],
+"limitations": [
+"样本仅3例，无对照、无盲法，效应量估算极不稳定",
+"作为评论/Preview属二手信息，方法、随访与安全性数据不可见",
+"属早期神经调控基因治疗探索，需警惕免疫原性、长期表达与靶向安全性等未报告风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "首次人体小样本单臂设计，且为评论转述，暴露、随访、统计方法均未描述。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "n=3开放标签、无对照，偶然性与测量偏倚风险高。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "概念验证层面，尚无法指导临床处方或手术/给药决策。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "首次人体基因递送化学遗传学受体用于癫痫，机制路径具新颖性。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "仅限成人颞叶癫痫且需立体定向海马内注射，外推性极窄。"
+},
+"benefit_risk": {
+"score": 25.0,
+"reason": "报告发作频率下降，但AAV的长期安全、剂量与并发症风险在摘要中缺如。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T15:40:37Z"
+}
+},
+"ce66f62782a9": {
+"hash": "ca7f59eec5283d7f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "抗肿瘤CD8⁺ T细胞的维生素检查点",
+"summary_zh": "Cell同期评述介绍Chen等人的研究：维生素B2（VB2）竞争构成肿瘤代谢免疫逃逸机制。肿瘤细胞与CD8⁺ T细胞间VB2转运蛋白表达差异限制了T细胞对营养的摄取，削弱抗氧化防御并增加铁死亡易感性，提示潜在的支持抗肿瘤免疫的新策略。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "机制链条（VB2转运蛋白差异→摄取受限→抗氧化减弱→铁死亡易感）表述清晰，但为机制性摘要，无具体定量数据、模型类型或干预结果。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "临床前机制研究要点，未提供任何临床或体内疗效数据摘要，属假设生成型证据；对临床实践的直接影响有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增了代谢免疫逃逸与铁死亡交互的机制性知识，但不涉及任何标准治疗对比或患者结局数据，是否转化为临床循证证据尚不确定。",
+"key_points": [
+"VB2竞争被提出为肿瘤代谢免疫逃逸机制",
+"肿瘤与CD8⁺ T细胞VB2转运蛋白表达差异→T细胞抗氧化防御减弱→铁死亡易感",
+"提出改善抗肿瘤免疫的潜在代谢干预方向"
+],
+"limitations": [
+"摘要未说明模型来源（细胞/动物）、样本量与效应量",
+"为机制性评述/Preview转述，未经完整临床验证",
+"与临床处方的距离远，需体内与早期人体试验确认"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "仅可推断为临床前机制研究，实验设计、对照与统计细节在摘要中不可见。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "机制关联性结论，摘要无定量数据或重复验证信息。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "无临床终点或患者结局，短期不影响临床实践。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提出VB2/铁死亡轴的代谢免疫逃逸新视角，具假设生成价值。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "未指明可适用的肿瘤类型或患者人群，转化路径未明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及任何干预及其获益或风险，无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T15:40:37Z"
 }
 }
 }
