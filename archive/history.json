@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T08:20:33Z",
+ "updated_at": "2026-12-24T09:10:17Z",
  "items": {
+  "cea42b46c871": {
+   "title": "Seeking Traditional Chinese Medicine Across Mountains and Seas",
+   "title_zh": "跨山越海寻访中医药（Seeking Traditional Chinese Medicine Across Mountains and Seas）",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-24T09:06:00Z",
+   "first_seen_at": "2026-12-24T09:10:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/seeking-traditional-chinese-medicine-across-mountains-and-seas-302974734.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce7e20cc2fde": {
    "title": "LOTTE Biologics' Songdo Bio Campus Obtains ISO 45001 and ISO 14001 Certifications",
    "title_zh": "LOTTE Biologics 松岛生物园区获 ISO 45001 与 ISO 14001 认证",

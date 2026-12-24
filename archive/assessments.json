@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T08:20:48Z",
+"updated_at": "2026-12-24T09:10:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44936,6 +44936,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T08:20:48Z"
+}
+},
+"cea42b46c871": {
+"hash": "a2d18f5841d1fcce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "跨山越海寻访中医药（Seeking Traditional Chinese Medicine Across Mountains and Seas）",
+"summary_zh": "这是 PR Newswire Health 发布的一篇产业/传播类资讯，仅提供标题，摘要字段只有“PRNewswire”，没有研究设计、研究对象、干预措施、结局数据或监管批准信息。该内容更像企业或机构宣传线索，因此不能作为疗效或安全性的证据来源。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有标题与来源，摘要为空；没有研究结果、推荐意见或审批结论可供判断，无法得出任何明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属于二手资讯线索，既没有原始数据也没有同行评议全文，无法评估研究方法学与结果；作为循证证据的价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "没有呈现任何新的试验数据、系统评价或监管决策，只涉及传播主题，因此相对于现有中医药相关证据，没有新增循证证据。",
+"key_points": [
+"PR Newswire 的健康频道发布的传播类稿件，只有标题和空泛摘要。",
+"没有研究设计、样本量、结局指标或安全性信息。",
+"属于产业或机构线索，不代表监管批准，也不代表临床疗效结论。"
+],
+"limitations": [
+"摘要字段只有“PRNewswire”，关键信息全部缺失。",
+"没有全文、注册号或数据来源，因此无法核验。",
+"资讯或新闻稿不能当作同行评议证据，也不能作为处方依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "没有研究设计、样本或统计方法描述，因此无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有结果数据或结论，因此证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "没有干预、人群与结局信息，因此无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "内容不涉及具体研究或指南更新，因此无法量化相对于现有证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "没有说明目标人群、机构或适用场景，因此无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有疗效或安全性数据，因此无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T09:10:31Z"
 }
 }
 }
