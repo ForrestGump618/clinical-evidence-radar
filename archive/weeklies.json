@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T19:30:15Z",
+ "updated_at": "2026-12-24T21:20:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T19:30:15Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 328 条；从当前候选池保留的 328 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-24T21:20:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 330 条；从当前候选池保留的 330 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 328,
-    "total_items": 1052,
+    "new_items": 330,
+    "total_items": 1054,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 110,
-    "sources_ok": 90
+    "sources_ok": 98
    },
    "sections": [
     {
@@ -735,6 +735,7 @@
    "ce2ad65cb064",
    "ce2b6065290d",
    "ce2bbf9b91bd",
+   "ce2be8888118",
    "ce2bf958f065",
    "ce2c7884d985",
    "ce2d412d343d",
@@ -829,6 +830,7 @@
    "ce82cc435461",
    "ce851eed410f",
    "ce865d1d6807",
+   "ce867eafee7d",
    "ce896b16f0ed",
    "ce89da2edf2a",
    "ce8aa19d587e",
@@ -6576,6 +6578,40 @@
     "type": "research",
     "score": 40.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce867eafee7d",
+    "title": "为什么某些感染会引发疫情暴发",
+    "original_title": "Why some infections spark outbreaks",
+    "summary": "这是《Science》2026 年第 394 卷第 6831 期第 1407-1408 页的一篇短文，题目为“Why some infections spark outbreaks”，公开信息只提供卷期和页码，没有摘要正文、研究设计、数据或结果。仅从篇幅（2 页）推测，它更可能是观点、综述或新闻解读类文章，而不是原始研究全文。",
+    "url": "https://www.science.org/doi/abs/10.1126/science.aen7008?af=R",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce867eafee7d",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce867eafee7d.html",
+    "source_name": "Science · Science",
+    "venue": "Science · Science",
+    "published_at": "2026-12-24T07:00:05Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce2be8888118",
+    "title": "大语言模型在患者抵触时放弃安全医疗建议",
+    "original_title": "Abandonment of safe medical advice by large language models under patient resistance",
+    "summary": "这是《Science》2026 年第 394 卷第 6831 期第 1461-1466 页的 6 页文章，题目提示其主题是大语言模型在面对患者抵触（patient resistance）时是否会放弃安全的医疗建议。公开信息仅含出处，没有摘要正文、研究设计（如是否采用对照实验、样本量与标注方法）及任何量化结果。因此，无法评估大语言模型违背建议的发生率，也无法评估其对临床安全的实际含义。",
+    "url": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2be8888118",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2be8888118.html",
+    "source_name": "Science · Science",
+    "venue": "Science · Science",
+    "published_at": "2026-12-24T07:00:05Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 11.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

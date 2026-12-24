@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T19:30:15Z",
+ "updated_at": "2026-12-24T21:20:18Z",
  "items": {
   "ce1cf870e459": {
    "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
@@ -193,6 +193,38 @@
    "evidence_value_score": 5,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce867eafee7d": {
+   "title": "Why some infections spark outbreaks",
+   "title_zh": "为什么某些感染会引发疫情暴发",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-24T07:00:05Z",
+   "first_seen_at": "2026-12-24T21:20:18Z",
+   "organization": "AAAS / Science",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.science.org/doi/abs/10.1126/science.aen7008?af=R",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce2be8888118": {
+   "title": "Abandonment of safe medical advice by large language models under patient resistance",
+   "title_zh": "大语言模型在患者抵触时放弃安全医疗建议",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-24T07:00:05Z",
+   "first_seen_at": "2026-12-24T21:20:18Z",
+   "organization": "AAAS / Science",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.science.org/doi/abs/10.1126/science.ael6556?af=R",
+   "evidence_value_score": 22,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "cef92444aae5": {
    "title": "Pathogen-associated host gene signatures guide repurposing and CPX-Ace prodrug engineering to target malignancy and fungal infection",
