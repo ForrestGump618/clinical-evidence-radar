@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T09:10:17Z",
+ "updated_at": "2026-12-24T09:40:19Z",
  "items": {
+  "ceb9e4459037": {
+   "title": "Kelun-Biotech Announces NMPA Approval of Lunbotinib Fumarate Capsules for the Treatment of RET Fusion-Positive NSCLC",
+   "title_zh": "科伦博泰宣布 NMPA 批准富马酸仑博替尼（lunbotinib）胶囊用于 RET 融合阳性非小细胞肺癌",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-24T09:33:00Z",
+   "first_seen_at": "2026-12-24T09:40:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc-302974744.html",
+   "evidence_value_score": 32,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cea42b46c871": {
    "title": "Seeking Traditional Chinese Medicine Across Mountains and Seas",
    "title_zh": "跨山越海寻访中医药（Seeking Traditional Chinese Medicine Across Mountains and Seas）",

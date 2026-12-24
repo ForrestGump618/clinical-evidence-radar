@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T09:10:31Z",
+"updated_at": "2026-12-24T09:40:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44991,6 +44991,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T09:10:31Z"
+}
+},
+"ceb9e4459037": {
+"hash": "60a3990e51c42eb0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "科伦博泰宣布 NMPA 批准富马酸仑博替尼（lunbotinib）胶囊用于 RET 融合阳性非小细胞肺癌",
+"summary_zh": "科伦博泰通过 PR Newswire 发布企业公告，称国家药监局（NMPA）已批准其 RET 抑制剂富马酸仑博替尼胶囊用于 RET 融合阳性 NSCLC。该条目仅为批准资讯标题，未提供任何临床试验设计、样本量、客观缓解率、无进展生存期或安全性数据。属二手线索，不能据此判断疗效优劣或与已上市的 RET 抑制剂（如 selpercatinib、pralsetinib）的相对价值。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "“获得 NMPA 批准”这一监管事实表述明确，但公告未给出获批所依据的试验名称、分期、主要终点结果或说明书关键信息，临床层面的疗效与安全性结果并不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "监管批准意味着存在支持性临床数据，但本材料仅为药企新闻稿，无原始数据、无对照、无安全性细节，按锚点属“有限/早期/二手线索”范畴，不足以作为处方或指南依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若确有支持性试验，可能为 RET 融合阳性 NSCLC 增加一个新的可选药物，属地区可及性增量；但材料中没有任何试验数据可供评估，无法判断其相对现有 RET 抑制剂是新增循证证据还是仅重复验证同类疗效。",
+"key_points": [
+"NMPA 批准富马酸仑博替尼胶囊用于 RET 融合阳性 NSCLC（企业公告口径）",
+"材料未包含任何疗效、安全性或试验设计数据",
+"属药企新闻稿类二手信息，未经同行评议全文验证"
+],
+"limitations": [
+"仅有标题与机构来源，摘要内容缺失，无法评估研究设计与结果",
+"未提供与已上市 RET 抑制剂（selpercatinib、pralsetinib）的头对头或间接比较信息",
+"批准信息未区分附条件批准/完全批准，也未说明适应症线数（一线或后线）与检测方法要求"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "公告未披露任何研究设计、样本量、终点或统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅有监管批准这一事实性信息，缺乏效应量与置信区间，证据确定性无法支撑临床结论。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "新增一个 RET 抑制剂可能影响中国患者的可及性与药物选择，但无数据无法判断其对疗效/安全性的实际影响。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "同类药物已有 selpercatinib、pralsetinib 等，本条目增量主要体现在可及性与价格竞争层面，循证增量未被数据支持。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "目标人群（RET 融合阳性 NSCLC）界定清楚，口服胶囊剂型便于使用；但未说明适用线数、是否需伴随诊断，适用性细节未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何疗效与安全性数据（如 ORR、PFS、停药率、肝毒性等），获益风险评估无法进行。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T09:40:36Z"
 }
 }
 }
