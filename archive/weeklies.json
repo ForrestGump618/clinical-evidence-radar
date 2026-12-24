@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T04:20:32Z",
+ "updated_at": "2026-12-24T04:40:24Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T04:20:32Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 304 条；从当前候选池保留的 304 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T04:40:24Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 305 条；从当前候选池保留的 305 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 304,
-    "total_items": 1028,
+    "new_items": 305,
+    "total_items": 1029,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
     "sources_total": 110,
-    "sources_ok": 109
+    "sources_ok": 110
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 6.8,
+     "heat": 6.7,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -341,7 +341,7 @@
      "event_id": "evt-7f7c71f40a49",
      "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
      "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
-     "heat": 9.9,
+     "heat": 9.8,
      "importance": 0,
      "participant_count": 2,
      "update_count": 1,
@@ -954,6 +954,7 @@
    "ced604b423a3",
    "ced615622526",
    "ced6fb71aec1",
+   "ced8ac320f4d",
    "ced8b4a4ad5b",
    "ced92e19103a",
    "ceda5fbee7f8",
@@ -6169,6 +6170,23 @@
     "type": "research",
     "score": 27.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ced8ac320f4d",
+    "title": "成人Duchenne肌营养不良症骨健康监测与管理及向成人医疗过渡的临床推荐：一项全国性Delphi共识研究",
+    "original_title": "Clinical recommendations on monitoring and management of bone health in adults with Duchenne Muscular Dystrophy and transition to adult care: A national Delphi consensus study.",
+    "summary": "该共识针对成人DMD骨健康长期缺乏成人专属推荐的问题（尤其长期双膦酸盐暴露、儿童向成人转介人群），由多学科专家组采用改良Delphi流程（16名临床医生，9分制，≥80%评7-9分视为达成共识）形成13条临床推荐。内容涵盖骨折风险评估、DXA与椎体骨折监测、维生素D与性腺状态评估、专科骨健康转诊指征、骨质疏松治疗启动与复查、疗效不佳处理，以及过渡期长期治疗的规范化复核。推荐强调个体化决策，并承认影像学技术受限、成人DMD特异性证据有限及累积治疗负担。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43044705/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced8ac320f4d",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced8ac320f4d.html",
+    "source_name": "PubMed · 权威机构指南",
+    "venue": "Bone",
+    "published_at": "2026-11-17T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 61.5,
+    "score_label": "中等证据价值",
     "tags": []
    }
   ]
