@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T00:30:36Z",
+ "updated_at": "2026-12-24T01:20:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T00:30:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 301 条；从当前候选池保留的 301 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T01:20:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 302 条；从当前候选池保留的 302 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 301,
-    "total_items": 1025,
+    "new_items": 302,
+    "total_items": 1026,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 7.6,
+     "heat": 7.4,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -341,7 +341,7 @@
      "event_id": "evt-7f7c71f40a49",
      "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
      "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
-     "heat": 11.0,
+     "heat": 10.8,
      "importance": 0,
      "participant_count": 2,
      "update_count": 1,
@@ -936,6 +936,7 @@
    "cecc9279dc81",
    "cecd34b19903",
    "cecd41d1d75b",
+   "cece35f55127",
    "cece92ab7f0a",
    "ceceaae894b5",
    "ceceb480408c",
@@ -6115,6 +6116,23 @@
     "type": "research",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cece35f55127",
+    "title": "微信公众号解读：AHA《2026年心血管疾病一级预防指南》十大核心要点",
+    "original_title": "AHA《2026年心血管疾病一级预防指南》十大核心要点！",
+    "summary": "该文由微信公众号（转载AHA北京代表处内容）对2026年ACC/AHA等学会心血管疾病一级预防指南做要点式转述，涉及全生命周期健康、定期监测危险因素、健康膳食、运动（成人每周≥150分钟中高强度有氧+≥2天抗阻）、PREVENT方程风险评估（10年/30年）、风险增强因素及CAC扫描等内容。文章为指南要点的二次传播，摘要仅呈现7条要点，未见于标注的推荐类别与证据等级原文，也未见完整推荐条目。本项为评论/科普类二手线索，不构成新增循证证据，不可据此直接制定处方或治疗决策。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530958&idx=2&sn=96cca074c45d99fd262d55c1f4465bb9",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cece35f55127",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cece35f55127.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 27.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
