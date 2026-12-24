@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T04:40:24Z",
+ "updated_at": "2026-12-24T06:20:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T04:40:24Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 305 条；从当前候选池保留的 305 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T06:20:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 306 条；从当前候选池保留的 306 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 305,
-    "total_items": 1029,
+    "new_items": 306,
+    "total_items": 1030,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
     "sources_total": 110,
-    "sources_ok": 110
+    "sources_ok": 96
    },
    "sections": [
     {
@@ -329,7 +329,7 @@
      "event_id": "evt-af8336eedb2b",
      "title": "Gilead多发性骨髓瘤细胞疗法Zenddmya获FDA批准",
      "summary": "BioPharma Dive报道称，Gilead通过近80亿美元收购获得的BCMA靶向CAR-T细胞疗法Zenddmya已获FDA批准用于多发性骨髓瘤。报道同时指出，该产品近期面临能否与同类畅销疗法Carvykti（ciltacabtagene autoleucel）竞争的质疑。摘要未提供任何注册试验设计、缓解率、生存终点或安全性数据，也未说明具体获批适应证线。",
-     "heat": 6.7,
+     "heat": 6.4,
      "importance": 56,
      "participant_count": 2,
      "update_count": 1,
@@ -341,7 +341,7 @@
      "event_id": "evt-7f7c71f40a49",
      "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
      "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
-     "heat": 9.8,
+     "heat": 9.3,
      "importance": 0,
      "participant_count": 2,
      "update_count": 1,
@@ -913,6 +913,7 @@
    "ceb833e95660",
    "ceba5a4d4063",
    "cebbd9842fdc",
+   "cebc0cf09ba1",
    "cebc4048d946",
    "cebc7a8eacfc",
    "cebc8f88e023",
@@ -6187,6 +6188,23 @@
     "type": "guideline",
     "score": 61.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "cebc0cf09ba1",
+    "title": "优先为尼日利亚医护人员接种拉沙热疫苗",
+    "original_title": "Prioritizing healthcare workers for Lassa fever vaccination in Nigeria",
+    "summary": "该研究估算尼日利亚医护人员中的拉沙热负担，并预测一种假设性疫苗若优先用于医护人员，其每剂获益约为社区其他人群的3倍。结果提示医护人员可能是疫苗优先接种对象，但研究基于模型预测，未报告实际疫苗效力、安全性或成本效果数据。",
+    "url": "https://www.nature.com/articles/s41467-026-80922-w",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebc0cf09ba1",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebc0cf09ba1.html",
+    "source_name": "Nature Communications · Nature Portfolio",
+    "venue": "Nature Communications · Nature Portfolio",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 37.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

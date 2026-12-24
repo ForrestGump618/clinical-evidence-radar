@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T04:40:39Z",
+"updated_at": "2026-12-24T06:20:45Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44661,6 +44661,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T04:40:39Z"
+}
+},
+"cebc0cf09ba1": {
+"hash": "49276da92c91b95f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "优先为尼日利亚医护人员接种拉沙热疫苗",
+"summary_zh": "该研究估算尼日利亚医护人员中的拉沙热负担，并预测一种假设性疫苗若优先用于医护人员，其每剂获益约为社区其他人群的3倍。结果提示医护人员可能是疫苗优先接种对象，但研究基于模型预测，未报告实际疫苗效力、安全性或成本效果数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确给出“每剂获益约为3倍”的方向性预测，但未提供效应量置信区间、模型假设和不确定性分析，且疫苗为假设性疫苗，因此结果明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "该研究提供了医护人员拉沙热负担及假设性疫苗优先接种的建模线索，可能支持疫苗分配策略讨论；但仅有简短摘要，缺少研究设计、模型参数、敏感性分析和实际疫苗数据，尚不足以形成强循证推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "研究新增了针对尼日利亚医护人员优先接种假设性拉沙热疫苗的建模估计，但鉴于摘要信息不足且无实际疫苗效力数据，其相对于既有证据的增量价值仍需全文验证。",
+"key_points": [
+"研究聚焦尼日利亚医护人员的拉沙热疾病负担。",
+"预测假设性疫苗优先用于医护人员时，每剂获益约为社区其他人群的3倍。",
+"属于建模/估算性证据，而非疫苗临床试验或真实世界效果研究。"
+],
+"limitations": [
+"仅有简短摘要，缺少模型结构、数据来源、参数假设、不确定性区间和敏感性分析。",
+"疫苗为假设性疫苗，未提供实际效力、安全性或免疫原性数据。",
+"未报告成本、可及性、伦理和实施可行性，外推至其他地区或人群需谨慎。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供研究设计、数据来源、模型假设及不确定性分析，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅为基于模型的预测性估计且摘要信息有限，证据确定性低。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "可提示优先接种策略方向，但无实际疫苗效力、安全性或成本效果数据，对当前临床实践影响有限。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "补充了医护人员拉沙热负担与假设性疫苗优先接种的建模线索，但增量证据有限且需全文验证。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "针对尼日利亚医护人员，人群和场景具体；但依赖假设性疫苗和本地参数，外推受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "仅报告每剂获益预测，无安全性或不良事件数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T06:20:45Z"
 }
 }
 }
