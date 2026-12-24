@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T08:10:48Z",
+"updated_at": "2026-12-24T08:20:48Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44881,6 +44881,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T08:10:48Z"
+}
+},
+"ce7e20cc2fde": {
+"hash": "4552e01fe542a069",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "LOTTE Biologics 松岛生物园区获 ISO 45001 与 ISO 14001 认证",
+"summary_zh": "该条目为 PR Newswire 发布的企业资讯，仅说明 LOTTE Biologics 的松岛生物园区通过 ISO 45001（职业健康安全）与 ISO 14001（环境管理）体系认证。文本无任何研究设计、样本、临床终点或监管审评信息，属于生产设施管理体系资质的公告。",
+"clarity_level": "clear",
+"clarity_reason_zh": "资讯内容本身明确（两项目管理体系认证获批），但不存在临床结果或治疗推荐，因此“明确性”仅指公告事实层面，而非疗效/安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "仅为生产园区管理体系认证的企业公告，未提供任何临床研究、疗效或安全性数据，不能作为临床实践或指南的证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "ISO 45001/14001 认证涉及职业安全与环境管理体系，不构成相对于既往标准治疗或已有循证证据的新增医学证据。",
+"key_points": [
+"LOTTE Biologics 松岛生物园区取得 ISO 45001 与 ISO 14001 认证",
+"内容属企业生产管理体系资质公告，与临床疗效或安全性无关",
+"无研究设计、样本量、终点或监管决策信息"
+],
+"limitations": [
+"新闻稿型产业资讯，属二手线索，非同行评议研究或监管批准文件",
+"未提供任何临床或质量一致性数据（如批间一致性、GMP 检查结果）",
+"不能把设施认证外推为产品质量或临床获益的证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "该资讯未涉及任何研究设计或方法学内容，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无人群、干预与结局数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "内容为园区管理体系认证，不涉及患者结局或临床决策，对临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "非疗效/安全性证据，相较现有临床证据无增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述任何患者人群或适应症，适用人群无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及干预措施的获益与风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T08:20:48Z"
 }
 }
 }
