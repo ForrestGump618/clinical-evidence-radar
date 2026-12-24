@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T07:20:53Z",
+"updated_at": "2026-12-24T08:10:48Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44771,6 +44771,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T07:20:53Z"
+}
+},
+"ceffe0f63e92": {
+"hash": "0fee45d1cf9c5abf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "LOTTE Biologics 松岛生物园区获 ISO 45001 与 ISO 14001 认证",
+"summary_zh": "这是一则企业新闻稿，内容仅是 LOTTE Biologics 的松岛生物园区获得职业健康安全（ISO 45001）与环境管理（ISO 14001）体系认证。全文未涉及任何药物、临床研究、疗效或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "公告所述认证事实本身明确，但不包含任何临床结果、疗效指标或治疗推荐；作为证据条目，不存在可判读的临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "企业设施管理体系认证属于运营与合规信息，不属于临床研究或指南证据，对诊疗实践无直接证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该信息不涉及新的临床研究数据，也不涉及与现有标准治疗相关的证据增量；它只反映生产设施的管理体系认证状态。",
+"key_points": [
+"内容为生物制药园区取得 ISO 45001 和 ISO 14001 认证的企业公告",
+"没有任何临床、药理学或患者结局数据",
+"属于企业资讯，不是可评估的循证医学证据"
+],
+"limitations": [
+"信息仅来自企业新闻稿，未经同行评议或第三方临床数据验证",
+"不涉及任何研究设计、样本或结果指标",
+"不能据此推断产品疗效、安全性或生产质量"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本量或统计方法可供评估，属企业公告"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "不存在临床证据可供判断确定性"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅涉及设施环境与职业健康安全认证，对患者诊疗没有直接影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供任何临床或机制学新增证据"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群与临床适用场景不适用，无法评估"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T08:10:48Z"
+}
+},
+"cea48a8b0068": {
+"hash": "7b3adaf6e35b7241",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "铜绿假单胞菌周质亚铁感知模块参与感染相关毒力调控",
+"summary_zh": "Cell Reports 刊载的 Song 等研究报道，铜绿假单胞菌的周质 BqsPQ-BqsRS 系统介导亚铁感知并调控毒力表达。作者认为这揭示了一条此前未被认识的铁感知信号通路，并提示其可作为抗毒力策略的潜在靶点。摘要仅提供机制层面的结论，尚无临床或人体数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对机制性发现的陈述较明确（BqsPQ-BqsRS 介导亚铁感知与毒力调控），但未给出具体效应量、模型或临床转化数据，因此临床外推方向仍不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 33,
+"evidence_value_reason_zh": "这是基础微生物学机制研究，提出了新的铁感知信号模块和潜在抗毒力靶点，属于早期、探索性证据，尚未证明可转化为治疗获益，不足以影响当前临床实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究确实新增了铁感知与毒力调控的机制学认识，但相对于现有标准治疗和临床证据体系，尚未提供临床结局层面的证据增量；这属于生物学知识层面的新增，而不是循证临床证据层面的新增。",
+"key_points": [
+"研究提出铜绿假单胞菌周质 BqsPQ-BqsRS 系统介导亚铁感知并调控毒力",
+"提示该通路可作为抗毒力治疗策略的潜在新靶点",
+"属机制学/临床前研究，尚无临床疗效或安全性数据"
+],
+"limitations": [
+"仅依据期刊摘要，未见全文中的实验设计、菌株模型、重复与统计学细节",
+"摘要未说明是否包含动物感染模型或体内验证，无法判断体内外推强度",
+"抗毒力靶点的临床可行性与安全性尚属早期假设，不能作为治疗推荐依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述实验体系、对照设置、样本量与统计方法，方法学质量无法评估"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "机制学发现清晰但缺乏人体或临床终点数据，且未见独立验证信息，证据确定性低"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "目前仅提示潜在抗毒力靶点，无临床干预或患者结局数据，短期难以改变实践"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "为铜绿假单胞菌铁感知-毒力调控网络补充了新的信号模块，属实质性但早期的机制增量"
+},
+"applicability": {
+"score": 15.0,
+"reason": "仅适用于基础研究与靶点发现阶段，目标人群、给药方式和适用场景均未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无人体疗效或安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T08:10:48Z"
 }
 }
 }
