@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T09:40:19Z",
+ "updated_at": "2026-12-24T09:50:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T09:40:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 312 条；从当前候选池保留的 312 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
+   "generated_at": "2026-12-24T09:50:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 313 条；从当前候选池保留的 313 条中精选 16 条，覆盖 5 个学科与证据类型，整理 2 个多来源事件。",
    "stats": {
-    "new_items": 312,
-    "total_items": 1036,
+    "new_items": 313,
+    "total_items": 1037,
     "selected_items": 16,
     "groups": 5,
     "events": 2,
@@ -341,7 +341,7 @@
      "event_id": "evt-7f7c71f40a49",
      "title": "STAT+：阿斯利康授权引进用于呼吸系统疾病的RNA疗法",
      "summary": "STAT News的简报，报道阿斯利康从以色列生物技术公司SpliSense授权引进一款处于临床前阶段的RNA疗法，用于拓展其呼吸系统药物管线。该条信息仅为商业授权消息及付费内容提示，未提供任何研究设计、样本、疗效或安全性数据。",
-     "heat": 8.5,
+     "heat": 8.4,
      "importance": 0,
      "participant_count": 2,
      "update_count": 1,
@@ -993,6 +993,7 @@
    "cef643e38257",
    "cef65eb6edcb",
    "cef6912ca6e6",
+   "cef69b852b94",
    "cef75cdd1c27",
    "cef7deb5e90f",
    "cefb9ff3e1ef",
@@ -6313,6 +6314,23 @@
     "type": "drug_news",
     "score": 27.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "cef69b852b94",
+    "title": "BioMap公布“虚拟化全部生物学”战略，重点介绍用于AI药物安全性评估的“虚拟猴”（Virtual Monkey）",
+    "original_title": "BioMap Outlines \"Virtualizing All of Biology\" Strategy, Highlighting Virtual Monkey for AI-Powered Drug Safety Assessment",
+    "summary": "这是由新闻稿发布的产业资讯：中国生命科学AI基础模型公司BioMap（百图生科）介绍了其从“虚拟细胞”扩展到多层次“虚拟生命”的技术战略，强调把AI预测与实验验证结合起来，并重点介绍用于药物安全性评估的“虚拟猴”平台。该条目只有企业战略与产品定位描述，摘要也已被截断；没有试验设计、样本量、对照、终点或任何疗效、安全性数据。因此，该内容属于二手产业线索，不构成新增循证医学证据。",
+    "url": "https://www.prnewswire.com/news-releases/biomap-outlines-virtualizing-all-of-biology-strategy-highlighting-virtual-monkey-for-ai-powered-drug-safety-assessment-302974748.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef69b852b94",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef69b852b94.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-24T09:43:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

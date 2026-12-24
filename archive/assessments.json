@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T09:40:36Z",
+"updated_at": "2026-12-24T09:50:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -45046,6 +45046,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T09:40:36Z"
+}
+},
+"cef69b852b94": {
+"hash": "5359600397934e8e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BioMap公布“虚拟化全部生物学”战略，重点介绍用于AI药物安全性评估的“虚拟猴”（Virtual Monkey）",
+"summary_zh": "这是由新闻稿发布的产业资讯：中国生命科学AI基础模型公司BioMap（百图生科）介绍了其从“虚拟细胞”扩展到多层次“虚拟生命”的技术战略，强调把AI预测与实验验证结合起来，并重点介绍用于药物安全性评估的“虚拟猴”平台。该条目只有企业战略与产品定位描述，摘要也已被截断；没有试验设计、样本量、对照、终点或任何疗效、安全性数据。因此，该内容属于二手产业线索，不构成新增循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有企业战略和平台概念介绍，没有可核查的研究问题、终点或结果数据，无法判断任何临床或方法学结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "该条目是未经同行评议的企业新闻稿，摘要已被截断，既没有研究设计，也没有数据或验证指标，因此无法支撑循证评价；仅可作为了解AI毒理评估技术动向的线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "这是企业公告性描述，没有任何原始试验数据或验证结果，因此不能相对于现有标准非临床安全性评价方法新增循证证据；其“AI预测+实验验证”主张仍需可核查的性能数据支持。",
+"key_points": [
+"BioMap对外阐述从虚拟细胞拓展至多尺度“虚拟生命”的AI战略，主打AI预测与实验验证相结合。",
+"提出“虚拟猴”用于AI驱动的药物安全性评估，属于平台能力宣传，摘要未给出模型性能、验证集或对照数据。",
+"信息来源为PR Newswire新闻稿，属于企业公告而非研究论文或监管文件，不能作为处方或指南依据。"
+],
+"limitations": [
+"新闻稿属于二手产业资讯，未经同行评议和完整方法学披露，无法评估数据质量。",
+"摘要被截断，缺失研究设计、样本、终点与结果等关键信息。",
+"“虚拟猴”是否可替代或补充动物毒理试验、其预测准确性及监管接受度均无数据支持。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计、验证方法、数据集或对照，方法学质量无法判断。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据或统计量，证据确定性无从评估。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "仅涉及临床前药物安全性评估工具的概念性宣传，无临床终点或监管决策影响的数据。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相较现有非临床安全性评价体系，该条目未提供可量化的增量证据，只是战略声明。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用药物类型、靶点、模型验证范围或监管场景，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/有效性数据或风险信息，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T09:50:35Z"
 }
 }
 }

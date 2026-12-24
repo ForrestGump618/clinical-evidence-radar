@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T09:40:19Z",
+ "updated_at": "2026-12-24T09:50:19Z",
  "items": {
+  "cef69b852b94": {
+   "title": "BioMap Outlines \"Virtualizing All of Biology\" Strategy, Highlighting Virtual Monkey for AI-Powered Drug Safety Assessment",
+   "title_zh": "BioMap公布“虚拟化全部生物学”战略，重点介绍用于AI药物安全性评估的“虚拟猴”（Virtual Monkey）",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-24T09:43:00Z",
+   "first_seen_at": "2026-12-24T09:50:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/biomap-outlines-virtualizing-all-of-biology-strategy-highlighting-virtual-monkey-for-ai-powered-drug-safety-assessment-302974748.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ceb9e4459037": {
    "title": "Kelun-Biotech Announces NMPA Approval of Lunbotinib Fumarate Capsules for the Treatment of RET Fusion-Positive NSCLC",
    "title_zh": "科伦博泰宣布 NMPA 批准富马酸仑博替尼（lunbotinib）胶囊用于 RET 融合阳性非小细胞肺癌",
