@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T17:30:20Z",
+ "updated_at": "2026-12-24T19:30:15Z",
  "items": {
+  "ce1cf870e459": {
+   "title": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
+   "title_zh": "STAT+：AI 聊天机器人能给出安全的医疗建议——直到遭遇用户反驳",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-24T19:00:00Z",
+   "first_seen_at": "2026-12-24T19:30:15Z",
+   "organization": "STAT News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
+   "evidence_value_score": 45,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ced9a3f95ca4": {
    "title": "MIT at COP31: Progress beyond the negotiating table",
    "title_zh": "MIT在COP31：谈判桌之外的进展",
