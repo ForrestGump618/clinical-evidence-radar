@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-23T22:40:40Z",
+"updated_at": "2026-12-24T00:31:07Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44276,6 +44276,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-23T22:40:40Z"
+}
+},
+"ced6fb71aec1": {
+"hash": "1ebee053d67521ad",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NLRP3通过非炎症小体依赖机制共激活IRF3以促进抗病毒天然免疫",
+"summary_zh": "该基础研究（Liang等，Cell Reports）报道NLRP3可在不组装炎症小体的前提下结合IRF3，解除其自抑制并与IRF3共同占据Ifnb启动子，从而增强I型干扰素产生及抗病毒应答。作者提出该共激活功能可作为干扰素驱动性疾病的选择性靶点假设。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对分子机制结论表述明确，但缺乏人体或疾病模型的定量效应数据与治疗性干预结果，因此临床层面的明确性仍为中等。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属临床前分子机制研究，摘要中未见样本量、分组、统计与临床结局，也未见同行期刊全文验证细节；对当前临床实践不构成可操作证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "它增加了关于NLRP3非经典功能的新机制知识，但未提供人群、疗效或安全性数据，是否构成临床循证证据增量尚不确定。",
+"key_points": [
+"NLRP3除作为炎症小体感受器外，还能以非炎症小体依赖方式结合并激活IRF3",
+"机制上与Ifnb启动子共占据、增强I型干扰素应答及抗病毒防御相关",
+"提出将其作为干扰素驱动性疾病治疗靶点的假设，尚无干预验证"
+],
+"limitations": [
+"仅有摘要，未提供实验体系、样本量、对照与统计学细节",
+"无人体或临床终点数据，不能外推至患者治疗或预后",
+"提示的潜在靶点尚未经药物干预或安全性评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述实验模型、检测方法、对照设置与重复次数，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "机制性实验证据，缺乏定量效应与独立验证信息，确定性有限。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "无临床终点或干预数据，短期内难以直接影响诊疗实践。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "补充了NLRP3非经典共激活功能的新机制，但属早期基础发现。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "未界定人群或疾病适应证，仅可外推至机制研究层面。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无任何干预或安全性数据，获益与风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T00:31:07Z"
+}
+},
+"ced92e19103a": {
+"hash": "f6e00e146fe95642",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
+"summary_zh": "该通讯文章指出TORCH这一沿用50余年的先天性感染筛查缩写已与当前母胎感染流行病学脱节，提议改为ACTORS（虫媒病毒、巨细胞病毒、弓形虫病、其他感染、风疹、梅毒）。其价值在于提示寨卡等虫媒病毒与梅毒的临床权重变化。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "命名替换建议明确，但未给出筛查路径、检测顺序、证据分级或实施效果评估，属观点性提议。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属通讯类观点文章，未提供系统检索、流行病学数据或结局比较，不能作为筛查指南的直接依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未产生新的原始研究数据或系统评价，仅是术语与临床认知层面的倡议。",
+"key_points": [
+"建议用ACTORS替代TORCH，将虫媒病毒与梅毒纳入核心清单",
+"依据是母胎感染流行病学已随时间显著变化",
+"属术语与教育层面的倡议，而非筛查策略的疗效验证"
+],
+"limitations": [
+"仅有摘要，未见支持该命名的流行病学数据与成本效益分析",
+"未讨论具体检测方法、筛查时机与资源可及性问题",
+"观点性文章不足以改变已发布的筛查指南"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "通讯/观点类文章，无研究设计或数据分析方法可评估。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "基于专业意见与流行病学趋势判断，无系统证据支撑。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "可能影响临床教育与筛查清单认知，但不改变具体诊疗路径。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "对已有筛查框架提出增量式修订提醒，非新数据。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "面向围产与感染科临床教育的通用倡议，适用范围较宽但需本地流行病学验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及治疗或干预，获益与风险无法量化。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T00:31:07Z"
+}
+},
+"ce75dafaaf67": {
+"hash": "80a493c8e64c1620",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "【更正】Lancet Infect Dis 2026; 26: 1010–21 论文更正说明",
+"summary_zh": "该更正声明针对一项4个月方案的结核病2b/c期非劣效随机试验（quabodepistat＋delamanid＋bedaquiline，治疗药物敏感性肺结核），补充说明入选标准排除筛查前2年内接受过抗结核治疗者，并在表1增加脚注。属方法学与报告细节的澄清。",
+"clarity_level": "clear",
+"clarity_reason_zh": "更正内容具体明确，指向方法学受试者排除标准与表格脚注的表述补正。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "该条目本身不含疗效或安全性结果，仅是对已发表试验报告的勘误，无法据其评估证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "更正说明未新增研究数据或结论，仅澄清受试者排除标准与表格注释。",
+"key_points": [
+"涉及4个月quabodepistat＋delamanid＋bedaquiline方案的2b/c期开放标签非劣效试验",
+"澄清排除筛查前2年内曾接受抗结核治疗者，影响解释既往治疗暴露人群",
+"属报告勘误，不改变试验主要结果本身"
+],
+"limitations": [
+"仅有更正文本，缺少原始试验的样本量、主要终点与结果数据",
+"无法从本条目判断该试验排除标准改动对结论稳健性的影响",
+"需查阅原文与完整报告评估方法学质量"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "本条为勘误声明，未提供原研究的方法学细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "勘误不产生独立证据，仅补充说明入选标准。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "对具体处方或方案选择无直接影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅为受试者排除标准与脚注的澄清，无新结果。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述适用人群细节，本条目本身不构成适用范围信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T00:31:07Z"
 }
 }
 }

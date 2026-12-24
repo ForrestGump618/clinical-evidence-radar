@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T22:40:17Z",
+ "updated_at": "2026-12-24T00:30:36Z",
  "items": {
   "ceb23cbf07e5": {
    "title": "Notice of Data Security Incident",
@@ -544,6 +544,22 @@
    "url": "https://www.nature.com/articles/s41746-026-03749-1",
    "evidence_value_score": 15,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ced6fb71aec1": {
+   "title": "NLRP3 co-activates IRF3 through an inflammasome-independent mechanism to facilitate antiviral innate immunity",
+   "title_zh": "NLRP3通过非炎症小体依赖机制共激活IRF3以促进抗病毒天然免疫",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-23T00:00:00Z",
+   "first_seen_at": "2026-12-24T00:30:36Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01621-9?rss=yes",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ced575f95234": {
@@ -14562,6 +14578,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "ced92e19103a": {
+   "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
+   "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-04T23:30:02Z",
+   "first_seen_at": "2026-12-24T00:30:36Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00630-4/fulltext?rss=yes",
+   "evidence_value_score": 28,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "cece92ab7f0a": {
    "title": "[Comment] Continuing TNF inhibitors during pregnancy",
    "title_zh": "《柳叶刀·风湿病学》评论：妊娠期是否应继续使用 TNF 抑制剂",
@@ -15522,6 +15554,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce75dafaaf67": {
+   "title": "[Corrections] Correction to Lancet Infect Dis 2026; 26: 1010–21",
+   "title_zh": "【更正】Lancet Infect Dis 2026; 26: 1010–21 论文更正说明",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-11-10T23:30:02Z",
+   "first_seen_at": "2026-12-24T00:30:36Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.thelancet.com/journals/laninf/article/PIIS1473-3099(26)00588-8/fulltext?rss=yes",
+   "evidence_value_score": 10,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
+  },
   "ce9fa64c55f0": {
    "title": "[Articles] Safety, pharmacokinetics, and antiviral activity of a combination of TMB-365 and TMB-380 in people living with HIV suppressed with antiretroviral therapy in the USA: a phase 1b/2a, open-label, dose-escalation study",
    "title_zh": "TMB-365 联合 TMB-380 在抗逆转录病毒治疗已抑制的 HIV 感染者中的安全性、药代动力学与抗病毒活性：美国 1b/2a 期开放标签剂量递增研究",
@@ -15942,7 +15990,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "infectious",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",
