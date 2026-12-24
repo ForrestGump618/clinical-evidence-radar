@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T02:30:38Z",
+"updated_at": "2026-12-24T04:20:45Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -44551,6 +44551,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T02:30:38Z"
+}
+},
+"ce865d1d6807": {
+"hash": "e9fdb879ece1c186",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "个性化医疗中的“尺度—效能鸿沟”（scale-performance gap）",
+"summary_zh": "该文为 npj Digital Medicine 的观点/框架类文章，指出多组学与分子谱分析虽提高了疾病研究的生物学分辨率，却未转化为更好的预测或临床获益。作者提出“尺度—效能鸿沟”概念，认为宏观表型特征常优于多基因风险评分等微观数据，并引入“边际预测效率”（marginal predictive efficiency）框架，用来判断哪些生物学尺度具有最大的临床影响。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅陈述论点与概念框架，未报告任何具体研究设计、样本量、终点或量化结果；可理解其主张，但缺乏可判定的结论明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属于观点/方法学框架文章，未提供原始数据或系统评价支持；其价值在于提出评估生物学尺度临床增益的思考框架，而非提供可外推的疗效或预测性能证据，故证据价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "文章提出“边际预测效率”这一概念工具，属于概念/框架层面的增量，可能启发后续研究设计与评价标准；但未产出新的实证数据，因此不能视为新增循证医学证据。",
+"key_points": [
+"提出“尺度—效能鸿沟”：生物学分辨率提升未转化为可测量的预测或临床获益。",
+"主张宏观表型特征在许多情形下优于多基因风险评分等微观分子数据。",
+"引入“边际预测效率”框架，用于比较不同生物学尺度的临床影响力。"
+],
+"limitations": [
+"为观点/评论性文章，无原始数据、无系统检索与偏倚控制。",
+"摘要极简，未说明论证依据的研究类型、纳入证据范围或验证方式。",
+"未限定具体疾病、人群或临床终点，难以直接外推至实践。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "观点/框架类文章，摘要未描述任何可评估的方法学（无队列、无模型验证、无检索策略）。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "无实证数据与效应量，仅基于论证与概念推演，结论确定性低。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "未提供可直接改变临床决策或预测工具的量化结果，仅提供评价思路。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "“边际预测效率”框架具有一定概念新颖性，可影响未来研究评价方式，但需实证检验。"
+},
+"applicability": {
+"score": null,
+"reason": "摘要未界定目标人群、疾病领域或应用场景，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及具体干预或安全性数据，获益—风险维度未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T04:20:45Z"
 }
 }
 }

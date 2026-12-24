@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T02:30:15Z",
+ "updated_at": "2026-12-24T04:20:32Z",
  "items": {
   "cece35f55127": {
    "title": "AHA《2026年心血管疾病一级预防指南》十大核心要点！",
@@ -17,6 +17,22 @@
    "evidence_value_score": 32,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce865d1d6807": {
+   "title": "The scale-performance gap in personalized medicine",
+   "title_zh": "个性化医疗中的“尺度—效能鸿沟”（scale-performance gap）",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-24T00:00:00Z",
+   "first_seen_at": "2026-12-24T04:20:32Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41746-026-03625-y",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ceb23cbf07e5": {
    "title": "Notice of Data Security Incident",
