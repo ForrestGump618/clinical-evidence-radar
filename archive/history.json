@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T09:50:19Z",
+ "updated_at": "2026-12-24T10:00:20Z",
  "items": {
   "cef69b852b94": {
    "title": "BioMap Outlines \"Virtualizing All of Biology\" Strategy, Highlighting Virtual Monkey for AI-Powered Drug Safety Assessment",
@@ -114,6 +114,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ceb19c44c207": {
+   "title": "Nanopesticides",
+   "title_zh": "纳米农药（Nanopesticides）方法学综述",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-24T00:00:00Z",
+   "first_seen_at": "2026-12-24T10:00:20Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s43586-026-00552-w",
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cea48a8b0068": {
    "title": "A periplasmic ferrous iron-sensing module contributes to infection-associated virulence modulation in Pseudomonas aeruginosa",
    "title_zh": "铜绿假单胞菌周质亚铁感知模块参与感染相关毒力调控",
@@ -145,6 +161,22 @@
    "evidence_value_score": 32,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
+  },
+  "ce6223471aa9": {
+   "title": "Auditory synaptopathy and neuropathy",
+   "title_zh": "听神经突触病与听神经病（Auditory synaptopathy and neuropathy）疾病综述",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-24T00:00:00Z",
+   "first_seen_at": "2026-12-24T10:00:20Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nature.com/articles/s41572-026-00763-1",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ceb23cbf07e5": {
    "title": "Notice of Data Security Incident",
@@ -576,6 +608,22 @@
    "url": "https://www.prnewswire.com/news-releases/nejm-evidence-publishes-clinical-case-report-highlighting-successful-salvage-treatment-of-multi-line-refractory-acute-gi-gvhd-with-cellenkos-cxcr4-enriched-cord-blood-tregs-ck0804-302974169.html",
    "evidence_value_score": 26,
    "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce18c7839a9f": {
+   "title": "Ebola Virus Vaccine Eliciting Bundibugyo Virus Cross-Neutralizing Antibodies",
+   "title_zh": "诱导Bundibugyo病毒交叉中和抗体的埃博拉病毒疫苗（NEJM，在线预发表）",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-23T10:00:00Z",
+   "first_seen_at": "2026-12-24T10:00:20Z",
+   "organization": "NEJM",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMc2611345?af=R&rss=currentIssue",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce79fab2bcc1": {
@@ -14566,7 +14614,7 @@
    "title": "Therapeutic advances in glomerular diseases",
    "title_zh": "肾小球疾病治疗进展",
    "item_type": "research",
-   "specialty_id": "nephrology",
+   "specialty_id": "immunology",
    "published_at": "2026-12-08T00:00:00Z",
    "first_seen_at": "2026-12-17T04:43:27Z",
    "organization": "nature",
@@ -14758,7 +14806,7 @@
    "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
    "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-12-04T23:30:02Z",
    "first_seen_at": "2026-12-24T00:30:36Z",
    "organization": "The Lancet",
@@ -15126,7 +15174,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -15638,7 +15686,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",

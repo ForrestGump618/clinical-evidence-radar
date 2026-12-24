@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T09:50:35Z",
+"updated_at": "2026-12-24T10:01:13Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -45101,6 +45101,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T09:50:35Z"
+}
+},
+"ceb19c44c207": {
+"hash": "08f56a3637cadb87",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "纳米农药（Nanopesticides）方法学综述",
+"summary_zh": "Nature Reviews Methods Primers 的一篇方法学综述（Primer），概述纳米农药在农业系统中的开发与评价，强调其可改善常规及生物农药的释放、稳定性与效力并减少环境流失。摘要仅为期刊导语式介绍，未提供检索策略、纳入标准、数据来源或具体结论。属于农业与纳米技术领域综述，不涉及人体健康或临床治疗结局。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有概要式摘要，无具体研究问题、数据来源和结论性推荐，无法判断其推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "作为叙述性方法学综述，未报告系统性检索与评价方法，且主题属农业/非临床领域；对临床循证决策无直接可用的证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "Primer 属知识整合与方法介绍，不是新增原始研究数据，也不改变现有临床标准治疗。",
+"key_points": [
+"Primer 型综述，主题为纳米农药的开发与评价",
+"关注释放、稳定性、效力及环境流失等农业相关结局",
+"摘要为导语式概述，无方法与结果细节"
+],
+"limitations": [
+"摘要为期刊导语式介绍，缺少系统检索、纳入标准与证据等级信息",
+"非临床主题，无法映射到人体健康或诊疗实践",
+"无结果数据，任何结论性表述均超出可见信息范围"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述文献检索、纳入排除标准或证据评价方法，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无研究设计、样本或数据呈现，证据确定性未知"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "主题为农业纳米农药，与临床诊疗实践无直接关联"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "叙述性综述与前期 Primer 类文章，属知识整合而非新增证据"
+},
+"applicability": {
+"score": 10.0,
+"reason": "适用人群为农业系统与农药研发者，对患者人群不适用"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供任何获益或风险量化数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T10:01:13Z"
+}
+},
+"ce6223471aa9": {
+"hash": "126e3e7a353354a1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "听神经突触病与听神经病（Auditory synaptopathy and neuropathy）疾病综述",
+"summary_zh": "Nature Reviews Disease Primers 的疾病综述，总结听神经突触病及听神经病的流行病学、病理生理、诊断与治疗。疾病定义为耳蜗至脑的听觉传入信号传导受损。摘要仅提供综述框架，未呈现具体诊断路径、治疗推荐或结果数据。属叙述性综述，非新增原始研究。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有综述框架性介绍（列出流行病学、病理生理、诊断、治疗），未给出具体推荐内容与证据强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "覆盖有临床需求的少见听力学疾病、对临床医生具有参考价值的权威叙述性综述，但无系统检索方法、无原始数据、无推荐分级，属背景性证据，不能作为新增循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "疾病综述整合已有知识，本身不产生新证据；且摘要未显示任何新的试验或队列结果。",
+"key_points": [
+"综述涵盖流行病学、病理生理、诊断与治疗四方面",
+"疾病本质为耳蜗至脑的听觉传入传导受损",
+"摘要无具体诊疗推荐或证据分级"
+],
+"limitations": [
+"摘要为框架式介绍，无系统评价方法学信息",
+"未呈现具体诊断标准、治疗措施或结局数据",
+"叙述性 Primer 无法替代原始研究或指南推荐"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述文献检索策略、纳入标准或偏倚评估流程，方法学质量无法判断"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无研究设计、样本量或效应量信息，证据确定性未知"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "主题为临床可及性低但诊疗需求明确的听力障碍，权威综述可能影响临床认知，但摘要未涉及具体实践改变"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "属既有知识的系统整理，无新数据披露"
+},
+"applicability": {
+"score": 45.0,
+"reason": "目标人群为听神经病患者，但摘要未界定适用亚型、年龄段或诊断条件"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供任何干预获益或风险数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T10:01:13Z"
+}
+},
+"ce18c7839a9f": {
+"hash": "1aa8872f81e1683d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "诱导Bundibugyo病毒交叉中和抗体的埃博拉病毒疫苗（NEJM，在线预发表）",
+"summary_zh": "NEJM 在线预发表（Ahead of Print）文章，标题提示某埃博拉病毒疫苗可诱导针对 Bundibugyo 病毒的交叉中和抗体。输入信息中无摘要正文，缺少研究设计、疫苗平台、受试者数量、免疫原性滴度、安全性数据及统计结果。因此无法判断其是人体试验（Ⅰ/Ⅱ期）、动物模型还是观察性免疫学分析。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与在线预发表状态，无摘要、样本量、研究设计或任何结果数值，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "仅有标题信息，无法核验设计、样本、对照、终点与统计；标题所述交叉中和抗体为免疫原性指标而非临床保护力终点，且预发表版本尚未纳入正式卷期。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若能证实为人体免疫原性试验并显示对 Bundibugyo 病毒的交叉中和活性，可能具有增量价值；但当前仅凭标题无法判定其相对既有埃博拉疫苗证据的新增程度。",
+"key_points": [
+"NEJM 在线预发表，仅可见标题",
+"提示埃博拉疫苗对 Bundibugyo 病毒诱导交叉中和抗体",
+"交叉中和抗体为免疫原性替代指标，非临床保护力终点"
+],
+"limitations": [
+"无摘要与正文数据，研究设计、样本量与终点均未知",
+"交叉中和抗体滴度与临床保护力之间的关联尚未在该文中被可见信息证实",
+"在线预发表版本尚未进入正式卷期排版，信息可能随终稿变动"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、对照设置、随机化与盲法均未知，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无样本量、置信区间或统计结果，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "不能确定是人体试验还是实验室/动物研究，对临床实践的影响无法评估"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法与既往埃博拉疫苗（如 rVSV-ZEBOV）证据比较，增量价值未知"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群（地区、年龄、暴露风险）与 Bundibugyo 流行区匹配性均无法从材料判断"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与不良事件数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T10:01:13Z"
 }
 }
 }
