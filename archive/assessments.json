@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T16:40:36Z",
+"updated_at": "2026-12-24T17:30:39Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -45762,6 +45762,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T16:40:36Z"
+}
+},
+"ced9a3f95ca4": {
+"hash": "18d3cd84a1b4a16a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MIT在COP31：谈判桌之外的进展",
+"summary_zh": "麻省理工学院新闻（MIT News）发布的COP31气候大会现场报道，介绍参会规模创纪录、美国等主要经济体领导人缺席、大会未就化石燃料逐步淘汰达成最终协议，以及MIT代表团在气候资金、碳市场、清洁能源创新等非正式议题上的参与情况。全文为机构活动与会议进展叙述，不包含任何临床研究设计、人群数据或健康结局。",
+"clarity_level": "clear",
+"clarity_reason_zh": "作为会议资讯报道，叙述内容与立场清晰可读；但其“结果”仅为外交与议程层面的进展，不涉及临床结局、疗效或循证推荐，故不可据此形成医学结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 4,
+"evidence_value_reason_zh": "",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容属气候政策与机构活动报道，不提供相对于任何现有标准治疗、指南或既往医学证据的新增证据。",
+"key_points": [
+"COP31参会注册人数超过9.2万，创历届新高，但多位主要经济体领导人缺席",
+"大会未就化石燃料逐步淘汰等关键分歧达成最终协议",
+"MIT代表团在气候资金、碳市场、清洁能源创新等非正式场合参与讨论并推动部分进展"
+],
+"limitations": [
+"信息来源为机构新闻稿，未经同行评议或独立核实",
+"属政策/环境议题，与临床医学问题无直接对应关系",
+"未提供任何可量化的健康、暴露或干预结局数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究型文献，无研究设计、对照或统计方法可评估，故不评分"
+},
+"certainty_of_evidence": {
+"score": 0.0,
+"reason": "无任何临床或流行病学结局数据，不构成医学证据确定性判断的对象"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "气候外交与机构参会信息对临床实践或患者结局无直接影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "不提供医学领域相对既往证据的新增信息"
+},
+"applicability": {
+"score": null,
+"reason": "不涉及患者人群或临床场景，适用性未知/不适用"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何干预、暴露或安全性数据，无法评估获益与风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T17:30:39Z"
+}
+},
+"cef92444aae5": {
+"hash": "c80565cebc34f4dd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "病原相关宿主基因特征指导老药再利用与CPX-Ace前药设计，以靶向恶性肿瘤与真菌感染",
+"summary_zh": "Zhuang等基于病原相关宿主转录特征筛选发现抗真菌老药环吡酮（ciclopirox, CPX）可诱导EBV裂解性再激活，并通过工程化CPX-Ace前药克服铁介导的抑制，增强抗肿瘤与抗真菌活性。作者提出一种跨肿瘤与感染性疾病进行药物再利用与结构优化的策略。摘要仅为定性概要，未提供样本量、模型类型、效应量或统计结果。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要对研究结论方向表述明确（CPX诱导EBV裂解性再激活、CPX-Ace增强抗肿瘤/抗真菌活性），但缺乏模型体系、样本量、效应量与统计学信息，无法判断结果的稳健性与可复现性。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在临床前层面为环吡酮老药新用及EBV相关肿瘤策略提供了新的机制线索，但相对现有肿瘤/真菌感染标准治疗而言尚未形成可用的循证医学证据，其增量价值需待完整数据与后续研究验证。",
+"key_points": [
+"以病原相关宿主转录特征为筛选工具，鉴定环吡酮（CPX）为EBV裂解性再激活诱导剂",
+"工程化CPX-Ace前药旨在克服铁介导的抑制，从而增强抗肿瘤与抗真菌活性",
+"研究定位为老药再利用＋前药优化的跨肿瘤与感染病策略，尚属早期探索"
+],
+"limitations": [
+"仅有摘要性概要，缺少模型体系（细胞/动物）、样本量与效应量等关键方法学信息",
+"未见同行评议全文中的统计学、毒理与药代数据",
+"无可直接外推至人体的临床终点或安全性证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未披露实验设计、对照设置、样本量与统计方法，方法学质量无法判断"
+},
+"certainty_of_evidence": {
+"score": 22.0,
+"reason": "仅见定性摘要描述，单一研究、缺乏重复验证与定量结果，证据确定性很低"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "处于临床前机制与药物工程阶段，短期内不太可能改变临床实践或指南"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "为CPX老药再利用及前药设计提供新的机制性思路，但属早期增量探索而非确证性证据"
+},
+"applicability": {
+"score": 20.0,
+"reason": "潜在适用人群限于EBV相关恶性肿瘤及真菌感染，实际适用性依赖未公开的剂量、安全性与选择性数据"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无人体安全性与耐受性数据，获益/风险比无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T17:30:39Z"
 }
 }
 }

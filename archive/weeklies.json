@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-24T16:40:18Z",
+ "updated_at": "2026-12-24T17:30:20Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-24T16:40:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 325 条；从当前候选池保留的 325 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-24T17:30:20Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 327 条；从当前候选池保留的 327 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 325,
-    "total_items": 1049,
+    "new_items": 327,
+    "total_items": 1051,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 110,
-    "sources_ok": 104
+    "sources_ok": 96
    },
    "sections": [
     {
@@ -950,6 +950,7 @@
    "ced8ac320f4d",
    "ced8b4a4ad5b",
    "ced92e19103a",
+   "ced9a3f95ca4",
    "ceda5fbee7f8",
    "ceda6e42b5ac",
    "cedd55deb729",
@@ -983,6 +984,7 @@
    "cef69b852b94",
    "cef75cdd1c27",
    "cef7deb5e90f",
+   "cef92444aae5",
    "cefb9ff3e1ef",
    "cefbfcc6ef3f",
    "cefc1b0f34ac",
@@ -6522,6 +6524,40 @@
     "type": "guideline",
     "score": 67.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ced9a3f95ca4",
+    "title": "MIT在COP31：谈判桌之外的进展",
+    "original_title": "MIT at COP31: Progress beyond the negotiating table",
+    "summary": "麻省理工学院新闻（MIT News）发布的COP31气候大会现场报道，介绍参会规模创纪录、美国等主要经济体领导人缺席、大会未就化石燃料逐步淘汰达成最终协议，以及MIT代表团在气候资金、碳市场、清洁能源创新等非正式议题上的参与情况。全文为机构活动与会议进展叙述，不包含任何临床研究设计、人群数据或健康结局。",
+    "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced9a3f95ca4",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced9a3f95ca4.html",
+    "source_name": "MIT News - Artificial intelligence",
+    "venue": "MIT News - Artificial intelligence",
+    "published_at": "2026-12-24T16:40:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cef92444aae5",
+    "title": "病原相关宿主基因特征指导老药再利用与CPX-Ace前药设计，以靶向恶性肿瘤与真菌感染",
+    "original_title": "Pathogen-associated host gene signatures guide repurposing and CPX-Ace prodrug engineering to target malignancy and fungal infection",
+    "summary": "Zhuang等基于病原相关宿主转录特征筛选发现抗真菌老药环吡酮（ciclopirox, CPX）可诱导EBV裂解性再激活，并通过工程化CPX-Ace前药克服铁介导的抑制，增强抗肿瘤与抗真菌活性。作者提出一种跨肿瘤与感染性疾病进行药物再利用与结构优化的策略。摘要仅为定性概要，未提供样本量、模型类型、效应量或统计结果。",
+    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01627-X?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef92444aae5",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef92444aae5.html",
+    "source_name": "Cell Reports · Cell Press",
+    "venue": "Cell Reports · Cell Press",
+    "published_at": "2026-12-24T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 27.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
