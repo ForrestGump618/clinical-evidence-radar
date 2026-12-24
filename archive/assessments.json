@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-24T13:10:49Z",
+"updated_at": "2026-12-24T13:20:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -45541,6 +45541,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-24T13:10:49Z"
+}
+},
+"ceb0bf3a688b": {
+"hash": "058488ecf73c9294",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Grit Bio与Vivacta Bio宣布FDA授予体内CAR-T疗法GT801用于系统性硬化的孤儿药资格认定",
+"summary_zh": "这是一则企业新闻稿，仅说明FDA已授予GT801（体内CAR-T疗法）用于治疗系统性硬化（系统性硬化症）的孤儿药资格认定。稿件未披露任何临床试验设计、样本量、疗效或安全性数据，因此不能视为疗效证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有孤儿药资格认定这一监管状态信息，缺少适应人群、给药方案、研究阶段及任何结果数据，无法判断疗效或安全性，故为待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "孤儿药资格认定属于监管激励措施，并非有效性或安全性的证明，且来源为企业新闻稿，无同行评议数据可依，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何新增的临床或转化研究数据，仅反映监管资格状态，不构成相对于现有标准治疗的新增循证证据。",
+"key_points": [
+"FDA授予GT801用于系统性硬化的孤儿药资格认定",
+"GT801为体内（in vivo）CAR-T疗法，属早期探索性技术路线",
+"新闻稿未披露任何临床前/临床数据、样本或研究设计"
+],
+"limitations": [
+"仅为企业新闻稿，未经同行评议全文验证",
+"无疗效、安全性、剂量或试验阶段等具体数据",
+"孤儿药资格认定不等于获批上市或疗效确证，不能作为处方依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计、样本或方法学信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性未知。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "短期内对临床实践无直接影响，仅提示该方向有监管激励。"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "监管资格公告不构成增量疗效证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群界定、疾病亚型或给药条件，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或获益数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-24T13:20:34Z"
 }
 }
 }

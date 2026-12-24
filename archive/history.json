@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T13:10:39Z",
+ "updated_at": "2026-12-24T13:20:21Z",
  "items": {
+  "ceb0bf3a688b": {
+   "title": "Grit Bio and Vivacta Bio Announce that FDA Granted Orphan Drug Designation to In Vivo CAR-T Therapy GT801 in Systemic Sclerosis",
+   "title_zh": "Grit Bio与Vivacta Bio宣布FDA授予体内CAR-T疗法GT801用于系统性硬化的孤儿药资格认定",
+   "item_type": "drug_news",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-24T13:15:00Z",
+   "first_seen_at": "2026-12-24T13:20:21Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/grit-bio-and-vivacta-bio-announce-that-fda-granted-orphan-drug-designation-to-in-vivo-car-t-therapy-gt801-in-systemic-sclerosis-302974719.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce2ed8219ce2": {
    "title": "Doctors, Inc. Rolls Out Arbitra Health in the U.S. to Connect Patients With Hospitals in Japan",
    "title_zh": "Doctors, Inc. 在美国推出 Arbitra Health，为患者对接日本医疗机构",
