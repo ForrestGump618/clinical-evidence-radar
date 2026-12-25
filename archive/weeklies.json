@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T01:20:19Z",
+ "updated_at": "2026-12-25T07:20:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T01:20:19Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 336 条；从当前候选池保留的 336 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-25T07:20:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 337 条；从当前候选池保留的 337 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 336,
-    "total_items": 1060,
+    "new_items": 337,
+    "total_items": 1061,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 110,
-    "sources_ok": 90
+    "sources_ok": 86
    },
    "sections": [
     {
@@ -911,6 +911,7 @@
    "ceb833e95660",
    "ceb9e4459037",
    "ceba5a4d4063",
+   "ceba86e25703",
    "cebbd9842fdc",
    "cebc0cf09ba1",
    "cebc4048d946",
@@ -6720,6 +6721,23 @@
     "type": "commentary",
     "score": 33.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ceba86e25703",
+    "title": "2026年最精彩的生物科技对话：Beyond Biotech 年度回顾精选",
+    "original_title": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
+    "summary": "这是一篇产业媒体对播客栏目 Beyond Biotech 全年访谈的年度回顾，汇总嘉宾观点性金句中关于中国、肥胖和人工智能的“大胆预测”，以及给生物科技创业者的实操建议。全文为二手评述与人物访谈汇编，未呈现任何原始研究设计、样本量或疗效/安全性数据。属于产业资讯/评论线索，不能作为循证医学证据。",
+    "url": "https://www.labiotech.eu/podcast/the-best-biotech-conversations-of-2026-highlights-from-a-year-of-beyond-biotech/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceba86e25703",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceba86e25703.html",
+    "source_name": "Labiotech",
+    "venue": "Labiotech",
+    "published_at": "2026-12-24T08:29:45Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

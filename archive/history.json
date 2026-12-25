@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T01:20:19Z",
+ "updated_at": "2026-12-25T07:20:18Z",
  "items": {
   "ced9953ddbb5": {
    "title": "[Expert consensus on clinical diagnosis and treatment of rectal prolapse (2026 edition)].",
@@ -256,6 +256,22 @@
    "url": "https://www.prnewswire.com/news-releases/seeking-traditional-chinese-medicine-across-mountains-and-seas-302974734.html",
    "evidence_value_score": 5,
    "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ceba86e25703": {
+   "title": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
+   "title_zh": "2026年最精彩的生物科技对话：Beyond Biotech 年度回顾精选",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-24T08:29:45Z",
+   "first_seen_at": "2026-12-25T07:20:18Z",
+   "organization": "Labiotech",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.labiotech.eu/podcast/the-best-biotech-conversations-of-2026-highlights-from-a-year-of-beyond-biotech/",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "ce7e20cc2fde": {

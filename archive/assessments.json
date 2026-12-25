@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-25T01:20:35Z",
+"updated_at": "2026-12-25T07:20:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -46367,6 +46367,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-25T01:20:35Z"
+}
+},
+"ceba86e25703": {
+"hash": "ca38410668058024",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "2026年最精彩的生物科技对话：Beyond Biotech 年度回顾精选",
+"summary_zh": "这是一篇产业媒体对播客栏目 Beyond Biotech 全年访谈的年度回顾，汇总嘉宾观点性金句中关于中国、肥胖和人工智能的“大胆预测”，以及给生物科技创业者的实操建议。全文为二手评述与人物访谈汇编，未呈现任何原始研究设计、样本量或疗效/安全性数据。属于产业资讯/评论线索，不能作为循证医学证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容为年度播客金句与观点集锦，没有明确临床问题、干预措施或可测量的结局指标，无法形成可判定的结果陈述。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "无研究设计、无样本、无结果数据，仅涉及产业趋势、观点与创业建议；按评分锚点属信息不足（0-24）。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "既非原始试验数据，也非系统评价或指南更新，仅是对已有访谈内容的二次汇编，不构成相对于既有标准治疗的任何新增循证证据。",
+"key_points": [
+"Labiotech 对播客 Beyond Biotech 全年内容的年度回顾，主题涉及中国、肥胖、AI 等产业话题。",
+"内容以嘉宾观点、创业建议与预测为主，无原始临床或流行病学数据。",
+"属于产业媒体二手评述，不能作为疗效或处方决策依据。"
+],
+"limitations": [
+"无研究设计、样本与结局数据，无法评估任何临床有效性或安全性。",
+"观点性/预测性内容未经同行评议，且不代表监管机构或学术组织立场。",
+"媒体年度回顾存在选题与引述偏倚，不应纳入证据链。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文章，无方法学可供评估（无设计、无统计、无对照）。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅观点与行业评论，未提供任何数据支撑，证据确定性无法评分。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及任何临床结局或治疗决策，临床影响无法判断。"
+},
+"incremental_value": {
+"score": null,
+"reason": "对现有循证证据无增量贡献；作为产业情报线索价值亦有限，故不评分。"
+},
+"applicability": {
+"score": null,
+"reason": "无明确目标人群或临床场景，适用性无法判定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益与风险数据，无法评估获益-风险平衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-25T07:20:33Z"
 }
 }
 }
