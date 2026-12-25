@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T07:20:18Z",
+ "updated_at": "2026-12-25T08:50:34Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T07:20:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 337 条；从当前候选池保留的 337 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-25T08:50:34Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 339 条；从当前候选池保留的 339 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 337,
-    "total_items": 1061,
+    "new_items": 339,
+    "total_items": 1063,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 110,
-    "sources_ok": 86
+    "sources_ok": 88
    },
    "sections": [
     {
@@ -762,6 +762,7 @@
    "ce4133209997",
    "ce422d02456f",
    "ce4405a00b5b",
+   "ce442a0b85b8",
    "ce46608a6327",
    "ce469bf3d483",
    "ce471c7e8635",
@@ -928,6 +929,7 @@
    "cec2226342ad",
    "cec2c9f793cc",
    "cec314c2f834",
+   "cec380c10f31",
    "cec7316fc3df",
    "cec755ca5e5f",
    "cec87823bc27",
@@ -6736,6 +6738,40 @@
     "published_at": "2026-12-24T08:29:45Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cec380c10f31",
+    "title": "阐明血管内皮功能在HIV相关心血管疾病中的作用：测量方式可能比测量部位更重要",
+    "original_title": "Illuminating the Role of Endothelial Function in HIV-Associated Cardiovascular Disease: How It Is Measured May Matter More Than the Location",
+    "summary": "这是《Circulation: Cardiovascular Imaging》的在线预发表（Ahead of Print）条目，仅见标题，未提供摘要、研究设计、样本量或结果数据。从标题推测，该文讨论HIV相关心血管疾病中血管内皮功能评估方法学的问题（测量方式可能比测量部位更重要），但无法判断是原始研究还是评论/编辑述评。",
+    "url": "https://www.ahajournals.org/doi/abs/10.1161/CIRCIMAGING.126.020817?af=R",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec380c10f31",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec380c10f31.html",
+    "source_name": "Circulation: Cardiovascular Imaging",
+    "venue": "Circulation: Cardiovascular Imaging",
+    "published_at": "2026-12-24T10:00:14Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce442a0b85b8",
+    "title": "战前谋划：冠状动脉CT在PCI前能做与尚不能做的事",
+    "original_title": "Planning Before the Battle: What Coronary CT Can and Cannot Yet Do for PCI",
+    "summary": "《Circulation: Cardiovascular Imaging》的在线预发表条目，仅提供标题，无摘要与数据。标题提示该文评述冠状动脉CT在PCI术前规划中的当前能力与局限，但未给出研究设计、病例来源或任何结果。",
+    "url": "https://www.ahajournals.org/doi/abs/10.1161/CIRCIMAGING.126.020819?af=R",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce442a0b85b8",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce442a0b85b8.html",
+    "source_name": "Circulation: Cardiovascular Imaging",
+    "venue": "Circulation: Cardiovascular Imaging",
+    "published_at": "2026-12-24T10:00:11Z",
+    "group": "研究证据",
+    "type": "research",
     "score": 0.0,
     "score_label": "信息不足",
     "tags": []

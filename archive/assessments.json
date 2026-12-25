@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-25T07:20:33Z",
+"updated_at": "2026-12-25T08:50:53Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -46422,6 +46422,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-25T07:20:33Z"
+}
+},
+"cec380c10f31": {
+"hash": "8f45ccbace66f4c2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "阐明血管内皮功能在HIV相关心血管疾病中的作用：测量方式可能比测量部位更重要",
+"summary_zh": "这是《Circulation: Cardiovascular Imaging》的在线预发表（Ahead of Print）条目，仅见标题，未提供摘要、研究设计、样本量或结果数据。从标题推测，该文讨论HIV相关心血管疾病中血管内皮功能评估方法学的问题（测量方式可能比测量部位更重要），但无法判断是原始研究还是评论/编辑述评。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与“Ahead of Print”字样，无摘要、无研究设计、无结果；无法判断结论方向与确定性，暂列pending。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "缺少摘要与任何数据，无法评估方法学质量、效应量或临床影响；在线预发表条目的信息量不足以构成可评估证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "因无内容可见，无法判断该文是否针对既有内皮功能测量标准提出新数据或仅为方法学评论；不能认定新增循证证据。",
+"key_points": [
+"仅为预发表题名信息，无摘要与结果",
+"题名提示关注HIV相关心血管病中内皮功能测量方法学",
+"可能为原始研究或编辑评论，性质未定"
+],
+"limitations": [
+"无摘要、无研究设计、无样本量和效应量",
+"无法确认是否为同行评议定稿全文（Ahead of Print）",
+"无法区分原始数据与观点评论，不能作为实践依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、测量方法与偏倚控制均未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅有题名，无法判断对临床实践的影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法与现有内皮功能测量证据比较增量"
+},
+"applicability": {
+"score": null,
+"reason": "人群（HIV感染者）、测量技术标准与场景均未描述"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预或结局数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-25T08:50:53Z"
+}
+},
+"ce442a0b85b8": {
+"hash": "25feec20ea939277",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "战前谋划：冠状动脉CT在PCI前能做与尚不能做的事",
+"summary_zh": "《Circulation: Cardiovascular Imaging》的在线预发表条目，仅提供标题，无摘要与数据。标题提示该文评述冠状动脉CT在PCI术前规划中的当前能力与局限，但未给出研究设计、病例来源或任何结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与Ahead of Print标注，无摘要、无终点结果，内容与结论方向不明，列为pending。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "缺乏摘要和任何可核查数据，无法评估设计、样本、效应与局限；题名属综述/评论性表述的可能性较大，尚不构成可评估证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无法判断该文是新的比较研究还是对既有冠脉CT指导PCI证据的总结评述，故不能确认新增循证证据。",
+"key_points": [
+"仅为预发表题名信息，无摘要与结果",
+"主题为冠脉CT在PCI术前规划中的能力与局限",
+"研究类型（原始研究/综述/评论）未定"
+],
+"limitations": [
+"无摘要，设计与样本不可见",
+"无法判断是否报告了新的诊断或临床结局数据",
+"Ahead of Print尚未定稿，不能作为实践或指南依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，无法评估设计质量、参照标准（如侵入性冠脉造影）与盲法"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，确定性不可评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无法判断对PCI术前规划决策的实际影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "未提供与既有冠脉CT指导PCI证据的比较信息"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、病变复杂度和医疗场景均未描述"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无诊断准确性或临床结局数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-25T08:50:53Z"
 }
 }
 }

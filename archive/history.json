@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T07:20:18Z",
+ "updated_at": "2026-12-25T08:50:34Z",
  "items": {
   "ced9953ddbb5": {
    "title": "[Expert consensus on clinical diagnosis and treatment of rectal prolapse (2026 edition)].",
@@ -193,6 +193,38 @@
    "evidence_value_score": 14,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "cec380c10f31": {
+   "title": "Illuminating the Role of Endothelial Function in HIV-Associated Cardiovascular Disease: How It Is Measured May Matter More Than the Location",
+   "title_zh": "阐明血管内皮功能在HIV相关心血管疾病中的作用：测量方式可能比测量部位更重要",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-24T10:00:14Z",
+   "first_seen_at": "2026-12-25T08:50:34Z",
+   "organization": "American Heart Association",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.ahajournals.org/doi/abs/10.1161/CIRCIMAGING.126.020817?af=R",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce442a0b85b8": {
+   "title": "Planning Before the Battle: What Coronary CT Can and Cannot Yet Do for PCI",
+   "title_zh": "战前谋划：冠状动脉CT在PCI前能做与尚不能做的事",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-24T10:00:11Z",
+   "first_seen_at": "2026-12-25T08:50:34Z",
+   "organization": "American Heart Association",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.ahajournals.org/doi/abs/10.1161/CIRCIMAGING.126.020819?af=R",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ce471c7e8635": {
    "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
@@ -15126,7 +15158,7 @@
    "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
    "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-12-04T23:30:02Z",
    "first_seen_at": "2026-12-24T00:30:36Z",
    "organization": "The Lancet",
@@ -15494,7 +15526,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -16006,7 +16038,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
