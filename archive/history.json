@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T08:50:34Z",
+ "updated_at": "2026-12-25T10:50:14Z",
  "items": {
+  "ce49a60cfbf6": {
+   "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+   "title_zh": "流感、新冠与RSV病例上升：你需要了解的信息",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-25T09:46:26Z",
+   "first_seen_at": "2026-12-25T10:50:14Z",
+   "organization": "NPR",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ced9953ddbb5": {
    "title": "[Expert consensus on clinical diagnosis and treatment of rectal prolapse (2026 edition)].",
    "title_zh": "直肠脱垂临床诊断与治疗专家共识（2026版）",

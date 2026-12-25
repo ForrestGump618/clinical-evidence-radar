@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T08:50:34Z",
+ "updated_at": "2026-12-25T10:50:14Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T08:50:34Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 339 条；从当前候选池保留的 339 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-25T10:50:14Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 340 条；从当前候选池保留的 340 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 339,
-    "total_items": 1063,
+    "new_items": 340,
+    "total_items": 1064,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 110,
-    "sources_ok": 88
+    "sources_ok": 80
    },
    "sections": [
     {
@@ -768,6 +768,7 @@
    "ce471c7e8635",
    "ce47ad563301",
    "ce47c47f4964",
+   "ce49a60cfbf6",
    "ce4ac00aea8e",
    "ce4b6baf0aa9",
    "ce4bc9663cff",
@@ -6770,6 +6771,23 @@
     "source_name": "Circulation: Cardiovascular Imaging",
     "venue": "Circulation: Cardiovascular Imaging",
     "published_at": "2026-12-24T10:00:11Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce49a60cfbf6",
+    "title": "流感、新冠与RSV病例上升：你需要了解的信息",
+    "original_title": "Cases of flu, COVID and RSV are rising. What you need to know",
+    "summary": "NPR健康栏目的一篇季节性呼吸道疾病科普报道，仅指出流感、新冠和RSV病例在上升、常见感冒病毒同时流行。文中未提供具体监测数据、研究设计、样本量或干预结果，属于大众媒体资讯而非原始研究。",
+    "url": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce49a60cfbf6",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce49a60cfbf6.html",
+    "source_name": "NPR Topics: Health",
+    "venue": "NPR Topics: Health",
+    "published_at": "2026-12-25T09:46:26Z",
     "group": "研究证据",
     "type": "research",
     "score": 0.0,
