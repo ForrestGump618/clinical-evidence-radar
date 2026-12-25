@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T00:00:18Z",
+ "updated_at": "2026-12-25T01:20:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T00:00:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 335 条；从当前候选池保留的 335 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-25T01:20:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 336 条；从当前候选池保留的 336 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 335,
-    "total_items": 1059,
+    "new_items": 336,
+    "total_items": 1060,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 110,
-    "sources_ok": 88
+    "sources_ok": 90
    },
    "sections": [
     {
@@ -840,6 +840,7 @@
    "ce8bf9df0f96",
    "ce8c3fd157b7",
    "ce8ce2664cb9",
+   "ce8ebd2dc316",
    "ce8f2ef5817e",
    "ce8f41b241f4",
    "ce8ff86badf9",
@@ -6702,6 +6703,23 @@
     "type": "guideline",
     "score": 57.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce8ebd2dc316",
+    "title": "心脏支架术前加量吃他汀能更安全吗？——ISCAP研究解读",
+    "original_title": "心脏支架术前加量吃他汀能更安全吗？",
+    "summary": "该文为微信公众号对ISCAP研究的二手解读：ISCAP为多中心随机对照研究，纳入1202例择期PCI的中国冠心病患者，比较术前短期阿托伐他汀80 mg/d强化方案与20 mg/d常规方案。文章称两组30天及6个月MACE无显著差异，对比剂肾病亦无差异，并强调这否定的是围术期短期冲击式加量，而非长期他汀二级预防。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530962&idx=2&sn=19e3b1d790883df7ae4dc6e856e062c1",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce8ebd2dc316",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce8ebd2dc316.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 33.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-25T00:01:11Z",
+"updated_at": "2026-12-25T01:20:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -46312,6 +46312,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-25T00:01:11Z"
+}
+},
+"ce8ebd2dc316": {
+"hash": "6de069fcb980d0ba",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "心脏支架术前加量吃他汀能更安全吗？——ISCAP研究解读",
+"summary_zh": "该文为微信公众号对ISCAP研究的二手解读：ISCAP为多中心随机对照研究，纳入1202例择期PCI的中国冠心病患者，比较术前短期阿托伐他汀80 mg/d强化方案与20 mg/d常规方案。文章称两组30天及6个月MACE无显著差异，对比剂肾病亦无差异，并强调这否定的是围术期短期冲击式加量，而非长期他汀二级预防。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "文章对研究设计、主要终点和阴性结论的描述方向较明确，但未提供效应量、置信区间、事件数、P值及原始论文出处，无法独立核验结果。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "该条目是公众号评论性解读，不是原始研究或指南；虽转述了一项随机对照研究，但缺少完整方法学与结果数据，不能作为新增循证证据，只能作为检索和核对原始研究的线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "条目本身未报告新的原始数据，仅对ISCAP研究进行二次叙述；是否构成新证据取决于ISCAP原始全文报告，而非该评论。",
+"key_points": [
+"ISCAP为多中心RCT，纳入1202例择期PCI患者，比较术前2天阿托伐他汀80 mg/d强化与20 mg/d常规方案。",
+"文章称30天和6个月MACE均无显著差异，对比剂肾病亦无显著降低。",
+"作者明确区分围术期短期加量与长期规范他汀治疗，反对患者自行加量。"
+],
+"limitations": [
+"微信公众号评论属于二手解读，未经同行评议全文验证，不能替代原始研究论文。",
+"未提供效应量、置信区间、P值、事件数、随机化与盲法细节及试验注册信息。",
+"结论仅涉及择期稳定PCI人群，不能外推至急性冠脉综合征或急诊PCI，也不构成个体化处方建议。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "该条目为评论性转述，未呈现随机化、盲法、终点裁定、失访和统计分析等原始方法学细节。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "所述阴性方向较清楚，但缺效应量和置信区间，无法独立判断结果的精确性与统计确定性。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "若原始研究可靠，可支持择期PCI围术期不常规短期大剂量他汀，但该评论本身不足以改变实践。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "仅转述ISCAP研究，未提供新增原始证据；增量价值取决于原始论文而非此评论。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用人群明确限定为中国择期、病情相对稳定的PCI患者，不能外推至急性冠脉综合征或急诊PCI。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "文章提示短期强化未显示额外获益，并提及肝酶升高和肌肉酸痛风险，但未提供安全性数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-25T01:20:35Z"
 }
 }
 }
