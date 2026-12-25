@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T10:50:14Z",
+ "updated_at": "2026-12-25T17:10:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,16 +14,16 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T10:50:14Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 340 条；从当前候选池保留的 340 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-25T17:10:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 341 条；从当前候选池保留的 341 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 340,
-    "total_items": 1064,
+    "new_items": 341,
+    "total_items": 1065,
     "selected_items": 16,
     "groups": 5,
     "events": 0,
     "sources_total": 110,
-    "sources_ok": 80
+    "sources_ok": 72
    },
    "sections": [
     {
@@ -1003,6 +1003,7 @@
    "cefc1b0f34ac",
    "cefc35dc7738",
    "cefdde464983",
+   "cefe252c9027",
    "cefe295378a8",
    "cefe431167f5",
    "cefe525252de",
@@ -6792,6 +6793,23 @@
     "type": "research",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cefe252c9027",
+    "title": "【器械答疑】体外诊断试剂体系核查案例解析（三）——设计开发（上）",
+    "original_title": "【器械答疑】体外诊断试剂体系核查案例解析（三）——设计开发（上）",
+    "summary": "上海器审公众号发表的监管答疑类文章，归纳体外诊断试剂注册体系核查中“设计开发”环节的两类常见缺陷：设计输入不完整（如遗漏校准品准确度要求、未识别适用法规标准与指导原则）、设计输出不完整或不一致（如引物探针序列、自制抗体制备工艺、参考品配制与突变频率确认方法未转化为受控文件，产品技术要求与成品检验规程判定标准不一致）。文章对照《医疗器械生产质量管理规范体外诊断试剂检查指导原则》与《医疗器械注册质量管理体系核查指南》给出完善输入、输入-输出对照、输出受控与一致性核对等整改建议。该文属合规与质量管理体系层面的经验性解读…",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490900&idx=1&sn=f1b15d91cd974cafd6effc80851bab76",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefe252c9027",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefe252c9027.html",
+    "source_name": "微信公众号 · 上海器审",
+    "venue": "微信公众号",
+    "published_at": "2026-12-25T09:45:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 23.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
