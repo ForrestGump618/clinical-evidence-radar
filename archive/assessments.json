@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-26T11:50:33Z",
+"updated_at": "2026-12-26T13:10:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47028,6 +47028,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-26T11:50:33Z"
+}
+},
+"ce8d3b063dfd": {
+"hash": "7bce28c249586ddf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FSA Store® 面向账户持有人推出“Spend More, Save More”促销，提醒在年末前用尽剩余 FSA 资金",
+"summary_zh": "这是一则来自 PR Newswire 的企业促销新闻稿，内容为 FSA Store® 针对灵活支出账户（FSA）余额即将到期而开展的“Spend More, Save More”促销活动宣传。文中不含任何临床研究设计、受试者数据、临床终点或疗效/安全性结果，也未涉及具体疾病治疗或用药方案。可作为了解消费者报销型账户使用场景的产业线索，但不构成临床证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该条目仅为商业促销公告，不存在可评估的临床结果或推荐意见；因此“结果/推荐的明确性”无从判断，按信息不足处理。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "内容为零售促销信息，无研究设计、样本量、终点或统计结果，既非同行评议研究也非监管批准信息，循证医学价值极低，仅可视为产业背景线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该新闻稿未报告任何新的临床或真实世界数据，与既往标准治疗或临床证据体系无增量关系。",
+"key_points": [
+"内容为 FSA Store® 年末清余额促销宣传，属企业/商业资讯",
+"无任何临床研究、疗效或安全性数据",
+"不构成对诊疗实践或卫生政策的证据支持"
+],
+"limitations": [
+"仅为新闻稿，未提供原始数据或方法学信息",
+"无同行评议，也无法核验陈述的完整性",
+"涉及的是消费报销账户使用，而非临床结局"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、样本或统计方法可供评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何临床结果或数据，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "不涉及诊断、治疗或用药决策，临床影响无法评估"
+},
+"incremental_value": {
+"score": null,
+"reason": "未报告新数据，相较既有临床证据无增量；维度不可量化"
+},
+"applicability": {
+"score": null,
+"reason": "仅涉及 FSA 账户持有人年末消费，未界定患者人群或临床场景，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提及任何医疗干预及其获益或风险，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-26T13:10:32Z"
 }
 }
 }
