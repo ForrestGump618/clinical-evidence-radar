@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T07:40:14Z",
+ "updated_at": "2026-12-26T11:50:16Z",
  "items": {
   "ceb7129a0c5f": {
    "title": "胡大一：肥厚型心肌病患者进行中等强度运动安全有益",
@@ -16,6 +16,22 @@
    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530968&idx=1&sn=58592f5f9ab5ca7e1bfe3f4e695da3c7",
    "evidence_value_score": 52,
    "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce9e636d1e43": {
+   "title": "Circadian drugs disrupt mitochondrial integrity and sensitize cancer cells to radiation and PPARγ antagonism",
+   "title_zh": "昼夜节律药物破坏线粒体完整性并使癌细胞对放疗和PPARγ拮抗增敏",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-26T00:00:00Z",
+   "first_seen_at": "2026-12-26T11:50:16Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01624-4?rss=yes",
+   "evidence_value_score": 35,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce03bc54a082": {
@@ -15286,7 +15302,7 @@
    "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
    "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-12-04T23:30:02Z",
    "first_seen_at": "2026-12-24T00:30:36Z",
    "organization": "The Lancet",
@@ -15654,7 +15670,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -16166,7 +16182,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",

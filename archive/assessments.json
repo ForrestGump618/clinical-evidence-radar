@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-26T07:40:40Z",
+"updated_at": "2026-12-26T11:50:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -46973,6 +46973,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-26T07:40:40Z"
+}
+},
+"ce9e636d1e43": {
+"hash": "afd9a9c018e6c423",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "昼夜节律药物破坏线粒体完整性并使癌细胞对放疗和PPARγ拮抗增敏",
+"summary_zh": "该研究（Ozkan等）报道低剂量靶向昼夜节律钟的药物可重塑结直肠癌微环境，破坏线粒体动力学，损害肿瘤呼吸并诱导脂质储存。由此暴露出的治疗脆弱性可使肿瘤对放疗及PPARγ拮抗剂增敏，但同时提示存在加速不受控糖酵解周转的风险。当前仅见简报式摘要，未提供样本量、模型类型、效应量或统计信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要给出方向性结论，但缺少研究模型（细胞/动物/人体）、样本量、对照组、效应量和统计结果，无法判断结果明确程度；同时“风险”仅定性提及。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属于机制性/临床前研究线索，显示破坏线粒体动力学可增敏放疗和PPARγ拮抗，但无人体数据、无临床结局、无量化效应，不能作为改变临床实践的循证依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能新增临床前机制证据，但未与现有标准治疗进行临床对照，也未提供可转化为临床证据的量化结果，因此无法确认其新增临床循证证据。",
+"key_points": [
+"低剂量昼夜节律钟靶向药物可破坏结直肠癌线粒体动力学，损害肿瘤呼吸并诱导脂质储存。",
+"该机制暴露的治疗脆弱性可增敏放疗和PPARγ拮抗剂。",
+"摘要提示存在加速不受控糖酵解周转的风险，但无量化数据。"
+],
+"limitations": [
+"仅有简报式摘要，缺研究设计、样本量、模型类型、对照组和统计结果。",
+"缺乏人体或临床终点数据，不能推断临床疗效或安全性。",
+"会议/摘要式信息不足以支持处方或指南推荐，需等待完整同行评议全文。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供研究设计、样本量、随机化、对照设置和统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无效应量、置信区间或重复验证信息，证据确定性未知。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "仅为临床前机制线索，尚未显示对患者结局或临床决策的影响。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提出线粒体动力学与放疗/PPARγ拮抗增敏的新机制组合，但尚未在临床情境中验证其增量价值。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "未说明适用人群、肿瘤分期、给药方案或生物标志物，临床适用性很有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要仅定性提示加速糖酵解周转的风险，未提供获益或风险的量化数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-26T11:50:33Z"
 }
 }
 }
