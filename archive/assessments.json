@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-26T05:50:38Z",
+"updated_at": "2026-12-26T07:40:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -46807,6 +46807,172 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-26T05:50:38Z"
+}
+},
+"ce63bef0e58d": {
+"hash": "5e79728679f043dc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Foresee Pharmaceuticals 将 ALDH2 激活剂全球权益授权给 Mitovera，交易总额约 4.78 亿美元",
+"summary_zh": "Foresee 的全资子公司 Foresee USA 与 Mitovera 签署全球授权协议，获 500 万美元首付款、最高约 4.73 亿美元里程碑付款及分级个位数销售提成，并持有 Mitovera 19% 股权。被授权资产包括 ALDH2 激活剂 mirivadelgat，目前正在针对间质性肺病相关肺动脉高压（PH-ILD）开展跨国 II 期 WINDWARD 研究（NCT06475781），预计在 2027 年完成 Stage 1 入组后公布期中数据。该报道属于企业交易与管线资讯，不包含任何疗效或安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "交易条款清晰，但临床结果仍待确认：关键 II 期 WINDWARD 研究的期中数据预计 2027 年才公布，材料没有提供任何疗效或安全性结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "这是授权交易与研发资金安排的新闻报道，既无临床数据，也非同行评议研究，因此不能作为疗效或安全性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "相对于现有标准治疗，该资讯没有增加任何新的临床或循证证据，只反映管线权益和资金安排发生了变化。",
+"key_points": [
+"ALDH2 激活剂 mirivadelgat 的全球权益由 Foresee 授权给 Mitovera，首付款 500 万美元，里程碑付款最高 4.73 亿美元。",
+"核心临床项目为 PH-ILD 的 II 期 WINDWARD 研究（NCT06475781），期中数据预计 2027 年公布。",
+"另计划在帕金森病 IIa 期平台研究（SLEIPNIR）中开展评估，目前尚无结果。"
+],
+"limitations": [
+"仅有交易与试验注册信息，没有疗效或安全性数据。",
+"属于企业公告类二手资讯，未经同行评议。",
+"里程碑付款和股权条款属于商业安排，不反映药物实际临床价值。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计细节，仅有注册号与计划时间点，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "尚无临床数据，对当前 PH-ILD 或帕金森病实践无影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "只是管线交易，未产生新增循证信息。"
+},
+"applicability": {
+"score": null,
+"reason": "目标适应症人群与入排标准未在材料中说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-26T07:40:40Z"
+}
+},
+"ce98a76f36b7": {
+"hash": "fa22a49f32d83562",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Formation Bio 与 Medivir 签署约 3.975 亿美元授权协议，开发组织蛋白酶 K 抑制剂 MIV-711",
+"summary_zh": "Medivir 通过子公司 OsteoCat Therapeutics 将 MIV-711 授权给 Formation Bio 新设实体 Greenpoint Bio，获得 3000 万美元首付款和最高 3.675 亿美元里程碑付款，并获未来净销售额的分级提成。Formation Bio 计划将 MIV-711 这一组织蛋白酶 K 抑制剂推向晚期临床，用于一项适应症未披露的肌肉骨骼疾病，并承担成骨不全症和 Perthes 病这两种罕见骨病的开发。该资讯属于商业交易报道，没有提供任何临床数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "交易框架明确，但主要适应症被有意隐去，且未公布任何疗效或安全性结果，因此临床价值和推荐方向都不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "这属于授权和融资资讯，没有试验数据或同行评议内容，不能作为评估 MIV-711 临床价值的依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该资讯仅说明药物权益和开发资金发生变化，未提供新的临床或监管证据。",
+"key_points": [
+"组织蛋白酶 K 抑制剂 MIV-711 的全球权益由 Medivir 授权给 Formation Bio 旗下新设实体 Greenpoint Bio。",
+"计划进入一项未披露适应症的晚期临床，以及成骨不全症与 Perthes 病这两个尚无疾病修饰疗法的罕见骨病。",
+"没有公布任何临床结果或具体试验设计。"
+],
+"limitations": [
+"没有疗效或安全性数据，适应症也未披露。",
+"属于企业交易公告类二手报道，不构成临床证据。",
+"罕见骨病领域既往组织蛋白酶 K 抑制剂的开发历程提示，机制假说仍需临床验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计、样本量或终点，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果可评估，证据确定性未知。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "处于临床开发前或早期阶段，对当前实践没有影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "只是交易信息，没有新增循证信息。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、入排标准与剂量方案均未披露。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-26T07:40:40Z"
+}
+},
+"ce2a64e96c14": {
+"hash": "2f15b86d56d9e152",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Gilead 的 BCMA 靶向 CAR-T Zenddmya（anito-cel）获 FDA 批准治疗多发性骨髓瘤",
+"summary_zh": "FDA 批准 Zenddmya（anito-cel，D 结构域 BCMA 靶向 CAR-T）用于已接受至少三线治疗（包括抗 CD38 单抗、免疫调节剂和蛋白酶体抑制剂）的复发/难治多发性骨髓瘤，是首个获批的 D 结构域 BCMA 靶向疗法。该批准基于 II 期单臂 iMMagine-1 研究的总缓解率和完全缓解率；更新数据在 ASH 2026 报告，并在《新英格兰医学杂志》发表。报道称该疗法的重度细胞因子释放综合征和 ICANS 发生率低，未见肠炎；在总体超过 400 例接受治疗患者中，无颅神经麻痹、吉兰-巴雷综合征或帕金森症报告；长期安全性随访最长 15 年，完全批准仍取决于确证性研究验证临床获益。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管批准这一事件本身明确，但支持性数据来自单臂 II 期研究，以缓解率作为替代终点，属于附条件的加速批准路径，因此疗效的确证性和比较定位尚未确定。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "这是新的 BCMA CAR-T 获批，属于同一作用机制类别中的新选择；单臂 II 期研究以缓解率作为终点，并在 NEJM 发表，提供中等强度、具有增量价值的证据。安全信号看起来较为有利，但尚无头对头或随机对照数据，而且需要确证性试验。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对已上市的 BCMA CAR-T（ide-cel、ciltacabtagene autoleucel），该药新增了 D 结构域结合体设计，以及重度 CRS/ICANS 发生率低、未见颅神经麻痹或帕金森症的神经毒性信号等增量信息，但属于同类药品的新产品证据，而非改变治疗范式的新证据。",
+"key_points": [
+"FDA 批准 anito-cel（Zenddmya）用于至少三线治疗失败（含 CD38 单抗、IMiD、蛋白酶体抑制剂）的复发/难治多发性骨髓瘤。",
+"获批依据是 II 期 iMMagine-1 单臂研究的总缓解率和完全缓解率，数据同步在 ASH 2026 及 NEJM 报告。",
+"报道提示，重度 CRS/ICANS 的发生率较低；在更广泛的超过 400 例患者中未见颅神经麻痹、吉兰-巴雷综合征或帕金森症。",
+"属于附条件批准，需确证性研究验证临床获益，长期安全性随访最长 15 年。"
+],
+"limitations": [
+"资讯来自产业媒体报道，并非原始论文全文，缺乏研究者细节、样本量、随访时长与置信区间。",
+"单臂 II 期研究以缓解率作为主要终点，没有随机对照或与已上市 BCMA CAR-T 的头对头比较，无法据此判断相对疗效和排序。",
+"长期随访与确证性研究尚未完成，安全性和持久性结论需后续验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "单臂 II 期、以 ORR/CR 替代终点为主，无随机对照可比性，虽有 NEJM 发表但设计强度有限。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "关键数据已在同行评议期刊发表，并获监管审查；但属于附条件批准，需确证性试验验证。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "为已完成三线治疗（暴露于三种药物类别）的患者新增一个 BCMA CAR-T 选项；安全谱若能复现，可影响临床选择偏好。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "同类 BCMA CAR-T 已有多款产品，增量主要在于新型 D 结构域结合体设计与神经毒性谱特征，属于产品级增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用人群明确限定为重度经治多发性骨髓瘤患者，且需具备 CAR-T 输注与重症管理能力的中心。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "报道显示，重度 CRS/ICANS 发生率低，且无颅神经事件信号，但长期毒性和缓解持久性仍待随访。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-26T07:40:40Z"
 }
 }
 }
