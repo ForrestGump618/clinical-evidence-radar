@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T01:20:16Z",
+ "updated_at": "2026-12-26T05:50:19Z",
  "items": {
   "ceb7129a0c5f": {
    "title": "胡大一：肥厚型心肌病患者进行中等强度运动安全有益",
@@ -97,6 +97,22 @@
    "evidence_value_score": 62,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
+  },
+  "cebdb228dca4": {
+   "title": "Convergent evolution of potently neutralizing and protective human antibodies to a quaternary epitope on enterovirus D68",
+   "title_zh": "人源强效中和并具保护作用的抗肠道病毒D68四级结构表位抗体的趋同进化",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-25T00:00:00Z",
+   "first_seen_at": "2026-12-26T05:50:19Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01542-1?rss=yes",
+   "evidence_value_score": 38,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "ce8ebd2dc316": {
    "title": "心脏支架术前加量吃他汀能更安全吗？",
@@ -15222,7 +15238,7 @@
    "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
    "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-12-04T23:30:02Z",
    "first_seen_at": "2026-12-24T00:30:36Z",
    "organization": "The Lancet",
@@ -15590,7 +15606,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "public_health",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -16102,7 +16118,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
@@ -16646,7 +16662,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "infectious",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",

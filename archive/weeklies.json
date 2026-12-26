@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T01:20:16Z",
+ "updated_at": "2026-12-26T05:50:19Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T01:20:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 343 条；从当前候选池保留的 343 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T05:50:19Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 344 条；从当前候选池保留的 344 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 343,
-    "total_items": 1067,
+    "new_items": 344,
+    "total_items": 1068,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -920,6 +920,7 @@
    "cebd38cde42b",
    "cebd5aa94d51",
    "cebd8ff79808",
+   "cebdb228dca4",
    "cec186b83d33",
    "cec18f593415",
    "cec1b9754930",
@@ -6840,6 +6841,23 @@
     "group": "新药、监管与解读",
     "type": "commentary",
     "score": 30.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "cebdb228dca4",
+    "title": "人源强效中和并具保护作用的抗肠道病毒D68四级结构表位抗体的趋同进化",
+    "original_title": "Convergent evolution of potently neutralizing and protective human antibodies to a quaternary epitope on enterovirus D68",
+    "summary": "Cell Reports 报道 Vogt 等人的研究：从两名不同个体中分离到两株人源抗体，二者通过趋同进化识别肠道病毒D68（EV-D68）表面同一个脆弱位点。摘要称这些抗体可中和多种病毒株，并在小鼠模型中防止瘫痪，提示该保守表位可作为抗体干预与疫苗设计的靶点。该条目仅有简短的期刊推介性摘要，无具体滴度、样本量、攻毒模型细节或任何人体数据。",
+    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01542-1?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebdb228dca4",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebdb228dca4.html",
+    "source_name": "Cell Reports · Cell Press",
+    "venue": "Cell Reports · Cell Press",
+    "published_at": "2026-12-25T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 33.5,
     "score_label": "有限证据价值",
     "tags": []
    }
