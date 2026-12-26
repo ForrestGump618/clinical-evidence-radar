@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-25T17:10:18Z",
+ "updated_at": "2026-12-26T01:20:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,13 +14,13 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-25T17:10:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 341 条；从当前候选池保留的 341 条中精选 16 条，覆盖 5 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T01:20:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 343 条；从当前候选池保留的 343 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 341,
-    "total_items": 1065,
+    "new_items": 343,
+    "total_items": 1067,
     "selected_items": 16,
-    "groups": 5,
+    "groups": 4,
     "events": 0,
     "sources_total": 110,
     "sources_ok": 72
@@ -246,28 +246,6 @@
      ]
     },
     {
-     "name": "会议前沿",
-     "items": [
-      {
-       "id": "ce1022ba1327",
-       "title": "ASH 2026：A041702 试验长期结果——伊布替尼（ibrutinib）在 CLL 中的获益得到验证",
-       "original_title": "ASH 2026: Long-Term Results of A041702 Trial Validate Ibrutinib Benefit in CLL",
-       "summary": "这项 III 期 Alliance A041702 试验的 10 年随访结果显示，伊布替尼在老年慢性淋巴细胞白血病（CLL）患者中仍表现出长期获益；但摘要同时指出该研究主要终点未达到。这是会议摘要层面的报道，未提供效应量、对照设置与安全性细节。",
-       "url": "https://ascopost.com/articles/2026/12-december/long-term-results-of-a041702-trial-validate-ibrutinib-benefit-in-cll/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1022ba1327",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1022ba1327.html",
-       "source_name": "The ASCO Post · 会议代表性成果",
-       "venue": "ASH Annual Meeting 2026",
-       "published_at": "2026-12-16T00:00:00Z",
-       "group": "会议前沿",
-       "type": "conference",
-       "score": 40.5,
-       "score_label": "有限证据价值",
-       "tags": []
-      }
-     ]
-    },
-    {
      "name": "新药、监管与解读",
      "items": [
       {
@@ -301,6 +279,23 @@
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 58.5,
+       "score_label": "中等证据价值",
+       "tags": []
+      },
+      {
+       "id": "ceb7129a0c5f",
+       "title": "胡大一：肥厚型心肌病患者进行中等强度运动安全有益",
+       "original_title": "胡大一：肥厚型心肌病患者进行中等强度运动安全有益",
+       "summary": "该微信公众号评论转述一项美国密西根大学研究：136例肥厚型心肌病患者按1:1随机分为16周专业指导中等强度运动组（67例）与常规护理组（69例），主要终点为峰值氧耗量（Peak VO2）变化。作者称运动组Peak VO2与生活质量改善、室性早搏减少，心脏形态、流出道梗阻与BNP无显著差异，且未增加不良事件。文章据此主张在专业评估指导下为HCM患者开具运动处方，并强调严重左室流出道梗阻、有明显症状者不在该研究范围内。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530968&idx=1&sn=58592f5f9ab5ca7e1bfe3f4e695da3c7",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb7129a0c5f",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb7129a0c5f.html",
+       "source_name": "微信公众号 · 胡大一谈医说病",
+       "venue": "微信公众号",
+       "published_at": "2026-12-26T00:00:00Z",
+       "group": "新药、监管与解读",
+       "type": "commentary",
+       "score": 55.5,
        "score_label": "中等证据价值",
        "tags": []
       },
@@ -679,6 +674,7 @@
    "ce02d3bf0a31",
    "ce0313b539a3",
    "ce0388deacb8",
+   "ce03bc54a082",
    "ce03f574de37",
    "ce051bcc2a9a",
    "ce06123a9b0f",
@@ -908,6 +904,7 @@
    "ceb552cf5088",
    "ceb595233ce1",
    "ceb67d2f3a97",
+   "ceb7129a0c5f",
    "ceb7230fbb89",
    "ceb73ee67078",
    "ceb833e95660",
@@ -6809,6 +6806,40 @@
     "group": "新药、监管与解读",
     "type": "commentary",
     "score": 23.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ceb7129a0c5f",
+    "title": "胡大一：肥厚型心肌病患者进行中等强度运动安全有益",
+    "original_title": "胡大一：肥厚型心肌病患者进行中等强度运动安全有益",
+    "summary": "该微信公众号评论转述一项美国密西根大学研究：136例肥厚型心肌病患者按1:1随机分为16周专业指导中等强度运动组（67例）与常规护理组（69例），主要终点为峰值氧耗量（Peak VO2）变化。作者称运动组Peak VO2与生活质量改善、室性早搏减少，心脏形态、流出道梗阻与BNP无显著差异，且未增加不良事件。文章据此主张在专业评估指导下为HCM患者开具运动处方，并强调严重左室流出道梗阻、有明显症状者不在该研究范围内。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530968&idx=1&sn=58592f5f9ab5ca7e1bfe3f4e695da3c7",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb7129a0c5f",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb7129a0c5f.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 55.5,
+    "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce03bc54a082",
+    "title": "赵水平：心衰患者吃他汀能护心吗？",
+    "original_title": "赵水平：心衰患者吃他汀能护心吗？",
+    "summary": "该评论回顾2007年发表于NEJM的CORONA研究：5011例老年收缩性心衰患者在已优化心衰治疗基础上随机接受瑞舒伐他汀10mg或安慰剂，中位随访32.8个月。LDL-C下降45%、hsCRP下降37.1%，但主要复合终点（心血管死亡、非致死性心梗、非致死性卒中）为0.92（P=0.12），未达统计学显著。作者据此强调他汀不应作为心衰常规用药，仅在有血脂异常或动脉粥样硬化性疾病适应证时使用。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530968&idx=2&sn=1a06591532b388a86bec3f7926f15bba",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce03bc54a082",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce03bc54a082.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 30.5,
     "score_label": "有限证据价值",
     "tags": []
    }
