@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-26T13:10:32Z",
+"updated_at": "2026-12-26T16:40:52Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47083,6 +47083,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-26T13:10:32Z"
+}
+},
+"ce4579dc1a6d": {
+"hash": "9cdd389a242fc99d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "欧洲S2k指南：化脓性汗腺炎/反常性痤疮 第1部分 流行病学、诊断与临床评估",
+"summary_zh": "该指南为2015年欧洲S1指南的更新版第1部分，聚焦流行病学、诊断、临床评估指标及共病等非治疗议题。方法学上采用专家Delphi共识形成S2k级别建议，并由第2部分另行覆盖治疗。摘要未列出具体推荐条目或证据分级细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅说明指南范围、共识方法和更新背景，未给出具体诊断/评估推荐内容或推荐强度，无法从材料判断推荐明确性。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "S2k指南基于专家Delphi共识，对HS诊断与临床评估具有规范价值，但非系统评价，且摘要无具体推荐和证据质量分级；治疗部分未纳入，故不能作为治疗决策依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "这是对2015年S1指南的共识性更新，提供诊断与评估框架，但未报告新的原始研究数据或系统评价结果，不构成新增循证医学证据。",
+"key_points": [
+"S2k级别、基于专家Delphi共识的HS/反常性痤疮指南第1部分。",
+"覆盖流行病学、诊断、临床评估指标和共病，不包含治疗及治疗并发症。",
+"为2015年S1欧洲指南的更新，声称反映HS管理文献的快速增长。"
+],
+"limitations": [
+"仅有摘要，未展示具体推荐条目、推荐强度及证据分级。",
+"S2k为专家共识级别，非系统评价或GRADE证据总结。",
+"治疗内容不在本部分范围内，不能据此评估治疗获益风险。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "采用专家Delphi共识形成S2k建议，但摘要未说明系统文献检索、证据分级或共识阈值。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "共识性指南可提供方向性建议，但摘要无具体推荐和证据确定性评估。"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "可能规范HS的诊断和临床评估流程，但不涉及治疗选择，对处方实践影响有限。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "更新2015年S1指南并扩展诊断/评估内容，但摘要未体现相较旧版的实质变化。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "面向欧洲全科/皮肤科医生的通用诊疗场景，适用性较广，但需结合本地资源。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供具体干预或推荐，无法评估患者层面的获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-26T16:40:52Z"
 }
 }
 }

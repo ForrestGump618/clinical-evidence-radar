@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T13:10:17Z",
+ "updated_at": "2026-12-26T16:40:36Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T13:10:17Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 349 条；从当前候选池保留的 349 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T16:40:36Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 350 条；从当前候选池保留的 350 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 349,
-    "total_items": 1073,
+    "new_items": 350,
+    "total_items": 1074,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -760,6 +760,7 @@
    "ce422d02456f",
    "ce4405a00b5b",
    "ce442a0b85b8",
+   "ce4579dc1a6d",
    "ce46608a6327",
    "ce469bf3d483",
    "ce471c7e8635",
@@ -6949,6 +6950,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce4579dc1a6d",
+    "title": "欧洲S2k指南：化脓性汗腺炎/反常性痤疮 第1部分 流行病学、诊断与临床评估",
+    "original_title": "European S2k guidelines for hidradenitis suppurativa/acne inversa Part 1. Epidemiology, diagnosis and clinical assessment.",
+    "summary": "该指南为2015年欧洲S1指南的更新版第1部分，聚焦流行病学、诊断、临床评估指标及共病等非治疗议题。方法学上采用专家Delphi共识形成S2k级别建议，并由第2部分另行覆盖治疗。摘要未列出具体推荐条目或证据分级细节。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42610770/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce4579dc1a6d",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce4579dc1a6d.html",
+    "source_name": "PubMed · 权威机构指南",
+    "venue": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+    "published_at": "2026-08-18T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 61.5,
+    "score_label": "中等证据价值",
     "tags": []
    }
   ]

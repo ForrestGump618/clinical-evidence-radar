@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T13:10:17Z",
+ "updated_at": "2026-12-26T16:40:36Z",
  "items": {
   "ce8d3b063dfd": {
    "title": "FSA Store® Gives Account Holders One Last Opportunity to Make the Most of Remaining FSA Funds With \"Spend More, Save More\" Sale",
@@ -16742,7 +16742,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "public_health",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",
@@ -17105,6 +17105,22 @@
    "evidence_value_score": 56,
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
+  },
+  "ce4579dc1a6d": {
+   "title": "European S2k guidelines for hidradenitis suppurativa/acne inversa Part 1. Epidemiology, diagnosis and clinical assessment.",
+   "title_zh": "欧洲S2k指南：化脓性汗腺炎/反常性痤疮 第1部分 流行病学、诊断与临床评估",
+   "item_type": "guideline",
+   "specialty_id": "dermatology",
+   "published_at": "2026-08-18T00:00:00Z",
+   "first_seen_at": "2026-12-26T16:40:36Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "42610770",
+   "doi": "10.1111/jdv.70638",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42610770/",
+   "evidence_value_score": 58,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ced9a2f333ed": {
    "title": "Seeing beyond BMI: Estimating cardiometabolic risk with smartphone imagery",
