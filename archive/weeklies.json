@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T16:40:36Z",
+ "updated_at": "2026-12-26T21:30:16Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T16:40:36Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 350 条；从当前候选池保留的 350 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-26T21:30:16Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 351 条；从当前候选池保留的 351 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 350,
-    "total_items": 1074,
+    "new_items": 351,
+    "total_items": 1075,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -853,6 +853,7 @@
    "ce92bbdeb036",
    "ce9322d7ef59",
    "ce9326974d1a",
+   "ce93efadee01",
    "ce93f272b931",
    "ce94df1ad788",
    "ce951ab297bb",
@@ -6967,6 +6968,23 @@
     "type": "guideline",
     "score": 61.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce93efadee01",
+    "title": "Nemo样激酶（NLK）的磷酸化调控相分离通过失活致癌性ETV4抑制肝细胞癌",
+    "original_title": "Phosphorylation-regulated phase separation of nemo-like kinase suppresses hepatocellular carcinoma by inactivating oncogenic ETV4",
+    "summary": "Cell Reports 刊发的机制研究（Peng等）报告，NLK 的 N 端内在无序区（IDR）驱动其形成相分离凝集体，从而抑制肝细胞癌（HCC）进展；Ser522 位点磷酸化调控凝集体的动态组装，使 NLK 凝集体招募并磷酸化 ETV4，抑制其转录活性与促瘤功能。该研究属于基础分子机制发现，摘要中未提供实验模型、样本量、定量结果或任何临床数据。",
+    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01622-0?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce93efadee01",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce93efadee01.html",
+    "source_name": "Cell Reports · Cell Press",
+    "venue": "Cell Reports · Cell Press",
+    "published_at": "2026-12-26T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 27.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

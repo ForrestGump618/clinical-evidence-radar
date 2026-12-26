@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-26T16:40:52Z",
+"updated_at": "2026-12-26T21:30:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47138,6 +47138,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-26T16:40:52Z"
+}
+},
+"ce93efadee01": {
+"hash": "1dbf5f9be152b62b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Nemo样激酶（NLK）的磷酸化调控相分离通过失活致癌性ETV4抑制肝细胞癌",
+"summary_zh": "Cell Reports 刊发的机制研究（Peng等）报告，NLK 的 N 端内在无序区（IDR）驱动其形成相分离凝集体，从而抑制肝细胞癌（HCC）进展；Ser522 位点磷酸化调控凝集体的动态组装，使 NLK 凝集体招募并磷酸化 ETV4，抑制其转录活性与促瘤功能。该研究属于基础分子机制发现，摘要中未提供实验模型、样本量、定量结果或任何临床数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅有两句话的机制性描述，未给出研究设计、实验模型（细胞/动物）、样本量、对照设置、效应量或统计学结果，无法判断结论强度与可重复性。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属于早期基础研究，提出了 NLK 经相分离失活 ETV4 的新机制，可能为 HCC 提供潜在干预靶点；但无临床终点、无患者数据、无干预性验证，距离改变临床实践尚远，循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在基础机制层面可能补充 NLK/相分离/ETV4 的生物学证据，但相对于 HCC 现有标准治疗与既往临床证据，未新增可用于循证决策的疗效或安全性证据。",
+"key_points": [
+"NLK 的 N 端 IDR 介导相分离凝集体形成，与 HCC 进展受抑制相关",
+"Ser522 磷酸化调控凝集体动态组装，是其招募并磷酸化 ETV4 的关键",
+"该机制提出潜在 HCC 治疗靶点，但尚属临床前探索"
+],
+"limitations": [
+"仅有摘要级信息，无实验设计、样本量、定量结果与统计学细节",
+"为临床前机制研究，未提供任何人体或临床终点数据",
+"未说明能否在体内模型中转化为疗效或是否存在靶向可行性/安全性风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述实验体系、对照、样本量与统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅摘要描述的机制性结论，缺少效应量、重复性及独立验证信息，证据确定性低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "无临床终点或患者数据，短期内对 HCC 临床实践几乎无直接影响。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "提出 NLK 相分离—ETV4 轴的较新机制，对领域生物学认知有增量，但非临床证据增量。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "未明确适用人群或疾病亚型，目前仅停留在细胞/模型层面的机制范畴。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预性治疗或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-26T21:30:29Z"
 }
 }
 }
