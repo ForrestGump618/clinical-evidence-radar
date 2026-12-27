@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-27T12:20:53Z",
+"updated_at": "2026-12-27T12:30:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47303,6 +47303,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-27T12:20:53Z"
+}
+},
+"ce37fd202c75": {
+"hash": "b36fec72aba6717f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "痴呆的精神行为症状可引发精神科急症，而医疗系统尚未做好准备",
+"summary_zh": "这是一篇 NPR 新闻报道，指出痴呆除记忆问题外，还可出现危及患者自身或他人的精神行为症状，并可由此引发精神科急症。报道认为现有医疗系统尚未具备照护这类复杂老年患者的能力。全文不含研究设计、样本量或定量结果，属于媒体纪实性报道，并非原始研究。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有报道性描述和定性论断，未给出任何可核查的结局、数据或对照，既无法判断结论明确性，也无法判断属于哪类研究证据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "类型标注为 research，但实际内容是新闻专题报道，缺少研究设计、样本、终点与效应量；按证据分级只能视为背景性线索，对临床实践无直接证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未呈现新的原始试验、队列数据或系统评价结果，其内容属于对既有临床问题与卫生系统短板的描述性报道，不构成相对于既有证据的新增循证证据。",
+"key_points": [
+"痴呆伴发的精神行为症状（BPSD）可造成患者或他人伤害，并触发精神科急症。",
+"报道主张医疗系统在识别、转诊与照护此类老年复杂患者方面存在能力缺口。",
+"内容为新闻叙事与个案转述，未见定量数据或研究设计信息。"
+],
+"limitations": [
+"仅有摘要性文字，无研究设计、样本来源、结局指标及统计学结果。",
+"属于媒体（NPR）报道而非同行评议研究报告，即便标注为 research 类型也应审慎解读。",
+"未见对干预措施、转诊路径或系统能力的具体可量化评估，无法外推至任何人群或实践决策。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究方法、抽样或分析策略，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据或统计结果，证据确定性无法评定。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅作卫生系统短板的定性陈述，未评估任何诊疗或转诊策略的效果，实践影响不可判定。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "属背景性/问题描述性内容，未提供超越既有认识的量化新证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定目标人群、地区或照护场景细节，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及任何具体干预或暴露，无法评估获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-27T12:30:31Z"
 }
 }
 }

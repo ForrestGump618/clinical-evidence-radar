@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T12:20:34Z",
+ "updated_at": "2026-12-27T12:30:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T12:20:34Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 353 条；从当前候选池保留的 353 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T12:30:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 354 条；从当前候选池保留的 354 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 353,
-    "total_items": 1077,
+    "new_items": 354,
+    "total_items": 1078,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -749,6 +749,7 @@
    "ce3473610151",
    "ce34b099de4a",
    "ce358e5969b4",
+   "ce37fd202c75",
    "ce38236fa385",
    "ce3acadd7c55",
    "ce3bfc2fa37e",
@@ -7020,6 +7021,23 @@
     "group": "新药、监管与解读",
     "type": "commentary",
     "score": 9.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce37fd202c75",
+    "title": "痴呆的精神行为症状可引发精神科急症，而医疗系统尚未做好准备",
+    "original_title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+    "summary": "这是一篇 NPR 新闻报道，指出痴呆除记忆问题外，还可出现危及患者自身或他人的精神行为症状，并可由此引发精神科急症。报道认为现有医疗系统尚未具备照护这类复杂老年患者的能力。全文不含研究设计、样本量或定量结果，属于媒体纪实性报道，并非原始研究。",
+    "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce37fd202c75",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce37fd202c75.html",
+    "source_name": "NPR Topics: Health",
+    "venue": "NPR Topics: Health",
+    "published_at": "2026-12-27T12:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }
