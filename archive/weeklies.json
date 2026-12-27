@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-26T21:30:16Z",
+ "updated_at": "2026-12-27T01:10:18Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-26T21:30:16Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 351 条；从当前候选池保留的 351 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T01:10:18Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 352 条；从当前候选池保留的 352 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 351,
-    "total_items": 1075,
+    "new_items": 352,
+    "total_items": 1076,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -713,6 +713,7 @@
    "ce1d649b4074",
    "ce1de8a919e1",
    "ce201442f124",
+   "ce20736d7fd0",
    "ce211b53033b",
    "ce216456a014",
    "ce21756399b7",
@@ -6984,6 +6985,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 27.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce20736d7fd0",
+    "title": "胡大一：迎接失配性疾病的挑战",
+    "original_title": "胡大一：迎接失配性疾病的挑战",
+    "summary": "这是一篇微信公众号评论文章，以“进化失配”解释肥胖、代谢综合征、2型糖尿病、焦虑抑郁等慢病高发，主张把重心从终端救治转向社会环境和生活方式干预。文中引用“生活方式和行为占健康影响权重60%、医疗卫生仅8%”等说法，但未给出出处，并提出控烟、税收、健康教育等政策倡导。属于观点性论述，非原始研究或指南推荐，也未提供新的临床研究数据。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530972&idx=1&sn=5b03f9dfffda75633101a6916cbb42fa",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce20736d7fd0",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce20736d7fd0.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-27T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 22.5,
     "score_label": "有限证据价值",
     "tags": []
    }

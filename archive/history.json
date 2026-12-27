@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T21:30:16Z",
+ "updated_at": "2026-12-27T01:10:18Z",
  "items": {
+  "ce20736d7fd0": {
+   "title": "胡大一：迎接失配性疾病的挑战",
+   "title_zh": "胡大一：迎接失配性疾病的挑战",
+   "item_type": "commentary",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-27T00:00:00Z",
+   "first_seen_at": "2026-12-27T01:10:18Z",
+   "organization": "胡大一谈医说病",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530972&idx=1&sn=5b03f9dfffda75633101a6916cbb42fa",
+   "evidence_value_score": 27,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce8d3b063dfd": {
    "title": "FSA Store® Gives Account Holders One Last Opportunity to Make the Most of Remaining FSA Funds With \"Spend More, Save More\" Sale",
    "title_zh": "FSA Store® 面向账户持有人推出“Spend More, Save More”促销，提醒在年末前用尽剩余 FSA 资金",
