@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-27T01:10:51Z",
+"updated_at": "2026-12-27T12:20:53Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47248,6 +47248,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-27T01:10:51Z"
+}
+},
+"ce093d118932": {
+"hash": "7d889a56c0d42f3e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路",
+"summary_zh": "这是机器之心发布的一篇公众号解读文章，围绕德睿智药（MindRank）口服小分子GLP-1受体激动剂MDR-001启动中国Ⅲ期临床、公司自研结构预测模型InteraFold-2.1在FoldBench-AB抗体-抗原界面基准上的自评结果，以及该公司提出的“AI基座模型”战略展开。文中还引用了哈萨比斯、诺华CEO等关于AI缩短研发周期的预测，并提及英矽智能、Generate、Relay等在研AI药物管线。全文均为二手转述与企业披露，未提供任何临床疗效或安全性数据、完整试验设计或同行评议全文。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章核心信息来自企业主动披露、CEO访谈与公众号撰文，MDR-001仅说明启动Ⅲ期、从立项到Ⅲ期耗时约四年半，未给出任何疗效、安全性、样本量或终点结果；结构预测模型的排名是德睿智药自行复评的结果，缺少独立第三方验证与同行评议，因此无法据此形成明确的证据性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "该条目属于博客或微信公众号解读（commentary），属于二手线索；不包含原始试验数据、监管批准文件或同行评议报告。文中可核实的只有管线推进节点（Ⅲ期启动）与企业自评的基准性能，均不能作为疗效或临床决策证据，因此循证价值判定为不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "MDR-001进入Ⅲ期为研发进度事实而非疗效证据，InteraFold-2.1的FoldBench-AB成绩为公司自选标准自评，未见独立复现或论文发表；相较既有GLP-1受体激动剂标准治疗证据，本文未新增任何可评价的临床证据。",
+"key_points": [
+"MDR-001为口服小分子GLP-1受体激动剂，已启动中国Ⅲ期临床，但文中无任何疗效或安全性数据。",
+"InteraFold-2.1在FoldBench-AB抗体-抗原界面的DockQ≥0.23达标率81.10%为公司自主复评的Top-1结果，缺少独立验证。",
+"关于“十年攻克所有疾病”“研发周期从12年缩短到8年”属行业人士预测与评论观点，非研究结论。"
+],
+"limitations": [
+"内容为公众号解读与企业披露的二手转述，未经同行评议全文验证。",
+"基准测试结果由企业自行挑选阈值、采样与排序方式复评，存在方法学与报告偏倚风险。",
+"缺乏Ⅲ期试验方案、主要终点、样本量与任何临床结果，无法评价获益-风险。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "无临床试验设计细节；结构预测比较由企业自行设定DockQ阈值与Top-1排序并复评公开测试集，非独立前瞻验证，也无同行评议。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "文中未报告任何临床疗效、安全性或终点数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "仅提供Ⅲ期启动这一研发进度信息，对当前处方与治疗决策无直接影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "相较既有GLP-1受体激动剂相关证据，未新增可评价临床数据；算法基准成绩属早期技术进展线索。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述受试人群、入排标准或适用场景，无法判断目标人群与适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与不良事件数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-27T12:20:53Z"
 }
 }
 }

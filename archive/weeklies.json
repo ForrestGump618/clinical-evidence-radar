@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-27T01:10:18Z",
+ "updated_at": "2026-12-27T12:20:34Z",
  "reports": {
   "2026-W52": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-21 — 2026-12-27",
    "start_date": "2026-12-21",
    "end_date": "2026-12-27",
-   "generated_at": "2026-12-27T01:10:18Z",
-   "overview": "2026-12-21 至 2026-12-27，本周累计收录 352 条；从当前候选池保留的 352 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-27T12:20:34Z",
+   "overview": "2026-12-21 至 2026-12-27，本周累计收录 353 条；从当前候选池保留的 353 条中精选 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 352,
-    "total_items": 1076,
+    "new_items": 353,
+    "total_items": 1077,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -681,6 +681,7 @@
    "ce06999d6fb8",
    "ce08dbff2206",
    "ce08f032847c",
+   "ce093d118932",
    "ce0e52fe654d",
    "ce0ec20b936d",
    "ce0ef2bb9cfa",
@@ -7003,6 +7004,23 @@
     "type": "commentary",
     "score": 22.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce093d118932",
+    "title": "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路",
+    "original_title": "十年内用AI攻克所有疾病？一家中国AI制药公司的解题思路",
+    "summary": "这是机器之心发布的一篇公众号解读文章，围绕德睿智药（MindRank）口服小分子GLP-1受体激动剂MDR-001启动中国Ⅲ期临床、公司自研结构预测模型InteraFold-2.1在FoldBench-AB抗体-抗原界面基准上的自评结果，以及该公司提出的“AI基座模型”战略展开。文中还引用了哈萨比斯、诺华CEO等关于AI缩短研发周期的预测，并提及英矽智能、Generate、Relay等在研AI药物管线。全文均为二手转述与企业披露，未提供任何临床疗效或安全性数据、完整试验设计或同行评议全文。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083424&idx=1&sn=52a3c49a9b4327d5cf62bac3b204c822",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce093d118932",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce093d118932.html",
+    "source_name": "微信公众号 · 机器之心",
+    "venue": "微信公众号",
+    "published_at": "2026-12-27T04:28:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 9.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
