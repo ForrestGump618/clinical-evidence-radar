@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T20:40:47Z",
+"updated_at": "2026-12-28T22:30:43Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -50522,6 +50522,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T20:40:47Z"
+}
+},
+"ce3fcbe6aded": {
+"hash": "c00fcce30abdf7d9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "新型血液检测可发现与阿尔茨海默病相关的脑改变（NPR 健康报道）",
+"summary_zh": "NPR 健康栏目报道：一种新型血液检测可检出与阿尔茨海默病相关的脑部改变，且越来越多的患者向医生咨询该检测。该条目仅为媒体摘要，未提供研究设计、样本量、检测方法（如 p-tau217、Aβ42/40 比值）、灵敏度与特异度，也未提及是否有监管批准或指南推荐。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅作定性描述（“可检出脑改变”“患者询问增多”），未给出诊断准确性数据、阈值、目标人群、对照标准或临床结局，无法判断结果是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "本条是媒体二手报道，没有提供原始研究设计和检验效能数据，也缺少可核查的研究来源，不能作为循证依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "报道未说明该检测是否已有新发表的前瞻性或头对头验证数据，也未说明它相对已有的血浆 p-tau 检测和影像/CSF 检测有何增量；仅是患者关注度提升的新闻线索。",
+"key_points": [
+"媒体报道称新型血液检测可检出阿尔茨海默病相关脑改变，并引发患者咨询增加",
+"未提供检测平台、标志物种类、诊断准确性、检测阈值或对照标准",
+"未提及监管批准状态、适用人群（如初级保健还是专科记忆门诊）或指南推荐"
+],
+"limitations": [
+"只有媒体摘要，没有研究设计、样本量、灵敏度、特异度和预测值",
+"未标明原始研究来源或是否经过同行评议全文验证",
+"未涉及检测的获益风险（假阳性、过度诊断、后续诊疗路径影响）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "材料中没有任何研究设计、对照标准或统计方法信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无效应量或诊断准确性数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "阿尔茨海默病血液标志物本身具有潜在临床价值；但本条没有数据支撑，且未说明其改变哪些决策，难以评估实际影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "未说明与现有血浆 p-tau217 等已研究标志物，以及脑脊液和 PET 检测相比的增量；只提到患者知晓度提高。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述研究人群、适用场景或本地可及性，无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告假阳性、阈值、过度诊断或后续干预风险的相关信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T22:30:43Z"
 }
 }
 }

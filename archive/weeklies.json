@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T20:40:14Z",
+ "updated_at": "2026-12-28T22:30:29Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T20:40:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 57 条；从当前候选池保留的 57 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T22:30:29Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 58 条；从当前候选池保留的 58 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 57,
-    "total_items": 1135,
+    "new_items": 58,
+    "total_items": 1136,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -934,6 +934,7 @@
    "ce31c6e0ac6d",
    "ce328094f4e2",
    "ce3d97d64620",
+   "ce3fcbe6aded",
    "ce4248324771",
    "ce4254be69ae",
    "ce452484feb6",
@@ -1948,6 +1949,23 @@
     "type": "research",
     "score": 27.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce3fcbe6aded",
+    "title": "新型血液检测可发现与阿尔茨海默病相关的脑改变（NPR 健康报道）",
+    "original_title": "New blood test can detect changes associated with Alzheimer's disease",
+    "summary": "NPR 健康栏目报道：一种新型血液检测可检出与阿尔茨海默病相关的脑部改变，且越来越多的患者向医生咨询该检测。该条目仅为媒体摘要，未提供研究设计、样本量、检测方法（如 p-tau217、Aβ42/40 比值）、灵敏度与特异度，也未提及是否有监管批准或指南推荐。",
+    "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce3fcbe6aded",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce3fcbe6aded.html",
+    "source_name": "NPR Topics: Health",
+    "venue": "NPR Topics: Health",
+    "published_at": "2026-12-28T22:04:32Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T20:40:14Z",
+ "updated_at": "2026-12-28T22:30:29Z",
  "items": {
+  "ce3fcbe6aded": {
+   "title": "New blood test can detect changes associated with Alzheimer's disease",
+   "title_zh": "新型血液检测可发现与阿尔茨海默病相关的脑改变（NPR 健康报道）",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-28T22:04:32Z",
+   "first_seen_at": "2026-12-28T22:30:29Z",
+   "organization": "NPR",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ce97c7c0af8c": {
    "title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
    "title_zh": "ACROBiosystems 与 bioSeedin 联合发起“Design to Deal”全球 AI 蛋白质药物设计挑战赛",
