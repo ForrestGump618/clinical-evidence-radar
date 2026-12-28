@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T11:40:17Z",
+ "updated_at": "2026-12-28T12:40:15Z",
  "items": {
+  "ce4d73667380": {
+   "title": "IM Cannabis Announces Space Defense Innovations Signs Letter of Intent for Industrial and Commercial Cooperation in Electronic Fuzes in Poland",
+   "title_zh": "IM Cannabis 宣布 Space Defense Innovations 就波兰电子引信工业与商业合作签署意向书",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-28T12:32:00Z",
+   "first_seen_at": "2026-12-28T12:40:15Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/im-cannabis-announces-space-defense-innovations-signs-letter-of-intent-for-industrial-and-commercial-cooperation-in-electronic-fuzes-in-poland-302975277.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce850632eacd": {
    "title": "Micropos Medical: Positive clinical experiences with Raypilot highlighted in Italian media",
    "title_zh": "Micropos Medical：Raypilot 的初步积极临床经验获意大利媒体报道",

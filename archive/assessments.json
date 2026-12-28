@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T11:40:29Z",
+"updated_at": "2026-12-28T12:40:26Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -48020,6 +48020,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T11:40:29Z"
+}
+},
+"ce4d73667380": {
+"hash": "56c8235c77699bea",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "IM Cannabis 宣布 Space Defense Innovations 就波兰电子引信工业与商业合作签署意向书",
+"summary_zh": "这是一则企业新闻稿（PR Newswire Health 转载），内容是 IM Cannabis 宣布其关联的 Space Defense Innovations 就波兰电子引信（electronic fuzes）领域的工业与商业合作签署意向书（Letter of Intent）。该条目属于公司商业/产业合作公告，与临床研究、疗效评价或诊疗指南推荐无关。摘要字段仅含“PRNewswire”，无任何研究设计、样本、结局或监管批准信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有企业公告标题与意向书性质描述，摘要正文缺失（仅“PRNewswire”），没有任何可判断的结果、临床终点或监管结论；意向书本身也非正式协议或疗效结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "内容为药企/产业商业合作公告，不涉及临床研究设计、人群、干预效果或安全性数据，对临床实践与指南无循证贡献；按锚点归为信息不足（0-24）。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "既无原始试验数据，也无监管批准或系统评价信息，不构成相对于现有标准治疗或既往证据的任何新增循证医学证据。",
+"key_points": [
+"这是一则企业新闻稿转载，核心事件为在波兰签署电子引信领域工业与商业合作意向书。",
+"不包含临床研究、疗效/安全性结果、样本量或监管决定信息。",
+"属于商业/产业资讯线索，不能作为处方或诊疗决策依据。"
+],
+"limitations": [
+"摘要字段仅含“PRNewswire”，无正文内容，无法核实合作范围、金额或时间表。",
+"意向书（LOI）不具约束力，不等同于最终协议、产品获批或临床获益。",
+"与临床证据链无关，无法用于循证评估或指南比较。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计、方法或数据来源，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结局数据或统计结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "内容为商业合作公告，不涉及任何临床终点或患者结局，对临床实践影响为零。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "无原始数据或监管信息，相较既有证据无任何增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及特定患者人群、适应证或医疗场景，适用性无从判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性/不良反应数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T12:40:26Z"
 }
 }
 }
