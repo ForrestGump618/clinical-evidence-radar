@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T18:11:10Z",
+"updated_at": "2026-12-28T19:11:02Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -50027,6 +50027,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T18:11:10Z"
+}
+},
+"ced09d591c96": {
+"hash": "36ef676fda921a31",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "二甲双胍治疗脆性X综合征的随机对照试验",
+"summary_zh": "美国加州大学戴维斯分校开展的II/III期双盲安慰剂对照试验，纳入125例6-25岁脆性X综合征个体，疗程4个月。两个主要终点（表达性语言取样叙事与对话的“不同词数”变化）均未达统计显著：叙事NDW净差3.83（p=0.248），对话NDW净差2.83（p=0.461）。安全性/耐受性及肥胖食欲等次要结果在注册摘要中未见报告。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点方向与p值明确且一致为阴性，可以判断该试验未显示二甲双胍改善语言缺陷的疗效；但未提供效应量置信区间及安全性结果。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "双盲随机安慰剂对照设计、样本量在罕见病领域尚可（n=125），可对既有假设提供有价值的阴性证据，但仅来自注册结果摘要、缺少全文与置信区间，且疗程仅4个月，不足以判断对行为/肥胖等次要结局的作用。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对于既往仅基于动物模型（FMR1敲除小鼠）与小型开放试验的二甲双胍用于脆性X的推测性证据，该随机对照试验提供了首个较大规模的对照性人体结果，属新增证据（阴性方向）。",
+"key_points": [
+"双盲安慰剂对照，n=125，年龄6-25岁，疗程4个月",
+"两项表达性语言主要终点均未达显著（p=0.248；p=0.461）",
+"注册摘要未报告置信区间、安全性及行为/体重等次要结局"
+],
+"limitations": [
+"仅有ClinicalTrials.gov注册结果，未见同行评议全文，不能据此评估细节偏倚风险",
+"未报告效应量置信区间，无法判断阴性结果是“无效”还是精度不足",
+"疗程4个月对语言发育类结局偏短，安全性/耐受性数据在此材料中缺失"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "双盲随机安慰剂对照、样本量可接受，但仅见注册摘要，随机化/盲法实施与缺失数据处理细节不明。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "两项主要终点一致为阴性，但无置信区间与完整统计报告，确定性受限。"
+},
+"clinical_impact": {
+"score": 38.0,
+"reason": "阴性结果提示不应用于语言缺陷的适应症外推，主要作用是抑制不成熟实践而非改变治疗。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "填补了二甲双胍在脆性X人群中的RCT证据空白，方向为阴性。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "6-25岁、4个月疗程与多数临床关注的长期行为/认知改善场景存在差距。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "二甲双胍本身安全性成熟，但本试验未见获益且注册摘要未列出不良事件数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T19:11:02Z"
+}
+},
+"ced06d848839": {
+"hash": "76542474e7ceb652",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Survodutide（BI 456906）用于无糖尿病的超重/肥胖成人的III期减重试验",
+"summary_zh": "勃林格殷格翰III期随机双盲安慰剂对照试验，纳入726例无2型糖尿病的超重/肥胖成人，每周皮下注射约76周。治疗-方案估计量下体重变化为-12.21%（3.6 mg）与-12.97%（6.0 mg），安慰剂-5.43%，净差分别为-6.78%与-7.54%（均p<0.0001）；≥5%减重达成率175/174例 vs 112例，OR约3.0。疗效估计量下体重降幅更高（-15.32%/-16.55% vs -3.16%）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点、双估计量、效应量与95%CI、p值均完整且高度一致显著，结果方向清晰。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "III期、n=726、双盲安慰剂对照、同时采用治疗方案与疗效两种估计量、含≥5%应答者硬指标，属较强新证据；但该领域已有司美格鲁肽/替尔泊肽等高效药物，且缺少头对头比较与不良事件数据，故未达改变标准的级别。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为survodutide（GLP-1/胰高血糖素双受体激动剂）首个大规模III期减重结果，新增同类别药物的疗效-安全性证据，但仍需完整发表与主动对照比较来定位其增量价值。",
+"key_points": [
+"III期双盲安慰剂对照，n=726，76周，无2型糖尿病成人",
+"体重降幅：-12.21%/-12.97% vs -5.43%（净差-6.78%/-7.54%，p<0.0001）",
+"≥5%减重：175/174 vs 112例，OR 3.08/2.96，含95%CI"
+],
+"limitations": [
+"仅注册结果摘要，未见同行评议全文，不良事件/停药率数据缺失",
+"无与已上市高效减重药物（如司美格鲁肽、替尔泊肽）的头对头比较",
+"排除2型糖尿病患者，结果不能外推至糖尿病人群"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "III期随机双盲安慰剂对照、样本量大、明确区分治疗方案与疗效估计量，方法学表述规范；细节与偏倚风险待全文核验。"
+},
+"certainty_of_evidence": {
+"score": 85.0,
+"reason": "两种估计量、多个剂量与应答者分析结果高度一致，效应显著且置信区间远离零。"
+},
+"clinical_impact": {
+"score": 76.0,
+"reason": "为肥胖药物治疗增加新选择，减重幅度在同类中处于有临床意义范围；但定位取决于安全性与头对头数据。"
+},
+"incremental_value": {
+"score": 64.0,
+"reason": "提供了新的GLP-1/胰高血糖素双激动剂III期证据，但在已有高效药物的背景下属“再加一种”的增量。"
+},
+"applicability": {
+"score": 74.0,
+"reason": "人群为BMI≥30或≥27伴合并症且饮食干预失败的无糖尿病成人，与减重药物目标人群接近。"
+},
+"benefit_risk": {
+"score": 68.0,
+"reason": "减重获益明确，但本材料未提供胃肠道不良事件、停药与胆囊/胰腺等风险数据，需完整安全性报告补足。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T19:11:02Z"
+}
+},
+"ceb55fdc3872": {
+"hash": "1e502c45e2f559b2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BOXR1030（CAR-GPC3 T细胞）治疗晚期GPC3阳性实体瘤的I/II期试验",
+"summary_zh": "Sotio Biotech开展的首次人体、开放标签I/II期剂量递增研究，纳入9例晚期GPC3阳性实体瘤（肝细胞癌、肺鳞癌、Merkel细胞癌、黏液样/圆细胞脂肪肉瘤）。DLT在0.3×10^6与0.9×10^6 cells/kg为0例，在2.7×10^6 cells/kg与200×10^6细胞各1例。研究显示为Terminated，MTD与RP2D均报告为NA，未见疗效结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅极少数受试者的DLT计数，MTD/RP2D未确定（NA），研究提前终止且无疗效或完整安全性数据，结论无法明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "首次人体、n=9、研究终止、无MTD/RP2D、无疗效终点结果，属早期探索性信息，不能支持任何临床实践或疗效判断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "仅提供了该CAR-GPC3候选产品在少数受试者中的DLT计数线索，不足以构成可引用的人体证据，也不改变该领域的既有循证格局。",
+"key_points": [
+"首次人体I/II期开放标签剂量递增，n=9，已终止",
+"DLT：0.3×10^6与0.9×10^6 cells/kg各0例，2.7×10^6 cells/kg与200×10^6细胞各1例",
+"MTD与RP2D均报告为NA，无疗效数据"
+],
+"limitations": [
+"研究提前终止，样本仅9例，无法评估安全性与量效关系",
+"注册结果无疗效终点、无完整不良事件或CRS/ICANS发生率明细",
+"仅注册摘要信息，无同行评议发表，不能作为治疗选择依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 28.0,
+"reason": "首次人体开放标签剂量递增、n=9；终止导致剂量探索不完整，无法评估偏倚控制与剂量选择逻辑。"
+},
+"certainty_of_evidence": {
+"score": 18.0,
+"reason": "MTD/RP2D为NA、无疗效数据，仅有4个剂量组DLT计数，无法形成确定结论。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "当前信息不支持任何临床决策改变。"
+},
+"incremental_value": {
+"score": 22.0,
+"reason": "为早期候选产品的零星人体安全线索，增量价值有限。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "受试者极少且为多瘤种混合，无法界定适用人群。"
+},
+"benefit_risk": {
+"score": 20.0,
+"reason": "高剂量出现DLT且研究终止，疗效未证实，无法权衡获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T19:11:02Z"
+}
+},
+"ceaed679e6b8": {
+"hash": "c9e589466fd0951d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "单片复方制剂（Polypill）策略用于射血分数降低的心力衰竭",
+"summary_zh": "德州大学西南医学中心单中心实用性随机II期试验，纳入212例低社会经济水平、族裔多样化的HFrEF患者，比较含三种经证实可降低致残/致死药物的每日一次单片复方制剂与强化常规治疗。6个月心脏MRI测得LVEF为40.4 vs 37.1，平均差3.3（95%CI 0.2-6.4，p=0.039）。研究主要定位为可行性与有效性探索。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点达统计学显著但效应量小、置信区间下限紧贴无效界（0.2），且为替代终点、单中心，结论明确度受限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "随机设计、n=212、采用心脏MRI测量LVEF，为药物依从性/可及性策略提供了新的随机化证据；但为单中心II期、替代终点、效应量小且未报告住院/死亡等硬结局，尚不足以改变指南。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "新增了以单片复方制剂提升HFrEF循证药物利用度的策略性随机证据，属对既有“药物有效但使用不足”证据链的增量补充，而非新药疗效证据。",
+"key_points": [
+"单中心实用性随机II期，n=212，低收入/族裔多样化HFrEF人群",
+"6个月LVEF 40.4 vs 37.1，差值3.3（95%CI 0.2-6.4，p=0.039）",
+"定位为可行性与有效性探索，未报告硬终点"
+],
+"limitations": [
+"单中心、II期探索性，样本量与随访（6个月）不足以评估临床硬结局",
+"主要终点为LVEF替代指标，与症状、住院和死亡率的相关性有限",
+"置信区间上限与下限接近无效界，且仅注册结果摘要、无不良反应与依从性数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "随机对照、心脏MRI测LVEF较客观，但单中心、II期、实用性设计且缺少盲法与缺失数据细节（仅注册摘要）。"
+},
+"certainty_of_evidence": {
+"score": 52.0,
+"reason": "p=0.039但95%CI下限0.2，效应小且临界，单次单中心结果需重复验证。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若能在更大范围提升循证药物使用率，可能有公共卫生价值；但目前幅度的LVEF改善临床意义有限。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "为“复方制剂提高HFrEF治疗可及性”提供了新的随机化证据，属策略层面的增量。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "直接针对低收入、族裔多样化的HFrEF人群，与用药不足的高风险群体契合；单中心外推性待验证。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "简化给药有望提升依从性，但固定复方限制了剂量个体化，本材料未提供安全性数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T19:11:02Z"
 }
 }
 }

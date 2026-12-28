@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T18:10:19Z",
+ "updated_at": "2026-12-28T19:10:17Z",
  "items": {
   "ce97c7c0af8c": {
    "title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
@@ -420,7 +420,7 @@
   },
   "ced09d591c96": {
    "title": "A Trial of Metformin in Individuals With Fragile X Syndrome",
-   "title_zh": "",
+   "title_zh": "二甲双胍治疗脆性X综合征的随机对照试验",
    "item_type": "trial",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -430,13 +430,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT03479476",
-   "evidence_value_score": 72,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 58,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ced06d848839": {
    "title": "A Study to Test Whether Survodutide (BI 456906) Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
-   "title_zh": "",
+   "title_zh": "Survodutide（BI 456906）用于无糖尿病的超重/肥胖成人的III期减重试验",
    "item_type": "trial",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -446,9 +446,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06066515",
-   "evidence_value_score": 68,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 78,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "cecad49b12cd": {
    "title": "Sacituzumab Tirumotecan (MK-2870) Plus Pembrolizumab Versus TPC in TNBC Who Did Not Achieve pCR (MK-2870-012)",
@@ -500,7 +500,7 @@
   },
   "ceb55fdc3872": {
    "title": "BOXR1030 T Cells in Subjects With Advanced GPC3-Positive Solid Tumors",
-   "title_zh": "",
+   "title_zh": "BOXR1030（CAR-GPC3 T细胞）治疗晚期GPC3阳性实体瘤的I/II期试验",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -510,13 +510,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05120271",
-   "evidence_value_score": 58,
-   "clarity_level": "moderate",
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ceaed679e6b8": {
    "title": "Polypill Strategy for Heart Failure With Reduced Ejection Fraction",
-   "title_zh": "",
+   "title_zh": "单片复方制剂（Polypill）策略用于射血分数降低的心力衰竭",
    "item_type": "trial",
    "specialty_id": "cardiology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -526,9 +526,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04633005",
-   "evidence_value_score": 62,
-   "clarity_level": "clear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 60,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
   },
   "cea8d98da23e": {
    "title": "A Follow-up Study to Test Long-term Treatment With Nerandomilast in People With Pulmonary Fibrosis Who Took Part in a Previous Study With Nerandomilast",

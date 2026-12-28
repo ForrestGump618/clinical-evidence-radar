@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T18:10:19Z",
+ "updated_at": "2026-12-28T19:10:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T18:10:19Z",
+   "generated_at": "2026-12-28T19:10:17Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 52 条；从当前候选池保留的 52 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 52,
@@ -23,34 +23,17 @@
     "groups": 3,
     "events": 0,
     "sources_total": 110,
-    "sources_ok": 72
+    "sources_ok": 69
    },
    "sections": [
     {
      "name": "关键临床试验",
      "items": [
       {
-       "id": "ced09d591c96",
-       "title": "A Trial of Metformin in Individuals With Fragile X Syndrome",
-       "original_title": "A Trial of Metformin in Individuals With Fragile X Syndrome",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
-       "url": "https://clinicaltrials.gov/study/NCT03479476",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced09d591c96",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced09d591c96.html",
-       "source_name": "ClinicalTrials.gov · 近期结果",
-       "venue": "ClinicalTrials.gov",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "关键临床试验",
-       "type": "trial",
-       "score": 82.0,
-       "score_label": "高证据价值 · 规则预评",
-       "tags": []
-      },
-      {
        "id": "ced06d848839",
-       "title": "A Study to Test Whether Survodutide (BI 456906) Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
+       "title": "Survodutide（BI 456906）用于无糖尿病的超重/肥胖成人的III期减重试验",
        "original_title": "A Study to Test Whether Survodutide (BI 456906) Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+       "summary": "勃林格殷格翰III期随机双盲安慰剂对照试验，纳入726例无2型糖尿病的超重/肥胖成人，每周皮下注射约76周。治疗-方案估计量下体重变化为-12.21%（3.6 mg）与-12.97%（6.0 mg），安慰剂-5.43%，净差分别为-6.78%与-7.54%（均p<0.0001）；≥5%减重达成率175/174例 vs 112例，OR约3.0。疗效估计量下体重降幅更高（-15.32%/-16.55% vs -3.16%）。",
        "url": "https://clinicaltrials.gov/study/NCT06066515",
        "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced06d848839",
        "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced06d848839.html",
@@ -59,8 +42,8 @@
        "published_at": "2026-12-28T00:00:00Z",
        "group": "关键临床试验",
        "type": "trial",
-       "score": 73.0,
-       "score_label": "中等证据价值 · 规则预评",
+       "score": 89.5,
+       "score_label": "高证据价值",
        "tags": []
       },
       {
@@ -94,6 +77,23 @@
        "group": "关键临床试验",
        "type": "trial",
        "score": 68.5,
+       "score_label": "中等证据价值",
+       "tags": []
+      },
+      {
+       "id": "ceaed679e6b8",
+       "title": "单片复方制剂（Polypill）策略用于射血分数降低的心力衰竭",
+       "original_title": "Polypill Strategy for Heart Failure With Reduced Ejection Fraction",
+       "summary": "德州大学西南医学中心单中心实用性随机II期试验，纳入212例低社会经济水平、族裔多样化的HFrEF患者，比较含三种经证实可降低致残/致死药物的每日一次单片复方制剂与强化常规治疗。6个月心脏MRI测得LVEF为40.4 vs 37.1，平均差3.3（95%CI 0.2-6.4，p=0.039）。研究主要定位为可行性与有效性探索。",
+       "url": "https://clinicaltrials.gov/study/NCT04633005",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceaed679e6b8",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceaed679e6b8.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 66.5,
        "score_label": "中等证据价值",
        "tags": []
       }
@@ -1352,9 +1352,9 @@
    },
    {
     "id": "ced09d591c96",
-    "title": "A Trial of Metformin in Individuals With Fragile X Syndrome",
+    "title": "二甲双胍治疗脆性X综合征的随机对照试验",
     "original_title": "A Trial of Metformin in Individuals With Fragile X Syndrome",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "美国加州大学戴维斯分校开展的II/III期双盲安慰剂对照试验，纳入125例6-25岁脆性X综合征个体，疗程4个月。两个主要终点（表达性语言取样叙事与对话的“不同词数”变化）均未达统计显著：叙事NDW净差3.83（p=0.248），对话NDW净差2.83（p=0.461）。安全性/耐受性及肥胖食欲等次要结果在注册摘要中未见报告。",
     "url": "https://clinicaltrials.gov/study/NCT03479476",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced09d591c96",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced09d591c96.html",
@@ -1363,15 +1363,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 82.0,
-    "score_label": "高证据价值 · 规则预评",
+    "score": 64.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "ced06d848839",
-    "title": "A Study to Test Whether Survodutide (BI 456906) Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
+    "title": "Survodutide（BI 456906）用于无糖尿病的超重/肥胖成人的III期减重试验",
     "original_title": "A Study to Test Whether Survodutide (BI 456906) Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "勃林格殷格翰III期随机双盲安慰剂对照试验，纳入726例无2型糖尿病的超重/肥胖成人，每周皮下注射约76周。治疗-方案估计量下体重变化为-12.21%（3.6 mg）与-12.97%（6.0 mg），安慰剂-5.43%，净差分别为-6.78%与-7.54%（均p<0.0001）；≥5%减重达成率175/174例 vs 112例，OR约3.0。疗效估计量下体重降幅更高（-15.32%/-16.55% vs -3.16%）。",
     "url": "https://clinicaltrials.gov/study/NCT06066515",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced06d848839",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced06d848839.html",
@@ -1380,8 +1380,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 73.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 89.5,
+    "score_label": "高证据价值",
     "tags": []
    },
    {
@@ -1437,9 +1437,9 @@
    },
    {
     "id": "ceb55fdc3872",
-    "title": "BOXR1030 T Cells in Subjects With Advanced GPC3-Positive Solid Tumors",
+    "title": "BOXR1030（CAR-GPC3 T细胞）治疗晚期GPC3阳性实体瘤的I/II期试验",
     "original_title": "BOXR1030 T Cells in Subjects With Advanced GPC3-Positive Solid Tumors",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "Sotio Biotech开展的首次人体、开放标签I/II期剂量递增研究，纳入9例晚期GPC3阳性实体瘤（肝细胞癌、肺鳞癌、Merkel细胞癌、黏液样/圆细胞脂肪肉瘤）。DLT在0.3×10^6与0.9×10^6 cells/kg为0例，在2.7×10^6 cells/kg与200×10^6细胞各1例。研究显示为Terminated，MTD与RP2D均报告为NA，未见疗效结果。",
     "url": "https://clinicaltrials.gov/study/NCT05120271",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb55fdc3872",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb55fdc3872.html",
@@ -1448,15 +1448,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 63.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 14.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "ceaed679e6b8",
-    "title": "Polypill Strategy for Heart Failure With Reduced Ejection Fraction",
+    "title": "单片复方制剂（Polypill）策略用于射血分数降低的心力衰竭",
     "original_title": "Polypill Strategy for Heart Failure With Reduced Ejection Fraction",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "德州大学西南医学中心单中心实用性随机II期试验，纳入212例低社会经济水平、族裔多样化的HFrEF患者，比较含三种经证实可降低致残/致死药物的每日一次单片复方制剂与强化常规治疗。6个月心脏MRI测得LVEF为40.4 vs 37.1，平均差3.3（95%CI 0.2-6.4，p=0.039）。研究主要定位为可行性与有效性探索。",
     "url": "https://clinicaltrials.gov/study/NCT04633005",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceaed679e6b8",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceaed679e6b8.html",
@@ -1465,8 +1465,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 66.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
