@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T12:40:26Z",
+"updated_at": "2026-12-28T13:34:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -48075,6 +48075,666 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T12:40:26Z"
+}
+},
+"ce97b158c437": {
+"hash": "c34bbc3651cbc2ad",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CSJ117 对 COPD 患者症状、药效学及安全性影响的研究",
+"summary_zh": "诺华开展的 II 期随机、双盲、安慰剂对照研究，评估 CSJ117 两个剂量（4 mg、8 mg）在 COPD 患者中的疗效、PD/PK 与安全性，计划样本约 37 例，试验已终止。登记结果显示第 12 周 E-RS 评分较基线变化：8 mg 组 -2.7、4 mg 组 -1.1、安慰剂组 -0.1，未提供置信区间、P 值或统计分析结果。因样本量小且试验提前终止，无法据此判断疗效。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有各组点估计值，缺少组间比较、置信区间和 P 值，且试验标注为 Terminated（终止原因未说明），无法判定结果方向是否具有统计学与临床意义。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "II 期、小样本（n=37）且提前终止的探索性研究，结果仅以无推断统计的数值罗列，只能作为剂量-效应方向的初步线索，不足以支撑疗效结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "CSJ117（抗 TSLP）在 COPD 中的临床证据本就有限，该登记结果提供了初步数值信号，但由于试验终止、无统计分析，无法确认其是否构成相对于既往证据的有效增量。",
+"key_points": [
+"II 期随机双盲安慰剂对照，计划 37 例，试验状态为已终止",
+"第 12 周 E-RS 较基线变化的数值趋势：8 mg 组降幅最大（-2.7），4 mg 组（-1.1），安慰剂组（-0.1）",
+"登记页未提供任何组间统计检验、置信区间或不良事件汇总"
+],
+"limitations": [
+"缺少 P 值、置信区间与统计分析方法，无法判断差异是否显著",
+"试验提前终止且样本极小，存在把握度不足与选择偏倚风险",
+"仅基于 ClinicalTrials.gov 登记结果，未见同行评议全文，安全性数据不完整"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "设计为随机双盲安慰剂对照三臂试验，但样本仅 37 例且提前终止，登记结果未提供统计分析。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "无置信区间、无 P 值、无分析计划说明，疗效确定性很低。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "仅为早期症状终点数值，远不足以改变 COPD 治疗实践。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为抗 TSLP 通路在 COPD 中的剂量探索提供有限线索，但结论方向未确立。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "人群为 COPD 患者，但样本小且试验终止，外推性受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "登记信息未报道安全性/不良事件数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:32:55Z"
+}
+},
+"ce965f64692b": {
+"hash": "07612c0c663b737d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MCLENA-1：来那度胺用于遗忘型轻度认知障碍（MCI）患者的临床试验",
+"summary_zh": "圣约瑟夫医院（凤凰城）开展的 II 期随机、双盲、安慰剂对照研究，以来那度胺 10 mg 干预以调节系统性及中枢炎症，样本仅 15 例。登记结果列出 ADAS-Cog14、ADCS-ADL、CDR-SOB 的多次测量值，但未标注各数值对应时间点，也未作统计比较。作者在登记信息中自述样本量过小，无法外推疗效结论。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "结果数值按组重复出现但未标注时间点与随访阶段，且完全没有组间比较、效应量与统计学检验，无法判断组间差异是否真实存在。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "II 期探索性研究、n=15、测量时点未标注、无统计分析、终点为认知量表的变化；补充材料亦承认样本量不足以外推疗效，属信息不足且高度探索性。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "来那度胺用于 AD 相关炎症属早期假说验证，该登记结果虽为随机对照，但样本与报告质量不足以构成可靠的疗效证据增量。",
+"key_points": [
+"II 期随机双盲安慰剂对照，n=15，干预为来那度胺 10 mg",
+"登记列出 ADAS-Cog14、ADCS-ADL、CDR-SOB 数值，但未标注时间点，缺乏统计比较",
+"研究方自述小样本限制疗效外推"
+],
+"limitations": [
+"样本量仅 15 例，统计效能极低，易受偶然性影响",
+"结局测量时点与随访阶段未在结果中标注，数据可解释性差",
+"干预剂量描述（10 mg 与 10 mg/kg 混用）不一致，且登记信息无安全性数据，未见同行评议全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "随机安慰剂对照设计本身可取，但 n=15、结果无时间点标注、无统计分析，方法学报告质量很低。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "无置信区间与检验，数值无法解释为疗效证据。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "极早期探索性数据，对 MCI 临床实践无影响。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "提出以免疫调节干预 AD 炎症的假说，仅有初步信号价值。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "15 例遗忘型 MCI 人群，代表性与外推性很差。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "登记结果未报告不良反应与安全性指标，无法评估来那度胺的风险侧。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:32:55Z"
+}
+},
+"ce6517bcb1dd": {
+"hash": "96588198e879cba3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "RBT-1 降低体外循环心脏手术患者术后并发症风险的研究",
+"summary_zh": "III 期随机、双盲、安慰剂对照试验（n=454），评估 RBT-1 对体外循环心脏手术后并发症的影响。主要终点为死亡、需透析的 AKI、30 天心肺再入院与 ICU 天数的层级复合终点；结果显示 win ratio 0.87（95% CI 0.66–1.15，P=0.33），未达统计学显著。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要复合终点给出明确的效应量、95% 置信区间与 P 值，方向为中性（未优于安慰剂），主要结论明确。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "该研究为 III 期、大样本、双盲 RCT，采用预设的层级复合终点与 win ratio 分析，方法学可靠；但结果为主要终点未达到，属验证性阴性结果，可阻止无效干预推广，但不会改变现行围术期管理。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对 RBT-1 在心脏手术领域的首个 III 期随机对照报告，提供了该干预对术后并发症无效的高质量证据，构成新的临床证据。",
+"key_points": [
+"III 期、n=454、双盲安慰剂对照，人群为体外循环心脏手术患者",
+"主要层级复合终点 win ratio 0.87（95% CI 0.66–1.15，P=0.33），未达显著",
+"为阴性验证性结果，支持不将 RBT-1 作为常规干预"
+],
+"limitations": [
+"登记结果仅给出主要终点，组间各单项结局与安全性数据未完整呈现",
+"win ratio 作为主要终点，其临床可解释性对非专业读者存在门槛",
+"仅基于 ClinicalTrials.gov 登记信息，未见同行评议全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 75.0,
+"reason": "III 期随机双盲安慰剂对照、n=454，采用预设层级复合终点与 win ratio 并报告 CI 与 P 值。"
+},
+"certainty_of_evidence": {
+"score": 70.0,
+"reason": "置信区间跨越 1 且 P=0.33，中性结论明确，主要终点确定性强。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "阴性结果可阻止潜在无效干预的推广，但不改变现有围术期实践。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "对该适应证是首个 III 期 RCT 证据，直接填补 RBT-1 疗效证据空白。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "人群为接受体外循环的心脏手术患者，覆盖范围广、临床场景常见。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "疗效侧无获益信号；登记信息未详列安全性数据，故获益风险仍待全文核对。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:32:55Z"
+}
+},
+"ce5d025ed971": {
+"hash": "21813f547d0a6656",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "二甲双胍用于射血分数保留型心衰（HFpEF）老年患者的研究（Met-PEF）",
+"summary_zh": "Wake Forest 大学开展的 II 期随机、双盲、安慰剂对照试验（n=86），给予二甲双胍 1500 mg/日共 20 周，观察体能、生活质量、肠道菌群多样性及系统性炎症。主要终点峰值 VO2 的组间差异：二甲双胍组 +0.4、安慰剂组 -0.1 ml/kg/min，P=0.29，未达显著。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点报告了各组均值与置信区间及 P 值（P=0.29），明确为中性结果，即二甲双胍未显著改善峰值 VO2。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "II 期、单一人群、样本 86 例的随机双盲对照，主要终点为客观运动能力指标，方法学尚可但效能有限；阴性结果对小样本探索性假设有否定价值，但不足以确立该药在 HFpEF 中的最终结论。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "此前二甲双胍在 HFpEF 的运动能力获益证据有限且不一致，本 RCT 提供了主要终点无效的随机对照数据，为现有证据流新增信息。",
+"key_points": [
+"II 期随机双盲安慰剂对照，n=86 老年 HFpEF 患者，20 周，二甲双胍 1500 mg/日",
+"峰值 VO2 组间差异未达统计学显著（P=0.29）",
+"阴性结果不支持以二甲双胍改善该人群运动能力"
+],
+"limitations": [
+"II 期、单中心 86 例，统计效能有限，不能排除小效应",
+"本记录仅呈现主要终点，次要终点（微生态、炎症）及安全性数据未列出",
+"仅依据登记信息，未见同行评议全文与方法学细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "随机双盲安慰剂对照、20 周干预、使用 ANCOVA 分析客观主要终点，但为 II 期小样本设计。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "主要终点 P=0.29，中性结论明确，但样本量限制了对小效应的排除能力。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "阳性获益未获证实，属无效性信息，不改变 HFpEF 现有治疗。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为二甲双胍在 HFpEF 的既往不一致证据提供了一份随机对照的中性结果。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "人群为老年 HFpEF 患者，但 86 例单中心，代表性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "登记结果未报告不良事件与安全性数据，获益风险无法从本材料判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:32:55Z"
+}
+},
+"ce102c480b62": {
+"hash": "103bf7840af4f4ba",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "胍法辛治疗唐氏综合征儿童多动/冲动（HYPEbeGONE_DS，II期）",
+"summary_zh": "该II期随机对照试验拟评估胍法辛即释剂（GIR）治疗6–12岁唐氏综合征儿童多动/冲动与注意缺陷的疗效，主要终点为8周时家长评定的ABC-H分量表自基线变化。注册结果显示研究已因申办方提前终止，仅3例入组；结果栏仅报告胍法辛组ABC-H变化为-17.0，未见安慰剂组数值，也未见组间比较或统计学分析。作者/登记方说明因提前终止与数据有限，未进行正式统计分析。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅登记结果数值：单组-17.0，安慰剂组缺值、无组间比较与检验、无安全数据，无法判断疗效方向与幅度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "样本量3例、研究提前终止、无对照数据、无正式统计分析，属无法用于推断疗效的碎片信息；仅有研究问题（唐氏综合征儿童多动症状治疗）具备一定的临床需求价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "提前终止且无对照组数据与统计分析，不构成对唐氏综合征儿童多动/冲动治疗的有效性或安全性证据。",
+"key_points": [
+"II期随机对照设计，目标人群为6–12岁唐氏综合征伴多动/冲动儿童，主要终点为8周ABC-H变化。",
+"因申办方提前终止，仅入组3例；结果仅报告胍法辛组变化-17.0，无安慰剂组数据。",
+"登记方明确未进行正式统计分析，不能据此得出疗效或安全性结论。"
+],
+"limitations": [
+"纳入例数极少（n=3），无对照组结果与效应量估计。",
+"无统计学分析、无安全性数据报告。",
+"仅登记结果摘要，非同行评议完整报告。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 10.0,
+"reason": "原设计为随机、安慰剂对照II期试验，但提前终止、仅3例、无正式统计分析，方法学执行严重不足。"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "缺少对照数据、置信区间与假设检验，任何疗效结论都无法成立。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "目标人群（唐氏综合征儿童多动症状）确有未满足治疗需求，但当前数据不足以影响任何临床决策。"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "无对照与统计支撑，相对现有证据无实质增量。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "研究对象为6–12岁唐氏综合征儿童，适用人群明确但样本量过小，无法推及该人群。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "登记信息未报告不良事件或耐受性数据，获益/风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:34:03Z"
+}
+},
+"ce0883ea73e9": {
+"hash": "102d13b06746cce6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "TransCon TLR7/8激动剂联合TransCon IL-2 β/γ或 Pembrolizumab 用于可切除局部晚期头颈鳞癌新辅助治疗（II期）",
+"summary_zh": "该II期开放标签随机试验拟在III/IVA期可切除局部晚期头颈鳞癌中，比较术前给予TransCon TLR7/8激动剂联合帕博利珠单抗、或联合TransCon IL-2 β/γ，与帕博利珠单抗单药对照的疗效与安全性，主要终点为中心病理评估的主要病理缓解（MPR，残存侵袭性鳞癌≤10%）。注册信息显示研究已由申办方提前终止，主要终点数据未采集也未分析；共入组23例。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "研究提前终止，主要终点MPR未采集、未分析，结果栏为空，无任何可判读的疗效或安全性估计。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "仅登记信息且主要终点无数据，无法评价联合方案的新辅助活性与安全性；研究假设（新辅助免疫联合方案提高MPR）仅具概念探索价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "主要终点未采集与分析，无结果可比较，不产生任何新的循证证据。",
+"key_points": [
+"II期开放标签随机设计：两试验组为TransCon TLR7/8激动剂联合帕博利珠单抗/IL-2，对照为帕博利珠单抗单药，主要终点为MPR。",
+"研究由申办方提前终止，共23例入组，主要终点数据未采集与分析。",
+"无法判断新辅助联合方案的病理缓解率或安全性。"
+],
+"limitations": [
+"主要终点无任何数据，提前终止原因未说明。",
+"无安全性、耐受性结果可用。",
+"仅注册平台信息，非同行评议全文。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 8.0,
+"reason": "设计含安全性导入与随机II期对照，但研究提前终止、主要终点未采集分析，方法学目标未实现。"
+},
+"certainty_of_evidence": {
+"score": 5.0,
+"reason": "无任何主要或次要终点数据，证据确定性无从谈起。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果可用于判断是否会改变新辅助治疗实践。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无数据可比较，无法评估对现有新辅助免疫治疗证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未产出结果，无法评估该方案在可切除局部晚期头颈鳞癌人群的适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告安全性数据，获益/风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:34:03Z"
+}
+},
+"cef9d992de2b": {
+"hash": "53ac64319bdcf04c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MK-1406（CD388）用于流感预防的安全性与有效性研究（III期，MK-1406-005/CD388.SQ.3.06）",
+"summary_zh": "这是一项正在招募的III期试验，计划入组约10,000名因年龄、基础疾病或免疫功能低下而属于流感重症高风险人群的青少年与成人，评估单次给药MK-1406（CD388）对比安慰剂能否预防流感，并评价安全性与耐受性。登记背景指出推荐每年接种流感疫苗，但2004–2024年现实世界疫苗有效性在10%–60%波动、多数年份低于50%，免疫受损者低至约5%，据此提出未满足需求。当前登记信息未列出主要终点，也无任何结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有研究注册与设计说明，状态为招募中，未列主要终点条目、无结果数据，结论待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "信息仅为注册层面的设计与背景说明，无结果，不能作为有效或无效的证据；但大规模III期安慰剂对照设计一旦完成，具备潜在高证据价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "研究尚未产出数据，目前未新增循证证据；若最终报告阳性结果，可能为流感预防提供疫苗以外的新策略。",
+"key_points": [
+"III期、约10,000例、招募中的安慰剂对照设计，评估单次给药MK-1406预防流感。",
+"目标人群为因年龄、健康状况或免疫受损而有流感重症风险的青少年与成人。",
+"背景强调现有流感疫苗现实世界有效性偏低、免疫受损人群尤甚，提示预防手段的未满足需求。"
+],
+"limitations": [
+"登记信息未列出具体主要终点及随机化、盲法细节。",
+"无任何疗效或安全性结果，无法评价获益/风险。",
+"信息来源于ClinicalTrials.gov注册记录，非同行评议报告。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "大样本III期安慰剂对照设计本身方法学强度较高，但登记信息未提供随机化、盲法、终点定义与统计分析计划细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "没有疗效数据，无法判断是否会影响流感预防实践。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "若成功，单次给药的非疫苗预防策略可能补充疫苗有效性不足的缺口；但当前无数据支持该增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "目标人群为流感重症高风险者，与临床实践相关且规模大；但纳入标准与地域分布细节未披露。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性/耐受性数据，风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:34:03Z"
+}
+},
+"cef2f2b8a954": {
+"hash": "8f556597998cac9c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "EQUATE试验：达雷妥尤单抗-透明质酸酶联合方案加或不加硼替佐米治疗初治多发性骨髓瘤（III期）",
+"summary_zh": "该ECOG-ACRIN主持的III期随机试验在约1,450例初治多发性骨髓瘤（RISS I–II期）患者中，比较达雷妥尤单抗-透明质酸酶+硼替佐米+来那度胺+地塞米松（四药）与达雷妥尤单抗-透明质酸酶+来那度胺+地塞米松（三药）的疗效。研究假设是加入硼替佐米可更好缩小肿瘤或延缓复发。当前状态为招募中，未报告结果，注册信息也未列出主要终点条目。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅注册信息，招募中且无结果，主要终点未在登记条目中给出，结论待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "尚无结果数据，不能作为疗效或安全性证据；但作为大样本、协作组主导的III期随机对照研究，其潜在证据价值高。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "研究尚在进行，当前未新增证据；其结果可能对初治多发性骨髓瘤是否在D-Rd基础上常规加入硼替佐米提供直接随机对照证据。",
+"key_points": [
+"III期随机对照，计划入组约1,450例初治RISS I–II期多发性骨髓瘤患者。",
+"试验组为达雷妥尤单抗-透明质酸酶+硼替佐米+来那度胺+地塞米松，对照组为不含硼替佐米的三药方案。",
+"当前处于招募阶段，无结果及主要终点定义可见。"
+],
+"limitations": [
+"无任何结果数据，主要终点与统计假设未在登记信息中呈现。",
+"入组人群限定RISS I–II期，外推到高危或III期患者存在不确定性。",
+"仅ClinicalTrials.gov注册记录，非同行评议全文。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "由协作组主导的大样本III期随机对照设计，方法学潜力高；但登记信息未披露随机化分层、盲法与终点定义细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无疗效数据，无法判断对初治骨髓瘤一线方案选择的影响。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "问题（是否在抗CD38+来那度胺基础上加硼替佐米）具有临床相关性，若结果明确可提供增量证据；当前无数据支持。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "初治RISS I–II期多发性骨髓瘤为常见临床场景，适用性较广；但高危与III期人群不在入组范围。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告安全性数据，加入硼替佐米可能带来的毒性负担无法从本材料评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:34:03Z"
+}
+},
+"cef1ab8d5f49": {
+"hash": "956fc432bf338467",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "抗凝与抗血小板治疗对颅内动脉粥样硬化性狭窄的比较研究",
+"summary_zh": "这是一项由佛罗里达大学发起的III期随机试验（预计纳入1683例），在颅内动脉粥样硬化性狭窄合并卒中患者中比较替格瑞洛+阿司匹林、利伐沙班+阿司匹林、氯吡格雷+阿司匹林及危险因素管理。主要终点为1年内缺血性卒中、脑内出血或血管性死亡的复合事件，判断试验组是否优于氯吡格雷组。目前状态为活跃且未招募，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有ClinicalTrials.gov注册信息，未公布任何疗效或安全性结果，主要终点仅以文字概述（仅有标题、无具体结局定义），无法判断试验组是否优于氯吡格雷组。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "该登记仅有设计信息：III期、随机、大样本、硬终点合理，但无结果；登记状态不能作为疗效结论，因此对临床决策的证据贡献目前为零。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若完成后取得阳性结果，将补充SAMMPRIS及氯吡格雷/替格瑞洛类试验的证据，因为颅内动脉粥样硬化性狭窄强化抗栓的证据仍有限；也有可能与既往SSRI类抗凝、抗板试验的阴性结果一致，故目前尚不确定。",
+"key_points": [
+"III期随机试验，样本量1683，采用硬终点复合终点（缺血性卒中、脑内出血、血管性死亡）",
+"在三组抗栓方案之间进行头对头比较，同时配有危险因素管理组，有助于在控制背景治疗差异后独立评价抗栓效应",
+"目前无结果，仅为研究计划与设计信息"
+],
+"limitations": [
+"无任何结果数据，不能推断有效性和安全性",
+"以出血与缺血事件组成复合终点，最终解释取决于各成分的差异，而登记摘要未给出成分的定义细节",
+"登记信息来自ClinicalTrials.gov，未见完整同行评议文件"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "设计为III期随机、大样本、硬终点复合终点，但仅登记摘要没有随机化、盲法、剂量和数据监测委员会等信息可供进一步评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估疗效的确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断对颅内动脉粥样硬化性狭窄抗栓策略的实际影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "相对于氯吡格雷的既定证据，增量价值取决于未知结果。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群（颅内动脉粥样硬化性狭窄合并卒中）常见，但入排标准未见，适用人群的范围还不确定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无出血和缺血事件数据，获益与风险不能评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:34:31Z"
+}
+},
+"cef0adb4345f": {
+"hash": "bff75a22bc544d87",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AIRTIVITY研究：BI 1291583治疗支气管扩张症的III期试验",
+"summary_zh": "勃林格殷格翰开展的随机、双盲、安慰剂对照III期试验（计划纳入1926例12岁及以上支气管扩张症患者，患者有痰且有急性加重史），评估口服BI 1291583每日一次、最长18个月对急性加重的影响。主要比较两组急性加重次数，并监测安全性与症状日记。目前为活跃未招募，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册描述，主要终点仅以“比较急性加重次数”文字概述，没有统计分析细节和任何疗效数据，结果方向不明。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属于尚未产出结果的III期注册记录；虽然设计和样本量具有潜在高分证据的形态，但当前不具备可用的循证信息。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "支气管扩张症长期缺乏获批的、能够减少急性加重的抗炎治疗；如果该药取得阳性结果，将构成新增证据，但目前尚无数据，不能确认是否新增。",
+"key_points": [
+"随机、双盲、安慰剂对照、样本量大（1926例），对急性加重进行计数的主要终点设计合理",
+"其关键药物机制（二肽基肽酶1/组织蛋白酶C抑制剂）属于对支气管扩张症炎症通路的新干预方向",
+"纳入青少年（12–18岁）扩大了潜在适用人群"
+],
+"limitations": [
+"无结果数据，不能推断疗效与安全性",
+"登记的评估时长为最长18个月，关于每日一次用药的长期依从性和安全性信息尚未获得",
+"仅见注册摘要，未见同行评议的方法学全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 66.0,
+"reason": "随机双盲安慰剂对照、样本量充分，主要终点的选择符合领域共识；但登记中未提供急性加重的定义、统计假设与盲法维护的细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果，确定性不可评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断会改变支气管扩张症管理实践的程度。"
+},
+"incremental_value": {
+"score": null,
+"reason": "缺乏结果，无法判断相较于现有祛痰、抗感染和气道清除策略的增量价值。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "纳入有痰且既往有急性加重的成人与青少年患者，目标人群明确，但具体入排标准和地理分布未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "安全性数据未公布，无法评估获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:34:31Z"
+}
+},
+"cee72733b5b6": {
+"hash": "57fea1ee1c4d634d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "OCEAN(a)-PreEvent：Olpasiran降低脂蛋白(a)以预防首次主要心血管事件",
+"summary_zh": "Amgen开展的III期随机安慰剂对照试验（计划纳入11000例脂蛋白(a)升高且尚无主要心血管事件史的人群），评估siRNA药物olpasiran对冠心病死亡、心肌梗死或紧急冠脉血运重建复合终点的作用。目前正在招募，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，尚未招募完成，也无结果；现在无法判断olpasiran能否降低首次主要心血管事件。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 16,
+"evidence_value_reason_zh": "尚无结果，当前登记只能证明研究正在开展，不能提供疗效证据；且Lp(a)降低是否转化为临床获益，此前仍有争议。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "此前Lp(a)降低的结局试验证据（如针对高危ASCVD人群的研究）尚未确证临床获益，本研究转向一级预防人群，若为阳性，将构成对Lp(a)因果性与治疗价值的重要新证据；目前不能确认。",
+"key_points": [
+"一级预防人群（11000例），以CHD死亡、心肌梗死、紧急血运重建为复合主要终点",
+"靶点为脂蛋白(a)，属于减少既往ASCVD人群试验未能覆盖的一级预防领域的证据缺口",
+"目前仍在招募，无结果"
+],
+"limitations": [
+"无结果数据，无法判断Lp(a)降低是否带来临床结局获益",
+"登记中没有主要终点的统一定义、事件发生率的假设及随访时长等细节",
+"仅见注册信息，无同行评议报告"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 58.0,
+"reason": "随机、安慰剂对照、样本量大、采用硬终点；但登记未披露盲法、终点裁定与统计假设等关键方法学细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果，确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，尚未知是否会改变一级预防策略。"
+},
+"incremental_value": {
+"score": null,
+"reason": "增量价值取决于尚未获得的结局数据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "目标人群为Lp(a)升高且接受标准危险因素管理的一级预防人群，但Lp(a)阈值、年龄和地区分布没有详述。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "尚无安全性数据（如注射部位反应、肝酶及感染风险等），无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:34:31Z"
+}
+},
+"cecad49b12cd": {
+"hash": "3210fe4401b543f0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MK-2870-012：芦康沙妥珠单抗（MK-2870）联合帕博利珠单抗对比TPC治疗新辅助后未达pCR的三阴性乳腺癌",
+"summary_zh": "Merck开展的随机、开放标签III期试验（计划纳入1530例），在新辅助治疗后手术未达病理完全缓解（pCR）的三阴性乳腺癌患者中，比较芦康沙妥珠单抗（TROP2 ADC）联合帕博利珠单抗与医生选择治疗（帕博利珠单抗±卡培他滨）。主要终点为研究者评估的无浸润性疾病生存期（iDFS），假设联合组更优。目前正在招募，无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息与假设，没有iDFS或安全性结果，结论尚未确定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 17,
+"evidence_value_reason_zh": "这是尚未产出结果的III期注册记录；开放标签且由研究者评估iDFS，使其未来证据需要谨慎解读，但当前不提供任何可用证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新辅助后未达pCR的三阴性乳腺癌患者是高危人群，现有标准为辅助化疗或卡培他滨等；若该ADC联合方案在iDFS上占优，将新增治疗选择，但需等待结果。",
+"key_points": [
+"III期随机、开放标签、1530例，聚焦新辅助后未达pCR的高危三阴性乳腺癌人群",
+"主要终点为研究者评估的iDFS，非盲法评估可能带来偏倚风险",
+"TROP2抗体偶联药物联合免疫治疗对比当前标准辅助治疗，是值得关注的增量方向"
+],
+"limitations": [
+"无结果数据，疗效与安全性均未知",
+"开放标签且研究者评估主要终点，缺乏独立盲态判定会降低未来结论的可靠性",
+"帕博利珠单抗在未达pCR人群中的用法与TPC组成在不同地区可能存在实践差异，但登记未提供细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 52.0,
+"reason": "随机设计、样本量大、采用硬终点；但开放标签、主要终点由研究者评估且未见盲态独立评审说明，方法学严谨程度有限。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果，确定性不可评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断对辅助治疗路径的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "增量价值取决于尚未获得的iDFS数据。"
+},
+"applicability": {
+"score": 58.0,
+"reason": "目标人群是高危三阴性乳腺癌患者，人群界定清楚；但TPC的具体构成和地区可及性（如药物获批情况）没有详述。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "ADC与免疫治疗的毒性数据未公布，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:34:31Z"
 }
 }
 }
