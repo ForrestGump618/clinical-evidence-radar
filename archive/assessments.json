@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T19:11:02Z",
+"updated_at": "2026-12-28T20:40:47Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -50247,6 +50247,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T19:11:02Z"
+}
+},
+"cef72efe737a": {
+"hash": "4b1be096c222c99b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "青藏高原气候驱动的棘球绦虫感染风险的时空分析",
+"summary_zh": "该研究基于青藏高原东北部的棘球绦虫分布点数据，利用BIOMOD2平台进行生态位建模，预测当前及未来气候情景下的分布范围，并分析关键生境因子的影响。结果显示，降雨量和温度是主要驱动因子（月降水量100–120 mm、月均温差15.0–15.5 ℃区域分布最多），且未来潜在流行区将明显扩大；多房棘球绦虫（Em）呈多样化趋势，石渠棘球绦虫（Es）呈均质化趋势。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要已给出主要驱动因子与未来流行区扩张的方向性结论，但缺少模型性能指标（如AUC、TSS）、气候情景、分布点数量及验证方式，方向明确而量化细节不完整。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属于生态学相关性建模，可为区域监测与防控规划提供线索，但不是临床或干预性证据；摘要未报告模型验证与不确定性，且预测依赖气候情景假设，证据价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "对青藏高原区域防控规划属于增量信息，但对标准诊疗实践无直接新增证据；因缺少模型验证与外部验证，是否构成可靠新增证据仍不确定。",
+"key_points": [
+"降雨与温度是棘球绦虫分布与传播的主要驱动因子",
+"未来气候情景下潜在流行区预计明显扩大",
+"Em与Es在环境驱动下呈现不同的人群分布动态（多样化 vs 均质化）"
+],
+"limitations": [
+"摘要未报告模型验证指标、气候情景与分布点样本量",
+"基于分布点的关联性建模，存在采样偏倚，难以推断因果",
+"结论为区域生态预测，不能直接转化为个体化防控或诊疗措施"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "采用BIOMOD2多模型集成是生态位建模的常规做法，但摘要缺少验证指标、情景设定与数据清洗细节，方法透明度不足。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "预测结果依赖气候情景与分布点数据质量，未报告不确定性与外部验证，证据确定性有限。"
+},
+"clinical_impact": {
+"score": 28.0,
+"reason": "属生态流行病学预测，对临床诊疗几乎无直接影响，主要价值在公共卫生监测与防控规划。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "补充了青藏高原气候驱动因素与未来风险扩张的量化信息，但未提供干预效果的新证据。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "仅适用于青藏高原特定生态与气候背景，向其他流行区外推受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究未评估任何干预措施，获益/风险无法从材料判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T20:40:42Z"
+}
+},
+"ce83932b88c5": {
+"hash": "a3793dc44364a0fd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI标识的证据标签在眼科追踪随机研究中改变医生注意并提高与专家一致的选择",
+"summary_zh": "这项多中心、预注册的随机眼睛追踪研究中，74名皮肤科医生在“有AI标签”或“无AI标签”两种条件下完成两项皮肤肿瘤学文献筛选任务，两种条件下专家评定的证据质量评分完全相同。AI标签组对证据质量指示栏的注视次数更多（约为2.05倍）、停留更久，且与主要专家答案一致的选择得分更高（4.08 vs 3.36/6分）；注意力增加集中在证据栏而非AI徽章本身，自我报告的证据指标重要性无组间差异。由于AI徽章未提供任何额外信息（评分相同），且“AI含义”与“视觉显著性”同时改变，效应归因于界面元素而非AI框架本身。",
+"clarity_level": "clear",
+"clarity_reason_zh": "预注册随机设计、主要行为学与选择学结局、效应方向与量级均有报告，作者明确界定了因果归因的边界，结论表述清晰。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "提供了关于“AI标签如何影响医生证据检索行为”的随机对照证据，属于方法学/人体因素研究，不改变疾病治疗方案，但可指导临床决策支持界面设计与依赖监测。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "此前多以观察性或模拟研究描述AI标签与自动化偏倚，本研究以预注册多中心随机眼睛追踪方式提供量化行为学证据，属新增证据。",
+"key_points": [
+"AI标签使医生对证据质量指示栏的注视次数增加约2.05倍、与专家一致的选择从3.36升至4.08/6分",
+"AI徽章本身未提供额外信息（两组证据评分完全相同），效应来自界面元素与显著性的叠加",
+"作者强调：此类界面元素可重塑医生注意与选择，部署前需审计底层评分并监测依赖"
+],
+"limitations": [
+"样本为74名皮肤科医生、单专业单场景，外推性受限",
+"AI含义与视觉显著性同时改变，无法单独归因于‘AI框架’",
+"结局为文献选择与眼动指标，非患者结局或处方决策质量"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "预注册、多中心随机、条件间证据质量评分一致、采用眼动客观指标，设计较严谨；但样本量与单专科场景限制外推。"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "随机对照支持效应存在，但作者自述存在AI框架与视觉显著性混杂，机制归因不确定。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "影响临床决策支持工具与证据检索界面设计，而非直接治疗决策，属间接影响。"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "以随机眼睛追踪数据量化医生对AI标签的注意与选择变化，补足了既往观察性证据的不足。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "对象为皮肤肿瘤科文献筛选场景，向其他专科、真实电子病历环境及不同AI标签形式外推需验证。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "提示潜在获益（提高对证据栏的关注、提升与专家一致选择）与风险（注意力再定向、可能过度依赖AI标签），但未评估患者层面获益或危害。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T20:40:42Z"
+}
+},
+"ce17b0402ead": {
+"hash": "c86a80c09799f25e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "坦桑尼亚西部Buhigwe地区急性发热患者中的基孔肯雅与登革病毒感染",
+"summary_zh": "2025年5–7月在Buhigwe地区13家基层卫生机构对419例发热患者开展横断面调查，使用快速诊断试纸（RDT）检测CHIKV IgM/IgG及DENV NS1/IgM/IgG。结果显示，近期CHIKV感染标志阳性率为3.3%（14/419），急性DENV感染为17.4%（73/419，北部12.5%至南部22.1%），急性DENV感染与红眼症状显著相关（AOR=2.08，95% CI 1.05–4.11）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要患病率区间与一个症状学关联明确，但摘要被截断，缺少其他症状学预测因子、RDT品牌/性能、确诊试验与季节/既往暴露信息。",
+"evidence_value_level": "low",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "属于单地区单季横断面血清学调查，为当地虫媒病负担提供第一手线索，但方法学上仅依赖RDT、无分子学确认，且为探索性流行病学，不足以改变标准诊疗实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "补充了该地区急性发热人群中CHIKV/DENV本地流行率与临床提示线索，属此前缺如的本地流行病学新数据。",
+"key_points": [
+"419例发热患者中急性DENV感染17.4%（73例），近期CHIKV感染3.3%（14例）",
+"DENV感染呈地区差异（北部12.5%至南部22.1%）",
+"红眼与急性DENV感染独立相关（AOR 2.08）"
+],
+"limitations": [
+"仅用快速诊断试纸，缺乏PCR/ELISA确认，存在交叉反应与IgM长期持续导致误分类风险",
+"单地区、3个月单季、横断面设计，无法推断发病风险或因果关系",
+"摘要被截断，完整预测因子模型、试验性能与既往暴露信息缺失"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 48.0,
+"reason": "有结构化问卷与多变量logistic回归、13家机构抽样，但为横断面设计且仅依赖RDT，未报告检测性能与确认结果。"
+},
+"certainty_of_evidence": {
+"score": 42.0,
+"reason": "RDT存在交叉反应和IgM持续导致的假阳性风险，缺乏确认试验使患病率估计存在明显不确定性。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "提示当地临床医生在急性发热鉴别中需考虑DENV，可能影响诊断思路与监测，但不足以改变整体治疗方案。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "提供该地区先前被低估的CHIKV/DENV负担数据，属增量流行病学证据。"
+},
+"applicability": {
+"score": 42.0,
+"reason": "仅适用于坦桑尼亚西部Buhigwe地区及类似基层卫生场景，且为2025年单季数据。"
+},
+"benefit_risk": {
+"score": 52.0,
+"reason": "无干预措施，个体风险低；潜在获益为提高临床识别与监测敏感度，风险为RDT假阳性可能误导防控与资源分配。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T20:40:42Z"
+}
+},
+"ce04f8a8826c": {
+"hash": "6eeba74f1a9bed7c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "COVID-19大流行期间就医行为与隐藏的流感样疾病：多国参与式监测研究",
+"summary_zh": "研究利用覆盖六个欧洲国家的InfluenzaNet在线参与式监测平台，分析ILI患者的就医行为（线上线下、全科医生、护士、急诊、住院等）驱动因素及其在大流行前后的稳健性，并通过logistic回归（按年龄性别校正、修正抽样偏倚）估算包含未就医患者的年龄别ILI季节性罹患率。结果显示，合并症、症状持续时间、严重程度与自评病因在多数国家于大流行前后均为一致的就医行为驱动因素，而年龄、地理等因素在大流行期间出现国别特异性变化。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要方法和一致的驱动因素结论清楚，但摘要被截断，缺少具体效应估计、各国差异的数值及抽样偏倚修正的定量结果。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 54,
+"evidence_value_reason_zh": "为多国前瞻性参与式监测，可支持流感负担估计与疫苗接种规划的方法学改进，但为自选择在线队列、观察性设计，不能改变临床诊疗标准。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了大流行前后就医行为驱动因素稳健性及“未就医ILI”负担的多国量化证据，补充了传统哨点监测因未就医而低估流行负担的空白。",
+"key_points": [
+"六国InfluenzaNet参与式监测可用于估算包含未就医者的年龄别ILI罹患率",
+"合并症、症状时长/严重度与自评病因是跨国家、跨大流行前后一致的就医驱动因素",
+"年龄、地理等驱动因素在大流行期间呈国别特异性改变"
+],
+"limitations": [
+"在线参与式队列存在自选择与报告偏倚，虽经校正但残余混杂难以排除",
+"摘要被截断，缺少具体效应值、各国差异量化与模型验证细节",
+"为观察性监测数据，无法推断就医行为与疾病负担之间的因果关系"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "六国统一平台、按年龄性别校正与抽样偏倚修正的logistic模型设计较规范，但为志愿参与的在线队列，代表性有限。"
+},
+"certainty_of_evidence": {
+"score": 52.0,
+"reason": "大样本多国数据提高稳健性，但自选样与自报症状导致残余偏倚，摘要未提供效应量与不确定性。"
+},
+"clinical_impact": {
+"score": 42.0,
+"reason": "主要影响公共卫生监测与疫苗规划中的负担估算，对个体临床处置影响间接。"
+},
+"incremental_value": {
+"score": 56.0,
+"reason": "量化了未就医ILI造成的监测缺口及大流行对就医行为驱动因素的重塑，属对现有哨点监测证据的增量补充。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用于欧洲六国数字化参与式监测体系与疫苗接种决策情境，向其他卫生体系与低数字化人群外推受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究为观察性监测，未评估干预措施，获益/风险无法从材料判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T20:40:42Z"
+}
+},
+"ce93489b969c": {
+"hash": "1755f52cedf38168",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "靶向CTLA-4清除调节性T细胞增强IAP拮抗剂驱动的抗肿瘤免疫",
+"summary_zh": "该研究在小鼠膀胱癌模型中报告，SMAC模拟物（IAP拮抗剂）联合CTLA-4阻断可通过最大化肿瘤细胞死亡、增强抗原提呈、激活细胞毒性T细胞并清除Tregs而实现肿瘤治愈。摘要仅提供机制性描述，未给出样本量、对照设置或定量疗效数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要只有一句方向性结论（“cure mouse bladder cancer”），未提供肿瘤负荷/生存曲线、效应量、统计显著性或组间比较数据，无法判断疗效大小与可靠性。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属临床前小鼠模型机制研究，可提供联合治疗的免疫学机制假说，但缺乏样本量、对照设计与定量结果描述，距离人体证据尚有较大距离，不构成可改变临床实践的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供IAP拮抗剂与CTLA-4阻断协同、且涉及Treg清除的机制性增量线索，可能对联合免疫治疗策略研究有参考价值；但为动物模型、无临床或转化数据，尚不能认定为相对现有标准治疗的新增循证医学证据。",
+"key_points": [
+"在小鼠膀胱癌模型中，SMAC模拟物联合CTLA-4阻断被报告可实现肿瘤治愈。",
+"机制涉及肿瘤细胞死亡增加、抗原提呈增强、细胞毒性T细胞激活以及Tregs清除。",
+"属临床前机制探索，非人体疗效证据。"
+],
+"limitations": [
+"仅有单句摘要，缺失样本量、随机化/对照设置、统计方法与定量结果，无法评估方法学质量。",
+"动物模型结果（尤其“治愈”表述）外推至患者存在种属、免疫微环境与给药方案差异。",
+"未见安全性/毒性数据，联合方案的获益-风险无法评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "摘要未描述样本量、分组对照、盲法与统计方法，仅有结论性描述，方法学无法核实。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "临床前小鼠模型、单句摘要、无效应量与置信区间信息，证据确定性低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "无人体数据或转化终点，对当前临床决策与指南的直接影响极小。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "提出SMAC模拟物与CTLA-4阻断通过Treg清除协同的机制假说，对联合免疫治疗研究有增量线索价值。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "仅小鼠膀胱癌模型，跨物种与临床给药（剂量、时序、安全性）适用性未验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告毒性、免疫相关不良事件或安全性数据，获益风险比无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T20:40:47Z"
 }
 }
 }
