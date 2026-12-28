@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T13:50:16Z",
+ "updated_at": "2026-12-28T14:00:23Z",
  "items": {
+  "ce452484feb6": {
+   "title": "In HelloNation, Expert Chiropractors Dr. Craig Peterson & Dr. Nick Lehnert Outline the Safety of Routine Chiropractic Care",
+   "title_zh": "HelloNation 专家 Craig Peterson 与 Nick Lehnert 阐述常规脊椎指压治疗的安全性",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-28T13:54:00Z",
+   "first_seen_at": "2026-12-28T14:00:23Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/in-hellonation-expert-chiropractors-dr-craig-peterson--dr-nick-lehnert-outline-the-safety-of-routine-chiropractic-care-302973005.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce90ade0b445": {
+   "title": "In HelloNation, Chiropractic Expert Dr. Mitch Quill Details Prenatal Massage Safety During Pregnancy",
+   "title_zh": "HelloNation 脊椎指压专家 Mitch Quill 详解孕期产前按摩的安全性",
+   "item_type": "drug_news",
+   "specialty_id": "obgyn",
+   "published_at": "2026-12-28T13:50:00Z",
+   "first_seen_at": "2026-12-28T14:00:23Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/in-hellonation-chiropractic-expert-dr-mitch-quill-details-prenatal-massage-safety-during-pregnancy-302972952.html",
+   "evidence_value_score": 7,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce4d73667380": {
    "title": "IM Cannabis Announces Space Defense Innovations Signs Letter of Intent for Industrial and Commercial Cooperation in Electronic Fuzes in Poland",
    "title_zh": "IM Cannabis 宣布 Space Defense Innovations 就波兰电子引信工业与商业合作签署意向书",

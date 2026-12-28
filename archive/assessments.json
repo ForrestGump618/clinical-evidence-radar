@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T13:52:45Z",
+"updated_at": "2026-12-28T14:02:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -49532,6 +49532,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T13:52:45Z"
+}
+},
+"ce452484feb6": {
+"hash": "25e3e4e6ec511e0a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HelloNation 专家 Craig Peterson 与 Nick Lehnert 阐述常规脊椎指压治疗的安全性",
+"summary_zh": "这是一篇 PR Newswire 发布的推广及科普类内容，由两位脊椎指压治疗师在 HelloNation 平台介绍常规脊椎指压治疗的安全性问题。全文未展示研究设计、样本量、不良事件率或随访数据，只包含观点性陈述。因此不能把它当作安全性结论或新增循证证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿标题和平台署名，摘要无实质内容，没有给出可量化的安全性结局或研究设计，无法判断“安全”结论的证据强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于企业或媒体渠道的二手科普线索，并非原始研究、系统综述或指南；没有数据、没有对照，也没有同行评议全文，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为执业者的观点表述，未报告任何新试验或新分析结果；关于脊椎指压治疗安全性的既有证据体系没有新增数据。",
+"key_points": [
+"这是 PR Newswire 的推广及科普类稿件，由两位脊椎指压治疗师陈述观点。",
+"未提供不良事件发生率、对照、随访或样本信息，安全性主张缺乏可核查数据支撑。",
+"属于二手线索，不应作为临床决策或指南依据。"
+],
+"limitations": [
+"这是无同行评议全文的媒体宣传内容，可能存在品牌推广与利益冲突。",
+"没有研究设计、样本和量化结局，无法评估偏倚风险与证据确定性。",
+"未界定具体适应证、人群与操作范围，‘常规脊椎指压治疗’表述过于宽泛。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究方法、对照设置或数据来源，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何可核查的结果数据，无法对证据确定性评分。"
+},
+"clinical_impact": {
+"score": 3.0,
+"reason": "缺乏量化结局与适用人群界定，对临床实践几乎不构成影响。"
+},
+"incremental_value": {
+"score": 2.0,
+"reason": "仅为观点性阐释，相对既有脊椎指压治疗安全性证据无增量。"
+},
+"applicability": {
+"score": 10.0,
+"reason": "面向大众的笼统宣传，未说明具体人群或适应证，可迁移性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何获益或风险量化数据，无法评估获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T14:02:29Z"
+}
+},
+"ce90ade0b445": {
+"hash": "015e775b4d133b75",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HelloNation 脊椎指压专家 Mitch Quill 详解孕期产前按摩的安全性",
+"summary_zh": "这是一篇 PR Newswire 发布的推广及科普类内容，脊椎指压专家 Mitch Quill 在 HelloNation 平台介绍孕期产前按摩的安全性问题。内容未提供研究设计、样本量、妊娠结局或不良事件数据，属于个人观点表达。因此不能作为孕期按摩安全性的循证依据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要只有新闻来源标识，没有可评估的设计、人群与结局；“安全性”主张缺乏可核查的数据支撑。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 7,
+"evidence_value_reason_zh": "属于新闻稿、科普类二手信息，涉及孕期这一需要更严格安全性证据的人群，却未报告任何原始数据或系统综述，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告新的试验、队列或安全性监测数据，对孕期按摩安全性的既有证据没有增量。",
+"key_points": [
+"这是由 PR Newswire 发布的科普推广稿，由一名脊椎指压专家阐述观点。",
+"未提供任何妊娠相关结局、不良事件或对照数据。",
+"孕期干预的安全性主张需依靠高质量研究或监管资料支持，本文不具备该资格。"
+],
+"limitations": [
+"这是无同行评议全文的媒体宣传内容，作者资质与利益冲突未披露。",
+"没有研究设计、样本量和量化安全性结局，无法评估偏倚风险和证据确定性。",
+"未区分孕周、适应证与操作类型，且针对孕期人群仍需更严格的安全性证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究方法、人群或数据来源，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无量化结果可核查，证据确定性无法评分。"
+},
+"clinical_impact": {
+"score": 3.0,
+"reason": "无数据支撑的安全性表述，难以对孕期保健实践产生影响。"
+},
+"incremental_value": {
+"score": 2.0,
+"reason": "纯观点性内容，相对既有孕期按摩安全性证据无新增。"
+},
+"applicability": {
+"score": 8.0,
+"reason": "面向大众的泛化表述，未界定孕周、人群与操作规范，适用性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告孕期相关获益或风险数据，无法评估获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T14:02:29Z"
 }
 }
 }
