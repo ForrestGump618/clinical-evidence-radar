@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T11:10:18Z",
+ "updated_at": "2026-12-28T11:40:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T11:10:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 11 条；从当前候选池保留的 11 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T11:40:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 12 条；从当前候选池保留的 12 条中精选 8 条，覆盖 2 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 11,
-    "total_items": 1089,
+    "new_items": 12,
+    "total_items": 1090,
     "selected_items": 8,
     "groups": 2,
     "events": 0,
@@ -854,6 +854,7 @@
    "ce31c6e0ac6d",
    "ce57c6e284e1",
    "ce687aa4b9a7",
+   "ce850632eacd",
    "ce94dd70db59",
    "ceb7637c97c2",
    "ceba7dcdef83",
@@ -1047,6 +1048,23 @@
     "type": "research",
     "score": 35.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce850632eacd",
+    "title": "Micropos Medical：Raypilot 的初步积极临床经验获意大利媒体报道",
+    "original_title": "Micropos Medical: Positive clinical experiences with Raypilot highlighted in Italian media",
+    "summary": "该条目为 PR Newswire 发布的药企新闻稿，仅说明 Micropos Medical 的 Raypilot® 技术在意大利《L'Eco di Bergamo》2026年12月27日的报道中被提及，并称贝加莫 Papa Giovanni XXIII 医院的初步临床经验“令人鼓舞”。摘要被截断，未提供研究设计、样本量、终点或任何可核查的疗效/安全性数据。",
+    "url": "https://www.prnewswire.com/news-releases/micropos-medical-positive-clinical-experiences-with-raypilot-highlighted-in-italian-media-302975264.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce850632eacd",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce850632eacd.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T11:35:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

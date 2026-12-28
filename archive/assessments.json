@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T11:10:58Z",
+"updated_at": "2026-12-28T11:40:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47965,6 +47965,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T11:10:58Z"
+}
+},
+"ce850632eacd": {
+"hash": "0ab90984b7e5b717",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Micropos Medical：Raypilot 的初步积极临床经验获意大利媒体报道",
+"summary_zh": "该条目为 PR Newswire 发布的药企新闻稿，仅说明 Micropos Medical 的 Raypilot® 技术在意大利《L'Eco di Bergamo》2026年12月27日的报道中被提及，并称贝加莫 Papa Giovanni XXIII 医院的初步临床经验“令人鼓舞”。摘要被截断，未提供研究设计、样本量、终点或任何可核查的疗效/安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有企业新闻稿与媒体转载信息，所述“积极临床经验”无具体数据支撑，结果方向与强度无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属企业公告+地方媒体转载的二手线索，既非监管批准信息，也非原始试验数据或同行评议报告，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未呈现任何可对比的新增试验数据或结局指标，无法相对于既有标准治疗或既往证据形成增量证据。",
+"key_points": [
+"PR Newswire 发布的 Micropos Medical 企业新闻稿，内容为 Raypilot® 技术获意大利媒体 L'Eco di Bergamo 报道",
+"提及贝加莫 Papa Giovanni XXIII 医院的“初步临床体验”，但无具体样本、终点或统计结果",
+"摘要文本被截断，无法获取进一步方法学信息"
+],
+"limitations": [
+"仅为新闻稿/媒体转载，未经同行评议或完整全文验证",
+"未提供研究设计、样本量、终点定义及疗效/安全性数值",
+"摘要截断导致医院、适应症、随访时长等关键背景缺失"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计、对照、样本量或统计方法，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无原始数据或效应量，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "仅为媒体曝光度的商业信息，对临床实践几无直接影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供相对于既有前列腺放疗定位/追踪技术的增量数据。"
+},
+"applicability": {
+"score": null,
+"reason": "适应症、人群、医疗场景均未说明，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与获益数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T11:40:29Z"
 }
 }
 }
