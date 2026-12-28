@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T07:40:34Z",
+"updated_at": "2026-12-28T08:40:46Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47580,6 +47580,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T07:40:34Z"
+}
+},
+"ce687aa4b9a7": {
+"hash": "db9fb4ebad095097",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Lundbeck 的 bexicaserin 在日本获孤儿药资格，用于发育性及癫痫性脑病（DEEs）相关癫痫发作",
+"summary_zh": "Lundbeck 宣布日本厚生劳动省授予在研药物 bexicaserin 孤儿药资格，适应症为发育性及癫痫性脑病（DEEs）相关癫痫发作。该资格是一项监管里程碑，可带来评审与市场独占等激励，并非疗效或安全性结果。摘要信息被截断，仅提示该药仍在开展临床评价，未提供任何新数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "信息仅为监管资格授予这一事件，属于明确的监管状态，但缺乏疗效/安全性结果、试验设计、样本量与终点数据，无法判断其对临床实践的明确性，故按 pending 处理。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "孤儿药资格是基于罹患罕见、严重疾病及潜在获益可能的监管认定，不构成对有效性的确证；本条为药企/公关渠道发布、摘要截断、无原始试验数据，循证价值不足以支撑任何临床结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "孤儿药资格属监管程序和激励措施（评审加速、独占期等），未提供新的疗效或安全性数据；相对于 DEEs 现有治疗证据格局，不构成新增循证医学证据。",
+"key_points": [
+"日本厚生劳动省授予 bexicaserin 孤儿药资格，适应症为 DEEs 相关癫痫发作。",
+"该资格是监管里程碑，可能影响开发与上市路径，但不代表有效性已被证实。",
+"本条为产业资讯（PR Newswire），摘要截断，无试验设计、样本量或结果信息。"
+],
+"limitations": [
+"仅有监管资格公告，无疗效、安全性或剂量数据，不能作为处方或指南依据。",
+"来源为药企新闻稿转载（二手线索），非同行评议的原始试验全文。",
+"摘要文本不完整，试验阶段、适应症界定人群与对照方案均未说明。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未报告任何研究设计、样本量、随机化/对照或终点，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无疗效/安全性结果数据，无法对证据确定性作出任何判断。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "孤儿药资格本身不改变临床处方选择，仅可能通过后续研发和审评通道间接产生影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "属监管里程碑信息，未提供相对于现有 DEEs 治疗证据的新增量数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群的年龄、DEE 具体亚型或合并用药，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或不良事件信息，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T08:40:46Z"
 }
 }
 }

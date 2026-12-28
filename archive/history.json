@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T07:40:16Z",
+ "updated_at": "2026-12-28T08:40:30Z",
  "items": {
+  "ce687aa4b9a7": {
+   "title": "Lundbeck's bexicaserin receives orphan drug designation in Japan for seizures associated with developmental and epileptic encephalopathies (DEEs)",
+   "title_zh": "Lundbeck 的 bexicaserin 在日本获孤儿药资格，用于发育性及癫痫性脑病（DEEs）相关癫痫发作",
+   "item_type": "drug_news",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-28T08:34:00Z",
+   "first_seen_at": "2026-12-28T08:40:30Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/lundbecks-bexicaserin-receives-orphan-drug-designation-in-japan-for-seizures-associated-with-developmental-and-epileptic-encephalopathies-dees-302975220.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ced106fafb67": {
    "title": "Subcutaneous Leqembi® launched in China for initiation treatment",
    "title_zh": "皮下剂型 Leqembi（lecanemab）在中国上市用于起始治疗",

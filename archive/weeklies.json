@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T07:40:16Z",
+ "updated_at": "2026-12-28T08:40:30Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T07:40:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 4 条；从当前候选池保留的 4 条中精选 4 条，覆盖 1 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T08:40:30Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 5 条；从当前候选池保留的 5 条中精选 4 条，覆盖 1 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 4,
-    "total_items": 1082,
+    "new_items": 5,
+    "total_items": 1083,
     "selected_items": 4,
     "groups": 1,
     "events": 0,
@@ -777,6 +777,7 @@
   "week_id": "2026-W53",
   "seen_ids": [
    "ce27288e4c9c",
+   "ce687aa4b9a7",
    "ce94dd70db59",
    "ceba7dcdef83",
    "ced106fafb67"
@@ -847,6 +848,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce687aa4b9a7",
+    "title": "Lundbeck 的 bexicaserin 在日本获孤儿药资格，用于发育性及癫痫性脑病（DEEs）相关癫痫发作",
+    "original_title": "Lundbeck's bexicaserin receives orphan drug designation in Japan for seizures associated with developmental and epileptic encephalopathies (DEEs)",
+    "summary": "Lundbeck 宣布日本厚生劳动省授予在研药物 bexicaserin 孤儿药资格，适应症为发育性及癫痫性脑病（DEEs）相关癫痫发作。该资格是一项监管里程碑，可带来评审与市场独占等激励，并非疗效或安全性结果。摘要信息被截断，仅提示该药仍在开展临床评价，未提供任何新数据。",
+    "url": "https://www.prnewswire.com/news-releases/lundbecks-bexicaserin-receives-orphan-drug-designation-in-japan-for-seizures-associated-with-developmental-and-epileptic-encephalopathies-dees-302975220.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce687aa4b9a7",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce687aa4b9a7.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T08:34:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }
