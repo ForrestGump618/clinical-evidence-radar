@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T14:52:46Z",
+"updated_at": "2026-12-28T15:02:20Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -49697,6 +49697,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T14:52:46Z"
+}
+},
+"ce563ecbd273": {
+"hash": "59791a41d52de98d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ATTEMPT：达格列净（Dapagliflozin）治疗青少年1型糖尿病高血糖与高滤过试验",
+"summary_zh": "多中心、双盲、随机、安慰剂对照III期试验（n=98），纳入年龄12～<19岁、接受可调胰岛素治疗的1型糖尿病青少年，进行16周达格列净5mg治疗。结果显示，治疗组mGFR自基线104.54降至92.65 mL/min，安慰剂组由105.72降至101.93；末次值均值差为-8.76（95%CI -12.71～-4.82，P<0.0001），提示达格列净可显著降低肾小球高滤过。该结果仅为16周替代终点（mGFR），未提供临床肾脏终点或长期安全性数据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点给出明确组间差值与95%置信区间，且不跨零、P<0.0001，统计学结果方向明确；但临床意义（替代终点的长期价值）仍待验证。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 63,
+"evidence_value_reason_zh": "设计规范（随机、双盲、安慰剂对照、多中心）且为III期，是青少年1型糖尿病领域少见的SGLT2i肾脏生理学证据；但样本仅98例、疗程16周、终点为mGFR替代指标，且青少年T1D人群SGLT2i的主要安全性问题（包括正常血糖性酮症酸中毒）在此摘要中未报告，因此属于增量/机制性验证证据，而非改变实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "青少年T1D的SGLT2i证据极其有限，该试验首次以随机对照方式量化达格列净对该人群mGFR的影响，相对既有成人及观察性数据属于新增证据。",
+"key_points": [
+"随机双盲III期，n=98，16周达格列净5mg对比安慰剂",
+"mGFR末次值组间差-8.76 mL/min（95%CI -12.71～-4.82，P<0.0001）",
+"终点为替代指标（mGFR/高滤过），非临床肾脏结局"
+],
+"limitations": [
+"主要终点为替代终点，随访仅16周，无法评估长期肾脏获益",
+"摘要未报告DKA/安全性数据，而这是T1D人群使用SGLT2i的关键风险",
+"仅有注册库结果摘要，样本量小，且未见完整同行评议全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 75.0,
+"reason": "多中心、随机、双盲、安慰剂对照的III期设计，主要终点报告点估计与95%CI，方法学规范；但样本量与非临床终点限制了强度。"
+},
+"certainty_of_evidence": {
+"score": 70.0,
+"reason": "主要终点统计显著性明确且CI不跨零，但为16周替代终点，效应可持续性与临床转归确定性有限。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若成立可支持SGLT2i改善青少年T1D高滤过的假设，但mGFR下降不等同于硬终点获益，短期内难以直接改变处方。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "填补青少年T1D该类药物肾脏生理效应的空白，属增量机制性证据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用人群明确（12～<19岁T1D），但需mGFR检测与青少年专病管理条件，一般临床推广受限。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "替代终点获益明确但DKA/酮症风险数据缺失，获益-风险平衡无法在本材料中确认。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T15:02:20Z"
+}
+},
+"ce4254be69ae": {
+"hash": "3ddbfa737b0a5a0e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Edecesertib（GS-5718）治疗皮肤型红斑狼疮的II期研究",
+"summary_zh": "II期研究（n=20，Edecesertib对比安慰剂），主要终点为第12周CLASI-A总分较基线百分比变化。结果：Edecesertib组-61.5%（90%CI -78.5～-44.5），安慰剂组-14.9%（-42.4～12.5），最小二乘均值差-46.6（90%CI -79.2～-13.9，P=0.0258）。该研究登记状态为“已终止”，样本量极小，仅有注册库结果摘要。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点组间差异具有统计学意义（基于90%CI），方向清楚；但研究已终止、样本仅20例、置信区间较宽且以90%CI报告，结果可靠性与稳健性受限。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "虽为随机、安慰剂对照并采用经验证的CLASI-A量表，但样本极小（n=20）、研究提前终止（原因未说明）、仅用90%CI报告，且无完整同行评议全文，属于早期探索性信号，不足以支持临床决策。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "作为新机制口服药在CLE的随机对照阳性信号具有一定新颖性，但样本极小、研究终止且缺乏全貌安全性数据，能否构成可靠新增证据尚不确定。",
+"key_points": [
+"随机安慰剂对照II期，n=20，CLASI-A第12周百分比变化",
+"Edecesertib -61.5% vs 安慰剂 -14.9%，LS均值差-46.6（90%CI -79.2～-13.9，P=0.0258）",
+"研究登记状态为已终止，终止原因未提供"
+],
+"limitations": [
+"样本量仅20例，置信区间宽，统计把握度有限",
+"使用90%而非95%置信区间，结论稳健性下降",
+"研究已终止，缺乏终止原因、长期安全性与完整同行评议数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "随机安慰剂对照并使用经验证量表是优点，但n=20、研究终止、仅90%CI，方法学稳健性差。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "点估计支持差异但区间宽、样本小且研究终止，结果确定性低。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "CLE治疗选择有限，若被验证具临床潜力，但目前仅早期信号，不构成处方依据。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为CLE提供新作用机制的随机对照数据，属探索性增量。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "受试者特征、既往治疗与疾病严重度信息缺失，外推人群范围不明确。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "摘要未提供安全性/耐受性数据，且研究终止，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T15:02:20Z"
+}
+},
+"ce328094f4e2": {
+"hash": "d8e9844b91ef1bf3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SIENDO：晚期/复发性子宫内膜癌联合化疗后Selinexor维持治疗III期研究",
+"summary_zh": "前瞻性、多中心、双盲、安慰剂对照III期研究（n=263，2:1随机），对含铂-紫杉类一线化疗后达缓解的IV期或复发性子宫内膜癌患者给予Selinexor 80mg每周或安慰剂维持，至疾病进展。结果显示，PFS中位数为6.87 vs 5.26个月，HR 0.8463（95%CI 0.6278～1.1407，P=0.1398），总体人群未达统计学显著。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点给出明确HR、95%CI与P值，区间跨1且P=0.14，总体人群无效的结论明确；但不排除亚组（如p53野生型）存在差异，本摘要未提供亚组数据。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "设计严谨的III期随机双盲研究，提供明确的总体阴性结果，对避免无选择性使用Selinexor维持具有价值；但既未证实总体获益，本材料也未给出亚组与安全性细节，因此属“澄清性问题的重要增量证据”，而非改变实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究以III期随机对照证据否定Selinexor在未经生物标志物选择的子宫内膜癌维持治疗中的总体PFS获益，为既有实践争议提供明确的上位证据。",
+"key_points": [
+"III期双盲随机，n=263，2:1随机，Selinexor 80mg每周对比安慰剂维持",
+"PFS 6.87 vs 5.26个月，HR 0.8463（95%CI 0.6278～1.1407，P=0.1398），总体未显著",
+"入组为一线含铂-紫杉化疗后获缓解的IV期或复发性子宫内膜癌"
+],
+"limitations": [
+"主要终点总体未达统计学显著，无法支持无选择人群的维持治疗",
+"摘要未提供亚组（如p53状态）数据，无法判断潜在获益人群",
+"未提供不良事件与剂量调整数据，耐受性信息缺失"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "前瞻性、多中心、双盲、安慰剂对照III期，随机比例2:1，主要终点按RECIST v1.1评估并报告HR与95%CI，方法学强度高。"
+},
+"certainty_of_evidence": {
+"score": 75.0,
+"reason": "总体人群阴性结论基于较大的随机样本与窄于常规的置信区间宽度（0.63～1.14），结论较可靠。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "阴性结果可减少无选择性维持用药，但因无阳性总体结果，对指南的直接推动作用有限。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "解决Selinexor在子宫内膜癌维持治疗中总体疗效的争议，属增量而非突破性证据。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "入组标准与真实临床中一线化疗后缓解的晚期/复发性子宫内膜癌人群基本一致，外推性较好。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "总体无显著PFS获益而Selinexor已知有胃肠道及血液学毒性负担，本材料未提供安全性数据以进一步平衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T15:02:20Z"
+}
+},
+"ce1ccad0ba20": {
+"hash": "4f7db157a24f6a48",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "500mg Fulvestrant（氟维司群）治疗激素受体阳性转移性乳腺癌的II期研究",
+"summary_zh": "单臂II期研究（n=35），探索Fulvestrant 500mg较高剂量在激素受体阳性转移性乳腺癌中的疗效，主要终点为临床获益率（CR+PR+SD≥24周）。结果显示，单组临床获益率为30%。无对照组，也未提供统计分析结果或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有单臂点估计（30%），无对照、无置信区间和统计检验，且未提供安全性数据；难以判断该结果相对标准剂量Fulvestrant 250mg的优劣。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "单臂、小样本（n=35）、无对照，仅报告临床获益率的原始数值；且500mg q4w的剂量方案已在既往大型随机对照研究（如CONFIRM）中确立了相对250mg的获益，该单臂结果为验证性/历史性数据，对当前实践几乎不新增信息。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "Fulvestrant 500mg剂量方案已是转移性乳腺癌的标准用法，此单臂小样本结果不构成相对于既有随机对照证据的新增循证依据。",
+"key_points": [
+"单臂II期，n=35，Fulvestrant 500mg，主要终点临床获益率",
+"CBR 30%，无对照组与统计检验",
+"500mg剂量方案在既往随机对照研究中已确立为标准"
+],
+"limitations": [
+"单臂设计、样本量小，无对照无法排除选择偏倚",
+"未报告置信区间、缓解持续时间与安全性数据",
+"注册库摘要信息不足，无法评估该剂量在特定亚组中的价值"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "单臂、无对照、n=35，未报告统计区间与安全性，方法学强度低。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅单组点估计，无对照与置信区间，无法判断效应大小与稳定性。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "所测试剂量方案已是标准实践，且无对照数据，对当前临床决策几乎没有影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "相对于已有的大型随机对照剂量比较证据，该单臂结果新增信息极少。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "人群为激素受体阳性转移性乳腺癌，适用面广，但缺乏入组与既往治疗细节，外推性判断受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供任何安全性/不良事件数据，无法评估获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T15:02:20Z"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T14:50:20Z",
+ "updated_at": "2026-12-28T15:00:18Z",
  "items": {
   "ce452484feb6": {
    "title": "In HelloNation, Expert Chiropractors Dr. Craig Peterson & Dr. Nick Lehnert Outline the Safety of Routine Chiropractic Care",
@@ -644,7 +644,7 @@
   },
   "ce563ecbd273": {
    "title": "Adolescent Type 1 Diabetes Treatment With SGLT2i for hyperglycEMia & hyPerfilTration Trial",
-   "title_zh": "",
+   "title_zh": "ATTEMPT：达格列净（Dapagliflozin）治疗青少年1型糖尿病高血糖与高滤过试验",
    "item_type": "trial",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -654,9 +654,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04333823",
-   "evidence_value_score": 72,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 63,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce5292eb27c8": {
    "title": "A Study to Find Out if the Study Drug Elecoglipron Helps Adults With Type 2 Diabetes Mellitus by Comparing it With Semaglutide, a Medicine Already Used to Treat Type 2 Diabetes Mellitus",
@@ -676,7 +676,7 @@
   },
   "ce4254be69ae": {
    "title": "Study of GS-5718 in Participants With Cutaneous Lupus Erythematosus (CLE)",
-   "title_zh": "",
+   "title_zh": "Edecesertib（GS-5718）治疗皮肤型红斑狼疮的II期研究",
    "item_type": "trial",
    "specialty_id": "immunology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -686,8 +686,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05629208",
-   "evidence_value_score": 62,
-   "clarity_level": "clear",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce4248324771": {
@@ -724,7 +724,7 @@
   },
   "ce328094f4e2": {
    "title": "Maintenance With Selinexor/Placebo After Combination Chemotherapy in Participants With Endometrial Cancer [SIENDO]",
-   "title_zh": "",
+   "title_zh": "SIENDO：晚期/复发性子宫内膜癌联合化疗后Selinexor维持治疗III期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -734,13 +734,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT03555422",
-   "evidence_value_score": 72,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 58,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce1ccad0ba20": {
    "title": "Efficacy and Safety of 500mg of Fulvestrant",
-   "title_zh": "",
+   "title_zh": "500mg Fulvestrant（氟维司群）治疗激素受体阳性转移性乳腺癌的II期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -750,9 +750,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT00585507",
-   "evidence_value_score": 62,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce102c480b62": {
    "title": "Guanfacine for Hyperactivity in Children With Down Syndrome (HYPEbeGONE_DS)",
@@ -16182,7 +16182,7 @@
    "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
    "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
    "item_type": "research",
-   "specialty_id": "pediatrics",
+   "specialty_id": "infectious",
    "published_at": "2026-12-04T23:30:02Z",
    "first_seen_at": "2026-12-24T00:30:36Z",
    "organization": "The Lancet",
@@ -16550,7 +16550,7 @@
    "title": "[In Focus] Living with prediabetes: the motivations for change",
    "title_zh": "[In Focus] 与糖尿病前期共处：改变的动力",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "endocrinology",
    "published_at": "2026-11-29T23:30:06Z",
    "first_seen_at": "2026-12-17T04:50:20Z",
    "organization": "The Lancet",
@@ -17062,7 +17062,7 @@
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
    "title_zh": "[新闻] RSV多剂次疫苗将非洲RSV疾病负担推至聚光灯下",
    "item_type": "research",
-   "specialty_id": "pediatrics",
+   "specialty_id": "infectious",
    "published_at": "2026-11-12T23:30:01Z",
    "first_seen_at": "2026-12-17T05:40:11Z",
    "organization": "The Lancet",
@@ -17606,7 +17606,7 @@
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
    "title_zh": "WHO 发布 SCORE 卫生数据技术包，帮助各国改善 COVID-19 应对及后续卫生数据",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "infectious",
    "published_at": "2026-10-10T07:49:45Z",
    "first_seen_at": "2026-12-17T05:20:18Z",
    "organization": "WHO",

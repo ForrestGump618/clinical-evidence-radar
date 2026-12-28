@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T14:50:20Z",
+ "updated_at": "2026-12-28T15:00:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T14:50:20Z",
+   "generated_at": "2026-12-28T15:00:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 50 条；从当前候选池保留的 50 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 50,
@@ -47,40 +47,6 @@
        "tags": []
       },
       {
-       "id": "ce563ecbd273",
-       "title": "Adolescent Type 1 Diabetes Treatment With SGLT2i for hyperglycEMia & hyPerfilTration Trial",
-       "original_title": "Adolescent Type 1 Diabetes Treatment With SGLT2i for hyperglycEMia & hyPerfilTration Trial",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
-       "url": "https://clinicaltrials.gov/study/NCT04333823",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce563ecbd273",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce563ecbd273.html",
-       "source_name": "ClinicalTrials.gov · 近期结果",
-       "venue": "ClinicalTrials.gov",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "关键临床试验",
-       "type": "trial",
-       "score": 82.0,
-       "score_label": "高证据价值 · 规则预评",
-       "tags": []
-      },
-      {
-       "id": "ce328094f4e2",
-       "title": "Maintenance With Selinexor/Placebo After Combination Chemotherapy in Participants With Endometrial Cancer [SIENDO]",
-       "original_title": "Maintenance With Selinexor/Placebo After Combination Chemotherapy in Participants With Endometrial Cancer [SIENDO]",
-       "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
-       "url": "https://clinicaltrials.gov/study/NCT03555422",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce328094f4e2",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce328094f4e2.html",
-       "source_name": "ClinicalTrials.gov · 近期结果",
-       "venue": "ClinicalTrials.gov",
-       "published_at": "2026-12-28T00:00:00Z",
-       "group": "关键临床试验",
-       "type": "trial",
-       "score": 82.0,
-       "score_label": "高证据价值 · 规则预评",
-       "tags": []
-      },
-      {
        "id": "ced06d848839",
        "title": "A Study to Test Whether Survodutide (BI 456906) Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
        "original_title": "A Study to Test Whether Survodutide (BI 456906) Helps People Living With Overweight or Obesity Who do Not Have Diabetes to Lose Weight",
@@ -95,6 +61,40 @@
        "type": "trial",
        "score": 73.0,
        "score_label": "中等证据价值 · 规则预评",
+       "tags": []
+      },
+      {
+       "id": "ce563ecbd273",
+       "title": "ATTEMPT：达格列净（Dapagliflozin）治疗青少年1型糖尿病高血糖与高滤过试验",
+       "original_title": "Adolescent Type 1 Diabetes Treatment With SGLT2i for hyperglycEMia & hyPerfilTration Trial",
+       "summary": "多中心、双盲、随机、安慰剂对照III期试验（n=98），纳入年龄12～<19岁、接受可调胰岛素治疗的1型糖尿病青少年，进行16周达格列净5mg治疗。结果显示，治疗组mGFR自基线104.54降至92.65 mL/min，安慰剂组由105.72降至101.93；末次值均值差为-8.76（95%CI -12.71～-4.82，P<0.0001），提示达格列净可显著降低肾小球高滤过。该结果仅为16周替代终点（mGFR），未提供临床肾脏终点或长期安全性数据。",
+       "url": "https://clinicaltrials.gov/study/NCT04333823",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce563ecbd273",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce563ecbd273.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 69.5,
+       "score_label": "中等证据价值",
+       "tags": []
+      },
+      {
+       "id": "cefce4ec43a1",
+       "title": "177Lu-PSMA-617对比多西他赛治疗转移性去势抵抗性PSMA阳性前列腺癌的随机II期研究",
+       "original_title": "177 LuPSMA-617 vs Docetaxel in Metastatic Castration Resistant and PSMA-Positive Prostate Cancer",
+       "summary": "加拿大癌症试验组（CCTG）开展的随机II期研究，在PSMA阳性mCRPC中比较177Lu-PSMA-617与多西他赛，计划样本量200例，目前处于在研但停止招募状态。已登记结果显示：影像学无进展生存期（rPFS）中位数分别为8.6个月与10.7个月，HR 1.02（90% CI 0.77-1.35，p=0.54，优效性检验），未见177Lu-PSMA-617优于多西他赛。该结果提示在该人群中放射性配体治疗相对紫杉类化疗无rPFS优势，与既有后线/ARPI后线证据形成补充，但仅属II期、统计学效能有限，不足以改变…",
+       "url": "https://clinicaltrials.gov/study/NCT04663997",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefce4ec43a1",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefce4ec43a1.html",
+       "source_name": "ClinicalTrials.gov · 近期结果",
+       "venue": "ClinicalTrials.gov",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "关键临床试验",
+       "type": "trial",
+       "score": 68.5,
+       "score_label": "中等证据价值",
        "tags": []
       }
      ]
@@ -1588,9 +1588,9 @@
    },
    {
     "id": "ce563ecbd273",
-    "title": "Adolescent Type 1 Diabetes Treatment With SGLT2i for hyperglycEMia & hyPerfilTration Trial",
+    "title": "ATTEMPT：达格列净（Dapagliflozin）治疗青少年1型糖尿病高血糖与高滤过试验",
     "original_title": "Adolescent Type 1 Diabetes Treatment With SGLT2i for hyperglycEMia & hyPerfilTration Trial",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "多中心、双盲、随机、安慰剂对照III期试验（n=98），纳入年龄12～<19岁、接受可调胰岛素治疗的1型糖尿病青少年，进行16周达格列净5mg治疗。结果显示，治疗组mGFR自基线104.54降至92.65 mL/min，安慰剂组由105.72降至101.93；末次值均值差为-8.76（95%CI -12.71～-4.82，P<0.0001），提示达格列净可显著降低肾小球高滤过。该结果仅为16周替代终点（mGFR），未提供临床肾脏终点或长期安全性数据。",
     "url": "https://clinicaltrials.gov/study/NCT04333823",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce563ecbd273",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce563ecbd273.html",
@@ -1599,8 +1599,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 82.0,
-    "score_label": "高证据价值 · 规则预评",
+    "score": 69.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
@@ -1622,9 +1622,9 @@
    },
    {
     "id": "ce4254be69ae",
-    "title": "Study of GS-5718 in Participants With Cutaneous Lupus Erythematosus (CLE)",
+    "title": "Edecesertib（GS-5718）治疗皮肤型红斑狼疮的II期研究",
     "original_title": "Study of GS-5718 in Participants With Cutaneous Lupus Erythematosus (CLE)",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "II期研究（n=20，Edecesertib对比安慰剂），主要终点为第12周CLASI-A总分较基线百分比变化。结果：Edecesertib组-61.5%（90%CI -78.5～-44.5），安慰剂组-14.9%（-42.4～12.5），最小二乘均值差-46.6（90%CI -79.2～-13.9，P=0.0258）。该研究登记状态为“已终止”，样本量极小，仅有注册库结果摘要。",
     "url": "https://clinicaltrials.gov/study/NCT05629208",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce4254be69ae",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce4254be69ae.html",
@@ -1633,8 +1633,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 40.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
@@ -1673,9 +1673,9 @@
    },
    {
     "id": "ce328094f4e2",
-    "title": "Maintenance With Selinexor/Placebo After Combination Chemotherapy in Participants With Endometrial Cancer [SIENDO]",
+    "title": "SIENDO：晚期/复发性子宫内膜癌联合化疗后Selinexor维持治疗III期研究",
     "original_title": "Maintenance With Selinexor/Placebo After Combination Chemotherapy in Participants With Endometrial Cancer [SIENDO]",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "前瞻性、多中心、双盲、安慰剂对照III期研究（n=263，2:1随机），对含铂-紫杉类一线化疗后达缓解的IV期或复发性子宫内膜癌患者给予Selinexor 80mg每周或安慰剂维持，至疾病进展。结果显示，PFS中位数为6.87 vs 5.26个月，HR 0.8463（95%CI 0.6278～1.1407，P=0.1398），总体人群未达统计学显著。",
     "url": "https://clinicaltrials.gov/study/NCT03555422",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce328094f4e2",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce328094f4e2.html",
@@ -1684,15 +1684,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 82.0,
-    "score_label": "高证据价值 · 规则预评",
+    "score": 64.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "ce1ccad0ba20",
-    "title": "Efficacy and Safety of 500mg of Fulvestrant",
+    "title": "500mg Fulvestrant（氟维司群）治疗激素受体阳性转移性乳腺癌的II期研究",
     "original_title": "Efficacy and Safety of 500mg of Fulvestrant",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "单臂II期研究（n=35），探索Fulvestrant 500mg较高剂量在激素受体阳性转移性乳腺癌中的疗效，主要终点为临床获益率（CR+PR+SD≥24周）。结果显示，单组临床获益率为30%。无对照组，也未提供统计分析结果或安全性数据。",
     "url": "https://clinicaltrials.gov/study/NCT00585507",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1ccad0ba20",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1ccad0ba20.html",
@@ -1701,8 +1701,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 28.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
