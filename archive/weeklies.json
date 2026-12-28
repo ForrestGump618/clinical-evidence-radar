@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T07:30:16Z",
+ "updated_at": "2026-12-28T07:40:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T07:30:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 3 条；从当前候选池保留的 3 条中精选 3 条，覆盖 1 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T07:40:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 4 条；从当前候选池保留的 4 条中精选 4 条，覆盖 1 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 3,
-    "total_items": 1081,
-    "selected_items": 3,
+    "new_items": 4,
+    "total_items": 1082,
+    "selected_items": 4,
     "groups": 1,
     "events": 0,
     "sources_total": 110,
@@ -29,6 +29,23 @@
     {
      "name": "新药、监管与解读",
      "items": [
+      {
+       "id": "ced106fafb67",
+       "title": "皮下剂型 Leqembi（lecanemab）在中国上市用于起始治疗",
+       "original_title": "Subcutaneous Leqembi® launched in China for initiation treatment",
+       "summary": "BioArctic 的合作方 Eisai 通过 PR Newswire 宣布，Leqembi（lecanemab）皮下剂型已在中国上市，用于早期阿尔茨海默病患者的起始治疗。该稿件只有一句声明，并带有指向外部引用的标注，没有提供任何试验设计、样本量、疗效或安全性数据，也没有提供剂量与给药方案细节。稿件属于企业发布的上市资讯，不能作为疗效或处方依据。",
+       "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975205.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced106fafb67",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced106fafb67.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-28T07:33:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 4.5,
+       "score_label": "信息不足",
+       "tags": []
+      },
       {
        "id": "ce94dd70db59",
        "title": "信达生物宣布NMPA受理efdamrofusp alfa（VEGFR/CR1）首个同类双特异性抗体用于nAMD的新药上市申请",
@@ -761,7 +778,8 @@
   "seen_ids": [
    "ce27288e4c9c",
    "ce94dd70db59",
-   "ceba7dcdef83"
+   "ceba7dcdef83",
+   "ced106fafb67"
   ],
   "pool": [
    {
@@ -812,6 +830,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 1.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ced106fafb67",
+    "title": "皮下剂型 Leqembi（lecanemab）在中国上市用于起始治疗",
+    "original_title": "Subcutaneous Leqembi® launched in China for initiation treatment",
+    "summary": "BioArctic 的合作方 Eisai 通过 PR Newswire 宣布，Leqembi（lecanemab）皮下剂型已在中国上市，用于早期阿尔茨海默病患者的起始治疗。该稿件只有一句声明，并带有指向外部引用的标注，没有提供任何试验设计、样本量、疗效或安全性数据，也没有提供剂量与给药方案细节。稿件属于企业发布的上市资讯，不能作为疗效或处方依据。",
+    "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975205.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced106fafb67",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced106fafb67.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T07:33:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 4.5,
     "score_label": "信息不足",
     "tags": []
    }

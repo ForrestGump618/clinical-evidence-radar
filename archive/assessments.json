@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T07:30:34Z",
+"updated_at": "2026-12-28T07:40:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47525,6 +47525,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T07:30:34Z"
+}
+},
+"ced106fafb67": {
+"hash": "32788d8fade3c6e8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "皮下剂型 Leqembi（lecanemab）在中国上市用于起始治疗",
+"summary_zh": "BioArctic 的合作方 Eisai 通过 PR Newswire 宣布，Leqembi（lecanemab）皮下剂型已在中国上市，用于早期阿尔茨海默病患者的起始治疗。该稿件只有一句声明，并带有指向外部引用的标注，没有提供任何试验设计、样本量、疗效或安全性数据，也没有提供剂量与给药方案细节。稿件属于企业发布的上市资讯，不能作为疗效或处方依据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "稿件只说明产品已在中国上市，未报告任何临床结果、适应证细节、给药方案或监管依据；摘要末尾还被截断（“Patients can...”），因此无法据其判断临床获益与风险。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "这是企业新闻稿披露的商业上市事件，并非研究全文或监管审评数据；既没有方法学信息，也没有疗效/安全性结果，因此循证价值不足；它只能作为“该剂型已可及”的线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "皮下剂型的药代/生物等效性与安全性数据此前已通过会议或监管提交披露，本稿只是宣布上市与商业化可及性，没有新增对照试验或终点结果，因此不构成相对于既有 lecanemab 静脉给药证据的新增循证证据。",
+"key_points": [
+"Eisai/BioArctic 宣布 Leqembi（lecanemab）皮下剂型在中国上市，用于早期阿尔茨海默病起始治疗。",
+"稿件中没有疗效、安全性、给药方案或监管审评细节，只有企业声明。",
+"皮下剂型的主要潜在价值在于给药便捷性和医疗资源占用，但其证据未在本材料中呈现。"
+],
+"limitations": [
+"来源为企业新闻稿（PR Newswire），属于二手商业信息，未经同行评议或独立核实。",
+"摘要不完整，且没有任何研究设计、样本量或终点结果，无法评估疗效与安全性。",
+"未说明中国监管批准的具体依据、适用人群界定（如生物标志物确认、疾病分期）与给药方案。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "本稿未报告任何研究设计、对照、样本量或统计方法，因此无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有呈现任何疗效或安全性数据，因此证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "皮下剂型可能改善给药便利性和治疗可及性，但缺乏本材料支持的临床终点或安全数据，对实践影响有限且尚不明确。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "只是商业化上市信息，非新试验数据，相对现有 lecanemab 静脉给药证据没有实质增量。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "明确针对早期阿尔茨海默病患者且已在中国上市，但人群界定、生物标志物要求和给药细则未在材料中说明，因此适用性无法细化。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何疗效或不良事件数据（包括 ARIA 等已知风险信息），因此获益风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T07:40:34Z"
 }
 }
 }
