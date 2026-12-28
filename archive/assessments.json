@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-27T12:30:31Z",
+"updated_at": "2026-12-28T00:10:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47358,6 +47358,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-27T12:30:31Z"
+}
+},
+"ce94dd70db59": {
+"hash": "22634d9da538b83f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "信达生物宣布NMPA受理efdamrofusp alfa（VEGFR/CR1）首个同类双特异性抗体用于nAMD的新药上市申请",
+"summary_zh": "信达生物（Innovent）通过企业新闻稿宣布，国家药监局已受理其VEGFR/CR1双特异性融合蛋白efdamrofusp alfa用于新生血管性年龄相关性黄斑变性（nAMD）的新药上市申请（NDA），并称其为first-in-class。稿件仅披露受理这一监管事件，未提供任何关键性研究的样本量、主要终点（如BCVA字母数变化）、给药间隔或安全性数据。该信息属于企业公告/产业资讯，不构成新增循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有NDA被受理的监管里程碑，缺乏疗效与安全性的具体结果数值，无法判断该药相对现有抗VEGF标准治疗的实际获益程度，需等待审评结论及完整研究数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "来源为企业新闻稿，无研究设计细节、样本量、终点结果或统计信息，无法评估方法学质量与证据确定性；仅能说明存在一项已提交注册申请的开发项目。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新闻稿本身未报告任何原始试验数据，也未与阿柏西普、法瑞西单抗等既有标准治疗做可核查的比较；受理状态不能等同于疗效或指南推荐的新增证据。",
+"key_points": [
+"NMPA受理efdamrofusp alfa（VEGFR/CR1双特异性融合蛋白）用于nAMD的NDA，企业称之为first-in-class。",
+"稿件未披露关键性研究的样本量、主要终点结果、给药方案或安全性信息。",
+"属企业公告类二手线索，需以后续监管审评文件或同行评议全文核实。"
+],
+"limitations": [
+"仅为新闻稿，abstract无任何研究结果或方法学信息。",
+"NDA受理不等于获批，也不代表疗效优于现有抗VEGF治疗。",
+"未提供试验编号、对照设置与随访时长，无法做循证价值评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿未提供任何研究设计信息（对照、随机化、样本量、终点定义），无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无效应量与置信区间等结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺乏与现有nAMD标准治疗（抗VEGF）的对比数据，临床实践影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未报告相较既有证据的增量结果，仅登记受理状态，无法评估增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "nAMD为明确适应人群，但缺少入排标准、给药间隔与真实世界可行性信息，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险比不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T00:10:34Z"
 }
 }
 }
