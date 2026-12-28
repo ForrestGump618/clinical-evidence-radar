@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T15:02:20Z",
+"updated_at": "2026-12-28T16:31:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -49917,6 +49917,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T15:02:20Z"
+}
+},
+"ceb61852c349": {
+"hash": "43c8c9c50ece14fc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HealthWell Foundation 设立新基金，为 Castleman 病患者提供经济援助",
+"summary_zh": "该条目为 PR Newswire 发布的产业/公益机构公告，称 HealthWell Foundation 新设基金用于资助 Castleman 病患者。正文信息所剩极少（仅标注来源 PRNewswire），未提供资助对象标准、覆盖范围、金额或任何临床结局数据。属于患者经济援助信息，不是治疗性研究或指南推荐。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题与来源标注，无公告正文，无法确认资助资格、病种范围、地域与实施细节；也未涉及任何疗效或推荐强度表述。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "该条目属于患者援助基金公告，不含研究设计、样本量、对照或结局数据，无法作为疗效或安全性证据；对循证医学证据链的贡献极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "经济援助基金的开设不改变 Castleman 病的诊断或治疗证据基础，也未提供任何新的临床数据或标准治疗更新。",
+"key_points": [
+"这是患者援助/公益基金公告，并非临床研究或指南文件。",
+"没有研究设计、样本、结局或安全性信息，不能据此推断治疗获益。",
+"其潜在意义在于提高患者经济可及性，但该作用本身无数据支持。"
+],
+"limitations": [
+"仅有标题与来源字段，公告正文缺失，无法核实细节。",
+"非同行评议文献，属机构发布的二手信息。",
+"未涉及任何临床结局、适应证或用药方案信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "这不是研究性材料，没有研究设计、随机化、盲法或统计分析可供评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有研究数据或效应量，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "可能通过减轻自付负担影响治疗可及性和依从性，但公告未提供任何可及性变化或结局数据，对临床实践影响非常间接。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相对于现有 Castleman 病诊疗证据，无新增临床证据；仅提供患者支持资源信息。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "仅适用于需要经济援助的 Castleman 病患者（很可能限于特定国家或地区的资助体系），不涉及治疗选择或适用人群的临床判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及疗效或安全性数据，获益与风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T16:31:36Z"
 }
 }
 }

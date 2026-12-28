@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T15:00:18Z",
+ "updated_at": "2026-12-28T16:30:40Z",
  "items": {
+  "ceb61852c349": {
+   "title": "HealthWell Foundation Opens New Fund to Assist Individuals Living with Castleman Disease",
+   "title_zh": "HealthWell Foundation 设立新基金，为 Castleman 病患者提供经济援助",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-28T16:24:00Z",
+   "first_seen_at": "2026-12-28T16:30:40Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/healthwell-foundation-opens-new-fund-to-assist-individuals-living-with-castleman-disease-302975371.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce452484feb6": {
    "title": "In HelloNation, Expert Chiropractors Dr. Craig Peterson & Dr. Nick Lehnert Outline the Safety of Routine Chiropractic Care",
    "title_zh": "HelloNation 专家 Craig Peterson 与 Nick Lehnert 阐述常规脊椎指压治疗的安全性",

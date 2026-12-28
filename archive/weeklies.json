@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T15:00:18Z",
+ "updated_at": "2026-12-28T16:30:40Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T15:00:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 50 条；从当前候选池保留的 50 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T16:30:40Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 51 条；从当前候选池保留的 51 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 50,
-    "total_items": 1128,
+    "new_items": 51,
+    "total_items": 1129,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -952,6 +952,7 @@
    "cea8d98da23e",
    "ceaed679e6b8",
    "ceb55fdc3872",
+   "ceb61852c349",
    "ceb7637c97c2",
    "ceb886cc8494",
    "ceba7dcdef83",
@@ -1822,6 +1823,23 @@
     "type": "research",
     "score": 25.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ceb61852c349",
+    "title": "HealthWell Foundation 设立新基金，为 Castleman 病患者提供经济援助",
+    "original_title": "HealthWell Foundation Opens New Fund to Assist Individuals Living with Castleman Disease",
+    "summary": "该条目为 PR Newswire 发布的产业/公益机构公告，称 HealthWell Foundation 新设基金用于资助 Castleman 病患者。正文信息所剩极少（仅标注来源 PRNewswire），未提供资助对象标准、覆盖范围、金额或任何临床结局数据。属于患者经济援助信息，不是治疗性研究或指南推荐。",
+    "url": "https://www.prnewswire.com/news-releases/healthwell-foundation-opens-new-fund-to-assist-individuals-living-with-castleman-disease-302975371.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb61852c349",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb61852c349.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T16:24:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
