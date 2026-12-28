@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T00:10:14Z",
+ "updated_at": "2026-12-28T00:50:13Z",
  "items": {
+  "ceba7dcdef83": {
+   "title": "Hugel secures approvals for botulinum toxin in Türkiye and HA filler in Brazil, expanding its global footprint",
+   "title_zh": "Hugel 肉毒毒素获土耳其批准、HA 填充剂获巴西批准，扩展全球业务版图",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-28T00:45:00Z",
+   "first_seen_at": "2026-12-28T00:50:13Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/hugel-secures-approvals-for-botulinum-toxin-in-turkiye-and-ha-filler-in-brazil-expanding-its-global-footprint-302975036.html",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce94dd70db59": {
    "title": "Innovent Announces NMPA Acceptance of a New Drug Application for Efdamrofusp Alfa (VEGFR/CR1), a First-in-class Bispecific Antibody for nAMD",
    "title_zh": "信达生物宣布NMPA受理efdamrofusp alfa（VEGFR/CR1）首个同类双特异性抗体用于nAMD的新药上市申请",

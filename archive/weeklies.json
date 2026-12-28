@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T00:10:14Z",
+ "updated_at": "2026-12-28T00:50:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T00:10:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 1 条；从当前候选池保留的 1 条中精选 1 条，覆盖 1 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T00:50:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 2 条；从当前候选池保留的 2 条中精选 2 条，覆盖 1 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 1,
-    "total_items": 1079,
-    "selected_items": 1,
+    "new_items": 2,
+    "total_items": 1080,
+    "selected_items": 2,
     "groups": 1,
     "events": 0,
     "sources_total": 110,
@@ -43,6 +43,23 @@
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 4.5,
+       "score_label": "信息不足",
+       "tags": []
+      },
+      {
+       "id": "ceba7dcdef83",
+       "title": "Hugel 肉毒毒素获土耳其批准、HA 填充剂获巴西批准，扩展全球业务版图",
+       "original_title": "Hugel secures approvals for botulinum toxin in Türkiye and HA filler in Brazil, expanding its global footprint",
+       "summary": "这是一则企业新闻稿，宣布 Hugel 的肉毒毒素在土耳其、透明质酸（HA）填充剂在巴西获得上市批准，属于监管准入与市场扩张信息。文中摘要字段仅有“PRNewswire”，没有提供任何研究设计、样本、疗效或安全性数据。此类获批信息可以反映监管机构对既有注册资料的审评结论，但不构成新的临床循证证据。",
+       "url": "https://www.prnewswire.com/news-releases/hugel-secures-approvals-for-botulinum-toxin-in-turkiye-and-ha-filler-in-brazil-expanding-its-global-footprint-302975036.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceba7dcdef83",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceba7dcdef83.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-28T00:45:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 1.5,
        "score_label": "信息不足",
        "tags": []
       }
@@ -725,7 +742,8 @@
  "state": {
   "week_id": "2026-W53",
   "seen_ids": [
-   "ce94dd70db59"
+   "ce94dd70db59",
+   "ceba7dcdef83"
   ],
   "pool": [
    {
@@ -742,6 +760,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceba7dcdef83",
+    "title": "Hugel 肉毒毒素获土耳其批准、HA 填充剂获巴西批准，扩展全球业务版图",
+    "original_title": "Hugel secures approvals for botulinum toxin in Türkiye and HA filler in Brazil, expanding its global footprint",
+    "summary": "这是一则企业新闻稿，宣布 Hugel 的肉毒毒素在土耳其、透明质酸（HA）填充剂在巴西获得上市批准，属于监管准入与市场扩张信息。文中摘要字段仅有“PRNewswire”，没有提供任何研究设计、样本、疗效或安全性数据。此类获批信息可以反映监管机构对既有注册资料的审评结论，但不构成新的临床循证证据。",
+    "url": "https://www.prnewswire.com/news-releases/hugel-secures-approvals-for-botulinum-toxin-in-turkiye-and-ha-filler-in-brazil-expanding-its-global-footprint-302975036.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceba7dcdef83",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceba7dcdef83.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-28T00:45:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 1.5,
     "score_label": "信息不足",
     "tags": []
    }

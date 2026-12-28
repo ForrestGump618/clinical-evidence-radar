@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T00:10:34Z",
+"updated_at": "2026-12-28T00:50:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47413,6 +47413,62 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T00:10:34Z"
+}
+},
+"ceba7dcdef83": {
+"hash": "60759dc7dfe499af",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Hugel 肉毒毒素获土耳其批准、HA 填充剂获巴西批准，扩展全球业务版图",
+"summary_zh": "这是一则企业新闻稿，宣布 Hugel 的肉毒毒素在土耳其、透明质酸（HA）填充剂在巴西获得上市批准，属于监管准入与市场扩张信息。文中摘要字段仅有“PRNewswire”，没有提供任何研究设计、样本、疗效或安全性数据。此类获批信息可以反映监管机构对既有注册资料的审评结论，但不构成新的临床循证证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "输入只有标题与来源字段，摘要内容为空的新闻稿占位符，未提供适应症、批准依据、试验数据或安全性信息，无法判断产品具体获批范围与临床意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属于企业发布的监管获批公告（二手线索），无原始试验数据、无对照结果、无同行评议全文，不能作为疗效或安全性的证据来源；仅可作为监管准入状态线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "监管批准本身并不新增临床证据，且公告未披露任何新的试验结果或与现有标准治疗的比较数据；相对于既有的肉毒毒素与 HA 填充剂证据体系无新增循证内容。",
+"key_points": [
+"Hugel 宣布肉毒毒素在土耳其、HA 填充剂在巴西获得上市批准，属于市场准入信息",
+"摘要字段无任何研究设计、样本量或疗效/安全性结果",
+"新闻稿属于企业公告类二手信息，未经同行评议研究全文验证",
+"不能据此推断产品在相应适应症中的疗效或安全性优于既有同类产品"
+],
+"limitations": [
+"仅有标题与来源，摘要缺失，无法核实适应症、批准类型（正式批准/临时批准）与审评依据",
+"企业新闻稿存在选择性披露倾向，缺少独立验证",
+"未提供与既有标准治疗或同类产品的比较数据，临床影响无法评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "材料中未提供任何研究设计、样本、对照或统计方法信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，仅有获批事实的转述，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "获批可能扩大当地可及性，但未披露适应症与数据，对临床实践选择的直接影响有限且不可量化。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "对既有肉毒毒素与 HA 填充剂证据体系无新增数据，仅增加区域监管准入信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明获批适应症、人群与使用条件，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效或安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T00:50:28Z"
 }
 }
 }
