@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T08:40:46Z",
+"updated_at": "2026-12-28T11:10:58Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -47635,6 +47635,336 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T08:40:46Z"
+}
+},
+"cec14090f01f": {
+"hash": "6630cf573081e238",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Micropos Medical：意大利媒体报道强调 Raypilot 的积极临床经验",
+"summary_zh": "这是一则企业新闻稿，称 Micropos Medical 的 Raypilot® 技术于 2026 年 12 月 27 日被意大利《L'Eco di Bergamo》报道，提及 Papa Giovanni XXIII 医院的“令人鼓舞的初步临床经验”。摘要只说明该报道存在，未提供任何研究设计、样本量、终点或结果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有“积极临床经验”的定性表述，没有可核对的疗效、安全性数据或终点定义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属于企业发布的二手媒体报道线索（新闻稿提到媒体、媒体提到医院经验），既不是同行评议全文，也不是原始数据报告，不能作为疗效或安全性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "没有新增任何可评估的原始数据或对照结果，只是重复企业已有的宣传叙述。",
+"key_points": [
+"内容仅为公司公告及其被意大利地方媒体报道的事实",
+"提及 Raypilot® 在 Papa Giovanni XXIII 医院的初步临床经验，但没有量化结果",
+"未提供研究设计、样本量或终点"
+],
+"limitations": [
+"企业新闻稿属于利益相关方自述，存在选择性披露偏倚",
+"没有原始试验或登记号可追溯",
+"媒体转载不等于同行评议或监管审评"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "没有研究设计、方法或数据来源描述，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要中没有可评估的结果或统计信息，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "没有临床结局数据，对现有实践无直接影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "相对已有 Raypilot 相关文献或注册信息，未新增可评估证据"
+},
+"applicability": {
+"score": null,
+"reason": "未说明患者人群、医疗机构条件或纳入标准"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性或不良反应信息，获益风险比不可评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T11:10:52Z"
+}
+},
+"ce57c6e284e1": {
+"hash": "e18d1a70c985d1b2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NPR 年度人物回顾：从月经教育少年到失薪仍坚持看诊的医务工作者",
+"summary_zh": "这是 NPR 的年终人物特写集，讲述若干改善社会的个人故事，其中包括一名成为月经教育者的少年和一名失去薪水仍继续接诊的基层卫生工作者。它不属于临床研究，也不是指南或系统评价。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容为人物叙事，没有研究问题、结局或推荐意见可供判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 4,
+"evidence_value_reason_zh": "虽然有 research 标签，但实质是新闻特写或人物回顾，不包含研究设计、样本或结果，没有循证医学证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "不涉及任何治疗或干预的证据更新。",
+"key_points": [
+"NPR 年终人物特写，而非临床研究",
+"无研究设计、样本量或结局数据",
+"与标准治疗或指南推荐无关"
+],
+"limitations": [
+"体裁为新闻报道或人物特写，非同行评议研究",
+"摘要信息高度概括，无法提取任何可评价的方法学要素",
+"被错误标注为 research 类型，需按新闻处理"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性体裁，无方法学可评"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果陈述，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "内容不涉及临床干预或结局，无实践影响"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "对临床证据体系无增量"
+},
+"applicability": {
+"score": null,
+"reason": "无患者人群或适用场景信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预，获益风险不可评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T11:10:52Z"
+}
+},
+"ce1eb918d3ac": {
+"hash": "451a9fdaac273f88",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "医生自述：在治疗害怕 ICE 执法的移民患者时承受自身心理困扰",
+"summary_zh": "NPR 报道一项新研究，称 ICE 对移民社区的突袭扰乱了医疗服务，并显示医生在认为无法保障患者安全时出现二次心理困扰。摘要只给出转述结论，未提供研究设计、样本人群、测量工具或效应量。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻式结论描述，缺乏可核验的设计、样本量、量表和具体结果数据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "这是对某研究的二手新闻报道，摘要层级信息不足以评估偏倚风险与有效性；即使原研究充分，也属卫生健康服务或社会学研究，不直接改变临床治疗标准。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能新增关于医生二次心理负担与医保可及性的健康服务证据，但摘要未给出可评估的原始数据，无法确认其是否成立且可靠。",
+"key_points": [
+"报道称 ICE 执法活动扰乱移民社区医疗服务",
+"新研究提示照护者（医生）出现二次心理困扰",
+"摘要未提供研究设计与量化结果"
+],
+"limitations": [
+"仅为新闻转述，未提供原始研究的方法学细节",
+"无法核对样本、测量工具、效应量与偏倚控制",
+"属卫生政策或健康社会决定因素议题，不直接提供治疗性循证证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未说明为质性、横断面抑或队列设计，无法评分"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅单一新闻转述，没有结果数值或置信区间，确定性很低"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "关注医师职业压力与就医可及性，可能影响卫生服务提供，但不改变治疗决策"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为环境或政策因素对医疗服务的二次影响补充描述性证据，属增量性卫生服务研究"
+},
+"applicability": {
+"score": 25.0,
+"reason": "高度依赖美国移民执法与保险政策情境，外推性有限"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及具体干预，无法评估获益与风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T11:10:52Z"
+}
+},
+"ceb7637c97c2": {
+"hash": "fb74972407eaed9b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "观点：HIV 预防进展正被美国卫生政策拖累",
+"summary_zh": "STAT News 评论文章指出，HIV 暴露前预防（PrEP）已从 2012 年的每日口服药，发展到 2021 年的每两月注射剂、2025 年的每半年注射剂；在研管线包括每年一次注射剂和每月一次口服候选药（3 期），以及正在 FDA 审评中的每周一次口服剂型。作者认为，政策障碍可能使最需要获益的人群无法获得这些选择。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "药品审批时间线与在研剂型的状态陈述较具体，但属于评论性叙述，未附具体研究或监管文件引用，部分需另行核实。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "这是政策评论或观点文章，汇总已知 PrEP 剂型进展，既不提供新试验数据，也不构成指南推荐；其价值主要是提示可及性议题的信息。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文中所列剂型与审批节点大多为已公开信息的重述，未引入任何新的原始结果或系统评价。",
+"key_points": [
+"PrEP 剂型从每日口服、每 2 个月注射发展到每 6 个月注射",
+"在研管线包括每年一次注射剂、每月一次口服（3 期）与每周一次口服（FDA 审评中）",
+"核心论点为政策与获取障碍可能削弱预防获益"
+],
+"limitations": [
+"观点或评论体裁，未经同行评议，属于作者立场而非证据综合",
+"摘要截断，缺少具体引用与数据来源",
+"未讨论依从性、成本效益或长期安全性的量化证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性评论文章，无系统检索或方法学可评"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "所述审批与管线信息与既有公开信息大体一致，但文中未给出可核验引用"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "若可及性问题成立，可能影响 PrEP 选择与人群覆盖，但评论本身不提供疗效证据"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "属于对已知剂型进展与政策的复述与倡议，增量证据有限"
+},
+"applicability": {
+"score": 45.0,
+"reason": "讨论聚焦美国监管与支付政策，其他国家适用性受限"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未系统报告各剂型的获益风险数据，无法评分"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T11:10:52Z"
+}
+},
+"ce31c6e0ac6d": {
+"hash": "cbc5fbe68f7f6eb2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "观点：PCOS 已更名为 PMOS，但保险仍将其中一种治疗视为美容项目",
+"summary_zh": "这是一篇 STAT News 观点/评论文章，作者以自身接受面部电解脱毛的经历，呼吁关注多囊卵巢综合征（已更名为多内分泌代谢性卵巢综合征 PMOS）患者的毛发过多问题及保险覆盖争议。文章不包含原始研究设计、样本量或疗效数据，核心是政策与患者体验层面的主张。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章属观点评论而非研究，其主张（更名与保险覆盖）明确但缺乏可核验的证据支撑，无法从材料判断结论的证据强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "无研究设计、无样本、无结局数据，仅为个人叙事与政策评论，不构成可评价的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为患者体验与保险支付政策观点，未提供新的临床研究数据，不改变既有标准治疗证据基础。",
+"key_points": [
+"文章为观点评论，非原始研究，无研究设计与结局数据。",
+"涉及 PCOS 更名 PMOS 的疾病认知变化与毛发过多（hirsutism）管理。",
+"核心主张为电解脱毛等治疗被保险归为美容项目的问题。"
+],
+"limitations": [
+"非同行评议研究，属评论性内容。",
+"无样本量、对照组或疗效/安全性数据。",
+"更名与保险覆盖主张未提供可核验证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文章，无方法学可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "可能影响患者倡导与支付政策讨论，但对临床决策影响有限。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "未提供新的临床研究证据。"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群与支付体系依赖具体国家/保险制度，材料未说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效或风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T11:10:58Z"
+}
+},
+"ced853a9f80d": {
+"hash": "82fce05f776e600c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "GBA2 调控的己糖基神经酰胺代谢调节 CD8+ T 细胞反应性与效应功能",
+"summary_zh": "Abdelrahman 等在 Cell Reports 报道，GBA2 控制的己糖基神经酰胺代谢构成一个脂质代谢检查点，调节 CD8+ T 细胞膜组织、TCR 反应性与效应功能。GBA2 缺失在特定情境下增强抗病毒与抗肿瘤活性，但在持续性 LCMV 感染中未见相当优势，显示强情境依赖性。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确给出分子机制、细胞类型与情境依赖的结论方向，但缺乏样本量、统计学与具体效应尺寸信息。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属临床前机制研究，揭示新的脂代谢检查点，为未来免疫治疗靶点提供线索，但距离临床应用尚远。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了 GBA2/己糖基神经酰胺代谢调控 CD8+ T 细胞功能的新机制证据，属基础研究增量，而非临床治疗证据。",
+"key_points": [
+"GBA2 控制的己糖基神经酰胺代谢是 CD8+ T 细胞功能的脂质代谢检查点。",
+"GBA2 缺失在特定抗病毒/抗肿瘤情境增强效应功能，但持续 LCMV 感染中无优势，呈情境依赖。",
+"为免疫代谢干预提供潜在靶点，但属临床前证据。"
+],
+"limitations": [
+"仅依据摘要，缺少样本量、统计方法与效应量细节。",
+"为临床前/机制研究，向临床转化尚需验证。",
+"情境依赖性提示疗效可能受疾病阶段与微环境影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "摘要显示使用基因缺失与病毒感染/肿瘤模型，但未见具体实验设计与统计细节。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "机制明确且有多情境验证，但仅摘要层面，重复性与外部验证未知。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "临床前机制发现，短期不影响临床实践。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "提出新的脂质代谢检查点，对免疫代谢领域有增量价值。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "尚处于细胞与动物模型阶段，人体适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供人体或安全性数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T11:10:58Z"
 }
 }
 }
