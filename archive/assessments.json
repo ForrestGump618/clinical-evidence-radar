@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T14:02:29Z",
+"updated_at": "2026-12-28T14:52:46Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -49642,6 +49642,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T14:02:29Z"
+}
+},
+"ceeab29de6aa": {
+"hash": "3ee34dd1cb9a5de9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "丘脑室旁核调控恐惧与消退之间的情绪转换",
+"summary_zh": "该研究（Xue 等，Cell Reports）报告丘脑后部室旁核（PVT）中同时存在恐惧印迹与消退印迹，两者有一个共享的神经元亚群，可在恐惧与消退状态间发生效价（valence）切换。这种可塑性伴随输入来源由蓝斑（LC）向次边缘皮层（IL）的转变，并可能涉及局部 D2 受体信号。属临床前基础神经机制研究，未报告与临床疗效或治疗决策相关的结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有约三句摘要式概述，方向性结论（恐惧/消退印迹、效价切换、LC→IL 输入转变、D2 受体参与）可辨，但无样本量、动物种属、实验范式、统计量或效应量等任何量化结果，无法判断结果的稳健性与可重复性；'may involve' 等措辞显示 D2 机制仍属推测。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "为单一临床前动物机制研究，摘要级信息不足以评估方法学质量（无对照组设置、盲法、样本量、统计方法），且结论停留在环路/输入来源层级，尚无可转化的人体证据，对临床实践与指南不构成影响；对机制文献有一定增量价值，但循证价值定位低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "相对于现有临床标准治疗或既往临床证据，该研究不提供新的疗效、安全性或诊疗路径证据；其新增部分属于实验室层面的情绪记忆环路机制认识（PVT 印迹与效价切换），不构成循证医学意义上的新增临床证据。",
+"key_points": [
+"PVT 后部同时存在恐惧印迹与消退印迹，并共享一部分可发生效价切换的神经元。",
+"该可塑性与 LC→IL 输入来源的转换相关，可能涉及局部 D2 受体信号。",
+"属临床前机制研究，无量化结果与人体数据，不能作为临床决策依据。"
+],
+"limitations": [
+"仅有摘要级信息：无样本量、实验动物种属、恐惧范式与统计方法，无法评估偏倚风险与可重复性。",
+"'may involve local D2 receptor signaling' 属推测性机制，未见因果性（如特异性失活/激活、遗传学操作）证据描述。",
+"临床前单篇研究，结论外推至人类恐惧相关障碍（如 PTSD、焦虑障碍）干预尚需大量转化验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供样本量、分组与对照、盲法、离体/在体记录方式、统计方法等任何方法学细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "单一临床前动物机制研究、仅摘要级描述且部分结论用推测性措辞，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "无人体数据与临床终点，目前不会改变任何诊疗或指南推荐。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "共享恐惧/消退印迹神经元与效价切换、LC→IL 输入转变对情绪记忆环路研究有增量机制价值，但不属临床证据增量。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "研究对象为实验动物环路机制，与人类恐惧消退暴露治疗的靶点转化距离远，适用性未验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未涉及任何人体干预、获益或风险/安全性信息，无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T14:52:46Z"
 }
 }
 }

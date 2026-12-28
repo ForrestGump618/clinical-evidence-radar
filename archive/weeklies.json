@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T14:00:23Z",
+ "updated_at": "2026-12-28T14:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T14:00:23Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 49 条；从当前候选池保留的 49 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-28T14:50:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 50 条；从当前候选池保留的 50 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 49,
-    "total_items": 1127,
+    "new_items": 50,
+    "total_items": 1128,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -120,6 +120,23 @@
        "tags": []
       },
       {
+       "id": "ceeab29de6aa",
+       "title": "丘脑室旁核调控恐惧与消退之间的情绪转换",
+       "original_title": "Paraventricular nucleus of the thalamus regulates emotional transition between fear and extinction",
+       "summary": "该研究（Xue 等，Cell Reports）报告丘脑后部室旁核（PVT）中同时存在恐惧印迹与消退印迹，两者有一个共享的神经元亚群，可在恐惧与消退状态间发生效价（valence）切换。这种可塑性伴随输入来源由蓝斑（LC）向次边缘皮层（IL）的转变，并可能涉及局部 D2 受体信号。属临床前基础神经机制研究，未报告与临床疗效或治疗决策相关的结果。",
+       "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01618-9?rss=yes",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceeab29de6aa",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceeab29de6aa.html",
+       "source_name": "Cell Reports · Cell Press",
+       "venue": "Cell Reports · Cell Press",
+       "published_at": "2026-12-28T00:00:00Z",
+       "group": "研究证据",
+       "type": "research",
+       "score": 25.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      },
+      {
        "id": "ceb7637c97c2",
        "title": "观点：HIV 预防进展正被美国卫生政策拖累",
        "original_title": "Opinion: HIV prevention is being held back by American health policy",
@@ -150,23 +167,6 @@
        "group": "研究证据",
        "type": "research",
        "score": 11.5,
-       "score_label": "信息不足",
-       "tags": []
-      },
-      {
-       "id": "ce57c6e284e1",
-       "title": "NPR 年度人物回顾：从月经教育少年到失薪仍坚持看诊的医务工作者",
-       "original_title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-       "summary": "这是 NPR 的年终人物特写集，讲述若干改善社会的个人故事，其中包括一名成为月经教育者的少年和一名失去薪水仍继续接诊的基层卫生工作者。它不属于临床研究，也不是指南或系统评价。",
-       "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce57c6e284e1",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce57c6e284e1.html",
-       "source_name": "NPR Topics: Health",
-       "venue": "NPR Topics: Health",
-       "published_at": "2026-12-28T10:00:00Z",
-       "group": "研究证据",
-       "type": "research",
-       "score": 0.0,
        "score_label": "信息不足",
        "tags": []
       }
@@ -964,6 +964,7 @@
    "ced106fafb67",
    "ced853a9f80d",
    "cee72733b5b6",
+   "ceeab29de6aa",
    "cef0adb4345f",
    "cef1ab8d5f49",
    "cef2f2b8a954",
@@ -1804,6 +1805,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceeab29de6aa",
+    "title": "丘脑室旁核调控恐惧与消退之间的情绪转换",
+    "original_title": "Paraventricular nucleus of the thalamus regulates emotional transition between fear and extinction",
+    "summary": "该研究（Xue 等，Cell Reports）报告丘脑后部室旁核（PVT）中同时存在恐惧印迹与消退印迹，两者有一个共享的神经元亚群，可在恐惧与消退状态间发生效价（valence）切换。这种可塑性伴随输入来源由蓝斑（LC）向次边缘皮层（IL）的转变，并可能涉及局部 D2 受体信号。属临床前基础神经机制研究，未报告与临床疗效或治疗决策相关的结果。",
+    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01618-9?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceeab29de6aa",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceeab29de6aa.html",
+    "source_name": "Cell Reports · Cell Press",
+    "venue": "Cell Reports · Cell Press",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
