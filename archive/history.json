@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T16:30:40Z",
+ "updated_at": "2026-12-28T18:10:19Z",
  "items": {
+  "ce97c7c0af8c": {
+   "title": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
+   "title_zh": "ACROBiosystems 与 bioSeedin 联合发起“Design to Deal”全球 AI 蛋白质药物设计挑战赛",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-28T18:05:00Z",
+   "first_seen_at": "2026-12-28T18:10:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/acrobiosystems-and-bioseedin-jointly-launch-the-design-to-deal-global-ai-protein-drug-design-challenge-302975227.html",
+   "evidence_value_score": 3,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ceb61852c349": {
    "title": "HealthWell Foundation Opens New Fund to Assist Individuals Living with Castleman Disease",
    "title_zh": "HealthWell Foundation 设立新基金，为 Castleman 病患者提供经济援助",

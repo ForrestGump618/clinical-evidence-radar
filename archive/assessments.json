@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T16:31:36Z",
+"updated_at": "2026-12-28T18:11:10Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -49972,6 +49972,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T16:31:36Z"
+}
+},
+"ce97c7c0af8c": {
+"hash": "1100a680c8c4b07b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ACROBiosystems 与 bioSeedin 联合发起“Design to Deal”全球 AI 蛋白质药物设计挑战赛",
+"summary_zh": "这是一则产业新闻稿，宣布 ACROBiosystems 与 bioSeedin 共同举办面向全球的 AI 蛋白质药物设计竞赛（“Design to Deal”）。文中未报告任何临床研究设计、入组样本、疗效或安全性数据，也未披露具体的监管获批信息或已发表试验结果。该条目属于活动/合作公告类二手线索，不构成循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为赛事发起公告，无研究终点、结果数据或临床推荐；赛事结果尚未产生，任何可评价的结论均处于待定状态",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "材料仅有活动名称、主办方与合作方，缺乏研究设计、样本量、终点与结果等任何可用于证据评价的要素，属于产业资讯而非研究或指南证据",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供任何原始试验数据或系统评价结果，相对于现有 AI 药物设计领域的既有证据无新增循证内容",
+"key_points": [
+"内容为全球 AI 蛋白质药物设计竞赛的发布与合作公告",
+"未披露任何临床前/临床数据、终点或受试者信息",
+"属产业新闻稿，非同行评议研究、监管批准文件或指南"
+],
+"limitations": [
+"无摘要实质内容（摘要仅有“PRNewswire”），无法评估任何方法学要素",
+"新闻稿属企业/主办方口径，可能存在宣传性表述，未经同行评议验证",
+"竞赛结果与后续产出尚不存在，无法判断其对临床实践或证据体系的影响"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、无样本、无终点，方法学质量无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据或结论，证据确定性无从判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及临床结局或患者人群，对临床实践影响的判断依据缺失"
+},
+"incremental_value": {
+"score": null,
+"reason": "仅公告活动发起，无新增数据，增量价值无法量化"
+},
+"applicability": {
+"score": null,
+"reason": "未描述目标适应症、人群或使用场景，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或不良事件信息，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T18:11:10Z"
 }
 }
 }
