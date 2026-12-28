@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T13:30:20Z",
+ "updated_at": "2026-12-28T13:40:18Z",
  "items": {
   "ce4d73667380": {
    "title": "IM Cannabis Announces Space Defense Innovations Signs Letter of Intent for Industrial and Commercial Cooperation in Electronic Fuzes in Poland",
@@ -180,7 +180,7 @@
   },
   "ceffa6482628": {
    "title": "Anti-CTLA4-NF mAb (BMS986218), Nivolumab, and Stereotactic Body Radiation Therapy for the Treatment of Metastatic Solid Malignancies",
-   "title_zh": "",
+   "title_zh": "抗CTLA4-NF单抗（BMS-986218）联合Nivolumab与立体定向体部放疗治疗转移性实体瘤的I/II期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -190,13 +190,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04785287",
-   "evidence_value_score": 62,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "cefea2f0a239": {
    "title": "Phase 2b Controlled Study of Dosing Techniques - Part B",
-   "title_zh": "",
+   "title_zh": "IVW-1001眼睑湿巾0.2%与0.4%剂量探索的2b期对照研究（Part B）",
    "item_type": "trial",
    "specialty_id": "ophthalmology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -206,13 +206,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07161011",
-   "evidence_value_score": 62,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "cefce4ec43a1": {
    "title": "177 LuPSMA-617 vs Docetaxel in Metastatic Castration Resistant and PSMA-Positive Prostate Cancer",
-   "title_zh": "",
+   "title_zh": "177Lu-PSMA-617对比多西他赛治疗转移性去势抵抗性PSMA阳性前列腺癌的随机II期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -224,7 +224,7 @@
    "url": "https://clinicaltrials.gov/study/NCT04663997",
    "evidence_value_score": 62,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "cef9d992de2b": {
    "title": "A Study to Evaluate the Safety and Efficacy of MK-1406/CD388 for Prevention of Influenza (MK-1406-005/CD388.SQ.3.06)",
@@ -324,7 +324,7 @@
   },
   "ced0bf3266b9": {
    "title": "A Study of BRII-296 in Adults With Severe Postpartum Depression (PPD)",
-   "title_zh": "",
+   "title_zh": "BRII-296联合Depo Medrol治疗成人重度产后抑郁的II期研究",
    "item_type": "trial",
    "specialty_id": "psychiatry",
    "published_at": "2026-12-28T00:00:00Z",
@@ -334,9 +334,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06057012",
-   "evidence_value_score": 58,
+   "evidence_value_score": 27,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ced09d591c96": {
    "title": "A Trial of Metformin in Individuals With Fragile X Syndrome",
@@ -660,7 +660,7 @@
   },
   "ce3d97d64620": {
    "title": "EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease",
-   "title_zh": "",
+   "title_zh": "EASi-PROTKT™：Vicadrostat（BI 690517）联合恩格列净治疗2型糖尿病合并高血压及心血管疾病患者的III期研究",
    "item_type": "trial",
    "specialty_id": "cardiology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -670,7 +670,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07064473",
-   "evidence_value_score": 35,
+   "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -740,7 +740,7 @@
   },
   "ce067f7a2a19": {
    "title": "A Study to Test Whether Vicadrostat in Combination With Empagliflozin Helps People With Heart Failure",
-   "title_zh": "",
+   "title_zh": "Vicadrostat（BI 690517）联合恩格列净治疗心力衰竭的III期研究",
    "item_type": "trial",
    "specialty_id": "cardiology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -750,13 +750,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06424288",
-   "evidence_value_score": 35,
+   "evidence_value_score": 19,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce039151c0dd": {
    "title": "Long-term Extension Study to Evaluate Safety and Tolerability of Admilparant in Participants With Pulmonary Fibrosis",
-   "title_zh": "",
+   "title_zh": "Admilparant（BMS-986278）在肺纤维化患者中评价长期安全性与耐受性的扩展研究",
    "item_type": "trial",
    "specialty_id": "respiratory",
    "published_at": "2026-12-28T00:00:00Z",
@@ -766,7 +766,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07441408",
-   "evidence_value_score": 35,
+   "evidence_value_score": 15,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },

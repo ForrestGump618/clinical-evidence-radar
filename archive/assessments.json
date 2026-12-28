@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T13:34:31Z",
+"updated_at": "2026-12-28T13:45:09Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -48735,6 +48735,391 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T13:34:31Z"
+}
+},
+"ceffa6482628": {
+"hash": "2fccf4fbed65a79d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "抗CTLA4-NF单抗（BMS-986218）联合Nivolumab与立体定向体部放疗治疗转移性实体瘤的I/II期研究",
+"summary_zh": "M.D. Anderson开展的I/II期研究，评估BMS-986218联合纳武利尤单抗及SBRT治疗转移性实体瘤的安全性与耐受性。该研究已终止，登记样本量仅10例；结果显示Arm 1和Arm 2分别有2例和3例发生严重不良事件（SAE），但未提供各组样本量、剂量、终止原因或疗效数据。属于极小样本、被提前终止的安全性探索，无法支撑疗效或推荐结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "研究状态为Terminated，且未说明终止原因；结果仅有SAE计数字段，缺少分母、剂量分组定义、疗效终点及统计分析，无法形成明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "提前终止、N=10的剂量探索安全性数据，仅报告SAE粗略计数，无对照、无疗效终点、无终止原因说明，方法学与结果信息均严重不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "BMS-986218是一种尚处早期研发阶段的抗CTLA-4抗体，在已终止的10例样本中仅有安全性计数，并不构成相对于PD-1/CTLA-4联合及SBRT既有证据的增量循证证据。",
+"key_points": [
+"I/II期、已终止、登记样本量仅10例",
+"仅报告SAE计数（2例 vs 3例），无分母与疗效数据",
+"联合方案为BMS-986218＋纳武利尤单抗＋SBRT，未提供剂量与终止原因"
+],
+"limitations": [
+"研究提前终止且未说明原因，结果可解释性受限",
+"缺少各组样本量、剂量信息与统计分析，无法计算事件率",
+"无疗效终点数据，不能判断联合方案活性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 15.0,
+"reason": "提前终止，结果仅有SAE计数，无分母、无对照、无统计检验，方法学信息严重缺失。"
+},
+"certainty_of_evidence": {
+"score": 12.0,
+"reason": "仅极少数注册结果字段，无法评估效应量与不确定性，结论基本不可确定。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "无疗效数据，安全性信息不完整，对当前临床实践几乎无影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "该药为早期在研抗体，结果显示信息有限，未提供相对现有PD-1/CTLA-4及SBRT证据的新增信息。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "人群定义宽泛，涉及多种转移性实体瘤，且无剂量信息，难以外推至具体适用人群。"
+},
+"benefit_risk": {
+"score": 18.0,
+"reason": "仅知2/3例SAE计数，因缺少各组样本量，无法估算获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:40:43Z"
+}
+},
+"cefea2f0a239": {
+"hash": "c387948b22ad0b68",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "IVW-1001眼睑湿巾0.2%与0.4%剂量探索的2b期对照研究（Part B）",
+"summary_zh": "IVIEW Therapeutics开展的随机、双盲、剂量-反应2b期研究（Part B），在干眼患者中比较IVW-1001眼睑湿巾0.2%与0.4%两种浓度，共30例，已完成。第8天SANDE症状评分较未治疗基线的平均变化分别为-3.53与-7.36分；总角膜荧光素染色变化分别为-1.0与-0.5（0-20分制）。数据提示症状意向和角膜染色改善幅度均很小，高浓度症状改善更明显但染色改善反而更小，且研究没有载体对照组，因而难以区分 tratamientopecific 效应与安慰剂效应。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "有已完成研究的注册结果数值（SANDE与角膜染色变化），但仅报告各剂量组相对未治疗基线的变化均值，无组间比较、无置信区间与统计检验，方向与临床意义仍不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "小样本（N=30）、短期（第8天）、无载体对照的剂量-反应探索研究，效应量小且缺乏组间统计推断，仅能作为后续研究的假设生成线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "IVW-1001为在研外用制剂，本次为2b期剂量探索，提供了初步症状/体征信号，但由于无对照组且效应量小，尚不能确认为新增加的有效性证据。",
+"key_points": [
+"双盲、剂量-反应2b期Part B，共30例干眼患者",
+"第8天SANDE变化：0.2%组-3.53，0.4%组-7.36（0-100分）",
+"角膜染色变化：0.2%组-1.0，0.4%组-0.5（0-20分）"
+],
+"limitations": [
+"无载体/安慰剂对照组，仅与未治疗基线比较",
+"样本量小（N=30）、观察期仅8天，无组间统计学比较",
+"未报告随机化比例、脱落率与安全性数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "采用双盲与剂量-反应设计是优点，但无载体对照、样本量小、仅8天随访，且未报告组间统计比较。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "仅给出各组相对未治疗基线的均值变化，无置信区间、无p值，结果易受安慰剂效应与自然波动影响。"
+},
+"clinical_impact": {
+"score": 28.0,
+"reason": "效应量小（SANDE约3-7分、染色不足1分），目前不足以影响干眼治疗实践。"
+},
+"incremental_value": {
+"score": 32.0,
+"reason": "为新在研外用产品的早期剂量信号，与现有干眼治疗相比尚未显示增量优势。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "干眼为常见人群且眼睑湿巾为低门槛外用给药，但入组标准与人群特征未在摘要中详述。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "外用眼睑给药风险总体低，但研究未报告安全性结果，获益幅度尚不确切。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:40:43Z"
+}
+},
+"cefce4ec43a1": {
+"hash": "849e177871f978f4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "177Lu-PSMA-617对比多西他赛治疗转移性去势抵抗性PSMA阳性前列腺癌的随机II期研究",
+"summary_zh": "加拿大癌症试验组（CCTG）开展的随机II期研究，在PSMA阳性mCRPC中比较177Lu-PSMA-617与多西他赛，计划样本量200例，目前处于在研但停止招募状态。已登记结果显示：影像学无进展生存期（rPFS）中位数分别为8.6个月与10.7个月，HR 1.02（90% CI 0.77-1.35，p=0.54，优效性检验），未见177Lu-PSMA-617优于多西他赛。该结果提示在该人群中放射性配体治疗相对紫杉类化疗无rPFS优势，与既有后线/ARPI后线证据形成补充，但仅属II期、统计学效能有限，不足以改变多西他赛作为对照/可选方案的定位。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点rPFS的组间比较数值与HR、CI已明确报告，方向清晰（无优效），但为优效性设计失败的II期研究、使用90% CI，且未提供总生存、PSA应答、安全性等，结论强度仍属中等。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "随机对照设计、样本量200例，直接比较放射性配体治疗与多西他赛化疗，具有临床相关问题（治疗顺序选择）的增量信息；但为II期、事件数有限、仅报告单一主要终点且为优效性阴性结果，尚未达到实践改变级别。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在177Lu-PSMA-617已有（既往接受过化疗/ARPI后）证据背景下，本研究提供了与多西他赛头对头随机比较的rPFS数据，属新增的对照性证据，尽管为阴性结果。",
+"key_points": [
+"随机II期，N=200，177Lu-PSMA-617 vs 多西他赛，PSMA阳性mCRPC",
+"rPFS中位8.6 vs 10.7个月，HR 1.02（90% CI 0.77-1.35），p=0.54",
+"未见优效于多西他赛；属优效性设计阴性结果"
+],
+"limitations": [
+"仅II期设计，事件数与统计效能有限，使用90% CI",
+"未报告OS、PSA/PFS应答、安全性与生活质量数据",
+"摘要未说明既往治疗线数与是否化疗经治，影响外推性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "随机对照、预设主要终点与HR/CI报告，方法学尚可；但为开放式II期设计且未给出盲法与分层、事件数等细节。"
+},
+"certainty_of_evidence": {
+"score": 52.0,
+"reason": "仅单一主要终点且为优效性阴性结果，90% CI仍较宽（0.77-1.35），不能排除中等效应差异。"
+},
+"clinical_impact": {
+"score": 58.0,
+"reason": "直接回答“放射性配体 vs 多西他赛”的治疗顺序问题，但阴性结果更多支持既有化疗选择而非改变实践。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "新增了与多西他赛头对头随机的对照数据，填补既往多以ARPI改变为对照的证据空白。"
+},
+"applicability": {
+"score": 58.0,
+"reason": "PSMA阳性mCRPC为明确人群，但需PSMA影像筛选，且摘要未交代既往治疗史，可能影响适用边界。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "rPFS未见获益，而两类治疗毒性谱不同；缺少安全性数据，获益风险平衡暂难判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:40:43Z"
+}
+},
+"ced0bf3266b9": {
+"hash": "d6d1585b1f96a402",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "BRII-296联合Depo Medrol治疗成人重度产后抑郁的II期研究",
+"summary_zh": "Brii Biosciences开展的2a期开放标签、单臂研究，纳入11例重度产后抑郁患者，接受BRII-296两次肌内注射并联合Depo Medrol，主要评估安全性与耐受性。结果显示11例均出现至少1例TEAE、0例SAE，严重度以轻度8例、中度3例为主，未见严重或危及生命的AE；未报告抑郁症状学疗效终点数据。该研究为小样本、无对照的早期安全性研究，不能用于评估疗效或形成用药推荐。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "安全性主要终点数值明确（11例TEAE、0例SAE、8轻/3中），但仅有单臂描述，且生命体征等结果字段编码含义不清，疗效终点缺失。",
+"evidence_value_level": "low",
+"evidence_value_score": 27,
+"evidence_value_reason_zh": "2a期、开放标签、单臂、N=11的早期安全性研究，无对照、描述性分析，仅能提示短期耐受性，远不足以评价疗效或改变实践。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "重度产后抑郁已有获批的γ-氨基丁酸A受体调节剂类治疗，本研究仅提供11例短期安全性描述，未报告疗效，不构成新增的循证治疗证据。",
+"key_points": [
+"开放标签单臂2a期，N=11，重度产后抑郁",
+"11例均有TEAE，0例SAE，主要为轻度（8例）与中度（3例）",
+"未报告抑郁症状学疗效结果"
+],
+"limitations": [
+"单臂无对照、样本量极小（N=11），无法归因疗效",
+"随访仅至第45天，难以评价少见或长期不良事件",
+"结果字段编码与部分终点描述不清，疗效数据缺失"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 28.0,
+"reason": "开放标签、单臂、无对照、描述性统计，方法学不足以支撑疗效推断。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "N=11的单臂数据，无法评估相对效应量与不确定性。"
+},
+"clinical_impact": {
+"score": 18.0,
+"reason": "无疗效终点，短期安全性数据尚不能影响用药决策。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "对该在研制剂属早期安全性线索，但相对现有PPD治疗证据无实质增量。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "重度PPD人群明确，但样本极小、单中心/单臂，外推性与普适性有限。"
+},
+"benefit_risk": {
+"score": 28.0,
+"reason": "短期内0例SAE、以轻中度AE为主提示短期耐受性可接受，但缺乏疗效与长期安全性，获益风险无法权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:40:43Z"
+}
+},
+"ce3d97d64620": {
+"hash": "2de4bd0b5cccb40c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "EASi-PROTKT™：Vicadrostat（BI 690517）联合恩格列净治疗2型糖尿病合并高血压及心血管疾病患者的III期研究",
+"summary_zh": "这是Boehringer Ingelheim注册的一项III期随机、双盲、安慰剂对照试验，计划纳入约11800例无心力衰竭病史但合并2型糖尿病、高血压和心血管疾病的成人，比较Vicadrostat（醛固酮合酶抑制剂BI 690517）联合恩格列净与安慰剂联合恩格列净对心血管风险的影响。受试者随机分组，每日服药，随访最长约4年3个月。目前状态为招募中，尚无结果公布，主要终点也未在注册摘要中列出。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有 ClinicalTrials.gov 注册信息（招募中、无结果、无主要终点明细），无法判断疗效或安全性结论是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "注册信息本身不构成疗效证据；该项研究虽为大样本III期随机对照设计，但尚未产生任何结果数据，当前仅有研究和设计描述。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前没有任何结果输出，因此尚未新增循证证据；其潜在增量在于：在“无心力衰竭的2型糖尿病合并高血压及心血管疾病”人群中，用心血管结局验证醛固酮合酶抑制剂联合SGLT2抑制剂，但目前无法确认能否实现。",
+"key_points": [
+"III期随机、双盲、安慰剂对照：Vicadrostat+恩格列净对比安慰剂+恩格列净",
+"目标人群：2型糖尿病、高血压及心血管疾病且无心力衰竭病史的成人，计划样本约11800例",
+"状态为招募中，尚无结果；主要终点未在注册摘要中列出"
+],
+"limitations": [
+"仅有注册信息，无结果、无主要终点/统计假设与效应量信息",
+"注册摘要被截断，访视与安全性监测细节不完整",
+"若本研究后续读出，仍需同行评议全文核验，注册状态不能作为疗效结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 72.0,
+"reason": "从注册信息看，研究采用大样本（约11800例）、随机双盲和安慰剂对照的三期设计；但方案细节、主要终点定义与统计分析计划未在注册材料中呈现。"
+},
+"certainty_of_evidence": {
+"score": 12.0,
+"reason": "无任何结果数据，无法形成效应估计或确定性判断。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "在以心血管事件为结局的大样本研究中，若结果阳性可能影响该人群风险管理的实践；当前仅为潜在影响，尚未证实。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "在无心力衰竭的2型糖尿病合并心血管疾病人群中，用心血管结局验证醛固酮合酶抑制剂联合SGLT2抑制剂的组合，属于目前证据较少的增量方向，但尚未产生证据。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "目标人群为常见的2型糖尿病合并高血压及心血管疾病，样本量大、地域范围可能较广，外推性较好；具体入选标准未见完整。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺乏安全性与耐受性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:45:09Z"
+}
+},
+"ce067f7a2a19": {
+"hash": "ad57e5f4c8781833",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Vicadrostat（BI 690517）联合恩格列净治疗心力衰竭的III期研究",
+"summary_zh": "这是Boehringer Ingelheim注册的一项III期随机双盲试验，计划纳入约6800例左心室射血分数（LVEF）≥40%的心力衰竭成人，比较Vicadrostat联合恩格列净与安慰剂联合恩格列净的疗效与安全性。研究无固定疗程，持续至累积足够疗效数据。目前状态为招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有注册信息（招募中，无结果，未列出主要终点），无法判断疗效结论是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 19,
+"evidence_value_reason_zh": "仅有研究注册描述，没有结果或终点数据；虽为III期随机对照设计，但尚未任何证据产出。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "当前没有结果可用，因此未新增证据；潜在增量在于填补醛固酮合酶抑制剂在LVEF≥40%心力衰竭人群中的证据空白，待数据公布后才能判断。",
+"key_points": [
+"III期随机双盲：Vicadrostat+恩格列净对比安慰剂+恩格列净",
+"目标人群为LVEF≥40%的有症状心力衰竭成人，计划约6800例",
+"无固定疗程、事件驱动设计；目前招募中且无法查看结果"
+],
+"limitations": [
+"仅有注册信息，无主要终点、事件数、随访时长、结果数据",
+"摘要缺失关键疗效与安全性参数，无法评估效应大小",
+"注册状态与设计不构成临床推荐依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "随机双盲、安慰剂对照、样本量大，设计总体稳健；但主要终点与统计分析细节未见于注册摘要。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "无结果公布，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 58.0,
+"reason": "LVEF≥40%的心力衰竭治疗选择有限；若阳性结果可能对实践有影响，但当前仅属潜在。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "醛固酮合酶抑制剂在该人群中的证据还是空白，方向上有探索价值；但因采用事件驱动设计，验证周期长，目前尚未产生增量证据。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "面向LVEF≥40%心力衰竭成人，人群广泛；但完整入选、排除标准与地区分布未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/耐受性数据，获益风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:45:09Z"
+}
+},
+"ce039151c0dd": {
+"hash": "93606589021b2a63",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Admilparant（BMS-986278）在肺纤维化患者中评价长期安全性与耐受性的扩展研究",
+"summary_zh": "这是Bristol-Myers Squibb注册的一项III期长期扩展研究，计划纳入约2380例已完成母研究（IPF的IM027-068、进行性肺纤维化PPF的IM027-1015）的受试者，评估Admilparant的药长期安全性与耐受性。目前状态为招募中，没有结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，招募中且无结果，主要终点明细也未提供，研究目的仅涉及安全性和耐受性，结论尚不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "长期扩展研究通常仅提供安全性延续数据，且当前尚无任何结果；在既有效益证据尚未经过评议全文证实的情况下，证据价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前没有结果，未新增证据；其潜在价值限于补充长期安全性数据，而非疗效证据。",
+"key_points": [
+"设计为已完成后母研究受试者的长期扩展，主要目的是安全性与耐受性",
+"涵盖特发性肺纤维化（IPF）与进行性肺纤维化（PPF）两类人群，计划约2380例",
+"招募中、无结果，未见对照和主要终点明细"
+],
+"limitations": [
+"扩展研究通常无对照、非疗效终点，易受幸存者与选择偏倚影响",
+"仅有注册描述，无任何安全性数据输出",
+"母研究结果未在本次输入中提供，无法判断该药的疗效与获益风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 42.0,
+"reason": "长期扩展性研究多有单臂或开放标签、无对照的特点，偏倚控制较弱；注册摘要未说明对照与盲法细节。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "无结果公布，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 32.0,
+"reason": "长期安全性数据对用药监测有一定参考价值，但单独难以改变疗效导向的临床实践。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "增量主要体现为暴露时长与安全性谱，而非新的疗效证据。"
+},
+"applicability": {
+"score": 48.0,
+"reason": "仅适用于已完成母研究的IPF/PPF受试者，外推范围受限且与母研究入组条件绑定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性结果数据，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:45:09Z"
 }
 }
 }

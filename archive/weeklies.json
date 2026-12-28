@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T13:30:20Z",
+ "updated_at": "2026-12-28T13:40:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T13:30:20Z",
+   "generated_at": "2026-12-28T13:40:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 47 条；从当前候选池保留的 47 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 47,
@@ -1194,9 +1194,9 @@
    },
    {
     "id": "ceffa6482628",
-    "title": "Anti-CTLA4-NF mAb (BMS986218), Nivolumab, and Stereotactic Body Radiation Therapy for the Treatment of Metastatic Solid Malignancies",
+    "title": "抗CTLA4-NF单抗（BMS-986218）联合Nivolumab与立体定向体部放疗治疗转移性实体瘤的I/II期研究",
     "original_title": "Anti-CTLA4-NF mAb (BMS986218), Nivolumab, and Stereotactic Body Radiation Therapy for the Treatment of Metastatic Solid Malignancies",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "M.D. Anderson开展的I/II期研究，评估BMS-986218联合纳武利尤单抗及SBRT治疗转移性实体瘤的安全性与耐受性。该研究已终止，登记样本量仅10例；结果显示Arm 1和Arm 2分别有2例和3例发生严重不良事件（SAE），但未提供各组样本量、剂量、终止原因或疗效数据。属于极小样本、被提前终止的安全性探索，无法支撑疗效或推荐结论。",
     "url": "https://clinicaltrials.gov/study/NCT04785287",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceffa6482628",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceffa6482628.html",
@@ -1205,15 +1205,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 10.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "cefea2f0a239",
-    "title": "Phase 2b Controlled Study of Dosing Techniques - Part B",
+    "title": "IVW-1001眼睑湿巾0.2%与0.4%剂量探索的2b期对照研究（Part B）",
     "original_title": "Phase 2b Controlled Study of Dosing Techniques - Part B",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "IVIEW Therapeutics开展的随机、双盲、剂量-反应2b期研究（Part B），在干眼患者中比较IVW-1001眼睑湿巾0.2%与0.4%两种浓度，共30例，已完成。第8天SANDE症状评分较未治疗基线的平均变化分别为-3.53与-7.36分；总角膜荧光素染色变化分别为-1.0与-0.5（0-20分制）。数据提示症状意向和角膜染色改善幅度均很小，高浓度症状改善更明显但染色改善反而更小，且研究没有载体对照组，因而难以区分 tratamientopecific 效应与安慰剂效应。",
     "url": "https://clinicaltrials.gov/study/NCT07161011",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefea2f0a239",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefea2f0a239.html",
@@ -1222,15 +1222,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 36.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "cefce4ec43a1",
-    "title": "177 LuPSMA-617 vs Docetaxel in Metastatic Castration Resistant and PSMA-Positive Prostate Cancer",
+    "title": "177Lu-PSMA-617对比多西他赛治疗转移性去势抵抗性PSMA阳性前列腺癌的随机II期研究",
     "original_title": "177 LuPSMA-617 vs Docetaxel in Metastatic Castration Resistant and PSMA-Positive Prostate Cancer",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "加拿大癌症试验组（CCTG）开展的随机II期研究，在PSMA阳性mCRPC中比较177Lu-PSMA-617与多西他赛，计划样本量200例，目前处于在研但停止招募状态。已登记结果显示：影像学无进展生存期（rPFS）中位数分别为8.6个月与10.7个月，HR 1.02（90% CI 0.77-1.35，p=0.54，优效性检验），未见177Lu-PSMA-617优于多西他赛。该结果提示在该人群中放射性配体治疗相对紫杉类化疗无rPFS优势，与既有后线/ARPI后线证据形成补充，但仅属II期、统计学效能有限，不足以改变…",
     "url": "https://clinicaltrials.gov/study/NCT04663997",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefce4ec43a1",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefce4ec43a1.html",
@@ -1239,8 +1239,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 68.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
@@ -1330,9 +1330,9 @@
    },
    {
     "id": "ced0bf3266b9",
-    "title": "A Study of BRII-296 in Adults With Severe Postpartum Depression (PPD)",
+    "title": "BRII-296联合Depo Medrol治疗成人重度产后抑郁的II期研究",
     "original_title": "A Study of BRII-296 in Adults With Severe Postpartum Depression (PPD)",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "Brii Biosciences开展的2a期开放标签、单臂研究，纳入11例重度产后抑郁患者，接受BRII-296两次肌内注射并联合Depo Medrol，主要评估安全性与耐受性。结果显示11例均出现至少1例TEAE、0例SAE，严重度以轻度8例、中度3例为主，未见严重或危及生命的AE；未报告抑郁症状学疗效终点数据。该研究为小样本、无对照的早期安全性研究，不能用于评估疗效或形成用药推荐。",
     "url": "https://clinicaltrials.gov/study/NCT06057012",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced0bf3266b9",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced0bf3266b9.html",
@@ -1341,8 +1341,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 63.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
@@ -1653,9 +1653,9 @@
    },
    {
     "id": "ce3d97d64620",
-    "title": "EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease",
+    "title": "EASi-PROTKT™：Vicadrostat（BI 690517）联合恩格列净治疗2型糖尿病合并高血压及心血管疾病患者的III期研究",
     "original_title": "EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是Boehringer Ingelheim注册的一项III期随机、双盲、安慰剂对照试验，计划纳入约11800例无心力衰竭病史但合并2型糖尿病、高血压和心血管疾病的成人，比较Vicadrostat（醛固酮合酶抑制剂BI 690517）联合恩格列净与安慰剂联合恩格列净对心血管风险的影响。受试者随机分组，每日服药，随访最长约4年3个月。目前状态为招募中，尚无结果公布，主要终点也未在注册摘要中列出。",
     "url": "https://clinicaltrials.gov/study/NCT07064473",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce3d97d64620",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce3d97d64620.html",
@@ -1664,8 +1664,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 9.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -1738,9 +1738,9 @@
    },
    {
     "id": "ce067f7a2a19",
-    "title": "A Study to Test Whether Vicadrostat in Combination With Empagliflozin Helps People With Heart Failure",
+    "title": "Vicadrostat（BI 690517）联合恩格列净治疗心力衰竭的III期研究",
     "original_title": "A Study to Test Whether Vicadrostat in Combination With Empagliflozin Helps People With Heart Failure",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是Boehringer Ingelheim注册的一项III期随机双盲试验，计划纳入约6800例左心室射血分数（LVEF）≥40%的心力衰竭成人，比较Vicadrostat联合恩格列净与安慰剂联合恩格列净的疗效与安全性。研究无固定疗程，持续至累积足够疗效数据。目前状态为招募中，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT06424288",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce067f7a2a19",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce067f7a2a19.html",
@@ -1749,15 +1749,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 8.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "ce039151c0dd",
-    "title": "Long-term Extension Study to Evaluate Safety and Tolerability of Admilparant in Participants With Pulmonary Fibrosis",
+    "title": "Admilparant（BMS-986278）在肺纤维化患者中评价长期安全性与耐受性的扩展研究",
     "original_title": "Long-term Extension Study to Evaluate Safety and Tolerability of Admilparant in Participants With Pulmonary Fibrosis",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是Bristol-Myers Squibb注册的一项III期长期扩展研究，计划纳入约2380例已完成母研究（IPF的IM027-068、进行性肺纤维化PPF的IM027-1015）的受试者，评估Admilparant的药长期安全性与耐受性。目前状态为招募中，没有结果数据。",
     "url": "https://clinicaltrials.gov/study/NCT07441408",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce039151c0dd",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce039151c0dd.html",
@@ -1766,8 +1766,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 4.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
