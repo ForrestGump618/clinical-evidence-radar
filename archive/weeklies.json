@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T13:40:18Z",
+ "updated_at": "2026-12-28T13:50:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T13:40:18Z",
+   "generated_at": "2026-12-28T13:50:16Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 47 条；从当前候选池保留的 47 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 47,
@@ -1398,9 +1398,9 @@
    },
    {
     "id": "cec40f22f941",
-    "title": "Multiple Micronutrient Supplementation for Maternal Anemia Prevention in Tanzania",
+    "title": "坦桑尼亚孕期贫血预防的多重微量营养素补充（MMS）研究",
     "original_title": "Multiple Micronutrient Supplementation for Maternal Anemia Prevention in Tanzania",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项个体随机、III 期对照试验（计划入组 6381 例），比较含 45 mg 和 60 mg 元素铁的 MMS 与含 30 mg 元素铁的标准 UNIMMAP 配方 MMS 对孕期中重度贫血的影响。研究目的是为坦桑尼亚等目前使用含 60 mg 铁 IFA 的国家提供选择 MMS 铁剂量的依据。该研究目前处于 Active Not Recruiting 状态，尚无结果发布。",
     "url": "https://clinicaltrials.gov/study/NCT06079918",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec40f22f941",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec40f22f941.html",
@@ -1409,15 +1409,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 31.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ceb886cc8494",
-    "title": "Gestational Hypertension and Preeclampsia Blood Pressure (BP) Treatment Goals Less Than 140/90 vs. Less Than 160/110 mmHg: The GOALPOST Trial",
+    "title": "GOALPOST 试验：妊娠期高血压与子痫前期的降压目标 <140/90 mmHg 与 <160/110 mmHg 比较",
     "original_title": "Gestational Hypertension and Preeclampsia Blood Pressure (BP) Treatment Goals Less Than 140/90 vs. Less Than 160/110 mmHg: The GOALPOST Trial",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项多中心、开放标签、III 期随机对照试验（计划 4120 例，孕 23+0 至 35+6 周），研究对象为妊娠期高血压或子痫前期且无重度表现，比较降压治疗至 <140/90 mmHg 与常规做法（对 <160/110 mmHg 不予治疗）的差别。主要终点是复合终点：子痫前期伴终末器官损伤、医指早产（<37 周）、胎儿、新生儿或婴儿死亡、胎盘早剥。该研究目前仍在招募中，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT07746271",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb886cc8494",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb886cc8494.html",
@@ -1426,8 +1426,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 35.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
@@ -1466,9 +1466,9 @@
    },
    {
     "id": "cea8d98da23e",
-    "title": "A Follow-up Study to Test Long-term Treatment With Nerandomilast in People With Pulmonary Fibrosis Who Took Part in a Previous Study With Nerandomilast",
+    "title": "nerandomilast 用于肺纤维化患者的长期治疗随访研究",
     "original_title": "A Follow-up Study to Test Long-term Treatment With Nerandomilast in People With Pulmonary Fibrosis Who Took Part in a Previous Study With Nerandomilast",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项开放标签长期延伸研究（计划 1666 例），仅纳入此前 nerandomilast（BI 1015550）研究中完成治疗的 IPF 或进展性肺纤维化患者，所有受试者均接受 nerandomilast 片剂，最长约 1 年 10 个月。研究目标是评估长期耐受性，以及肺功能、症状恶化、住院或死亡时间的变化。目前处于 Active Not Recruiting 状态，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT06238622",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea8d98da23e",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea8d98da23e.html",
@@ -1477,15 +1477,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 11.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "cea71176920c",
-    "title": "A Study of Inclisiran to Prevent Cardiovascular Events in High-risk Primary Prevention Patients.",
+    "title": "Inclisiran 用于心血管高风险一级预防人群的事件预防研究（CKJX839D12302）",
     "original_title": "A Study of Inclisiran to Prevent Cardiovascular Events in High-risk Primary Prevention Patients.",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是 Novartis 的关键性 III 期、安慰剂对照、以心血管事件为终点的试验，计划入组 14012 例无既往主要 ASCVD 事件的高危一级预防人群，inclisiran 300 mg 皮下注射（第 1 天、第 90 天，此后每 6 个月）对比安慰剂。主要终点为 4P-MACE（心血管死亡、非致死性心肌梗死、非致死性缺血性脑卒中、紧急冠脉血运重建）。目前处于 Active Not Recruiting 状态，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT05739383",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea71176920c",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea71176920c.html",
@@ -1494,8 +1494,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 37.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
@@ -1551,9 +1551,9 @@
    },
    {
     "id": "ce5ddc694c9d",
-    "title": "A Study to Test Whether Vicadrostat (BI 690517) in Combination With Empagliflozin Helps People With Heart Failure and a Weak Pumping Function of the Left Side of the Heart",
+    "title": "Vicadrostat（BI 690517）联合恩格列净治疗射血分数降低的心力衰竭 III 期研究",
     "original_title": "A Study to Test Whether Vicadrostat (BI 690517) in Combination With Empagliflozin Helps People With Heart Failure and a Weak Pumping Function of the Left Side of the Heart",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "勃林格殷格翰登记的 III 期随机、安慰剂对照研究，拟入组 4200 例 LVEF<40% 的慢性心衰成人，在常规治疗及恩格列净基础上加用 vicadrostat 或安慰剂，治疗 6 个月至约 3.5 年。研究正在招募，尚无结果和主要终点细节。",
     "url": "https://clinicaltrials.gov/study/NCT06935370",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5ddc694c9d",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5ddc694c9d.html",
@@ -1562,8 +1562,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 9.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -1602,9 +1602,9 @@
    },
    {
     "id": "ce5292eb27c8",
-    "title": "A Study to Find Out if the Study Drug Elecoglipron Helps Adults With Type 2 Diabetes Mellitus by Comparing it With Semaglutide, a Medicine Already Used to Treat Type 2 Diabetes Mellitus",
+    "title": "Elecoglipron 对比口服司美格鲁肽治疗 2 型糖尿病的 III 期研究",
     "original_title": "A Study to Find Out if the Study Drug Elecoglipron Helps Adults With Type 2 Diabetes Mellitus by Comparing it With Semaglutide, a Medicine Already Used to Treat Type 2 Diabetes Mellitus",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "阿斯利康登记的 III 期研究，拟入组 1200 例血糖控制不佳、伴心血管风险升高的 2 型糖尿病成人，比较 elecoglipron 与口服司美格鲁肽的疗效、安全性与耐受性。目前正在招募，尚无结果与主要终点明细。",
     "url": "https://clinicaltrials.gov/study/NCT07662213",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5292eb27c8",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5292eb27c8.html",
@@ -1613,8 +1613,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 9.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -1636,9 +1636,9 @@
    },
    {
     "id": "ce4248324771",
-    "title": "Symbiotic-Lung-01 : A Study to Learn About the Study Medicine Called PF-08634404 in Combination With Chemotherapy in Adult Participants With Locally Advanced or Metastatic Non-Small Cell Lung Cancer",
+    "title": "Symbiotic-Lung-01：PF-08634404 联合化疗一线治疗局部晚期或转移性 NSCLC 的 III 期研究",
     "original_title": "Symbiotic-Lung-01 : A Study to Learn About the Study Medicine Called PF-08634404 in Combination With Chemotherapy in Adult Participants With Locally Advanced or Metastatic Non-Small Cell Lung Cancer",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "辉瑞登记的 III 期研究，拟入组 1410 例无可用基因变异、未经治疗的 IIIB/IIIC 或 IV 期鳞状/非鳞 NSCLC 成人，按鳞癌（Part 1）与非鳞癌（Part 2）分层，随机盲法比较 PF-08634404 联合化疗与帕博利珠单抗联合化疗这一现行标准治疗。目前正在招募，尚无结果与主要终点明细。",
     "url": "https://clinicaltrials.gov/study/NCT07222566",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce4248324771",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce4248324771.html",
@@ -1647,8 +1647,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 9.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {

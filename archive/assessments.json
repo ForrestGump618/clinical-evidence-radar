@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T13:45:09Z",
+"updated_at": "2026-12-28T13:52:45Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1406,31 +1406,58 @@
 }
 },
 "ce7f47414436": {
-"hash": "c8e017d2ad06502c",
+"hash": "f80bd7ad6e4b2035",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "MK-8527 用于预防1型人类免疫缺陷病毒（HIV-1）感染的III期研究（MK-8527-010）",
-"summary_zh": "该研究为默沙东申办的III期、安慰剂对照双模拟试验，计划入组约4580人，比较每月一次 MK-8527 与每日一次 FTC/TDF 标准 PrEP 在预防 HIV-1 感染方面的效果与安全性。目前状态为招募中，尚未公布任何结果。",
+"title_zh": "MK-8527 每月一次用于预防 HIV-1 感染的 III 期研究（MK-8527-010）",
+"summary_zh": "默沙东登记的一项 III 期随机对照研究，计划入组 4580 人，比较每月一次口服 MK-8527 与每日一次 FTC/TDF 标准暴露前预防（PrEP）在预防 HIV-1 感染方面的效果，并评估安全性与耐受性。注册信息显示研究为活性对照加双安慰剂设计，目前状态为“进行中、尚未招募”，尚无结果与主要终点明细。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅见 ClinicalTrials.gov 注册信息，主要终点字段为空、无结果数据；每月一次给药对比每日口服 PrEP 的假设虽明确，但给药方式差异使盲法/对照设计细节与主要终点定义需查阅完整方案才能判断。",
-"evidence_value_level": "low",
-"evidence_value_score": 30,
-"evidence_value_reason_zh": "样本量大（约4580人）、III期、对照为现行标准 PrEP，设计上具备潜在较高价值；但当前只有注册描述，无任何疗效或安全性数据，不能作为循证结论使用，故按早期/信息有限评分。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "尚未产生结果，当前不新增任何循证证据；若未来报告显示每月一次给药不劣于/优于每日 FTC/TDF 且耐受性良好，可能对 PrEP 给药策略产生影响。",
+"clarity_reason_zh": "仅有注册信息，无主要终点定义、无结果数据，尚无法判断疗效与安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "登记信息只说明设计与规模，未提供任何结果；在结果发布前对现有 PrEP 实践不构成可用的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "注册行为本身不新增循证证据；需待完整结果与同行评议报告后才能评估其对长效 PrEP 证据体系的实际增量。",
 "key_points": [
-"每月一次 MK-8527 对比每日一次 FTC/TDF 的 HIV 暴露前预防 III 期试验",
-"计划入组约4580人，含双模拟安慰剂对照",
-"招募中，尚无结果，主要终点未在登记中列出"
+"每月一次给药对照每日一次 FTC/TDF 的 III 期效力比较设计，样本量 4580，规模足以支撑非劣效/优效性检验。",
+"含安慰剂匹配对照，提示采用双盲设计，有利于降低偏倚。",
+"尚无结果，无法就疗效、安全性或依从性获益下结论。"
 ],
 "limitations": [
-"仅有注册信息，无结果或同行评议报告",
-"主要终点与随访时长未在摘要中给出",
-"研究完成时间在远期，结论待定"
+"仅有 ClinicalTrials.gov 注册摘要，缺失主要终点、随访时长、非劣效界值等关键设计细节。",
+"无任何疗效/安全性结果，来源为申办方登记的试验简介。",
+"注册状态为“Active Not Recruiting”，不能解读为疗效证据或监管批准依据。"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供终点定义、随机化与盲法细节、统计分析计划，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无疗效数据，对临床实践的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "若结果阳性可能补足长效月制剂 PrEP 证据，但在结果公布前增量未知。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "目标人群为 HIV 阴性需 PrEP 的成人，比较对象为广泛使用的标准 FTC/TDF，人群与对照贴近真实 PrEP 场景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "安全性数据未披露，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-16T07:35:24Z"
+"assessed_at": "2026-12-28T13:52:45Z"
 }
 },
 "ce6c017ca6a1": {
@@ -49120,6 +49147,391 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T13:45:09Z"
+}
+},
+"cec40f22f941": {
+"hash": "abde98e26b206a7b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "坦桑尼亚孕期贫血预防的多重微量营养素补充（MMS）研究",
+"summary_zh": "这是一项个体随机、III 期对照试验（计划入组 6381 例），比较含 45 mg 和 60 mg 元素铁的 MMS 与含 30 mg 元素铁的标准 UNIMMAP 配方 MMS 对孕期中重度贫血的影响。研究目的是为坦桑尼亚等目前使用含 60 mg 铁 IFA 的国家提供选择 MMS 铁剂量的依据。该研究目前处于 Active Not Recruiting 状态，尚无结果发布。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有 ClinicalTrials.gov 注册信息，无结果、无主要终点数据，无法对剂量优劣给出任何结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 36,
+"evidence_value_reason_zh": "研究问题（MMS 铁剂量 30、45、60 mg 的剂量-效应）具有实践相关性，样本量大（6381 例）且为随机设计；但当前只有注册信息，尚无任何疗效或安全性结果，循证价值尚未体现。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该试验的潜在证据增量在于回答 MMS 中铁剂量的选择，这个问题对仍以 IFA 60 mg 为标准的国家有直接政策意义，但目前尚无结果，无法确认是否新增证据。",
+"key_points": [
+"在坦桑尼亚开展的 III 期个体随机试验，计划入组 6381 例孕妇。",
+"三组比较：MMS 加 45 mg 或 60 mg 铁，对照为 MMS 加 30 mg 铁（UNIMMAP 标准配方）。",
+"主要关注孕期中重度贫血，目标是直接服务于国家层面 MMS 铁剂量决策。"
+],
+"limitations": [
+"无结果发布，无法评价疗效与安全性。",
+"注册信息未披露盲法、贫血判定标准与检测时点、依从性监测等关键方法学细节。",
+"即使结果发布，也只能说明人群层面的剂量选择，不能支持个体化补铁建议。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "这是大样本、个体随机、三臂、以剂量为对照的 III 期设计，但注册信息未说明盲法、随机化和贫血判定细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果，无法评估效应估计的确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断对贫血或母婴结局的实际影响。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "现有 MMS 证据多基于 30 mg 铁（UNIMMAP）；高剂量与 30 mg 的直接头对头比较仍较少见，设计上存在增量，仍需等待结果验证。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "研究在坦桑尼亚开展，当地现用 IFA 60 mg；结果对同类高贫血负担、需在 MMS 中确定剂量的国家可推广，但对已采用 30 mg 配方的国家外推性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺疗效与不良事件数据，获益和风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:52:29Z"
+}
+},
+"ceb886cc8494": {
+"hash": "94c1d767e522aba8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "GOALPOST 试验：妊娠期高血压与子痫前期的降压目标 <140/90 mmHg 与 <160/110 mmHg 比较",
+"summary_zh": "这是一项多中心、开放标签、III 期随机对照试验（计划 4120 例，孕 23+0 至 35+6 周），研究对象为妊娠期高血压或子痫前期且无重度表现，比较降压治疗至 <140/90 mmHg 与常规做法（对 <160/110 mmHg 不予治疗）的差别。主要终点是复合终点：子痫前期伴终末器官损伤、医指早产（<37 周）、胎儿、新生儿或婴儿死亡、胎盘早剥。该研究目前仍在招募中，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，研究仍在招募，未公布主要终点结果，因此对强化降压目标是否更优尚不能给出结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "研究问题明确、样本量大，终点是临床相关的硬终点复合终点，且填补了“非重度妊娠期高血压、子痫前期的严格降压目标”这一关键空白；但当前没有结果，证据价值尚未形成。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "CHAP 试验已为慢性高血压孕妇的 <140/90 目标提供证据，本研究针对的是妊娠期高血压和子痫前期且无重度表现者，属于关键补缺；但尚无结果，无法判定是否真正新增证据。",
+"key_points": [
+"4120 例孕 23–35 周、有妊娠期高血压、子痫前期但对症无重度表现者随机分组。",
+"干预为将血压降至 <140/90 mmHg，对照为仅在 ≥160/110 mmHg 时治疗。",
+"主要终点为不良妊娠复合终点（终末器官损伤、医指早产、围产儿死亡、胎盘早剥）。"
+],
+"limitations": [
+"无结果发布，效益与风险未知。",
+"开放标签设计可能影响医指早产等对诊疗决策敏感的终点的判定。",
+"复合终点中各成分权重不一，单一成分情况需看完整全文才能判断。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 66.0,
+"reason": "这是多中心、大样本随机对照设计，并采用硬终点复合终点，但为开放标签；终点判定对医务人员决策可能较敏感，需盲法裁定来保障质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断强化降压对母婴结局的影响。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "针对妊娠期高血压及子痫前期（非重度）的严格血压目标，是 CHAP 之后的重要空白，设计层面增量明显。"
+},
+"applicability": {
+"score": 62.0,
+"reason": "入组标准（23–35 周、无重度表现）界定清晰，适用于产科住院或门诊人群；但具体实施依赖当地降压药物可及性和监护资源。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据；强化降压对胎盘灌注潜在风险的评估需结果支持。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:52:29Z"
+}
+},
+"cea8d98da23e": {
+"hash": "86babe1565cf4a29",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "nerandomilast 用于肺纤维化患者的长期治疗随访研究",
+"summary_zh": "这是一项开放标签长期延伸研究（计划 1666 例），仅纳入此前 nerandomilast（BI 1015550）研究中完成治疗的 IPF 或进展性肺纤维化患者，所有受试者均接受 nerandomilast 片剂，最长约 1 年 10 个月。研究目标是评估长期耐受性，以及肺功能、症状恶化、住院或死亡时间的变化。目前处于 Active Not Recruiting 状态，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有注册信息，没有结果；并且设计为单臂开放标签，即使有结果也难以单独明确疗效。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "这是没有平行对照的长期延伸或安全性随访研究，纳入的是既往试验完成者，存在明显的选择偏倚；目前无任何数据，循证价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "作为单臂延伸研究，它主要补充长期耐受性和安全性描述，不能独立验证疗效；在缺乏结果前不构成新增的循证证据。",
+"key_points": [
+"开放标签、单臂长期延伸研究，无安慰剂或阳性对照。",
+"仅纳入先前 nerandomilast 试验的完成者，所有受试者均用药。",
+"关注长期耐受性以及肺功能、临床恶化、住院或死亡等长期结局。"
+],
+"limitations": [
+"无对照，且仅纳入既往试验完成者，存在幸存者效应和选择偏倚。",
+"尚无结果发布，耐受性数据未公开。",
+"给药时长和随访程序较复杂，真实世界外推性受限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 28.0,
+"reason": "这是单臂开放标签延伸研究，无平行对照，且仅纳入既往试验完成者，内在偏倚风险高。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果，无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，无法判断对长期肺功能或临床事件的影响。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "作为长期安全性补充，它有一定价值，但它不能替代随机对照证据；注册阶段没有数据可评估增量。"
+},
+"applicability": {
+"score": 42.0,
+"reason": "人群限定于既往试验完成者，与真实世界未筛选的 IPF 或 PPF 人群存在差异。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无长期不良事件和疗效数据，获益风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:52:29Z"
+}
+},
+"cea71176920c": {
+"hash": "c9eaa56c478a4772",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Inclisiran 用于心血管高风险一级预防人群的事件预防研究（CKJX839D12302）",
+"summary_zh": "这是 Novartis 的关键性 III 期、安慰剂对照、以心血管事件为终点的试验，计划入组 14012 例无既往主要 ASCVD 事件的高危一级预防人群，inclisiran 300 mg 皮下注射（第 1 天、第 90 天，此后每 6 个月）对比安慰剂。主要终点为 4P-MACE（心血管死亡、非致死性心肌梗死、非致死性缺血性脑卒中、紧急冠脉血运重建）。目前处于 Active Not Recruiting 状态，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息和设计说明，未公布任何疗效或安全性结果，无法对硬终点获益作出判断。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "这是大样本、安慰剂对照、以硬终点为终点的关键性 III 期试验，设计质量高，且一级预防硬终点数据仍是空白；但当前只有注册信息，没有结果，尚不足以形成证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "inclisiran 已具备降低 LDL-C 的证据和部分上市批准，但心血管硬终点、特别是高危一级预防人群的结局证据尚未确立，本试验设计上可能新增这一层面的证据，需待结果发布确认。",
+"key_points": [
+"14012 例无既往 ASCVD 事件的高心血管风险一级预防人群，随机接受 inclisiran 或安慰剂。",
+"方案为第 1 天、第 90 天，之后每 6 个月皮下注射 300 mg inclisiran 钠（相当于 284 mg inclisiran）。",
+"主要终点为 4P-MACE 硬终点复合指标。"
+],
+"limitations": [
+"无结果发布，硬终点获益未验证。",
+"注册简要信息未说明盲法、随访时长、背景降脂治疗（如他汀使用强度）及终止规则等细节。",
+"即使试验成功，一级预防中的成本、注射可及性和长期依从性仍需另行评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 74.0,
+"reason": "这是大样本、安慰剂对照、以硬终点为主要终点的 III 期关键性设计；但注册摘要未披露盲法维护、事件裁定和随访时长等细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "暂无任何结果，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺少结果，无法量化对 4P-MACE 及一级预防实践的实际影响。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "在 LDL-C 已获证实的基础上，探索高危一级预防人群硬终点获益是关键缺口，设计层面增量较大，仍需结果验证。"
+},
+"applicability": {
+"score": 58.0,
+"reason": "目标人群为“高心血管风险但无既往 ASCVD 事件”的一级预防者，适用面广；具体适用性取决于风险定义和背景治疗细节，注册信息尚未提供。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺少疗效和不良事件数据（含注射部位反应、长期安全性），获益风险比无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:52:29Z"
+}
+},
+"ce5ddc694c9d": {
+"hash": "788031b5a50007ab",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Vicadrostat（BI 690517）联合恩格列净治疗射血分数降低的心力衰竭 III 期研究",
+"summary_zh": "勃林格殷格翰登记的 III 期随机、安慰剂对照研究，拟入组 4200 例 LVEF<40% 的慢性心衰成人，在常规治疗及恩格列净基础上加用 vicadrostat 或安慰剂，治疗 6 个月至约 3.5 年。研究正在招募，尚无结果和主要终点细节。",
+"clarity_level": "pending",
+"clarity_reason_zh": "注册摘要描述了人群与分组，但未列主要终点与任何结果，结论方向尚未确定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "仅有试验注册简介，属研究计划信息；在主要终点结果公布前不构成可用的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "当前未新增证据；该研究未来若阳性，可能为 HFrEF 中醛固酮合成酶抑制剂的联用策略提供增量证据。",
+"key_points": [
+"在恩格列净与常规心衰治疗基础上加用 vicadrostat 的安慰剂对照设计，聚焦 HFrEF（LVEF<40%）人群。",
+"计划样本量 4200，随访最长约 3.5 年，具备检验临床硬终点的规模潜力。",
+"目前无结果披露，主要终点与安全性均未知。"
+],
+"limitations": [
+"注册摘要未列出主要终点（如心血管死亡/心衰事件）与随访方案细节。",
+"尚无疗效或安全性数据，无法评估与现有 SGLT2 抑制剂＋标准治疗的叠加获益。",
+"信息来源为申办方登记简介，未经同行评议结果验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅知随机、安慰剂对照与样本量，缺少终点定义、盲法、分析计划等细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无疗效结果，对当前心衰治疗路径的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "HFrEF 中醛固酮合成酶抑制剂与 SGLT2 抑制剂联用属新兴方向，潜在增量需待结果确认。"
+},
+"applicability": {
+"score": 72.0,
+"reason": "入组标准明确（LVEF<40%、诊断≥3个月、允许背景标准治疗），人群代表性与可推广性较好。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "安全性数据未披露（此类药物需关注高钾血症等风险），无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:52:45Z"
+}
+},
+"ce5292eb27c8": {
+"hash": "794addcee51ee901",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Elecoglipron 对比口服司美格鲁肽治疗 2 型糖尿病的 III 期研究",
+"summary_zh": "阿斯利康登记的 III 期研究，拟入组 1200 例血糖控制不佳、伴心血管风险升高的 2 型糖尿病成人，比较 elecoglipron 与口服司美格鲁肽的疗效、安全性与耐受性。目前正在招募，尚无结果与主要终点明细。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册摘要，主要终点（如 HbA1c 变化）与结果均未披露，无法判断疗效优劣。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "注册信息属研究计划，未提供结果，对当前降糖药物选择的证据基础无实质补充。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果发布，不构成新增循证证据；未来若显示相对于已上市口服 GLP-1 受体激动剂的疗效/耐受性优势，可能形成增量证据。",
+"key_points": [
+"头对头比较 elecoglipron 与已被广泛使用的口服司美格鲁肽，采用活性对照设计。",
+"人群限定为伴心血管风险升高、单药或稳定背景降糖治疗控制不佳的 T2DM 成人，样本 1200。",
+"无结果披露，疗效、安全性与耐受性差异未知。"
+],
+"limitations": [
+"注册摘要未列出主要与次要终点、非劣效/优效界值及治疗时长。",
+"无任何结果数据，无法评估与口服 GLP-1 类药物的相对获益。",
+"简介为申办方注册文本，未经同行评议结果验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供终点定义、盲法、统计假设等信息，方法学质量无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无疗效结果，对 T2DM 用药选择的实践影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "与已上市口服司美格鲁肽的头对头设计具潜在增量，但方向与幅度未知。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "目标人群为伴心血管风险升高的 T2DM，符合常见临床情形，但对合并症、肾功能等细节描述不足。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "安全性/耐受性数据未披露，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:52:45Z"
+}
+},
+"ce4248324771": {
+"hash": "bd63dc82649351b9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Symbiotic-Lung-01：PF-08634404 联合化疗一线治疗局部晚期或转移性 NSCLC 的 III 期研究",
+"summary_zh": "辉瑞登记的 III 期研究，拟入组 1410 例无可用基因变异、未经治疗的 IIIB/IIIC 或 IV 期鳞状/非鳞 NSCLC 成人，按鳞癌（Part 1）与非鳞癌（Part 2）分层，随机盲法比较 PF-08634404 联合化疗与帕博利珠单抗联合化疗这一现行标准治疗。目前正在招募，尚无结果与主要终点明细。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册简介，主要终点定义与结果数据均缺失，无法判断新药联合方案能否优于现行标准一线治疗。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "登记简介不包含任何疗效或安全性数据，对 NSCLC 一线治疗证据体系尚无补充作用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "目前不新增证据；若未来证明优于帕博利珠单抗＋化疗，可能具有改变一线标准的潜力，但属于待验证假设。",
+"key_points": [
+"对照组为帕博利珠单抗联合化疗的现行标准一线方案，阳性结果将直接指向标准更替。",
+"按鳞癌/非鳞癌分设 Parts 并采用盲法随机，样本量 1410。",
+"入组排除已知可靶向基因变异者，聚焦无驱动基因的晚期 NSCLC 人群。"
+],
+"limitations": [
+"注册摘要未说明主要终点（OS、PFS 或两者双重终点）与计划随访。",
+"无结果数据，无法评估联合用药的疗效与叠加毒性。",
+"摘要截断且为申办方登记信息，未经同行评议结果验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅知随机、盲法及分层设计，终点定义与统计分析计划未提供。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无结果；若优效则影响面较大，但目前影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "以现行标准为对照，具潜在实践改变可能，但增量未经数据证实。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "人群与标准一线治疗的适用人群一致、排除标准明确（无驱动基因、未经治疗），外推性较好，但仅限 PS 良好的试验入组者。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "新药联合化疗的毒性与安全性数据未披露，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-28T13:52:45Z"
 }
 }
 }

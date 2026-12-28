@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T13:40:18Z",
+ "updated_at": "2026-12-28T13:50:16Z",
  "items": {
   "ce4d73667380": {
    "title": "IM Cannabis Announces Space Defense Innovations Signs Letter of Intent for Industrial and Commercial Cooperation in Electronic Fuzes in Poland",
@@ -388,7 +388,7 @@
   },
   "cec40f22f941": {
    "title": "Multiple Micronutrient Supplementation for Maternal Anemia Prevention in Tanzania",
-   "title_zh": "",
+   "title_zh": "坦桑尼亚孕期贫血预防的多重微量营养素补充（MMS）研究",
    "item_type": "trial",
    "specialty_id": "obgyn",
    "published_at": "2026-12-28T00:00:00Z",
@@ -398,13 +398,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06079918",
-   "evidence_value_score": 35,
+   "evidence_value_score": 36,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ceb886cc8494": {
    "title": "Gestational Hypertension and Preeclampsia Blood Pressure (BP) Treatment Goals Less Than 140/90 vs. Less Than 160/110 mmHg: The GOALPOST Trial",
-   "title_zh": "",
+   "title_zh": "GOALPOST 试验：妊娠期高血压与子痫前期的降压目标 <140/90 mmHg 与 <160/110 mmHg 比较",
    "item_type": "trial",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-28T00:00:00Z",
@@ -414,7 +414,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07746271",
-   "evidence_value_score": 35,
+   "evidence_value_score": 40,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -452,7 +452,7 @@
   },
   "cea8d98da23e": {
    "title": "A Follow-up Study to Test Long-term Treatment With Nerandomilast in People With Pulmonary Fibrosis Who Took Part in a Previous Study With Nerandomilast",
-   "title_zh": "",
+   "title_zh": "nerandomilast 用于肺纤维化患者的长期治疗随访研究",
    "item_type": "trial",
    "specialty_id": "respiratory",
    "published_at": "2026-12-28T00:00:00Z",
@@ -462,13 +462,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06238622",
-   "evidence_value_score": 35,
+   "evidence_value_score": 22,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cea71176920c": {
    "title": "A Study of Inclisiran to Prevent Cardiovascular Events in High-risk Primary Prevention Patients.",
-   "title_zh": "",
+   "title_zh": "Inclisiran 用于心血管高风险一级预防人群的事件预防研究（CKJX839D12302）",
    "item_type": "trial",
    "specialty_id": "cardiology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -478,7 +478,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05739383",
-   "evidence_value_score": 35,
+   "evidence_value_score": 42,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -532,7 +532,7 @@
   },
   "ce7f47414436": {
    "title": "A Study of MK-8527 to Prevent Human Immunodeficiency Virus Type 1 (HIV-1) (MK-8527-010)",
-   "title_zh": "",
+   "title_zh": "MK-8527 每月一次用于预防 HIV-1 感染的 III 期研究（MK-8527-010）",
    "item_type": "trial",
    "specialty_id": "infectious",
    "published_at": "2026-12-28T00:00:00Z",
@@ -542,9 +542,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07071623",
-   "evidence_value_score": 35,
+   "evidence_value_score": 20,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce6517bcb1dd": {
    "title": "Effect of RBT-1 on Reducing the Risk of Post-Operative Complications in Subjects Undergoing Cardiac Surgery",
@@ -564,7 +564,7 @@
   },
   "ce5ddc694c9d": {
    "title": "A Study to Test Whether Vicadrostat (BI 690517) in Combination With Empagliflozin Helps People With Heart Failure and a Weak Pumping Function of the Left Side of the Heart",
-   "title_zh": "",
+   "title_zh": "Vicadrostat（BI 690517）联合恩格列净治疗射血分数降低的心力衰竭 III 期研究",
    "item_type": "trial",
    "specialty_id": "cardiology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -574,9 +574,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT06935370",
-   "evidence_value_score": 35,
+   "evidence_value_score": 20,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce5d025ed971": {
    "title": "Metformin for Older Patients With Heart Failure With Preserved Ejection Fraction",
@@ -612,7 +612,7 @@
   },
   "ce5292eb27c8": {
    "title": "A Study to Find Out if the Study Drug Elecoglipron Helps Adults With Type 2 Diabetes Mellitus by Comparing it With Semaglutide, a Medicine Already Used to Treat Type 2 Diabetes Mellitus",
-   "title_zh": "",
+   "title_zh": "Elecoglipron 对比口服司美格鲁肽治疗 2 型糖尿病的 III 期研究",
    "item_type": "trial",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -622,9 +622,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07662213",
-   "evidence_value_score": 35,
+   "evidence_value_score": 20,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce4254be69ae": {
    "title": "Study of GS-5718 in Participants With Cutaneous Lupus Erythematosus (CLE)",
@@ -644,7 +644,7 @@
   },
   "ce4248324771": {
    "title": "Symbiotic-Lung-01 : A Study to Learn About the Study Medicine Called PF-08634404 in Combination With Chemotherapy in Adult Participants With Locally Advanced or Metastatic Non-Small Cell Lung Cancer",
-   "title_zh": "",
+   "title_zh": "Symbiotic-Lung-01：PF-08634404 联合化疗一线治疗局部晚期或转移性 NSCLC 的 III 期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -654,9 +654,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07222566",
-   "evidence_value_score": 35,
+   "evidence_value_score": 20,
    "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce3d97d64620": {
    "title": "EASi-PROTKT™ - A Study to Test Vicadrostat (BI 690517) Taken Together With Empagliflozin in People With Type 2 Diabetes, High Blood Pressure, and Cardiovascular Disease",
