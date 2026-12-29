@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T14:40:18Z",
+ "updated_at": "2026-12-29T16:00:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T14:40:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 95 条；从当前候选池保留的 95 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T16:00:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 96 条；从当前候选池保留的 96 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 95,
-    "total_items": 1173,
+    "new_items": 96,
+    "total_items": 1174,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -988,6 +988,7 @@
    "ceb7637c97c2",
    "ceb886cc8494",
    "ceba7dcdef83",
+   "cebb009797c8",
    "cec14090f01f",
    "cec2209abdd2",
    "cec2fbe732e1",
@@ -2631,6 +2632,23 @@
     "group": "关键临床试验",
     "type": "trial",
     "score": 40.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "cebb009797c8",
+    "title": "肿瘤结合抗体包被卵巢肿瘤却未能结合FcγRIIIa，从而无法触发抗体依赖性细胞毒性",
+    "original_title": "Tumor-binding antibodies coat ovarian tumors but fail to engage FcγRIIIa, precluding antibody-dependent cytotoxicity",
+    "summary": "Loui等报道，卵巢癌患者体内可产生针对肿瘤的抗体，但这些抗体与免疫细胞表面FcγRIIIa受体的结合力弱，无法激活ADCC杀伤。该研究定位于内源性抗体应答失败的环节，并提出潜在干预靶点。目前仅有简要摘要，未见研究队列、方法学与定量结果细节。",
+    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01634-7?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebb009797c8",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebb009797c8.html",
+    "source_name": "Cell Reports · Cell Press",
+    "venue": "Cell Reports · Cell Press",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 27.5,
     "score_label": "有限证据价值",
     "tags": []
    }

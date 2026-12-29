@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T14:42:04Z",
+"updated_at": "2026-12-29T16:01:52Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -52172,6 +52172,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T14:42:04Z"
+}
+},
+"cebb009797c8": {
+"hash": "d5c40e6a93d41195",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肿瘤结合抗体包被卵巢肿瘤却未能结合FcγRIIIa，从而无法触发抗体依赖性细胞毒性",
+"summary_zh": "Loui等报道，卵巢癌患者体内可产生针对肿瘤的抗体，但这些抗体与免疫细胞表面FcγRIIIa受体的结合力弱，无法激活ADCC杀伤。该研究定位于内源性抗体应答失败的环节，并提出潜在干预靶点。目前仅有简要摘要，未见研究队列、方法学与定量结果细节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有2句概述性摘要，未报告样本量、实验设计、抗体滴度与FcγRIIIa结合的定量数据及统计学结果，无法判断结论强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "属机制性/探索性研究，可为卵巢癌抗体治疗靶点提供生物学线索，但无临床终点、无干预比较，距改变实践尚有距离；且仅有简要摘要、无完整数据可核。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在机制认知层面可能新增“内源性抗体呈肿瘤包被但Fc端功能失活”的知识点，但未提供相对现有标准治疗的临床疗效或安全性证据，不能视为新增循证临床证据。",
+"key_points": [
+"卵巢癌患者内源性肿瘤结合抗体存在，但FcγRIIIa结合弱，ADCC未被触发。",
+"提示抗体Fc段效应功能缺陷是潜在干预节点（如Fc工程化改造）。",
+"仅有概述性摘要，缺少样本量、检测方法与定量结果。"
+],
+"limitations": [
+"仅有简要摘要/数据库条目，无完整方法与数据，无法进行偏倚与结果可靠性评估。",
+"机制性体外/观察性发现不能外推为治疗获益或指南推荐依据。",
+"题录发表日期为2026-12-29，信息提供时点与本条目状态需核实，正式发表版本与同行评议细节未知。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述研究设计、样本量、样本来源与实验方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅有两句概述性描述，无定量结果与统计信息，确定性很低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "属机制探索，未涉及治疗干预或临床终点，短期不直接影响实践。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "提出内源性抗体效应功能失活的机制假设，具一定新颖性，但缺乏对照与量化验证，增量证据有限。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "对象限定于卵巢癌患者，且为早期生物学发现，人群适用性与可推广性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预性研究，无获益或风险数据可供评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:01:52Z"
 }
 }
 }
