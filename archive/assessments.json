@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T16:48:22Z",
+"updated_at": "2026-12-29T16:54:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -10701,31 +10701,58 @@
 }
 },
 "ced5a9f501a4": {
-"hash": "40a0a88f6481d373",
+"hash": "05e8a8c71ddc1710",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "当前验证实践削弱了外科AI的发展",
-"summary_zh": "该文指出外科人工智能的验证缺陷已阻碍临床转化，并基于共识提出基准测试、报告与转化方面的最佳实践。摘要未提供具体研究方法、共识形成过程或验证数据，因此只能视为方法学立场/共识性文章。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "摘要仅笼统陈述验证陷阱与共识建议，未列出具体推荐条目、共识方法或结果数据，推荐内容不明确。",
-"evidence_value_level": "low",
-"evidence_value_score": 40,
-"evidence_value_reason_zh": "属于外科AI验证方法学的共识/评论性文章，可能对研究设计和报告规范有参考价值，但无临床结局或前瞻性验证数据，不能直接改变诊疗实践。",
+"title_zh": "当前验证实践削弱外科AI的发展",
+"summary_zh": "该文通过多阶段Delphi流程（92名国际专家）构建外科视频AI验证陷阱目录，涵盖数据、指标选择与配置、聚合与报告三类。系统综述显示这些陷阱在外科AI论文中普遍存在，实验也显示忽略视频的时间与层级结构会低估不确定性、掩盖关键失效模式，并改变算法排名。作者据此提出基于共识的最佳实践框架。",
+"clarity_level": "clear",
+"clarity_reason_zh": "研究目的、方法（Delphi、系统综述和实验）与产出（验证陷阱目录和最佳实践）均表述清晰。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "这是方法学与报告规范类研究，采用专家共识和系统综述，对外科AI研究的验证质量有重要指导意义；但它不直接提供患者结局证据，方法学共识也不等于临床疗效证据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "未提供新的临床试验或系统评价结果，主要是对既有验证问题的归纳和共识建议，不构成相对于现有标准治疗的新增循证证据。",
+"new_evidence_reason_zh": "该文新增的是AI验证方法学框架与共识，并非相对于既有标准治疗的临床疗效或安全性证据。",
 "key_points": [
-"指出现有外科AI验证实践存在缺陷并影响临床采用",
-"提出面向基准测试、报告和转化的共识性最佳实践",
-"摘要未展示具体方法学细节或验证结果"
+"由92名国际专家通过多阶段Delphi形成三类验证陷阱目录。",
+"系统综述显示，外科AI论文普遍存在这些验证缺陷。",
+"实验证明，忽略视频的时间与层级结构会影响不确定性和算法排名。"
 ],
 "limitations": [
-"摘要信息极简，无法判断共识形成方法及证据等级",
-"未提供患者结局或外部验证数据",
-"发表于2026年，具体实践影响仍待同行评议全文验证"
+"属于专家共识和方法学研究，不提供患者临床结局数据。",
+"未报告Delphi共识的具体一致性指标或外部验证。",
+"最佳实践的落地效果尚需前瞻性实施研究验证。"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "结合多阶段Delphi共识、系统综述和数据集实验，设计较系统，但共识过程细节未完整呈现。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "共识基础上形成的方法学框架具有合理性，但并非针对患者结局的高确定性临床证据。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "通过改善AI验证质量间接影响临床转化，短期内对诊疗实践的直接改变有限。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "针对外科视频AI验证提出系统化陷阱目录和最佳实践，方法学增量价值明确。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "适用于外科AI研究、基准测试、报告和监管审评，但具体实施需结合各机构的数据条件。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及具体临床干预，患者层面的获益风险无法从材料判断。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T05:31:02Z"
+"assessed_at": "2026-12-29T16:52:37Z"
 }
 },
 "ce8c8f892eba": {
@@ -13078,31 +13105,58 @@
 }
 },
 "ce389943468d": {
-"hash": "aefb46033e76b889",
+"hash": "ef16eaee9c9b6362",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "解析扩张型与肥厚型心肌病共有及相反的遗传机制",
-"summary_zh": "该研究将扩张型心肌病（DCM）与肥厚型心肌病（HCM）建模为遗传效应相反的疾病，开展全基因组分析，识别出新的风险位点。共享效应分析还发现 CASQ2 错义变异可同时增加两种心肌病的风险。",
-"clarity_level": "moderate",
-"clarity_reason_zh": "公开摘要片段明确交代了分析设计和两个主要结论（新风险位点、CASQ2 共享变异），但未给出样本量、效应量、置信区间和统计学阈值，因此对结果的确定程度只能作中等判断。",
+"title_zh": "利用扩张型和肥厚型心肌病共有及相反的遗传机制",
+"summary_zh": "基于9365例扩张型心肌病（DCM）、5900例肥厚型心肌病（HCM）和超过120万对照的GWAS数据，研究发现DCM与HCM在多个基因组层面呈广泛相反关联。病例-病例GWAS识别出100个位点（其中17个为新位点），部分位点对应潜在治疗靶点（如ADM、CACNA2D2），多基因风险评分在外部数据集中对DCM和HCM的区分AUC为0.78~0.85。共享效应分析还发现CASQ2附近位点与心脏代谢健康相关。",
+"clarity_level": "clear",
+"clarity_reason_zh": "研究设计、样本量、主要发现和效应量（AUC、位点数）在摘要中均有明确报告。",
 "evidence_value_level": "moderate",
 "evidence_value_score": 62,
-"evidence_value_reason_zh": "这是大型全基因组关联分析，支持“相反遗传效应”模型，并发现共享风险位点，属于扎实的遗传学增量证据；但它只是遗传关联和机制提示，尚无基因型分层治疗或临床效用验证，不足以直接改变实践。",
+"evidence_value_reason_zh": "大样本GWAS和外部数据集验证提供了较强的遗传学发现，但属于病因学与转化研究，尚未提供治疗干预的临床结局证据。",
 "adds_new_evidence": "yes",
-"new_evidence_reason_zh": "相对既往分别研究 DCM 和 HCM 的工作，该研究新增了“把两者作为相反遗传实体联合建模”的框架，以及 CASQ2 共享风险变异的新证据。",
+"new_evidence_reason_zh": "识别出17个新位点，并显示多基因风险评分在外部数据集中具有较强区分能力，为心肌病遗传机制和精准医学提供了新的增量证据。",
 "key_points": [
-"把 DCM 与 HCM 建模为遗传效应相反的实体，进行全基因组分析",
-"识别出新的心肌病风险位点",
-"CASQ2 错义变异同时增加 DCM 与 HCM 的患病风险"
+"DCM与HCM在多个基因组层面呈广泛相反关联。",
+"病例-病例GWAS识别100个位点，其中17个为新位点。",
+"多基因风险评分在外部数据集中区分DCM和HCM的AUC为0.78~0.85。"
 ],
 "limitations": [
-"仅有期刊摘要，缺少样本量、队列来源和统计阈值等关键细节",
-"未提供效应量、外显率或人群可迁移性数据",
-"属于遗传关联证据，尚无临床效用或干预验证"
+"属于遗传关联研究，不能直接证明因果或治疗获益。",
+"摘要未说明人群祖源构成和外部验证数据集的代表性。",
+"对临床诊疗和靶向治疗的转化价值仍需功能实验和临床试验验证。"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 78.0,
+"reason": "使用大样本GWAS、病例-病例设计和外部数据集验证，并报告AUC和精确率-召回率曲线。"
+},
+"certainty_of_evidence": {
+"score": 65.0,
+"reason": "关联信号在大样本和外部数据中较稳定，但属于观察性遗传证据，因果性和临床效用有限。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "目前主要支持机制理解和潜在靶点发现，距离改变临床实践仍有较大距离。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "提供新位点、相反遗传效应和共享成分，对心肌病遗传学研究具有明确增量。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "摘要未说明祖源和人群外推性，风险评分的临床适用边界尚不明确。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及具体治疗干预，患者层面的获益风险无法评估。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T06:10:34Z"
+"assessed_at": "2026-12-29T16:52:37Z"
 }
 },
 "ceeca5733155": {
@@ -53793,6 +53847,336 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T16:48:22Z"
+}
+},
+"ceec83499813": {
+"hash": "7b2b6f1086f39984",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "宫内节育器放置的镇痛药物：Cochrane系统评价",
+"summary_zh": "该系统评价纳入16项RCT、共3428名接受间隔期宫内节育器放置的女性，比较镇痛药与安慰剂或对照。摘要显示，NSAIDs对钳夹放置时疼痛可能几乎没有影响（MD -0.66，95% CI -1.87~0.56，I²=57%）。但摘要被截断，其余核心结局和最终结论无法从现有信息中获得。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究问题、纳入标准、偏倚风险评估和GRADE方法均已明确，但摘要被截断，仅显示一项NSAIDs的部分结果，无法看到完整结论，也无法全面评价各干预措施。",
+"evidence_value_level": "high",
+"evidence_value_score": 75,
+"evidence_value_reason_zh": "这是采用Cochrane方法、RoB 2和GRADE的系统评价与meta分析，纳入16项RCT、3428名参与者，方法学基础扎实，对IUD放置镇痛这一临床问题有较高参考价值；但可见结果有限，且部分合并估计置信区间较宽，因此未达到极高。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "系统评价本身提供了汇总证据，但该摘要未说明相较既往版本新增了多少RCT，而且全文结论不可见；因此，无法确认其相比既有证据的增量程度。",
+"key_points": [
+"纳入16项RCT、3428名女性，覆盖北美、南美、欧洲、亚洲和非洲。",
+"NSAIDs对钳夹放置时疼痛可能仅有很小或无影响，且95% CI跨越无效线。",
+"采用RoB 2和GRADE评估偏倚风险与证据确定性。"
+],
+"limitations": [
+"摘要被截断，关键结局、其余干预措施的结果和作者结论不可见。",
+"仅依据摘要，无法核查各结局的GRADE证据等级和发表偏倚评估。",
+"纳入研究发表于1988—2024年，临床操作与药物方案可能存在差异。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 82.0,
+"reason": "Cochrane系统评价，使用RoB 2、GRADE、随机效应模型和逆向方差估计，并纳入16项RCT。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "方法上使用GRADE，但摘要只报告部分结果，合并估计置信区间较宽且存在中度异质性（I²=57%），完整确定性评级不可见。"
+},
+"clinical_impact": {
+"score": 65.0,
+"reason": "可能为IUD放置疼痛管理提供汇总证据，但摘要缺少完整结论，对常规实践的影响尚不能确认。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "作为Cochrane更新可能整合新RCT，但摘要未说明相较既往版本的增量。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "纳入多洲际、间隔期放置人群，适用面较广，但不同地区操作与药物可及性存在差异。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "NSAIDs总体风险较低，但摘要未完整呈现不良事件和满意度数据，因此无法全面判断获益风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:52:37Z"
+}
+},
+"ce1751d396e2": {
+"hash": "1b63bdb9d0fb841b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "口服与静脉昂丹司琼和地塞米松四药止吐方案治疗高致吐化疗的比较：III期随机非劣效试验",
+"summary_zh": "该III期开放标签非劣效试验纳入210例接受首次高致吐化疗的新诊断癌症成人，比较口服与静脉昂丹司琼和地塞米松（两组均联用阿瑞匹坦和奥氮平）。总体完全缓解率分别为86.4%和85.7%，绝对风险差+0.7%（95% CI -8.7~10.1），符合15%非劣效界值；急性期、延迟期完全缓解、恶心控制和毒性均相似。口服方案平均降低治疗费用140.97美元，并显示有利的净货币获益。",
+"clarity_level": "clear",
+"clarity_reason_zh": "研究设计、非劣效界值、主要终点、风险差及置信区间和经济学结果均有明确报告。",
+"evidence_value_level": "high",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "随机III期非劣效设计直接比较给药途径，结果达到预设非劣效界值并提示成本优势，可能影响部分临床用药选择；但样本量较小、采用开放标签、仅限首次化疗周期，而且非劣效界值较宽。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该试验提供了口服与静脉昂丹司琼和地塞米松在四药止吐方案中的直接随机比较证据，并报告经济学结果，具有增量价值。",
+"key_points": [
+"口服与静脉组的总体完全缓解率分别为86.4%和85.7%，符合15%非劣效界值。",
+"急性期和延迟期完全缓解、恶心控制及毒性表现相似。",
+"口服方案平均节省140.97美元，净货币获益有利。"
+],
+"limitations": [
+"开放标签设计可能影响主观终点评估。",
+"样本量较小（208例分析），非劣效界值15%较宽，且置信区间上限为+10.1%。",
+"仅评估首次高致吐化疗周期，长期和重复周期数据不可见。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "采用随机III期非劣效设计并预设界值，但为开放标签、样本量有限，非劣效界值较宽。"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "主要终点达到非劣效，次要终点一致，但置信区间较宽且仅报告摘要，无法完整评价方案依从性与盲态影响。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "可能支持在部分患者中选择口服途径以简化给药并降低成本，但并非改变所有止吐方案的强证据。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "直接比较两种给药途径并整合经济学结果，补充了四药止吐方案的现有证据。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "人群为首次高致吐化疗的成人癌症患者，方案采用阿瑞匹坦和奥氮平，外推需考虑药物可及性和地区差异。"
+},
+"benefit_risk": {
+"score": 70.0,
+"reason": "疗效非劣且毒性相似，同时降低成本，总体获益风险比积极；但开放标签和样本量限制确定性。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:52:37Z"
+}
+},
+"cea6dcc3799f": {
+"hash": "c91b794e52bd1f8e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Nerandomilast对肺纤维化患者生存的影响（FIBRONEER-IPF/ILD汇总敏感性分析）",
+"summary_zh": "基于FIBRONEER-IPF与FIBRONEER-ILD两项安慰剂对照试验的汇总数据，对死亡时间进行了协变量敏感性分析、tipping point分析与暴露-反应分析。中位随访16.7个月，nerandomilast 9 mg bid死亡风险降低33%（HR 0.67，95% CI 0.49-0.90；p=0.009），18 mg bid降低43%（HR 0.57，95% CI 0.41-0.78）。作者认为这些分析支持18 mg bid用于改善IPF与PPF患者生存。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "死亡HR与方向描述明确，但摘要中18 mg组P值被截断，且该分析属对关键次要终点未达标试验的次级/敏感性分析，结论表述为支持性而非确证性。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "源自随机对照试验的汇总数据，方法学上做了多种敏感性分析与tipping point分析，但生存仅是次要终点且主试验关键次要终点未达标，本分析属事后/探索性，无法单独确证生存获益。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "生存信号在原始试验中已作为次要终点被观察到，本文新增的是对该信号的稳健性检验，属于支持性而非独立的疗效确证证据。",
+"key_points": [
+"汇总两试验后，两剂量组死亡风险均降低33%和43%，方向一致。",
+"敏感性分析与tipping point分析用于检验死亡效应稳健性。",
+"主分析为次要终点，关键次要终点未达标，结论为支持性。"
+],
+"limitations": [
+"摘要被截断，18 mg组效应量后部分统计信息缺失，无法核对完整结果。",
+"关键次要终点未达标，生存分析属次要/事后分析，存在多重比较与解释偏倚风险。",
+"摘要未提供纳入人群基线、撤药与肺移植等intercurrent events的处理细节及安全性数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "基于两项RCT汇总数据并使用Cox模型与多项敏感性分析，但属次要终点的事后分析，摘要信息不完整。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "生存获益来自次要终点，并非确证性主要终点，且统计分析为探索性。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若成立可影响IPF/PPF治疗决策，但目前不足以单独改变指南推荐。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "对已有生存信号提供稳健性验证，属增量而非全新证据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群覆盖IPF与PPF、随访16.7个月，但摘要未列出年龄、肺功能等亚组适用性信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告安全性/耐受性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:54:28Z"
+}
+},
+"cefc6bab1409": {
+"hash": "5235d85e7b159c42",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "医师选择方案对比最佳支持治疗在二线及以上、体力状况差的头颈癌中的III期随机研究",
+"summary_zh": "开放标签随机对照试验纳入66例铂耐药、ECOG 2-3、需≥二线治疗的HNSCC患者，按2:1分为医师选择治疗组（44例，主要为甲氨蝶呤+塞来昔布+厄洛替尼三联节拍化疗或多西他赛）与最佳支持治疗组（22例）。中位OS显著延长（223.0天 vs 77.5天），两臂≥3级不良事件发生率无显著差异。作者认为在此类常被临床试验排除的人群中，主动姑息化疗（含可负担的节拍方案）值得考虑。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点、设计、样本量与组间OS差异表述明确，结论方向清晰（尽管摘要中部分P值被截断）。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 68,
+"evidence_value_reason_zh": "随机对照设计、OS为主要终点且效应量大，填补了ECOG 2-3人群证据空白；但样本量小（66例）、开放标签、给药由医师自选导致异质性，安全性检验效能不足。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对通常被试验排除的铂耐药、ECOG 2-3头颈鳞癌人群提供了随机对照OS证据，为该场景新增直接证据。",
+"key_points": [
+"铂耐药、ECOG 2-3的HNSCC患者中，PCT较BSC显著延长中位OS（223 vs 77.5天）。",
+"≥3级不良事件在两臂之间无显著差异，方案可耐受。",
+"提示可负担的节拍化疗方案在这一被排除人群中具有姑息治疗价值。"
+],
+"limitations": [
+"样本量仅66例，亚组与小概率不良事件的分析效能有限。",
+"开放标签设计且PCT方案由医师决定，存在实施与选择偏倚及方案异质性风险。",
+"摘要部分P值被截断，且缺少单中心/地域与生活质量、成本效果等数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "随机、ITT分析、OS为主要终点的III期设计，但样本量小、开放标签、干预由医师自选。"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "OS差异大且具统计学意义，但精确度受小样本限制，置信区间偏宽。"
+},
+"clinical_impact": {
+"score": 70.0,
+"reason": "为ECOG 2-3、铂耐药HNSCC提供可操作的治疗选择，可能影响该场景临床决策。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "该人群既往常被临床试验排除，随机对照数据稀缺，属新增证据。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "人群定义明确（铂耐药、ECOG 2-3），方案含可负担节拍化疗，但研究地域与推广性摘要未详述。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "≥3级AE未见显著增加，但样本量不足以评估罕见或长期毒性。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:54:28Z"
+}
+},
+"cee637e5247f": {
+"hash": "4fb0bc119d1492cd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Vunakizumab治疗活动性强直性脊柱炎的疗效与安全性：无论既往是否使用TNF-α抑制剂的随机双盲2/3期研究事后分析",
+"summary_zh": "基于随机双盲2/3期试验（NCT04840485）事后分析，163例既往TNFi暴露与277例TNFi初治的AS患者接受vunakizumab 120 mg或安慰剂。第16周ASAS20应答率在TNFi经治组为67.29% vs 44.64%（OR 2.50，95% CI 1.28-4.87），初治组为64.71% vs 41.11%（OR 2.61，95% CI 1.55-4.37）；ASAS40结果方向一致，疗效维持至第32周。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "各亚组主要终点数值与结论方向清晰，但摘要结论句被截断，且为事后亚组分析，无法判断正式推断性结论。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "亚组效应量与主试验一致、置信区间一致支持获益，且未见明显效应修饰；但属事后分析，亚组样本量较小、置信区间较宽，属增量支持性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "主试验疗效已确立，本分析新增的是按既往TNFi暴露分层的亚组信息，属增量与假设支持性证据而非独立新证据。",
+"key_points": [
+"无论既往是否使用TNFi，vunakizumab组ASAS20/ASAS40应答率均高于安慰剂。",
+"两亚组OR相近，未见明确的既往TNFi暴露对疗效的效应修饰。",
+"疗效在第32周仍维持，各亚组内不良事件在组间相似。"
+],
+"limitations": [
+"为事后亚组分析，未做多重比较校正，存在假阳性风险。",
+"亚组样本量有限（163例与277例），置信区间较宽，无法排除中等程度效应差异。",
+"摘要结论被截断，缺少安全性详细数据与既往TNFi用药种类/洗脱期信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "基于随机双盲2/3期试验，但本报告为事后亚组分析，未说明预设检验策略。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "亚组OR方向一致且置信区间均排除无效值，但精度受亚组样本量限制。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "支持在TNFi经治与初治患者中均可使用，可能影响序贯治疗选择但非确证性。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "提供既往TNFi暴露的效应修饰信息，属增量补充而非新疗效证据。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为活动性AS、覆盖TNFi初治与经治，适用面较广，但摘要未列地域与基线特征。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "报告各亚组内AE与安慰剂相似，但缺少详细安全性数据与长期随访信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:54:28Z"
+}
+},
+"ce77ad6b2e79": {
+"hash": "97fe5d9a048675f9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ICEBERG：基于神经谱预测的串联质谱结构注释深度学习框架",
+"summary_zh": "研究提出几何深度学习模型ICEBERG，模拟碰撞诱导解离生成碎片与相对强度并考虑碰撞能量与极性，通过预测谱与实验串联质谱比对进行候选结构排序。在NIST'20 [M+H]+子集上top-1准确率40%、top-10达92%，MassSpecGym上top-1为42%、top-10为81%，在MSnLib基准上检索准确率高于SIRIUS，并展示了抑郁与心血管适能生物标志物候选排序等应用。",
+"clarity_level": "clear",
+"clarity_reason_zh": "模型方法、基准数据集、准确率数字与应用示例描述具体明确，属于分析方法学研究，结论边界清晰。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属于分析化学/代谢组学方法学研究，在计算基准上表现良好，但缺乏临床样本验证与患者结局，对临床实践的直接循证价值有限。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在质谱结构注释这一分析技术领域提供了新的深度学习方法与基准对比结果，构成该领域新增方法学证据，但不属于临床疗效证据。",
+"key_points": [
+"ICEBERG以几何深度学习模拟CID碎片谱，实现候选结构排序。",
+"在NIST'20与MassSpecGym等基准上取得较高top-1/top-10注释准确率，并优于SIRIUS的部分检索表现。",
+"展示了生物标志物候选优先排序、农药降解产物注释、反应筛选异构体区分等应用示例。"
+],
+"limitations": [
+"为计算/基准研究，缺少前瞻性临床样本验证与诊断或治疗结局证据。",
+"基准准确率与实际复杂基质样本表现之间可能存在差距，摘要未报告误差与失败模式。",
+"生物标志物与通路分析部分仅为示例性展示，未提供临床效能数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "在多套公开基准上与既有工具（如SIRIUS）做对比并给出量化指标，但缺少前瞻性验证与临床样本队列评估。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "基准测试结果可重复性依赖数据集，实际谱图与基质效应下的确定性未在摘要中体现。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "未涉及患者结局或临床决策终点，对临床实践影响间接且有限。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "相对现有注释工具在多个基准上报告了性能提升，属方法学增量。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "主要适用于代谢组学、药物发现与反应筛选等研究场景，临床实验室应用需额外验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非治疗性干预研究，摘要未提供临床获益与风险信息，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:54:28Z"
 }
 }
 }

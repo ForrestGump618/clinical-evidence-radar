@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T16:45:34Z",
+ "updated_at": "2026-12-29T16:50:38Z",
  "items": {
   "cebdb83d126c": {
    "title": "Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
@@ -13508,7 +13508,7 @@
   },
   "ceec83499813": {
    "title": "Analgesics for intrauterine device placement.",
-   "title_zh": "",
+   "title_zh": "宫内节育器放置的镇痛药物：Cochrane系统评价",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -13518,7 +13518,7 @@
    "pmid": "43192904",
    "doi": "10.1002/14651858.cd015614.pub2",
    "url": "https://europepmc.org/article/MED/43192904",
-   "evidence_value_score": 55,
+   "evidence_value_score": 75,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -13620,7 +13620,7 @@
   },
   "ced5a9f501a4": {
    "title": "Current validation practice undermines surgical AI development.",
-   "title_zh": "",
+   "title_zh": "当前验证实践削弱外科AI的发展",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-16T00:00:00Z",
@@ -13630,9 +13630,9 @@
    "pmid": "43199534",
    "doi": "10.1038/s41551-026-01841-1",
    "url": "https://europepmc.org/article/MED/43199534",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 60,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ced21b55e8b3": {
    "title": "FDA recall D-0213-2027 · Class II · Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Northwind Pharmaceuticals, Indianapol",
@@ -14100,7 +14100,7 @@
   },
   "ce389943468d": {
    "title": "Leveraging shared and opposing genetic mechanisms underlying dilated and hypertrophic cardiomyopathies.",
-   "title_zh": "",
+   "title_zh": "利用扩张型和肥厚型心肌病共有及相反的遗传机制",
    "item_type": "research",
    "specialty_id": "cardiology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -14110,9 +14110,9 @@
    "pmid": "43199522",
    "doi": "10.1038/s41588-026-02862-x",
    "url": "https://europepmc.org/article/MED/43199522",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 62,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce34c4940431": {
    "title": "Author Correction: Plant immunity suppression by an exo-β−1,3-glucanase and an elongation factor 1α of the rice blast fungus",
@@ -14228,7 +14228,7 @@
   },
   "ce1751d396e2": {
    "title": "Comparative Efficacy of Oral Versus Intravenous Ondansetron and Dexamethasone in a Four-Drug Antiemetic Regimen for Highly Emetogenic Chemotherapy: A Phase III Randomized Noninferiority Trial.",
-   "title_zh": "",
+   "title_zh": "口服与静脉昂丹司琼和地塞米松四药止吐方案治疗高致吐化疗的比较：III期随机非劣效试验",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-12-16T00:00:00Z",
@@ -14238,9 +14238,9 @@
    "pmid": "43197987",
    "doi": "10.1200/go-26-00194",
    "url": "https://europepmc.org/article/MED/43197987",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 72,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce1520ed28d7": {
    "title": "FDA recall D-0218-2027 · Class II · Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Alkem Laboratories Ltd, India, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2168-7",
@@ -14754,6 +14754,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce3d6d9d9272": {
+   "title": "Series of clinical Prototheca isolates and literature review of human protothecosis: diagnostic pitfalls, clinical significance and therapeutic considerations",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-15T10:25:26Z",
+   "first_seen_at": "2026-12-29T16:50:38Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jcp.bmj.com/cgi/content/short/80/1/57?rss=1",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ced3dabafd5a": {
    "title": "Biomarkers and diagnosing asthma",
    "title_zh": "生物标志物与哮喘诊断：FeNO和血嗜酸性粒细胞计数的证据述评",
@@ -14895,6 +14911,22 @@
    "doi": null,
    "url": "http://jnnp.bmj.com/cgi/content/short/98/1/12?rss=1",
    "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce1911f70aef": {
+   "title": "Age-dependent therapeutic window for early treatment in multiple sclerosis",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-15T05:45:31Z",
+   "first_seen_at": "2026-12-29T16:50:38Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jnnp.bmj.com/cgi/content/short/98/1/26?rss=1",
+   "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -17140,7 +17172,7 @@
   },
   "cea6dcc3799f": {
    "title": "Effect of nerandomilast on survival in patients with pulmonary fibrosis.",
-   "title_zh": "",
+   "title_zh": "Nerandomilast对肺纤维化患者生存的影响（FIBRONEER-IPF/ILD汇总敏感性分析）",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2026-12-10T00:00:00Z",
@@ -17348,7 +17380,7 @@
   },
   "cefc6bab1409": {
    "title": "Phase III Randomized Study of Physician's Choice Therapy Versus Best Supportive Care in Second-Line or Later Head and Neck Cancer With Poor Performance Status.",
-   "title_zh": "",
+   "title_zh": "医师选择方案对比最佳支持治疗在二线及以上、体力状况差的头颈癌中的III期随机研究",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-12-09T00:00:00Z",
@@ -17358,9 +17390,9 @@
    "pmid": "43159642",
    "doi": "10.1200/go-26-00167",
    "url": "https://europepmc.org/article/MED/43159642",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 68,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ceee5b7867a9": {
    "title": "Lipid uptake by fibroblasts supports antitumor immunity in pancreatic cancer",
@@ -17396,7 +17428,7 @@
   },
   "cee637e5247f": {
    "title": "Efficacy and Safety of Vunakizumab in Active Ankylosing Spondylitis with and without Prior TNF-α Inhibitor Exposure: A Post-Hoc Analysis of a Randomized, Double-Blind, Phase 2/3 Study.",
-   "title_zh": "",
+   "title_zh": "Vunakizumab治疗活动性强直性脊柱炎的疗效与安全性：无论既往是否使用TNF-α抑制剂的随机双盲2/3期研究事后分析",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-12-09T00:00:00Z",
@@ -17406,7 +17438,7 @@
    "pmid": "43182300",
    "doi": "10.2147/dddt.s645181",
    "url": "https://europepmc.org/article/MED/43182300",
-   "evidence_value_score": 55,
+   "evidence_value_score": 52,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -17524,7 +17556,7 @@
   },
   "ce77ad6b2e79": {
    "title": "Neural spectral prediction for structure annotation with tandem mass spectrometry.",
-   "title_zh": "",
+   "title_zh": "ICEBERG：基于神经谱预测的串联质谱结构注释深度学习框架",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2026-12-09T00:00:00Z",
@@ -17534,9 +17566,9 @@
    "pmid": "43161397",
    "doi": "10.1038/s41592-026-03376-4",
    "url": "https://europepmc.org/article/MED/43161397",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 40,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce58d9867e5e": {
    "title": "Electrifying the gut",
