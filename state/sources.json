@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-29T16:25:09Z",
+"updated_at": "2026-12-29T16:29:59Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -11,11 +11,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 259,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 235,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 18,
 "retained": 93,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -27,11 +27,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 282,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 289,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 10,
 "retained": 60,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -43,11 +43,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2613,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 2672,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 18,
 "retained": 33,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -59,11 +59,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2956,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 2871,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 18,
 "retained": 32,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "ctis_trials",
@@ -75,11 +75,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 1303,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 1985,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 10,
 "retained": 15,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "ctgov_china",
@@ -91,11 +91,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 270,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 254,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 10,
 "retained": 48,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -107,11 +107,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 2540,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 2825,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 10,
 "retained": 19,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "asco_post_conferences",
@@ -123,11 +123,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 299,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 326,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 24,
 "retained": 29,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "pharma_news",
@@ -139,11 +139,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 605,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 585,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 24,
 "retained": 342,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "drug_regulators",
@@ -155,11 +155,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 569,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 207,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 8,
 "retained": 10,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "tech_blogs",
@@ -171,11 +171,11 @@
 "fallback": "",
 "fetched": 12,
 "error": "",
-"duration_ms": 3305,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 2346,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 12,
 "retained": 15,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "wechat_clinical",
@@ -187,11 +187,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 798,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 668,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 10,
 "retained": 23,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "epmc_rct",
@@ -203,11 +203,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 1708,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 1406,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 8,
 "retained": 8,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "epmc_phase3",
@@ -219,11 +219,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 3406,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 1766,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 8,
 "retained": 8,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "epmc_review",
@@ -235,11 +235,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 2061,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 2062,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 8,
 "retained": 8,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "epmc_cochrane",
@@ -251,11 +251,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 2646,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 2298,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 8,
 "retained": 8,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "ema_opinion",
@@ -267,11 +267,11 @@
 "fallback": "",
 "fetched": 9,
 "error": "",
-"duration_ms": 530,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 887,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 9,
 "retained": 9,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "ema_epar",
@@ -283,11 +283,11 @@
 "fallback": "",
 "fetched": 12,
 "error": "",
-"duration_ms": 533,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 246,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 12,
 "retained": 12,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "fda_recall",
@@ -299,11 +299,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 576,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 486,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 8,
 "retained": 8,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "fda_approval",
@@ -315,11 +315,11 @@
 "fallback": "",
 "fetched": 5,
 "error": "",
-"duration_ms": 606,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 570,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 5,
 "retained": 5,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nm",
@@ -331,11 +331,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2895,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6431,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 3,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nbt",
@@ -347,11 +347,11 @@
 "fallback": "Europe PMC",
 "fetched": 1,
 "error": "",
-"duration_ms": 1500,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 5395,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 1,
 "retained": 3,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nrcardio",
@@ -363,11 +363,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2650,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 3470,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 6,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nrclinonc",
@@ -379,11 +379,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 1979,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 2488,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 6,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nrgastro",
@@ -395,11 +395,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 3159,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 5864,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 7,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nrrheum",
@@ -411,11 +411,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 3185,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 7513,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 5,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nrendo",
@@ -427,11 +427,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 3210,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6764,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 4,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nrneph",
@@ -443,11 +443,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2998,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 7729,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 4,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nrneurol",
@@ -459,11 +459,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 3671,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 12462,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 5,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nrmp",
@@ -474,10 +474,10 @@
 "status": "degraded",
 "fetched": 0,
 "error": "RuntimeError: nature_nrmp: HTTPError 404 / Europe PMC 近 120 天未检出匹配记录",
-"duration_ms": 2532,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6524,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "consecutive_failures": 95,
-"quarantine_until": "2026-12-30T16:25:09Z",
+"quarantine_until": "2026-12-30T16:29:59Z",
 "count": 0,
 "retained": 1,
 "last_success_at": "2026-12-25T10:20:19Z"
@@ -492,11 +492,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2552,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6205,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 20,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_npjvaccines",
@@ -508,11 +508,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2674,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6642,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 9,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_npjprecisiononcology",
@@ -524,11 +524,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2206,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 8056,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 21,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_npjmentalhealth",
@@ -540,11 +540,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2302,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 8226,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 4,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_npjwomenshealth",
@@ -555,10 +555,10 @@
 "status": "degraded",
 "fetched": 0,
 "error": "RuntimeError: nature_npjwomenshealth: HTTPError 404 / Europe PMC 近 120 天未检出匹配记录",
-"duration_ms": 2184,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 8278,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "consecutive_failures": 102,
-"quarantine_until": "2026-12-30T16:25:09Z",
+"quarantine_until": "2026-12-30T16:29:59Z",
 "count": 0,
 "retained": 2,
 "last_success_at": "2026-12-25T01:50:14Z"
@@ -573,11 +573,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2375,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 8242,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 5,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nmicrobiol",
@@ -589,11 +589,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2423,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 7700,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 5,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_nchembio",
@@ -605,11 +605,11 @@
 "fallback": "Europe PMC",
 "fetched": 1,
 "error": "",
-"duration_ms": 1826,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 8476,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 1,
 "retained": 4,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_ncb",
@@ -621,11 +621,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2113,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6368,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 4,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_ncomms",
@@ -637,11 +637,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 1976,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 7337,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 26,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "plos_medicine",
@@ -843,11 +843,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2507,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 9087,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 4,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "nature_machine_intelligence",
@@ -858,10 +858,10 @@
 "status": "degraded",
 "fetched": 0,
 "error": "RuntimeError: nature_machine_intelligence: HTTPError 404 / Europe PMC 近 120 天未检出匹配记录",
-"duration_ms": 1930,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 7469,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "consecutive_failures": 97,
-"quarantine_until": "2026-12-30T16:25:09Z",
+"quarantine_until": "2026-12-30T16:29:59Z",
 "count": 0,
 "retained": 2,
 "last_success_at": "2026-12-25T07:30:18Z"
@@ -876,11 +876,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2206,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 7398,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 4,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "who_news",
@@ -1025,11 +1025,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2651,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 7122,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 6,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_nrg",
@@ -1041,11 +1041,11 @@
 "fallback": "Europe PMC",
 "fetched": 1,
 "error": "",
-"duration_ms": 1888,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 7030,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 1,
 "retained": 3,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_nri",
@@ -1057,11 +1057,11 @@
 "fallback": "Europe PMC",
 "fetched": 1,
 "error": "",
-"duration_ms": 2276,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 5869,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 1,
 "retained": 4,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_nrmicro",
@@ -1072,10 +1072,10 @@
 "status": "degraded",
 "fetched": 0,
 "error": "RuntimeError: hq_nature_nrmicro: HTTPError 404 / 本次未检出符合条件的临床研究",
-"duration_ms": 2234,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6135,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "consecutive_failures": 93,
-"quarantine_until": "2026-12-30T16:25:09Z",
+"quarantine_until": "2026-12-30T16:29:59Z",
 "count": 0,
 "retained": 2,
 "last_success_at": "2026-12-25T12:30:20Z"
@@ -1089,10 +1089,10 @@
 "status": "degraded",
 "fetched": 0,
 "error": "RuntimeError: hq_nature_nrm: HTTPError 404 / 本次未检出符合条件的临床研究",
-"duration_ms": 2270,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 4894,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "consecutive_failures": 110,
-"quarantine_until": "2026-12-30T16:25:09Z",
+"quarantine_until": "2026-12-30T16:29:59Z",
 "count": 0,
 "retained": 1,
 "last_success_at": "2026-12-24T16:40:18Z"
@@ -1107,11 +1107,11 @@
 "fallback": "Europe PMC",
 "fetched": 1,
 "error": "",
-"duration_ms": 2135,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 4722,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 1,
 "retained": 2,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_nrdp",
@@ -1123,11 +1123,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 1995,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 5079,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 7,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_nrurol",
@@ -1139,11 +1139,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2157,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 4647,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 5,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_nmeth",
@@ -1155,11 +1155,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 1917,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 5038,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 7,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_nprot",
@@ -1171,11 +1171,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 1979,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 5985,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 3,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_ng",
@@ -1187,11 +1187,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2225,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 5403,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 7,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_nsmb",
@@ -1202,10 +1202,10 @@
 "status": "degraded",
 "fetched": 0,
 "error": "RuntimeError: hq_nature_nsmb: HTTPError 404 / 本次未检出符合条件的临床研究",
-"duration_ms": 2012,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6578,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "consecutive_failures": 94,
-"quarantine_until": "2026-12-30T16:25:09Z",
+"quarantine_until": "2026-12-30T16:29:59Z",
 "count": 0,
 "retained": 1,
 "last_success_at": "2026-12-25T11:00:17Z"
@@ -1220,11 +1220,11 @@
 "fallback": "Europe PMC",
 "fetched": 2,
 "error": "",
-"duration_ms": 2372,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 7116,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "count": 2,
 "retained": 4,
-"last_success_at": "2026-12-29T16:25:09Z"
+"last_success_at": "2026-12-29T16:29:59Z"
 },
 {
 "id": "hq_nature_nclimate",
@@ -1235,10 +1235,10 @@
 "status": "degraded",
 "fetched": 0,
 "error": "RuntimeError: hq_nature_nclimate: HTTPError 404 / Europe PMC 近 120 天未检出匹配记录",
-"duration_ms": 1986,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6923,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "consecutive_failures": 112,
-"quarantine_until": "2026-12-30T16:25:09Z",
+"quarantine_until": "2026-12-30T16:29:59Z",
 "count": 0,
 "retained": 0,
 "last_success_at": "2026-12-24T15:20:17Z"
@@ -1252,10 +1252,10 @@
 "status": "degraded",
 "fetched": 0,
 "error": "RuntimeError: hq_nature_nenergy: HTTPError 404 / Europe PMC 近 120 天未检出匹配记录",
-"duration_ms": 2045,
-"last_attempt_at": "2026-12-29T16:25:09Z",
+"duration_ms": 6489,
+"last_attempt_at": "2026-12-29T16:29:59Z",
 "consecutive_failures": 96,
-"quarantine_until": "2026-12-30T16:25:09Z",
+"quarantine_until": "2026-12-30T16:29:59Z",
 "count": 0,
 "retained": 0,
 "last_success_at": "2026-12-25T08:40:29Z"
