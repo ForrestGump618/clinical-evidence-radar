@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T00:30:16Z",
+ "updated_at": "2026-12-29T01:10:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T00:30:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 59 条；从当前候选池保留的 59 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T01:10:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 60 条；从当前候选池保留的 60 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 59,
-    "total_items": 1137,
+    "new_items": 60,
+    "total_items": 1138,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -933,6 +933,7 @@
    "ce27288e4c9c",
    "ce31c6e0ac6d",
    "ce328094f4e2",
+   "ce3c958f80e2",
    "ce3d97d64620",
    "ce3fcbe6aded",
    "ce4248324771",
@@ -1984,6 +1985,23 @@
     "type": "research",
     "score": 30.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce3c958f80e2",
+    "title": "《胡大一名医工作室》双心诊疗视频：同步评估心脏与心理，疏导压力",
+    "original_title": "《胡大一名医工作室》双心诊疗视频：同步评估心脏与心理，疏导压力",
+    "summary": "该条目为微信公众号发布的科普/观点类视频推送，标题主张在心血管诊疗中同步评估心理因素、疏导压力（“双心诊疗”理念）。正文仅有标题、发布时间与视频跳转链接，未提供任何研究设计、样本量、结局数据或具体诊疗路径。属于专家个人观点传播的二手线索，不构成新增循证医学证据。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530983&idx=1&sn=7b4d57aa70f4b143fe323b6fc628b941",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce3c958f80e2",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce3c958f80e2.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

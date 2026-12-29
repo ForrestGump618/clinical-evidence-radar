@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T00:30:31Z",
+"updated_at": "2026-12-29T01:10:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -50632,6 +50632,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T00:30:31Z"
+}
+},
+"ce3c958f80e2": {
+"hash": "772cae9e4c7b48d6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "《胡大一名医工作室》双心诊疗视频：同步评估心脏与心理，疏导压力",
+"summary_zh": "该条目为微信公众号发布的科普/观点类视频推送，标题主张在心血管诊疗中同步评估心理因素、疏导压力（“双心诊疗”理念）。正文仅有标题、发布时间与视频跳转链接，未提供任何研究设计、样本量、结局数据或具体诊疗路径。属于专家个人观点传播的二手线索，不构成新增循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅返回标题与跳转链接，无可读的摘要/正文内容，无法判断其具体推荐、适用人群或证据引用，实质信息处于待补充状态。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "为公众号科普视频推送，非同行评议研究、系统评价或指南文件，且未给出任何可核查的数据、研究引用或方法学信息，循证价值不足以支撑任何临床决策。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容属既有“双心医学/心理心脏病学”理念的科普传播与观点表达，未提供新的试验数据或系统评价结果，相对于既有心理-心血管整合管理证据无增量。",
+"key_points": [
+"标题倡导心血管与心理同步评估的“双心诊疗”理念，属科普/观点性内容。",
+"无研究设计、样本量、结局指标或数据引用，无法评估疗效与安全性。",
+"来源为专家工作室微信公众号，属于二手传播线索而非原始证据。"
+],
+"limitations": [
+"仅有标题与视频链接，缺少可供评估的正文与数据，信息严重不足。",
+"微信公众号视频未经同行评议，观点可能受讲者经验与立场影响。",
+"未说明目标人群、干预细节与风险提示，不能作为处方或路径依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究方法、数据来源或证据检索方式，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无研究结果或证据引用，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "属面向公众/同行的科普传播，未见对临床实践产生可测量的影响。"
+},
+"incremental_value": {
+"score": 3.0,
+"reason": "重复传播既有双心医学理念，未提供新增数据或分析。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群、疾病阶段或实施方式，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供干预强度、安全性或潜在风险信息，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T01:10:27Z"
 }
 }
 }
