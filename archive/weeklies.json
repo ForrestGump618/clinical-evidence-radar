@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:00:20Z",
+ "updated_at": "2026-12-29T16:10:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:00:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 96 条；从当前候选池保留的 96 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T16:10:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 97 条；从当前候选池保留的 97 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 96,
-    "total_items": 1174,
+    "new_items": 97,
+    "total_items": 1175,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -989,6 +989,7 @@
    "ceb886cc8494",
    "ceba7dcdef83",
    "cebb009797c8",
+   "cebdb83d126c",
    "cec14090f01f",
    "cec2209abdd2",
    "cec2fbe732e1",
@@ -2650,6 +2651,23 @@
     "type": "research",
     "score": 27.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "cebdb83d126c",
+    "title": "佛罗里达癌症专科与研究机构引入首创性PET成像以指导乳腺癌个体化治疗规划",
+    "original_title": "Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
+    "summary": "这是一则来自PR Newswire的产业/机构新闻稿，内容为Florida Cancer Specialists & Research Institute宣布引入“首创性”（first-in-class）PET成像技术，用于乳腺癌治疗规划与个体化决策。摘要字段仅有“PRNewswire”，无研究设计、示踪剂名称、样本量、诊断准确性或临床结局数据。",
+    "url": "https://www.prnewswire.com/news-releases/florida-cancer-specialists--research-institute-introduces-first-in-class-pet-imaging-to-guide-personalized-breast-cancer-treatment-planning-302975901.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebdb83d126c",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebdb83d126c.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T16:01:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

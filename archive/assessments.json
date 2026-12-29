@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T16:01:52Z",
+"updated_at": "2026-12-29T16:11:50Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -52227,6 +52227,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T16:01:52Z"
+}
+},
+"cebdb83d126c": {
+"hash": "b1bf8ff8440d1b95",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "佛罗里达癌症专科与研究机构引入首创性PET成像以指导乳腺癌个体化治疗规划",
+"summary_zh": "这是一则来自PR Newswire的产业/机构新闻稿，内容为Florida Cancer Specialists & Research Institute宣布引入“首创性”（first-in-class）PET成像技术，用于乳腺癌治疗规划与个体化决策。摘要字段仅有“PRNewswire”，无研究设计、示踪剂名称、样本量、诊断准确性或临床结局数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻稿标题与来源标注，摘要为空，未提供具体成像技术、示踪剂、适应证范围、临床数据或监管状态，无法判断其实际内容与结论强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属于机构引进新技术的媒体公告（二手线索），无原始试验数据、无诊断准确性或预后影响结果，不构成可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条为临床机构采用某项PET成像技术的公告，未报告任何新研究结果，相对于已有乳腺癌影像学证据未新增循证证据；其背后的关键研究（若有）需另行核查原始文献或注册信息。",
+"key_points": [
+"仅为机构层面的技术引进新闻稿，非研究论文或指南文件。",
+"摘要字段缺失，无示踪剂、研究设计、样本量或临床结局信息。",
+"不能据此推断该PET成像对乳腺癌治疗决策的疗效或获益。"
+],
+"limitations": [
+"无摘要与结果数据，信息量不足以评估方法学质量。",
+"新闻稿属企业/机构宣传性质，未经完整同行评议验证。",
+"未说明该技术的监管批准状态、可获得性与成本，适用性未知。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计、对照、样本或统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "目前仅知某机构将开展该成像；没有临床决策或结局影响的数据。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "公告本身不提供增量证据；所涉技术的相对增量需回溯原始研究。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群、可及性、支付与设备条件，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何疗效或安全性/辐射剂量数据，获益与风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:11:50Z"
 }
 }
 }
