@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T17:03:55Z",
+"updated_at": "2026-12-29T17:13:09Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -10225,31 +10225,58 @@
 }
 },
 "ceb26d6ef0c5": {
-"hash": "172c0e5761544c25",
+"hash": "f3004ea6203bb6ff",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Exagamglogene autotemcel CRISPR 基因编辑治疗重型镰状细胞病：3 期 CLIMB SCD-121 试验最终结果",
-"summary_zh": "Nature Medicine 在线发表的 3 期 CLIMB SCD-121 最终分析，46 例重型镰状细胞病患者接受 exagamglogene autotemcel CRISPR 基因治疗后，随访最长 7 年，显示可避免血管闭塞事件且安全性良好。该结果为 CRISPR 基因治疗在重型镰状细胞病中的持久疗效与安全性提供了较长期随访证据。",
+"title_zh": "Exagamglogene autotemcel（exa-cel）CRISPR基因编辑治疗重型镰状细胞病：3期CLIMB SCD-121试验最终结果",
+"summary_zh": "该研究报告3期单臂CLIMB SCD-121试验（46例）24个月结果及13年延长期中位4.6年的随访：全部患者（100%；95%CI 92.1–100）达到12个月无严重血管闭塞危象（VF12）的主要终点，并达到无严重VOC住院的次要终点。随访期间有18%曾达到VF12的患者再次发生VOC（4例需住院），等位基因编辑稳定，LDH和结合珠蛋白恢复正常，肾功能、心肺功能及患者报告生活质量改善。100%患者出现≥3级不良事件，最常见的是中性粒细胞减少伴发热、口腔炎和血小板减少，安全性特征与仅使用白消安做预处理以及自体的造血干细胞和祖细胞（HSPC）移植一致。",
 "clarity_level": "clear",
-"clarity_reason_zh": "摘要明确报告了研究阶段、样本量、随访时长及主要结局方向（避免血管闭塞事件、安全性良好）。",
+"clarity_reason_zh": "主要终点与关键次要终点均有明确数值（100%，95%CI 92.1–100），随访时长与安全性均作定量报告，结论方向明确；但为单臂研究，效应量缺乏同期对照参照。",
 "evidence_value_level": "high",
 "evidence_value_score": 78,
-"evidence_value_reason_zh": "3 期试验最终分析且随访最长 7 年，为基因治疗的持久疗效和安全性提供较强证据，可能影响部分临床实践；但摘要未提供完整对照与统计细节，且样本量较小。",
+"evidence_value_reason_zh": "前瞻性3期试验提供约4.6年（最长7年）的持久性随访，疗效幅度大且编辑稳定性、溶血标志物与器官功能数据一致，是该一次性疗法的关键长期证据；但样本量仅46例且无对照，效应量可能受单臂设计与患者选择影响。",
 "adds_new_evidence": "yes",
-"new_evidence_reason_zh": "作为 3 期试验最终结果，新增了最长 7 年随访的持久疗效与安全性数据，属于对既有证据的重要补充。",
+"new_evidence_reason_zh": "相对于既往较短随访的注册数据，本研究新增了4.6年均值随访的持久性（晚期VOC复发率18%）、编辑稳定性及器官功能转归数据，属于增量性长期证据，而非新增比较性证据。",
 "key_points": [
-"3 期 CLIMB SCD-121 最终分析，46 例重型镰状细胞病患者",
-"随访最长 7 年，显示避免血管闭塞事件且安全性良好",
-"为 exa-cel CRISPR 基因治疗提供较长期随访证据"
+"46例患者均达到VF12主要终点；平均随访4.6年",
+"VF12后有8例（18%）再发VOC，其中4例住院；编辑稳定，LDH和结合珠蛋白恢复正常",
+"≥3级不良事件100%，与白消安预处理和自体HSPC移植谱一致"
 ],
 "limitations": [
-"摘要仅报告总体结论，缺少完整统计与对照组细节",
-"样本量 46 例，长期罕见安全性事件评估仍有限",
-"仅基于摘要信息，需结合全文进一步评价"
+"单臂设计、样本量小（n=46），无法与标准治疗或对照移植方案比较",
+"安全性受去清淋/白消安预处理驱动，长期晚期毒性（继发肿瘤、生育等）仍需更长随访",
+"摘要截断，未提供对照人群、部分患者基线特征与统计细节"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "前瞻性3期设计、终点预设、随访充分，但为单臂、无对照，样本量小且存在选择偏倚可能。"
+},
+"certainty_of_evidence": {
+"score": 75.0,
+"reason": "效应量大、置信区间窄（92.1–100%）、延长研究一致性良好；但缺乏随机对照，绝对效应量不确定。"
+},
+"clinical_impact": {
+"score": 85.0,
+"reason": "一次性疗法实现长期免于严重VOC、溶血改善与生活质量提升，对重型SCD治疗策略影响大。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "该疗法已获批，本结果主要为持久性、晚期复发率与安全性确认，属增量验证。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "需骨髓抑制性预处理、专科细胞治疗中心与长期随访，老年及器官功能受损患者适用性有限。"
+},
+"benefit_risk": {
+"score": 70.0,
+"reason": "获益持续时间长、生活质量改善；所有患者出现≥3级AE，长期风险尚待积累。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T05:20:58Z"
+"assessed_at": "2026-12-29T17:12:51Z"
 }
 },
 "ce83aab4dcdc": {
@@ -10281,31 +10308,58 @@
 }
 },
 "ce476456fc8e": {
-"hash": "970cf395b76b61ff",
+"hash": "27b3c0bcfab0e50b",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Exagamglogene autotemcel（CRISPR 基因编辑）治疗输血依赖型 β-地中海贫血：3 期 CLIMB THAL-111 试验最终结果",
-"summary_zh": "该文为 3 期 CLIMB THAL-111 试验的最终分析，纳入 56 例输血依赖型 β-地中海贫血患者，随访最长 7.4 年；摘要称 CRISPR 基因疗法 exagamglogene autotemcel 使患者获得输血独立，且安全性良好。多数疗效与安全性细节（输血独立比例、置信区间、具体不良事件）未在摘要中给出。",
-"clarity_level": "moderate",
-"clarity_reason_zh": "摘要明确陈述了核心方向性结论（输血独立、安全性良好），但未给出主要终点数值、置信区间、样本构成或具体安全性事件，故确切结果强度只能判为中等明确。",
+"title_zh": "Exagamglogene autotemcel（exa-cel）CRISPR基因编辑治疗输血依赖型β地中海贫血：3期CLIMB THAL-111试验最终结果",
+"summary_zh": "56例输血依赖型β地中海贫血（TDT）患者接受exa-cel，平均随访4.9年（2.5–7.4）。55例（98.2%；95%CI 90.4–100）达到输血非依赖的主要终点：≥12个月血红蛋白加权均值≥9 g/dL且无需输血，且总血红蛋白以HbF为主。等位基因编辑稳定，80.4%已停用铁去除治疗至少6个月且无铁再蓄积，造血及铁稳态标志物与患者报告结局均改善。89.3%出现≥3级不良事件，最常见为中性粒细胞减少伴发热（60.7%）、口腔炎（42.9%）和贫血（39.3%），总体特征与白消安预处理及自体HSPC移植一致。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点有确切比例与95%CI，随访时长、铁去除治疗脱离率与安全性均作定量报告，终点定义明确。",
 "evidence_value_level": "high",
-"evidence_value_score": 72,
-"evidence_value_reason_zh": "3 期、单臂关键试验的最终长期分析，随访最长 7.4 年，为该基因疗法的持久性与长期安全性提供了最高级别的可行性数据；但属于对已获批疗法的确认性长期随访，并非全新治疗概念或头对头比较，故未达 practice_changing 区间。",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "3期试验、约5年随访，输血非依赖率98.2%且伴HbF主导、铁稳态与生活质量改善，是很有力的持久性数据；但为单臂、无对照，安全性由预处理驱动。",
 "adds_new_evidence": "yes",
-"new_evidence_reason_zh": "相对于既往较短随访的初步报告，补充了最长 7.4 年的持久疗效与长期安全性增量证据；但治疗本身此前已基于该试验的早期结果进入监管审评/获批，属于验证性而非颠覆性新增证据。",
+"new_evidence_reason_zh": "比较既往较短随访的关键数据，本研究补充了约5年持久性、输血非依赖的持续率及停用铁去除治疗的信息，属增量长期证据，而非新的头对头比较证据。",
 "key_points": [
-"3 期单臂试验最终分析，56 例输血依赖型 β-地中海贫血患者，随访最长 7.4 年",
-"摘要称获得输血独立且安全性良好",
-"为 CRISPR 基因编辑疗法提供长期持久性与安全性数据支持"
+"56例中55例（98.2%）达到持续≥12个月的输血非依赖",
+"80.4%停用铁去除治疗≥6个月且无铁再蓄积，编辑稳定",
+"≥3级AE 89.3%，谱形与白消安预处理和自体HSPC移植一致"
 ],
 "limitations": [
-"摘要缺失具体疗效数值（输血独立比例、血红蛋白水平、置信区间等），无法量化效应量",
-"单臂设计，无同期对照，长期自然史对照依赖外部资料",
-"长期随访数据来源于转诊中心，外部可推广性与长期克隆性造血等安全性监测仍需完整全文验证"
+"单臂设计、样本量中等（n=56），缺乏同期对照（如标准输血、地拉罗司或无关供者移植）",
+"需白消安去清淋预处理，长期安全性（继发白血病、内分泌与生育）尚未充分评估",
+"摘要信息有限，缓解定义外的临床终点与统计细节无法核实"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "前瞻性3期、预设主要终点与长期延长随访，但单臂且样本量有限。"
+},
+"certainty_of_evidence": {
+"score": 75.0,
+"reason": "主要终点效应大且CI下限90.4%，与5年随访数据一致；无对照使绝对增量不确定。"
+},
+"clinical_impact": {
+"score": 82.0,
+"reason": "一次性治疗实现长期输血非依赖并脱离铁去除治疗，对TDT治疗范式影响大。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "疗法已有批准基础，本结果提供持久性与铁稳态持久证据，属确认性增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "受限于去清淋预处理、专科中心可及性、年龄和器官功能，适用人群较窄。"
+},
+"benefit_risk": {
+"score": 68.0,
+"reason": "持久脱离输血获益明确，但近九成患者经历≥3级AE，长期风险数据仍有限。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T05:21:16Z"
+"assessed_at": "2026-12-29T17:12:51Z"
 }
 },
 "ce54706f46ad": {
@@ -11203,31 +11257,58 @@
 }
 },
 "cee65bdd6381": {
-"hash": "35c4cfceb7850eb1",
+"hash": "345256d4919f47db",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "一锅法CRISPR诊断：比较分析与临床转化就绪度",
-"summary_zh": "这是一篇Nature Protocols综述，围绕反应构型、样本处理策略、信号读出方式和按WHO REASSURED框架评估的技术就绪度，对一锅法CRISPR诊断平台进行比较，并为其选择、优化和开发提供指导。内容为方法学层面的横向对比，未报告新的临床验证数据或诊断准确性结果。",
+"title_zh": "一管法（one-pot）CRISPR 诊断：比较分析与临床转化就绪度",
+"summary_zh": "该综述评述将扩增与检测整合于密闭单管的一管法 CRISPR 核酸检测平台，从反应架构、样本处理、信号读取到技术成熟度进行系统比较。作者指出临床转化的关键不止分析灵敏度，还包括真实样本稳健性、污染控制、可用性、可制造性与封闭设备兼容性。全文以 WHO REASSURED 标准为框架，梳理上游样本制备、多重检测与试剂稳定化等持续局限并提出应对思路。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "摘要明确说明比较维度和评估框架（REASSURED、技术就绪度），意图清晰；但没有给出具体性能数据或推荐结论，无法判断各平台的优劣排序。",
+"clarity_reason_zh": "对技术权衡与限制的归纳方向清晰，并提出评估框架（REASSURED），但摘要未给出量化性能比较、推荐级别或具体选型结论，故为中等清晰。",
 "evidence_value_level": "low",
-"evidence_value_score": 45,
-"evidence_value_reason_zh": "该文属于方法学综述和技术就绪度评估，可为研发人员选择平台提供参考框架，但不提供新的原始诊断准确性或临床结局数据，不足以直接影响临床实践；引用该文时主要看其框架价值，它本身不能作为疗效或诊断效能的证据。",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "属技术学层面的批判性综述，为诊断研发与选型提供系统视角，但未报告原始临床性能验证数据，属方法学参考而非循证疗效证据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "文章属于对现有CRISPR诊断平台的归纳比较和就绪度评述，没有新增前瞻性临床或分析性能数据，因此相对现有诊断路径不构成新增的循证医学证据。",
+"new_evidence_reason_zh": "该文对已发表平台做比较与就绪度评估，未产生新的患者级或临床诊断效能数据，不构成相对于现有诊断路径的新增循证证据。",
 "key_points": [
-"用REASSURED框架比较一锅法CRISPR平台的样本处理、反应构型与信号读出",
-"引入技术就绪度（TRL）视角评估临床、POCT与居家应用可行性",
-"定位为选择与优化平台的指导性综述，并非临床验证研究"
+"一管法 CRISPR 诊断已从概念性旁系切割验证走向整合密闭单管流程，适合分散化检测。",
+"转化瓶颈集中在样本前处理、多重检测、试剂稳定化、可制造性与封闭设备兼容性等系统级属性。",
+"以 WHO REASSURED 标准框架指导面向临床、即时检验与居家场景的选型与优化。"
 ],
 "limitations": [
-"摘要信息有限，未见具体平台性能参数、灵敏度、特异度或对照数据",
-"属于综述或方法学文章，未经前瞻性临床验证，不能据此确定平台可以临床使用",
-"一锅法CRISPR诊断的整体证据仍受样本前处理与定量能力限制，这些限制有待全文评估"
+"摘要未说明文献检索与纳入方法，非系统评价，存在选择偏倚可能。",
+"未提供各家平台的量化性能对比数据（如灵敏度、特异性、成本）。",
+"属技术/开发视角，缺乏前瞻性临床验证或患者结局证据。"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "为叙述性批判综述，摘要未报告系统检索策略或纳入排除标准。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要未提供原始研究数据或证据分级，确定性无法判断。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "主要面向诊断开发与选型，未证实可改变临床诊疗路径或患者结局。"
+},
+"incremental_value": {
+"score": 38.0,
+"reason": "以 REASSURED 框架整合已有平台为增量贡献，但无新实验数据。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "面向即时检验与居家检测场景，适用潜力广，但可及性、成本与监管路径未在摘要中量化。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告临床效能或安全性数据，获益-风险无法评分。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T05:31:41Z"
+"assessed_at": "2026-12-29T17:13:09Z"
 }
 },
 "ceb620ef4a27": {
@@ -54589,6 +54670,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T17:03:55Z"
+}
+},
+"ce17202af0ac": {
+"hash": "386e0348a7287584",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "一线帕尼单抗对比贝伐珠单抗治疗RAS野生型转移性结直肠癌伴或不伴HER2扩增：3期PARADIGM试验生物标志物分析",
+"summary_zh": "PARADIGM生物标志物研究（NCT02394834）对733例患者的治疗前血浆cfDNA进行检测，其中32例（4%）为HER2扩增阳性。帕尼单抗组HER2阳性与阴性患者的中位OS分别为23.0个月和36.3个月（HR 1.57，95%CI 0.96–2.57）；贝伐珠单抗组分别为26.7个月和31.6个月（HR 1.41，95%CI 0.79–2.52）。在左侧mCRC的“阴性选择”人群（RAS/BRAF野生型、MSS/MSI-L且HER2阴性）中，帕尼单抗组中位OS为41.7个月，贝伐珠单抗组为35.1个月。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "HER2扩增亚组的OS风险比置信区间均跨越1，但亚组仅32例；且为探索性生物标志物亚组分析，未提供多重性校正，结果方向不一致，结论不够明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "来自随机3期试验的前瞻性探索性生物标志物分析，样本量大但HER2扩增亚组极小（4%），统计效能不足，只能产生假设，无法确立HER2扩增作为抗EGFR疗效预测标志的地位。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为HER2扩增作为潜在抗EGFR耐药标志提供探索性线索，并提示“阴性选择”人群可能获益更大，但属假设生成，是否构成新增确证性证据尚不确定。",
+"key_points": [
+"733例中仅32例（4%）为HER2扩增阳性",
+"HER2阳性者接受帕尼单抗OS更短（23.0 vs 36.3个月），但HR 1.57（0.96–2.57）不显著",
+"左侧且RAS/BRAF野生型/MSS/HER2阴性人群帕尼单抗OS 41.7 vs 35.1个月"
+],
+"limitations": [
+"HER2扩增亚组样本量极小，无法支持亚组确证性推断",
+"探索性亚组分析、无多重性校正，且摘要截断，部分分析的HR/CI不完整",
+"cfDNA检测平台与cutoff、HER2扩增判定标准及与组织检测一致性未在摘要中说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 48.0,
+"reason": "基于随机3期试验的前瞻性血浆cfDNA生物标志物设计较好，但亚组分析未预先设定、无校正，亚组样本过小。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "HER2阳性亚组HR置信区间跨1，效应估计极不稳定，仅具假设生成价值。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "可能辅助抗EGFR治疗患者选择，但现有数据不足以改变一线决策。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "补充HER2扩增作为抗EGFR耐药线索，但未确立新标志物或新治疗路径。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "HER2扩增在mCRC中仅约4%，适用人群有限，且依赖cfDNA检测可及性与标准化。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "该分析为标志物-结局关联研究，未评估新干预或新的获益-风险权衡，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:12:51Z"
+}
+},
+"ce23f946056e": {
+"hash": "da540a14a96c454a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肌层浸润性膀胱癌新兴的保膀胱治疗策略（综述）",
+"summary_zh": "这是一篇发表于Nature Reviews Clinical Oncology的叙述性综述，指出肌层浸润性膀胱癌（MIBC）的保膀胱治疗正从“根治性膀胱切除 vs 三联疗法（TMT）”的二元框架，转向以免疫检查点抑制剂、抗体偶联药物、新型膀胱内给药平台、反应适应策略和循环/尿液肿瘤DNA检测、MRI反应评估为特征的系统治疗驱动保膀胱路径。作者强调，若患者存在隐匿残留浸润病灶，则省略确定性局部治疗可能影响治愈；同时，患者在肿瘤学安全前提下更重视保留功能与生活质量。综述还讨论了临床完全缓解定义、生物标志物整合、监测、挽救治疗、生活质量与试验设计需求。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "为叙述性综述，描述领域演进与框架性问题，无具体定量结果，也未给出明确分级推荐或统一结论，方向性可以理解，但表述不够明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属专家叙述性综述，无原始数据、无系统检索或定量合并，其价值在于梳理问题与提出试验设计需求，不构成新的循证证据或指南推荐依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "综述仅整合既有文献与观点，未提供新的试验数据或对照结果，因此不构成新增循证医学证据。",
+"key_points": [
+"MIBC保膀胱模式正从传统TMT向系统治疗驱动、反应适应策略演进",
+"核心风险仍是遗漏隐匿残留浸润病灶而损害治愈机会",
+"强调cCR定义、生物标志物（ctDNA/utDNA）、MRI评估与试验设计的标准化需求"
+],
+"limitations": [
+"叙述性综述，非系统评价，未说明文献检索与筛选方法",
+"无原始数据或定量效应估计，无法直接支撑疗效或安全性结论",
+"摘要截断，未提供具体推荐等级或适用人群界定"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "叙述性综述，缺乏系统检索、偏倚评估与定量综合方法学。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "未提供可核验的定量证据基础，确定性无法评估。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "提出保膀胱策略的研究方向与安全边界，对临床思路有参考价值，但未提供可立即改变实践的推荐。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "主要为既往证据与观点的再整合，未产生新数据。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "讨论内容具普遍相关性，但未界定具体适用患者或治疗序列。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "综述讨论风险与获益权衡的框架，但未提供可评分的具体干预获益-风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:12:51Z"
+}
+},
+"ceefe12544b7": {
+"hash": "5833152017fd5e04",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "结膜炎（Conjunctivitis）— Nature Reviews Disease Primers 综述",
+"summary_zh": "该综述概述结膜炎的定义、病因、流行病学与临床表现，指出其是全球初级保健中最常见的红眼病因，诊断以病史与体征的临床判断为主。治疗从支持治疗到靶向药物及手术，需依据病因个体化，目标是缓解症状、缩短病程、防止并发症与阻断传染。摘要同时强调抗微生物药物管理、新疗法评价与核心结局集共识等未满足的研究需求。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "内容为疾病综述性概览，管理原则方向明确（按病因分层、以临床诊断为主），但摘要未给出具体推荐条目、分级或量化阈值，故判断为中等清晰。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 56,
+"evidence_value_reason_zh": "发表于权威综述系列，系统覆盖面广，可作为疾病知识与诊疗框架参考；但摘要未描述系统检索策略、证据分级或新数据，属叙述性综述而非新证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文是对既有流行病学、诊断与管理知识的综合归纳，未报告新的试验数据或结果，不构成相对于现有标准实践的新增证据。",
+"key_points": [
+"结膜炎是初级保健红眼的最常见病因，诊断以病史与特征性体征为主。",
+"管理需按病因（感染性与非感染性）分层，兼顾对症、抗感染与手术干预，并强调抗微生物药物管理与阻断传播。",
+"摘要指出基础、转化与临床研究存在明显未满足需求，呼吁核心结局集共识与新疗法评估。"
+],
+"limitations": [
+"摘要为概括性描述，缺乏具体诊断流程、药物剂量或证据分级。",
+"未说明文献检索与纳入方法，无法评估是否存在选择性引用或偏倚。",
+"未提供疗效或安全性的量化数据，无法用于比较不同治疗方案的相对效果。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "属专家综述（Disease Primers），摘要未报告系统检索、纳入标准或偏倚评估方法。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要未提供证据等级、研究类型分布或效应量，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 48.0,
+"reason": "提供整体诊疗框架与公共卫生视角，但无具体可操作的推荐强度，对实践的直接影响有限。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "内容为已确立知识的汇编，未报告新试验或新数据，增量价值主要在于综述整合。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "覆盖全人群、初级保健与专科场景，适用面广，但未针对特定地区或资源水平的可及性做量化分层。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及具体干预的获益-风险数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:13:09Z"
+}
+},
+"ce73e3d6f4a6": {
+"hash": "2974290f1a7b3639",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "EHRNavigator：面向异构电子健康记录的患者级问答多智能体系统",
+"summary_zh": "该研究报告一个无需监督训练即可适配新 EHR 表结构的多智能体系统 EhrNavigator，可跨越结构化表、非结构化临床叙述与时间关系回答患者级问题。系统在三个公开基准（结构化、非结构化、多模态）及耶鲁纽黑文医院 OMOP 数据库上评估，优于思维链提示、检索增强生成与专用 text-to-SQL 基线。在医生整理的患者轨迹基准上，无需表结构特训或手工表映射即达到 85% 准确率，并可返回支持性证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "系统设计与基准比较结果表述明确（含具体准确率数据），但为回顾性基准评估，缺乏前瞻性临床应用或患者结局，结论的实践含义不完整。",
+"evidence_value_level": "low",
+"evidence_value_score": 46,
+"evidence_value_reason_zh": "属健康信息学方法学研究，报告的是基准准确率而非临床效能或患者结局；早期工具验证证据价值有限，尚不能进入临床决策链条。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究提供了新方法在公开与机构 EHR 基准上的性能数据（信息学层面增量），但并非相对于现行临床标准诊疗的新增临床证据，故判为不确定。",
+"key_points": [
+"EHRNavigator 通过专用智能体迭代探索 EHR 结构，无需监督训练或手工表映射即可适配新 schema。",
+"在三个公开基准与耶鲁纽黑文 OMOP 数据库上优于思维链提示、RAG 与专用 text-to-SQL 基线；医生整理轨迹基准准确率 85%。",
+"系统返回结构化与非结构化支持证据，声称提供跨机构可复现的临床问答基础。"
+],
+"limitations": [
+"评估基于公开基准与单一机构回顾性数据库，非前瞻性临床部署或患者结局研究。",
+"摘要未报告错误类型分析、安全性、延迟分布与失败案例比例。",
+"基准准确率不等同于临床可用性或对诊疗决策的影响，缺乏与临床工作流的对照。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "采用公开基准与机构真实 EHR 数据并有多个基线对照，但为回顾性基准评测，缺乏前瞻性验证。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "仅报告基准准确率（85%）与相对基线的优越性，无置信区间、误差分析或外部前瞻验证。"
+},
+"clinical_impact": {
+"score": 32.0,
+"reason": "尚属工具开发阶段，未评估对临床决策、效率或患者结局的影响。"
+},
+"incremental_value": {
+"score": 52.0,
+"reason": "跨 schema 无监督适配与多模态多智能体设计在方法学上具新意，构成信息学增量。"
+},
+"applicability": {
+"score": 42.0,
+"reason": "跨 MIMIC 与 OMOP 表结构具可移植性，但需机构级部署、算力与治理支持，适用性尚未在多样临床场景验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告临床安全事件、错误后果或风险数据，获益-风险无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:13:09Z"
+}
+},
+"ce40e1917c18": {
+"hash": "06156bfa92a66ed3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "产 TNF 的中性粒细胞亚群驱动小鼠年龄依赖性肝毒性",
+"summary_zh": "该研究显示，合成双链 RNA（polyIC）在年轻小鼠中抑制肝肿瘤，却在老年小鼠中诱发致死性肝损伤，单细胞与功能分析将其归因于老年肝脏中 CD14+ 中性粒细胞亚群强烈诱导 TNF。核受体（含 NR3C1）表达受损与 NF-κB、AP-1 信号上调驱动 Tnf+ 相对 Saa1+ 中性粒细胞的偏移。中和 TNF 可挽救 polyIC 诱导的死亡，同时增强老年小鼠的抗肿瘤效应；人类中 TNF+SAA1- 中性粒细胞特征与 >60 岁肝癌患者生存期缩短相关。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "小鼠机制与干预结果表述具体明确（TNF 中和挽救死亡并增强抗肿瘤效应），但人类数据仅为表达特征与生存的关联性观察，临床推荐含义未确立。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "提供新的老龄-治疗肝毒性机制与可干预靶点，并有初步人类相关性支持；但主体证据来自小鼠模型，人类数据为回顾性关联，尚不足以改变临床实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对于既往对衰老如何加重抗肿瘤治疗毒性的认识，该研究新增了特定中性粒细胞亚群及 TNF/NR3C1 通路的机制证据，并提示可干预策略（证据层面属基础/转化增量，非临床结局证据）。",
+"key_points": [
+"polyIC 在年轻小鼠中抗肝肿瘤，但在老年小鼠中经 CD14+ 中性粒细胞强烈诱导 TNF 而致致死性肝损伤。",
+"核受体（含 NR3C1）表达下降叠加 NF-κB/AP-1 活化，驱动老年肝脏向 Tnf+ 而非 Saa1+ 中性粒细胞偏移。",
+"TNF 中和在老年小鼠中同时挽救死亡并增强抗肿瘤效果；人类 TNF+SAA1- 特征与 >60 岁肝癌患者生存缩短相关。"
+],
+"limitations": [
+"机制与干预证据均来自小鼠模型，尚需人体前瞻性验证与剂量/安全性评估。",
+"人类证据仅为中性粒细胞特征基因表达与生存的关联分析，不能推断因果。",
+"摘要未说明样本量、对照设置与随访细节，无法评估偏倚与可重复性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "结合单细胞分析、功能实验、中和抗体干预与人类生存关联，设计层次较完整，但摘要未提供样本量、随机化与 blinded 评估细节。"
+},
+"certainty_of_evidence": {
+"score": 38.0,
+"reason": "关键因果证据来自小鼠模型，人类部分仅为表达特征与生存的相关性，转化确定性有限。"
+},
+"clinical_impact": {
+"score": 36.0,
+"reason": "提出 Mitigating 治疗相关毒性的潜在策略，但尚无人体剂量、疗效或安全性数据支撑实践改变。"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "识别老龄肝脏在基线不可检测的致病机制与特定中性粒细胞亚群，为领域提供新的机制证据与靶点。"
+},
+"applicability": {
+"score": 32.0,
+"reason": "目标人群为老年肝癌患者，但干预（TNF 中和联合治疗）仅在动物中验证，适用性待人体试验确认。"
+},
+"benefit_risk": {
+"score": 34.0,
+"reason": "小鼠中 TNF 中和显示生存获益并增强抗肿瘤作用，但人体长期 TNF 阻断的风险-获益尚属未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:13:09Z"
 }
 }
 }
