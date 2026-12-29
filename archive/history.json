@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T17:20:16Z",
+ "updated_at": "2026-12-29T17:30:27Z",
  "items": {
   "cea026b6e8ed": {
    "title": "Powered by MRP Introduces DARWIN™ RFX, Featuring Newly FDA-Approved Fractional RF Technology for Surface Skin Tightening",
@@ -1236,7 +1236,7 @@
   },
   "cebe122dd91f": {
    "title": "Effects of Maternal Voice and Lullaby on Physiological Stability, Stress and Sleep-Wake Organisation in Preterm Infants: A Randomized Controlled Trial.",
-   "title_zh": "",
+   "title_zh": "母亲声音与摇篮曲对早产儿生理稳定性、应激及睡眠-觉醒节律的影响：随机对照试验",
    "item_type": "research",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1246,7 +1246,7 @@
    "pmid": "43244998",
    "doi": "10.4103/njcp.njcp_334_26",
    "url": "https://europepmc.org/article/MED/43244998",
-   "evidence_value_score": 55,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1380,7 +1380,7 @@
   },
   "ce94fd056078": {
    "title": "Beyond the Haematoma: Red Cell Distribution Width as an Inflammatory Prognostic Marker in Spontaneous Intracerebral Haemorrhage: A Systematic Review.",
-   "title_zh": "",
+   "title_zh": "超越血肿本身：红细胞分布宽度（RDW）作为自发性脑出血（sICH）炎症性预后标志物的系统综述",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1390,7 +1390,7 @@
    "pmid": "43244995",
    "doi": "10.4103/njcp.njcp_350_26",
    "url": "https://europepmc.org/article/MED/43244995",
-   "evidence_value_score": 55,
+   "evidence_value_score": 46,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -18932,7 +18932,7 @@
   },
   "ce13836aac58": {
    "title": "Opportunities and challenges for cancer therapy with menin inhibitors.",
-   "title_zh": "",
+   "title_zh": "menin抑制剂用于肿瘤治疗的机遇与挑战",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-23T00:00:00Z",
@@ -18944,7 +18944,7 @@
    "url": "https://europepmc.org/article/MED/43073364",
    "evidence_value_score": 55,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce988334456b": {
    "title": "Primary survey: highlights from this issue",
@@ -18996,7 +18996,7 @@
   },
   "cec0f11f6b1a": {
    "title": "Small size, major effect: microRNAs shaping testicular germ cell tumour biology and clinical practice.",
-   "title_zh": "",
+   "title_zh": "微小尺寸、重大影响：microRNA重塑睾丸生殖细胞肿瘤生物学与临床实践",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-20T00:00:00Z",
@@ -19006,13 +19006,13 @@
    "pmid": "43064732",
    "doi": "10.1038/s41585-026-01207-x",
    "url": "https://europepmc.org/article/MED/43064732",
-   "evidence_value_score": 55,
+   "evidence_value_score": 52,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ceb903b73c88": {
    "title": "AI-driven multi-omics identifies SPP1⁺ tumor-associated macrophages as a therapeutic target and predicts lymph node metastasis in papillary thyroid cancer.",
-   "title_zh": "",
+   "title_zh": "AI驱动多组学识别SPP1⁺肿瘤相关巨噬细胞作为甲状腺乳头状癌治疗靶点并预测淋巴结转移",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-20T00:00:00Z",
@@ -19022,9 +19022,9 @@
    "pmid": "43064763",
    "doi": "10.1038/s41698-026-01774-7",
    "url": "https://europepmc.org/article/MED/43064763",
-   "evidence_value_score": 55,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "cef155b13d95": {
    "title": "[News] PAHO region-wide access agreements for HPV testing",
@@ -19060,7 +19060,7 @@
   },
   "ce4addc0f9f7": {
    "title": "Managing post-bariatric weight recurrence with new obesity management medications.",
-   "title_zh": "",
+   "title_zh": "用新型肥胖管理药物处理减重代谢手术后的体重反弹",
    "item_type": "research",
    "specialty_id": "endocrinology",
    "published_at": "2026-11-19T00:00:00Z",
@@ -19070,9 +19070,9 @@
    "pmid": "43058312",
    "doi": "10.1038/s41574-026-01324-y",
    "url": "https://europepmc.org/article/MED/43058312",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce2c6a1c29db": {
    "title": "Diabetic foot disease.",
@@ -19220,7 +19220,7 @@
   },
   "cef5e5cf22cc": {
    "title": "Development of treatments for sarcopenia: new challenges, opportunities and perspectives.",
-   "title_zh": "",
+   "title_zh": "肌少症治疗研发：新挑战、新机遇与新视角",
    "item_type": "research",
    "specialty_id": "orthopedics",
    "published_at": "2026-11-16T00:00:00Z",
@@ -19230,9 +19230,9 @@
    "pmid": "43040061",
    "doi": "10.1038/s41584-026-01457-4",
    "url": "https://europepmc.org/article/MED/43040061",
-   "evidence_value_score": 55,
+   "evidence_value_score": 50,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ceb64fa8f843": {
    "title": "【器审科普小课堂】解码黑科技：脑机接口技术在临床上可以做什么",
@@ -19268,7 +19268,7 @@
   },
   "ceabb4620bf7": {
    "title": "AI-based prediction of actionable genomic alterations from H&E-stained slides.",
-   "title_zh": "",
+   "title_zh": "基于 H&E 染色切片的 AI 预测可干预基因组变异",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-13T00:00:00Z",
@@ -19278,13 +19278,13 @@
    "pmid": "43026205",
    "doi": "10.1038/s41698-026-01772-9",
    "url": "https://europepmc.org/article/MED/43026205",
-   "evidence_value_score": 55,
+   "evidence_value_score": 52,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce4b6c1800ac": {
    "title": "Japanese Orthopaedic Association (JOA) clinical practice guidelines on the management of lateral epicondylitis 2024-secondary publication.",
-   "title_zh": "",
+   "title_zh": "日本骨科学会（JOA）肱骨外上髁炎（网球肘）诊疗临床实践指南 2024 版（二次发表）",
    "item_type": "guideline",
    "specialty_id": "orthopedics",
    "published_at": "2026-11-13T00:00:00Z",
@@ -19294,13 +19294,13 @@
    "pmid": "43026041",
    "doi": "10.1016/j.jos.2026.10.007",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43026041/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 78,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce2532f9efdd": {
    "title": "The neuroscience of delirium: a perfect storm for acute brain dysfunction.",
-   "title_zh": "",
+   "title_zh": "谵妄的神经科学：急性脑功能障碍的‘完美风暴’",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-11-13T00:00:00Z",
@@ -19310,9 +19310,9 @@
    "pmid": "43026343",
    "doi": "10.1038/s41583-026-01092-8",
    "url": "https://europepmc.org/article/MED/43026343",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce189165411e": {
    "title": "MRI-based mathematical modeling to predict the response of cervical cancer patients to chemoradiation",
@@ -19332,7 +19332,7 @@
   },
   "ce05a018f3d1": {
    "title": "Decoding treatment non-response in spondyloarthritis.",
-   "title_zh": "",
+   "title_zh": "解码脊柱关节炎的治疗无应答",
    "item_type": "research",
    "specialty_id": "immunology",
    "published_at": "2026-11-13T00:00:00Z",
@@ -19342,9 +19342,9 @@
    "pmid": "43026360",
    "doi": "10.1038/s41584-026-01455-6",
    "url": "https://europepmc.org/article/MED/43026360",
-   "evidence_value_score": 55,
+   "evidence_value_score": 40,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cef6064b87c7": {
    "title": "[News] RSV multidose vaccine puts Africa's RSV burden in focus",
@@ -19364,7 +19364,7 @@
   },
   "cee92e332399": {
    "title": "A roadmap for therapeutic innovation in paediatric chronic kidney disease.",
-   "title_zh": "",
+   "title_zh": "儿童慢性肾脏病治疗创新的路线图",
    "item_type": "research",
    "specialty_id": "nephrology",
    "published_at": "2026-11-12T00:00:00Z",
@@ -19374,13 +19374,13 @@
    "pmid": "43020879",
    "doi": "10.1038/s41581-026-01148-z",
    "url": "https://europepmc.org/article/MED/43020879",
-   "evidence_value_score": 55,
+   "evidence_value_score": 40,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cec272b85898": {
    "title": "Beyond the tumour: circulating extracellular matrix fragments as next-generation cancer biomarkers.",
-   "title_zh": "",
+   "title_zh": "超越肿瘤本身：循环细胞外基质片段作为下一代肿瘤生物标志物",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-12T00:00:00Z",
@@ -19390,13 +19390,13 @@
    "pmid": "43020945",
    "doi": "10.1038/s41568-026-00991-3",
    "url": "https://europepmc.org/article/MED/43020945",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 33,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce3b535eb661": {
    "title": "Cardiovascular risk, evaluation and management in patients with hypertriglyceridaemia: a Consensus Statement from the International Atherosclerosis Society.",
-   "title_zh": "",
+   "title_zh": "高甘油三酯血症患者的心血管风险、评估与管理：国际动脉粥样硬化学会共识声明",
    "item_type": "research",
    "specialty_id": "cardiology",
    "published_at": "2026-11-12T00:00:00Z",
@@ -19406,9 +19406,9 @@
    "pmid": "43020860",
    "doi": "10.1038/s41569-026-01358-9",
    "url": "https://europepmc.org/article/MED/43020860",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce08f032847c": {
    "title": "GLADEL-PANLAR clinical practice guidelines for the management of systemic lupus erythematosus: 2025 update.",
@@ -19572,7 +19572,7 @@
   },
   "cef01a32d999": {
    "title": "Translating Parkinson disease genetics into clinical benefit.",
-   "title_zh": "",
+   "title_zh": "将帕金森病遗传学转化为临床获益",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-11-09T00:00:00Z",
@@ -19582,13 +19582,13 @@
    "pmid": "43003993",
    "doi": "10.1038/s41582-026-01283-y",
    "url": "https://europepmc.org/article/MED/43003993",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 38,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce51b281824e": {
    "title": "Conditional biologics in cancer immunotherapy: mechanisms, applications and clinical progress.",
-   "title_zh": "",
+   "title_zh": "条件激活型生物制剂在肿瘤免疫治疗中的机制、应用与临床进展",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-09T00:00:00Z",
@@ -19598,9 +19598,9 @@
    "pmid": "43003986",
    "doi": "10.1038/s41573-026-01552-x",
    "url": "https://europepmc.org/article/MED/43003986",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 35,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce15b29a6b8e": {
    "title": "The IgG4ward! Foundation guidelines on the treatment of IgG4-related disease.",
@@ -19860,7 +19860,7 @@
   },
   "ce9bd027dc7f": {
    "title": "Methylated eEF1A selectively decodes mRNA to shape cancer proteomes.",
-   "title_zh": "",
+   "title_zh": "METTL13介导的eEF1A甲基化选择性解码mRNA并塑造肿瘤蛋白质组",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-10-29T00:00:00Z",
@@ -19870,13 +19870,13 @@
    "pmid": "42957783",
    "doi": "10.1038/s41556-026-02085-6",
    "url": "https://europepmc.org/article/MED/42957783",
-   "evidence_value_score": 55,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce8d046f7427": {
    "title": "Access to Early Pregnancy Assessment Clinics and Guideline-Recommended Investigations for Recurrent Pregnancy Loss in Ontario.",
-   "title_zh": "",
+   "title_zh": "安大略省早期妊娠评估门诊（EPAC）可及性与复发性流产（RPL）指南推荐检查的开展情况",
    "item_type": "guideline",
    "specialty_id": "obgyn",
    "published_at": "2026-10-28T00:00:00Z",
@@ -19886,9 +19886,9 @@
    "pmid": "42951132",
    "doi": "10.1016/j.jogc.2026.103554",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42951132/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "cea1679e8885": {
    "title": "American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline.",
@@ -19956,7 +19956,7 @@
   },
   "ce6479d698ca": {
    "title": "Monocyte surface Y RNAs potentiate innate immunity.",
-   "title_zh": "",
+   "title_zh": "单核细胞表面Y RNA增强固有免疫反应",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-10-19T00:00:00Z",
@@ -19966,9 +19966,9 @@
    "pmid": "42897266",
    "doi": "10.1038/s41556-026-02100-w",
    "url": "https://europepmc.org/article/MED/42897266",
-   "evidence_value_score": 55,
+   "evidence_value_score": 40,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce3789933197": {
    "title": "Palliative Care in Surgery: Updated Research Priorities from the Surgical Palliative Care Research Expert Consensus Conference.",
@@ -20020,7 +20020,7 @@
   },
   "ceb234fac603": {
    "title": "Heart-specific T cell responses: from antigens to disease mechanisms.",
-   "title_zh": "",
+   "title_zh": "心脏特异性T细胞应答：从抗原到疾病机制",
    "item_type": "research",
    "specialty_id": "cardiology",
    "published_at": "2026-10-12T00:00:00Z",
@@ -20030,9 +20030,9 @@
    "pmid": "42864506",
    "doi": "10.1038/s41569-026-01356-x",
    "url": "https://europepmc.org/article/MED/42864506",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce85e6fd76cf": {
    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
@@ -20052,7 +20052,7 @@
   },
   "cefddb1e22d6": {
    "title": "LAG3 checkpoint function and its mechanism of action in therapeutic targeting.",
-   "title_zh": "",
+   "title_zh": "LAG3检查点功能及其治疗靶向的作用机制",
    "item_type": "research",
    "specialty_id": "immunology",
    "published_at": "2026-10-09T00:00:00Z",
@@ -20062,9 +20062,9 @@
    "pmid": "42855599",
    "doi": "10.1038/s41577-026-01359-2",
    "url": "https://europepmc.org/article/MED/42855599",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 44,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce15bb09dd75": {
    "title": "Clinical practice guidance for imaging selection in pulsatile tinnitus: an evidence-based expert consensus.",
@@ -20116,7 +20116,7 @@
   },
   "cedaaf589008": {
    "title": "Next-generation immune cell engagers for B cell depletion in autoimmune diseases.",
-   "title_zh": "",
+   "title_zh": "下一代免疫细胞接合器用于自身免疫病B细胞清除",
    "item_type": "research",
    "specialty_id": "immunology",
    "published_at": "2026-10-07T00:00:00Z",
@@ -20126,9 +20126,9 @@
    "pmid": "42844361",
    "doi": "10.1038/s41573-026-01534-z",
    "url": "https://europepmc.org/article/MED/42844361",
-   "evidence_value_score": 55,
+   "evidence_value_score": 46,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce80b9ddf270": {
    "title": "Management of type 2 diabetes, 2026. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD).",
@@ -20196,7 +20196,7 @@
   },
   "ce93bdfdd8e0": {
    "title": "CytoVI: deep generative modeling of antibody-based single cell data.",
-   "title_zh": "",
+   "title_zh": "CytoVI：基于抗体的单细胞数据的深度生成建模",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-09-30T00:00:00Z",
@@ -20206,7 +20206,7 @@
    "pmid": "42816645",
    "doi": "10.1038/s41592-026-03224-5",
    "url": "https://europepmc.org/article/MED/42816645",
-   "evidence_value_score": 55,
+   "evidence_value_score": 36,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -20228,7 +20228,7 @@
   },
   "ceea88d7872c": {
    "title": "Targeting the aldosterone-mineralocorticoid receptor pathway in cardiovascular-kidney-metabolic syndrome.",
-   "title_zh": "",
+   "title_zh": "心血管-肾脏-代谢综合征中靶向醛固酮-盐皮质激素受体通路",
    "item_type": "research",
    "specialty_id": "nephrology",
    "published_at": "2026-09-28T00:00:00Z",
@@ -20238,9 +20238,9 @@
    "pmid": "42806023",
    "doi": "10.1038/s41581-026-01125-6",
    "url": "https://europepmc.org/article/MED/42806023",
-   "evidence_value_score": 55,
+   "evidence_value_score": 52,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ceadadda7fc1": {
    "title": "Diabetes Technology in the Primary Care Setting: An American Diabetes Association Scientific Statement.",
