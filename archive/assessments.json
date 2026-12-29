@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T17:32:04Z",
+"updated_at": "2026-12-29T17:42:13Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -56897,6 +56897,1326 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T17:32:04Z"
+}
+},
+"cebacafc8c83": {
+"hash": "ee034018748582db",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "高通气呼吸法作为诱导类致幻状态的非药物模型：专家对其治疗潜力与风险的评估",
+"summary_zh": "该探索性研究让48名精神卫生专业人员在参加高通气呼吸法（HVB）工作坊后，评估其治疗潜力、风险与潜在适应证。参与者报告的意识改变状态强度可与中等剂量血清素能致幻剂研究中的报告相比；研究提示内化性障碍可能为适应人群，而精神病性、解离性及双相障碍被视为禁忌。该结果属于专家主观评估，尚不能证明HVB的临床疗效或风险收益比。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "结果仅来自48名专业人员工作坊后的主观评价，没有患者临床终点或对照比较，无法形成明确的临床推荐或疗效结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属于小样本专家调查和探索性分析，缺少对照、盲法及临床结局；T检验仅说明感知上的潜力高于风险，不能作为疗效证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供新的临床结局或对照性疗效数据，仅提出可检验的假说，不能视为相对于现有治疗的新增循证医学证据。",
+"key_points": [
+"48名精神卫生专业人员参加工作坊并评价HVB的潜在治疗价值与风险。",
+"参与者报告的意识改变状态强度与中等剂量致幻剂研究中的报告相近。",
+"建议内化性障碍为潜在适应证，精神病性、解离性和双相障碍为禁忌；T检验显示感知的临床潜力大于预期风险。"
+],
+"limitations": [
+"样本仅为专业人员，非患者人群，且为工作坊后的主观评价。",
+"无对照、盲法或客观临床终点，不能推断疗效。",
+"探索性回归结果（开放性特质、情绪突破预测感知潜力）需独立验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "小样本专家调查，无对照组、盲法或临床结局，统计检验针对主观评分。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅为感知与意见，无法确定HVB的实际疗效或风险。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "可能提出研究假设，但目前对临床实践影响有限。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "提供了非药物诱导类致幻状态的探索性线索，但未增加疗效证据。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "仅涉及精神卫生专业人员的评估，患者可适用性未验证。"
+},
+"benefit_risk": {
+"score": 20.0,
+"reason": "风险收益比为参与者主观感知，未系统测量不良事件。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:19Z"
+}
+},
+"ce6c3e607254": {
+"hash": "c0de89e5d8429d1f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于试剂盒的远程采集与分离人可重编程体细胞以制备诱导多能干细胞和脑类器官",
+"summary_zh": "该方案描述了通过胰酶消化从头皮毛发毛囊非侵入性分离人角质形成细胞，供体或医疗人员可用试剂盒远程采集并常温长途运输。角质形成细胞可重编程为iPS细胞并进一步生成脑类器官；收到毛发样本后约2个月可获得iPS细胞，脑类器官培养需30-40天。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "操作流程描述较明确，但摘要未提供与皮肤活检、PBMC或尿液细胞方法的对照性成功率、质量或可重复性数据。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属于实验室方法学方案，可支持研究可及性，但摘要缺乏验证性比较数据与临床结局，不能直接改变临床实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增的是非侵入性远程采样和iPS/脑类器官制备的方法学能力，尚不能确认其相对于既有采样方法在质量或成功率上的证据增量。",
+"key_points": [
+"通过头皮毛发毛囊胰酶消化非侵入性获取角质形成细胞，可用试剂盒远程采集并常温运输。",
+"角质形成细胞可重编程为iPS细胞，并可分化为三胚层及神经谱系、生成脑类器官。",
+"收到样本后约2个月获得iPS细胞，脑类器官培养需30-40天并需轨道摇床等设备。"
+],
+"limitations": [
+"摘要未报告与皮肤活检、PBMC或尿液上皮细胞方法的头对头比较数据。",
+"属于实验室方案，未涉及临床诊断或治疗结局。",
+"摘要未说明样本量、成功率及不同运输条件下可重复性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "为结构化分步方案，但摘要未提供验证性实验数据或对照比较。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "方案可行性描述明确，但可重复性和成功率未在摘要中量化。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "主要影响研究样本采集与疾病建模，不直接改变临床诊疗。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "提供远程、非侵入性且常温运输的采样路径，可能提升研究可及性。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "适用于具备基础细胞培养条件的实验室，脑类器官需专用设备。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及临床获益或风险数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:19Z"
+}
+},
+"ce36baccaf53": {
+"hash": "359b1c3bb6102951",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "裸盖菇素辅助心理治疗用于难治性抑郁合并B类人格障碍成人的探索性安全性、耐受性与可行性",
+"summary_zh": "该研究为一项更大试验的二次分析，首次描述10名难治性抑郁（TRD）合并人格障碍（9例B类、1例C类）患者接受裸盖菇素辅助心理治疗（PAP）的结果。平均MADRS由治疗前30.4降至第1天22.5、第2周24.9、第6个月22.3，自杀意念条目由3.2降至第6个月1.2；无严重不良事件，但个体间异质性明显且3例脱落。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "安全性和可行性信号相对明确，但样本仅10例且为二次分析，疗效结果不确定性大，不能形成实践推荐。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "首个针对TRD合并B类人格障碍的PAP临床描述，但样本极小、无对照组、为二次亚组分析，证据强度有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "在该合并人群中提供了首个初步临床数据，但属于二次分析和极小样本，尚不足以确认相对于现有证据的稳健增量。",
+"key_points": [
+"10名TRD合并人格障碍患者接受PAP，其中9例为B类人格障碍。",
+"MADRS均值从30.4降至第6个月22.3，自杀意念条目从3.2降至1.2。",
+"无严重不良事件，但3例脱落、个体结局异质性明显。"
+],
+"limitations": [
+"样本量仅10例，且为大试验的二次亚组分析。",
+"摘要未说明对照条件、盲法及合并用药等细节。",
+"随访结局异质性大，不能据此推断疗效或确定风险收益比。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "小样本二次分析，无对照组或盲法信息，统计把握度低。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅有10例单组描述性数据，疗效确定性很低。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "涉及高需求且常被排除的人群，可能影响未来试验设计但暂不改变实践。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "首次报告TRD合并B类人格障碍的PAP安全性和初步结局。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "需严格筛选和专科心理治疗支持，外推性受小样本限制。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "未记录严重不良事件，但样本小、随访有限，风险收益比尚不明确。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:19Z"
+}
+},
+"ce6e32b2cdd9": {
+"hash": "2fd58dc80d1b846a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "登革病毒3'非翻译区核苷酸缺失削弱减毒活疫苗株的蛋白翻译",
+"summary_zh": "该机制研究比较DENV-3野生型Sleman/78、部分减毒Δ30株和减毒Δ30/31株，发现野生型3'UTR可结合宿主翻译蛋白（包括核糖体蛋白及非经典EIF3D、EIF3K）以支持病毒蛋白表达。Δ30/31而非Δ30突变显著降低EIF3D/EIF3K结合，进而降低病毒基因组翻译和复制；EIF4E沉默无显著影响，提示EIF3复合体在DENV-3翻译中的作用。",
+"clarity_level": "clear",
+"clarity_reason_zh": "体外机制结果较明确，阐明了DENV-3需额外Δ31缺失才能充分减毒的分子基础，但不涉及临床疗效结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属于体外病毒学机制研究，可为疫苗株设计与反应原性解释提供依据，但无临床或流行病学结局。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增了DENV-3 3'UTR缺失影响翻译的机制证据，但是否转化为临床疫苗效果或安全性改善尚不明确。",
+"key_points": [
+"野生型DENV-3 3'UTR结合核糖体蛋白及EIF3D/EIF3K，支持病毒蛋白表达。",
+"Δ30/31而非Δ30显著降低EIF3D/EIF3K结合及病毒翻译和复制。",
+"EIF4E沉默对DENV-3复制无显著影响，提示EIF3复合体功能重要。"
+],
+"limitations": [
+"体外分子与细胞实验，不能直接推断人体疫苗保护力或反应原性。",
+"摘要未报告临床终点或与疫苗效力数据的直接关联。",
+"机制发现仍需独立实验和临床样本验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "采用蛋白和RNA pulldown及基因沉默等机制实验，但摘要未提供样本量或重复性细节。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "体外机制结果较一致，但向临床疫苗效果的转化不确定。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "属于病毒学和疫苗设计机制研究，不直接改变临床诊疗。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "解释了DENV-3需双缺失减毒的分子机制，为疫苗构建提供线索。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "主要适用于减毒活疫苗研发和病毒翻译机制研究，临床外推有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供人体安全性或有效性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:19Z"
+}
+},
+"ce4766b7e5c6": {
+"hash": "8c70114a7e5d89b7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "在2a期临床试验中整合蛋白质组衰老时钟，支持同步评估延缓衰老效应",
+"summary_zh": "该研究使用已发表的rentosertib（候选抗纤维化药物）治疗特发性肺纤维化12周2a期试验的血清蛋白质组，比较6种蛋白质组衰老时钟（ProtAge、OrganAge mortality、OrganAge chrono、PAC、ipfP3GPT、PAOPAC）。结果显示，在治疗组中这6种时钟都一致预测生物学年龄更低；但单靠蛋白质组时钟无法区分衰老与疾病本身的作用，研究者通过通路分析间接提示衰老相关和代谢过程出现了可能的变化。作者据此提出，可以在特定疾病试验中同步设置衰老终点，即双用途设计。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要结果表达清楚：6种时钟方向一致，但证据为间接性（通路分析），且无临床终点、无衰老与疾病效应拆分的方法学结论，因此可解释性受限。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "研究是对既有12周2a期试验血清样本的二次生物标志物分析，样本量和临床终点信息在摘要中不可见；这些结果属于假说生成和方法学探索，不足以支撑疗效或指南推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "它没有产生新的临床疗效证据；新增内容是“在疾病试验中整合衰老终点”的方法学概念验证和对已发表试验数据再分析。因此增量证据有限且方向不确定，需完整全文确认。",
+"key_points": [
+"6种蛋白质组衰老时钟在rentosertib治疗组中一致预测更低的生物学年龄",
+"蛋白质组时钟无法区分衰老效应与疾病（肺纤维化）本身效应，通路分析仅为间接证据",
+"提出在特定疾病试验中纳入衰老终点的双用途试验设计思路"
+],
+"limitations": [
+"仅为摘要，缺乏样本量、效应量、置信区间和统计学细节",
+"二次分析、探索性生物标志物终点，无硬临床终点，无法排除疾病改善混杂",
+"未说明是否预设主要分析、多重比较校正，以及各时钟差异的验证队列"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "对已发表试验血清样本做多时钟比较，属探索性二次分析；缺少对照设计、盲法和预设分析方案的细节信息。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "仅见摘要的方向性一致结果，无效应量与置信区间，也无独立验证。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "不改变当前IPF治疗或临床决策，仅为终点方法学提供线索。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "在“把衰老生物标志物纳入疾病试验”这一方法学议题上有中等增量价值，但对治疗证据增量很小。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "能否推广到其他药物、其他疾病或其他人群尚不明确，且仅见于血清蛋白质组平台。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告安全性或获益-风险数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:33Z"
+}
+},
+"cecc38474892": {
+"hash": "300782b72479746a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "季节性流感疫苗与其他疫苗同时接种的免疫原性与安全性：系统评价与荟萃分析",
+"summary_zh": "该系统评价纳入52项研究（RCT、队列、病例对照和横断面），并使用GRADE工具评估证据确定性。结果显示，流感疫苗与COVID-19疫苗或其他疫苗同日接种与非同时接种相比，各流感病毒株的免疫原性相当（H1N1 GMFR比值1.02、H3N2 1.05、B株 1.01；血清保护率RR均为1.00，95%CI 0.99–1.01）；但COVID-19疫苗的GMFR在同时接种时轻度下降（ROM 0.84，95%CI 0.74–0.95，p=0.006）。摘要末尾关于严重不良事件（SAE）的报告被截断：同时接种组被提及更常见，但具体数据缺失。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "免疫原性结论清晰，并有GRADE对证据确定性的评估；但安全性结论因摘要截断而无法完整解读SAE信号。",
+"evidence_value_level": "high",
+"evidence_value_score": 74,
+"evidence_value_reason_zh": "该系统评价纳入52项研究的汇总数据，并使用GRADE工具，对流感疫苗同时接种的免疫原性提供了稳定、可量化的合并效应量；多数结果支持现有同时接种实践，属于较强的验证性证据。但由于SAE数据不完整，证据未达到改变实践的程度。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该研究提供了关于COVID-19疫苗免疫原性轻度下降（ROM 0.84）和SAE信号的合并定量估计以及GRADE确定性评价，这比既往单项研究提供了更多综合信息；但核心结论总体是与既有同时接种推荐一致，而非推翻既有推荐。",
+"key_points": [
+"同日接种流感疫苗与COVID-19疫苗或其他疫苗时，各流感病毒株免疫原性基本相当（GMFR比值接近1，血清保护率RR≈1.00）",
+"同时接种时COVID-19疫苗GMFR轻度降低（ROM 0.84，95%CI 0.74–0.95），临床意义可能有限，但需要说明",
+"安全性方面提到SAE在同时接种组更常见，但摘要截断，具体数值和证据确定性无法核实"
+],
+"limitations": [
+"仅有摘要，SAE结果句子被截断，安全性结论不能完整评估",
+"纳入随机对照试验（RCT）与非随机研究，且疫苗组合异质性较大，各亚组估计值的稳健性未知",
+"未提供各研究的随访时长、人群年龄和免疫抑制亚组等信息，因此对特殊人群的外推性有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "多数据库检索、52项研究，并使用Cochrane RoB/ROBINS-I评估偏倚以及用GRADE评估证据确定性，方法学规范度较高。"
+},
+"certainty_of_evidence": {
+"score": 72.0,
+"reason": "流感各株免疫原性估计值置信区间较窄且方向一致，但纳入非随机研究、疫苗配对异质性较大，安全性确定性因摘要缺失而较低。"
+},
+"clinical_impact": {
+"score": 78.0,
+"reason": "直接支持在接种门诊安排同日接种，从而提升覆盖率与接种效率；对COVID-19联合接种的免疫原性预期有实际意义。"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "属于对既有同时接种政策的汇总验证，新增价值主要在于COVID-19疫苗相互作用与分级证据确定性。"
+},
+"applicability": {
+"score": 85.0,
+"reason": "结论适用于常规免疫接种场景的广泛人群，操作层面易于实施。"
+},
+"benefit_risk": {
+"score": 62.0,
+"reason": "免疫原性大体相当，提示获益风险有利，但摘要中SAE信号提示需完整阅读安全性数据后才能定论。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:33Z"
+}
+},
+"cead0dcf3509": {
+"hash": "94602d58955298b3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "端粒损耗如何抵御癌症（综述）",
+"summary_zh": "这篇Nature Reviews Genetics综述总结了新证据：端粒DNA耗竭导致的端粒损耗是一种广泛有效的抑癌机制，它通过限制细胞增殖、并通过出生时端粒长度影响终生癌症风险来发挥作用；端粒酶激活使恶性细胞绕过该屏障。作者据此反对一种通俗看法，即端粒缩短必然有害，并提示对健康人使用端粒酶激活类“抗衰老”干预可能促成肿瘤生长，因此这类干预应限于端粒过短导致的疾病状态；同时重申端粒酶抑制作为广谱抗癌治疗的潜力。",
+"clarity_level": "clear",
+"clarity_reason_zh": "综述给出的方向性结论明确（端粒损耗是抑癌屏障；健康人端粒酶激活风险；干预应限定于端粒病），但属于叙述性综合，不含新数据。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "这是叙述性综述而非系统评价或原始研究，未报告检索策略、纳入标准和证据分级；其对处方实践的支撑价值主要在于安全警示与机制框架，而不在于可量化的疗效证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文综合已有研究，没有产生新的试验或患者层面数据，因此不构成新增循证医学证据；其价值在于对已知机制与风险的整合与警示。",
+"key_points": [
+"端粒损耗被视为广泛有效的内源性抑癌屏障，限制细胞增殖并影响终生癌症风险",
+"对健康个体激活端粒酶等“抗端粒损耗”干预可能促进肿瘤生长，应限于端粒过短所致疾病人群",
+"端粒酶抑制被重申为广谱抗癌治疗的潜在方向"
+],
+"limitations": [
+"叙述性综述，摘要未显示系统检索、纳入标准或证据确定性分级",
+"机制性结论，缺乏人群干预试验的安全性或获益数据支持",
+"无法据此形成具体适应人群、剂量或监测的处方性推荐"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "属叙述性综述，未报告系统检索与偏倚评估方法，证据整合过程不可核查。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "机制层面证据积累较多（端粒生物学与端粒酶研究），但人群层面干预证据薄弱。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "对“抗衰老”类端粒酶激活产品的风险提示有临床与公共卫生意义，但不直接改变具体诊疗路径。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "对既有端粒与癌症关系认识的整合与再强调，新增证据有限。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "对健康人和端粒病患者接受端粒酶干预的获益风险评估有适用性，但缺少可操作的阈值与监测指标。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "提示健康人激活端粒酶存在肿瘤风险，而端粒酶抑制具备治疗潜力，方向性提示明确但缺少定量风险估计。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:33Z"
+}
+},
+"cea026b6e8ed": {
+"hash": "078065be4d6eb253",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MRP推出DARWIN™ RFX，采用新获FDA批准的点阵射频技术用于皮肤表面紧致",
+"summary_zh": "这是一则企业通过PR Newswire发布的产品公告，称其DARWIN™ RFX设备采用新获FDA批准的点阵射频（fractional RF）技术，用于皮肤表面紧致。提交文本中没有摘要内容，仅标注“PRNewswire”，没有提供试验数据、适应症细节或监管文件编号。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有产品发布新闻稿标题，无研究结果、无摘要正文、无监管文件细节，无法判断任何临床结论的明确性；获批类型（如510(k)许可）与技术宣称需另行核实。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "企业新闻稿属于二手线索，不含患者层面疗效或安全性数据，也不等于新增循证证据；不能据此评估设备临床价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新闻稿仅陈述产品上市与监管许可状态，未提供任何新试验数据；监管许可本身也不构成疗效比较证据。",
+"key_points": [
+"企业新闻稿宣布点阵射频设备DARWIN™ RFX上市，并宣称获得FDA许可",
+"提交内容没有研究摘要、样本数据或安全性结果",
+"不得将此类公告当作疗效优于现有技术的证据"
+],
+"limitations": [
+"无摘要正文，无法评估研究设计、样本或结果",
+"未说明FDA许可类型、适应症范围与具体宣称，需核对监管数据库",
+"企业自述信息存在选择性呈现风险，缺少同行评议全文或独立验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或数据披露，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供临床终点或对照数据，无法判断对实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "仅产品公告，无法判断相较现有皮肤紧致技术是否有增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "适应人群、操作条件与禁忌信息缺失，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或不良事件数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:33Z"
+}
+},
+"ceb9e9372ba8": {
+"hash": "6d70ab1d59e7b19f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "上海市医疗器械化妆品审评核查中心化妆品审评核查部：做好营商“店小二”，当好美妆“沪航者”",
+"summary_zh": "该文为上海器审微信公众号转载的党建宣传稿，介绍化妆品审评核查部在换证合规服务、新原料备案帮扶、美妆出海指引和初创企业入门指导四方面的行政服务举措。全文为监管服务工作总结与荣誉介绍（如被纳入“上海市政策解读优秀案例”），不含任何临床研究设计、样本、结局数据或疗效/安全性结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章是行政服务工作报道，不含任何临床问题、研究结果或推荐意见；“明确性”无从判断，且不构成可评价的医学结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属于产业/监管服务类二手宣传信息，内容为审评服务流程与荣誉，无研究设计、无数据、无结局指标，对临床实践与指南无证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章描述的是化妆品审评核查部门的服务举措，并非新增的临床或人群研究证据，不改变任何标准治疗。",
+"key_points": [
+"介绍化妆品换证合规服务、“一网通办”合规体检、新原料备案帮扶及美妆出海服务等行政举措。",
+"全文无临床研究设计、样本量或疗效/安全性数据。",
+"所述荣誉属政务宣传范畴，不能作为任何医疗干预的循证依据。"
+],
+"limitations": [
+"微信公众号转载的政务宣传稿，非同行评议文献，也非试验或系统评价报告。",
+"主题为化妆品监管服务，不属于临床诊疗或药物证据评估范畴。",
+"无任何可核验的定量数据或比较结果。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文章，无研究设计与方法学可评。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结局数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "不涉及临床干预或诊疗路径，临床影响未知/不适用。"
+},
+"incremental_value": {
+"score": null,
+"reason": "相较既有临床证据无增量，仅为行政服务介绍。"
+},
+"applicability": {
+"score": null,
+"reason": "面向化妆品生产企业，与患者人群适用性无关。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:42Z"
+}
+},
+"cef75fdf7612": {
+"hash": "e9625e35e0689d4c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Fymskina（ustekinumab，乌司奴单抗）EMA 欧洲公共评估报告更新（第8版，已授权）",
+"summary_zh": "EMU 人用药品评估报告（EPAR）页面仅显示：Fymskina（ustekinumab）授权日期 2024-09-25，版本 Revision 8，状态为 Authorised。摘要中不含任何适应症、试验数据、安全性或有效性内容。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有登记性元数据（授权日期、版本号、授权状态），缺少任何评估结论或结果内容，无法判断其具体更新内容。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅提示该生物类似药/生物制品已获欧盟授权及报告版本更新，无研究设计、样本、结局数据，不能作为疗效或安全性的证据来源。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "版本更新可能包含新数据，但输入中未提供任何内容，无法判断是否新增循证证据；说明状态与授权本身不等于新增证据。",
+"key_points": [
+"Fymskina（ustekinumab）于 2024-09-25 获欧盟授权，当前状态为已授权。",
+"EPAR 更新至第8版，但摘要未提供任何适应症、试验或安全性细节。",
+"审评/授权状态属监管动态，不能用于推断与其他药物或生物类似药的疗效差异。"
+],
+"limitations": [
+"仅有 EPAR 条目元数据，无评估报告正文或结果摘要。",
+"药物类别（生物类似药）与具体适应症未在输入中给出，需查阅完整 EPAR。",
+"监管登记信息不能替代疗效/安全性证据评价。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何试验设计或审评方法学细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明适应症或更新内容，临床实践影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断第8版更新相较既往报告的增量内容。"
+},
+"applicability": {
+"score": null,
+"reason": "适应症与适用人群信息缺失。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或安全性数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:42Z"
+}
+},
+"cece2a644c78": {
+"hash": "c323603aef1860c2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SomaKit TOC（edotreotide，依多曲肽）EMA 欧洲公共评估报告更新（第24版，已授权）",
+"summary_zh": "EMA 页面仅显示：SomaKit TOC（edotreotide）授权日期 2016-12-08，版本 Revision 24，状态 Authorised。摘要中不含任何适应症、试验结果或安全性更新内容。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅含授权日期、版本号和授权状态等登记信息，无任何可解读的结果或结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "为诊断用放射性药物制剂的 EPAR 条目更新，未提供研究设计、样本或诊断准确性数据，不能构成证据评价基础。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "第24版修订的具体内容未知，无法判断是否纳入新的诊断性能或安全性数据。",
+"key_points": [
+"SomaKit TOC（edotreotide）于 2016-12-08 获欧盟授权，状态为已授权。",
+"EPAR 已更新至第24版，摘要未给出任何内容细节。",
+"授权状态与修订版本号属监管信息，不可据此比较诊断效能。"
+],
+"limitations": [
+"仅有 EPAR 元数据，无诊断准确性或临床结局数据。",
+"未说明本次修订涉及适应症、质量控制还是安全性信息。",
+"登记/修订信息不能替代完整的同行评议证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计与方法学信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "更新内容未知，临床实践影响无法判断。"
+},
+"incremental_value": {
+"score": null,
+"reason": "第24版修订内容未提供，增量未知。"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群（如生长抑素受体阳性病灶）在输入中未给出。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或辐射安全等风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:42Z"
+}
+},
+"ce0bf8f82a8b": {
+"hash": "0aab193d8520f38e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Xeljanz（tofacitinib，托法替布）EMA 欧洲公共评估报告更新（第39版，已授权）",
+"summary_zh": "EMA 页面仅显示：Xeljanz（tofacitinib）授权日期 2017-03-22，版本 Revision 39，状态 Authorised。摘要中无适应症、疗效或安全性结果，也无任何修订内容描述。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有授权日期、版本号与授权状态，缺少任何评估结论或结果信息，无法判断第39版修订的具体含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "该条目仅为监管登记更新，未提供研究设计、样本量或结局数据；即使托法替布已有较多证据，本条信息本身不足以支持任何证据评价。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "修订版可能纳入新的安全性或适应症信息（如 JAK 抑制剂风险监测），但输入未给出内容，无法确认是否新增循证证据。",
+"key_points": [
+"Xeljanz（tofacitinib）于 2017-03-22 获欧盟授权，当前状态为已授权。",
+"EPAR 更新至第39版，但摘要未含任何疗效、安全性或适应症变更细节。",
+"监管批准与修订动态不能用于推断与其他治疗方案的疗效优劣。"
+],
+"limitations": [
+"仅有 EPAR 条目元数据，无评估报告正文。",
+"未说明第39版修订涉及适应症扩展、安全性警示还是质量变更。",
+"不可将此条目作为处方决策或比较疗效的依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何试验或审评方法学信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结局数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "修订内容未知，临床实践影响不确定。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断该版本相较既往报告的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "适应症与适用人群信息在输入中缺失。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性（如 JAK 抑制剂相关风险）具体数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:42Z"
+}
+},
+"cee146b223d6": {
+"hash": "b1863ed18b780cce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Stoboclo（denosumab，地舒单抗）EMA 欧洲公共评估报告更新（授权日期 2025-02-14，第5次修订，状态：已授权）",
+"summary_zh": "EMA 人用药品欧洲公共评估报告（EPAR）索引页面的元数据更新，显示 Stoboclo（denosumab）已于 2025-02-14 获得欧盟授权，当前第 5 次修订、状态为 Authorised。摘要未提供任何研究设计、样本量、疗效或安全性结果，也未说明本次修订的具体内容。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有药品名称、授权日期、修订号与授权状态，未见任何结果或推荐表述，无法判断本次更新的内容与指向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "为监管登记/审评报告页面的状态性信息，不含原始研究数据或审评结论细节，不能作为疗效或安全性的证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "授权状态与修订号更新属于监管流程记录，不构成相对于既有标准治疗的新增循证医学证据。",
+"key_points": [
+"EMA EPAR 元数据：Stoboclo（denosumab）已授权，第 5 次修订",
+"摘要无结果、无研究设计、无安全性数据",
+"状态信息不能用于疗效推断或与参照药比较"
+],
+"limitations": [
+"仅为 EPAR 页面索引信息，未包含评估报告正文",
+"未提供与参照药（或同类地舒单抗）的比对数据与适应证范围",
+"发布时间（2026-12-21）与修订内容对应关系需回查原始 EPAR 文件核实"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计与方法，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果或统计信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明适应证与临床结局，无法评估对实践的潜在影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未提供与既往证据的对比信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未给出适用人群、适应证或给药信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:51Z"
+}
+},
+"ce7126e971d7": {
+"hash": "f84bde2f6c3ee4d9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Bimervax（重组佐剂型 COVID-19 疫苗）EMA 欧洲公共评估报告更新（授权日期 2023-03-30，第17次修订，状态：已授权）",
+"summary_zh": "EMA EPAR 页面元数据更新，显示 Bimervax（重组、佐剂化 COVID-19 疫苗）授权日期为 2023-03-30，当前第 17 次修订，状态为已授权。摘要不含免疫原性、有效性或安全性结果，也未说明本次修订涉及的变更类型。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅提供药品类别、授权日期、修订号与授权状态，无任何结果或推荐说明，更新内容不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "监管登记页面元数据，未包含试验数据、审评意见细节或变更说明，不足以评估循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "疫苗产品可能涉及适应证扩展或配方/生产变更，但摘要未说明本次修订内容，无法判断是否新增证据；现有信息本身不构成新增证据。",
+"key_points": [
+"EMA EPAR 元数据：Bimervax（重组佐剂型 COVID-19 疫苗）已授权，第 17 次修订",
+"摘要无免疫原性/有效性/安全性数据",
+"修订次数较多，但修订内容未披露"
+],
+"limitations": [
+"仅有索引页信息，未提供评估报告正文或变更清单",
+"无研究设计、样本量、终点与统计结果",
+"发布时间与修订对应关系需核对 EMA 原始文件"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何试验设计或方法学。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明适应证人群与终点，临床影响无法评估。"
+},
+"incremental_value": {
+"score": null,
+"reason": "修订内容未知，无法判断相对既往证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适用人群或接种方案信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无有效性或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:51Z"
+}
+},
+"cebe61e81d07": {
+"hash": "022e0ec759349c45",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Tepadina（thiotepa，塞替派）EMA 欧洲公共评估报告更新（授权日期 2010-03-15，第25次修订，状态：已授权）",
+"summary_zh": "EMA EPAR 页面元数据更新，显示 Tepadina（thiotepa）授权日期为 2010-03-15，当前第 25 次修订，状态为已授权。摘要未说明任何研究结果、适应证变更或安全性信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅列授权日期、修订号与授权状态，无结果与推荐内容，无法判断本次修订的实质信息。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "长期上市药品的登记页面更新，无试验数据与结论细节，循证价值信息不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "授权信息与修订号维护属于监管记录的常规更新，不提供新增的疗效或安全性证据。",
+"key_points": [
+"EMA EPAR 元数据：Tepadina（thiotepa）自 2010 年授权，第 25 次修订",
+"摘要无结果、无安全性信号描述",
+"不能据此判断适应证或用法是否有实质变化"
+],
+"limitations": [
+"仅为页面元数据，缺乏评估报告正文",
+"未提供任何临床研究或药物警戒数据",
+"修订次数多但变更内容未披露，需查原文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究方法或数据来源信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明临床用途与结局，影响无法评估。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无既往与新证据的对照信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未给出适应证或适用人群。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性结果，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:51Z"
+}
+},
+"ce83d5d9339f": {
+"hash": "5c59ed2ff49a332b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Adzynma（rADAMTS13，重组 ADAMTS13）EMA 欧洲公共评估报告更新（授权日期 2024-08-01，第3次修订，状态：已授权）",
+"summary_zh": "EMA EPAR 页面元数据更新，显示 Adzynma（重组 ADAMTS13）于 2024-08-01 获得欧盟授权，当前第 3 次修订，状态为已授权。摘要未提供任何有效性、免疫原性或安全性数据，也未说明修订的具体内容。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅显示产品名称、授权日期、修订号与状态，无结果或推荐信息，本次修订含义不明。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "重组 ADAMTS13 属相对较新的生物制品，潜在临床意义较高，但本条仅为登记页面元数据，无任何数据可支撑循证评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "产品获批本身提示存在新的治疗选择，但摘要未提供关键研究数据，无法确认是否构成可评价的新增循证证据。",
+"key_points": [
+"EMA EPAR 元数据：Adzynma（rADAMTS13）2024-08-01 授权，第 3 次修订",
+"摘要无有效性、免疫原性或安全性结果",
+"不能据此推断与既有治疗的比较疗效"
+],
+"limitations": [
+"仅为登记信息，未包含评估报告与试验数据",
+"未给出适应证、给药方案或适用人群细节",
+"授权状态不可解读为疗效结论，需查原始 EPAR 与关键研究全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何试验设计或方法学细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果与统计信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应证与临床结局未披露，影响无法评估。"
+},
+"incremental_value": {
+"score": null,
+"reason": "缺少与既有治疗对比的信息，增量无法判断。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适用人群或使用条件。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:41:51Z"
+}
+},
+"ce8d1f22dcdc": {
+"hash": "941acbdab00acea0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Cosentyx（secukinumab，司库奇尤单抗）EMA 欧洲公共评估报告第45版更新，状态：已批准",
+"summary_zh": "EMA 人用药品欧洲公共评估报告（EPAR）页面更新，显示 Cosentyx（secukinumab）于2015年1月14日获批，当前修订版为45，状态为 Authorised（已批准）。条目仅包含监管状态与修订记录，未提供任何疗效、安全性数据或适应症变更细节。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有监管审批状态与 EPAR 修订编号，无结果、适应症变化说明或推荐内容，无法判断具体更新内容及其临床含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于监管行政记录（获批状态与文件版本号），不含研究设计、样本量或结局数据，不能作为疗效或安全性证据；也不构成新的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅反映已上市药品评估报告的文件版本更新，未报告新试验数据或新适应症审批，相对于既有证据无新增。",
+"key_points": [
+"EPAR 第45版，状态为已批准（Authorised），首次获批日期2015-01-14",
+"未披露本次修订的具体内容（如适应症、安全性更新或说明书变更）",
+"无法从该条目获取任何疗效或安全性结果信息"
+],
+"limitations": [
+"仅有登记/监管条目，无摘要级或全文级结果数据",
+"修订缘由不明，不能推断适应症扩展或安全性信号",
+"监管状态变化不能用于推论与其他治疗方案的疗效比较"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本或分析方法信息，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结局数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未说明修订涉及的适应症或安全性内容，临床影响未知"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法区分是行政性更新还是实质性证据更新"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群、剂量或适应症细节，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:42:00Z"
+}
+},
+"ce2829c9575f": {
+"hash": "beaf9e4d0b15c9c8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Quviviq（daridorexant，达利雷生）EMA 欧洲公共评估报告第12版更新，状态：已批准",
+"summary_zh": "EMA 的 EPAR 页面更新，显示 Quviviq（daridorexant）于2022年4月29日获批，当前修订版为12，状态为已批准。条目仅提供监管状态，未包含失眠适应症相关的疗效或安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有审批状态与修订编号，无结果数据、无变更说明，无法判断本次更新的临床内容。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于监管数据库的行政性更新条目，未报告研究结果或指南推荐，证据价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅更新评估报告版本号，未展示新试验或新适应症数据，不构成新增循证证据。",
+"key_points": [
+"EPAR 第12版，状态为已批准，首次获批日期2022-04-29",
+"未说明本次修订涉及的安全性、适应症或说明书变化",
+"无任何疗效/安全性结果可供评估"
+],
+"limitations": [
+"仅有监管登记信息，无摘要或全文结果",
+"修订内容不明，无法判断是否涉及剂量或警示更新",
+"监管批准状态不能推论与同类药物的疗效差异"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计或分析信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结局数据，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "修订内容未知，临床实践影响无法评估"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断是行政更新还是实质性新证据"
+},
+"applicability": {
+"score": null,
+"reason": "无人群、剂量与适应症细节"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:42:00Z"
+}
+},
+"ce2854a78a74": {
+"hash": "9847f9dbac046560",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Rezolsta（darunavir/cobicistat，达芦那韦/考比司他）EMA 欧洲公共评估报告第21版更新，状态：已批准",
+"summary_zh": "EMA 的 EPAR 页面更新，显示 Rezolsta（darunavir/cobicistat 复方）于2014年11月19日获批，当前修订版为21，状态为已批准。条目仅为监管状态记录，未包含 HIV 治疗相关疗效或安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有获批状态与修订版本号，无结果、无推荐表述，明确性无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于监管行政信息，不含研究设计或结局数据，不能作为证据使用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为评估报告版本更新，未展示新研究或新适应症数据。",
+"key_points": [
+"EPAR 第21版，状态为已批准，首次获批日期2014-11-19",
+"该药为 darunavir/cobicistat 固定剂量复方制剂",
+"未披露本次修订的具体科学内容"
+],
+"limitations": [
+"无结果数据，无法评估疗效或安全性",
+"修订原因不明，不能推断说明书或适应症变更",
+"监管记录不能用作方案间疗效比较的依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究方法信息"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据，无法评估确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "变更内容未知，临床影响无法判断"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断是否包含新增证据"
+},
+"applicability": {
+"score": null,
+"reason": "无人群与用药细节"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益/风险数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:42:00Z"
+}
+},
+"cef2fd0abcb8": {
+"hash": "55c5a4260041f111",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Drugs@FDA：CABOZANTINIB（卡博替尼）NDA221328 原始申请批准记录（ALMATICA）",
+"summary_zh": "openFDA 数据库记录显示，卡博替尼 NDA221328 的原始申请获得批准，日期为2026-12-21，申请人为 ALMATICA（Exelixis 子公司）。条目未提供适应症、试验数据或审评结论细节，仅为审批数据库字段记录。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅显示“原始申请批准”这一行政字段，未给出适应症范围、审批依据或任何结果数据，明确性不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "审批数据库条目属于监管事实记录，不含试验设计、样本或结局，无法评估疗效与安全性，也不构成新的循证医学证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "“原始申请批准”可能对应新的上市申请或剂型/适应症事项，但条目未说明审批内容与依据，无法确认是否引入新的临床证据。",
+"key_points": [
+"NDA221328 卡博替尼原始申请获批，记录日期2026-12-21",
+"申请人为 ALMATICA（与 Exelixis 相关）",
+"未披露适应症、审批路径或支持性试验信息"
+],
+"limitations": [
+"仅审批记录字段，无适应症与数据细节",
+"无法区分是全新适应症批准、剂型变更还是行政性记录",
+"不能据此推断与其他治疗方案的疗效或安全性差异"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供审评所依据的研究设计或数据来源"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结局数据，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应症与变更内容不明，临床影响无法评估"
+},
+"incremental_value": {
+"score": null,
+"reason": "批准事项性质未知，无法判断增量证据价值"
+},
+"applicability": {
+"score": null,
+"reason": "无适用人群、瘤种或剂量信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益与风险数据可供权衡"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:42:00Z"
+}
+},
+"ce8dc634c0c5": {
+"hash": "6e12a72925f2d5d5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Constella（linaclotide）EMA 人用药品评估报告：授权日期 2012-11-26，第34版修订，状态：已授权",
+"summary_zh": "EMA 公开评估报告显示，Constella（linaclotide）自2012年11月26日获授权，当前状态为 Authorised，报告已更新至第34版。该条目仅为监管登记/报告修订信息，未提供疗效、安全性或对照研究结果。不能据此判断其临床获益或与同类药物的比较疗效。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有授权状态、授权日期和报告修订版本，无结果或推荐内容，临床结论待补充证据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "仅为 EMA EPAR 登记与报告修订信息，无研究设计、样本量、终点或安全性数据，不能构成可评价的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "报告修订和授权状态更新不提供新的临床研究结果，不能视为相对于既往证据的新增循证证据。",
+"key_points": [
+"Constella（linaclotide）EMA 授权状态为 Authorised，EPAR 更新至第34版",
+"未提供疗效、安全性或对照研究数据",
+"监管登记信息不能用于判断或比较疗效"
+],
+"limitations": [
+"仅有登记元数据，无摘要或结果",
+"报告修订可能包含未展示的更新，无法评估",
+"不能作为处方或指南推荐依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无疗效或安全性结果，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅有授权状态更新，无法判断临床实践影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "未展示新增研究数据，增量价值未知"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适用人群或适应症信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:42:13Z"
+}
+},
+"cec128b1cfbc": {
+"hash": "0c481c70980bd686",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Bexsero（脑膜炎球菌B群疫苗[rDNA、组分、吸附]）EMA 人用药品评估报告：授权日期 2013-01-13，第38版修订，状态：已授权",
+"summary_zh": "EMA 公开评估报告显示，Bexsero（脑膜炎球菌B群疫苗[rDNA、组分、吸附]）自2013年1月13日获授权，当前状态为 Authorised，报告已更新至第38版。该条目仅为监管登记/报告修订信息，未提供疫苗效力、免疫原性或安全性结果。不能据此评价其临床获益或与同类疫苗的比较效果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有授权状态、授权日期和报告修订版本，无结果或推荐内容，临床结论待补充证据。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "仅为 EMA EPAR 登记与报告修订信息，无研究设计、样本量、免疫原性或安全性数据，不能构成可评价的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "报告修订和授权状态更新不提供新的临床研究结果，不能视为相对于既往证据的新增循证证据。",
+"key_points": [
+"Bexsero（脑膜炎球菌B群疫苗）EMA 授权状态为 Authorised，EPAR 更新至第38版",
+"未提供疫苗效力、免疫原性或安全性数据",
+"监管登记信息不能用于判断或比较疫苗效果"
+],
+"limitations": [
+"仅有登记元数据，无摘要或结果",
+"报告修订可能包含未展示的更新，无法评估",
+"不能作为接种策略或指南推荐依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无效力或安全性结果，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅有授权状态更新，无法判断临床实践影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "未展示新增研究数据，增量价值未知"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适用人群或接种程序信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:42:13Z"
+}
+},
+"ce9df41b43c0": {
+"hash": "2a4fd8318db3655f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Drugs@FDA · LOHYPTO · NDA221027",
+"summary_zh": "美国 FDA 开放数据平台显示，LOHYPO（申请人 Mineralys Therapeutics Inc）的 NDA221027 原始申请于2026-12-18获批。该条目未提供适应症、临床试验结果、剂量或安全性信息。原始申请获批本身不等于疗效或比较优势证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有原始申请获批记录，缺少适应症、研究结果和审评依据，无法形成临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "仅为 FDA 批准登记记录，未展示支持性临床试验设计、样本量、终点或安全性数据，不能作为可评价的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "原始申请获批提示可能有新药上市，但未展示支持性试验数据，无法判断是否提供了可评价的新增循证证据。",
+"key_points": [
+"LOHYPO 的 NDA221027 原始申请于2026-12-18获批",
+"申请人为 Mineralys Therapeutics Inc",
+"未提供适应症、疗效或安全性数据"
+],
+"limitations": [
+"仅有 openFDA 批准记录",
+"无适应症、试验结果或审评文件",
+"不能从批准状态推论疗效、安全性或比较优势"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无疗效或安全性结果，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅有批准记录，无法判断临床实践影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "未展示支持性研究数据，增量价值未知"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适应症或适用人群信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:42:13Z"
+}
+},
+"ce1b5ea0ba60": {
+"hash": "beea51a00c173d4d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Drugs@FDA · GLEMWAY · NDA220573",
+"summary_zh": "美国 FDA 开放数据平台显示，GLEMWAY（申请人 Novo Nordisk Inc）的 NDA220573 原始申请于2026-12-17获批。该条目未提供适应症、临床试验结果、剂量或安全性信息。原始申请获批本身不等于疗效或比较优势证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有原始申请获批记录，缺少适应症、研究结果和审评依据，无法形成临床结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "仅为 FDA 批准登记记录，未展示支持性临床试验设计、样本量、终点或安全性数据，不能作为可评价的循证证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "原始申请获批提示可能有新药上市，但未展示支持性试验数据，无法判断是否提供了可评价的新增循证证据。",
+"key_points": [
+"GLEMWAY 的 NDA220573 原始申请于2026-12-17获批",
+"申请人为 Novo Nordisk Inc",
+"未提供适应症、疗效或安全性数据"
+],
+"limitations": [
+"仅有 openFDA 批准记录",
+"无适应症、试验结果或审评文件",
+"不能从批准状态推论疗效、安全性或比较优势"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无疗效或安全性结果，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅有批准记录，无法判断临床实践影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "未展示支持性研究数据，增量价值未知"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适应症或适用人群信息"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:42:13Z"
 }
 }
 }
