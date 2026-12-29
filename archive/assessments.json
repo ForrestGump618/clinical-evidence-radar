@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T13:10:32Z",
+"updated_at": "2026-12-29T13:30:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -51072,6 +51072,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T13:10:32Z"
+}
+},
+"ce459a6a867e": {
+"hash": "0aea30dd6524e717",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Beyond Weight Loss：Rocket One 子公司 Hoth Therapeutics 报告 GDNF 在人源化肝临床前研究中显著降低体重和肝脂肪",
+"summary_zh": "企业新闻稿称，GDNF 在人源化肝临床前研究中同时降低体重和肝脏脂肪。该信息来自公司公告，未提供研究设计、样本量、效应量、统计结果或安全性数据。属于临床前、非同行评议的早期线索，不能作为人体疗效或处方依据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅见新闻稿标题和企业宣称，缺少研究设计、样本量、效应量、统计学显著性和安全性等关键结果信息，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "为药企新闻稿披露的临床前动物研究，无同行评议全文、无人体数据，也未提供可核查的结果细节，循证价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "临床前新闻稿不构成相对于现有标准治疗或既往临床证据的新增循证医学证据；其是否能转化为临床证据尚需后续研究和完整报告。",
+"key_points": [
+"GDNF 在人源化肝临床前研究中被企业宣称可降低体重和肝脂肪。",
+"信息源为公司新闻稿，缺少样本量、效应量、统计和安全性细节。",
+"属于临床前早期线索，不能支持人体疗效或临床实践改变。"
+],
+"limitations": [
+"仅为药企新闻稿，未经同行评议全文验证。",
+"研究为临床前动物模型，向人体外推存在不确定性。",
+"未提供可核查的研究设计、样本量、效应量和安全性数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、随机化、对照、样本量和统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅有新闻稿标题和宣称，无具体结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "临床前动物研究，尚无人体疗效或安全性数据，对临床实践影响极低。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "企业新闻稿披露的临床前线索，未形成可评价的新增临床证据。"
+},
+"applicability": {
+"score": 0.0,
+"reason": "研究对象为临床前模型，尚无人体适用人群和剂量信息，适用性无法确定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告疗效效应量和不良事件/安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T13:30:34Z"
 }
 }
 }

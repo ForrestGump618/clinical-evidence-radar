@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T13:10:18Z",
+ "updated_at": "2026-12-29T13:30:21Z",
  "items": {
+  "ce459a6a867e": {
+   "title": "Beyond Weight Loss: Rocket One's Subsidiary Hoth Therapeutics Reports GDNF Significantly Reduces Both Body Weight and Liver Fat in Humanized-Liver Preclinical Study",
+   "title_zh": "Beyond Weight Loss：Rocket One 子公司 Hoth Therapeutics 报告 GDNF 在人源化肝临床前研究中显著降低体重和肝脂肪",
+   "item_type": "drug_news",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-29T13:28:00Z",
+   "first_seen_at": "2026-12-29T13:30:21Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/beyond-weight-loss-rocket-ones-subsidiary-hoth-therapeutics-reports-gdnf-significantly-reduces-both-body-weight-and-liver-fat-in-humanized-liver-preclinical-study-302975628.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce9bfd27d775": {
    "title": "The Human Cost of Specialty Drugs: SHARx Highlights One Family's Fight for Access",
    "title_zh": "专科药物的人类代价：SHARx 聚焦一个家庭争取用药可及的历程",
