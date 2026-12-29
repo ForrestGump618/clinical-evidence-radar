@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-29T22:50:17Z",
+"updated_at": "2026-12-29T23:20:35Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -11,11 +11,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 205,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 218,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 18,
 "retained": 93,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -27,11 +27,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 243,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 245,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 10,
 "retained": 60,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -43,11 +43,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2381,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 2933,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 18,
 "retained": 36,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -59,11 +59,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2903,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 3028,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 18,
 "retained": 32,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "ctis_trials",
@@ -75,11 +75,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 1397,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 1670,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 10,
 "retained": 15,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "ctgov_china",
@@ -91,11 +91,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 215,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 233,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 10,
 "retained": 48,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -107,11 +107,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 2420,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 2773,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 10,
 "retained": 19,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "asco_post_conferences",
@@ -123,11 +123,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 120,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 544,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 24,
 "retained": 29,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "pharma_news",
@@ -139,11 +139,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 446,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 487,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 24,
 "retained": 348,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "drug_regulators",
@@ -155,11 +155,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 223,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 453,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 8,
 "retained": 10,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "tech_blogs",
@@ -171,11 +171,11 @@
 "fallback": "",
 "fetched": 12,
 "error": "",
-"duration_ms": 1147,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 3714,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 12,
 "retained": 15,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "wechat_clinical",
@@ -187,11 +187,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 635,
-"last_attempt_at": "2026-12-29T22:50:17Z",
+"duration_ms": 658,
+"last_attempt_at": "2026-12-29T23:20:35Z",
 "count": 10,
 "retained": 24,
-"last_success_at": "2026-12-29T22:50:17Z"
+"last_success_at": "2026-12-29T23:20:35Z"
 },
 {
 "id": "epmc_rct",
