@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T17:50:19Z",
+ "updated_at": "2026-12-29T18:00:21Z",
  "items": {
   "cea026b6e8ed": {
    "title": "Powered by MRP Introduces DARWIN™ RFX, Featuring Newly FDA-Approved Fractional RF Technology for Surface Skin Tightening",
@@ -2210,6 +2210,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce79ce44d1e4": {
+   "title": "Epicardial Surface Area of MI as a Potentially Stable Alternative for Microvascular Obstruction in Postinfarct Prognostication",
+   "title_zh": "心梗心外膜表面积（EpiSA）作为梗死后微血管阻塞的潜在稳定替代指标用于预后评估",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-24T10:00:09Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "American Heart Association",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1161/circimaging.126.019971",
+   "url": "https://www.ahajournals.org/doi/abs/10.1161/CIRCIMAGING.126.019971?af=R",
+   "evidence_value_score": 62,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ce471c7e8635": {
    "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
    "title_zh": "塔利班撤换女性脊灰疫苗接种员：一名接种员的反应与公共卫生影响",
@@ -2370,6 +2386,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce2ae51d59f6": {
+   "title": "U.S. firm aims to fix sickle cell gene inside patients",
+   "title_zh": "美国公司尝试在患者体内直接修复镰状细胞病基因",
+   "item_type": "research",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-24T07:00:05Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "AAAS / Science",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1126/science.aep2560",
+   "url": "https://www.science.org/doi/abs/10.1126/science.aep2560?af=R",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cef92444aae5": {
    "title": "Pathogen-associated host gene signatures guide repurposing and CPX-Ace prodrug engineering to target malignancy and fungal infection",
    "title_zh": "病原相关宿主基因特征指导老药再利用与CPX-Ace前药设计，以靶向恶性肿瘤与真菌感染",
@@ -2481,6 +2513,22 @@
    "evidence_value_score": 32,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce86eaa9871a": {
+   "title": "The gut microbiome: A window to the cancer-bearing host",
+   "title_zh": "肠道微生物组：窥视荷瘤宿主的窗口",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-24T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.cell.2026.11.040",
+   "url": "https://www.cell.com/cell/fulltext/S0092-8674(26)01457-1?rss=yes",
+   "evidence_value_score": 20,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce865d1d6807": {
    "title": "The scale-performance gap in personalized medicine",
@@ -7810,6 +7858,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ceaa460402bb": {
+   "title": "[Correspondence] Results of the COAST and ShORe trials of sozinibercept (OPT-302)",
+   "title_zh": "[通信] sozinibercept（OPT-302）的COAST与ShORe试验结果",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-19T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s0140-6736(26)02444-x",
+   "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02444-X/fulltext?rss=yes",
+   "evidence_value_score": 18,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce9e5661f029": {
    "title": "[Comment] 2026 Wakley Prize: learning to belong",
    "title_zh": "【评论】2026年 Wakley 奖：学会归属感",
@@ -10322,6 +10386,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "ce33d7da7797": {
+   "title": "Identifying efficient person-centered care strategies for men after HIV treatment disengagement in Malawi: The IDEaL randomized clinical trial",
+   "title_zh": "识别马拉维HIV治疗脱失男性高效的人本化照护策略：IDEaL随机临床试验",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-17T14:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1371/journal.pmed.1005308",
+   "url": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1005308",
+   "evidence_value_score": 70,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ce244cd75af6": {
    "title": "Exact Imaging Receives Frost & Sullivan's 2026 Global Prostate Cancer Diagnostic Imaging Technology Innovation Leadership Recognition for Advancing Prostate Diagnostics",
    "title_zh": "Exact Imaging 因前列腺癌诊断成像创新获 Frost & Sullivan 2026 全球技术领导力认可",
@@ -10929,6 +11009,22 @@
    "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
+  },
+  "ce2ab454e502": {
+   "title": "Point-of-care ultrasound by trained emergency physicians versus radiologists for deep vein thrombosis diagnosis: a prospective blinded study on diagnostic accuracy and time efficiency",
+   "title_zh": "经培训急诊医师与放射科医师行床旁超声诊断深静脉血栓：诊断准确性与时间效率的前瞻性盲法研究",
+   "item_type": "research",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-17T05:12:03Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://emj.bmj.com/cgi/content/short/44/1/20?rss=1",
+   "evidence_value_score": 68,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "cec0e455b474": {
    "title": "LOTTE Biologics to Participate in the 2027 J.P. Morgan Healthcare Conference",
@@ -13026,6 +13122,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
+  "ce24fd36c4ef": {
+   "title": "Interpreting Aficamten in Nonobstructive Hypertrophic Cardiomyopathy — Should the “P” in P Value Stand for “Patient”?",
+   "title_zh": "解读非阻塞性肥厚型心肌病中的Aficamten——P值中的“P”是否应代表“患者”？",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-16T10:00:01Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "NEJM",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1056/nejme2610380",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMe2610380?af=R&rss=currentIssue",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cee46598d845": {
    "title": "Johns Hopkins Medicine comments on its decision to adopt Micropos Medical's Raypilot® System",
    "title_zh": "约翰斯·霍普金斯医学中心就其采用 Micropos Medical 的 Raypilot® 系统作出说明",
@@ -14704,6 +14816,22 @@
    "url": "http://jme.bmj.com/cgi/content/short/53/1/1?rss=1",
    "evidence_value_score": 22,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce7eb5e8f944": {
+   "title": "Vietnams medical ethics framework: aspirations, challenges and the risk of physician burnout",
+   "title_zh": "越南医学伦理框架：愿景、挑战与医师职业倦怠风险",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-15T11:20:50Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jme.bmj.com/cgi/content/short/53/1/25?rss=1",
+   "evidence_value_score": 28,
+   "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "ce05f3a55899": {
@@ -16402,6 +16530,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "cec93df151a3": {
+   "title": "Socioeconomic position and falls among middle-aged and older-aged adults: a systematic review with a life course approach",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-12T08:45:25Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jech.bmj.com/cgi/content/short/81/1/57?rss=1",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce9894e9380f": {
    "title": "Trends in health inequalities across the worlds population: an analysis of mortality inequalities by country gross domestic product (GDP) between 1990 and 2022",
    "title_zh": "1990–2022年全球健康不平等趋势：按国家人均GDP分析的死亡率不平等",
@@ -16433,6 +16577,38 @@
    "evidence_value_score": 8,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce04606a9e73": {
+   "title": "Prospective associations of diet quality and device-measured physical activity with midlife cognitive function: evidence from the 1970 British cohort study",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-12T08:45:25Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://jech.bmj.com/cgi/content/short/81/1/77?rss=1",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cecf2ed78fcf": {
+   "title": "Anitocabtagene Autoleucel in Patients with Relapsed or Refractory Multiple Myeloma",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-12T08:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "NEJM",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1056/nejmoa2610130",
+   "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2610130?af=R&rss=currentIssue",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce804755a746": {
    "title": "Nature一作在线解读：全球医学知识来源的不平等性｜集智读书会特别活动",
@@ -16943,6 +17119,38 @@
    "doi": null,
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-can-alnd-be-omitted-in-patients-with-breast-cancer-with-micrometastases-after-neoadjuvant-chemotherapy/",
    "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cef54effeb80": {
+   "title": "Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-10T14:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1371/journal.pbio.3004097",
+   "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004097",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce3aca7792f2": {
+   "title": "Epstein–Barr virus type influences natural killer cell anti-tumor activity in Burkitt lymphoma",
+   "title_zh": "EBV 分型影响 Burkitt 淋巴瘤中 NK 细胞的抗肿瘤活性",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-10T14:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1371/journal.pbio.3004150",
+   "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004150",
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -17778,6 +17986,22 @@
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
   },
+  "ce3bfaca8f87": {
+   "title": "False positive paradox in survey research: examples from gun studies",
+   "title_zh": "调查研究中的假阳性悖论：以枪支研究为例",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-08T04:51:36Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://injuryprevention.bmj.com/cgi/content/short/32/6/897?rss=1",
+   "evidence_value_score": 18,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce7177a94ddf": {
    "title": "AstraZeneca demonstrates breadth of innovation across haematology and cell therapy portfolio and pipeline at ASH 2026",
    "title_zh": "AstraZeneca 在 ASH 2026 展示血液学与细胞治疗管线及组合创新",
@@ -17871,6 +18095,22 @@
    "doi": null,
    "url": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00478-4?rss=yes",
    "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ce2e5f7f711d": {
+   "title": "Unpacking the fibrotic code in the bone marrow",
+   "title_zh": "解读骨髓纤维化中的纤维化编码：移植后间质重编程与 sildenafil 假说",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-08T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.immuni.2026.11.009",
+   "url": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00477-2?rss=yes",
+   "evidence_value_score": 15,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
@@ -18402,6 +18642,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce10d9c0f374": {
+   "title": "Inflammatory and metabolic programs shape response to atezolizumab, cobimetinib, and eribulin: A phase 2 clinical and translational analysis",
+   "title_zh": "炎症与代谢程序影响对 atezolizumab、cobimetinib 与 eribulin 的应答：一项 2 期临床与转化分析",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-02T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.xcrm.2026.103190",
+   "url": "https://www.cell.com/cell-reports-medicine/fulltext/S2666-3791(26)00607-5?rss=yes",
+   "evidence_value_score": 58,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ced5234be4e7": {
    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
    "title_zh": "CellGemma：Google DeepMind 提出预测细胞反应的AI模型以加速癌症研究",
@@ -18530,6 +18786,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce98c526b82f": {
+   "title": "Allogeneic CAR123-mbIL15 NK cells in R/R AML: Safety, activity, and multi-omics of exceptional in vivo expansion",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-11-30T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.medj.2026.101370",
+   "url": "https://www.cell.com/med/fulltext/S2666-6340(26)00373-9?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce787b6f7314": {
    "title": "Determinants and strategies for enhancing CAR T cell persistence in cancer.",
    "title_zh": "增强 CAR T 细胞体内持久性的决定因素与策略",
@@ -18593,6 +18865,22 @@
    "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce9db68fb9ca": {
+   "title": "[Personal View] Diagnosis and management of facioscapulohumeral muscular dystrophy",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-11-27T23:30:01Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s1474-4422(26)00396-0",
+   "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00396-0/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce6d870620c3": {
    "title": "[Comment] Deep brain stimulation for Tourette's syndrome",
@@ -18786,6 +19074,38 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cef44fa25885": {
+   "title": "[Comment] Glycaemic outcomes with CagriSema in type 2 diabetes: relationship to weight loss",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-11-25T23:30:01Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s2213-8587(26)00272-x",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00272-X/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce2fdb102d10": {
+   "title": "[Corrections] Correction to Lancet Diabetes Endocrinol 2026; published online Nov 14. https://doi.org/10.1016/S2213-8587(26)00275-5",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-11-25T23:30:01Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s2213-8587(26)00311-6",
+   "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00311-6/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce4d06277a13": {
    "title": "Metabolic substrate availability regulates nephron lineage expansion in human kidney organoids",
    "title_zh": "代谢底物可及性调控人肾类器官中的肾单位谱系扩增",
@@ -18881,6 +19201,22 @@
    "evidence_value_score": 46,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
+  },
+  "ceba71e72aca": {
+   "title": "[Comment] The musculoskeletal blind spot of incretin-based obesity treatment",
+   "title_zh": "【评论】肠促胰素类肥胖治疗中的肌肉骨骼盲区",
+   "item_type": "research",
+   "specialty_id": "immunology",
+   "published_at": "2026-11-23T23:30:01Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s2665-9913(26)00347-4",
+   "url": "https://www.thelancet.com/journals/lanrhe/article/PIIS2665-9913(26)00347-4/fulltext?rss=yes",
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "cec571393f81": {
    "title": "Molecular therapy family highlights",
@@ -19026,6 +19362,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "ce0ab9900aab": {
+   "title": "How early is early enough? Hematopoietic stem cell gene therapy for mucopolysaccharidosis IIIA",
+   "title_zh": "多早才算足够早？用于黏多糖贮积症 IIIA 型的造血干细胞基因治疗",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-11-20T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.ymthe.2026.11.010",
+   "url": "https://www.cell.com/molecular-therapy-family/molecular-therapy/fulltext/S1525-0016(26)00950-0?rss=yes",
+   "evidence_value_score": 38,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cef155b13d95": {
    "title": "[News] PAHO region-wide access agreements for HPV testing",
    "title_zh": "[资讯] PAHO 与两家厂商达成区域 HPV 检测可及性协议",
@@ -19090,6 +19442,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "ce0fe93d7a1c": {
+   "title": "A neuroimmune perspective on antisense therapy for cancer cachexia",
+   "title_zh": "从神经免疫视角看癌症恶病质的反义寡核苷酸治疗",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-19T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.ymthe.2026.11.015",
+   "url": "https://www.cell.com/molecular-therapy-family/molecular-therapy/fulltext/S1525-0016(26)00954-8?rss=yes",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ced83dcf00ce": {
    "title": "Non-hormonal management of menopause symptoms-the statement of the European Society of Gynecology.",
    "title_zh": "绝经症状的非激素治疗——欧洲妇科学会声明",
@@ -19121,6 +19489,38 @@
    "evidence_value_score": 30,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce361f11e9e8": {
+   "title": "Maintenance ketamine infusions for treatment-resistant bipolar depression: An open-label extension trial",
+   "title_zh": "氯胺酮维持输注治疗难治性双相抑郁：一项开放标签延长试验",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-11-18T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.medj.2026.101361",
+   "url": "https://www.cell.com/med/fulltext/S2666-6340(26)00364-8?rss=yes",
+   "evidence_value_score": 48,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
+  "ce7fb93e6fe9": {
+   "title": "[Articles] Efficacy and safety of upadacitinib in Takayasu arteritis (SELECT-TAK): a multicentre, double-blind, randomised, placebo-controlled, phase 3 trial",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "immunology",
+   "published_at": "2026-11-17T23:30:01Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s2665-9913(26)00254-7",
+   "url": "https://www.thelancet.com/journals/lanrhe/article/PIIS2665-9913(26)00254-7/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ced8ac320f4d": {
    "title": "Clinical recommendations on monitoring and management of bone health in adults with Duchenne Muscular Dystrophy and transition to adult care: A national Delphi consensus study.",
@@ -19298,6 +19698,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "ce4b3405de63": {
+   "title": "RNA sequencing reveals molecular subtypes across adenocarcinoma, squamous, and small cell lung cancer",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-13T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.xgen.2026.101426",
+   "url": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00288-0?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce2532f9efdd": {
    "title": "The neuroscience of delirium: a perfect storm for acute brain dysfunction.",
    "title_zh": "谵妄的神经科学：急性脑功能障碍的‘完美风暴’",
@@ -19328,6 +19744,22 @@
    "url": "https://www.nature.com/articles/s44294-026-00169-0",
    "evidence_value_score": 10,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce1133d46c9a": {
+   "title": "Targeting F. nucleatum with metronidazole plus tislelizumab and fruquintinib in MSS colorectal cancer: A multicenter phase 2 study",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-13T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.ccell.2026.10.012",
+   "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00478-2?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce05a018f3d1": {
@@ -19409,6 +19841,22 @@
    "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce11a95880e7": {
+   "title": "Peroxisome dysfunction disrupts metabolism of photoreceptor outer segments in human retinal pigment epithelium",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "ophthalmology",
+   "published_at": "2026-11-12T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.stemcr.2026.103148",
+   "url": "https://www.cell.com/stem-cell-reports/fulltext/S2213-6711(26)00359-0?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce08f032847c": {
    "title": "GLADEL-PANLAR clinical practice guidelines for the management of systemic lupus erythematosus: 2025 update.",
@@ -19521,6 +19969,22 @@
    "evidence_value_score": 10,
    "clarity_level": "clear",
    "adds_new_evidence": "no"
+  },
+  "ce32b6c6ef67": {
+   "title": "[Articles] Risovalisib for PIK3CA-mutated recurrent or persistent ovarian clear cell carcinoma: a single-arm, multicentre, phase 2 trial",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-10T23:30:02Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s1470-2045(26)00337-2",
+   "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00337-2/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce9fa64c55f0": {
    "title": "[Articles] Safety, pharmacokinetics, and antiviral activity of a combination of TMB-365 and TMB-380 in people living with HIV suppressed with antiretroviral therapy in the USA: a phase 1b/2a, open-label, dose-escalation study",
@@ -19682,6 +20146,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ced96661490c": {
+   "title": "[Comment] Co-targeting angiogenesis and immune checkpoints in breast cancer",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-11-05T23:30:02Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s1470-2045(26)00526-7",
+   "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00526-7/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cea2e3d87365": {
    "title": "A Phase Ib/III, Open-label, Randomised Study of Capivasertib plus CDK4/6 Inhibitors and Fulvestrant versus CDK4/6 Inhibitors and Fulvestrant in Hormone Receptor-Positive and Human Epidermal Growth Factor Receptor 2-Negative Locally Advanced, Unresectable or Metastatic Breast Cancer (CAPItello-292)",
    "title_zh": "Capivasertib联合CDK4/6抑制剂及氟维司群对比CDK4/6抑制剂及氟维司群治疗HR阳性、HER2阴性局部晚期不可切除或转移性乳腺癌的Ib/III期开放标签随机研究（CAPItello-292）",
@@ -19729,6 +20209,22 @@
    "evidence_value_score": 42,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
+  },
+  "ce18978064b6": {
+   "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-11-03T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.cmet.2026.10.008",
+   "url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00445-6?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "cec32ded2e2a": {
    "title": "[Articles] Effect of ethnicity on response to treatment escalation in patients with systemic lupus erythematosus from the British Isles Lupus Assessment Group Biologics Register (BILAG-BR): a longitudinal cohort study",
@@ -19874,6 +20370,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "cee87268faf8": {
+   "title": "Arginine rewires eIF4F translation initiation to overcome fever-induced CAR T cell dysfunction",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-10-28T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "Cell Press",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/j.cmet.2026.10.001",
+   "url": "https://www.cell.com/cell-metabolism/fulltext/S1550-4131(26)00439-0?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce8d046f7427": {
    "title": "Access to Early Pregnancy Assessment Clinics and Guideline-Recommended Investigations for Recurrent Pregnancy Loss in Ontario.",
    "title_zh": "安大略省早期妊娠评估门诊（EPAC）可及性与复发性流产（RPL）指南推荐检查的开展情况",
@@ -19889,6 +20401,22 @@
    "evidence_value_score": 32,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce1b462f985f": {
+   "title": "[Articles] Efzofitimod versus placebo in patients with pulmonary sarcoidosis (EFZO-FIT): a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "respiratory",
+   "published_at": "2026-10-26T23:30:01Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s2213-2600(26)00283-3",
+   "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00283-3/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "cea1679e8885": {
    "title": "American Epilepsy Society/Congress of Neurological Surgeons Epilepsy Surgery Clinical Practice Guideline.",
@@ -19937,6 +20465,22 @@
    "evidence_value_score": 58,
    "clarity_level": "clear",
    "adds_new_evidence": "no"
+  },
+  "ce36b4ce2651": {
+   "title": "[Personal View] Interstitial lung diseases in a changing climate: emerging risks and opportunities to improve care",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "respiratory",
+   "published_at": "2026-10-21T22:30:01Z",
+   "first_seen_at": "2026-12-29T18:00:21Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s2213-2600(26)00252-3",
+   "url": "https://www.thelancet.com/journals/lanres/article/PIIS2213-2600(26)00252-3/fulltext?rss=yes",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce5d8af73f41": {
    "title": "Harmonizing spatially fractionated radiation therapy: consensus and roadmap from an ESTRO workshop.",

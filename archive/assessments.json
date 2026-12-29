@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T17:51:27Z",
+"updated_at": "2026-12-29T18:03:02Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -59372,6 +59372,886 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T17:51:27Z"
+}
+},
+"ce79ce44d1e4": {
+"hash": "5f74f0c6423747b6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "心梗心外膜表面积（EpiSA）作为梗死后微血管阻塞的潜在稳定替代指标用于预后评估",
+"summary_zh": "单中心/队列观察性研究纳入1240例STEMI患者，于第5天行心脏磁共振，按EpiSA≥左心室6%分组（31%阳性），并与MO（44%阳性）比较；中位随访6.6年，主要终点（临床心衰+心衰死亡）发生136例（11%）。多变量Cox显示EpiSA阳性独立相关于主要终点（HR 1.620, 95% CI 1.102–2.380），与MO（HR 1.576, 1.081–2.299）幅度相近；但摘要中多变量心血管死亡/再发心梗结果被截断，无法完整判断。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点的分组事件率、随访时长与多变量HR均有明确报告，但摘要在次要终点（心血管死亡、再发心梗的多变量结果）处被截断，且未说明EpiSA测量的重复性/稳定性验证，结论边界只能部分判断。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "样本量较大（1240例）、随访较长（中位6.6年）、预设主要终点并使用多变量校正，属于对新型CMR预后标志物的验证性队列证据；但为观察性单一队列、未报告外部验证，EpiSA与MO高度重叠可能带来共线性，且摘要信息不完整，尚不足以改变指南。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在既往MO作为CMR预后指标的基础上，提供了EpiSA这一替代指标在千人级STEMI队列中与硬终点（心衰住院/心衰死亡）独立相关的增量数据；但属于同一证据体系内的替代标志物验证，而非新的治疗性或策略性证据。",
+"key_points": [
+"EpiSA≥6%LV见于31%的STEMI患者，MO见于44%，两者为不同但重叠的定义",
+"多变量校正后EpiSA与主要终点独立相关（HR 1.620），效应量与MO（HR 1.576）相近",
+"EpiSA与心血管死亡相关未在摘要中完整呈现，多变量心血管死亡/再发心梗结论不可核实"
+],
+"limitations": [
+"观察性队列设计，残余混杂无法排除；未报告外部验证队列",
+"摘要被截断，次要终点多变量结果与模型校正变量不完整",
+"EpiSA作为MO‘稳定替代’的可靠性（可重复性、与MO重叠时的独立贡献）未在可见信息中评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 66.0,
+"reason": "样本量大、随访充分、有预设复合终点与多变量Cox模型，但为单一观察性队列、无外部验证，摘要未列校正变量。"
+},
+"certainty_of_evidence": {
+"score": 58.0,
+"reason": "与既有MO预后证据方向一致，效应量有置信区间，但结果报告不完整且存在标志物间共线性问题。"
+},
+"clinical_impact": {
+"score": 52.0,
+"reason": "可能优化CMR报告的梗死后危险分层，但不改变治疗或随访路径，尚需前瞻验证。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "把EpiSA从概念推向千人级队列的终点关联验证，属替代指标的增量证据，非全新范式。"
+},
+"applicability": {
+"score": 58.0,
+"reason": "适用于可完成第5天CMR的STEMI人群，存在选择偏倚；不同CMR中心间EpiSA量化的一致性未知。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "作为影像学预后标志物，本身风险极低；主要风险是误判分层的假阳性/假阴性，无治疗干预风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:00:46Z"
+}
+},
+"ce2ae51d59f6": {
+"hash": "83bafe5347f04c33",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "美国公司尝试在患者体内直接修复镰状细胞病基因",
+"summary_zh": "该条目仅为《Science》杂志一篇两页篇幅的新闻报道（第1388–1389页），没有研究摘要、研究设计、样本量或任何结果数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "输入仅包含标题与期刊卷期页码，无摘要、无研究设计、无数据，无法判断任何结果或推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于新闻特写（type 标注为research但内容为报道），无原始数据与同行评议结果，不能作为循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新闻稿/杂志报道属于二手线索，说明企业在体（in vivo）基因编辑方向的研发动态，不构成新证据；真正证据需来自其临床试验报告或数据库。",
+"key_points": [
+"仅为Science新闻报道标题，无任何原始数据",
+"涉及镰状细胞病体内基因修复的企业研发动向，属产业线索",
+"不可用于推断疗效、安全性或与现有基因治疗的优劣"
+],
+"limitations": [
+"无摘要、无样本、无终点数据",
+"未经同行评议的试验报告验证",
+"媒体/产业动态不能等同于新增循证证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无临床结局或策略数据，影响未知。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅为研发动态的线索性报道，无增量循证价值。"
+},
+"applicability": {
+"score": null,
+"reason": "人群、给药/编辑方式、适应证均未描述，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告疗效或安全性数据，获益风险不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:00:46Z"
+}
+},
+"ce86eaa9871a": {
+"hash": "8469e45f1ace55ea",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肠道微生物组：窥视荷瘤宿主的窗口",
+"summary_zh": "该条目为《Cell》当期针对Yang等人的泛癌微生物组队列研究的导读/preview，称该研究建立大型真实世界泛癌队列，区分共有与癌种特异的微生物改变，并将临床意义从免疫检查点抑制剂拓展到诊断、预后与毒性预测。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "导读仅做定性描述，未提供队列规模、测序与检验方法、效应量或终点，无法判断具体结果的明确性；其指向的原始证据在Yang等人的主论文而非本条。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "本条为评论性preview，本身不含数据与方法学细节；作为线索有价值，但作为证据价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "新增证据来自Yang等人的泛癌微生物组队列原始论文；本条仅是同期评论，属于解读性二手信息。",
+"key_points": [
+"Cell同期preview，点评Yang等人的泛癌真实世界微生物组队列",
+"提出微生物组在癌症诊断、预后、免疫治疗毒性预测的潜在应用方向",
+"未呈现任何样本量、效应量或终点数据"
+],
+"limitations": [
+"评论而非原始研究，无方法与数据",
+"无法评估偏倚风险、混杂控制与外部效度",
+"不应据此形成临床实践或检测推荐"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "本条未描述被评述研究的具体设计与偏倚控制，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无效应量与置信区间，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "仅提出潜在应用方向（诊断、预后、毒性预测），尚无实践层面的结果支撑。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "属对他人新研究的解读，增量证据归主论文而非本条。"
+},
+"applicability": {
+"score": null,
+"reason": "癌种范围、人群构成与检测平台未说明，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "涉及微生物组检测的获益与风险未在导读中量化，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:00:46Z"
+}
+},
+"ceaa460402bb": {
+"hash": "da74985ec92b5343",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "[通信] sozinibercept（OPT-302）的COAST与ShORe试验结果",
+"summary_zh": "《柳叶刀》通信短文指出，即使Ⅲ期COAST（NCT04757636）与ShORe（NCT04757610）试验未显示sozinibercept的疗效，其完整结果仍具科学价值；文中未给出任何疗效或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "明确传达两项Ⅲ期试验未能显示疗效这一方向性信息，但未提供任何终点数值、置信区间或安全性数据，具体明确性受限。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "通信/评论性文本，不含方法学与数据，无法评估偏倚风险与效应量；阴性Ⅲ期结果的证据强度取决于主试验报告而非本条。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条仅引述两项Ⅲ期试验已公布的阴性结果并评论其价值，新增证据归原始试验报告；本条不构成新证据，也不能用于比较方案优劣。",
+"key_points": [
+"COAST与ShORe为sozinibercept（OPT-302）的Ⅲ期试验，据称未显示疗效",
+"通信强调阴性试验结果仍具科学价值",
+"文中未提供任何疗效、安全性或统计学数据"
+],
+"limitations": [
+"评论/通信形式，无原始数据与统计细节",
+"无法判断阴性结果的具体终点定义、随访时长与人群",
+"不得据此推断与其他抗VEGF方案的相对疗效或安全性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述试验设计、样本量与统计方案，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无效应量与置信区间，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "暗示相关Ⅲ期方案未达疗效终点，可能影响研发决策，但不构成实践变更数据。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "评论性内容，增量证据来自试验主报告。"
+},
+"applicability": {
+"score": null,
+"reason": "适应人群、给药方案与联用背景未描述，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供安全性或风险数据，获益风险不可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:00:46Z"
+}
+},
+"ce33d7da7797": {
+"hash": "0b2bcbdfc04147bd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "识别马拉维HIV治疗脱失男性高效的人本化照护策略：IDEaL随机临床试验",
+"summary_zh": "在马拉维13家机构开展个体随机、实用性优效性试验，纳入≥15岁未在治的男性HIV感染者，1:1:1比较男性同伴咨询、咨询+居家ART启动、以及强度递增的阶梯式干预。主要复合终点为6个月ART留存（含90天内启动ART），摘要显示某臂与Home ART臂相比显著更优（aRR 1.19，95%CI 1.07–1.28，p=0.004），而与另一臂差异未达显著（p=0.081）。成本最低为咨询组（31.55美元/人），成本效果分析中咨询组占优；但摘要文本被截断，主要终点的完整数值未显示。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究设计、随机方法、主要终点与部分效应量明确，但摘要文本在成本效果部分被截断，三臂主要终点绝对数值与主要比较仅见p=0.081和部分aRR，无法完全判断主要结论的明确性。",
+"evidence_value_level": "high",
+"evidence_value_score": 70,
+"evidence_value_reason_zh": "多中心实用性随机对照设计、以病历与主动追踪确认结局，直接面向HIV项目男性脱失再入组这一实践难题，并纳入成本与成本效果分析，对资源有限地区项目实施有较强参考价值；但为单国单试验、摘要不完整。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在男性HIV感染者再入组领域，随机比较男性专属咨询、居家ART与阶梯式升级策略并同时报告成本效果，属于既往证据之外的直接随机比较数据。",
+"key_points": [
+"实用性随机对照试验，13家机构、三臂比较男性特异性人本化干预。",
+"某一干预臂相对Home ART臂ART留存显著更优（aRR 1.19），与另一臂比较未达统计学显著（p=0.081）。",
+"咨询组人均成本最低并在成本效果分析中占优，提示低成本策略可能更适合推广。"
+],
+"limitations": [
+"摘要被截断，主要终点各臂绝对率与完整统计结果不可见。",
+"单国（马拉维）单个试验，外推到其他国家HIV项目需谨慎。",
+"摘要未提供不良事件或干预实施保真度信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 78.0,
+"reason": "个体随机、实用性优效性设计，13家机构，主要终点依托病历加主动追踪确认，设计较严谨；但摘要未显示样本量、盲法与失访处理细节。"
+},
+"certainty_of_evidence": {
+"score": 65.0,
+"reason": "仅单一试验且摘要不完整，其中一项主要比较p=0.081未达显著，效应估计存在不确定性。"
+},
+"clinical_impact": {
+"score": 65.0,
+"reason": "影响的是HIV项目层面男性再入组与ART启动的服务组织方式，而非个体化用药决策。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "首次以随机方式同时比较男性专属咨询、居家ART和阶梯式策略并做成本效果评估，具有明确增量。"
+},
+"applicability": {
+"score": 75.0,
+"reason": "场景与马拉维及类似资源有限地区的HIV脱失男性人群高度匹配，跨区域外推受卫生系统差异限制。"
+},
+"benefit_risk": {
+"score": 75.0,
+"reason": "干预为咨询与居家ART等低风险服务，成本效果分析提示低成本策略占优；摘要未报告安全性数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:01:01Z"
+}
+},
+"ce2ab454e502": {
+"hash": "81083fd73f11a75c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "经培训急诊医师与放射科医师行床旁超声诊断深静脉血栓：诊断准确性与时间效率的前瞻性盲法研究",
+"summary_zh": "前瞻性盲法研究纳入309例急诊疑似下肢DVT患者，以放射科医师多普勒超声为参考标准，评估急诊医师加压超声的诊断效能。DVT确诊率10.6%；急诊医师超声敏感度97.0%（95%CI 84.2–99.9）、特异度99.3%（97.4–99.9）、NPV 99.6%，各静脉节段与放射科医师一致性kappa 0.907–0.973。中位诊断时间由放射科超声的4小时缩短至1小时。",
+"clarity_level": "clear",
+"clarity_reason_zh": "研究设计、样本量、参考标准、诊断效能指标与置信区间、一致性和时间指标均明确报告，结论方向清晰（摘要结论句末尾虽被截断，但数据完整）。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 68,
+"evidence_value_reason_zh": "前瞻性盲法设计、以参考标准对照并报告一致性与时间效率，证据质量较好；但为单中心三级医院、DVT事件数仅33例（敏感度CI较宽），且急诊医师经培训并在特定质控条件下操作。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在已存在床旁超声诊断DVT证据的基础上，新增了前瞻性盲法比较下与放射科医师的一致性和工作流时间数据，属于增量证据而非全新领域证据。",
+"key_points": [
+"急诊医师加压超声敏感度97.0%、特异度99.3%、NPV 99.6%，与放射科多普勒超声高度一致（kappa 0.907–0.973）。",
+"中位诊断时间1小时对比4小时，提示可缩短急诊决策周期。",
+"单中心三级急诊、DVT事件仅33例，敏感度置信区间较宽。"
+],
+"limitations": [
+"单中心研究，纳入人群与操作者培训/质控体系可能与其它机构不同。",
+"33例DVT事件使敏感度与PPV估计不够精确。",
+"摘要未说明是否连续纳入、失访及阴性者随访以排除漏诊。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 72.0,
+"reason": "前瞻性、盲法、以放射科超声为参考标准，并报告一致性系数；但单中心、事件数少，部分方法学细节（连续纳入、随访）未见于摘要。"
+},
+"certainty_of_evidence": {
+"score": 66.0,
+"reason": "特异度与NPV估计精确，但敏感度95%CI宽（84.2–99.9），由少数事件驱动。"
+},
+"clinical_impact": {
+"score": 70.0,
+"reason": "若可缩短诊断时间约3小时，可能影响急诊流程与处置决策，但需本地培训与质控支撑。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "床旁超声诊断DVT已有较多证据，本研究增量主要在时间效率与一致性验证。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "适用前提是经过培训的急诊医师及可及的质量监督体系，资源与培训条件不同时推广受限。"
+},
+"benefit_risk": {
+"score": 72.0,
+"reason": "高NPV有利于快速排除，但少量假阴性风险要求严格培训、质控与必要时复查。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:01:01Z"
+}
+},
+"ce24fd36c4ef": {
+"hash": "758dd5e122ced31b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "解读非阻塞性肥厚型心肌病中的Aficamten——P值中的“P”是否应代表“患者”？",
+"summary_zh": "该条目仅为《新英格兰医学杂志》第395卷第24期第2478–2480页的引文信息，无摘要文本，标题提示其为围绕Aficamten在非阻塞性肥厚型心肌病中试验结果与P值解释的评论性文章。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有卷期页码，无摘要或全文内容，无法判断其论点、依据与推荐意见。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "从材料看属评论/观点性文章，无原始研究设计、样本量与结果描述，无法作为疗效证据来源。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "评论性文章基于已发表试验进行解读，本身不产生新的原始对照数据。",
+"key_points": [
+"仅提供期刊卷期页码，无可用内容。",
+"标题提示为对试验统计显著性与患者结局关系的评论。",
+"不能据此判断Aficamten疗效或形成处方依据。"
+],
+"limitations": [
+"无摘要，任何判断均无法验证。",
+"属评论/观点而非原始研究。",
+"不提供样本、终点或安全性数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与全文，属评论性文章，无研究设计信息可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无法从引文信息判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "标题提示为方法学/解释性讨论，实际临床影响无法评估。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无内容，无法判断相较既有证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群、适用场景信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据可评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:01:01Z"
+}
+},
+"ce7eb5e8f944": {
+"hash": "35ad25a213e422e4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "越南医学伦理框架：愿景、挑战与医师职业倦怠风险",
+"summary_zh": "该文为《医学伦理学杂志》的论述性随笔，讨论越南1996年确立的12条医学伦理原则在资源不足的卫生体系中所带来的 unintended 后果，包括情感奉献要求、行政与教学负担、急诊压力与临终照护责任导致的情感耗竭与道德伤害。作者主张需结构性分担非临床事务、保障工作条件与整合姑息照护体系，未提供原始实证数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "论证主线与政策主张表述清晰，但其结论基于论述与国际比较，而非可量化的研究结果，因此明确性是论证层面的而非结果层面的。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属伦理与卫生政策论述文，非实证研究，无样本、对照或系统综述方法；可用于提出政策议题与假设，但不足以作为干预效果或指南推荐证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "为观点性/论述性文章，虽引用既有证据与国际比较，但本身未产生新的系统性数据。",
+"key_points": [
+"论述越南医学伦理原则与卫生系统资源不足之间的张力及其对医师身心健康的潜在影响。",
+"提出非临床事务分担、受保护的工作条件与姑息照护体系等改革方向。",
+"为论证性随笔，缺乏原始实证数据。"
+],
+"limitations": [
+"非实证研究，无系统检索与数据提取方法，论证选择性风险高。",
+"职业倦怠使用主观论述与间接证据，缺乏效应量估计。",
+"结论指向政策改革，非临床干预效果证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "论述性随笔，无实证研究设计，无法按方法学质量评估。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "以论点与零散证据/国际比较为主，证据确定性低且不可量化。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "对个体临床决策无直接影响，潜在影响在卫生人力政策与机构制度层面。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "提出议题与改革建议，但未提供新的系统性数据，增量有限。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "针对越南伦理与卫生体系情境，外推至其他体系需重新评估制度背景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非干预性研究，未提供任何获益或风险的定量数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:01:01Z"
+}
+},
+"ce3aca7792f2": {
+"hash": "87021588728ab187",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "EBV 分型影响 Burkitt 淋巴瘤中 NK 细胞的抗肿瘤活性",
+"summary_zh": "该体外研究用肯尼亚疟疾流行区患儿与健康儿童的 NK 细胞，对利妥昔单抗处理的 Burkitt 淋巴瘤（BL）细胞系进行 ADCC 检测。结果显示 CD56neg CD16pos NK 细胞确具 ADCC 能力（CD107a 脱颗粒显著升高），但效率低于 CD56dim NK 细胞。针对 EBV-2 型 BL 细胞系的 ADCC 幅度显著低于 EBV-1 型，同时 EBV-2 型表达更多裂解期病毒蛋白、对直接杀伤更敏感。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出明确的体外实验方向性结果（CD56neg 具备但弱于 CD56dim 的 ADCC；EBV-T2 的 ADCC 较弱、裂解期蛋白较高而直接杀伤更敏感），但结论止于机制层面，且摘要末尾被截断，缺乏样本量、效应量与统计细节。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属体外功能学机制研究（ADCC 检测、细胞系），无患者临床终点或干预比较，可提出免疫生物学假说但不构成临床实践证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增了 CD56neg NK 细胞 ADCC 能力及 EBV 分型与 ADCC 敏感性差异的机制性认识，但未提供任何临床结局或治疗策略层面的循证证据，相对于现有 BL 标准治疗不构成新增临床证据。",
+"key_points": [
+"CD56neg CD16pos NK 细胞在利妥昔单抗存在下可发生 CD107a 脱颗粒，但 ADCC 效率低于 CD56dim NK 细胞",
+"针对 EBV-2 型 BL 细胞系的 ADCC 幅度显著低于 EBV-1 型",
+"EBV-2 型细胞系裂解期病毒蛋白表达更高，可能因此更易被直接细胞毒杀伤"
+],
+"limitations": [
+"纯体外实验，无患者治疗或临床结局数据",
+"摘要截断，缺少样本量、重复次数、统计方法与效应量",
+"效应细胞来自疟疾流行区儿童，人群外推性需谨慎"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "采用原代效应细胞与商业/新建 BL 细胞系的体外 ADCC 功能实验（CD107a 脱颗粒），设计合理但摘要未呈现样本量、对照设置与统计细节。"
+},
+"certainty_of_evidence": {
+"score": 38.0,
+"reason": "体外结果可重复性未知、摘要截断，缺乏体内或临床验证，确定性有限。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "未评估治疗干预或患者结局，仅提示 EBV 分型可能影响抗体依赖杀伤，距离临床决策较远。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "对 CD56neg NK 细胞功能及 EBV 分型差异提供了新机制线索，但属增量性免疫生物学认识。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "研究对象为肯尼亚疟疾流行区儿童与体外细胞系，适用人群高度特定，向其他地区 BL 患者外推需验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究不涉及治疗干预或安全性评估，获益风险无法评定。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:01:53Z"
+}
+},
+"ce3bfaca8f87": {
+"hash": "492cb1726073ea93",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "调查研究中的假阳性悖论：以枪支研究为例",
+"summary_zh": "本文为方法学述评，将筛查领域熟知的假阳性悖论扩展到调查研究估计的解读，并以枪支暴力文献为例说明。作者指出，低患病率/低流行率场景下的假阳性可系统性扭曲调查估计，而这一问题在调查研究的方法学审视中常被忽视。摘要未提供原始数据或实证验证。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "文章论点明确（将假阳性悖论应用于调查估计的解读），但属论证性述评，摘要截断且未给出定量示例或验证性结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "为方法学评论/述评，非原始研究，无研究设计、样本、效应量或验证数据，不构成临床循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于对既有流行病学概念的方法学论述与观点表达，未提供新的临床或流行病学实证数据。",
+"key_points": [
+"假阳性悖论不仅适用于罕见病筛查，也会影响基于调查的估计",
+"在低流行率情形下假阳性可显著扭曲调查结果",
+"以枪支暴力研究为例说明该方法学风险"
+],
+"limitations": [
+"为方法学述评，无原始数据或验证性分析",
+"摘要截断，未给出定量示例",
+"议题为社会学/伤害预防调查，向临床研究外推需谨慎"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "述评性文章，无研究设计与数据采集流程，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无实证结果，证据确定性不适用。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "不涉及诊疗干预或患者结局，对临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为研究方法学提供提醒性视角，属概念传播而非新增证据。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "示例来自枪支调查研究，与临床诊疗场景距离较远。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预，获益风险不适用。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:01:53Z"
+}
+},
+"ce2e5f7f711d": {
+"hash": "d85289deb2ab5a96",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "解读骨髓纤维化中的纤维化编码：移植后间质重编程与 sildenafil 假说",
+"summary_zh": "本文是 Immunity 针对 Benabid 等研究的述评（Preview），概述异基因造血干细胞移植后骨髓纤维化可回退。述评指出间质重编程先于瘢痕消退，且免疫重塑在逆转过程早期即已介入。作者提出抑制 PDE5A（如西地那非）可能重现该过程的治疗假说。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有两句式概要介绍，未提供研究设计、样本量、检测方法与效应量，西地那非仅为基于机制推演的假设性策略，无法判断其证据强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "本条目为期刊述评而非原始研究，无数据、无对照、无安全性与有效性结果，不能作为临床证据使用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "述评本身不产生原始数据；其提及的原始发现来自被评论论文，本条目不构成新增循证医学证据。",
+"key_points": [
+"异基因造血干细胞移植后骨髓纤维化可回退",
+"间质重编程早于瘢痕消退，免疫重塑早期即参与逆转过程",
+"抑制 PDE5A（西地那非）被提出为潜在治疗策略，属机制假说"
+],
+"limitations": [
+"为期刊述评，非原始研究，无样本量与设计信息",
+"未提供任何疗效或安全性数据",
+"西地那非的应用仅为机制推演，需前瞻性试验验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "述评文章，无原始研究设计与数据处理，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无原始结果或统计信息，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "提出西地那非为潜在策略，但无临床数据支持，暂不改变实践。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "提供机制解读与假说线索，但无独立增量数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述患者特征、分期或干预方案细节，适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何有效性或安全性结果，获益风险无法评定。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:01:53Z"
+}
+},
+"ce10d9c0f374": {
+"hash": "57bf6608da692fd4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "炎症与代谢程序影响对 atezolizumab、cobimetinib 与 eribulin 的应答：一项 2 期临床与转化分析",
+"summary_zh": "该 2 期研究在转移性炎性乳腺癌中评估阿替利珠单抗、cobimetinib 与艾立布林联合方案，观察到 50% 的缓解率，并有 2 例患者生存超过 5 年。探索性肿瘤分析提示耐药与代谢活跃、免疫排斥表型相关，从而提出针对基质与代谢通路的后续治疗方向。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出明确的缓解率与长期生存例数，但为单臂 2 期研究、未设对照，有效性与安全性数据仅部分呈现（样本量、PFS/OS 具体数值未在摘要给出）。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "在预后极差的转移性炎性乳腺癌中提供前瞻性三药联合的活性信号与转化生物学线索，但单臂设计、样本量有限、转化分析为探索性，属增量证据而非确证性证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为该少见高侵袭性亚型新增了三药联合的前瞻性 2 期活性数据及耐药相关肿瘤表型信息，但缺乏随机对照，尚不能确立相对现有治疗的优越性。",
+"key_points": [
+"转移性炎性乳腺癌中阿替利珠单抗＋cobimetinib＋艾立布林联合方案报告 50% 缓解率",
+"有 2 例患者生存超过 5 年，提示部分人群可能有长期获益",
+"探索性分析提示耐药与代谢活跃、免疫排斥型肿瘤微环境相关"
+],
+"limitations": [
+"单臂 2 期设计，无随机对照，不能排除选择偏倚",
+"摘要未报告样本量、PFS/OS 具体估计与安全性/耐受性数据",
+"肿瘤分型分析为探索性、可能存在多重比较，需外部验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "前瞻性 2 期试验具备临床与转化分析，但单臂、无对照，摘要未呈现样本量、统计方法与安全性监测细节。"
+},
+"certainty_of_evidence": {
+"score": 42.0,
+"reason": "单臂小样本活性信号，缺乏对照与重复验证，效应估计存在较大不确定性。"
+},
+"clinical_impact": {
+"score": 56.0,
+"reason": "炎性乳腺癌预后差且治疗选择有限，50% 缓解率与长期生存个案可能为部分患者提供参考，但需对照数据支持。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "为该亚型带来新联合方案的活性证据及代谢/免疫排斥耐药表型线索，具增量价值。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "适用人群限定于转移性炎性乳腺癌，三药联合的耐受性与可及性在不同机构间可能有差异。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告不良事件与耐受性数据，获益风险无法量化评定。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:01:53Z"
+}
+},
+"ceba71e72aca": {
+"hash": "a2683ef0ba3cb0d2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "【评论】肠促胰素类肥胖治疗中的肌肉骨骼盲区",
+"summary_zh": "这是一篇发表于《柳叶刀·风湿病学》的评论文章，指出肠促胰素类药物（如 semaglutide）在肥胖合并膝骨关节炎中可改善疼痛与躯体功能，但关于风湿病领域的获益证据分布不均。作者强调，类风湿关节炎与中轴型脊柱关节炎的疾病活动度改善证据仍匮乏，痛风中的心血管代谢获益不应等同于可预防痛风发作，提示需关注肌骨系统结局这一“盲区”。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属于观点性评论，未提供任何原始研究设计、样本量、效应量或统计结果，论点有方向性但无法形成可核查的结论性表述。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "为专家评论（comment）而非原始研究或系统评价，无方法学与数据支撑，仅提出研究空白与观点，不构成可利用的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "评论本身不产生新数据，其引用的证据（如 semaglutide 在膝骨关节炎的试验）为既往已知研究，属于观点整合而非新增循证证据。",
+"key_points": [
+"肠促胰素类药物的减重与代谢获益可能延伸至风湿病领域，但现有证据不均。",
+"膝骨关节炎的疼痛与功能改善证据相对明确，类风湿关节炎/中轴型脊柱关节炎证据稀缺。",
+"痛风的心血管代谢获益不能等同于预防痛风发作，需专门结局研究。"
+],
+"limitations": [
+"为评论文章，无原始数据、无样本量与效应量。",
+"未说明所引证据的研究设计、随访时长与人群范围。",
+"观点性内容不能作为处方或指南推荐依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "评论文章未报告研究设计与方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅基于作者观点与对既有文献的概括，未展示可验证的数据。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "指出肌骨结局与研究空白，对研究方向有提示作用，但不直接改变临床决策。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "相对于已发表的肠促胰素类风湿病相关研究，本文不提供增量数据。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "面向风湿科与肥胖管理场景的观点性提示，缺乏人群、剂量与疗程的可操作信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未讨论具体用药人群的获益-风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:03:02Z"
+}
+},
+"ce0ab9900aab": {
+"hash": "df9c1ab3e18488a7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "多早才算足够早？用于黏多糖贮积症 IIIA 型的造血干细胞基因治疗",
+"summary_zh": "该评论介绍 rebisufligene etisparvovec-hopf（Fayuvi）于 2026 年 9 月成为 FDA 首个批准用于黏多糖贮积症 IIIA 型（Sanfilippo A）的疗法，静脉 AAV9 载体递送 SGSH 基因。批准依据为试验队列与外部自然史队列的比较，适应症标签限于神经发育功能尚保留的儿童患者。文章以“大脑能否被触及”为设问，指出监管层面已有答案，但证据强度来自非随机的外部对照。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "审批事实、载体机制与标签限制描述清楚，但未给出试验样本量、终点、效应量或外部自然史队列的具体匹配方法，疗效结论难以定量判断。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属评论性介绍，其证据基础为单臂/对照外部自然史队列，非随机对照，存在历史对照偏倚与人群匹配不确定性；作为二手概述不构成高水平证据，但对超罕见病首获批准具有临床信息价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该文报道的是监管批准这一状态变化，而非新增对照性临床数据；底层证据（对照外部自然史）此前已存在，故不视为新增循证证据。",
+"key_points": [
+"Fayuvi（AAV9-SGSH 静脉给药）为 FDA 首个获批的 MPS IIIA 疗法，标签限于神经发育功能保留的儿童。",
+"批准证据来自与外部自然史队列的比较，而非随机对照试验。",
+"对极端早治与神经发育结局的因果关系仍待更长期、更严格的研究验证。"
+],
+"limitations": [
+"为评论文章，未展示原始试验的样本量、终点定义与统计结果。",
+"外部自然史对照易受选择偏倚、评估方式差异与时间趋势影响。",
+"标题提及“造血干细胞基因治疗”，但正文描述为静脉 AAV9 载体，主题表述需以原始研究核实。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "底层证据为非随机的外部自然史对照，且本文未提供匹配与混杂控制细节。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "超罕见病、单臂加外部对照设计，结论确定性有限，仅靠监管批准不能推断疗效大小。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "为难治且无获批药物的 MPS IIIA 提供首个治疗选项，对符合标签的患儿家庭影响显著。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "作为新获批疗法具有临床增量，但方法学未超越既有自然史对照范式，非新证据生成。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "仅适用神经发育功能尚保留的儿童患者，适用人群极窄，且依赖专门中心实施。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "文中未报告安全性数据，AAV 基因治疗长期免疫与肝脏相关风险无法从本文评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:03:02Z"
+}
+},
+"ce0fe93d7a1c": {
+"hash": "0a990caf6b0ee8cf",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "从神经免疫视角看癌症恶病质的反义寡核苷酸治疗",
+"summary_zh": "该文评论 Wang 等在《Molecular Therapy》报道的一种剪接调控反义寡核苷酸（ASO）疗法，通过靶向 Il6ra（编码 IL-6 受体）治疗癌症恶病质。文章背景指出恶病质在肿瘤患者中发生率可高达 87%，目前缺乏有效治疗手段。摘要层面仅可知治疗策略与靶点，未见任何疗效或安全性结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有研究背景与靶点思路，无研究对象、模型、终点与结果数据，无法判断结论指向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "为对临床前探索性研究的评论，材料暴露的是干预构思而非结果，缺乏任何可评估的效应数据，不能形成循证结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提示可能为靶向 IL-6R 的 ASO 新策略，但材料未显示研究阶段与结果，无法判断是否已在临床或动物层面新增可用证据。",
+"key_points": [
+"癌症恶病质在肿瘤患者中可达 87%，治疗选择匮乏。",
+"在研策略为剪接调控型 ASO 靶向 Il6ra（IL-6 受体），属神经免疫/炎症通路干预思路。",
+"摘要层面未报告疗效、剂量、模型或安全性数据。"
+],
+"limitations": [
+"仅有评论性摘要，原始研究的结果与样本信息缺失。",
+"极可能为临床前（动物/体外）阶段，稳定性、给药方式与人体转化性未知。",
+"无获益-风险与人群适用性信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述研究设计、模型类型或对照设置，方法学质量无法评估。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "无结果数据，仅存在研究假说与靶点命名。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "恶病质领域未满足需求巨大，但距离临床决策尚有很长距离。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "IL-6 通路干预并非全新概念，增量价值取决于尚未公开的实验结果。"
+},
+"applicability": {
+"score": 10.0,
+"reason": "目标人群定义、治疗窗口与给药方案均未提供，临床适用性不可评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或毒理信息，无法评估获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:03:02Z"
+}
+},
+"ce361f11e9e8": {
+"hash": "3bcf0bb6fb60f140",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "氯胺酮维持输注治疗难治性双相抑郁：一项开放标签延长试验",
+"summary_zh": "Johnson 等报告了首项针对难治性双相 I/II 型抑郁的维持静脉氯胺酮前瞻性临床试验：在诱导期有效的 36 名成人中，12 周开放标签延长期内接受弹性剂量 booster 输注。结果显示抗抑郁获益得以维持，安全性“可接受”，但摘要未给出量化的缓解率、复发时间与不良事件发生率。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究设计、人群与方向性结论明确，但未报告效应量、复发率、脱落及具体不良事件，结论方向清楚而精确性不足。",
+"evidence_value_level": "low",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "为开放性、单臂、无对照的 12 周延长试验，仅纳入诱导期有效者（富集人群），样本 36 例，易受期望效应、复发偏倚与自然波动影响；但对难治性双相抑郁的维持治疗具有早期增量探索价值。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "作为该人群首项前瞻性维持氯胺酮试验，提供了新的短期安全性与维持效果线索，属于低强度增量证据而非确证性证据。",
+"key_points": [
+"针对难治性双相 I/II 型抑郁，为首次前瞻性维持静脉氯胺酮试验。",
+"36 名诱导期有效者接受 12 周弹性剂量 booster 输注，抗抑郁效果维持、安全性可接受。",
+"为开放标签单臂延长设计，无对照，缺少量化疗效与长期安全数据。"
+],
+"limitations": [
+"开放标签、无对照、样本小（n=36），且仅纳入诱导期有效者，存在选择与期望偏倚。",
+"随访仅 12 周，无法评估长期认知、泌尿系统、滥用风险与停药后复发。",
+"摘要未报告缓解/复发率与不良事件数据，无法做效应量比较。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "开放标签、单臂、延长设计、样本 36 例、富集应答者、弹性给药，偏倚控制薄弱。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "方向性结果一致但缺乏对照与量化数据，结论确定性有限。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "难治性双相抑郁治疗选择有限，若被进一步证实可能影响专科维持治疗策略。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "填补双相抑郁维持氯胺酮的前瞻性数据空白，但规模与设计限制了增量强度。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "需静脉给药与专科监测，适用对象为诱导期有效的难治性双相抑郁成人，可推广性受限。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "12 周内安全性可接受，但精神活性物质滥用、解离与长期器官毒性风险缺乏评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:03:02Z"
 }
 }
 }
