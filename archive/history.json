@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T16:50:38Z",
+ "updated_at": "2026-12-29T17:00:27Z",
  "items": {
   "cebdb83d126c": {
    "title": "Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
@@ -15988,7 +15988,7 @@
   },
   "ce7613a5f50e": {
    "title": "Impact of neoadjuvant therapy on pulmonary function and postoperative complications in esophageal squamous cell carcinoma: results from HCHTOG1903.",
-   "title_zh": "",
+   "title_zh": "新辅助治疗对食管鳞癌患者肺功能及术后并发症的影响：HCHTOG1903试验结果",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2026-12-14T00:00:00Z",
@@ -16740,7 +16740,7 @@
   },
   "ceedc4a072d3": {
    "title": "ROXI-APEX Protocol: A Phase 3, Randomized, Open-Label Study to Evaluate the Efficacy and Safety of REGN7508, a Monoclonal Antibody Targeting Factor XI, Compared With Apixaban and Enoxaparin in Patients After Total Knee Arthroplasty.",
-   "title_zh": "",
+   "title_zh": "ROXI-APEX方案：REGN7508（抗因子XI单抗）对比阿哌沙班和依诺肝素用于全膝关节置换术后患者的3期随机开放标签研究",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-11T00:00:00Z",
@@ -16750,9 +16750,9 @@
    "pmid": "43172660",
    "doi": "10.5435/jaaosglobal-d-26-00181",
    "url": "https://europepmc.org/article/MED/43172660",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "cecea48f3810": {
    "title": "SABCS 2026: MRI May Help Identify Which Patients With Early-Stage Breast Cancer Can Skip Radiotherapy After Surgery",
@@ -16852,7 +16852,7 @@
   },
   "ce553555bf5e": {
    "title": "Bridging post-sepsis complications with accelerated biological aging for targeted therapies.",
-   "title_zh": "",
+   "title_zh": "以脓毒症后加速生物学衰老为桥梁探索靶向治疗",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-12-11T00:00:00Z",
@@ -16862,9 +16862,9 @@
    "pmid": "43173292",
    "doi": "10.1038/s41590-026-02712-2",
    "url": "https://europepmc.org/article/MED/43173292",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce3f92ab8021": {
    "title": "SABCS 2026: Preclinical Research Examines Vaccine for PARP Resistance in BRCA1/2 -Mutated Breast Cancer",
@@ -17076,7 +17076,7 @@
   },
   "cef86a17d7b3": {
    "title": "Prevention of COPD exacerbations with a mucosal trained immunity-based vaccine (MV130): a randomised phase 3 trial.",
-   "title_zh": "",
+   "title_zh": "黏膜训练免疫疫苗（MV130）预防慢性阻塞性肺疾病急性加重：一项随机3期试验",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2026-12-10T00:00:00Z",
@@ -17086,9 +17086,9 @@
    "pmid": "42492956",
    "doi": "10.1183/13993003.00027-2026",
    "url": "https://europepmc.org/article/MED/42492956",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 72,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "cee2ef057271": {
    "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth",
@@ -18468,7 +18468,7 @@
   },
   "ce2da4b2a704": {
    "title": "Re-architecting inpatient specialty consults with AI to improve access and capacity.",
-   "title_zh": "",
+   "title_zh": "用 AI 重构住院专科会诊流程以改善可及性与医院产能",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2026-12-01T00:00:00Z",
@@ -18478,9 +18478,9 @@
    "pmid": "43120053",
    "doi": "10.1038/s44401-026-00171-3",
    "url": "https://europepmc.org/article/MED/43120053",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 28,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce2cec6b9d79": {
    "title": "Central Nervous System Cancers, Version 4.2026, NCCN Clinical Practice Guidelines In Oncology.",
@@ -18500,7 +18500,7 @@
   },
   "ce787b6f7314": {
    "title": "Determinants and strategies for enhancing CAR T cell persistence in cancer.",
-   "title_zh": "",
+   "title_zh": "增强 CAR T 细胞体内持久性的决定因素与策略",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-30T00:00:00Z",
@@ -18510,9 +18510,9 @@
    "pmid": "43113804",
    "doi": "10.1038/s41568-026-00999-9",
    "url": "https://europepmc.org/article/MED/43113804",
-   "evidence_value_score": 55,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce6b705ff55f": {
    "title": "IgA: guardian of both the microbiota and the epithelium",
@@ -18708,7 +18708,7 @@
   },
   "ceb941ef2693": {
    "title": "Biomarker assays for risk assessment and early detection of pancreatic cancer: opportunities and challenges.",
-   "title_zh": "",
+   "title_zh": "胰腺癌风险评估与早期检测的生物标志物检测：机遇与挑战",
    "item_type": "research",
    "specialty_id": "gastroenterology",
    "published_at": "2026-11-26T00:00:00Z",
@@ -18718,13 +18718,13 @@
    "pmid": "43099111",
    "doi": "10.1038/s41575-026-01281-x",
    "url": "https://europepmc.org/article/MED/43099111",
-   "evidence_value_score": 55,
+   "evidence_value_score": 42,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce71087e0b59": {
    "title": "Multidisciplinary consensus on ampullary carcinoma: evidence-based clinical recommendations from ENS-CCA.",
-   "title_zh": "",
+   "title_zh": "壶腹部癌多学科共识：ENS-CCA 循证临床推荐",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-26T00:00:00Z",
@@ -18734,7 +18734,7 @@
    "pmid": "43099110",
    "doi": "10.1038/s41575-026-01264-y",
    "url": "https://europepmc.org/article/MED/43099110",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },

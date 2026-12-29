@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T16:54:28Z",
+"updated_at": "2026-12-29T17:03:55Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -9246,31 +9246,58 @@
 }
 },
 "ce553555bf5e": {
-"hash": "a121ad4c054d17e6",
+"hash": "6ee5f2adc536646c",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "将脓毒症后并发症与加速生物学衰老相联系以指导靶向治疗",
-"summary_zh": "这是一篇发表于 Nature Immunology 的综述：Netea 等综述了持续性炎症-免疫抑制-分解代谢综合征（PICS）的现有认识，并讨论静脉/疫苗接种或药物方式调节免疫功能障碍、以对抗脓毒症或严重感染诱导的免疫衰老加速。摘要属于观点综述，未报告新的原始疗效数据或具体推荐强度。",
+"title_zh": "以脓毒症后加速生物学衰老为桥梁探索靶向治疗",
+"summary_zh": "该综述提出免疫衰老与重症感染（如脓毒症）之间存在双向联系，脓毒症后长期存在免疫抑制与慢性炎症并存的PICS表型。作者提出通过疫苗接种或药物调节免疫功能障碍、并“老药新用”抗炎及抗免疫衰老药物作为潜在干预策略。",
 "clarity_level": "unclear",
-"clarity_reason_zh": "仅为综述性论述，提出“潜在策略”而未提供具体干预的疗效数据、效应量或可操作的推荐；摘要中没有可判定的对照结果。",
+"clarity_reason_zh": "属概念性综述与观点提出，所建议的疫苗或药物再定位策略没有具体药物、人群、剂量或研究数据支持，尚不构成可操作的推荐。",
 "evidence_value_level": "low",
-"evidence_value_score": 30,
-"evidence_value_reason_zh": "属于假说/机制框架性综述，只有二级叙述性证据，无原始样本量或结局指标；能提示研究方向，但不构成可直接用于实践的循证依据。",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "为叙述性综述与假说性框架，未见系统检索、纳入排除标准或定量合成；结论为未来研究方向的提议，不提供可直接用于实践的高等级证据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "这是对既有 PICS 与免疫衰老文献的整合与策略展望，并非新增试验结果；与既有脓毒症后长期结局认知相比没有新增原始证据。",
+"new_evidence_reason_zh": "综述整合已有认识并提出假说，未报告新的原始研究数据，不构成新增循证医学证据。",
 "key_points": [
-"PICS 以持续性炎症-免疫抑制-分解代谢为特征，被认为伴随免疫衰老加速。",
-"综述提出以疫苗接种或药物调节免疫功能障碍作为潜在干预方向。",
-"摘要中无原始疗效或安全性数据，不能视为实践改变的证据。"
+"提出免疫衰老与脓毒症重症感染的双向恶性循环概念。",
+"PICS（持续炎症-免疫抑制-分解代谢综合征）被视为生物学衰老加速的临床表型。",
+"建议以疫苗或老药新用的免疫调节作为潜在干预方向，尚待验证。"
 ],
 "limitations": [
-"仅为综述/观点性摘要，无具体研究设计、样本量和效应量。",
-"只有题名与摘要，无法评估引用的原始证据质量及检索方法。",
-"提出的是潜在策略，尚无验证其临床获益的结论。"
+"叙述性综述，未描述系统检索与证据分级方法。",
+"所提干预策略缺乏具体药物、剂量与临床研究数据支持。",
+"脓毒症后加速衰老的因果性与可干预性仍属假说。"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "叙述性综述，摘要中未见系统检索、偏倚控制或定量合成方法。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "以概念框架与机制推断为主，因果证据链不完整。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "为未来研究方向，不直接改变当前脓毒症后随访或治疗实践。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "提供整合性视角与假说，属概念增量而非临床证据增量。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "目标人群可识别为脓毒症后的PICS患者，但缺乏可操作的适用标准。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "尚无具体干预方案，无法评估获益与风险。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T05:13:18Z"
+"assessed_at": "2026-12-29T17:03:01Z"
 }
 },
 "ced48722809c": {
@@ -54177,6 +54204,391 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T16:54:28Z"
+}
+},
+"ce7613a5f50e": {
+"hash": "2a3fa65e22908b59",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "新辅助治疗对食管鳞癌患者肺功能及术后并发症的影响：HCHTOG1903试验结果",
+"summary_zh": "该研究是随机对照HCHTOG1903试验的事后二次分析，纳入326例有完整肺功能配对数据的可切除局部晚期食管鳞癌患者，其中302例（92.6%）接受手术。新辅助治疗后肺功能下降，其中DLCO%预计值由91.68±15.60%降至86.02±14.71%，nCRT组下降更明显。作者认为治疗前DLCO%预计值或有助于细化术后肺部并发症的风险评估。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要方向明确（新辅助治疗尤其是nCRT与DLCO%预计值下降相关），但摘要被截断，关键的P值、组间比较结果以及肺功能指标与术后并发症关联的效应量和置信区间缺失，无法判断关联强度。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "基于前瞻性随机试验收集的数据，样本量尚可（n=326），采用配对肺功能和校正混杂的logistic回归，具有一定方法学基础；但属事后二次分析、非随机比较（nCT vs nCRT按原分组非随机化）、观察性关联，仅提供机制性/风险分层线索，不足以改变治疗选择。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该分析不提供HCHTOG1903的主要疗效终点，只补充新辅助治疗对肺功能影响及围手术期风险因素的描述性证据；相对于现有关于nCRT对肺功能影响的认知属增量性提示，但是否构成新增循证证据取决于其与既往同类研究的比较，摘要信息不足。",
+"key_points": [
+"随机试验数据的再分析，326例配对肺功能资料，92.6%接受手术。",
+"新辅助治疗后DLCO%预计值平均下降约5.7个百分点，nCRT组更明显。",
+"治疗前DLCO%或可用于术后肺部并发症的风险分层。"
+],
+"limitations": [
+"事后二次分析，非预设终点，仅提示关联而非因果。",
+"nCT与nCRT组间比较未随机化，存在适应证等混杂。",
+"摘要被截断，P值、效应量、并发症关联的具体结果缺失。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "前瞻性试验数据的配对测量与校正回归设计较好，但为事后二次分析且组间比较非随机，摘要中结果部分截断。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "观察性关联、可能残留混杂，效应量与置信区间缺失，证据确定性中等偏低。"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "可辅助围手术期风险评估与患者沟通，但不直接改变新辅助治疗或手术决策。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "补充肺功能变化的量化信息，属增量性生理学/风险分层证据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用于接受新辅助治疗的局部晚期可切除ESCC且能完成配对肺功能检查者，外推受试验入排标准限制。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "不涉及新干预，获益为风险识别的间接获益；治疗前DLCO能否指导干预尚无验证。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:03:01Z"
+}
+},
+"ceedc4a072d3": {
+"hash": "6a77623251114605",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ROXI-APEX方案：REGN7508（抗因子XI单抗）对比阿哌沙班和依诺肝素用于全膝关节置换术后患者的3期随机开放标签研究",
+"summary_zh": "本文为3期研究方案，计划纳入约2000例择期初次全膝关节置换术患者，按4:1:4:1随机分为REGN7508（围手术期静脉或皮下给药）、阿哌沙班或依诺肝素组。主要终点为无症状与症状性VTE及VTE-相关死亡的复合终点，第12天行患肢静脉造影，随访至第90天。目前尚无疗效与安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为研究方案描述，虽明确了设计、样本量与主要终点，但无任何结果数据，无法判断疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "研究方案本身不产生疗效证据，只能提示未来可能有较高价值的3期随机对照数据；当前无法评价其循证贡献。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "无结果报告，不构成新增循证证据；仅为试验设计与计划信息的登记式披露。",
+"key_points": [
+"3期、多中心、开放标签、随机对照设计，约2000例TKA患者。",
+"干预为靶向因子XI催化结构域的REGN7508，对照为标准抗凝（阿哌沙班、依诺肝素）。",
+"主要终点为第12天静脉造影评估的VTE复合终点，随访至90天。"
+],
+"limitations": [
+"无任何疗效或安全性结果，无法评估获益-风险。",
+"开放标签设计可能影响部分主观终点的判定（主要终点含造影与事件裁定）。",
+"方案所述入组中心集中在6个国家，外推性有待结果验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "随机、分层、对照为标准治疗、以客观静脉造影为主要终点，设计规范；但为开放标签，且方案细节（如盲态裁定流程）未在摘要中展开。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结果，对当前临床实践的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "需待3期结果与2期数据对照后方可判断增量价值。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "目标人群为择期初次TKA患者，与临床常见人群相符，但研究中心限于6个国家。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "FXI抑制减少出血的假设尚未在本试验中验证，获益-风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:03:01Z"
+}
+},
+"cef86a17d7b3": {
+"hash": "291a151d7fe59c99",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "黏膜训练免疫疫苗（MV130）预防慢性阻塞性肺疾病急性加重：一项随机3期试验",
+"summary_zh": "西班牙7家医院开展的3期双盲、安慰剂对照随机试验，纳入198例频发加重COPD患者，治疗12个月并随访至18个月。ITT人群急性加重中位数由安慰剂组的3.0次降至MV130组的2.0次（p=0.001），年加重率由2.68降至1.87次/人年，差异0.81（95%CI 0.44–1.18）。作者结论为MV130可减少中重度COPD急性加重。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点结果报告清晰（ITT与PP人群、效应量与置信区间均给出），方向一致且统计学显著；但摘要在结论段落被截断，安全性数据与部分次要终点细节缺失。",
+"evidence_value_level": "high",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "随机双盲安慰剂对照3期设计，预设主要终点为急性加重次数，同时对ITT和PP人群分析并报告年加重率差异及置信区间，可减少偏倚；但样本量较小（n=198）、单一国家、入组期为2013–2018年，且安全性与次要终点信息不完整，尚不足以立即改变指南推荐，需更多验证。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对目前预防手段有限的频发加重COPD人群，提供了新的随机对照3期疗效数据，属相对于现有维持治疗之外的增量治疗证据（疫苗类非抗生素干预）。",
+"key_points": [
+"3期双盲安慰剂对照RCT，西班牙7中心，198例频发加重COPD患者。",
+"18个月内急性加重中位数3.0 vs 2.0（p=0.001），年加重率2.68 vs 1.87次/人年，差异0.81（95%CI 0.44–1.18）。",
+"提示黏膜训练免疫疫苗可能作为维持治疗之外的加用预防手段。"
+],
+"limitations": [
+"样本量较小（n=198），单国研究，入组跨2013–2018年，时效性存疑。",
+"摘要截断，安全性数据与次要终点（医疗资源使用、用药）结果不完整。",
+"适用人群限于既往反复加重者，未在普通COPD人群中验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "双盲安慰剂对照随机设计、ITT与PP双分析、预设主要终点，方法学较规范；但样本量小、单国、部分方法细节与安全性数据在摘要中缺失。"
+},
+"certainty_of_evidence": {
+"score": 68.0,
+"reason": "主要终点差异显著且置信区间较窄，但由于样本量有限和摘要截断，安全性与次要终点确定性受限。"
+},
+"clinical_impact": {
+"score": 65.0,
+"reason": "若在其他人群中重复验证，可能影响频发加重COPD的预防策略；目前尚不足以立即改变指南。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "为反复加重这一高需求人群提供新的非抗生素预防干预随机证据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "纳入人群为既往≥3次中度或≥2次含住院加重者，属于窄定义的频发加重亚组；单国数据外推需谨慎。"
+},
+"benefit_risk": {
+"score": 65.0,
+"reason": "舌下黏膜疫苗，预期安全性较好；但摘要中安全性结果与不良事件数据被截断，尚无法完整评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:03:01Z"
+}
+},
+"ce2da4b2a704": {
+"hash": "3ad319ae38547af4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "用 AI 重构住院专科会诊流程以改善可及性与医院产能",
+"summary_zh": "该文是发表于 npj health systems 的框架/蓝图类文章，提出用人工智能改造住院专科会诊环节，包括流程沟通优化、自动化常规协调任务与加快专科意见反馈。摘要为倡议性论述，未报告任何实施结果、样本量或效果数据。作者主张此类干预可提升患者安全，并释放医院的住院产能。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要只给出概念蓝图和“旨在”达到的目标，未提供任何研究结果、指标或实施数据，无法判断推荐是否落地有效。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属观点/框架性文章，无原始数据、设有对照或阶段性结果，证据价值局限于提出研究议程与实施思路。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供新的临床或实施效果数据，仅提出设计蓝图，不构成相对于现有会诊流程的循证增量。",
+"key_points": [
+"提出 AI 辅助住院专科会诊的流程再造蓝图，聚焦沟通、协调自动化与专科反馈提速",
+"摘要无样本、终点与结果数据，全部为倡议性表述",
+"目标包括缩短住院日、缓解产能紧张与提升患者安全，但均未验证"
+],
+"limitations": [
+"仅为概念框架，未经实证检验，不能作为疗效或实施效果证据",
+"未描述 AI 系统的准确性、失败模式、隐私安全与监管路径",
+"未报告成本、人力与公平性等实施关键要素"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述任何研究方法（无设计、样本、对照或评价框架），无法评分"
+},
+"certainty_of_evidence": {
+"score": 12.0,
+"reason": "只有论述性主张，无数据支撑，证据确定性极低"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "潜在影响住院流程与产能，但无量化结果，当前临床影响尚未确立"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "相较既有会诊流程改进文献，新增内容主要是 AI 视角的框架提案，增量有限"
+},
+"applicability": {
+"score": 30.0,
+"reason": "面向医院系统的通用蓝图，可迁移性依赖机构信息化基础，摘要未给出实施条件"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何获益或风险数据（如 AI 误判、责任归属），无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:03:55Z"
+}
+},
+"ce787b6f7314": {
+"hash": "3c68215475aa66fb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "增强 CAR T 细胞体内持久性的决定因素与策略",
+"summary_zh": "该文是 Nature Reviews Cancer 的综述，总结 CAR T 细胞持久性的生物学决定因素（T 细胞分化轨迹、代谢与转录程序、CAR 结构与信号），并梳理延长持久性的策略（CAR 设计、基因工程、制备工艺与回输后干预）。作者提出应将功能持久性作为下一代 CAR T 的关键设计参数。摘要未包含系统检索方法、定量合并结果或疗效数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "核心论点清晰（持久性是血液肿瘤疗效和实体瘤瓶颈的决定因素，应作为设计参数），但属机制性论述，未给出可直接使用的分级推荐。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "属叙述性综述，整合已发表机制与工程学证据，无系统检索与定量合成，也未产生新的原始数据；对研究者与转化路线有参考价值，但不足以改变当前实践。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为既有研究的机制性整合与观点提炼，未新增试验或患者结局数据；其“持久性作为设计参数”属框架性主张。",
+"key_points": [
+"持久性被确立为血液肿瘤长期疾病控制的关键决定因素，实体瘤中持久性有限",
+"归纳 T 细胞分化、代谢、转录程序与 CAR 结构/信号等生物学决定因素",
+"梳理 CAR 设计、基因工程、制备工艺与回输后干预等延长持久性的策略方向"
+],
+"limitations": [
+"叙述性综述，摘要未说明检索策略或证据分级，存在选择偏倚风险",
+"仅依据摘要评估，无法核对具体研究细节与定量结果",
+"结论多为机制推论，尚缺乏前瞻性临床验证持久性工程改造带来的疗效提升"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 38.0,
+"reason": "叙述性综述无系统检索与偏倚控制描述，方法学透明度有限"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "关于持久性与疗效相关性的核心生物学认识较为一致，但针对各工程策略的临床证据仍薄弱"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "主要影响研发与转化设计，短期对临床处方决策影响有限"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "对已有知识的系统梳理并突出“功能持久性”框架，属增量性观点整合"
+},
+"applicability": {
+"score": 50.0,
+"reason": "面向 CAR T 研发与血液肿瘤领域较通用，但改造策略的临床可行性与可及性未在摘要中评估"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未讨论具体干预的获益-风险权衡（如持久性增强与毒性、耗竭的关系）"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:03:55Z"
+}
+},
+"ceb941ef2693": {
+"hash": "9e23c60e9cd22a72",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "胰腺癌风险评估与早期检测的生物标志物检测：机遇与挑战",
+"summary_zh": "该文是 Nature Reviews Gastroenterology & Hepatology 的综述，讨论胰腺导管腺癌（PDAC）早期检测生物标志物检测的现状与新兴技术，指出普通人群筛查受低发病率与假阳性风险制约。综述强调基于生物标志物谱识别高危个体是更现实的早期检测路径，并探讨这些检测进入临床实践的性能要求。摘要无原始数据或推荐条目细节。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "对“当前筛查受限、需转向高危人群富集”的方向性结论较为清晰，但未列出具体检测的性能阈值、推荐等级或证据分级。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "叙述性综述，讨论机遇与挑战而非提供原始性能数据；缺乏系统评价与定量合成，对个体层面的筛查推荐支撑有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容是对既有生物标志物与检测技术的梳理，未报告新的人群队列或前瞻性筛查结果。",
+"key_points": [
+"普通人群 PDAC 筛查受低发病率与假阳性关切限制，不太现实",
+"基于生物标志物谱识别高危个体是更可行的早期检测路径",
+"综述强调临床应用前需明确的检测性能要求，但摘要未给出具体阈值"
+],
+"limitations": [
+"摘要未报告具体检测的敏感度/特异度数值，无法评估实际性能",
+"叙述性综述，未说明文献检索与质量评价方法",
+"早期检测能否改善死亡率的直接证据未在摘要中体现"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "叙述性综述，未见系统检索、偏倚评估或证据分级描述"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "方向性共识（高危人群富集优于全人群筛查）较一致，但具体检测的临床验证证据有限且不成熟"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "对高危人群管理有潜在指导意义，但尚无可直接采纳的筛查方案"
+},
+"incremental_value": {
+"score": 38.0,
+"reason": "整合现有生物标志物进展并提出实施性能要求，属增量性梳理"
+},
+"applicability": {
+"score": 45.0,
+"reason": "涉及高危人群界定与检测落地条件，与现有筛查实践衔接度中等，摘要信息不足"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "摘要明确提到假阳性与低发病率带来的伤害风险，但未量化获益-风险比"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:03:55Z"
+}
+},
+"ce71087e0b59": {
+"hash": "28cb77a4f0382dee",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "壶腹部癌多学科共识：ENS-CCA 循证临床推荐",
+"summary_zh": "该文件是由欧洲胆管癌研究网络（ENS-CCA）与 COST「精准胆道肿瘤」网络背书的专家共识声明，聚焦罕见的壶腹部癌。来自 12 个国家的多学科专家系统回顾了流行病学、诊断、分子图谱与治疗，指出组织来源（肠型与胰胆型）判读等难题及国际标准治疗共识缺失，并提出未来战略方向。摘要仅说明共识形成方式与覆盖主题，未列出具体推荐条目与证据分级。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "共识的框架与范围明确（多学科、涵盖诊断-分子-管理的决策框架），但摘要未呈现具体推荐内容与推荐强度，无法判断单条推荐的明确性。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "作为罕见瘤种的首个（或早期）国际多学科共识，可填补标准治疗空白并对实践形成框架性影响；但证据基础为专家意见与低级别证据的整合，摘要未说明是否有系统检索与推荐分级，故不构成高阶证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "文件本身不产生新的原始试验数据，但作为既往证据的多学科整合，可能在罕见病领域提供此前缺失的决策框架；这种改变属于指南层面贡献，而非证据层面新增。",
+"key_points": [
+"ENS-CCA 与 COST Precision-BTC 网络背书，12 国多学科专家共识",
+"针对壶腹部癌在注册登记与临床试验中代表性不足、缺乏国际标准治疗的现状",
+"覆盖流行病学、诊断（含肠型与胰胆型组织来源判读）、分子图谱与治疗，并提出未来战略方向"
+],
+"limitations": [
+"罕见病缺乏随机对照证据，共识推荐很可能以专家意见与低级别证据为基础",
+"摘要未列出具体推荐条目、检索与分级方法和 GRADE 等评价流程",
+"共识声明需与全文核对，不构成个体化诊疗依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "摘要仅说明专家就各主题审查并达成一致，未描述系统检索、投票流程或证据分级方法"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "罕见病试验数据稀缺，共识推荐多为专家意见与低级别证据，确定性偏低"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "在缺乏国际标准治疗的罕见瘤种中可提供决策框架，对专科中心实践有实际指导意义"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "针对壶腹部癌这一未被充分覆盖的领域，多学科国际共识相较既往零散证据具备明显增量"
+},
+"applicability": {
+"score": 55.0,
+"reason": "多学科团队与胆道肿瘤专科中心适用性较好，但资源有限机构的可迁移性未评估"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及具体治疗推荐，无法评估获益-风险权衡"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:03:55Z"
 }
 }
 }
