@@ -18,7 +18,7 @@ class QuietHandler(SimpleHTTPRequestHandler):
 
 
 def exercise(browser, base, width):
-    context = browser.new_context(viewport={"width": width, "height": 880})
+    context = browser.new_context(color_scheme="light", viewport={"width": width, "height": 880})
     page = context.new_page()
     origin = urlsplit(base).netloc
     errors, requests = [], []
@@ -53,6 +53,20 @@ def exercise(browser, base, width):
     expect(page.locator(".origin-links")).to_contain_text("NCT03737643")
     page.locator("#theme-toggle").click()
     expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    assert page.evaluate("localStorage.getItem('shokax-color-scheme')") == "dark"
+    tab = context.new_page()
+    tab.route("**/*", lambda r: r.continue_() if urlsplit(r.request.url).netloc == origin else r.abort())
+    tab.goto(base)
+    expect(tab.locator("html")).to_have_attribute("data-theme", "dark")
+    tab.evaluate("localStorage.setItem('ce-theme','dark');localStorage.setItem('shokax-color-scheme','light')")
+    expect(page.locator("html")).to_have_attribute("data-theme", "light")
+    tab.evaluate("localStorage.removeItem('shokax-color-scheme')")
+    expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    tab.evaluate("localStorage.removeItem('ce-theme')")
+    expect(page.locator("html")).to_have_attribute("data-theme", "light")
+    page.emulate_media(color_scheme="dark")
+    expect(page.locator("html")).to_have_attribute("data-theme", "dark")
+    tab.close()
     page.goto(base + "#/all")
     page.locator('[data-action="set-type"][data-value="trial"]').click()
     page.locator('[data-action="set-spec"][data-value="oncology"]').click()

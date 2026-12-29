@@ -848,7 +848,10 @@ function evidenceDimensionsHtml(a) {
     const next = currentTheme() === 'dark' ? 'light' : 'dark';
     const root = document.documentElement;
     root.classList.add('theme-anim'); clearTimeout(toggleTheme._timer); toggleTheme._timer = setTimeout(() => root.classList.remove('theme-anim'), 320);
-    try { localStorage.setItem('ce-theme', next); } catch (_) {}
+    try {
+      localStorage.setItem('shokax-color-scheme', next);
+      localStorage.removeItem('ce-theme');
+    } catch (_) {}
     applyTheme(next); toast(next === 'dark' ? '已切换到深色主题' : '已切换到浅色主题');
   }
   let searchUI;
@@ -938,6 +941,12 @@ function evidenceDimensionsHtml(a) {
 
   function bind() {
     $('#theme-toggle')?.addEventListener('click', toggleTheme);
+    const syncPreferredTheme = () => applyTheme(window.clinicalPreferredTheme());
+    window.addEventListener('storage', event => {
+      if (!event.key || ['shokax-color-scheme', 'ce-theme'].includes(event.key)) syncPreferredTheme();
+    });
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', syncPreferredTheme);
+    window.addEventListener('pageshow', event => { if (event.persisted) syncPreferredTheme(); });
     $('#reload-data')?.addEventListener('click', reloadData);
     $('#search-open')?.addEventListener('click', () => openSearch());
     window.addEventListener('hashchange', async () => {

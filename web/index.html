@@ -17,7 +17,16 @@
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./assets/app.css?v=20261230a">
   <script>
-    (function(){try{var t=localStorage.getItem('ce-theme');if(t==='dark')document.documentElement.dataset.theme='dark';}catch(e){}})();
+    function clinicalPreferredTheme() {
+      try {
+        for (const key of ['shokax-color-scheme', 'ce-theme']) {
+          const stored = localStorage.getItem(key);
+          if (stored === 'dark' || stored === 'light') return stored;
+        }
+      } catch {}
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    document.documentElement.dataset.theme = clinicalPreferredTheme();
   </script>
 </head>
 <body>
@@ -125,6 +134,6 @@
       window.addEventListener('pageshow',function(){ closeTimer=null; root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); menu.hidden=true; });
     })();
   </script>
-  <script src="./assets/app.js?v=20261230a" defer></script>
+  <script src="./assets/app.js?v=20261230b" defer></script>
 </body>
 </html>
