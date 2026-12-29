@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T16:43:55Z",
+"updated_at": "2026-12-29T16:48:22Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -25343,58 +25343,58 @@
 }
 },
 "cef8e71ddec7": {
-"hash": "676983b24f6cf8d8",
+"hash": "d7aaf7548aef4bcd",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "基于视觉Transformer评估超声心动图图像适用性可改善心力衰竭结局预测",
-"summary_zh": "npj Digital Medicine在线发表的一篇论文（仅有题名与DOI），主题为用视觉Transformer自动评估超声心动图图像质量/适用性，并报告其可改善心衰结局预测。因摘要缺失，无法获知样本量、模型构建、验证方式及预测性能指标。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "仅有标题与DOI，无摘要与结果数据，无法判断模型性能增量与临床意义的具体幅度。",
-"evidence_value_level": "low",
-"evidence_value_score": 32,
-"evidence_value_reason_zh": "系同行评议期刊的原创研究，方向有价值（AI质控+预后预测），但仅有题名，缺乏设计、样本、验证与效应量信息，现阶段循证价值有限。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "若为前瞻或外部验证且显示预测增益，可构成方法学增量；但基于当前可见信息无法确认其相对既往心衰预测模型的真正增益。",
+"title_zh": "基于视觉Transformer的超声心动图图像适用性评估可改善心力衰竭结局预测",
+"summary_zh": "在MyoVasc队列中，用视觉Transformer网络评估超声心动图视频的“适用性”并分级，网络与心脏专科医师的一致性（Kappa 0.61）优于受训医师（0.28）。自动与人工测量的LVEF预测心衰恶化的总体表现相当（p=0.30），但自动LVEF仅在“适用”视频中具有预测力，LVEF与图像适用性的交互作用显著（专家判定 p=0.005，网络判定 p<0.001）。作者认为将图像适用性评估嵌入AI超声心动图流程，可提升预后分析的稳健性。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了明确的一致性指标、Cox回归HR及交互作用P值，结果方向清晰；但属单一队列的回顾性分析，未报告临床终点决策影响或外部验证。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "方法学为队列内回顾性训练与验证，以专家判读为参考标准，统计报告较完整，属于AI质控环节的增量证据；但非前瞻、非多中心、无外部验证，也未证明对患者结局的改善。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "首次（据摘要）将图像适用性显式建模为影响LVEF预后价值的因素，并显示自动质控可复现这一效应，为AI心超流程安全性提供新的方法学证据，而非新的治疗证据。",
 "key_points": [
-"npj Digital Medicine原创研究，提出以视觉Transformer评估心超图像适用性。",
-"声称该评估可改善心衰结局预测，但具体性能数据不可见。",
-"目前仅有题名，需获取完整全文方可评价。"
+"视觉Transformer自动判读心超适用性与专科医师一致性中等（Kappa 0.61）。",
+"自动与人工LVEF预测心衰恶化总体相当，但仅在适用视频中自动LVEF有预测力。",
+"图像适用性可作为AI心超工作流的质控前置步骤。"
 ],
 "limitations": [
-"摘要缺失，无法评估研究设计、队列来源、样本量与验证策略。",
-"未报道预测性能（如C指数、校准度）与相对于既有模型的增量。",
-"AI模型类研究需关注外部验证与泛化性，题名中无法判断。"
+"单队列回顾性设计，缺乏外部验证与前瞻性评估。",
+"参考标准为单一心脏专科医师判读，Kappa 0.61提示中等一致性，存在标签噪声。",
+"未评估该质控步骤对临床决策或患者硬结局的影响。"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": null,
-"reason": "无摘要，研究设计、数据来源与验证方法均未知。"
+"score": 60.0,
+"reason": "队列内训练/验证设计、统计方法（Cox回归与交互检验）合理，但为非前瞻、无外部验证，参考标准为单医师判读。"
 },
 "certainty_of_evidence": {
-"score": null,
-"reason": "无结果数据，证据确定性无法评估。"
+"score": 55.0,
+"reason": "结果方向一致且统计显著，但单一队列、样本量与事件数未在摘要中说明，泛化性不确定。"
 },
 "clinical_impact": {
-"score": null,
-"reason": "未提供临床决策或工作流改变的具体证据。"
+"score": 50.0,
+"reason": "作为AI心超质控环节具潜在价值，但未显示对诊疗决策或患者结局的直接影响。"
 },
 "incremental_value": {
-"score": null,
-"reason": "无法比较其相对既有心衰预后模型的增量价值。"
+"score": 60.0,
+"reason": "相较于既往仅关注LVEF自动测量精度，新增了“图像适用性调节预后价值”这一增量认识。"
 },
 "applicability": {
-"score": null,
-"reason": "人群（心衰亚型、中心来源）与部署条件未描述。"
+"score": 50.0,
+"reason": "需具备心超视频数据与本地部署的DL模型，摘要未说明设备、人群与多中心可转移性。"
 },
 "benefit_risk": {
-"score": null,
-"reason": "无安全性/误判风险数据，获益风险不可评估。"
+"score": 55.0,
+"reason": "作为质控筛查工具潜在低风险，但若网络误判“适用性”可能错误地排除或保留预测结果，风险未量化。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-18T17:40:55Z"
+"assessed_at": "2026-12-29T16:48:22Z"
 }
 },
 "cef826149fcc": {
@@ -35976,58 +35976,58 @@
 }
 },
 "ce72a74319b8": {
-"hash": "ca048967edc59ca6",
+"hash": "1374333822f75d67",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "淋巴瘤选择性小分子通过靶向MIMS1破坏线粒体结构",
-"summary_zh": "Nature Chemical Biology在线发表研究，鉴定出吡唑并噻唑类化合物可直接靶向线粒体蛋白MIMS1，并避开其旁系同源蛋白MIMS2。研究在缺乏MIMS2但依赖MIMS1存活的淋巴瘤细胞中识别出合成致死脆弱性。",
+"title_zh": "淋巴瘤选择性小分子通过靶向 MIMS1 破坏线粒体结构",
+"summary_zh": "研究用正向遗传学与化学蛋白质组学鉴定出苯并吡唑-噻唑类化合物的靶点为FAM210A（作者建议更名为MIMS1），耐药突变可阻断光亲和探针交联，提示靶点结合与细胞毒性相关。该化合物抑制MIMS1但保留其旁系同源蛋白FAM210B（MIMS2）；B细胞淋巴瘤缺乏FAM210B而依赖MIMS1，构成合成致死易感性，从而解释其对淋巴瘤的选择性。作者提出评估MIMS2表达作为患者入组生物标志物。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "化合物类别、靶点与合成致死概念表述清楚，但摘要未给出具体杀伤数据、动物模型结果或人体数据。",
+"clarity_reason_zh": "靶点鉴定与合成致死机制在临床前层面表述清晰明确，但尚无人体的药效、安全性和剂量数据；MIMS2作为生物标志物的临床效力也未在摘要中体现。",
 "evidence_value_level": "low",
-"evidence_value_score": 40,
-"evidence_value_reason_zh": "属早期临床前靶点与化合物发现研究，具转化潜力，但尚无体内或临床验证，证据价值有限。",
-"adds_new_evidence": "no",
-"new_evidence_reason_zh": "为细胞/分子水平机制研究，尚未提供可改变临床实践的循证证据。",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "属于扎实的临床前机制与靶点鉴定研究（遗传筛选+化学蛋白质组学+耐药突变互为佐证），但尚无临床终点、药代与安全性数据，无法支撑治疗决策；价值主要是后续临床开发的依据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了该类药物此前未知的分子靶点与选择性机制，并提出了可检验的入组生物标志物假设，属于基础研究层面的新增证据（非临床证据）。",
 "key_points": [
-"吡唑并噻唑类化合物直接靶向MIMS1并避开MIMS2",
-"在缺乏MIMS2、依赖MIMS1的淋巴瘤细胞中显示合成致死脆弱性",
-"属早期临床前靶点发现，尚未进入临床验证"
+"苯并吡唑-噻唑类化合物靶点为FAM210A（MIMS1），耐药突变阻断探针交联支持靶点参与毒性。",
+"B细胞淋巴瘤缺乏旁系同源蛋白FAM210B，故对MIMS1抑制高度依赖，形成合成致死。",
+"提出以MIMS2表达作为富集患者入组的候选生物标志物。"
 ],
 "limitations": [
-"摘要信息有限，未报道体内模型与药代/毒性数据",
-"无患者或临床试验数据",
-"需独立重复与选择性、安全性验证"
+"全文为临床前研究，摘要中未见人体药代、安全性或疗效数据。",
+"生物标志物（MIMS2缺失/表达）尚未在临床队列中前瞻验证。",
+"仅基于摘要，化合物结构、选择性窗口与脱靶效应细节无法核实。"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 45.0,
-"reason": "具备化合物筛选与机制验证要素，但摘要未述模型细节与统计"
+"score": 55.0,
+"reason": "使用正向遗传学筛选、化学蛋白质组学与耐药突变互证的临床前设计较为严谨，但缺乏动物体内与临床层面数据。"
 },
 "certainty_of_evidence": {
-"score": 35.0,
-"reason": "临床前体外结果，尚无体内或临床确认"
+"score": 45.0,
+"reason": "靶点与合成致死机制的内部证据较为一致，但尚未在临床样本或体内模型中获得验证。"
 },
 "clinical_impact": {
-"score": 20.0,
-"reason": "距临床应用较远，短期不改变诊疗实践"
+"score": 25.0,
+"reason": "距临床实践尚远，摘要未提供任何人体疗效或安全性终点。"
 },
 "incremental_value": {
-"score": 45.0,
-"reason": "提出MIMS1靶向与合成致死新概念，具一定新颖性"
+"score": 50.0,
+"reason": "为已在临床评估的药物提供首个靶点解释与选择性机制，属转化研究层面的增量。"
 },
 "applicability": {
-"score": 15.0,
-"reason": "目前仅限淋巴瘤细胞模型，人体适用性与人群界定未知"
+"score": 20.0,
+"reason": "仅适用于B细胞淋巴瘤且需检测MIMS2状态，适用人群界定尚停留在假设。"
 },
 "benefit_risk": {
-"score": null,
-"reason": "无安全性与治疗窗数据，获益风险无法评估"
+"score": 35.0,
+"reason": "治疗窗、正常组织毒性与生物标志物错配风险均未知。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-22T11:50:45Z"
+"assessed_at": "2026-12-29T16:47:52Z"
 }
 },
 "ce567d5b0b68": {
@@ -37955,58 +37955,58 @@
 }
 },
 "cec988cee4f9": {
-"hash": "ef1273410e1f8e2d",
+"hash": "8d532cb49131bfff",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "大语言模型驱动的具身智能系统实现自主机器人超声的大规模临床验证",
-"summary_zh": "IS-MAN 是一套基于具身多智能体架构的机器人超声系统，宣称可实现从患者分诊到诊断与管理建议的全流程自动化超声检查。该文发表于 Nature Biomedical Engineering，但可见摘要仅为一句系统描述，未给出研究设计、样本量、对照设置、主要终点或任何结果数据。",
-"clarity_level": "unclear",
-"clarity_reason_zh": "标题称“大规模临床验证”，但摘要没有可用信息，无法判断验证性研究的设计、人群、终点与结果，因此无法判断结论明确性。",
-"evidence_value_level": "low",
-"evidence_value_score": 38,
-"evidence_value_reason_zh": "发表于高影响力工程/生物医学工程期刊，主题（LLM 驱动具身多智能体机器人超声的全流程自动化）具备潜在实践意义；但当前可见摘要仅为一句系统描述，缺少设计、样本和结果信息，循证价值受限。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "若原文确为大规模前瞻性临床验证并显示诊断准确性/安全性非劣于人工超声，可能构成新增证据；但在缺乏结果数据前，无法确认其相对现有超声工作流的增量证据贡献。",
+"title_zh": "大语言模型驱动的具身智能系统用于自主机器人超声的大规模临床验证（IS-MAN）",
+"summary_zh": "IS-MAN整合自适应力控、视觉伺服与大语言模型多智能体推理，实现从分诊、扫描规划、机械臂控制到图像解读、报告生成的全流程监督式自主超声。双中心前瞻性随机交叉诊断研究纳入301名受试者，扫描成功率91.7%，扫描完整性和图像质量优于初级放射科医师，甲状腺结节风险分层AUC为0.849（与采集相关），98.7%受试者认为检查安全。作者认为该结果支持大语言模型驱动的具身智能从被动图像解读扩展到受监督的自主检查。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要技术性终点（扫描成功率、完整性、图像质量、AUC、接受度）有明确数值报告，但对照为“初级放射科医师”而非标准诊疗路径，未报告患者临床结局（如诊断准确率经病理验证、转诊率或健康结局）；该系统能否用于临床尚需更多验证。",
+"evidence_value_level": "high",
+"evidence_value_score": 72,
+"evidence_value_reason_zh": "前瞻性、双中心、随机交叉设计，n=301，并报告图像质量和AUC等多维度终点，系该设备/系统迄今较强的证据；但为单系统研究，缺乏与标准诊疗路径和患者健康结局的比较，且AUC表述为采集依赖。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "首次以前瞻性随机交叉设计验证大语言模型驱动的具身智能可在监督下自主完成超声采集与报告，是该技术路径新增的前瞻性临床证据。",
 "key_points": [
-"IS-MAN 为具身多智能体架构的自主机器人超声系统，覆盖分诊—扫查—诊断—管理建议流程",
-"来源为同行评议期刊正式发表（Nature Biomedical Engineering），但摘要无具体数据",
-"当前信息不足以评估其诊断准确性、安全性与工作流影响"
+"双中心前瞻性随机交叉研究，301名受试者，扫描成功率91.7%。",
+"扫描完整性和图像质量优于初级放射科医师，甲状腺结节风险分层AUC为0.849（采集依赖）。",
+"98.7%受试者认为检查安全，提示患者接受度较高。"
 ],
 "limitations": [
-"可见摘要仅一句话，无可提取的设计、样本量与结局数据",
-"无法确认“large-scale clinical validation”的具体规模、对照与终点定义",
-"自动化管理建议涉及临床决策责任与监管边界，摘要未涉及安全性/伦理评估"
+"仅依据期刊摘要，未获取全文，随机交叉的实施细节、盲法与统计方法无法核实。",
+"对照为初级放射科医师，缺乏与病理金标准及患者临床结局的比较。",
+"系统为单一产品，且验证限于甲状腺超声场景，可推广性有限。"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": null,
-"reason": "摘要未提供研究设计、样本量、对照或盲法信息，未知"
+"score": 70.0,
+"reason": "前瞻性双中心随机交叉设计且样本量较大，但摘要未体现盲法、参考标准与诊断准确度（病理）的验证细节。"
 },
 "certainty_of_evidence": {
-"score": null,
-"reason": "无结果数据，无法评估效应量与置信区间，未知"
+"score": 65.0,
+"reason": "主要终点数值较明确，但为单一系统、单一场景研究，缺乏独立重复验证。"
 },
 "clinical_impact": {
-"score": 40.0,
-"reason": "若成立可能影响超声检查流程与人力配置，但缺少准确性/安全性结果，仅属潜在影响"
+"score": 70.0,
+"reason": "若可复现，可能改变超声筛查的人力依赖与标准化方式，但尚未证明能改善患者健康结局。"
 },
 "incremental_value": {
-"score": 35.0,
-"reason": "机器人超声与智能体系统已有早期探索，本文增量取决于未公开的验证数据"
+"score": 72.0,
+"reason": "将医学AI从图像解读推进到受监督的自主检查流程，属于新技术路径的前瞻性证据增量。"
 },
 "applicability": {
-"score": null,
-"reason": "未描述入组人群、疾病谱与使用场景，适用性未知"
+"score": 58.0,
+"reason": "仅甲状腺超声且需机器人硬件与大语言模型系统，设备与流程可及性限制推广。"
 },
 "benefit_risk": {
-"score": null,
-"reason": "未报告不良事件、误诊率或失败模式，获益风险无法评估"
+"score": 62.0,
+"reason": "接受度与安全性主观指标高，但误诊漏诊风险、失败扫描后的处置与责任界定未报告。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-22T13:42:08Z"
+"assessed_at": "2026-12-29T16:47:52Z"
 }
 },
 "ce76ce9f3dde": {
@@ -53298,6 +53298,501 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T16:43:55Z"
+}
+},
+"cef39c835cb2": {
+"hash": "0502ad6eb1ebc70d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "超极化 129Xe MRI 与进展性间质性肺病（ILD）",
+"summary_zh": "杜克大学单臂、非盲 II 期研究（n=60），在非 IPF 的进展性纤维化 ILD 患者启动抗纤维化治疗前后，用超极化 129Xe 气体交换 MRI 进行纵向成像。登记结果仅给出 3 个月时“高屏障摄取肺容积百分比相对基线变化”为 -1.675，未提供离散度、对照或临床终点。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有一个影像生物标志物变化的点估计，无置信区间、无对照组、无临床终点（如 FVC 下降或生存）数据，无法判断变化的临床意义。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "单臂、非盲、样本量 60，主要终点是替代性影像指标；缺乏对照导致无法区分治疗效应、自然病程与成像技术变异，仅具探索/方法学价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "属于 129Xe MRI 作为抗纤维化疗效监测工具的探索性数据，不构成治疗有效性新证据，也不改变现有标准治疗；只能为后续研究设计提供线索。",
+"key_points": [
+"单臂、非盲 II 期影像研究，n=60，针对非 IPF 的进展性纤维化 ILD。",
+"主要终点为 129Xe MRI 高屏障摄取肺容积百分比变化，登记结果仅报告 -1.675 单一数值。",
+"治疗前后（基线、3/6/12 个月）纵向成像设计，属生物标志物验证性探索。"
+],
+"limitations": [
+"仅为 ClinicalTrials.gov 结果登记条目，未见完整同行评议报告，终点定义被截断。",
+"单臂无对照，无法区分药物效应与疾病自然进展、成像重复性误差。",
+"缺少临床终点与安全性信息，替代指标与临床获益的关系未验证。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "单臂、非盲、无对照，主要终点为影像替代指标，统计描述仅有点估计。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "无置信区间、无对照比较，结果确定性很低。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "终点为影像生物标志物，未报告肺功能或临床结局，短期难以影响实践。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "为 129Xe MRI 监测工具提供初步数据，属方法学探索而非新增治疗证据。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "人群为非 IPF 进展性纤维化 ILD，单中心、需专用超极化气体设备，外推性受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "登记信息未报告不良事件或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:46:19Z"
+}
+},
+"cee00d75daa5": {
+"hash": "9ab36592612a19bd",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "奥拉帕利治疗转移性乳腺癌（伴 DNA 修复相关基因突变）",
+"summary_zh": "贝斯以色列女执事医疗中心 II 期研究（n=108），在伴胚系或体系 BRCA1/2 及相关 DNA 修复基因（CHEK2、ATM 等）突变的转移性乳腺癌中评估奥拉帕利单药。登记结果报告四组（胚系突变及扩展队列、体系突变及扩展队列）的 RECIST 1.1 客观缓解率数值分别为 9、18、8、11，未附分母或置信区间。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报告的数值未说明是百分比还是缓解例数，也无各组样本量与置信区间，无法直接判断缓解率的精确度与组间差异。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "II 期非随机、按突变类型分层并设扩展队列，针对 BRCA 以外 DNA 修复基因突变这一未满足需求人群提供了初步疗效信号；但无条件对照、样本量有限，且当前登记信息不完整。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可为 BRCA 以外 HRR 基因突变人群的 PARP 抑制剂应用补充早期证据，但现有登记数据缺少分母与统计比较，尚不足以确认其相对既往证据的增量幅度。",
+"key_points": [
+"II 期单药奥拉帕利，n=108，按胚系/体系突变及各 自扩展队列分组。",
+"主要终点为 RECIST 1.1 客观缓解率；登记结果四组数值为 9、18、8、11。",
+"研究人群涵盖 CHEK2、ATM 等 BRCA 以外 DNA 修复通路突变，属未满足需求领域。"
+],
+"limitations": [
+"登记结果未提供各组样本量、百分比定义与置信区间，数值含义不清。",
+"非随机、无对照设计，无法排除选择偏倚，也不能直接跨队列比较。",
+"未见同行评议全文，安全性数据在登记摘要中未呈现。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "II 期、按突变分层并设扩展队列，但无随机对照，终点评估与统计信息在登记中不完整。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "缓解率缺乏分母与置信区间，尚不能判定精确度。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若缓解信号成立，可支持 BRCA 以外 HRR 突变乳腺癌的 PARP 抑制剂选择，但需更完整数据。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "针对 BRCA1/2 以外突变人群提供增量证据，属对既有 PARP 抑制剂证据的扩展。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "突变定义清晰、人群为转移性乳腺癌，但检测与入组要求限制外部推广。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "登记信息未报告安全性/不良事件，无法评估获益风险平衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:46:19Z"
+}
+},
+"ced754b332e8": {
+"hash": "67679e360602a5b5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "恩考非尼联合比美替尼治疗 BRAF V600 突变复发/难治性毛细胞白血病（HCL）",
+"summary_zh": "美国国家癌症研究所（NCI）II 期研究（n=33），在 BRAF V600 突变、既往治疗后复发或难治的 HCL 中评估恩考非尼联合比美替尼。登记结果显示完全缓解比例为 0.97（95% CI 0.91–1.03），对照既往维莫非尼的历史数据作为参照，但当前使用的偏倚风险较高。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "完全缓解比例 0.97 且 95% 置信区间上限为 1.03，超过 1 这一比例的合法上限，提示数据录入或统计描述存在问题，结果明确性受损。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "单臂、小样本（n=33）罕见病研究，疗效信号虽强，但置信区间不合理、比较对象为历史对照，且无随机化；证据价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能为 BRAF+MEK 抑制在难治性 HCL 这一无标准方案领域提供新的早期依据，但登记数据有明显不一致，尚不能确认其为可靠增量证据。",
+"key_points": [
+"单臂 II 期，n=33，BRAF V600 突变复发/难治性毛细胞白血病。",
+"恩考非尼联合比美替尼，主要终点为完全缓解率；登记报告 0.97（95% CI 0.91–1.03）。",
+"设计以既往维莫非尼数据为间接参照，非随机头对头比较。"
+],
+"limitations": [
+"置信区间上限超过 1，数据自洽性存在问题，可能为录入或统计错误。",
+"单臂、小样本、历史对照，无法排除患者选择与时代效应。",
+"登记摘要未见安全性/毒性数据，无法评估联合治疗的获益风险。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "单臂小样本，以历史数据间接比较，且报告数值统计学上不合理。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "样本量小、无对照，置信区间越界使结果可信度进一步下降。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若高 CR 率可重复，对缺乏标准治疗的复发/难治 HCL 具潜在实践意义。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "为 BRAF+MEK 联合方案在 HCL 的早期信号，区别于既往单药维莫非尼证据。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "罕见病、BRAF V600 突变限定、单中心，适用人群窄。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "登记未报告不良事件，BRAF+MEK 联合毒性无法从本材料评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:46:19Z"
+}
+},
+"cec2fbe732e1": {
+"hash": "65be372c5af8cd34",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "阿米万他单抗联合拉泽替尼治疗 EGFR 突变非小细胞肺癌（NSCLC）",
+"summary_zh": "纪念斯隆-凯特琳癌症中心 II 期研究（n=42），在 EGFR 突变转移性 NSCLC 伴进展性或新发中枢神经系统病变中评估阿米万他单抗联合拉泽替尼。登记结果显示颅内客观缓解率：脑实质转移队列 50%（95% CI 27–73），软脑膜病变队列 33%（95% CI 15–57）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "两个队列的颅内缓解率均附有置信区间，方向与量级可读；但为单臂、队列样本量小、置信区间宽，缺少对照与统计比较。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "针对 EGFR 突变 NSCLC 中枢神经系统进展这一难治临床场景提供了可量化的颅内活性数据，具临床参考价值；但单臂、小样本，仅支持进一步验证而非确立标准。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "补充了阿米万他单抗联合拉泽替尼在脑实质转移与软脑膜病变的颅内活性数据，可能对有限人群的治疗选择有增量意义，但登记条目无法与既有证据充分比较。",
+"key_points": [
+"II 期单臂研究，n=42，EGFR 突变转移性 NSCLC 伴 CNS 进展。",
+"颅内 ORR：脑实质转移队列 50%（27–73），软脑膜病变队列 33%（15–57）。",
+"目标人群为 CNS 转移耐药后缺乏有效方案的临床难点。"
+],
+"limitations": [
+"单臂、每队列样本量小，置信区间宽，无法排除选择偏倚。",
+"仅为 ClinicalTrials.gov 结果条目，未见同行评议全文与安全性数据。",
+"两队列终点评估标准不同（RECIST 1.1/RANO-BM 与 RANO-LM），跨队列不宜直接比较。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "前瞻性 II 期但单臂、分队列小样本，终点采用影像学缓解率，无对照。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "有置信区间支持，但区间宽且缺少随机比较，确定性中等偏低。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "针对 CNS 进展这一高未满足需求场景，若可重复可能影响局部治疗实践。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为双靶联合方案在颅内病变的活性提供增量数据，但尚需对照研究确认。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "EGFR 突变伴 CNS 病变人群界定明确，但单中心、需静脉联合口服给药，外推受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "登记信息未提供不良事件数据，联合方案的安全性/耐受性无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:46:19Z"
+}
+},
+"ce3e6dcbd744": {
+"hash": "e46a9304e2fc1e7b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "多民族队列中遗传因素对黑人 vs 白人前列腺癌风险差异的贡献",
+"summary_zh": "在多民族队列前瞻性分析（n=9556）中，黑人男性451个变异构建的遗传风险评分（GRS）中位数更高（398 vs 385）。调整GRS后，黑人-白人发病RR由1.83降至0.92，死亡RR由2.37降至1.16；多变量模型中GRS解释的发病与死亡变异占比（17.3%、15.6%）远高于种族本身（<0.1%、0.2%）。作者认为遗传变异可解释发病差异及大部分死亡差异，残余死亡差异提示医疗照护不平等，并支持在早期检测指南中使用遗传信息而非种族。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "关联性结果与统计量报告明确，但“应以遗传信息替代种族用于指南”属外推建议；观察性设计下残余混杂、GRS构建与验证不足，无法从摘要判断该建议的证据强度。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 66,
+"evidence_value_reason_zh": "单一大样本前瞻队列、效应量估计与混杂调整较充分，对风险分层和指南表述具有影响潜力；但缺乏独立队列外部验证与临床效用（如筛查获益）数据，属增量/验证性证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了大样本前瞻队列中遗传风险评分可解释黑人与白人前列腺癌发病及死亡差异的量化证据，可能影响风险分层与早筛指南中种族的替代问题。",
+"key_points": [
+"多民族队列n=9556，451变异GRS中位数黑人更高（398 vs 385）。",
+"调整GRS后发病RR由1.83降至0.92，死亡RR由2.37降至1.16。",
+"GRS解释的发病/死亡变异比例远高于种族本身，残余死亡差异提示照护差异。"
+],
+"limitations": [
+"观察性研究，GRS与种族替代程度仍可能受残余社会经济与医疗可及性混杂影响。",
+"摘要未说明GRS的外部验证与在不同人群中的可迁移性。",
+"未报告遗传信息用于筛查的临床效用或实际健康结局改善。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "前瞻性队列与多变量调整较规范，但仅单一队列、摘要未见外部验证或因果设计（如孟德尔随机化）。"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "效应量调整前后变化大且一致，但残余混杂与GRS构建细节无法从摘要核实。"
+},
+"clinical_impact": {
+"score": 70.0,
+"reason": "若成立，可支持在早筛与风险分层中以遗传评分弱化种族作为风险因子。"
+},
+"incremental_value": {
+"score": 68.0,
+"reason": "在较大规模多民族队列中量化GRS对种族风险差异的解释度，较既往假设性讨论有增量。"
+},
+"applicability": {
+"score": 58.0,
+"reason": "为美国多民族队列黑人/白人男性，451变异GRS在其他人群与不同基因祖源结构下适用性未知。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "遗传风险分层潜在获益明确，但若过早以GRS替代种族可能低估结构性不平等带来的风险，另有遗传信息滥用与焦虑等潜在风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:47:52Z"
+}
+},
+"ce3dbef6fec5": {
+"hash": "ad973b91fbaaacb4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于脑损伤与刺激位点推导的言语情景记忆功能障碍网络靶点",
+"summary_zh": "研究汇总12个独立数据集共1247例患者的言语情景记忆变化，包括局灶性损伤（n=985）、DBS位点（n=180）与TMS位点（n=82），发现导致记忆变化的损伤与刺激位点汇聚于同一脑网络。在3个留出数据集中，到该网络的连接性比模态特异性图谱或既往记忆相关解剖解释更多变异。对21项阿尔茨海默病脑刺激试验的荟萃分析显示，刺激位点与该网络的重叠度与试验效应量相关。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "发现性结论（损伤与刺激位点汇聚于单一网络）表述明确，但所提网络作为治疗靶点的前瞻性验证缺失；与21项试验效应量的相关性仅为观察性关联，不能等同于靶点有效性证明。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "多数据集汇总+留出集验证+试验级荟萃相关分析设计较扎实，为神经调控靶点提供了可检验的机制假设；但均为回顾性、相关性证据，无前瞻性干预验证，属增量机制证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提出并留出集验证了跨损伤与刺激模态的汇聚记忆网络，并给出与既往试验效应量相关的证据，是靶点选择层面的新增证据。",
+"key_points": [
+"1247例患者、12个数据集的损伤+DBS+TMS位点映射汇聚于同一言语情景记忆网络。",
+"3个留出数据集中，网络连接性解释的变异高于其他候选解剖图谱。",
+"21项AD脑刺激试验荟萃中，刺激位点与该网络重叠度与效应量相关。"
+],
+"limitations": [
+"全为回顾性、观察性数据，缺前瞻性干预验证。",
+"摘要未说明数据集异质性、语言与任务类型差异及荟萃分析的偏倚风险。",
+"与试验效应量的相关不能排除混杂（如样本量、刺激参数、随访差异）。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "多独立数据集汇总与留出集验证是优点，但为回顾性设计，且摘要未报告偏倚控制与敏感性分析。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "汇聚性与留出集一致性支持假设，但缺少前瞻性或因果干预验证。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "可为未来记忆相关神经调控试验的靶点选择与失败试验解释提供指导，但尚未直接改变当前实践。"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "相较既往分散的解剖靶点假设，提供跨模态汇聚的网络水平靶点，属机制层面增量。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "限于言语情景记忆任务与AD/局灶损伤人群，不同病因与语言文化背景下适用性未知。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "靶点优化可能提高疗效，但摘要未提供刺激安全性、不良反应或人群选择风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:47:52Z"
+}
+},
+"ced13cba0f36": {
+"hash": "9c4824e66709f7d4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "GestaltMatcher数据库中罕见病下一代表型分析在全球人群中的性能分析",
+"summary_zh": "研究建立了全球性GestaltMatcher数据库（GMDB），其FAIR子集含8,346例患者、581种疾病的10,980张正面照片（含1,493张未发表图像）。通过在训练集与参考库中纳入非欧洲人群病例，非欧洲血统患者的top-1诊断准确率提高17.1个百分点，且未损害欧洲患者的表现。作者认为全球包容性数据集对公平诊断至关重要。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确报告了样本规模、纳入病种数与主要性能提升幅度，但未给出具体准确率绝对值、置信区间、其他族裔分层与试验设计细节。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "基于大规模多族裔图像数据集，属诊断准确性方法的验证性研究，展示了显著且重要的族裔公平性改进证据；但为非临床前瞻验证，且依赖参照库构成，实际临床效用尚未验证。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了AI面部表型分析中存在族裔偏倚且可通过数据多样化纠正的直接量化证据，属于新增的方法学与公平性证据。",
+"key_points": [
+"GMDB为全球多族裔罕见病面部图像数据库（8,346例、581种疾病）。",
+"纳入非欧洲训练与参考数据后，非欧洲血统患者top-1准确率提升17.1个百分点，欧洲患者未见下降。",
+"提示AI表型诊断工具的族裔多样性数据是公平准确的前提。"
+],
+"limitations": [
+"以图像库为基础的诊断准确性研究，未评估对临床诊断路径与患者结局的影响。",
+"摘要未报告各族裔分组的具体准确率绝对值、样本构成与置信区间。",
+"面部图像涉及隐私与知情同意，摘要未说明去识别化与合规流程。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "样本量大、病种数多、有对照性比较（纳入前后），但属非前瞻性数据库研究，摘要未描述验证集划分与盲法。"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "效应量大且方向明确（+17.1个百分点且不损失欧洲人群），但缺少置信区间与独立外部队列的验证细节。"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "可改善罕见病表型辅助诊断的公平性，但尚未证明改变临床诊断决策或时间。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "直接量化了族裔偏倚并显示可通过数据多样化纠正，属于对既往以欧洲人群为主的AI表型工具的重要增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "需临床采集标准化正面照并接入GMDB参考库，适用人群为疑似遗传综合征者；摘要未说明采集条件与监管状态。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "作为辅助线索的获益为潜在诊断效率提升，风险包括表型判定误判与面部数据隐私/族裔敏感性，摘要未报告。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:48:22Z"
+}
+},
+"ceaf7fe510eb": {
+"hash": "be3eb4d40300a68a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "养老护理机构中由初级保健主导的同步视频远程医疗（Cochrane综述方案）",
+"summary_zh": "这是Cochrane干预性综述的研究方案，拟评估初级保健主导的同步视频远程医疗对居住在养老护理机构（RACHs）老年人的获益与危害，对照为不含同步视频的常规照护。次要目标包括按设施地理位置等公平性因素探讨效应差异、总结成本效果证据并描述实施与机制因素。方案未提供任何结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "内容仅为研究方案（protocol），列明目标与计划分析维度，尚无纳入研究、合成结果或结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "Cochrane方案仅说明方法学计划，未产出任何可评价的效应估计，按证据价值锚点属于信息不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚未产出结果或综合证据，不能视为新增循证证据；仅为后续系统评价的方法学登记。",
+"key_points": [
+"为Cochrane干预性系统评价方案，比较初级保健主导视频远程医疗与不含同步视频的常规照护。",
+"计划评估获益、危害及成本效果，并探讨地理位置等公平性因素与实施机制。",
+"目前无结果，无法判断干预效果。"
+],
+"limitations": [
+"仅为方案，无任何纳入研究数量、效应量或结论。",
+"方案阶段可能调整纳入标准与结局定义，最终证据需待全文完成。",
+"摘要未给出时间表与证据确定性预期。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "方案仅描述目标与计划，未提供可评估的实际方法学执行与纳入研究质量信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无效应急需结果，无法评估对实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "方案本身不构成增量证据，最终增量取决于完成后的综合结果。"
+},
+"applicability": {
+"score": null,
+"reason": "尚无数据判断在养老护理机构中的可推广性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "方案未提供获益或危害数据，无法评估风险-获益平衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:48:22Z"
+}
+},
+"ce6db96ba8dc": {
+"hash": "1eb855fb8173184a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "妊娠期糖尿病或妊娠期糖尿病的普遍筛查与基于危险因素筛查比较（Cochrane系统评价）",
+"summary_zh": "本Cochrane综述针对指南在妊娠期高血糖“普遍筛查 vs 基于危险因素筛查”上的分歧，检索CENTRAL、CDSR、MEDLINE、Embase及试验注册库至2025年12月12日，纳入个体/整群随机试验及同期对照的非随机干预研究，采用一步或两步筛查策略与作者定义的诊断阈值。摘要可见部分仅给出背景、目标、检索方法与纳入标准，未呈现任何合成结果或结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "可见文本为背景、目的、检索与纳入标准，未见纳入研究数量、效应估计或结论，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "虽为方法学严谨的Cochrane更新（含WHO 2013分类后的再评估、检索至2025年），但摘要未提供任何结果数据，按锚点属信息不足；不能依据检索严谨性推断结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "更新时点覆盖WHO 2013分类后的新证据，原则上可能新增综合证据，但所给信息未呈现任何结果，无法确认是否填补既往“证据不足”的空白。",
+"key_points": [
+"比较孕期普遍筛查与基于危险因素筛查的系统评价，检索截至2025年12月12日。",
+"考虑WHO 2013年将妊娠期糖尿病与妊娠期糖尿病区分后的新证据，含随机试验与非随机干预研究。",
+"摘要未报告纳入研究数、效应量或结论。"
+],
+"limitations": [
+"所提供摘要截断于纳入标准，无结果与结论，不能作为实践依据。",
+"筛查策略（一步/两步）、阈值异质性可能导致合并困难，摘要未涉及。",
+"无法据此判断证据确定性（GRADE）或对指南的实际影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "可见检索来源与纳入设计较规范，但缺少偏倚风险评估与合成方法细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果与GRADE评级信息，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未呈现结论，无法判断是否影响筛查策略选择。"
+},
+"incremental_value": {
+"score": null,
+"reason": "虽为更新版综述，但未见合成结果，无法判断相对既往证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群、地区与阈值实施细节，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无效应与危害数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:48:22Z"
 }
 }
 }

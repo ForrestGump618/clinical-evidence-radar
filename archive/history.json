@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T16:40:20Z",
+ "updated_at": "2026-12-29T16:45:34Z",
  "items": {
   "cebdb83d126c": {
    "title": "Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
@@ -196,7 +196,7 @@
   },
   "cef39c835cb2": {
    "title": "Xenon MRI and Progressive ILD",
-   "title_zh": "",
+   "title_zh": "超极化 129Xe MRI 与进展性间质性肺病（ILD）",
    "item_type": "trial",
    "specialty_id": "respiratory",
    "published_at": "2026-12-29T00:00:00Z",
@@ -206,8 +206,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05241275",
-   "evidence_value_score": 56,
-   "clarity_level": "moderate",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cef2a7e3e1b6": {
@@ -244,7 +244,7 @@
   },
   "cee00d75daa5": {
    "title": "Olaparib In Metastatic Breast Cancer",
-   "title_zh": "",
+   "title_zh": "奥拉帕利治疗转移性乳腺癌（伴 DNA 修复相关基因突变）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -254,8 +254,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT03344965",
-   "evidence_value_score": 56,
-   "clarity_level": "moderate",
+   "evidence_value_score": 55,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ced78aa7fdf5": {
@@ -276,7 +276,7 @@
   },
   "ced754b332e8": {
    "title": "Encorafenib Plus Binimetinib for People With BRAF V600 Mutated Relapsed/Refractory HCL",
-   "title_zh": "",
+   "title_zh": "恩考非尼联合比美替尼治疗 BRAF V600 突变复发/难治性毛细胞白血病（HCL）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -286,13 +286,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04324112",
-   "evidence_value_score": 56,
-   "clarity_level": "moderate",
+   "evidence_value_score": 45,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cec2fbe732e1": {
    "title": "A Study of Amivantamab and Lazertinib in People With Non-Small Cell Lung Cancer (NSCLC)",
-   "title_zh": "",
+   "title_zh": "阿米万他单抗联合拉泽替尼治疗 EGFR 突变非小细胞肺癌（NSCLC）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -302,7 +302,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04965090",
-   "evidence_value_score": 56,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -4772,7 +4772,7 @@
   },
   "cec988cee4f9": {
    "title": "Large-scale clinical validation of a large language model-driven embodied intelligence system for autonomous robotic ultrasound.",
-   "title_zh": "",
+   "title_zh": "大语言模型驱动的具身智能系统用于自主机器人超声的大规模临床验证（IS-MAN）",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2026-12-22T00:00:00Z",
@@ -4782,9 +4782,9 @@
    "pmid": "43228893",
    "doi": "10.1038/s41551-026-01856-8",
    "url": "https://europepmc.org/article/MED/43228893",
-   "evidence_value_score": 55,
+   "evidence_value_score": 72,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "cec2c9f793cc": {
    "title": "Ethic and legal management of high fidelity synthetic clinical data",
@@ -5076,7 +5076,7 @@
   },
   "ce72a74319b8": {
    "title": "Lymphoma-selective small molecules disrupt mitochondrial structure by targeting MIMS1.",
-   "title_zh": "",
+   "title_zh": "淋巴瘤选择性小分子通过靶向 MIMS1 破坏线粒体结构",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-12-22T00:00:00Z",
@@ -5086,9 +5086,9 @@
    "pmid": "43228884",
    "doi": "10.1038/s41589-026-02408-6",
    "url": "https://europepmc.org/article/MED/43228884",
-   "evidence_value_score": 55,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce5ff5a098c9": {
    "title": "A Study to Evaluate the Efficacy and Safety of Tulisokibart (MK-7240) in Participants With Moderate to Severe Crohn's Disease (MK-7240-008)",
@@ -7300,7 +7300,7 @@
   },
   "ce3e6dcbd744": {
    "title": "Genetic contributions to differences in prostate cancer risk between Black and White participants in the Multiethnic Cohort.",
-   "title_zh": "",
+   "title_zh": "多民族队列中遗传因素对黑人 vs 白人前列腺癌风险差异的贡献",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-12-21T00:00:00Z",
@@ -7310,13 +7310,13 @@
    "pmid": "43223949",
    "doi": "10.1038/s41467-026-80259-4",
    "url": "https://europepmc.org/article/MED/43223949",
-   "evidence_value_score": 55,
+   "evidence_value_score": 66,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce3dbef6fec5": {
    "title": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.",
-   "title_zh": "",
+   "title_zh": "基于脑损伤与刺激位点推导的言语情景记忆功能障碍网络靶点",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-21T00:00:00Z",
@@ -7326,9 +7326,9 @@
    "pmid": "43223975",
    "doi": "10.1038/s41467-026-80528-2",
    "url": "https://europepmc.org/article/MED/43223975",
-   "evidence_value_score": 55,
+   "evidence_value_score": 60,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce287689d7b3": {
    "title": "Gelated macrophage-nanoparticle conjugate enables cytosolic miRNA delivery and microenvironment remodeling in myocardial ischemia-reperfusion injury",
@@ -8756,7 +8756,7 @@
   },
   "cef8e71ddec7": {
    "title": "Vision transformer based assessment of echocardiographic image suitability improves prediction of outcomes in heart failure.",
-   "title_zh": "",
+   "title_zh": "基于视觉Transformer的超声心动图图像适用性评估可改善心力衰竭结局预测",
    "item_type": "research",
    "specialty_id": "cardiology",
    "published_at": "2026-12-18T00:00:00Z",
@@ -8766,9 +8766,9 @@
    "pmid": "43218590",
    "doi": "10.1038/s41746-026-03703-1",
    "url": "https://europepmc.org/article/MED/43218590",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "cef826149fcc": {
    "title": "SYNSTAR01 — EGFR-targeted ADC SYS6010 shines bright in TKI-pretreated EGFR -mutant NSCLC",
@@ -8916,7 +8916,7 @@
   },
   "ced13cba0f36": {
    "title": "Analysis of next-generation phenotyping performance for rare diseases across global populations in the GestaltMatcher Database.",
-   "title_zh": "",
+   "title_zh": "GestaltMatcher数据库中罕见病下一代表型分析在全球人群中的性能分析",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-18T00:00:00Z",
@@ -8926,9 +8926,9 @@
    "pmid": "43212348",
    "doi": "10.1038/s41588-026-02868-5",
    "url": "https://europepmc.org/article/MED/43212348",
-   "evidence_value_score": 55,
+   "evidence_value_score": 62,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "cec22e70d57e": {
    "title": "A randomised, multi-center, double-blind, sham-controlled, parallel-group, phase III clinical study to evaluate the efficacy and safety of intrathecally administered rugonersen in pediatric and adult participants with Angelman syndrome.",
@@ -8996,7 +8996,7 @@
   },
   "ceaf7fe510eb": {
    "title": "Primary care-led synchronous video telehealth in residential aged care homes.",
-   "title_zh": "",
+   "title_zh": "养老护理机构中由初级保健主导的同步视频远程医疗（Cochrane综述方案）",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2026-12-18T00:00:00Z",
@@ -9006,9 +9006,9 @@
    "pmid": "43209191",
    "doi": "10.1002/14651858.cd016422",
    "url": "https://europepmc.org/article/MED/43209191",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ceab8fbe6197": {
    "title": "Study of Durvalumab Given With Chemotherapy, Durvalumab in Combination With Tremelimumab Given With Chemotherapy, or Chemotherapy in Patients With Unresectable Urothelial Cancer",
@@ -9316,7 +9316,7 @@
   },
   "ce6db96ba8dc": {
    "title": "Universal versus risk factor-based screening for the diagnosis of gestational diabetes or diabetes in pregnancy.",
-   "title_zh": "",
+   "title_zh": "妊娠期糖尿病或妊娠期糖尿病的普遍筛查与基于危险因素筛查比较（Cochrane系统评价）",
    "item_type": "research",
    "specialty_id": "obgyn",
    "published_at": "2026-12-18T00:00:00Z",
@@ -9326,8 +9326,8 @@
    "pmid": "43209158",
    "doi": "10.1002/14651858.cd016294",
    "url": "https://europepmc.org/article/MED/43209158",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce6d76759495": {
