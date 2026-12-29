@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T19:30:32Z",
+"updated_at": "2026-12-29T19:40:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -61847,6 +61847,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T19:30:32Z"
+}
+},
+"ce415bb01dbc": {
+"hash": "420219f0e8f6d706",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ORGANIZE：众议院筹款委员会调查提示器官捐献腐败问题，患者与举报人更接近获得追责",
+"summary_zh": "该条目为PR Newswire Health发布的产业/倡导类新闻稿，报道美国众议院筹款委员会（Ways & Means Committee）就器官捐献领域腐败与安全问题展开调查，并呼吁政府启动“器官捐献腐败与安全特别工作组”、加快更换不合格的器官获取承包商。内容为政策与监管倡导议题，摘要被截断，不含任何临床试验设计、样本量或患者结局数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有新闻稿导语，摘要被截断（'released the...'），缺乏调查发现的具体内容、证据来源与结论，无法判断所主张问题的证据强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属倡导团体立场声明与政策呼吁，非同行评议研究，无对照、无样本、无结局指标，不构成临床循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅转述国会委员会调查进展与组织诉求，未提供新的临床研究数据或系统评价，相对于既有器官捐献监管证据无增量。",
+"key_points": [
+"众议院筹款委员会发布与器官捐献腐败相关的调查信息，ORGANIZE呼吁成立特别工作组并更换器官获取承包商。",
+"内容为政策倡导与监管问责，不含临床疗效或安全性数据。",
+"摘要不完整，缺少调查结论与证据细节。"
+],
+"limitations": [
+"产业/倡导类二手线索，非同行评议原始研究，不包含方法学与结局数据。",
+"摘要被截断，调查发现与证据基础无法核实。",
+"监管与政策动态不能用于推论器官移植临床疗效或安全性比较。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿未描述任何研究设计、数据来源或分析方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无研究结果或可核查证据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告患者结局或临床实践指标，对临床实践的直接影响未知。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "仅报道政策调查进展与倡导诉求，未新增临床或方法学证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及具体人群、干预或结局，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与获益/风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T19:40:29Z"
 }
 }
 }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T19:30:21Z",
+ "updated_at": "2026-12-29T19:40:18Z",
  "items": {
+  "ce415bb01dbc": {
+   "title": "ORGANIZE: Ways & Means Investigation Suggests Organ Donation Corruption, Bringing Patients and Whistleblowers Closer to Justice",
+   "title_zh": "ORGANIZE：众议院筹款委员会调查提示器官捐献腐败问题，患者与举报人更接近获得追责",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-29T19:37:00Z",
+   "first_seen_at": "2026-12-29T19:40:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/organize-ways--means-investigation-suggests-organ-donation-corruption-bringing-patients-and-whistleblowers-closer-to-justice-302976050.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce3f929b8c0a": {
    "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
    "title_zh": "Moderna在与Roivant、Arbutus的专利诉讼上诉中胜诉",
