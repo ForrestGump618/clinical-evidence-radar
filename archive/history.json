@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T12:10:20Z",
+ "updated_at": "2026-12-29T13:10:18Z",
  "items": {
+  "ce9bfd27d775": {
+   "title": "The Human Cost of Specialty Drugs: SHARx Highlights One Family's Fight for Access",
+   "title_zh": "专科药物的人类代价：SHARx 聚焦一个家庭争取用药可及的历程",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-29T13:06:00Z",
+   "first_seen_at": "2026-12-29T13:10:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/the-human-cost-of-specialty-drugs-sharx-highlights-one-familys-fight-for-access-302975760.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce3325314da3": {
    "title": "Vector Science & Therapeutics Announces FDA 510(k) Submission for VectorMist™ Atomization Catheter",
    "title_zh": "Vector Science & Therapeutics 宣布就 VectorMist™ 雾化导管提交 FDA 510(k) 申请",

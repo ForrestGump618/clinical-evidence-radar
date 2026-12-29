@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T12:10:40Z",
+"updated_at": "2026-12-29T13:10:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -51017,6 +51017,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T12:10:40Z"
+}
+},
+"ce9bfd27d775": {
+"hash": "92dfb25b0fa4876a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "专科药物的人类代价：SHARx 聚焦一个家庭争取用药可及的历程",
+"summary_zh": "这是一篇 PR Newswire 健康频道的企业/机构新闻稿，标题显示其内容为 SHARx 讲述一个家庭争取专科药物可及的个案故事。摘要字段仅有“PRNewswire”，未提供研究设计、样本、结果数据或可核实的政策/临床干预细节。该条目属于倡导性叙事与二手资讯，不构成新增循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与来源信息，摘要为空的公关标签；无法确认报道的具体主张、数据来源或结论，故无法判断明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "新闻稿形式的个案叙事，无研究设计、样本量、对照或结局指标，无法评估方法学质量与疗效/安全性结论，循证价值极低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "个案可及性叙事与机构宣传不提供可比较的临床结局或系统性数据，未相对于既有标准治疗或既往证据新增循证证据。",
+"key_points": [
+"来源为 PR Newswire 健康频道新闻稿，主题是专科药物可及性与单个家庭经历。",
+"未包含可评估的研究方法、人群、干预或结局数据。",
+"属于政策倡导/患者叙事线索，不能作为疗效或用药决策依据。"
+],
+"limitations": [
+"摘要字段缺失实质内容，仅有发稿平台标识，信息不可核查。",
+"单一家庭个案无法外推至总体人群，且存在选择性叙述偏倚。",
+"公关新闻稿未经同行评议，也可能代表发布方立场。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性稿件，无研究设计、样本或统计方法可供评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据或可核实证据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供临床结局或实践路径信息，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "个案倡导叙事，相较于既有可及性/政策证据无新增增量信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明疾病、药物、地区支付体系或人群特征，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未涉及疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T13:10:32Z"
 }
 }
 }
