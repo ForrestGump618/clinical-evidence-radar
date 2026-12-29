@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T18:03:02Z",
+"updated_at": "2026-12-29T18:12:09Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -60252,6 +60252,611 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T18:03:02Z"
+}
+},
+"ce8f501e23da": {
+"hash": "c17bb4a8722495db",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "器官捐献公正性：Ways & Means 委员会报告指控腐败并支持 HHS 成立器官捐献腐败与安全工作组",
+"summary_zh": "这是一则企业/机构新闻稿（PR Newswire·Health），转述美国众议院 Ways & Means 委员会历时两年的调查结论，指称存在患者照护不安全、不当经济激励及外国人插队等问题，并支持 HHS 设立器官捐献腐败与安全工作组。全文为政策与监管动态报道，未提供任何研究设计、样本量或临床结局数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "新闻稿仅转述委员会调查结论与政策倡议，未呈现调查方法、数据来源或可核查结果；无法据此判断具体临床或制度干预的效果与推荐强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属二手政策/监管新闻线索，非同行评议研究或系统综述，不含疗效、安全性或比较效果数据，不能作为临床实践或指南的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为对既有调查报告与监管动态的转述，未提供原始数据或新的临床研究证据；监管/立法动态不能用于推论干预有效性或安全性。",
+"key_points": [
+"属新闻稿类二手线索，需区分机构指控、监管动作与原始研究数据",
+"未报告调查设计、样本、量化结局或统计结果",
+"可影响器官移植政策讨论，但不构成临床疗效或安全性证据"
+],
+"limitations": [
+"无研究设计、样本量、结局指标与统计信息",
+"信息来源为利益相关方新闻稿，存在叙述性偏倚可能",
+"监管/政策动态不能等同于疗效或安全性证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无方法学内容可供评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何可核查数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告患者结局数据，无法评估对临床实践的影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "仅政策与监管动态，未见相对于既往证据的增量信息"
+},
+"applicability": {
+"score": null,
+"reason": "未界定适用人群或医疗场景，无法判断适用性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:10:44Z"
+}
+},
+"cec93df151a3": {
+"hash": "d4c7f9520fd0e4d6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "社会经济地位与中老年人跌倒：采用生命历程视角的系统综述",
+"summary_zh": "该系统综述系统检索并筛选出 125 项观察性研究，因异质性大而采用叙述性综合。其中 14 项以社会经济地位（SEP）与跌倒关系为主要目的的研究，以及 9 项含相关校正模型的研究，大多显示较高 SEP 与较低跌倒风险相关，但部分模型经校正后结果不一致且常缺乏统计学显著性；其余 102 项仅含未校正结果，50%–100% 的结果显示低 SEP 组跌倒风险/发生率更高。仅 4 项研究测量了研究期之前的生命历程 SEP 指标。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究问题、检索与综合方法、纳入研究数量及主要方向（低 SEP 跌倒风险更高）描述清楚，但经校正结果不一致，且多数证据为未校正结果，方向性结论明确而效应量不明确。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "系统检索并纳入 125 项观察性研究，对既有文献有整合价值，但采用叙述性综合、无法合并效应量，且绝大多数研究仅报告未校正结果，异质性与混杂控制不足限制了证据强度；证据属观察性且提示健康不公平，可为公共卫生资源配置提供依据，但不足以直接改变临床指南推荐。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "对 SEP 与跌倒关系进行了系统的叙述性整合，并明确了生命历程 SEP 证据的空白，属于对既有分散观察性证据的新整合；但由于原研究多为未校正分析，增量以“证据整合与差距界定”为主，而非新的因果证据。",
+"key_points": [
+"125 项观察性研究纳入，异质性大故仅做叙述性综合",
+"多数结果提示低 SEP 人群跌倒风险/发生率更高，但校正后结果不一致",
+"仅有 4 项研究纳入研究期之前的生命历程 SEP 指标，为明确证据空白"
+],
+"limitations": [
+"仅叙述性综合，未合并效应量，无法给出一致的量化关联强度",
+"102 项研究仅提供未校正结果，混杂控制不足",
+"原研究多为观察性、异质性高，存在残留混杂与测量差异"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "系统检索与纳入流程规范、样本量（125 项研究）较大，但因异质性仅行叙述性综合，未报告偏倚风险评估细节，多数原研究为未校正分析"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "观察性证据为主，校正结果混合且常无统计学显著性，不能支持因果推断"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "提示跌倒负担在低 SEP 人群中更为集中，可为公共卫生与筛查资源配置提供参考，但对个体化临床干预选择的直接影响有限"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "整合了分散的观察性证据并明确生命历程 SEP 的证据空白，属增量性整合而非原创性因果证据"
+},
+"applicability": {
+"score": 62.0,
+"reason": "覆盖中老年人及多种 SEP 指标，适用于人群健康与跌倒预防政策讨论，但具体场景下的适用性受原研究人群异质性限制"
+},
+"benefit_risk": {
+"score": null,
+"reason": "本综述不评估具体干预措施，获益风险无法判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:10:44Z"
+}
+},
+"ce04606a9e73": {
+"hash": "8dbff0a7a377a756",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "膳食质量与设备测量身体活动与中年认知功能的前瞻性关联：1970 英国队列研究证据",
+"summary_zh": "基于 1970 英国出生队列的 n=3028 名参与者，在 46 岁时用 activPAL 加速度计测量身体活动 1 周，并用 Oxford WebQ 膳食问卷计算地中海饮食评分（PyrMDS），评估其与 46 岁和 51 岁认知功能的关系。在相互校正并调整协变量后的模型（51 岁）中，只有膳食质量与整体认知 z 分相关（每增加 1 分 β=0.045，95% CI 0.025–0.065），而 MVPA 的关联不再具有统计学显著性（每小时 β=0.228，95% CI −0.026–0.481）；联合分析未见交互作用。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究设计、样本、暴露测量方式和效应估计及置信区间均清晰报告，结论表述也较明确；但个体观察性队列的效应量偏小、以标准化 z 分为结局，且仅基于现有摘要信息，无法全面判断稳健性。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 56,
+"evidence_value_reason_zh": "前瞻性队列、客观加速度计测量身体活动与经过验证的膳食问卷、两个时点认知测评增强了可信度，n≈3000 且估计精度可接受；但属单一人群观察性研究，存在残留混杂，效应量小，且对既往“身体活动有益认知”的证据构成不一致的观察性信息，不足以改变指南或临床推荐，仅提供增量性流行病学证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了中年期设备测量身体活动与膳食质量的联合及交互分析，其中身体活动的关联在相互校正后不再显著，与既往部分证据不一致，属新的观察性增量数据；但非干预性设计，不能升级为实践改变的证据。",
+"key_points": [
+"前瞻性队列 n=3028，客观测量身体活动，双时点（46/51 岁）认知测评",
+"相互校正后仅膳食质量与 51 岁整体认知 z 分呈正相关（β=0.045/分）",
+"身体活动关联置信区间跨零，且未观察到膳食与身体活动的交互作用"
+],
+"limitations": [
+"观察性设计，存在残留混杂与反向因果可能",
+"仅单一英国出生队列，限制推广到其他人群",
+"摘要未报告失访率、暴露持续性及效应量的临床意义；未提供完整全文信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "前瞻性设计、客观加速度计测量、标准化认知测验与双时点评估为优点；但失访、测量时机与长期暴露稳定性未在摘要中说明"
+},
+"certainty_of_evidence": {
+"score": 48.0,
+"reason": "单一人群观察性研究、校正后关联较弱且置信区间宽（身体活动项跨零），不能支持因果结论"
+},
+"clinical_impact": {
+"score": 52.0,
+"reason": "支持中年期膳食质量与认知健康的可能关联，但效应量小且为关联性研究，对具体临床或膳食处方建议的影响有限"
+},
+"incremental_value": {
+"score": 52.0,
+"reason": "补充了设备测量身体活动与膳食的相互校正及联合分析数据，并提示身体活动关联在校正后不再显著，属增量性但方向性有待验证"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群为 1970 年出生的英国队列，年龄 46–51 岁；结论外推至其他人群与年龄段需谨慎"
+},
+"benefit_risk": {
+"score": null,
+"reason": "观察性暴露研究，未评估干预的获益与风险，无法判断"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:10:44Z"
+}
+},
+"cecf2ed78fcf": {
+"hash": "2e4cf1c55334be56",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Anitocabtagene autoleucel 治疗复发或难治性多发性骨髓瘤",
+"summary_zh": "该条目为《新英格兰医学杂志》的“Ahead of Print”记录，仅提供标题（Anitocabtagene autoleucel in Patients with Relapsed or Refractory Multiple Myeloma），摘要字段无研究设计、样本量或结果信息。在当前信息下无法评估该 CAR-T 疗法在复发/难治性多发性骨髓瘤中的疗效与安全性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与“Ahead of Print”状态，缺少研究设计、样本与结局数据，无法判断结果或推荐明确性，需待全文或摘要公布后再评估。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "材料中无任何研究方法与结果信息，无法区分研究为单臂试验、随机对照还是早期探索；在缺乏设计与数据时不能赋予循证价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "仅知存在一项针对复发/难治多发性骨髓瘤的 anitocabtagene autoleucel 研究，类型与结果未知，无法判断是否相对现有 CAR-T/B 细胞成熟治疗方案带来增量证据。",
+"key_points": [
+"仅为期刊“Ahead of Print”记录，摘要无实质内容",
+"无法判断研究设计、样本量、疗效或安全性数据",
+"需待全文或完整摘要发布后再做证据评价"
+],
+"limitations": [
+"摘要缺失，研究设计与样本量未知",
+"无疗效/安全性结局与统计结果，无法评估获益风险",
+"无法判断是在既往治疗线中的定位及与现有疗法的比较"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本与统计方法信息，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺少疗效/安全性数据，无法判断对复发/难治多发性骨髓瘤治疗实践的影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "研究类型与对照未知，无法判断相对现有治疗的增量价值"
+},
+"applicability": {
+"score": null,
+"reason": "未报告入组标准与患者特征，适用人群无法判断"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:10:44Z"
+}
+},
+"ce11a95880e7": {
+"hash": "7fc68751fe1fdef6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "过氧化物酶体功能障碍破坏人视网膜色素上皮对光感受器外节的代谢（PEX1−/−、PEX6−/− iRPE 模型）",
+"summary_zh": "Mouzaaber等建立PEX1或PEX6敲除的人iPSC来源视网膜色素上皮（iRPE）模型，用于研究过氧化物酶体病相关视网膜变性机制。在生理相关性光感受器外节（POS）刺激后，敲除细胞出现脂滴累积、跨上皮电阻下降、视紫红质清除受损，并伴溶酶体功能障碍。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出模型构建方式、刺激条件与三类表型结果，方向一致，但未给出效应量、样本量与统计学信息。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属于体外机制性研究，可支持病理机制假设并为过氧化物酶体病提供疾病模型，但无在体或临床终点，无法直接转化为诊疗推荐。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在患者来源遗传背景的iPSC-RPE模型中新增了POS代谢负荷下溶酶体−过氧化物酶体交互障碍的机制证据；但属于基础机制增量，而非临床证据。",
+"key_points": [
+"PEX1/PEX6缺失iRPE在POS刺激后出现脂滴累积与视紫红质清除障碍",
+"跨上皮电阻下降提示上皮屏障功能受损",
+"表型与溶酶体功能障碍同时出现，提示过氧化物酶体−溶酶体轴参与视网膜变性"
+],
+"limitations": [
+"仅依据摘要，缺少样本量、重复数、统计方法与效应值",
+"体外iPSC-RPE模型，缺少在体验证与组织病理对照",
+"未涉及任何干预或临床终点，不能外推为治疗策略"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "iPSC来源RPE结合基因敲除与生理相关性POS负荷设计合理，但摘要未报告样本量、对照设置细节与统计方法。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "体外机制结果可信度中等，向人体在体病理的推断存在较大不确定性。"
+},
+"clinical_impact": {
+"score": 18.0,
+"reason": "无临床干预、无患者终点，短期不影响诊疗实践。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为过氧化物酶体病视网膜变性提供了新的患者遗传背景模型与机制线索。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用对象限于PEX1/PEX6相关过氧化物酶体病机制研究，与常见年龄相关性黄斑变性人群不直接对应。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究不含治疗性干预，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:11:56Z"
+}
+},
+"ce32b6c6ef67": {
+"hash": "0f928a6092e08b42",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Risovalisib治疗PIK3CA突变复发或持续性卵巢透明细胞癌：单臂多中心2期试验",
+"summary_zh": "《柳叶刀·肿瘤学》发表risovalisib用于PIK3CA突变复发/持续性卵巢透明细胞癌的单臂多中心2期试验。可见摘要仅陈述结果支持其作为潜在新治疗选择，并建议探索联合方案以提高疗效。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究方向与结论表述明确，但输入可见摘要未提供样本量、客观缓解率、缓解持续时间、无进展生存等关键数值，结果强度无法核实。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "罕见致死瘤种中的单臂2期数据可填补未满足需求并支持后续确证性研究，但因无对照、摘要缺效应量，尚不足以改变标准实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对PIK3CA突变卵巢透明细胞癌这一缺乏靶向选择的罕见亚型，新增了靶向PI3K通路的初步临床证据；因单臂设计需后续对照/确证性研究。",
+"key_points": [
+"单臂、多中心2期，人群为PIK3CA突变复发或持续性卵巢透明细胞癌",
+"作者认为结果支持其作为潜在新治疗选择",
+"提示联合用药策略值得进一步探索"
+],
+"limitations": [
+"可见摘要缺失疗效数值、样本量、随访时长与安全性数据",
+"单臂设计无随机对照，易受选择偏倚与自然病程影响",
+"并非注册批准或指南推荐，仅为研究性证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 52.0,
+"reason": "多中心2期设计在该罕见瘤种中可行，但单臂无对照，摘要未给出样本量与统计细节。"
+},
+"certainty_of_evidence": {
+"score": 42.0,
+"reason": "缺乏对照与可见效应值，结论确定性有限，需确证性研究。"
+},
+"clinical_impact": {
+"score": 58.0,
+"reason": "复发/持续性卵巢透明细胞癌预后差、治疗选择少，如有活性可能影响后线决策。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "该分子亚型此前缺乏靶向药物证据，属相对空白领域的新数据。"
+},
+"applicability": {
+"score": 52.0,
+"reason": "适用人群严格限定于PIK3CA突变且复发/持续性疾病，需可靠分子检测支持。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "可见摘要未提供安全性/耐受性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:11:56Z"
+}
+},
+"ced96661490c": {
+"hash": "a2f6c2e695dc3ae4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "乳腺癌中抗血管生成与免疫检查点共靶向（评论）",
+"summary_zh": "该文为《柳叶刀·肿瘤学》评论文章，回顾转移性三阴性乳腺癌中PD-1抑制剂联合化疗在PD-L1阳性人群的总生存获益，以及贝伐珠单抗主要改善无进展生存而未转化为总生存获益的既有证据。文章属于观点性评述，未报告新的试验数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "对既有证据的描述清晰（帕博利珠单抗联合化疗在PD-L1阳性人群改善OS；贝伐珠单抗主要改善PFS），但未给出明确的联合治疗推荐或新结果。",
+"evidence_value_level": "low",
+"evidence_value_score": 26,
+"evidence_value_reason_zh": "评论/观点类文章，无原始数据与系统检索方法，仅能作为背景与假设线索，不能作为疗效或指南依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为对已发表检查点抑制剂与抗血管生成治疗证据的转述与评论，未提供新增试验数据。",
+"key_points": [
+"PD-L1阳性转移性三阴性乳腺癌中PD-1抑制剂联合一线化疗显示OS获益",
+"贝伐珠单抗在转移性乳腺癌主要改善PFS，未转化为OS获益",
+"共靶向血管生成与免疫检查点的合理性仍属待验证假设"
+],
+"limitations": [
+"评论文体，无研究设计、样本量与效应量可评估",
+"未系统检索与定量合并，存在选择性引述可能",
+"不能作为处方或指南推荐依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "评论文章无原始研究方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "观点基于既有试验的叙述性回顾，未提供新的可验证数据。"
+},
+"clinical_impact": {
+"score": 24.0,
+"reason": "未提出可直接改变实践的具体策略或推荐。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "未新增试验证据，仅提供机制与思路层面的讨论。"
+},
+"applicability": {
+"score": 38.0,
+"reason": "讨论对象为转移性三阴性乳腺癌（尤其PD-L1阳性），适用范围有限且无治疗细节。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "提及两类药物获益差异，但未系统评估联合治疗的毒性叠加与获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:11:56Z"
+}
+},
+"ce18978064b6": {
+"hash": "1121d7e7fdf3f5f0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
+"summary_zh": "该文为Cell Metabolism作者对读者来信的回复，讨论空腹血浆GLP-1是否反映L细胞数量、分化或内源性肠促胰素功能。作者同意空腹GLP-1不能作为总肠道L细胞数量或内源性GLP-1功能的定量替代指标。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "为学术通信/作者回复，未报告新数据或量化结果，仅就可解释性作出定性澄清，难以形成明确结果陈述。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "通信类文本，无研究设计、样本或效应量，仅澄清测量学解释边界，不构成可引用的疗效或诊断证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为对既有研究解读的回应与概念澄清，未提供新增实验或临床数据。",
+"key_points": [
+"讨论核心为空腹GLP-1作为L细胞数量/功能替代指标的效度",
+"作者承认空腹GLP-1不是总L细胞数量或内源性GLP-1功能的定量替代",
+"提示循环ALP与GLP-1关系可能在不同人群中存在差异"
+],
+"limitations": [
+"通信/回复体裁，无原始数据与统计结果",
+"不涉及干预或临床结局，无法评估临床效用",
+"无法据此判断原研究的效应大小与稳健性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性通信，无方法学可评估。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅为定性澄清与观点交换，未提供支持性数据。"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "不涉及诊断或治疗决策，仅影响对生物标志物解释的理解。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "属于对既有研究的解读澄清，未新增证据。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "涉及脂肪肝与糖代谢异常的机制/标志物解释，适用范围与可操作结论均有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及治疗性干预，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:11:56Z"
+}
+},
+"cee87268faf8": {
+"hash": "a75a1703e684a98d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "精氨酸重塑eIF4F翻译起始以逆转发热诱导的CAR T细胞功能障碍",
+"summary_zh": "该研究在儿童白血病患者中观察到发热负荷与CAR T细胞应答降低相关，并发现高热通过精氨酸代谢受损影响翻译起始（eIF4F），进而造成CAR T细胞效应功能下降。补充精氨酸可恢复翻译与效应功能，作者提示该策略或可用于体内补充及临床CAR T细胞制备环节。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅提供机制性概述（关联、代谢瓶颈、体外/体内补充与制备环节的潜在获益），没有任何具体效应量、样本量、终点定义或临床结局数据，无法判断临床获益的明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "属于机制发现与转化探索性研究，含患者层面的相关性观察与小规模功能实验，但无随机对照或临床终点，尚不足以支持临床实践改变；摘要信息高度浓缩，方法学细节不可见。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了发热-精氨酸代谢-翻译起始这一新的生物学机制线索，可能为后续干预研究提供假设，但并未新增可用于指导当前CAR T治疗决策的临床证据。",
+"key_points": [
+"发热负荷与儿童白血病患者CAR T细胞应答降低存在关联（观察性、非因果）",
+"高热导致精氨酸代谢受损与eIF4F介导的翻译起始障碍，精氨酸补充可部分恢复效应功能",
+"潜在应用场景包括体内补充与CAR T细胞体外制备，但均属早期探索"
+],
+"limitations": [
+"仅为摘要性描述，缺乏样本量、统计方法与效应量，无法评估内部真实性",
+"机制与体外/动物实验为主，临床获益与安全性未验证",
+"未提供精氨酸补充的剂量、给药方式及对CAR T疗效终点的影响数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "摘要显示为患者相关性观察+机制实验+体内补充验证的混合设计，但无对照设置、盲法、随机化或样本量信息，方法学质量无法核实。"
+},
+"certainty_of_evidence": {
+"score": 28.0,
+"reason": "关联性观察与临床前机制证据，因果链未在人体中通过对照试验验证，确定性低。"
+},
+"clinical_impact": {
+"score": 22.0,
+"reason": "目前不改变CAR T细胞治疗或发热管理的临床路径，仅为潜在干预假设。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "相较既有CAR T代谢与制造优化研究，提出了发热-精氨酸-eIF4F这一较新的机制切入点，属概念增量。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "研究聚焦儿童白血病CAR T人群，成人实体瘤或其他细胞治疗产品的外推性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告精氨酸补充的人体安全性、耐受性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:12:09Z"
+}
+},
+"ce1b462f985f": {
+"hash": "b8102790da6ba6c8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Efzofitimod对比安慰剂治疗肺结节病（EFZO-FIT）：多中心、随机、双盲、安慰剂对照3期试验",
+"summary_zh": "EFZO-FIT是一项多中心随机双盲安慰剂对照3期试验，评估efzofitimod对肺结节病患者糖皮质激素减量的作用。结果显示efzofitimod耐受性良好，但第48周时未较安慰剂降低激素剂量，主要疗效终点为阴性。作者指出，激素减量过程的数据提示许多肺结节病患者的激素剂量可更积极地下调。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出主要疗效结论：第48周激素剂量未优于安慰剂（阴性结果），同时明确安全性为耐受性良好，方向性结论清晰；但具体数值与置信区间未在摘要中呈现。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "针对肺结节病这一长期缺乏高质量3期证据的疾病，提供了随机双盲安慰剂对照的3期确证性数据（包括阴性主要终点），对阻止无效干预的推广、指导临床研究设计和激素减量策略具有实质影响；但摘要未披露效应量与安全性细节，未达改变指南的强度。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "这是efzofitimod在肺结节病的3期确证性随机对照证据，此前多为早期/2期研究；无论阳性或阴性，均新增了关于该药激素节约效应的高级别证据，并提供了激素减量可行性的对照数据。",
+"key_points": [
+"3期、多中心、随机双盲安慰剂对照设计，主要终点为第48周激素减量",
+"efzofitimod耐受性良好，但未较安慰剂降低激素剂量，主要疗效终点未达成",
+"试验过程中的激素减量数据提示部分患者可更积极地减少口服糖皮质激素"
+],
+"limitations": [
+"摘要未提供样本量、主要终点的效应量与置信区间、患者基线特征",
+"安全性信息仅表述为“耐受性良好”，缺乏不良事件频率与严重不良事件数据",
+"“激素可更积极减量”的提示源自试验操作过程，非预设对照分析，需谨慎解读以免过度外推"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "多中心随机双盲安慰剂对照3期设计是该领域高质量证据来源，但摘要未呈现随机化方法、盲法执行、失访与统计分析细节，无法确认全部质量维度。"
+},
+"certainty_of_evidence": {
+"score": 78.0,
+"reason": "3期RCT提供了较高确定性，但摘要缺乏效应估计与区间，精确度与无统计学显著性还是等效性判定无法核实。"
+},
+"clinical_impact": {
+"score": 76.0,
+"reason": "阴性结果可避免无效药物在肺结节病中的推广，同时激素减量观察可能促使临床更积极评估激素下调策略。"
+},
+"incremental_value": {
+"score": 75.0,
+"reason": "为该适应证补上了3期随机对照证据空缺，属实质性增量，但并非阳性疗效突破。"
+},
+"applicability": {
+"score": 68.0,
+"reason": "肺结节病人群与临床实际用药场景相符，但受试者基线激素剂量与病程分布未知，外推需结合全文。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "摘要报告耐受性良好且无疗效获益，初步提示风险可控但无获益；缺乏具体不良事件数据使获益风险判断受限。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:12:09Z"
+}
+},
+"ce36b4ce2651": {
+"hash": "1882dfb134506b01",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "气候变化背景下的间质性肺疾病：新出现的风险与改善诊疗的机遇",
+"summary_zh": "该文为Personal View述评，综合评估气候变化对间质性肺病（ILD）患者既有的、新出现的及推测性的健康影响，指出该人群因高龄、肺功能受损及对吸入性暴露敏感而尤为脆弱。作者提出空气污染等已知风险可能因气候变化加剧，而极端高温、病毒感染、室内水侵入、花粉、自然灾害与荒漠化等可能构成新的威胁。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "属观点性综述，罗列了已确立、新兴与推测性的风险，但未提供可操作的具体推荐等级、阈值或干预措施，结论以“可能存在新威胁”为主，明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "Personal View属叙述性观点文章，非系统评价或原始研究，未提供检索策略、证据分级或量化效应；仅对已有环境暴露风险进行整合并提出假设，循证价值低于系统综述与指南；其价值主要在于提出问题与研究方向。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章整合的是既有证据与推测性风险，未报告新的原始数据或对照研究结果，属于观点与框架性讨论，不构成新增的循证医学证据。",
+"key_points": [
+"ILD患者因高龄、肺功能下降与吸入暴露敏感性而成为气候相关健康风险的高脆弱人群",
+"空气污染等已知ILD风险可能随气候变化恶化",
+"极端高温、野火/自然灾害、花粉、室内水侵入、病毒感染与荒漠化被视为潜在新兴暴露，但证据多为推测性"
+],
+"limitations": [
+"Personal View体裁，无系统检索与证据分级，存在选择性引用与作者观点偏倚风险",
+"摘要未提供任何效应量、人群数据或干预评估结果",
+"所提干预机遇尚未经过实施性研究或临床试验验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "为叙述性观点文章，未采用系统评价方法，无预设检索、偏倚评估或证据分级，方法学强度低。"
+},
+"certainty_of_evidence": {
+"score": 22.0,
+"reason": "多数关联为推测性（postulated）或间接推断，缺乏对ILD结局的量化研究支持。"
+},
+"clinical_impact": {
+"score": 28.0,
+"reason": "可用于提升临床医生对气候相关暴露的认知与患者教育，但不提供具体可执行的诊疗变更。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "在ILD领域系统梳理气候暴露框架具有一定概念价值，但相较已有空气污染与ILD证据的增量有限。"
+},
+"applicability": {
+"score": 42.0,
+"reason": "议题涉及全体ILD人群，普适性较好，但缺乏按地区、气候带与暴露水平的细化适用信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "文中未提出具体干预，缺乏可评估的获益-风险数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:12:09Z"
 }
 }
 }
