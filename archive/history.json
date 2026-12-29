@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T14:30:17Z",
+ "updated_at": "2026-12-29T14:40:18Z",
  "items": {
   "ce88582481ab": {
    "title": "Beyond Gastric Cancer: Signet's SIGX1094, First Clinical Candidate from Its Organoid+AI Collaboration with XtalPi, Shows Early Ovarian Cancer Activity as Lung Cancer Combination Trial Gains Phase 2/3 Clearance",
@@ -164,7 +164,7 @@
   },
   "cef458bc5cf3": {
    "title": "A Study to Learn About Berobenatide Given Once Weekly in Adults With Knee Osteoarthritis and Overweight or Obesity With or Without Type 2 Diabetes (VESPER-OA 2)",
-   "title_zh": "",
+   "title_zh": "Berobenatide（PF-08653944）每周一次治疗伴超重/肥胖（合并或不合并2型糖尿病）成人膝骨关节炎的III期研究（VESPER-OA 2）",
    "item_type": "trial",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -174,7 +174,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07915609",
-   "evidence_value_score": 35,
+   "evidence_value_score": 18,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
@@ -196,7 +196,7 @@
   },
   "cef2a7e3e1b6": {
    "title": "A Study of Sunvozertinib (DZD9008) Versus Platinum-Based Doublet Chemotherapy in Local Advanced or Metastatic Non-small Cell Lung Cancer (WU-KONG28)",
-   "title_zh": "",
+   "title_zh": "Sunvozertinib（DZD9008）对比含铂双药化疗治疗局部晚期或转移性NSCLC的III期研究（WU-KONG28）",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -206,13 +206,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05668988",
-   "evidence_value_score": 35,
+   "evidence_value_score": 22,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cee84c976562": {
    "title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer",
-   "title_zh": "",
+   "title_zh": "MK-3475（Pembrolizumab，帕博利珠单抗）作为三阴性乳腺癌辅助治疗的III期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -222,8 +222,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT02954874",
-   "evidence_value_score": 35,
-   "clarity_level": "pending",
+   "evidence_value_score": 14,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cee00d75daa5": {
@@ -244,7 +244,7 @@
   },
   "ced78aa7fdf5": {
    "title": "Nivolumab After Surgery and Chemotherapy in Treating Patients With Stage IB-IIIA Non-small Cell Lung Cancer (An ALCHEMIST Treatment Trial)",
-   "title_zh": "",
+   "title_zh": "Nivolumab（纳武利尤单抗）用于术后化疗后IB–IIIA期非小细胞肺癌的ALCHEMIST治疗研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -254,7 +254,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT02595944",
-   "evidence_value_score": 35,
+   "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },

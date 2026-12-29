@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T14:32:40Z",
+"updated_at": "2026-12-29T14:42:04Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -51952,6 +51952,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T14:32:40Z"
+}
+},
+"cef458bc5cf3": {
+"hash": "07a436c587a07633",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Berobenatide（PF-08653944）每周一次治疗伴超重/肥胖（合并或不合并2型糖尿病）成人膝骨关节炎的III期研究（VESPER-OA 2）",
+"summary_zh": "辉瑞登记的一项III期、随机、安慰剂对照研究，计划纳入756例伴超重或肥胖（有无2型糖尿病均可）的膝骨关节炎成人，疗程52周。研究拟比较berobenatide与安慰剂对膝关节疼痛、躯体功能和体重的影响，并评估安全性。该研究目前处于招募期，尚无结果公布。",
+"clarity_level": "pending",
+"clarity_reason_zh": "只有注册信息；状态为招募中，尚无结果，主要终点指标在登记信息中也未单独列出，无法判断疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "尚无任何结果数据，注册信息本身不构成疗效或安全性证据；仅提示未来可能产出关于GLP-1类或相关代谢药物改善膝骨关节炎症状的高等级证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "研究尚未读出结果，目前不新增循证证据；若未来52周数据证实减重并缓解膝骨关节炎疼痛，可能补充代谢干预治疗骨关节炎的证据链。",
+"key_points": [
+"III期、安慰剂对照，计划入组756例，疗程52周",
+"同时评估膝痛、躯体功能、体重与安全性",
+"当前无结果，仅为注册信息"
+],
+"limitations": [
+"仅有ClinicalTrials.gov注册信息，无结果发布",
+"登记摘要未明确列出主要终点、随机化与盲法细节",
+"药物作用机制与既往同类药物数据未在材料中提供，不能推及类效应"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "III期、对照、大样本（756例）且疗程52周，但登记摘要未说明随机化与盲法细节，也无方案或统计分析计划信息。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无疗效/安全性结果，对膝骨关节炎临床实践的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "需待结果读出后方能与现有减重/镇痛治疗证据比较，目前增量价值未知。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "膝骨关节炎合并超重/肥胖人群常见，若结果阳性适用面广；但排除标准与人群代表性未在登记信息中说明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺乏安全性与不良事件数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:42:04Z"
+}
+},
+"cef2a7e3e1b6": {
+"hash": "206d5631afe51812",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Sunvozertinib（DZD9008）对比含铂双药化疗治疗局部晚期或转移性NSCLC的III期研究（WU-KONG28）",
+"summary_zh": "迪哲医药登记的III期、开放标签、随机、多中心研究，纳入324例EGFR 20号外显子插入突变（Exon20ins）、初治的局部晚期或转移性NSCLC患者，1:1随机分配至sunvozertinib或培美曲塞＋卡铂双药化疗，按基线脑转移分层。主要终点为BICR按RECIST 1.1评估的PFS。研究处于在研未招募状态，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "设计和主要终点明确，但结果尚未公布，无法得出疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "尚未公开结果，注册信息本身不能提供疗效证据；但该III期头对头设计针对EGFR Exon20ins这一难治突变且以BICR-PFS为主要终点，若读出阳性可能具有较高的证据价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前不新增证据；未来若证明同类药物优于含铂化疗，可能填补Exon20ins一线治疗的随机对照证据空缺，并改变该突变人群治疗方案。",
+"key_points": [
+"针对EGFR Exon20ins、初治晚期NSCLC的III期随机研究",
+"主要终点为BICR评估的PFS，按脑转移状态分层",
+"开放标签设计，当前无结果"
+],
+"limitations": [
+"仅有注册信息，无结果或独立数据",
+"开放标签设计可能影响部分非中心评估终点的偏倚控制",
+"安全性数据、对照组剂量与方案细节未在材料中呈现"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "随机、多中心、1:1对照、BICR评估主要终点、分层设计较规范，但为开放标签，且缺乏方案与统计细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果公布，无法评估效应量与证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "结果未读出，对Exon20ins一线治疗实践的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "需与现有Exon20ins治疗（如其他靶向药物或化疗）的证据比较，目前未知。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "目标人群为携带EGFR Exon20ins的初治晚期NSCLC，人群较精准但占比有限；生物标志物检测可及性会影响推广。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺乏疗效与不良事件数据，获益风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:42:04Z"
+}
+},
+"cee84c976562": {
+"hash": "2b61036bff18b999",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MK-3475（Pembrolizumab，帕博利珠单抗）作为三阴性乳腺癌辅助治疗的III期研究",
+"summary_zh": "美国国家癌症研究所（NCI）登记的随机III期研究，评估帕博利珠单抗用于三阴性乳腺癌患者（含导管原位癌及I–III期浸润性乳腺癌）的辅助治疗，计划入组1195例。登记摘要仅为通用免疫治疗描述，未列出具体终点、用药时长或与何种治疗对照。研究处于在研未招募状态，尚无结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有注册信息且摘要高度笼统，未说明对照设置、主要终点与治疗人群分层，研究要回答的具体临床问题本身都不够清晰，更无法得出结果性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "无结果，且摘要信息过于泛化（未列终点、对照与人群细节），即便作为设计层面的信息价值也有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前不新增证据；三阴性乳腺癌免疫治疗证据主要集中在（新）辅助阶段的其他方案，本研究的增量贡献需待结果读出后才能判断。",
+"key_points": [
+"NCI登记的III期随机研究，计划入组1195例",
+"帕博利珠单抗用于三阴性乳腺癌术后（辅助）治疗",
+"摘要笼统、未列终点，且无结果"
+],
+"limitations": [
+"仅有注册信息，无结果发布",
+"摘要未列主要终点、对照组及分期细则，信息不足",
+"辅助治疗阶段与既有免疫治疗证据的定位差异未在材料中说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "为III期随机大样本研究，但登记摘要未描述随机化、盲法与主要终点，方法学细节不可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "结果未读出，对三阴性乳腺癌辅助治疗决策的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "缺乏结果与对照定义，无法与现有免疫治疗方案比较增量价值。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "入组条件涵盖范围较宽但细节不明，适用人群与分层未说明，可推广性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或免疫相关不良事件数据，获益风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:42:04Z"
+}
+},
+"ced78aa7fdf5": {
+"hash": "7d4541fb7ae3488a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Nivolumab（纳武利尤单抗）用于术后化疗后IB–IIIA期非小细胞肺癌的ALCHEMIST治疗研究",
+"summary_zh": "NCI发起的ALCHEMIST平台III期治疗研究，评估纳武利尤单抗用于IB–IIIA期非小细胞肺癌术后及辅助化疗后的治疗，计划入组903例，对照组为观察。登记摘要仅为通用免疫治疗说明，未列出主要终点或具体用药时长。研究处于在研未招募状态，尚无结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "为注册阶段研究，尚无结果；摘要未列主要终点，只能确认研究问题与人群，无法给出结论性判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "无任何结果数据，注册信息不构成疗效证据；作为大型平台III期研究，若读出结果可能对早期NSCLC术后免疫治疗定位提供重要补充或验证。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "目前不新增证据；术后免疫治疗在早期NSCLC已有其他III期研究支持，本研究的增量在于不同药物与平台设计下的验证以及更早期分期人群，需待结果读出。",
+"key_points": [
+"ALCHEMIST平台下的III期随机研究，入组903例",
+"人群为IB–IIIA期NSCLC术后化疗后，试验组用纳武利尤单抗，对照组观察",
+"摘要未列主要终点，目前无结果"
+],
+"limitations": [
+"仅有注册信息，无结果或独立数据",
+"摘要未说明主要终点（如DFS/OS）与随访计划",
+"平台研究设计与既往术后免疫治疗证据的比较需原始全文，现有材料不足"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 52.0,
+"reason": "III期随机、样本量903例、对照组为观察，设计合理；但登记摘要未描述盲法、终点定义与统计分析细节。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果公布，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "结果未读出，对IB–IIIA期术后辅助免疫治疗实践的影响未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "与既有早期NSCLC术后免疫治疗证据的相对贡献需待结果，目前未知。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "早期NSCLC术后人群适用面较广，但需依赖分期、PD-L1状态等未在材料中说明的条件。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺乏疗效与免疫相关不良事件数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:42:04Z"
 }
 }
 }

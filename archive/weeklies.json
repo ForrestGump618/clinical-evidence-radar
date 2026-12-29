@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T14:30:17Z",
+ "updated_at": "2026-12-29T14:40:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T14:30:17Z",
+   "generated_at": "2026-12-29T14:40:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 95 条；从当前候选池保留的 95 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 95,
@@ -2228,9 +2228,9 @@
    },
    {
     "id": "cef458bc5cf3",
-    "title": "A Study to Learn About Berobenatide Given Once Weekly in Adults With Knee Osteoarthritis and Overweight or Obesity With or Without Type 2 Diabetes (VESPER-OA 2)",
+    "title": "Berobenatide（PF-08653944）每周一次治疗伴超重/肥胖（合并或不合并2型糖尿病）成人膝骨关节炎的III期研究（VESPER-OA 2）",
     "original_title": "A Study to Learn About Berobenatide Given Once Weekly in Adults With Knee Osteoarthritis and Overweight or Obesity With or Without Type 2 Diabetes (VESPER-OA 2)",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "辉瑞登记的一项III期、随机、安慰剂对照研究，计划纳入756例伴超重或肥胖（有无2型糖尿病均可）的膝骨关节炎成人，疗程52周。研究拟比较berobenatide与安慰剂对膝关节疼痛、躯体功能和体重的影响，并评估安全性。该研究目前处于招募期，尚无结果公布。",
     "url": "https://clinicaltrials.gov/study/NCT07915609",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef458bc5cf3",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef458bc5cf3.html",
@@ -2239,8 +2239,8 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 7.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -2262,9 +2262,9 @@
    },
    {
     "id": "cef2a7e3e1b6",
-    "title": "A Study of Sunvozertinib (DZD9008) Versus Platinum-Based Doublet Chemotherapy in Local Advanced or Metastatic Non-small Cell Lung Cancer (WU-KONG28)",
+    "title": "Sunvozertinib（DZD9008）对比含铂双药化疗治疗局部晚期或转移性NSCLC的III期研究（WU-KONG28）",
     "original_title": "A Study of Sunvozertinib (DZD9008) Versus Platinum-Based Doublet Chemotherapy in Local Advanced or Metastatic Non-small Cell Lung Cancer (WU-KONG28)",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "迪哲医药登记的III期、开放标签、随机、多中心研究，纳入324例EGFR 20号外显子插入突变（Exon20ins）、初治的局部晚期或转移性NSCLC患者，1:1随机分配至sunvozertinib或培美曲塞＋卡铂双药化疗，按基线脑转移分层。主要终点为BICR按RECIST 1.1评估的PFS。研究处于在研未招募状态，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT05668988",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef2a7e3e1b6",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef2a7e3e1b6.html",
@@ -2273,15 +2273,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 11.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "cee84c976562",
-    "title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer",
+    "title": "MK-3475（Pembrolizumab，帕博利珠单抗）作为三阴性乳腺癌辅助治疗的III期研究",
     "original_title": "Testing MK-3475 (Pembrolizumab) as Adjuvant Therapy for Triple Receptor-Negative Breast Cancer",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "美国国家癌症研究所（NCI）登记的随机III期研究，评估帕博利珠单抗用于三阴性乳腺癌患者（含导管原位癌及I–III期浸润性乳腺癌）的辅助治疗，计划入组1195例。登记摘要仅为通用免疫治疗描述，未列出具体终点、用药时长或与何种治疗对照。研究处于在研未招募状态，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT02954874",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cee84c976562",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cee84c976562.html",
@@ -2290,8 +2290,8 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 3.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -2313,9 +2313,9 @@
    },
    {
     "id": "ced78aa7fdf5",
-    "title": "Nivolumab After Surgery and Chemotherapy in Treating Patients With Stage IB-IIIA Non-small Cell Lung Cancer (An ALCHEMIST Treatment Trial)",
+    "title": "Nivolumab（纳武利尤单抗）用于术后化疗后IB–IIIA期非小细胞肺癌的ALCHEMIST治疗研究",
     "original_title": "Nivolumab After Surgery and Chemotherapy in Treating Patients With Stage IB-IIIA Non-small Cell Lung Cancer (An ALCHEMIST Treatment Trial)",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "NCI发起的ALCHEMIST平台III期治疗研究，评估纳武利尤单抗用于IB–IIIA期非小细胞肺癌术后及辅助化疗后的治疗，计划入组903例，对照组为观察。登记摘要仅为通用免疫治疗说明，未列出主要终点或具体用药时长。研究处于在研未招募状态，尚无结果。",
     "url": "https://clinicaltrials.gov/study/NCT02595944",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced78aa7fdf5",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced78aa7fdf5.html",
@@ -2324,8 +2324,8 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 9.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
