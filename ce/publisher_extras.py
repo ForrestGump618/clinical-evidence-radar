@@ -143,32 +143,23 @@ def _item_urls(site_url: str, item: dict[str, Any]) -> tuple[str, str]:
     return f"{site_url}#/item/{quote(iid, safe='')}", f"{site_url}items/{quote(_safe_filename(iid), safe='')}.html"
 
 
-def _site_css(site_key: str) -> str:
-    meta = SITE_META[site_key]
-    return f"""
-:root{{--ink:#162135;--muted:#5f6f84;--line:#dfe7f0;--card:#ffffff;--bg:#f4f7fb;--accent:{meta['theme']};--soft:{meta['soft']};}}
-*{{box-sizing:border-box}}html{{-webkit-text-size-adjust:100%;background:var(--bg)}}body{{margin:0;color:var(--ink);background:var(--bg);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px;line-height:1.7;-webkit-font-smoothing:antialiased}}
-a{{color:inherit}}a:hover{{color:var(--accent)}}.wrap{{width:min(100% - 32px,1020px);margin:0 auto}}
-.top{{position:sticky;top:0;z-index:5;background:rgba(250,252,255,.86);backdrop-filter:blur(20px) saturate(170%);-webkit-backdrop-filter:blur(20px) saturate(170%);border-bottom:1px solid rgba(255,255,255,.75);box-shadow:0 1px 0 rgba(15,40,80,.06)}}
-.top .wrap{{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:58px;flex-wrap:wrap;padding:7px 0}}
-.brand{{display:flex;flex-direction:column;line-height:1.25;text-decoration:none}}.brand strong{{font-size:16px;letter-spacing:-.03em}}.brand small{{font-size:10px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}}
-.nav{{display:flex;align-items:center;gap:6px;flex-wrap:wrap}}.nav a{{display:inline-flex;align-items:center;justify-content:center;height:30px;padding:0 11px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.72);color:var(--muted);font-size:12px;text-decoration:none}}.nav a.active{{color:var(--accent);background:var(--soft);border-color:transparent;font-weight:650}}
-.hero{{margin:22px 0 16px;padding:26px 28px;border:1px solid rgba(255,255,255,.85);border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.93),rgba(255,255,255,.76)),var(--bg);box-shadow:0 8px 24px rgba(20,50,90,.06)}}
-.eyebrow{{display:inline-block;font-size:10.5px;letter-spacing:.14em;color:var(--accent);font-weight:750}}.hero h1{{margin:8px 0 4px;font-size:clamp(24px,4vw,36px);line-height:1.22;letter-spacing:-.04em}}.range{{margin:0;color:var(--muted);font-size:12px}}.overview{{margin:14px 0 0;color:#33455d;max-width:760px}}
-.stats{{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:18px}}.stat{{padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:#fff}}.stat b{{display:block;font-size:24px;line-height:1.15;font-variant-numeric:tabular-nums;color:var(--ink)}}.stat small{{display:block;margin-top:3px;font-size:10.5px;color:var(--muted)}}
-.section{{margin:24px 0 0}}.section-head{{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}}.section-title{{font-size:17px;letter-spacing:-.02em;margin:0}}.section-count{{color:var(--muted);font-size:11px}}
-.grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px}}.card{{display:flex;flex-direction:column;padding:16px 17px 14px;border:1px solid var(--line);border-radius:17px;background:#fff;box-shadow:0 2px 10px rgba(20,50,90,.035);min-width:0}}.card:hover{{border-color:color-mix(in srgb,var(--accent) 34%,var(--line))}}
-.card-meta{{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:10.5px;color:var(--muted)}}.pill{{display:inline-flex;align-items:center;justify-content:center;height:22px;padding:0 8px;border-radius:7px;background:var(--soft);color:var(--accent);font-size:10px;font-weight:650;line-height:1}}.pill.score{{background:#f1f5f9;color:#44546a}}
-.card h3{{margin:8px 0 0;font-size:16px;line-height:1.45;letter-spacing:-.015em}}.card h3 a{{text-decoration:none}}.card p{{margin:7px 0 0;color:#516176;font-size:12.5px;line-height:1.65;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}}
-.card-foot{{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:12px;font-size:11px}}.links{{display:flex;gap:10px;flex-wrap:wrap}}.links a{{color:var(--accent);text-decoration:none;font-weight:600}}
-.event{{display:flex;gap:12px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:#fff;margin-top:9px}}.heat{{flex:none;width:64px;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:12px;background:var(--soft);color:var(--accent)}}.heat b{{font-size:20px;line-height:1.1}}.heat small{{font-size:9px;color:var(--muted)}}.event h3{{margin:0;font-size:15px}}.event p{{margin:4px 0 0;color:var(--muted);font-size:11.5px;line-height:1.6}}
-.article{{margin:22px 0 18px;padding:26px 28px;border:1px solid rgba(255,255,255,.85);border-radius:22px;background:#fff;box-shadow:0 8px 24px rgba(20,50,90,.06)}}.article h1{{margin:8px 0 8px;font-size:clamp(24px,4vw,34px);line-height:1.3;letter-spacing:-.03em}}.meta{{display:flex;flex-wrap:wrap;gap:7px 14px;color:var(--muted);font-size:12px}}.article h2{{margin:22px 0 7px;font-size:16px}}.article p{{margin:8px 0;color:#33455d}}.abstract{{white-space:pre-wrap;overflow-wrap:anywhere}}.kv{{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-top:12px}}.kv div{{padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:12px}}.kv small{{display:block;color:var(--muted);font-size:10px;margin-bottom:2px}}
-.dims{{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;margin-top:9px}}.dim{{padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:#fff}}.dim-row{{display:flex;justify-content:space-between;font-size:11.5px;font-weight:650}}.dim p{{margin:4px 0 0;font-size:10.5px;color:var(--muted)}}.dim-bar{{height:4px;border-radius:2px;background:#edf2f7;margin-top:6px;overflow:hidden}}.dim-bar i{{display:block;height:100%;background:var(--accent);border-radius:2px}}
-.footer{{margin:24px 0 34px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:11px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between}}.visit{{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap}}.visit b{{font-variant-numeric:tabular-nums;color:var(--ink)}}.visit-fallback{{opacity:.72}}body:has(#busuanzi_value_site_pv:not(:empty)) .visit-fallback{{display:none}}
-.archive-list{{display:flex;flex-wrap:wrap;gap:7px}}.archive-list a{{display:inline-flex;align-items:center;justify-content:center;height:29px;padding:0 10px;border:1px solid var(--line);border-radius:8px;background:#fff;font-size:11px;text-decoration:none}}.archive-list a.active{{background:var(--soft);color:var(--accent);border-color:transparent;font-weight:650}}
-@media(max-width:620px){{.wrap{{width:min(100% - 22px,1020px)}}.hero,.article{{padding:18px 16px;border-radius:18px}}.nav a{{height:28px;padding:0 9px;font-size:11px}}.stats{{grid-template-columns:repeat(2,minmax(0,1fr))}}.card{{padding:14px}}.event{{padding:12px}}}}
-@media print{{.top{{position:static;box-shadow:none}}.card,.hero,.article{{break-inside:avoid;box-shadow:none}}}}
-"""
+_READING_THEME = """<script>
+(() => {
+  const media = matchMedia('(prefers-color-scheme: dark)');
+  function sync() {
+    let theme;
+    try {
+      theme = ['shokax-color-scheme', 'ce-theme'].map(k => localStorage.getItem(k))
+        .find(value => value === 'light' || value === 'dark');
+    } catch {}
+    document.documentElement.dataset.theme = theme || (media.matches ? 'dark' : 'light');
+  }
+  sync();
+  media.addEventListener('change', sync);
+  addEventListener('storage', sync);
+  addEventListener('pageshow', sync);
+})();
+</script>"""
 
 
 def _page(*, site_key: str, title: str, desc: str, canonical: str, body: str, jsonld: dict[str, Any] | None, site_url: str, top_nav: str) -> str:
@@ -191,7 +182,7 @@ def _page(*, site_key: str, title: str, desc: str, canonical: str, body: str, js
         f'<meta property="og:description" content="{_esc(desc)}"><meta property="og:url" content="{_esc(canonical)}"><meta property="og:site_name" content="{_esc(meta["name"])}">'
         f'<meta name="twitter:card" content="summary"><link rel="alternate" type="application/rss+xml" title="{_esc(meta["name"])} RSS" href="{_esc(site_url)}feed.xml">'
         f'<script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>'
-        f'<style>{_site_css(site_key)}</style>{_jsonld(jsonld) if jsonld else ""}</head><body>{nav}<main class="wrap">{body}</main>{footer}</body></html>'
+        f'{_READING_THEME}<link rel="stylesheet" href="../assets/reading.css?v=20261230">{_jsonld(jsonld) if jsonld else ""}</head><body>{nav}<main class="wrap">{body}</main>{footer}</body></html>'
     )
 
 
@@ -254,12 +245,12 @@ def _render_item_page(site_key: str, item: dict[str, Any], site_url: str) -> str
             dim_html = f'<h2>分项评估</h2><div class="dims">{"".join(rows)}</div>'
     abstract = _clean(item.get("abstract") or "", 6000)
     if not abstract:
-        abstract = desc
+        abstract = "此记录未提供原始摘要，请核对原始来源。"
     lead = _clean(((item.get("assessment") or {}).get("summary_zh") if site_key == "clinical" else item.get("key_finding")) or "", 500)
     updated_label = f"<span>更新 {_esc(updated.strftime('%Y-%m-%d'))}</span>" if updated else ""
     score_span = f"<span>评分 {score:.0f}</span>" if score else ""
     orig_title = _clean(item.get("title") or "")
-    orig_html = f'<p style="margin:6px 0 0;color:#6b7b90;font-size:12px">原始标题：{_esc(orig_title)}</p>' if orig_title and orig_title not in title else ""
+    orig_html = f'<p style="margin:6px 0 0;color:var(--muted);font-size:14px">原始标题：{_esc(orig_title)}</p>' if orig_title and orig_title not in title else ""
     lead_html = f'<h2>结论摘录</h2><p>{_esc(lead)}</p>' if lead and lead != desc else ""
     kv_html = f'<h2>标识与来源</h2><div class="kv">{kv}</div>' if kv else ""
     tags_block = f'<p style="margin-top:12px">{tags_html}</p>' if tags_html else ""
@@ -268,6 +259,7 @@ def _render_item_page(site_key: str, item: dict[str, Any], site_url: str) -> str
         f'<article class="article"><div class="meta">{"".join(meta_html)}</div><h1>{_esc(title)}</h1>{orig_html}'
         f'<div class="meta" style="margin-top:8px"><span class="pill score">{_esc(score_label)}</span>{score_span}{updated_label}</div>'
         f'<h2>核心摘要</h2><p>{_esc(desc)}</p>{lead_html}'
+        f'<small>{"AI 辅助预评" if (item.get("assessment") or {}).get("status") == "ai" else "规则预评"}仅供文献追踪。请核对原始来源。</small>'
         f'<h2>原始摘要</h2><p class="abstract">{_esc(abstract)}</p>{dim_html}{kv_html}{tags_block}'
         f'<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">'
         f'<a class="pill" style="height:34px;padding:0 14px;text-decoration:none" href="{_esc(app_url)}">打开交互详情</a>{original_link}'
@@ -281,10 +273,9 @@ def _render_item_page(site_key: str, item: dict[str, Any], site_url: str) -> str
         ld["author"] = [{"@type": "Organization", "name": source}]
     if safe_original:
         ld["sameAs"] = safe_original
-    if item.get("doi"):
-        ld["identifier"] = {"@type": "PropertyValue", "propertyID": "DOI", "value": str(item.get("doi"))}
-    if item.get("pmid"):
-        ld["identifier"] = {"@type": "PropertyValue", "propertyID": "PMID", "value": str(item.get("pmid"))}
+    if identifiers:
+        ld["identifier"] = [{"@type": "PropertyValue", "propertyID": key, "value": str(value)}
+                            for key, value in identifiers]
     return _page(site_key=site_key, title=f"{title} · {meta['name']}", desc=desc_meta, canonical=canonical, body=body, jsonld=ld, site_url=site_url, top_nav=_top_nav(site_url, "home"))
 
 
@@ -529,6 +520,9 @@ def publish_extras(*, site_key: str, dist_dir: Path, site_url: str, items: list[
     site_url = site_url.rstrip("/") + "/"
     meta_site = SITE_META[site_key]
     # 1) Static, crawlable item pages (with canonical / OG / JSON-LD).
+    # 静态详情由搜索结果和 RSS 直达。所有页面共享一份可缓存的阅读样式。
+    (dist_dir / "assets").mkdir(parents=True, exist_ok=True)
+    (dist_dir / "assets" / "reading.css").write_bytes(Path(__file__).with_name("reading.css").read_bytes())
     item_dir = dist_dir / "items"
     item_dir.mkdir(parents=True, exist_ok=True)
     for old in item_dir.glob("*.html"):

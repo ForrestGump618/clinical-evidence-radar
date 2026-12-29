@@ -43,7 +43,9 @@ class PublisherExtrasTests(unittest.TestCase):
             self.assertIn('http-equiv="refresh"', redirect)
             self.assertFalse((out1 / "weekly/2026-W51/index.html").exists())
             item_page = (out1 / "items/cealpha1.html").read_text(encoding="utf-8")
-            for token in ("Alpha 随机临床试验", 'rel="canonical"', 'property="og:title"', 'application/ld+json', '"@type": "MedicalTrial"', 'busuanzi_value_site_pv', "10.1000/alpha"):
+            self.assertTrue((out1 / "assets/reading.css").is_file())
+            self.assertNotIn("<style>", item_page)
+            for token in ("../assets/reading.css", "shokax-color-scheme", "Alpha 随机临床试验", 'rel="canonical"', 'property="og:title"', 'application/ld+json', '"@type": "MedicalTrial"', 'busuanzi_value_site_pv', "10.1000/alpha"):
                 self.assertIn(token, item_page)
             weekly_data = out1 / "data/weekly/2026-W51.json"
             self.assertTrue(weekly_data.is_file())
