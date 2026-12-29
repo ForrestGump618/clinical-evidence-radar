@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T17:40:35Z",
+ "updated_at": "2026-12-29T17:50:19Z",
  "items": {
   "cea026b6e8ed": {
    "title": "Powered by MRP Introduces DARWIN™ RFX, Featuring Newly FDA-Approved Fractional RF Technology for Surface Skin Tightening",
@@ -13492,7 +13492,7 @@
   },
   "cefec2f4bd6c": {
    "title": "FDA recall D-0208-2027 · Class II · Cefadroxil, 500 mg capsules, 20 count bottle, Rx only, Manufactured By: Lupin Limited Mandideep, India; Distributed by: Bryant Ranch, Burbank, CA 91504; ND",
-   "title_zh": "",
+   "title_zh": "FDA II类召回 D-0208-2027：头孢羟氨苄（Cefadroxil）500 mg 胶囊 20粒瓶装（Lupin Limited 生产、Bryant Ranch 分销）因CGMP偏差",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -13502,9 +13502,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0208-2027%22",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 15,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "cefc32179137": {
    "title": "A Study Evaluating the Effects of GLPG3667 Administered as Oral Treatment in Adult Participants With Active Systemic Lupus Erythematosus",
@@ -13556,7 +13556,7 @@
   },
   "ceec2350b218": {
    "title": "FDA recall D-0202-2027 · Class II · Prazosin Hydrochloride Capsules, USP, 2 mg, a) 100 capsules (NDC 76282-722-01) and b) 1000 capsules (NDC 76282-722-10) per bottle, Rx only, manufactured by",
-   "title_zh": "",
+   "title_zh": "FDA II类召回 D-0202-2027：盐酸哌唑嗪（Prazosin HCl）2 mg 胶囊（Granules Pharmaceuticals 生产、Exelan 经销）检出N-亚硝基哌唑嗪杂质C超可接受摄入限",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -13566,9 +13566,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0202-2027%22",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 22,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ceebcff0a5da": {
    "title": "A Study to Evaluate the Efficacy and Safety of Fenebrutinib Compared With Teriflunomide in Relapsing Multiple Sclerosis (RMS)",
@@ -13668,7 +13668,7 @@
   },
   "ced21b55e8b3": {
    "title": "FDA recall D-0213-2027 · Class II · Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Northwind Pharmaceuticals, Indianapol",
-   "title_zh": "",
+   "title_zh": "FDA II类召回 D-0213-2027：头孢地尼（Cefdinir）300 mg 胶囊（Alkem Laboratories 生产、Northwind Pharmaceuticals 分销）因CGMP偏差",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -13678,9 +13678,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0213-2027%22",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 14,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "cece4e95737b": {
    "title": "A Study to Test the Addition of the Drug Cabozantinib to Chemotherapy in Patients With Newly Diagnosed Osteosarcoma",
@@ -13700,7 +13700,7 @@
   },
   "cecb1f716b94": {
    "title": "FDA recall D-0221-2027 · Class II · Cephalexin 500mg, capsules, packaged in a) 10-count bottle (NDC 82868-095-10); and b) 30-count bottle (NDC 82868-095-30).; Repackaged from: Ascend Laborato",
-   "title_zh": "",
+   "title_zh": "FDA II类召回 D-0221-2027：头孢氨苄（Cephalexin）500 mg 胶囊（Ascend Laboratories 重包装、Northwind Pharmaceuticals 分销）因CGMP偏差",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -13710,9 +13710,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0221-2027%22",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 14,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "cebbfdce1c80": {
    "title": "Attention maps as a window into allostery",
@@ -13812,7 +13812,7 @@
   },
   "ceafad6b1ad2": {
    "title": "FDA recall D-0225-2027 · Class II · Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm ",
-   "title_zh": "",
+   "title_zh": "FDA召回 D-0225-2027（Class II）：Cefdinir 300mg胶囊 20粒装（NDC 67296-1216-2，Rising Health LLC生产，Redpharm Drug分销）",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -13822,9 +13822,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0225-2027%22",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "cead012cf6e8": {
    "title": "A Study to Assess the Efficacy and Safety of Elismetrep (K-304) in the Acute Treatment of Migraine",
@@ -14196,7 +14196,7 @@
   },
   "ce26024eeccd": {
    "title": "FDA recall D-0207-2027 · Class II · Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Bryant Ranch, Burbank, CA 91504, NDC:",
-   "title_zh": "",
+   "title_zh": "FDA召回 D-0207-2027（Class II）：Cefdinir 300mg胶囊 20粒装（Alkem Laboratories生产，Bryant Ranch分销，NDC 63629-8968-01）",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -14206,13 +14206,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0207-2027%22",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce19d2d40de6": {
    "title": "FDA recall D-0216-2027 · Class II · Cefadroxil, 500 mg capsules, 14 count bottle, Rx only, Manufactured By: Teva Pharmaceuticals Inc. North Wales, PA; Distributed by: Redpharm Drug INC, Eden ",
-   "title_zh": "",
+   "title_zh": "FDA召回 D-0216-2027（Class II）：Cefadroxil 500mg胶囊 14粒瓶装（Teva生产，Redpharm Drug分销，NDC 67296-2199-1）",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -14222,9 +14222,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0216-2027%22",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce199d11d68c": {
    "title": "ASH 2026: Long-Term Results of A041702 Trial Showcase Ibrutinib Benefit in CLL",
@@ -14276,7 +14276,7 @@
   },
   "ce1520ed28d7": {
    "title": "FDA recall D-0218-2027 · Class II · Cefuroxime Axetil 500 mg, 14 tablets, Rx only, Mfg: Alkem Laboratories Ltd, India, Distributed by: Redpharm Drug, Eden Prairie, MN 55344, NDC 67296-2168-7",
-   "title_zh": "",
+   "title_zh": "FDA召回 D-0218-2027（Class II）：Cefuroxime Axetil 500mg片剂 14片装（Alkem Laboratories生产，Redpharm Drug分销，NDC 67296-2168-7）",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -14286,9 +14286,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0218-2027%22",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce10ed899249": {
    "title": "Toward an educational firewall for AI access in clinical training programs",
@@ -14788,7 +14788,7 @@
   },
   "ce3d6d9d9272": {
    "title": "Series of clinical Prototheca isolates and literature review of human protothecosis: diagnostic pitfalls, clinical significance and therapeutic considerations",
-   "title_zh": "",
+   "title_zh": "卡塔尔临床 Prototheca 分离株系列报告及人类 protothecosis 文献综述：诊断陷阱、临床意义与治疗考量",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-12-15T10:25:26Z",
@@ -14798,8 +14798,8 @@
    "pmid": null,
    "doi": null,
    "url": "http://jcp.bmj.com/cgi/content/short/80/1/57?rss=1",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 35,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ced3dabafd5a": {
@@ -14948,7 +14948,7 @@
   },
   "ce1911f70aef": {
    "title": "Age-dependent therapeutic window for early treatment in multiple sclerosis",
-   "title_zh": "",
+   "title_zh": "多发性硬化早期治疗存在年龄依赖性治疗窗",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-15T05:45:31Z",
@@ -14958,9 +14958,9 @@
    "pmid": null,
    "doi": null,
    "url": "http://jnnp.bmj.com/cgi/content/short/98/1/26?rss=1",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 76,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "cea6fb642df1": {
    "title": "Elranatamab for Relapsed or Refractory Multiple Myeloma after Anti-CD38 Therapy",
@@ -14980,7 +14980,7 @@
   },
   "cef8638a1688": {
    "title": "Drugs@FDA · NYLASPEG · BLA761518",
-   "title_zh": "",
+   "title_zh": "FDA 药品数据库：NYLASPEG（BLA761518）原始申请获批",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-15T00:00:00Z",
@@ -14990,9 +14990,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761518",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "cef26f90c827": {
    "title": "A single-dose recombinant VSV-based vaccine protects against lethal Guanarito virus challenge in guinea pigs",
@@ -16004,7 +16004,7 @@
   },
   "ce771b7951d4": {
    "title": "Drugs@FDA · KHONDAYA · BLA761479",
-   "title_zh": "",
+   "title_zh": "FDA 药品数据库：KHONDAYA（BLA761479）原始申请获批",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-14T00:00:00Z",
@@ -16014,9 +16014,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=761479",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ce7613a5f50e": {
    "title": "Impact of neoadjuvant therapy on pulmonary function and postoperative complications in esophageal squamous cell carcinoma: results from HCHTOG1903.",
@@ -16580,7 +16580,7 @@
   },
   "ceff677b4e9f": {
    "title": "Secorzio, enlicitide, Status: Opinion",
-   "title_zh": "",
+   "title_zh": "Secorzio（enlicitide）— EMA 人用药品审批报告：状态为“意见（Opinion）”",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-11T11:00:00Z",
@@ -16590,13 +16590,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/secorzio",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 6,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cee127f1cf8c": {
    "title": "mFlusiva, influenza mRNA vaccine, Status: Opinion",
-   "title_zh": "",
+   "title_zh": "mFlusiva（流感 mRNA 疫苗）— EMA 人用药品审批报告：状态为“意见（Opinion）”",
    "item_type": "drug_news",
    "specialty_id": "infectious",
    "published_at": "2026-12-11T11:00:00Z",
@@ -16606,13 +16606,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mflusiva",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 6,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ced84dddf8b6": {
    "title": "Talemqi, taletrectinib, Status: Opinion",
-   "title_zh": "",
+   "title_zh": "Talemqi（taletrectinib）— EMA 人用药品审批报告：状态为“意见（Opinion）”",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-11T11:00:00Z",
@@ -16622,13 +16622,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/talemqi",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 6,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cece7fba86fb": {
    "title": "Pimjetmi, pimicotinib, Status: Opinion",
-   "title_zh": "",
+   "title_zh": "Pimjetmi（pimicotinib）— EMA 人用药品审批报告：状态为“意见（Opinion）”",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-11T11:00:00Z",
@@ -16638,13 +16638,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/pimjetmi",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 6,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cec318316954": {
    "title": "Ambelvist, gadoquatrane, Status: Opinion",
-   "title_zh": "",
+   "title_zh": "Ambelvist（gadoquatrane）EMA EPAR：状态为“意见”（Opinion）",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-11T11:00:00Z",
@@ -16654,13 +16654,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ambelvist",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cea23289ed34": {
    "title": "Lipfendra, enlicitide, Status: Opinion",
-   "title_zh": "",
+   "title_zh": "Lipfendra（enlicitide）EMA EPAR：状态为“意见”（Opinion）",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-11T11:00:00Z",
@@ -16670,13 +16670,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lipfendra",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce7e5d6f94dd": {
    "title": "Beqalzi, sonrotoclax, Status: Opinion",
-   "title_zh": "",
+   "title_zh": "Beqalzi（sonrotoclax）EMA EPAR：状态为“意见”（Opinion）",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-11T11:00:00Z",
@@ -16686,13 +16686,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/beqalzi",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce370850bc1e": {
    "title": "Bevqolva, bevacizumab, Status: Opinion",
-   "title_zh": "",
+   "title_zh": "Bevqolva（bevacizumab）EMA EPAR：状态为“意见”（Opinion）",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-11T11:00:00Z",
@@ -16702,13 +16702,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bevqolva",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce11ee88bd24": {
    "title": "Tachymist, etripamil, Status: Opinion",
-   "title_zh": "",
+   "title_zh": "Tachymist（etripamil）EMA 审评意见状态",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-11T11:00:00Z",
@@ -16718,8 +16718,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tachymist",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce22da9fb1fc": {

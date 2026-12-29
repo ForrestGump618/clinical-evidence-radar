@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T17:42:13Z",
+"updated_at": "2026-12-29T17:51:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -58217,6 +58217,1161 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T17:42:13Z"
+}
+},
+"cefec2f4bd6c": {
+"hash": "8c83179a51af3ace",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA II类召回 D-0208-2027：头孢羟氨苄（Cefadroxil）500 mg 胶囊 20粒瓶装（Lupin Limited 生产、Bryant Ranch 分销）因CGMP偏差",
+"summary_zh": "openFDA登记显示，Lupin Limited（印度Mandideep）生产的头孢羟氨苄500 mg胶囊（NDC 63629-9456-1，分销商Bryant Ranch）因CGMP偏差被列为II类召回，涉及3个批号（A01937X1、A01074X1、B00907X1）。召回由EPM Packaging于2026-11-10发起，状态为Ongoing，未说明具体质量缺陷或临床危害。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "召回类别、产品、批号、责任方与状态明确，但仅写“CGMP偏差”，未披露具体缺陷性质、是否影响含量/溶度/无菌性，也无患者层面风险描述，因此临床含义不清晰。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "这是质量/供应链监管召回条目，不含任何临床研究设计、病例数据或疗效安全性比较结果，无法据此评价头孢羟氨苄的临床获益或风险。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "召回信息属于GMP合规与产品供应监管动态，不构成相对于既有标准治疗的疗效或安全性新增证据。",
+"key_points": [
+"II类召回，原因为CGMP偏差，涉及3个批号",
+"生产企业Lupin Limited、分销商Bryant Ranch、召回方EPM Packaging",
+"状态Ongoing，未披露具体缺陷与临床危害程度"
+],
+"limitations": [
+"仅有登记摘要，无具体质量缺陷描述及检验数据",
+"无患者暴露/不良事件信息，无法评估临床风险大小",
+"召回不等于产品无效或有害的疗效学结论，不能用于治疗选择比较"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性监管记录，无研究设计与方法学可评"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "召回事件本身为监管确认事实，但缺陷性质与是否影响产品质量未在摘要中说明"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "CGMP偏差未指明影响关键质量属性，临床影响不明"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "不构成疗效或安全性比较证据"
+},
+"applicability": {
+"score": 20.0,
+"reason": "仅适用于特定批号与分销渠道，人群层面适用性极窄"
+},
+"benefit_risk": {
+"score": 15.0,
+"reason": "无法从摘要判断获益风险比变化，缺少杂质/含量等数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:50:39Z"
+}
+},
+"ceec2350b218": {
+"hash": "23182b150362240c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA II类召回 D-0202-2027：盐酸哌唑嗪（Prazosin HCl）2 mg 胶囊（Granules Pharmaceuticals 生产、Exelan 经销）检出N-亚硝基哌唑嗪杂质C超可接受摄入限",
+"summary_zh": "openFDA登记显示，Granules Pharmaceuticals（Chantilly, VA）生产的盐酸哌唑嗪2 mg胶囊（100粒与1000粒瓶装）因CGMP偏差及N-亚硝基哌唑嗪杂质C（N-nitroso-prazosin Impurity C）超过FDA可接受摄入限，被列为II类召回，涉及多个批号。召回于2026-11-19发起，状态Ongoing，未提供暴露量、患者风险或杂质水平具体数值。",
+"clarity_level": "clear",
+"clarity_reason_zh": "召回原因、杂质身份、超标性质（超过FDA可接受摄入限）、涉及剂型与批号均已明示，属于界定清楚的监管行动；但临床风险程度未量化。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "亚硝胺杂质超标是明确的药物质量安全问题，但摘要不含检测浓度、暴露时间、致癌风险估算或任何临床结局数据，不构成可用于临床决策的完整循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该信息属于产品质量与安全性监管通报，未提供新的疗效/安全性比较研究数据，不能视为相对于既往证据的新增循证医学证据；但对特定批号风险沟通具有提示意义。",
+"key_points": [
+"检出N-亚硝基哌唑嗪杂质C超过FDA可接受摄入限，涉及多个批号",
+"同时标注CGMP偏差，II类召回、状态Ongoing",
+"无杂质具体含量、暴露量或致癌风险量化数据"
+],
+"limitations": [
+"摘要未给出杂质检测值与可接受摄入限的具体数值",
+"未说明患者暴露时长与潜在致癌风险的定量估计",
+"监管召回不能用于推论不同降压药物的疗效或安全性优劣"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "监管登记条目，无研究设计或分析方法细节可评"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "FDA对杂质超限的判定为明确的分析学结论，但缺乏公开支持性检测数据"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "亚硝胺暴露存在潜在长期致癌风险，但实际人群暴露量与风险幅度未知"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "为质量安全通报，非治疗学增量证据"
+},
+"applicability": {
+"score": 30.0,
+"reason": "仅涉及Granules/Exelan特定批号的盐酸哌唑嗪2 mg制剂使用者"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "杂质超限提示长期暴露风险，但缺乏定量数据，尚不能判断获益风险比的实质变化"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:50:39Z"
+}
+},
+"ced21b55e8b3": {
+"hash": "d479e932b2409d88",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA II类召回 D-0213-2027：头孢地尼（Cefdinir）300 mg 胶囊（Alkem Laboratories 生产、Northwind Pharmaceuticals 分销）因CGMP偏差",
+"summary_zh": "openFDA登记显示，Alkem Laboratories（印度孟买）生产的头孢地尼300 mg胶囊（20粒装，NDC 82868-059-20，Northwind Pharmaceuticals分销）因CGMP偏差被列为II类召回，涉及批号E122042507（效期2026-11-30）。召回由EPM Packaging于2026-11-10发起，状态Ongoing，未说明具体缺陷。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "批号、剂型、责任方与召回状态明确，但仅以“CGMP偏差”概括原因，缺少缺陷性质与临床风险描述，临床含义不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "属质量合规监管记录，无临床研究或患者结局数据，无法支撑任何疗效或安全性判断。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "GMP召回为供应链与合规动态，不产生新的治疗学证据。",
+"key_points": [
+"II类召回，原因为CGMP偏差，涉及单一批号E122042507",
+"生产方Alkem Laboratories，分销方Northwind Pharmaceuticals，召回方EPM Packaging",
+"状态Ongoing，无临床危害描述"
+],
+"limitations": [
+"未披露具体质量缺陷或检验结果",
+"无患者暴露与不良事件信息",
+"召回信息不可用于头孢菌素类药物间疗效比较"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性条目，无方法学可评"
+},
+"certainty_of_evidence": {
+"score": 28.0,
+"reason": "召回本身为监管事实，但质量缺陷内容未公开"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "未说明影响关键质量属性，临床影响难以判断"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "不构成新增循证医学证据"
+},
+"applicability": {
+"score": 15.0,
+"reason": "仅限特定NDC与批号，人群适用性极窄"
+},
+"benefit_risk": {
+"score": 12.0,
+"reason": "缺乏缺陷性质与暴露数据，无法评估获益风险变化"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:50:39Z"
+}
+},
+"cecb1f716b94": {
+"hash": "87f9fcb4014ea694",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA II类召回 D-0221-2027：头孢氨苄（Cephalexin）500 mg 胶囊（Ascend Laboratories 重包装、Northwind Pharmaceuticals 分销）因CGMP偏差",
+"summary_zh": "openFDA登记显示，Ascend Laboratories来源、由Northwind Pharmaceuticals（Indianapolis, IN）分销的头孢氨苄500 mg胶囊（10粒装 NDC 82868-095-10 与30粒装 NDC 82868-095-30）因CGMP偏差被列为II类召回，涉及3个批号（E103502501/502/503，效期2027-12-31）。召回由EPM Packaging于2026-11-10发起，状态Ongoing，未披露具体缺陷。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "召回产品、包装规格、批号与状态清晰，但原因仅表述为CGMP偏差，缺少缺陷细节与临床风险信息，因此临床解读不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 14,
+"evidence_value_reason_zh": "质量合规类监管动态，未含临床设计或结局数据，不能作为疗效或安全性的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "召回通报属监管与供应信息，并非新增的临床研究证据。",
+"key_points": [
+"II类召回，原因为CGMP偏差，涉及3个批号",
+"Ascend Laboratories来源，Northwind Pharmaceuticals分销，EPM Packaging为召回方",
+"状态Ongoing，未说明具体质量缺陷"
+],
+"limitations": [
+"无具体缺陷描述或检验数据",
+"无患者暴露、不良事件或临床后果信息",
+"属重包装环节召回，摘要未澄清问题发生的具体生产环节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性监管条目，无研究设计可评"
+},
+"certainty_of_evidence": {
+"score": 26.0,
+"reason": "召回为监管确认事项，但缺陷内容未公开，质量影响的确定性低"
+},
+"clinical_impact": {
+"score": 8.0,
+"reason": "未指明关键质量属性受影响，临床影响不明"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "不构成疗效或安全性比较的新增证据"
+},
+"applicability": {
+"score": 15.0,
+"reason": "仅涉及特定NDC与批号的重包装产品"
+},
+"benefit_risk": {
+"score": 12.0,
+"reason": "缺少缺陷性质与暴露量数据，无法评估获益风险变化"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:50:39Z"
+}
+},
+"ceafad6b1ad2": {
+"hash": "b69fe10cc83282bb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA召回 D-0225-2027（Class II）：Cefdinir 300mg胶囊 20粒装（NDC 67296-1216-2，Rising Health LLC生产，Redpharm Drug分销）",
+"summary_zh": "openFDA登记的FDA Class II召回，涉及Rising Health LLC生产、Redpharm Drug分销的头孢地尼（Cefdinir）300mg胶囊20粒装（NDC 67296-1216-2），批号N24131X1（效期2026-11-30），召回原因为CGMP偏差，涉及EPM Packaging, Inc.，状态为进行中。条目仅为召回登记信息，未提供具体偏差内容、患者层面风险或临床结局数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "召回类别（Class II）、产品、NDC、批号、召回原因类别（CGMP偏差）与状态（Ongoing）表述明确，但未说明具体CGMP偏差性质、是否影响产品质量或生物利用度，也无受影响批次之外的处置或替代建议，故临床含义不够明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "该条目为监管召回登记，不含研究设计、样本量、对照或临床结局数据，不能提供关于头孢地尼疗效或安全性的循证证据；仅可在用药安全/供应链层面作为操作线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "召回信息属于生产质量与合规事件，不构成相对于既有标准治疗证据（如头孢地尼治疗A组链球菌咽炎、社区获得性肺炎等的既有证据）的新增临床证据。",
+"key_points": [
+"FDA Class II召回，原因为CGMP偏差，具体偏差未披露",
+"仅涉及特定批号N24131X1（效期2026-11-30）及NDC 67296-1216-2",
+"状态为Ongoing，未提供患者风险或临床结局信息"
+],
+"limitations": [
+"仅有登记摘要，无具体偏差描述与质量检测数据",
+"未说明是否存在实际疗效/安全性影响，不能推断临床后果",
+"召回公示日期与召回启动日期的关系需以FDA原始公告核对；本条为二手监管信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学内容，属监管登记信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "Class II分类与批号信息明确，但偏差性质与风险程度未知，证据基础有限"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "未提示具体临床结局风险，仅涉及特定批次的合规性问题"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "不增加关于头孢地尼疗效或安全性的比较性证据，仅为药品质量监管线索"
+},
+"applicability": {
+"score": 25.0,
+"reason": "仅适用于指定生产商/分销商、NDC与批号的药品，范围明确但窄"
+},
+"benefit_risk": {
+"score": 18.0,
+"reason": "Class II通常指可能造成暂时或可逆健康影响，但本条未给出具体风险细节，无法量化获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:50:50Z"
+}
+},
+"ce26024eeccd": {
+"hash": "0355d67c86d3ad37",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA召回 D-0207-2027（Class II）：Cefdinir 300mg胶囊 20粒装（Alkem Laboratories生产，Bryant Ranch分销，NDC 63629-8968-01）",
+"summary_zh": "openFDA登记的FDA Class II召回，涉及Alkem Laboratories Ltd（印度孟买）生产、Bryant Ranch分销的头孢地尼300mg胶囊20粒装（NDC 63629-8968-01），批号140316X1（效期2026-11-30），原因为CGMP偏差，涉及EPM Packaging, Inc.，状态为Ongoing。该条目只有召回登记信息，未报告具体偏差或临床风险数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "产品、生产商、分销商、NDC、批号、召回类别与原因类别均明确，但缺少偏差的具体性质、是否涉及含量/溶出度等关键质量属性，亦无临床风险与处置建议。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "为监管召回公告类二手信息，无研究设计、对照或结局数据，不能用于评价疗效或安全性；亦非临床试验或指南证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅反映生产合规与批次质量问题，不构成相对于既往证据的新增循证医学证据。",
+"key_points": [
+"FDA Class II召回，原因列为CGMP偏差",
+"仅涉及批号140316X1（效期2026-11-30）及NDC 63629-8968-01",
+"召回状态Ongoing，未披露患者风险细节"
+],
+"limitations": [
+"登记摘要未列出具体CGMP缺陷与检测结果",
+"无法判断该批次是否影响药品质量与疗效",
+"为openFDA二次汇总信息，需核对FDA原始召回公告"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计内容，属监管信息，不适用方法学评分"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "召回分类与批号明确，但缺陷实质与风险程度未知"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "未给出临床影响证据，仅具合规与供应提示意义"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "未提供关于头孢地尼疗效与安全性的新证据"
+},
+"applicability": {
+"score": 25.0,
+"reason": "适用于特定生产商、分销商与批号的药品，范围有限但清晰"
+},
+"benefit_risk": {
+"score": 18.0,
+"reason": "Class II提示可能为一过性或可逆健康影响，但本条无具体风险数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:50:50Z"
+}
+},
+"ce19d2d40de6": {
+"hash": "0845e34a6498b97b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA召回 D-0216-2027（Class II）：Cefadroxil 500mg胶囊 14粒瓶装（Teva生产，Redpharm Drug分销，NDC 67296-2199-1）",
+"summary_zh": "openFDA登记的FDA Class II召回，涉及Teva Pharmaceuticals Inc.（宾州North Wales）生产、Redpharm Drug分销的头孢羟氨苄（Cefadroxil）500mg胶囊14粒瓶装（NDC 67296-2199-1），涉及批号076106X1/X2/X3/X4（效期2027-08-31），原因为CGMP偏差，涉及EPM Packaging, Inc.，状态为Ongoing。本条仅为召回信息，无临床结果数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "召回类别、生产企业、分销商、NDC与四个具体批号均明确，但CGMP偏差的性质、是否影响关键质量属性及患者风险未说明，因此临床意义仍不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "监管召回登记不含研究设计、样本量或疗效/安全性终点结果，无法作为循证决策依据；仅可作为药品质量与供应连续性提示。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "召回属生产质量事件，不产生相对于头孢羟氨苄既有临床证据的新增证据。",
+"key_points": [
+"FDA Class II召回，原因为CGMP偏差",
+"涉及四个批号076106X1–X4，效期均为2027-08-31",
+"未披露具体偏差内容或临床风险"
+],
+"limitations": [
+"无具体CGMP缺陷描述与质量检验数据",
+"无法判断对疗效（如皮肤软组织感染、咽炎）的实际影响",
+"二次汇总信息，需回溯FDA原始公告与厂家处置要求"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "召回类别与批次信息清晰，但缺陷与风险方面信息有限"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "未提示具体临床结局影响，仅为合规性问题"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "不增加疗效或安全性的比较证据"
+},
+"applicability": {
+"score": 25.0,
+"reason": "仅涉及指定企业、NDC与四批次的药品，适用面窄而明确"
+},
+"benefit_risk": {
+"score": 18.0,
+"reason": "Class II一般对应暂时或可逆风险，本条缺乏风险量化数据"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:50:50Z"
+}
+},
+"ce1520ed28d7": {
+"hash": "dceb5ad70a23d402",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA召回 D-0218-2027（Class II）：Cefuroxime Axetil 500mg片剂 14片装（Alkem Laboratories生产，Redpharm Drug分销，NDC 67296-2168-7）",
+"summary_zh": "openFDA登记的FDA Class II召回，涉及Alkem Laboratories Ltd（印度）生产、Redpharm Drug分销的头孢呋辛酯（Cefuroxime Axetil）500mg片剂14片装（NDC 67296-2168-7），批号142728X1（效期2027-06-30），原因为CGMP偏差，涉及EPM Packaging, Inc.，状态为Ongoing。条目仅为召回登记，未提供偏差细节或患者风险数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "召回等级、产品、生产商、分销商、NDC、批号与原因分类均清楚，但CGMP偏差的具体内容及是否影响溶出度/吸收等关键属性不明，缺乏临床层面的明确指引。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅为监管召回登记信息，无研究设计、样本与临床结局，不能评估头孢呋辛酯的疗效或安全性，也不构成循证证据更新。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "召回信息属生产质量合规事件，相对于既往头孢呋辛酯的临床证据无新增。",
+"key_points": [
+"FDA Class II召回，原因列为CGMP偏差",
+"仅涉及批号142728X1（效期2027-06-30）及NDC 67296-2168-7",
+"状态Ongoing，未说明具体缺陷或患者风险"
+],
+"limitations": [
+"缺少具体偏差描述与质量检测结果",
+"无法据此评估临床疗效或安全性影响",
+"openFDA汇总信息，需以FDA原始公告为准"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "属监管登记信息，无研究方法可评"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "召回级别与批号明确，但缺陷性质与风险不确定"
+},
+"clinical_impact": {
+"score": 12.0,
+"reason": "未提供临床影响证据，仅具合规与供应提示价值"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "不构成新增循证医学证据"
+},
+"applicability": {
+"score": 25.0,
+"reason": "仅适用于特定企业、NDC与单一批次，范围明确但有限"
+},
+"benefit_risk": {
+"score": 18.0,
+"reason": "Class II通常提示暂时或可逆风险，但本条无具体风险数据可量化"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:50:50Z"
+}
+},
+"ce3d6d9d9272": {
+"hash": "2ad1402aabf42845",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "卡塔尔临床 Prototheca 分离株系列报告及人类 protothecosis 文献综述：诊断陷阱、临床意义与治疗考量",
+"summary_zh": "该研究回顾性检索卡塔尔微生物实验室信息系统（2013-01至2026-02），汇总临床标本中 Prototheca spp. 分离株，这是该国首个临床分离株系列报告；鉴定方法包括湿片镜检、MALDI-TOF MS、VITEK 2 YST 及 1 例分子测序，并结合临床和微生物学标准判断其致病意义。同时检索 1964 至 2026-09 的 PubMed、Scopus、Google Scholar 文献，纳入实验室确诊、临床/微生物/治疗与结局数据完整且可获全文的病例报告与病例系列。可见摘要未呈现实际分离例数、鉴定符合率、治疗和结局等结果，也未呈现文献综述的汇总结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅见目的与方法，结果部分在摘要中缺失或被截断（无例数、鉴定结果、治疗及结局），无法判断该系列具体发现；仅知其为诊断与治疗考量的综述性研究。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "设计为单国、单中心实验室回顾性描述性系列并辅以文献综述，可为罕见条件致病性藻类感染的诊断流程和实验室鉴定陷阱提供描述性资料，但无对照、无疗效比较，且未显示结果数据，故循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能新增卡塔尔/海湾地区的流行病学与实验室鉴定经验（该国首次系列），但因摘要未给出具体数据，无法确认是否在既有病例报告证据之上带来实质性增量。",
+"key_points": [
+"卡塔尔首个临床 Prototheca 分离株系列的实验室回顾（2013-2026），采用镜检、MALDI-TOF MS、VITEK 2 YST 及分子测序鉴定。",
+"结合临床与微生物学标准区分定植与真正感染，聚焦误诊、漏诊与实验室鉴定困难。",
+"配对 1964-2026 年英文文献综述，拟汇总诊断、临床意义与治疗选择。"
+],
+"limitations": [
+"摘要未见任何结果数据（分离例数、菌种分布、治疗方案与结局），无法评估结论强度。",
+"回顾性实验室信息系统检索易受送检偏倚与随访资料不完整影响，单一国家机构代表性有限。",
+"极罕见感染的文献综述以个案报告为主，发表偏倚与异质性大，难以形成高级别推荐。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "回顾性实验室数据库检索设计合理，鉴定方法学描述较清晰，但属无对照描述性研究且未见结果，无法核实方法与结论的一致性。"
+},
+"certainty_of_evidence": {
+"score": 22.0,
+"reason": "结果为罕见感染的描述性数据，样本量未知，证据确定性低。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "可能影响该罕见感染的实验室识别与诊断思路，但无治疗疗效比较数据，对临床决策影响有限。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "首次报告卡塔尔分离株系列，具区域流行病学增量，但因缺结果，增量幅度不可评估。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "适用对象为罕见机会性藻类感染患者，多与免疫抑制相关；其他国家实验室条件与送检实践不同，外推需谨慎。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供治疗及结局数据，无法评估获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:04Z"
+}
+},
+"ce1911f70aef": {
+"hash": "bae026edc002d7e2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "多发性硬化早期治疗存在年龄依赖性治疗窗",
+"summary_zh": "多中心观察性队列纳入 5831 例复发起病、起始治疗时 EDSS≤3.0 的多发性硬化患者，按首发脱髓鞘事件后 2 年内或之后启动 DMT 分为早期与延迟治疗。倾向评分匹配得到 1944 对，早期治疗与确认 EDSS 4.0（HR 0.67，95% CI 0.61-0.74）和 EDSS 6.0（HR 0.63，95% CI 0.57-0.71）风险降低相关，约 35-40 岁估计获益最大，此后随年龄非线性减弱，EDSS 4.0 与 6.0 分别约在 55 岁和 50 岁后不再显著。年龄衰减在低效 DMT 中更明显（50 岁后低效 DMT HR 0.94，95% CI 0.75-1.22；中高效的 HR 0.32，95% CI 0.16-0.67，交互 p=0.027）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点、效应量、置信区间以及年龄与 DMT 强度交互的结果均明确报告；仅 EDSS 6.0 层面的部分分析在摘要末被截断，但不影响核心结论的清晰度。",
+"evidence_value_level": "high",
+"evidence_value_score": 76,
+"evidence_value_reason_zh": "样本量大（5831 例，匹配 1944 对）、多中心、分析采用倾向评分匹配、配对删失与受限立方样条交互建模，并做了事后基线后复发活动校正，结果呈现一致的年龄依赖性衰减与 DMT 强度交互，属较强的新证据；但为观察性设计，残余混杂（如治疗适应证差异、未测混杂）使其难以达到改变指南的证据级别。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "既有的“早治疗获益”证据未量化年龄对该获益的修饰；本研究以年龄-治疗交互非线性建模，提出约 35-40 岁获益最大、50-55 岁后衰减且衰减幅度依 DMT 强度而异的命题，属相对既往证据的新增信息。",
+"key_points": [
+"早期（首发事件 2 年内）启动 DMT 与确认 EDSS 4.0/6.0 风险降低相关（HR 0.67 与 0.63）。",
+"获益在约 35-40 岁最强，随年龄非线性减弱，约 55 岁（EDSS 4.0）与 50 岁（EDSS 6.0）后不再显著。",
+"年龄衰减与 DMT 强度存在交互：50 岁后低效 DMT 未见获益（HR 0.94），中/高效 DMT 仍见获益（HR 0.32），交互 p=0.027。"
+],
+"limitations": [
+"观察性队列设计，尽管采用倾向评分匹配与样条交互模型，仍可能存在未测混杂与治疗适应证偏倚（老年患者可能更晚、更少接受高效治疗）。",
+"摘要未提供安全性数据与复发/残疾进展以外的结局，无法据此评估高龄患者的获益-风险平衡。",
+"摘要末端截断，EDSS 6.0 交互分析细节不完整；且属复发起病、起始 EDSS≤3.0 的人群，不能外推至进展型或较晚残疾期患者。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 78.0,
+"reason": "多中心大样本、倾向评分匹配、配对删失与 Cox 模型结合受限立方样条交互，并做基线后复发活动校正，方法学较为严谨；但为观察性设计，存在残余混杂可能。"
+},
+"certainty_of_evidence": {
+"score": 70.0,
+"reason": "效应量大且置信区间窄，年龄衰减趋势与环境交互检验一致，但单一观察性来源、缺外部验证，确定性未达随机试验水平。"
+},
+"clinical_impact": {
+"score": 78.0,
+"reason": "为高龄 MS 患者启动/强化 DMT 的个体化决策提供可操作参数（约 50-55 岁阈值与 DMT 强度分层），可能影响部分临床实践。"
+},
+"incremental_value": {
+"score": 76.0,
+"reason": "将已知的“早治疗获益”细化为年龄依赖的治疗窗并区分 DMT 强度，较既往标准治疗证据有明确增量。"
+},
+"applicability": {
+"score": 72.0,
+"reason": "人群为复发起病、起始 EDSS≤3.0 的 MS 患者，与常规 MS 门诊人群接近；但中心构成以及 DMT 可及性、分类（低效与中/高效）在不同医疗体系不同，外推需考虑。"
+},
+"benefit_risk": {
+"score": 70.0,
+"reason": "提示高龄患者使用低效 DMT 的绝对获益可能很小，支持风险-获益重新权衡；但摘要未呈现安全性数据，无法完整量化风险侧。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:04Z"
+}
+},
+"cef8638a1688": {
+"hash": "2cd6c0670b3e8751",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA 药品数据库：NYLASPEG（BLA761518）原始申请获批",
+"summary_zh": "openFDA 记录显示，NYLASPEG 的原始生物制品许可申请 BLA761518 于 2026-12-15 获批，申请人为齐鲁制药（QILU PHARMACEUTICAL CO., LTD.）。条目仅包含批准状态与申请信息，未提供适应证、临床试验数据、对照设计或安全性结果。该记录为监管批准事实性信息，不是疗效或比较疗效证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有批准状态与申请编号/申请人信息，无任何临床结果、适应证或审评依据，无法形成任何疗效或安全性判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "监管批准记录本身不呈现试验设计、样本量或结果数据，不能作为循证比较证据；其循证价值需依赖后续公开的审评报告或完整研究全文。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "批准公告不构成新增循证医学证据；无法从该条目判断是否基于新的头对头或临床终点证据获批（尤其若属生物类似药路径，通常依赖相似性而非新疗效证据）。",
+"key_points": [
+"BLA761518 原始申请于 2026-12-15 获批，申请人为齐鲁制药。",
+"条目仅含监管状态元数据，无适应证、试验或结果信息。",
+"批准事实不能用于推断疗效优势或与其他产品比较。"
+],
+"limitations": [
+"无临床试验或审评报告内容，无法判断批准依据（新分子、生物类似药或适应症扩展等）。",
+"无安全性数据，无法评估获益-风险。",
+"openFDA 记录可能有更新延迟，且不替代正式说明书与审评文件。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未知适应证与临床数据，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断是否基于新增证据获批；仅批准状态不体现增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适用人群与适应证，无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或疗效数据，无法评估获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:04Z"
+}
+},
+"ce771b7951d4": {
+"hash": "86cc066451832c11",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA 药品数据库：KHONDAYA（BLA761479）原始申请获批",
+"summary_zh": "openFDA 记录显示，KHONDAYA 的原始生物制品许可申请 BLA761479 于 2026-12-14 获批，申请人为诺华制药（NOVARTIS PHARMS CORP）。条目仅含批准状态与申请信息，未提供适应证、临床研究设计、样本量或结果数据。该信息属监管动态，不能用于推断疗效或与其他治疗比较。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有批准日期、申请编号与申请人，缺乏适应证与任何临床数据，无法判断所批准适应证的证据基础。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "纯监管登记信息，不含研究设计或结果，不能作为循证证据；需等待审评文件或原始研究全文方可评估。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "获批公告属监管事实，非新增循证证据；是否基于新疗效数据获批无法从本条目得知。",
+"key_points": [
+"BLA761479 原始申请于 2026-12-14 获批，申请人为诺华制药。",
+"条目无适应证、试验设计或结果信息。",
+"监管批准不等于比较疗效证据。"
+],
+"limitations": [
+"缺乏适应证与临床试验信息，无法评估证据基础。",
+"无安全性数据，无法评估获益-风险。",
+"登记信息可能滞后，且不替代正式说明书与审评报告。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应证明，无法判断对实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断是否带来新增证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适用人群，无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:04Z"
+}
+},
+"ceff677b4e9f": {
+"hash": "d57163eb7cf6a0b3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Secorzio（enlicitide）— EMA 人用药品审批报告：状态为“意见（Opinion）”",
+"summary_zh": "该条目仅为 EMA 欧洲公共评估报告（EPAR）页面索引信息，显示药品名 Secorzio、活性成分 enlicitide、状态为“Opinion”。未提供适应症、意见方向（正面/负面）、关键研究数据或样本量。因此无法对该药的疗效、安全性或循证价值作任何判断。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“Status: Opinion”这一登记状态，缺少适应症、意见结论与任何结果数据，属于信息待补充，不能形成明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "仅有审评状态标签，无研究设计、样本量或疗效、安全性数据；监管状态本身不构成循证证据等级。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "审评意见背后可能包含已递交的研究数据，但本条目未披露任何数据，无法判断是否相对现行标准治疗新增证据；且不得用监管动态推断疗效优劣。",
+"key_points": [
+"仅显示 enlicitide 的 EMA 审评状态为“Opinion”。",
+"未披露适应症、意见方向及关键试验数据。",
+"监管状态不等于疗效或安全性结论。"
+],
+"limitations": [
+"条目仅含 EPAR 索引及状态字段，无摘要内容。",
+"意见方向（正面/负面）与审评依据未知。",
+"若需评估，需查阅完整 EPAR 及背后关键试验报告。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据、无样本量，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应症与治疗地位未知，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未说明既有标准治疗及对照数据，增量价值未知。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、适应症范围均未披露，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益/风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:14Z"
+}
+},
+"cee127f1cf8c": {
+"hash": "d98b35b4fa3ab47b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "mFlusiva（流感 mRNA 疫苗）— EMA 人用药品审批报告：状态为“意见（Opinion）”",
+"summary_zh": "该条目仅为 EMA EPAR 索引信息，显示 mFlusiva 为流感 mRNA 疫苗、状态为“Opinion”。未提供疫苗株组成、免疫原性或保护效力数据、受试者规模与安全性结果。无法据此评估其相对现有流感疫苗的证据价值。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有疫苗类别与审评状态字段，缺少意见方向、效力数据与适用人群，结论待完整 EPAR 披露。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "无研究设计、免疫原性或效力结果；监管状态信息不能替代对照试验证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "mRNA 流感疫苗属新平台，但本条目未给出任何对照数据，无法判断是否新增相对现行流感疫苗的证据。",
+"key_points": [
+"仅显示流感 mRNA 疫苗 mFlusiva 的 EMA 审评状态。",
+"无免疫原性、效力或安全性数据。",
+"mRNA 流感疫苗平台的增量证据需来自完整试验报告。"
+],
+"limitations": [
+"条目无摘要正文，仅含状态信息。",
+"未披露对照疫苗、终点与随访时长。",
+"意见方向与审评依据未知。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述试验设计，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适用人群与接种策略未知，临床影响无法判断。"
+},
+"incremental_value": {
+"score": null,
+"reason": "缺乏与现有流感疫苗的对照数据，增量价值未知。"
+},
+"applicability": {
+"score": null,
+"reason": "年龄组、免疫原性、接种方案等均未披露。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无反应原性与有效性数据，获益/风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:14Z"
+}
+},
+"ced84dddf8b6": {
+"hash": "f10bdd3495b8baf9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Talemqi（taletrectinib）— EMA 人用药品审批报告：状态为“意见（Opinion）”",
+"summary_zh": "该条目仅为 EMA EPAR 索引信息，显示 Talemqi 的活性成分为 taletrectinib、状态为“Opinion”。未提供适应症、关键试验的缓解率、缓解持续时间、样本量或安全性数据。因此无法评估其相对现有治疗（如同类靶向药）的证据价值与治疗地位。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅显示药品名、成分与审评状态，缺少适应症、意见方向及任何疗效/安全性数据，属信息不足。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "条目无研究设计及结果数据，无法形成任何循证等级判断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "虽为具体小分子药物，但无对照数据或既往证据比较信息，无法判断是否新增证据。",
+"key_points": [
+"仅显示 taletrectinib（Talemqi）的 EMA 审评状态。",
+"适应症与疗效/安全性结果未披露。",
+"需查阅完整 EPAR 才能评估相对现行治疗的价值。"
+],
+"limitations": [
+"无摘要正文，仅含状态字段。",
+"意见方向与审评依据未知。",
+"不能以审评状态推断与同类药物的优劣。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与样本量，确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应症与治疗线位未知，临床影响无法判断。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未与现有治疗对照，增量价值未知。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群与生物标志物定义未披露。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益/风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:14Z"
+}
+},
+"cece7fba86fb": {
+"hash": "7ee7ad10c4052f62",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Pimjetmi（pimicotinib）— EMA 人用药品审批报告：状态为“意见（Opinion）”",
+"summary_zh": "该条目仅为 EMA EPAR 索引信息，显示 Pimjetmi 的活性成分为 pimicotinib、状态为“Opinion”。未提供适应症、试验设计、主要终点结果或安全性信息。无法据此判断其证据等级或对临床实践的影响。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅含药品名、成分与审评状态字段，无适应症、意见结论及结果数据，结论待定。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "信息量仅限于监管状态标签，无方法学或结果数据，证据价值无法评估。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "未披露任何试验数据或与现有标准治疗的比较，无法判断是否新增循证证据。",
+"key_points": [
+"仅显示 pimicotinib（Pimjetmi）的 EMA 审评状态。",
+"适应症、终点与安全性数据均未披露。",
+"监管动态不能用于推断疗效优劣。"
+],
+"limitations": [
+"条目无摘要正文，仅含状态信息。",
+"意见方向与审评依据未知。",
+"未提供对照药物与随访时长等关键要素。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计描述，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据与样本量，确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应症与治疗地位未知，影响无法判断。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未提供与既有治疗的比较信息。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、剂量与给药方案未披露。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益/风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:14Z"
+}
+},
+"cec318316954": {
+"hash": "8d76756ea665196f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Ambelvist（gadoquatrane）EMA EPAR：状态为“意见”（Opinion）",
+"summary_zh": "EMA 欧洲公共评估报告（EPAR）页面显示，Ambelvist（活性成分 gadoquatrane）当前状态为“Opinion”（审评意见阶段）。该条仅为监管目录信息，未提供适应症、关键试验设计、样本量或任何疗效与安全性结果。不能据此推断其疗效、比较优势或最终是否获批。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“Status: Opinion”这一状态标签，缺少适应症、剂量、人群及结果数据，无法判断具体结论内容。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "属于审评阶段目录信息，不含可供评估的研究设计、样本量或结果数据；监管状态不等于疗效证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "EPAR“意见”通常基于企业提交的申报资料，但本输入未呈现任何原始或汇总数据，无法判断其是否在既往标准治疗之外新增了循证证据。",
+"key_points": [
+"仅为 EMA EPAR 状态标签（Opinion），非批准、非召回、非完整评估报告",
+"未提供适应症、研究设计、样本量或结果数据",
+"监管审评动态不能用于比较不同药物的疗效或安全性"
+],
+"limitations": [
+"缺少适应症与治疗领域信息，无法定位临床场景",
+"无任何疗效/安全性数据，无法评估证据确定性",
+"“Opinion”是审评过程中的环节，不等于最终上市批准；意见可能为正面或负面，本输入未说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计、对照设置或分析方法信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据与效应量，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应症与疗效数据缺失，无法判断对临床实践的影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "未见与既有标准治疗对照的信息，增量价值未知"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群、地域与使用条件，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或获益数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:23Z"
+}
+},
+"cea23289ed34": {
+"hash": "522161e29395cf1e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Lipfendra（enlicitide）EMA EPAR：状态为“意见”（Opinion）",
+"summary_zh": "EMA 欧洲公共评估报告（EPAR）页面显示，Lipfendra（活性成分 enlicitide）状态为“Opinion”。条目仅为监管目录信息，未列出适应症、关键研究设计或任何疗效与安全性结果。不能据此得出疗效或与其他治疗比较的结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有“Status: Opinion”状态，未包含适应症、结果或意见方向（正面/负面），结论不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "信息仅为审评状态，缺少研究设计、样本与结果，无法形成循证价值判断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "申报资料可能包含新的试验数据，但本输入未呈现，无法判断是否相对现有证据有增量。",
+"key_points": [
+"仅为 EMA EPAR 状态标签（Opinion）",
+"无适应症、样本量、终点或结果信息",
+"审评意见不等同于批准，也不构成疗效结论"
+],
+"limitations": [
+"治疗领域与适应症信息缺失",
+"无疗效/安全性数据，无法评估证据强度",
+"未说明意见方向与后续程序（如是否进入上市许可）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计或偏倚控制信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应症与效应量未知，临床影响无法评估"
+},
+"incremental_value": {
+"score": null,
+"reason": "无与现有治疗对照的信息，增量价值未知"
+},
+"applicability": {
+"score": null,
+"reason": "未提供适用人群与使用条件，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:23Z"
+}
+},
+"ce7e5d6f94dd": {
+"hash": "e8cb8031c6249e5c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Beqalzi（sonrotoclax）EMA EPAR：状态为“意见”（Opinion）",
+"summary_zh": "EMA 欧洲公共评估报告（EPAR）显示，Beqalzi（活性成分 sonrotoclax）状态为“Opinion”。输入仅为监管目录条目，无适应症、研究设计、样本量或疗效/安全性数据。不能由审评状态推断临床获益或与其他方案的高下。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅给出审评状态标签，缺少适应症、终点与结果等实质内容。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "仅有审评阶段状态，未提供可评估的研究方法或结果信息。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "无法从本条目判断申报所依据的试验及其相对既有证据的增量。",
+"key_points": [
+"仅为 EMA EPAR 状态标签（Opinion）",
+"缺少适应症与关键试验细节",
+"监管动态不能替代同行评议的完整数据报告"
+],
+"limitations": [
+"无适应症/治疗领域信息",
+"无结果与安全性数据",
+"未说明意见方向与后续审批状态"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计与分析方法信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无效应量与统计信息，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应症与疗效数据缺失，临床影响无法评估"
+},
+"incremental_value": {
+"score": null,
+"reason": "无现有治疗对照信息，增量价值未知"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群与使用条件未说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:23Z"
+}
+},
+"ce370850bc1e": {
+"hash": "b8172d0050e092d0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Bevqolva（bevacizumab）EMA EPAR：状态为“意见”（Opinion）",
+"summary_zh": "EMA 欧洲公共评估报告（EPAR）显示，Bevqolva（活性成分 bevacizumab）状态为“Opinion”。该条仅提供监管状态，未含适应症、生物类似药可比性数据或任何结果。不能据此判断其与原研或其他产品的疗效与安全性等同性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有状态标签，缺少适应症、可比性研究或其他结果信息。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "为监管目录信息，无研究设计、样本量与结果，无法评估证据价值。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若为生物类似药，其申报数据多为可比性验证而非新增疗效证据，但本输入未提供任何此类信息，故无法确认。",
+"key_points": [
+"仅为 EMA EPAR 状态标签（Opinion）",
+"未提供适应症、可比性研究或安全性信息",
+"生物类似药类产品的审评状态不等同于疗效优势证据"
+],
+"limitations": [
+"无适应症与参照药信息",
+"无可比性/疗效/免疫原性数据",
+"意见方向与最终许可结果未说明"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供可比性研究或临床试验设计信息，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性未知"
+},
+"clinical_impact": {
+"score": null,
+"reason": "适应症与结果缺失，临床影响无法评估"
+},
+"incremental_value": {
+"score": null,
+"reason": "若为生物类似药，增量价值取决于可比性数据，本输入未提供"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群与使用条件未说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性/免疫原性数据，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:23Z"
+}
+},
+"ce11ee88bd24": {
+"hash": "aa61622573287eac",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Tachymist（etripamil）EMA 审评意见状态",
+"summary_zh": "该条目仅显示 EMA 欧洲公共评估报告（EPAR）中 Tachymist（etripamil）的状态为“Opinion”（审评意见），未提供适应症、关键研究设计、疗效或安全性结果，也未披露意见的具体内容。作为监管动态，它不能被视为获批结论，也不能据此推断疗效或与其他治疗比较的优劣。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有监管状态标签“Opinion”，缺少意见内容、适应症及数据细节，方向和结论均不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "输入仅为 EPAR 登记状态，无研究设计、样本量、终点结果或审评结论细节，无法评估循证价值；监管意见本身也不等同于完整同行评议证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "监管意见可能基于尚未展示的新数据，但材料未提供任何结果，无法判断是否相对既往证据新增信息。",
+"key_points": [
+"Tachymist（etripamil）在 EMA EPAR 中的状态为“Opinion”，不是批准信息。",
+"未提供适应症、疗效、安全性或审评意见的具体内容。",
+"不能据此与其他治疗进行疗效或获益风险比较。"
+],
+"limitations": [
+"仅有登记/状态信息，缺少审评意见全文和关键数据。",
+"监管动态不能替代临床试验结果或指南推荐。",
+"无法判断证据确定性、适用人群及增量价值。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、样本、终点或审评方法细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据或证据等级信息，无法判断确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "意见内容与适应症未知，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未展示相对现有标准治疗的新数据，增量价值未知。"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群、疾病阶段和用药场景均未提供。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效和安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:51:27Z"
 }
 }
 }
