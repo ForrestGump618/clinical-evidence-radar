@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T22:10:38Z",
+ "updated_at": "2026-12-29T22:20:19Z",
  "items": {
+  "ce8a180d3963": {
+   "title": "Kettering Health reaches new agreement with Anthem, ensuring patients can maintain in-network access to care",
+   "title_zh": "Kettering Health 与 Anthem 达成新协议，保障患者维持网络内就医可及性",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-29T22:14:00Z",
+   "first_seen_at": "2026-12-29T22:20:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/kettering-health-reaches-new-agreement-with-anthem-ensuring-patients-can-maintain-in-network-access-to-care-302976113.html",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce415bb01dbc": {
    "title": "ORGANIZE: Ways & Means Investigation Suggests Organ Donation Corruption, Bringing Patients and Whistleblowers Closer to Justice",
    "title_zh": "ORGANIZE：众议院筹款委员会调查提示器官捐献腐败问题，患者与举报人更接近获得追责",
@@ -17232,6 +17248,22 @@
    "url": "https://ascopost.com/articles/2026/12-december/sabcs-2026-preclinical-research-suggests-vaccine-could-overcome-parp-resistance-in-brca12-mutated-breast-cancer/",
    "evidence_value_score": 26,
    "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce31fc5c27aa": {
+   "title": "Drugs@FDA · KINDOSYS · NDA218679",
+   "title_zh": "FDA 批准 SAOL INTERNATIONAL DEVELOPMENT LIMITED 的 KINDOSYS 原始申请（NDA218679）",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-11T00:00:00Z",
+   "first_seen_at": "2026-12-29T22:20:19Z",
+   "organization": "U.S. FDA",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=218679",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce2fdf4b0743": {
