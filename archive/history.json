@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T17:10:15Z",
+ "updated_at": "2026-12-29T17:20:16Z",
  "items": {
   "cea026b6e8ed": {
    "title": "Powered by MRP Introduces DARWIN™ RFX, Featuring Newly FDA-Approved Fractional RF Technology for Surface Skin Tightening",
@@ -1428,7 +1428,7 @@
   },
   "ce8a60a50de5": {
    "title": "Anti-vascular endothelial growth factor therapy for corneal neovascularization in sterile inflammatory conditions: A systematic review.",
-   "title_zh": "",
+   "title_zh": "抗VEGF治疗无菌性炎症相关角膜新生血管的系统评价",
    "item_type": "research",
    "specialty_id": "ophthalmology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1620,7 +1620,7 @@
   },
   "ce31e4d37a05": {
    "title": "Effects of Chewing Gum During the First Stage of Labor on Maternal Pain, Anxiety, Fatigue, and Thirst: A Randomized Controlled Trial.",
-   "title_zh": "",
+   "title_zh": "第一产程咀嚼口香糖对产妇疼痛、焦虑、疲乏和口渴影响的随机对照试验",
    "item_type": "research",
    "specialty_id": "obgyn",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1630,13 +1630,13 @@
    "pmid": "43245004",
    "doi": "10.4103/njcp.njcp_7_26",
    "url": "https://europepmc.org/article/MED/43245004",
-   "evidence_value_score": 55,
+   "evidence_value_score": 50,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce25e5836bc5": {
    "title": "Matching individuals to digital single-session interventions for depression: a machine-learning analysis of treatment-effect heterogeneity.",
-   "title_zh": "",
+   "title_zh": "基于机器学习的数字单次干预抑郁治疗效应异质性匹配分析",
    "item_type": "research",
    "specialty_id": "psychiatry",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1646,9 +1646,9 @@
    "pmid": "43244838",
    "doi": "10.1017/s003329172610693x",
    "url": "https://europepmc.org/article/MED/43244838",
-   "evidence_value_score": 55,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce1ccad0ba20": {
    "title": "Efficacy and Safety of 500mg of Fulvestrant",
@@ -2036,7 +2036,7 @@
   },
   "ce49fe8d915b": {
    "title": "Diagnostic performance of artificial intelligence algorithms in predicting atrial fibrillation from sinus-rhythm electrocardiograms: a systematic review and meta-analysis.",
-   "title_zh": "",
+   "title_zh": "人工智能算法从窦性心律心电图预测心房颤动的诊断性能：系统评价与meta分析",
    "item_type": "research",
    "specialty_id": "cardiology",
    "published_at": "2026-12-25T00:00:00Z",
@@ -2046,9 +2046,9 @@
    "pmid": "43241950",
    "doi": "10.1136/openhrt-2026-004470",
    "url": "https://europepmc.org/article/MED/43241950",
-   "evidence_value_score": 55,
+   "evidence_value_score": 60,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce32907e5678": {
    "title": "[Expert consensus on defecography in the evaluation of chronic constipation (2026 edition)].",
@@ -2388,7 +2388,7 @@
   },
   "ced8e185daeb": {
    "title": "Agitation and delirium in the last days of life: terminology and management-systematic review and narrative synthesis.",
-   "title_zh": "",
+   "title_zh": "生命最后数日的激越与谵妄：术语与管理——系统综述与叙事整合",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-24T00:00:00Z",
@@ -2399,7 +2399,7 @@
    "doi": "10.1136/spcare-2025-005872",
    "url": "https://europepmc.org/article/MED/42448443",
    "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
   "cece35f55127": {
@@ -2516,7 +2516,7 @@
   },
   "ce68e2053ba9": {
    "title": "Planned vs. Achieved Implant Positioning Accuracy of Patient-Specific Acetabular Components in Revision Total Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
-   "title_zh": "",
+   "title_zh": "翻修全髋关节置换中患者个性化髋臼假体的计划与实际植入位置准确度：系统综述与 Meta 分析",
    "item_type": "research",
    "specialty_id": "orthopedics",
    "published_at": "2026-12-24T00:00:00Z",
@@ -2526,9 +2526,9 @@
    "pmid": "43239868",
    "doi": "10.2106/jbjs.rvw.26.00092",
    "url": "https://europepmc.org/article/MED/43239868",
-   "evidence_value_score": 55,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce66f62782a9": {
    "title": "A vitamin checkpoint for antitumor CD8+ T cells",
@@ -14324,7 +14324,7 @@
   },
   "ce01a0e9b47c": {
    "title": "MUC19 is a genetic factor for severe COVID-19 in individuals of East Asian ancestry.",
-   "title_zh": "",
+   "title_zh": "MUC19 是东亚人群重症 COVID-19 的遗传易感/保护相关因子",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-12-16T00:00:00Z",
@@ -14334,13 +14334,13 @@
    "pmid": "43199529",
    "doi": "10.1038/s41564-026-02515-z",
    "url": "https://europepmc.org/article/MED/43199529",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 62,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce007cd2cdab": {
    "title": "Local anesthetics for intrauterine device placement.",
-   "title_zh": "",
+   "title_zh": "宫内节育器放置的局部麻醉（Cochrane 系统综述）",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-16T00:00:00Z",
@@ -14350,9 +14350,9 @@
    "pmid": "43192907",
    "doi": "10.1002/14651858.cd015612.pub2",
    "url": "https://europepmc.org/article/MED/43192907",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 76,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce38fa42d5f4": {
    "title": "Diabetes-Associated Microbiota Blunt Alveolar Macrophage Influenza Defense in Mice",
@@ -19076,7 +19076,7 @@
   },
   "ce2c6a1c29db": {
    "title": "Diabetic foot disease.",
-   "title_zh": "",
+   "title_zh": "糖尿病足病（Diabetic foot disease）综述",
    "item_type": "research",
    "specialty_id": "endocrinology",
    "published_at": "2026-11-19T00:00:00Z",
@@ -19086,9 +19086,9 @@
    "pmid": "43058134",
    "doi": "10.1038/s41572-026-00752-4",
    "url": "https://europepmc.org/article/MED/43058134",
-   "evidence_value_score": 55,
+   "evidence_value_score": 50,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ced83dcf00ce": {
    "title": "Non-hormonal management of menopause symptoms-the statement of the European Society of Gynecology.",
@@ -19108,7 +19108,7 @@
   },
   "ce414736cdb8": {
    "title": "The case for preventive prostatectomy in patients with a high risk of malignancy.",
-   "title_zh": "",
+   "title_zh": "高危男性预防性前列腺切除的论证（The case for preventive prostatectomy）",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-18T00:00:00Z",
@@ -19118,9 +19118,9 @@
    "pmid": "43052368",
    "doi": "10.1038/s41585-026-01213-z",
    "url": "https://europepmc.org/article/MED/43052368",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ced8ac320f4d": {
    "title": "Clinical recommendations on monitoring and management of bone health in adults with Duchenne Muscular Dystrophy and transition to adult care: A national Delphi consensus study.",
@@ -19156,7 +19156,7 @@
   },
   "ce7812524e51": {
    "title": "Psychedelic treatment for headache disorders.",
-   "title_zh": "",
+   "title_zh": "致幻剂治疗头痛障碍（Psychedelic treatment for headache disorders）",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-11-17T00:00:00Z",
@@ -19166,9 +19166,9 @@
    "pmid": "43045758",
    "doi": "10.1038/s41582-026-01285-w",
    "url": "https://europepmc.org/article/MED/43045758",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce6aca5296f0": {
    "title": "Sex differences in cancer prevention and patient perceptions among people aging with HIV",
@@ -19188,7 +19188,7 @@
   },
   "ce27c0539863": {
    "title": "Imaging for localizing and therapeutic management of primary aldosteronism: the primary aldosteronism imaging outcome consensus.",
-   "title_zh": "",
+   "title_zh": "原发性醛固酮增多症影像定位与治疗管理共识（PAIO共识）",
    "item_type": "research",
    "specialty_id": "endocrinology",
    "published_at": "2026-11-17T00:00:00Z",
@@ -19198,9 +19198,9 @@
    "pmid": "43045815",
    "doi": "10.1038/s41574-026-01325-x",
    "url": "https://europepmc.org/article/MED/43045815",
-   "evidence_value_score": 55,
+   "evidence_value_score": 62,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce1f9efbaa21": {
    "title": "Innate immune memory of past hepatic injury promotes ischemic cardiac inflammation",

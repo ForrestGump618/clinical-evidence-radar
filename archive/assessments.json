@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T17:13:09Z",
+"updated_at": "2026-12-29T17:22:41Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -8803,31 +8803,58 @@
 }
 },
 "ce01a0e9b47c": {
-"hash": "4f8670161b8b92ca",
+"hash": "159546c39cc81cb6",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "MUC19 是东亚人群重症 COVID-19 的遗传易感/保护因素",
-"summary_zh": "该研究在日本人群开展 GWAS，发现包括 MUC19 与 CAMK1G 在内的东亚人群特异性位点与重症 COVID-19 风险相关（呈保护性）。摘要提示感染期间唾液腺黏蛋白表达发生改变，强调人群特异性遗传因素的意义。目前摘要仅给出位点层面的方向性结论，未提供样本量、效应值与验证队列信息。",
-"clarity_level": "moderate",
-"clarity_reason_zh": "摘要明确了研究设计（日本人群 GWAS）、发现的基因（MUC19、CAMK1G）与结论方向（东亚特异性保护位点），但缺少样本量、效应量、能否复制及统计阈值，结论的量化确定性有限。",
+"title_zh": "MUC19 是东亚人群重症 COVID-19 的遗传易感/保护相关因子",
+"summary_zh": "在日本开展的全基因组关联研究纳入 3087 例重症 COVID-19 病例与 55,896 例对照（东亚人群），发现两个东亚人群特异的保护性位点（12q12 的 MUC19 与 1q32 的 CAMK1G），并在另一队列中重复验证。长读长测序提示保护性 SNV（rs17128494-G）标记一个 VNTR 单倍型（11,710 bp，CT 重复数≥15）；单细胞 RNA 测序显示 MUC19 在唾液腺与免疫基因共表达，COVID-19 患者小唾液腺黏蛋白表达失调、MUC19 下降。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出研究设计（GWAS+重复验证+长读长与单细胞测序）、样本量、位点与功能验证结果，主要发现表述清楚。",
 "evidence_value_level": "moderate",
-"evidence_value_score": 60,
-"evidence_value_reason_zh": "属新发现的遗传关联证据：若得到独立队列验证，可增进对东亚人群重症 COVID-19 机制与风险分层的理解，但目前仅是发现性 GWAS，尚无功能验证或临床效用信息，不足以改变实践。",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "遗传关联设计严谨、样本量大且具独立重复与功能学佐证，属高质量机制发现；但为病原相关遗传易感性研究，缺乏干预或临床效用验证，不能直接转化为诊疗推荐。",
 "adds_new_evidence": "yes",
-"new_evidence_reason_zh": "相较既有以欧洲人群为主的 COVID-19 宿主遗传学证据，该研究新增了东亚人群特异性位点（MUC19、CAMK1G）的发现，具有增量证据价值。",
+"new_evidence_reason_zh": "提供了东亚人群特异的既往未报告易感/保护位点及其功能学线索，补充了以欧洲人群为主的遗传学证据缺口。",
 "key_points": [
-"日本人群 GWAS 发现东亚特异性重症 COVID-19 相关位点 MUC19 与 CAMK1G",
-"提示唾液腺黏蛋白表达改变可能参与感染过程",
-"强调宿主遗传学证据的人群可推广性问题"
+"东亚人群 GWAS 识别 MUC19（12q12）与 CAMK1G（1q32）两个保护性位点并获重复验证",
+"rs17128494-G 标记特定 VNTR 单倍型（CT 重复≥15），具有功能学线索",
+"患者小唾液腺黏蛋白基因表达失调、MUC19 减少，提示黏膜免疫机制"
 ],
 "limitations": [
-"仅有期刊摘要式简介，缺乏样本量、效应值、复制队列与统计学细节",
-"未提供功能实验或临床风险预测效用数据",
-"尚未在独立东亚及跨族群队列中验证其普适性"
+"仅限东亚（日本）人群，向其他族裔外推需另行验证",
+"遗传关联不能推断因果或临床效用，尚无风险分层工具的验证",
+"摘要未提供效应量（OR/CI）与人群归因风险等量化细节"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "大样本病例对照 GWAS 结合独立队列重复验证、长读长测序与单细胞功能验证，设计层次完整。"
+},
+"certainty_of_evidence": {
+"score": 70.0,
+"reason": "位点经重复验证并有功能学支持，但为单项人群研究，效应量与统计稳健性细节未在摘要中呈现。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "目前仅为机制与易感性发现，未评估筛查、预防或治疗干预，对现行临床实践影响有限。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "填补非欧洲人群遗传易感性数据的空白，提供新位点与功能线索。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "适用对象限于东亚人群的遗传研究与风险分层探索，多族裔应用需进一步验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及干预，无获益-风险比较可评分。"
+}
+},
+"assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T05:12:07Z"
+"assessed_at": "2026-12-29T17:21:48Z"
 }
 },
 "cefafab5af15": {
@@ -54945,6 +54972,611 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T17:13:09Z"
+}
+},
+"ce8a60a50de5": {
+"hash": "34b2ed46e2b6d790",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "抗VEGF治疗无菌性炎症相关角膜新生血管的系统评价",
+"summary_zh": "该系统评价检索至2025年4月，纳入15项研究，因方法学异质性大未做meta分析，仅作叙述性综合。结果显示结膜下或基质内注射贝伐珠单抗（1.25–2.5 mg）可使新生血管面积减少约25–50%，局部滴用1%雷珠单抗或贝伐珠单抗约减少55%和47%血管管径/面积，注射治疗总体耐受良好。作者认为超说明书抗VEGF治疗可作为无菌性炎症性CNV短期退缩的辅助手段。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "对短期新生血管退缩的效应方向和幅度描述较一致，但摘要明确因异质性未行定量合并，且最优长期给药与再治疗策略在摘要中被截断，推荐强度与适用范围仍不明确。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "为遵循PRISMA 2020的系统检索与叙述性综合，证据层级较高但纳入研究多为小样本、异质性高、缺乏定量合并与对照，属于对既有超说明书证据的整理与验证性支持，而非高确定性新证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "本身不产生新的原始数据，是对已有小样本研究的综合；在短期辅助治疗这一结论上更多是汇总和确认，是否改变实践取决于各研究的质量与适用人群，仅凭摘要无法判定为新增确证性证据。",
+"key_points": [
+"15项研究、叙述性综合，未行meta分析",
+"贝伐珠单抗注射可使CNV面积减少约25–50%，局部滴用约47–55%",
+"注射给药总体耐受良好，贝伐珠单抗因成本低为最常用药物"
+],
+"limitations": [
+"纳入研究数量少、方法学异质性大，缺乏对照与定量合并",
+"摘要被截断，长期疗效、再治疗方案与安全性数据不可见",
+"超说明书用药，缺乏大样本随机对照证据支持长期使用"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "PRISMA检索与双人筛选流程规范，但无定量合并、纳入研究多为小样本观察性设计且异质性大。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "异质性高、样本小、缺乏随机对照，效应量区间宽，确定性有限。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "可为无菌性炎症性CNV的短期辅助治疗提供参考，但不改变长期管理标准。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "属既有超说明书证据的综合整理，增量有限。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "聚焦无菌性角膜融化、炎症性及神经营养性角膜病变，人群较窄但临床可及。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "短期注射耐受性较好，但长期反复用药的安全性与最佳剂量未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:21:33Z"
+}
+},
+"ce31e4d37a05": {
+"hash": "48677468c6b9ad14",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "第一产程咀嚼口香糖对产妇疼痛、焦虑、疲乏和口渴影响的随机对照试验",
+"summary_zh": "土耳其一家州立医院的单中心平行对照RCT，纳入94名产妇（每组47例），干预组在常规产时护理基础上咀嚼口香糖。干预后疼痛评分低于对照组（5.7±2.4 vs 8.6±0.9，均值差-2.92，95%CI -3.90至-1.94），焦虑、疲乏和口渴亦改善（摘要截断）。作者认为咀嚼口香糖是一种低成本、易实施的非药物支持策略。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要结局方向和组间差值明确，但为单中心小样本、结局主观、摘要被截断（P值、其余结局及盲法信息不全），推荐表述为'可考虑'的辅助措施，尚不足以形成强推荐。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 50,
+"evidence_value_reason_zh": "是针对新问题的原创RCT，设计基本合理且已注册，但样本量小、单中心、未说明盲法、结局为视觉模拟量表主观测量，效应量（疼痛差近3分）偏大需外部队列验证，属增量性证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了咀嚼口香糖用于第一产程的新随机对照数据，此前该领域证据主要来自小规模或观察性研究，属于新增原始证据（但证据强度有限）。",
+"key_points": [
+"单中心RCT，94名产妇，干预为第一产程咀嚼口香糖",
+"疼痛VAS组间差-2.92分（95%CI -3.90至-1.94）",
+"低成本、易实施，已注册NCT06959940"
+],
+"limitations": [
+"单中心、样本量小（每组47例），外部推广受限",
+"结局均为主观VAS量表，未见盲法/分配隐藏信息",
+"摘要截断，P值、焦虑/疲乏/口渴具体结果及随访缺失"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "随机分组已注册，但单中心小样本、未描述盲法与样本量估算细节。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "小样本单中心、主观结局、效应量偏大，缺乏重复验证。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "作为辅助性非药物措施可能改善产时舒适度，不改变产科核心处理。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为低成本非药物干预提供了新的随机对照数据。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "在限制经口摄入的产时场景可能适用，但需在不同产科体系验证。"
+},
+"benefit_risk": {
+"score": 65.0,
+"reason": "咀嚼口香糖风险极低，主要权衡误吸等潜在顾虑，获益风险比良好。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:21:33Z"
+}
+},
+"ce25e5836bc5": {
+"hash": "db0d0d5a6a1f913b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于机器学习的数字单次干预抑郁治疗效应异质性匹配分析",
+"summary_zh": "对一项n=7505美国成人众包大型随机试验的二次分析，用广义随机森林估计12种数字单次干预（SSI）相对注意对照的个体化条件平均处理效应，并以潜剖面分析划分人群簇。总体上任何SSI仅带来很小获益（PHQ-9调整均值差0.33，d=0.07），但按异质性匹配后平均获益约0.92分（d=0.20），接近随机分配的3倍。作者指出该结果仍属初步，需前瞻性验证。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要统计结果和效应量区间表述清晰，但作者自述为探索性二次分析、需前瞻性验证，属于假设生成而非确定结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "为大样本RCT的事后异质性分析，方法学有一定先进性，但多重比较、分簇建模存在过拟合风险、缺乏独立验证，且总体效应量极小，尚不足以指导临床匹配决策。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了'按个体特征匹配SSI可提升获益'的新分析性证据，但属探索性推断，不能视为已验证的临床策略。",
+"key_points": [
+"n=7505众包成人，12种数字SSI对照试验的二次分析",
+"总效应量小（d=0.07），匹配策略估计获益约0.92 PHQ-9分（d=0.20）",
+"作者明确需前瞻性验证"
+],
+"limitations": [
+"事后/二次分析，多重比较与过拟合风险",
+"样本来自众包美国成人，非临床就诊人群",
+"缺乏独立样本前瞻性验证，未评估长期结局"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "基于随机化大样本并采用GRF估计CATE，但为二次分析、分簇与阈值选择可能过拟合。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "探索性分析、缺乏独立验证，效应量小且置信区间未在摘要中完整给出。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "提示可能的个性化匹配方向，但尚不能改变抑郁干预的分配方式。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "相较既有'平均效应小'的证据，提供了治疗效应异质性的新视角。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "众包成人抑郁症状人群，与临床门诊及重度抑郁人群差异较大。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "数字单次干预风险低，但过度依赖匹配模型可能造成错误分配。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:21:33Z"
+}
+},
+"ce49fe8d915b": {
+"hash": "e2f7a570ad70aa95",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "人工智能算法从窦性心律心电图预测心房颤动的诊断性能：系统评价与meta分析",
+"summary_zh": "检索至2026年3月，纳入18项研究，其中12项进入诊断准确性meta分析，用QUADAS-2评价质量并按预测时间窗分层。短期预测汇总敏感度0.75、特异度0.77、SROC AUC 0.82；中期与长期AUC分别为0.83和0.76，各时间窗间无显著差异。5项研究显示AI模型AUC显著高于CHARGE-AF评分（差值0.08，95%CI 0.02–0.14）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "汇总敏感度、特异度和AUC及其置信区间明确，但研究间异质性较大（敏感度区间宽）、AI模型种类不一，且仅完成诊断准确性层面评价，尚无临床结局或成本效益证据。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "方法学较规范（预注册检索、QUADAS-2、meta回归与发表偏倚评估、与CHARGE-AF对比），但纳入研究多为回顾性/建模研究、异质性高、敏感度中等，属于支持性增量证据而非改变筛查路径的确证性证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "以系统评价和meta分析形式汇总了AI-ECG窦律心电预测AF的诊断性能，并与传统临床风险评分对比，提供了定量汇总的新证据（但基于已有研究）。",
+"key_points": [
+"12项研究进入诊断准确性meta分析",
+"短期窗口汇总敏感度0.75、特异度0.77、SROC AUC 0.82",
+"5项研究中AI模型AUC较CHARGE-AF高0.08（95%CI 0.02–0.14）"
+],
+"limitations": [
+"纳入研究异质性高，敏感度置信区间宽（如中期0.31–0.93）",
+"多为回顾性/建模研究，缺乏前瞻性筛查并验证临床结局",
+"摘要截断，HR等结局关联数据与偏倚评估细节不完整"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "多库检索、QUADAS-2质量评价、按时间窗分层、meta回归与发表偏倚检验，流程较规范。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "各时间窗点估计较一致，但纳入研究异质性大且置信区间宽。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "提示AI-ECG可作为AF筛查的补充工具，但敏感度与特异度尚不足以独立替代诊断。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "首次以meta分析形式量化AI模型相较CHARGE-AF的AUC增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "基于常规12导联窦律心电，场景通用，但模型与人群差异未充分分层。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "作为无创筛查工具风险低，主要风险为假阳性与后续检查过度，摘要未量化。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:21:33Z"
+}
+},
+"ced8e185daeb": {
+"hash": "da7cd7cd3ce429db",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "生命最后数日的激越与谵妄：术语与管理——系统综述与叙事整合",
+"summary_zh": "该系统综述检索 Medline/Embase/PsycINFO，纳入 29 项研究并进行主题整合，聚焦安宁疗护中生命末期谵妄与「终末期激越」等术语的使用。共归纳出三个主题：定义与术语不一致、临终场景下病因识别（如将「终末期谵妄」视为不可逆）、以及术语对评估与管理及患者/家属/员工情感影响的连锁作用。作者认为术语混用可能加重低活动型谵妄的识别不足，并妨碍对可逆因素的评估。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要给出明确的检索库、纳入研究数（29 项）、三个主题与结论方向，定性结论表述清晰，无疗效估计值需判断。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "属规范的系统综述与主题整合，对概念与实践障碍有解释价值，但为定性/话语分析类证据，非干预效应比较，且仅限英文文献、部分全文不可得，因此不能提供疗效或强推荐级别证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "不产生新的对照性临床结局数据，而是对既有文献中术语使用与影响的再整合；其新增价值在于概念澄清与提示照护缺陷，而非新增疗效证据。",
+"key_points": [
+"术语「terminal agitation/终末期谵妄」与诊断性术语混用，定义不一致",
+"术语使用影响评估与管理决策，并牵连患者、家属与医护的情感负担",
+"「terminal」前缀可能阻碍对可逆因素的评估，低活动型谵妄易被漏识别"
+],
+"limitations": [
+"仅检索英文文献，存在语言偏倚",
+"部分相关全文无法获取，可能遗漏证据",
+"为叙事性/主题整合，未做效应量合并，无法给出干预推荐强度"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "三库检索、三名评价者独立筛选、主题整合，流程较规范；但未报告偏倚评估工具与 GRADE，属定性合成而非效应量合成。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "定性主题结论与多数研究叙述一致，但证据基于话语/文本分析，缺少可量化的确定性评价。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "提示术语规范化可能改善临终谵妄的识别与管理流程，但未评估具体干预对患者结局的效果。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "对该领域术语混乱现象做了系统性归拢，属概念层面增量，非新的疗效证据。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "针对安宁疗护与临终场景，直接对应专科实践与人员培训，适用范围明确但限于英语国家文献背景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "非干预性研究，未比较获益与风险，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:21:48Z"
+}
+},
+"ce68e2053ba9": {
+"hash": "bc79ea4008a6e078",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "翻修全髋关节置换中患者个性化髋臼假体的计划与实际植入位置准确度：系统综述与 Meta 分析",
+"summary_zh": "该系统综述与 Meta 分析纳入 31 篇报告（31 个队列、882 例患者、888 髋），评估患者个性化髋臼假体（PSAI）在复杂翻修全髋关节置换中的计划-实际位置偏差。仅 5 个队列（85 髋）可纳入 CT 角度数据合并，外展角平均绝对偏差 3.75°（95%CI 3.17–4.32，I²=0%），前倾角 5.43°（95%CI 3.90–6.97，I²=65.3%）。髋旋转中心恢复接近解剖位置，多数研究报告功能改善，感染与不稳/脱位为常见并发症，但均为叙述性汇总。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "外展角与前倾角的合并数值及置信区间表达清晰，但可合并数据仅来自 85 髋的小亚组，其余结局为叙述性汇总，整体结论的确定性受限。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "虽为系统综述与随机效应 Meta 分析，但可定量合并的 CT 角度研究极少（5 个队列、85 髋），前倾角异质性较高（I²=65.3%），旋转中心、并发症与生存率为叙述性证据，不足以支撑高等级实践推荐。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "首次对该类假体的计划-实际定位偏差给出合并估计值，为该细分技术提供了此前缺少的量化汇总，但属于对既有队列的再汇总而非新原始数据。",
+"key_points": [
+"可合并的 CT 角度证据仅 5 个队列 85 髋，外展角偏差约 3.75°、前倾角约 5.43°",
+"CT 队列髋旋转中心恢复接近解剖位置；功能改善多为叙述性报告",
+"感染与不稳/脱位为最常报告的并发症，缺乏对照比较"
+],
+"limitations": [
+"定量合并样本量很小（85 髋），代表性有限",
+"前倾角合并存在中等异质性（I²=65.3%）",
+"并发症、生存率与功能结局未做对照合并，无法判断相对获益"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "三库检索、随机效应逆方差合并与敏感性分析，方法规范；但纳入研究多为单臂队列，缺乏偏倚评估与 GRADE 分级报告。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "合并亚组仅 85 髋且存在异质性，结果精确度与稳健性受限。"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "可为术者评估该类定制假体的定位精度提供参考数值，但未与常规假体对照，难以改变术式选择。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "提供了此前缺失的计划-实际偏差合并量，但基于少量单臂队列，属增量而非确定性证据。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "适用于复杂髋臼骨缺损翻修且具备 CT 设计条件的中心，推广受技术门槛与成本限制。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "报告感染与脱位等并发症但无对照组，获益-风险比无法量化比较。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:21:48Z"
+}
+},
+"ce007cd2cdab": {
+"hash": "b3659f23dab4b0dc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "宫内节育器放置的局部麻醉（Cochrane 系统综述）",
+"summary_zh": "该系统综述纳入 24 项 RCT（3064 名女性），评估常规 IUD 放置时局部麻醉与安慰剂/无处理的效果，采用 RoB 2 与 GRADE 评价。局部利多卡因可能在钳夹宫颈（tenaculum）时轻度减轻疼痛（MD -1.64，95%CI -2.31 至 -0.98；I²=73%，低确定性证据），对 IUD 放置时疼痛影响甚微（MD -0.94，95%CI -1.66 至 -0.21；I²=90%，低确定性证据）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "给出了明确的纳入研究数、比较组、效应量、置信区间、异质性与 GRADE 确定性等级，方向性结论清楚（获益幅度小、确定性低）。",
+"evidence_value_level": "high",
+"evidence_value_score": 76,
+"evidence_value_reason_zh": "Cochrane 级系统综述，多库检索至 2025 年 8 月、24 项 RCT 共 3064 例、使用 RoB 2 与 GRADE，可对「常规使用局部麻醉以减轻放置痛」这一常见实践给出明确的高质量结论，可能影响操作常规与咨询内容。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "以 GRADE 分级汇总了跨多地区、2010–2024 年发表的 24 项 RCT，更新并提高了该问题结论的确定性层级，属对现行实践的增量证据整固。",
+"key_points": [
+"局部利多卡因对钳夹宫颈痛可能有轻微减轻，但幅度小（MD -1.64）",
+"对 IUD 放置本身疼痛影响很小（MD -0.94），且为低确定性证据",
+"整体提示常规局部麻醉的临床意义有限，效应异质性较高"
+],
+"limitations": [
+"核心结局证据确定性为低，I² 高达 73%–90%，方案与药物剂型异质",
+"摘要仅呈现部分比较（局部利多卡因），注射类等其他给药途径结果未完整显示",
+"未呈现满意度、置器成功与血管迷走反应的具体量化结果"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 85.0,
+"reason": "Cochrane 规范流程：多库+试验注册库检索、RoB 2 偏倚评估、随机效应合并与逐结局 GRADE 分级。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "各核心结局的 GRADE 确定性为低，且统计异质性高（I² 最高 90%）。"
+},
+"clinical_impact": {
+"score": 70.0,
+"reason": "可直接用于术前咨询与是否常规使用局部麻醉的决策，明确多数女性疼痛获益有限。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "在既有 RCT 基础上完成严格分级汇总，为广泛存在的临床做法提供清晰定位。"
+},
+"applicability": {
+"score": 75.0,
+"reason": "纳入北美、南美、欧洲、亚洲与非洲的 24 项 RCT，人群与场景覆盖广，适用于常规间隔期 IUD 放置。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "局部给药总体安全性良好但获益幅度小，提示常规使用的获益-风险比不突出。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:21:48Z"
+}
+},
+"ce2c6a1c29db": {
+"hash": "7bd05f2bedd42be0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "糖尿病足病（Diabetic foot disease）综述",
+"summary_zh": "该文是《Nature Reviews Disease Primers》的综述性文章，概述糖尿病足病的疾病负担：2017年全球约1.99亿人患糖尿病足病，其中1860万人有足溃疡；溃疡后5年死亡率近30%，大截肢后超过70%。文中强调多数临床显性病变为神经缺血性，约50%的溃疡患者合并外周动脉疾病，并介绍WIfI分类、多学科'toe and flow'团队、血运重建、创面处理和减压治疗，以及溃疡愈合后1年复发率约40%、3年约60%的'缓解而非治愈'理念。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要概述了流行病学，以及已被广泛接受的WIfI风险分层与多学科管理模式，方向比较清晰，但没有给出分级推荐、具体阈值或操作路径，属于描述性综述而非可执行的推荐。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 50,
+"evidence_value_reason_zh": "这是顶级期刊的综合性叙述性综述，所引流行病学与管理框架与既有共识一致，具有教学和框架整合价值；但摘要未体现系统检索、证据分级或新的原始数据，因此无法达到高等级循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "全文为对既有流行病学与管理证据的归纳整合，未报告新的试验、队列或系统评价结果，不构成相对于现有标准实践的新增循证证据。",
+"key_points": [
+"全球疾病负担巨大，溃疡后5年死亡率近30%，大截肢后>70%，与多种晚期肿瘤相当。",
+"大多数临床显性糖尿病足病为神经缺血性，约50%溃疡患者合并外周动脉疾病，需以WIfI框架做风险分层。",
+"溃疡愈合应视为'缓解'：1年复发约40%、3年约60%，需终身随访和二级预防。"
+],
+"limitations": [
+"叙述性综述，摘要未说明检索策略与证据分级方法，可能存在选择性引用。",
+"无原始数据或头对头比较，不能据此推断具体干预措施的疗效大小。",
+"仅依据摘要评估，未核对完整参考文献、图表与作者利益冲突信息。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "属专家撰写的叙述性综述，摘要未体现系统检索、预设纳入标准或偏倚评估流程。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "流行病学数字（患病率、死亡率、复发率）与既有文献大体一致，但摘要未给出各来源研究的质量与异质性。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "强化WIfI分层、多学科团队与'缓解'理念，但均属既有实践，短期内改变指南的可能性小。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "主要整合并重述已知知识，相较既往综述增量有限。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "主题覆盖全球人群与多学科场景，适用面广，但未针对资源差异地区给出具体实施细节。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "综述未提供新的干预获益-风险比较数据，无法从摘要评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:22:41Z"
+}
+},
+"ce414736cdb8": {
+"hash": "faaa2c08a7daa69d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "高危男性预防性前列腺切除的论证（The case for preventive prostatectomy）",
+"summary_zh": "该文为《Nature Reviews Urology》的观点性文章，主张在携带BRCA等高风险生殖系突变的人群中，结合持续升高的PSA、PSA密度≥0.15、mpMRI（PI-RADS≥3）或直肠指诊异常等附加风险因素，对经过严格筛选并充分知情同意者考虑行风险消除性根治性前列腺切除（如RARP）。文中还提及内镜共聚焦显微成像与NeuroSAFE技术可能改善保留神经与功能结局，并强调需综合科学、手术、心理、伦理与法律因素。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章提出的是一个尚在论证阶段的观点性策略，它没有给出随机或前瞻性结局数据，没有明确的手术适应证边界与疗效阈值，而且摘要末尾被截断，因此实际上无法理解为可执行的推荐。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属观点/论证类文章（Perspective），依赖遗传风险与手术技术进步的间接证据推导，未提供预防性手术降低前列腺癌死亡率的直接实证，循证等级低。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文提出关于预防性前列腺切除的论证与框架，并未报告新试验或新队列数据，相对于现行以监测和风险分层为主的路径不构成新增循证证据。",
+"key_points": [
+"主张对高风险遗传携带者加上附加临床风险因素者，考虑风险消除性前列腺切除。",
+"技术改良（RARP、NeuroSAFE、内镜共聚焦成像）被视为提高可行性但未量化功能结局获益。",
+"明确需考虑心理、伦理与法律因素，实施前提是精准候选者筛选。"
+],
+"limitations": [
+"观点性文章，缺乏对照或前瞻性数据支持'预防性切除'能降低疾病特异性死亡。",
+"摘要未完整（末尾截断），无法评估作者对风险与获益的完整论述。",
+"'预防性'手术涉及过度治疗、性功能与尿控等损害，文中未提供可量化的净获益估计。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "论证性/观点性写作，无研究设计、样本量或统计分析信息。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "结论建立在遗传风险关联与手术技术进展的间接推理上，缺乏直接干预研究。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "若被采纳将显著改变路径，但当前缺乏数据支撑，短期难以进入正式指南。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "提出新概念但无新数据，增量主要是讨论层面的。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "仅适用于极窄的高度筛选、基因确诊并有附加风险因素的人群，且依赖高成本技术与知情同意流程。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要仅定性提及功能结局与风险，未给出获益-风险量化数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:22:41Z"
+}
+},
+"ce7812524e51": {
+"hash": "387426b20ea931ff",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "致幻剂治疗头痛障碍（Psychedelic treatment for headache disorders）",
+"summary_zh": "该文为《Nature Reviews Neurology》的观点性综述，回顾裸盖菇素、二甲基色胺、麦角酸二乙酰胺等在头痛医学中的历史角色，并指出患者社群推动了致幻剂在丛集性头痛等疾病中的重新关注。作者称丛集性头痛与偏头痛的临床试验支持裸盖菇素在过渡期治疗中的疗效与安全性，但明确承认现有临床与科学证据仍然有限，其他化合物和治疗模式的研究正在进行中，并讨论了安全性、实施与法律层面的顾虑。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要明确表述'证据有限'且多项研究仍在进行，未提供剂量、疗程、人群定位或对照效应量，属探索性讨论而非明确推荐。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "Perspective类文章，所依据的多为小型、开放标签或非对照研究，摘要未提供效应量与偏倚信息，证据不足以支持临床决策，但在患者需求强烈领域提示研究方向。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "文章为对既有文献与历史的综述性讨论，并声明证据有限、研究尚在进行，未报告新的试验结果，不构成新增循证证据。",
+"key_points": [
+"致幻剂在头痛医学有历史渊源，现主要由患者社群推动再次受到关注。",
+"摘要称小型临床试验支持裸盖菇素用于丛集性头痛/偏头痛的过渡期治疗，但证据有限。",
+"安全性、实施可行性与法律/监管问题仍是主要障碍。"
+],
+"limitations": [
+"观点性综述，摘要未列出各试验的样本量、盲法、对照设置等关键方法学信息。",
+"涉及受管制物质，外推至常规实践受法律、可及性与依从性影响。",
+"仅依据摘要评估，无法判断引用文献的质量与是否存在发表偏倚。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "叙述性Perspective，非系统评价，摘要未描述检索与偏倚评估方法。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "作者自述临床与科学证据有限，多为小型试验与病例观察。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "若未来证实，可能影响难治性头痛过渡治疗，但当前难以改变标准实践。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "对既有零散认识做了汇总，但未提供新数据或新分析。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "适用人群（如难治性丛集性头痛）狭窄，且受监管与可及性限制。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要仅定性提及安全性与法律顾虑，无量化安全数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:22:41Z"
+}
+},
+"ce27c0539863": {
+"hash": "c60837dd176ce6ad",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "原发性醛固酮增多症影像定位与治疗管理共识（PAIO共识）",
+"summary_zh": "该文为国际多学科专家组发布的共识声明（PAIO共识），围绕三个预设临床问题，给出关于原发性醛固酮增多症影像学应用的循证分级共识推荐：正常与异常肾上腺形态的影像学参数、不同亚型（偏侧化与非偏侧化）的影像学表现，以及CT/MRI/分子影像特征预测单侧肾上腺切除后生化缓解的可靠性。推荐重点涵盖利用CT、MRI和分子影像辅助筛选适合单侧肾上腺切除的患者。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "该文件为结构化共识，设定了预设临床问题并声明提供分级推荐，方向明确；但摘要未列出各推荐的具体内容和分级强度，实际可执行细节无法仅凭摘要确认。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "由国际多学科团队基于预设问题给出循证分级共识，可能填补影像学在原发性醛固酮增多症分型与手术筛选中的指南空白；但本质为专家共识，证据多来源于非随机诊断性研究，且摘要未呈现证据表，故未达高等级。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "共识整合并解释了既有影像学证据，形成新的实践指导文件，但未报告新的原始研究数据，因此不属于新增的循证医学证据（其价值在于证据综合与推荐形成）。",
+"key_points": [
+"围绕影像形态参数、亚型表现与术后生化缓解预测三个预设问题形成分级共识推荐。",
+"涵盖CT、MRI及分子影像在筛选单侧肾上腺切除候选者中的作用。",
+"可作为原发性醛固酮增多症影像定位与治疗决策的参考框架。"
+],
+"limitations": [
+"共识推荐基于现有证据分级，原文献中各条推荐的证据等级与专家投票细节未在摘要中体现。",
+"诊断准确性/预测价值类证据多来自单中心或非随机研究，外推性受限。",
+"仅依据摘要，无法核对推荐强度、利益冲突声明与适用人群限定条件。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "采用预设临床问题+多学科专家+证据分级的共识流程，方法学结构清晰，但摘要未说明系统检索与共识达成方法（如Delphi程序）。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "共识文件声明基于证据分级，但底层证据多为诊断性观察研究，确定性中等，摘要未呈现证据表。"
+},
+"clinical_impact": {
+"score": 65.0,
+"reason": "可直接指导影像检查选择与单侧肾上腺切除的患者筛选，对内分泌/外科决策有实质影响。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "影像学在原发性醛固酮增多症分型与手术筛选中的作用此前缺少统一共识，此文提供新的规范性整合。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "面向国际多学科临床实践，适用面较广，但分子影像等手段的可及性在不同地区差异较大。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供影像检查或手术筛选策略的获益-风险量化比较数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T17:22:41Z"
 }
 }
 }
