@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T01:10:15Z",
+ "updated_at": "2026-12-29T01:40:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T01:10:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 60 条；从当前候选池保留的 60 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T01:40:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 61 条；从当前候选池保留的 61 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 60,
-    "total_items": 1138,
+    "new_items": 61,
+    "total_items": 1139,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -973,6 +973,7 @@
    "ced853a9f80d",
    "cedd01ecb61f",
    "cee72733b5b6",
+   "cee89494d2ac",
    "ceeab29de6aa",
    "cef0adb4345f",
    "cef1ab8d5f49",
@@ -2001,6 +2002,23 @@
     "group": "新药、监管与解读",
     "type": "commentary",
     "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cee89494d2ac",
+    "title": "Setrusumab治疗成骨不全症（OI）的无缝设计随机II/III期研究：II期单盲剂量探索+III期双盲安慰剂对照评估疗效与安全性",
+    "original_title": "An Operationally Seamless, Randomized Phase 2/3 Study Consisting of a Phase 2 Single Blind, Dose-Evaluation Phase and a Phase 3 Double-Blind, Placebo-controlled Phase to Assess the Efficacy and Safety of Setrusumab in Subjects with Osteogenesis Imperfecta",
+    "summary": "这是一项由Ultragenyx申办的EU CTIS注册研究，采用II期单盲剂量评估与III期双盲安慰剂对照的无缝（operationally seamless）随机设计，计划入组53例成骨不全症（OI）受试者，干预为setrusumab对比5%葡萄糖溶液。公开信息列出了II期药代/药效（setrusumab血药浓度、P1NP/OCN骨转换标志物、DXA腰椎BMD z值）、安全性与免疫原性终点，以及III期影像学确认骨折年化发生率等关键次要终点。登记页面显示尚无结果（has_results=false），仅有注册信…",
+    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-510919-29-00",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cee89494d2ac",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cee89494d2ac.html",
+    "source_name": "EU CTIS · 欧盟临床试验信息系统",
+    "venue": "EU CTIS",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "关键临床试验",
+    "type": "trial",
+    "score": 7.5,
     "score_label": "信息不足",
     "tags": []
    }

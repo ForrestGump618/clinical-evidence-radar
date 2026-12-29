@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T01:10:27Z",
+"updated_at": "2026-12-29T01:40:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -50687,6 +50687,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T01:10:27Z"
+}
+},
+"cee89494d2ac": {
+"hash": "7e323a6df02beed7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Setrusumab治疗成骨不全症（OI）的无缝设计随机II/III期研究：II期单盲剂量探索+III期双盲安慰剂对照评估疗效与安全性",
+"summary_zh": "这是一项由Ultragenyx申办的EU CTIS注册研究，采用II期单盲剂量评估与III期双盲安慰剂对照的无缝（operationally seamless）随机设计，计划入组53例成骨不全症（OI）受试者，干预为setrusumab对比5%葡萄糖溶液。公开信息列出了II期药代/药效（setrusumab血药浓度、P1NP/OCN骨转换标志物、DXA腰椎BMD z值）、安全性与免疫原性终点，以及III期影像学确认骨折年化发生率等关键次要终点。登记页面显示尚无结果（has_results=false），仅有注册信息，无疗效或安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有试验注册信息，has_results为false，无任何结果数据；虽然II期药代/骨转换标志物和III期骨折年化发生率等终点名称已列明，但终点结果的方向与幅度完全未知，无法判断该研究结论是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "依据是EU CTIS注册记录，未提供研究结果，且未列出具体主要终点定义、随机化比例、样本量推算依据或统计分析计划细节；虽然注册状态为'已获授权'，但这只表示试验可启动，并不代表疗效或安全性结论。该注册信息本身不构成可用的循证医学证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "注册信息本身并未新增循证证据，仅提示一项针对成骨不全症的II/III期随机双盲安慰剂对照研究正在进行；其是否可能改变实践，取决于尚未获得的结果，因此目前只能标记为不确定。",
+"key_points": [
+"EU CTIS注册的II/III期无缝随机研究，II期单盲剂量评估＋III期双盲安慰剂对照，计划入组53例成骨不全症（OI）受试者。",
+"干预为setrusumab对比5%葡萄糖；终点覆盖药代动力学、骨转换标志物（P1NP、OCN）、DXA腰椎BMD z值、抗药抗体与III期影像学确认骨折年化发生率。",
+"登记页面显示尚无结果发布，不能据此得出疗效或安全性结论。"
+],
+"limitations": [
+"仅有注册信息、无结果，终点设定与疗效结论不能等同。",
+"入组例数（53例）在III期规模中偏少；具体分层、随机化比例、统计假设与剂量方案未在公开摘要中呈现。",
+"注册日期为2026-12-28，明显晚于当前时间，提示信息可能存在录入或更新问题；后续数据应以同行评议全文或监管审评文件为准。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "注册摘要显示为随机、双盲、安慰剂对照并整合II期单盲剂量探索，设计方向合理；但缺少样本量估算依据、随机化比例、盲法细节与统计分析计划，无法完整评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无任何结果数据，无法评估效应估计值与置信区间，证据确定性未知。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效与安全性数据，且为未公开结果的在研试验，对当前临床实践的影响无法判断。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法从注册摘要判断该研究相较于现有成骨不全症治疗证据是验证性还是颠覆性证据，需待结果发表。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "目标人群为成骨不全症（OI）患者，与所属领域一致；但53例的规模、入排标准和研究中心分布未披露，可外推范围有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性结果或不良事件信息，获益风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T01:40:34Z"
 }
 }
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T01:10:15Z",
+ "updated_at": "2026-12-29T01:40:19Z",
  "items": {
   "ce3c958f80e2": {
    "title": "《胡大一名医工作室》双心诊疗视频：同步评估心脏与心理，疏导压力",
@@ -465,6 +465,22 @@
    "evidence_value_score": 30,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "cee89494d2ac": {
+   "title": "An Operationally Seamless, Randomized Phase 2/3 Study Consisting of a Phase 2 Single Blind, Dose-Evaluation Phase and a Phase 3 Double-Blind, Placebo-controlled Phase to Assess the Efficacy and Safety of Setrusumab in Subjects with Osteogenesis Imperfecta",
+   "title_zh": "Setrusumab治疗成骨不全症（OI）的无缝设计随机II/III期研究：II期单盲剂量探索+III期双盲安慰剂对照评估疗效与安全性",
+   "item_type": "trial",
+   "specialty_id": "orthopedics",
+   "published_at": "2026-12-28T00:00:00Z",
+   "first_seen_at": "2026-12-29T01:40:19Z",
+   "organization": "Ultragenyx Pharmaceutical Inc.",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-510919-29-00",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "cee72733b5b6": {
    "title": "OCEAN(a)-PreEvent - Olpasiran Trials of Cardiovascular Events And Lipoprotein(a) Reduction to Prevent First Major Cardiovascular Events",
