@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T16:35:16Z",
+ "updated_at": "2026-12-29T16:40:20Z",
  "items": {
   "cebdb83d126c": {
    "title": "Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
@@ -9380,7 +9380,7 @@
   },
   "ce6047aa4dad": {
    "title": "Multiple micronutrient supplementation for women during pregnancy in low- and middle-income countries.",
-   "title_zh": "",
+   "title_zh": "低收入与中等收入国家孕妇多种微量营养素补充（Cochrane 系统综述更新）",
    "item_type": "research",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-18T00:00:00Z",
@@ -9391,7 +9391,7 @@
    "doi": "10.1002/14651858.cd004905.pub7",
    "url": "https://europepmc.org/article/MED/43205459",
    "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce5a39a3f7b3": {
@@ -9524,7 +9524,7 @@
   },
   "ce1c0bdb1154": {
    "title": "Topical interventions for recurrent aphthous stomatitis and aphthous ulcerations.",
-   "title_zh": "",
+   "title_zh": "复发性阿弗他口炎及阿弗他溃疡的局部外用干预（Cochrane 综述方案）",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-18T00:00:00Z",
@@ -9534,9 +9534,9 @@
    "pmid": "43209193",
    "doi": "10.1002/14651858.cd015886",
    "url": "https://europepmc.org/article/MED/43209193",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ce18cdd41eaf": {
    "title": "Tumor-selective spliceosome inhibition via aptamer-mediated SNRPE silencing enhances anti-PD1 therapy",
@@ -9572,7 +9572,7 @@
   },
   "ce062de64ea5": {
    "title": "Manipulation and mobilisation for people with neck pain compared with sham and no intervention.",
-   "title_zh": "",
+   "title_zh": "手法治疗与关节松动术对比假治疗/不治疗用于颈痛患者（Cochrane 系统综述更新）",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-18T00:00:00Z",
@@ -9582,8 +9582,8 @@
    "pmid": "43209274",
    "doi": "10.1002/14651858.cd014418",
    "url": "https://europepmc.org/article/MED/43209274",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 58,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce0441b77f9b": {
@@ -11188,7 +11188,7 @@
   },
   "cece79235880": {
    "title": "Inhaled corticosteroid/long-acting β₂-agonist (ICS/LABA) versus long-acting β₂-agonist/long-acting muscarinic antagonist (LABA/LAMA) and monotherapies for chronic obstructive pulmonary disease (COPD): a systematic review and network meta-analysis.",
-   "title_zh": "",
+   "title_zh": "COPD 中 ICS/LABA 对比 LABA/LAMA 及单药治疗的系统综述与网络 meta 分析（Cochrane 更新）",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2026-12-17T00:00:00Z",
@@ -11198,8 +11198,8 @@
    "pmid": "43203273",
    "doi": "10.1002/14651858.cd015997.pub2",
    "url": "https://europepmc.org/article/MED/43203273",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 58,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cec343fc6be1": {
