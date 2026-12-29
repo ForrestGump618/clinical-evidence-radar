@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T16:29:59Z",
+ "updated_at": "2026-12-29T16:35:16Z",
  "items": {
   "cebdb83d126c": {
    "title": "Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
@@ -196,7 +196,7 @@
   },
   "cef39c835cb2": {
    "title": "Xenon MRI and Progressive ILD",
-   "title_zh": "超极化129Xe MRI 与进展性间质性肺疾病（XENON ILD 研究）",
+   "title_zh": "",
    "item_type": "trial",
    "specialty_id": "respiratory",
    "published_at": "2026-12-29T00:00:00Z",
@@ -206,8 +206,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05241275",
-   "evidence_value_score": 30,
-   "clarity_level": "unclear",
+   "evidence_value_score": 56,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "cef2a7e3e1b6": {
@@ -244,7 +244,7 @@
   },
   "cee00d75daa5": {
    "title": "Olaparib In Metastatic Breast Cancer",
-   "title_zh": "奥拉帕利治疗转移性乳腺癌（BRCA1/2 之外的DNA修复基因突变）",
+   "title_zh": "",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -254,8 +254,8 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT03344965",
-   "evidence_value_score": 34,
-   "clarity_level": "unclear",
+   "evidence_value_score": 56,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ced78aa7fdf5": {
@@ -276,7 +276,7 @@
   },
   "ced754b332e8": {
    "title": "Encorafenib Plus Binimetinib for People With BRAF V600 Mutated Relapsed/Refractory HCL",
-   "title_zh": "恩考拉非尼联合比尼美替尼治疗 BRAF V600 突变复发/难治性毛细胞白血病（HCL）",
+   "title_zh": "",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -286,13 +286,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04324112",
-   "evidence_value_score": 45,
-   "clarity_level": "unclear",
+   "evidence_value_score": 56,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "cec2fbe732e1": {
    "title": "A Study of Amivantamab and Lazertinib in People With Non-Small Cell Lung Cancer (NSCLC)",
-   "title_zh": "阿米万他单抗联合拉泽替尼治疗 EGFR 突变非小细胞肺癌（含中枢神经系统转移）",
+   "title_zh": "",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -302,9 +302,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04965090",
-   "evidence_value_score": 60,
+   "evidence_value_score": 56,
    "clarity_level": "moderate",
-   "adds_new_evidence": "yes"
+   "adds_new_evidence": "uncertain"
   },
   "cec2209abdd2": {
    "title": "Efficacy and Safety of MET097 Once-Weekly in People With Overweight or Obesity",
@@ -1076,7 +1076,7 @@
   },
   "cee0188e5346": {
    "title": "Patterns in communication about prognosis during oncology visits for patients initiating immunotherapy.",
-   "title_zh": "",
+   "title_zh": "肿瘤科就诊中开始免疫检查点抑制剂（ICI）治疗时的预后沟通模式",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1086,7 +1086,7 @@
    "pmid": "43244502",
    "doi": "10.1017/s147895152610443x",
    "url": "https://europepmc.org/article/MED/43244502",
-   "evidence_value_score": 55,
+   "evidence_value_score": 42,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1252,7 +1252,7 @@
   },
   "ceb4ed015e2e": {
    "title": "Alleviating Dementia Caregiver Stress: Randomized Controlled Trial of a Novel Mobile App.",
-   "title_zh": "",
+   "title_zh": "母亲声音与摇篮曲对早产儿生理稳定性、应激及睡眠-觉醒组织的影响：一项随机对照试验",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1262,7 +1262,7 @@
    "pmid": "43245276",
    "doi": "10.2196/99745",
    "url": "https://europepmc.org/article/MED/43245276",
-   "evidence_value_score": 55,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1812,7 +1812,7 @@
   },
   "ce49f8b0ca9c": {
    "title": "Temporal changes in demographics, characteristics and treatments for patients enrolled in the Canadian treatments for COVID-19 trial: a retrospective analysis of a multicentre, randomised controlled trial.",
-   "title_zh": "加拿大COVID-19治疗试验（CATCO）入组患者人口学、特征与治疗的时间变化：多中心随机对照试验的回顾性分析",
+   "title_zh": "加拿大COVID-19治疗试验（CATCO）入组患者人口学、特征与治疗的时序变化：一项多中心随机对照试验的回顾性分析",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-12-26T00:00:00Z",
@@ -1822,13 +1822,13 @@
    "pmid": "43243317",
    "doi": "10.1136/bmjopen-2025-112795",
    "url": "https://europepmc.org/article/MED/43243317",
-   "evidence_value_score": 32,
+   "evidence_value_score": 34,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "ce2e959a510d": {
    "title": "Cost-effectiveness of internet-delivered exposure therapy versus healthy lifestyle promotion for patients with persistent physical symptoms: secondary analysis of the SOMEX1 randomised controlled trial.",
-   "title_zh": "互联网交付暴露疗法与健康生活方式促进用于持续性躯体症状的成本效果：SOMEX1随机对照试验的二次分析",
+   "title_zh": "互联网交付暴露疗法与健康生活方式促进用于持续性躯体症状患者的成本效果：SOMEX1随机对照试验的二次分析",
    "item_type": "research",
    "specialty_id": "psychiatry",
    "published_at": "2026-12-26T00:00:00Z",
@@ -1940,7 +1940,7 @@
   },
   "ceba738cc747": {
    "title": "Reported approaches to recruitment and consent in cluster randomised trials involving children: a systematic methodological review between 2012 and 2023.",
-   "title_zh": "涉及儿童的整群随机试验中招募与知情同意报告方式：2012至2023年的系统方法学综述",
+   "title_zh": "涉及儿童的整群随机试验中招募与知情同意报道方式：2012–2023年系统方法学综述",
    "item_type": "research",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-25T00:00:00Z",
@@ -1950,7 +1950,7 @@
    "pmid": "43241957",
    "doi": "10.1136/bmjpo-2026-005583",
    "url": "https://europepmc.org/article/MED/43241957",
-   "evidence_value_score": 52,
+   "evidence_value_score": 50,
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
   },
@@ -1988,7 +1988,7 @@
   },
   "ce83cce9e08e": {
    "title": "Acute beta-caryophyllene supplementation improves static apnea duration in elite divers: a double-blind crossover trial.",
-   "title_zh": "急性β-石竹烯补充提高精英自由潜水员静态闭气时长：双盲交叉试验",
+   "title_zh": "急性β-石竹烯补充改善精英潜水员静态屏气时长：一项双盲交叉试验",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-25T00:00:00Z",
@@ -1998,7 +1998,7 @@
    "pmid": "43241472",
    "doi": "10.1080/15502783.2026.2779919",
    "url": "https://europepmc.org/article/MED/43241472",
-   "evidence_value_score": 35,
+   "evidence_value_score": 33,
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
   },
@@ -2548,7 +2548,7 @@
   },
   "ce3edb18537b": {
    "title": "Efficacy and safety of methotrexate for systemic lupus erythematosus: A systematic review and meta-analysis.",
-   "title_zh": "",
+   "title_zh": "甲氨蝶呤治疗系统性红斑狼疮的疗效与安全性：系统评价与Meta分析",
    "item_type": "research",
    "specialty_id": "immunology",
    "published_at": "2026-12-24T00:00:00Z",
@@ -2558,13 +2558,13 @@
    "pmid": "43237100",
    "doi": "10.1177/03000605261518057",
    "url": "https://europepmc.org/article/MED/43237100",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce1bc92144fa": {
    "title": "Measuring facial palsy after stroke: a systematic review of psychometric properties and clinical utility of measurement instruments.",
-   "title_zh": "",
+   "title_zh": "卒中后面部麻痹的测量：测量工具心理测量学特性与临床实用性的系统评价",
    "item_type": "research",
    "specialty_id": "cardiology",
    "published_at": "2026-12-24T00:00:00Z",
@@ -2574,8 +2574,8 @@
    "pmid": "43240971",
    "doi": "10.1136/bmjopen-2026-122941",
    "url": "https://europepmc.org/article/MED/43240971",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ceb23cbf07e5": {
@@ -3316,7 +3316,7 @@
   },
   "cea7d3b44954": {
    "title": "Biophysical modeling of corticospinal tract activation predicts motor contractions in subthalamic deep brain stimulation.",
-   "title_zh": "",
+   "title_zh": "皮质脊髓束激活的生物物理建模用于预测丘脑底核脑深部电刺激中的运动收缩",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-23T00:00:00Z",
@@ -3326,7 +3326,7 @@
    "pmid": "43234891",
    "doi": "10.1038/s41746-026-03640-z",
    "url": "https://europepmc.org/article/MED/43234891",
-   "evidence_value_score": 55,
+   "evidence_value_score": 42,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -3444,7 +3444,7 @@
   },
   "ce06123a9b0f": {
    "title": "The gut microbiome modulates the progression of amyotrophic lateral sclerosis.",
-   "title_zh": "",
+   "title_zh": "肠道微生物组调控肌萎缩侧索硬化（ALS）的疾病进展",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-23T00:00:00Z",
@@ -3454,9 +3454,9 @@
    "pmid": "43234913",
    "doi": "10.1038/s41564-026-02561-7",
    "url": "https://europepmc.org/article/MED/43234913",
-   "evidence_value_score": 55,
+   "evidence_value_score": 44,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce5e5e8d9d07": {
    "title": "DEA has to reschedule psychedelics after an FDA decision",
@@ -19716,7 +19716,7 @@
   },
   "ce94d9a4f972": {
    "title": "From consensus statements to clinical practice- PSOGI consensus recommendations clarifying optimal management of peritoneal malignancy.",
-   "title_zh": "",
+   "title_zh": "从共识声明到临床实践——PSOGI共识建议阐明腹膜恶性肿瘤的最佳管理",
    "item_type": "guideline",
    "specialty_id": "surgery_critical",
    "published_at": "2026-10-31T00:00:00Z",
@@ -19726,9 +19726,9 @@
    "pmid": "43019824",
    "doi": "10.1016/j.ejso.2026.112341",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43019824/",
-   "evidence_value_score": 45,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ceb157d234d5": {
    "title": "[Clinical Picture] When inflammation conceals malignancy in the urinary bladder",
@@ -19748,7 +19748,7 @@
   },
   "ce4e2f344e84": {
    "title": "Acute-on-chronic liver failure: A global multisociety consensus on definitions.",
-   "title_zh": "",
+   "title_zh": "慢加急性肝衰竭：定义相关的全球多学会共识",
    "item_type": "guideline",
    "specialty_id": "gastroenterology",
    "published_at": "2026-10-30T00:00:00Z",
@@ -19758,9 +19758,9 @@
    "pmid": "42962929",
    "doi": "10.1016/j.jhep.2026.09.005",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42962929/",
-   "evidence_value_score": 45,
+   "evidence_value_score": 64,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce99646a4bfc": {
    "title": "[Comment] Redefining long-term success in systemic sclerosis",
@@ -20068,7 +20068,7 @@
   },
   "cefdad336959": {
    "title": "AGA Clinical Practice Update on Surveillance of Pancreatic Cystic Lesions and Hepatocellular Carcinoma in Older Adults: Expert Review.",
-   "title_zh": "",
+   "title_zh": "AGA临床实践更新：老年人群胰腺囊性病变与肝细胞癌监测的专家综述",
    "item_type": "guideline",
    "specialty_id": "gastroenterology",
    "published_at": "2026-09-30T00:00:00Z",
@@ -20078,13 +20078,13 @@
    "pmid": "42820904",
    "doi": "10.1016/j.cgh.2026.08.005",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42820904/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 56,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cedabb8b2212": {
    "title": "Treatment of Multiple Myeloma: ASCO Living Guideline, Version 2026.1.3.",
-   "title_zh": "",
+   "title_zh": "多发性骨髓瘤治疗：ASCO动态指南，2026.1.3版",
    "item_type": "guideline",
    "specialty_id": "oncology",
    "published_at": "2026-09-30T00:00:00Z",
@@ -20094,8 +20094,8 @@
    "pmid": "42814948",
    "doi": "10.1200/jco-26-02399",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42814948/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
+   "evidence_value_score": 15,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce93bdfdd8e0": {
@@ -20420,7 +20420,7 @@
   },
   "cea81d591c4e": {
    "title": "Priorities for Advancing Palliative Care for Amyotrophic Lateral Sclerosis: A Consensus Report From a Palliative Care for ALS Working Group in the United States.",
-   "title_zh": "",
+   "title_zh": "推进肌萎缩侧索硬化（ALS）安宁疗护的优先事项：美国ALS安宁疗护工作组的共识报告",
    "item_type": "guideline",
    "specialty_id": "neurology",
    "published_at": "2026-08-31T00:00:00Z",
@@ -20430,9 +20430,9 @@
    "pmid": "42670631",
    "doi": "10.1002/mus.70381",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42670631/",
-   "evidence_value_score": 45,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 38,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce82028b6306": {
    "title": "American Society for Gastrointestinal Endoscopy guideline on the role of endoscopy in acute lower gastrointestinal bleeding.",
