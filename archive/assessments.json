@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T02:00:38Z",
+"updated_at": "2026-12-29T10:00:53Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -50797,6 +50797,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T02:00:38Z"
+}
+},
+"ce9c2d9c6ab4": {
+"hash": "c591a302f2017a34",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "观点文章：我们教会了美国人戒烟，也能对毒品做到同样的事",
+"summary_zh": "这是一篇来自STAT News的评论文章，作者以前是美国缉毒局（DEA）官员，主张应对毒品危机应从青少年预防教育入手，并类比美国控烟的成功经验。文中没有提供研究设计、样本量、干预措施或任何量化结果，属于个人观点与政策倡议。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章是观点性评论，核心主张（预防教育有效、可以复制控烟经验）以类比和个人经验支撑，没有可核查的效应量、研究设计或结果数据，因此结论方向可知，但具体证据强度不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "作为署名观点文章，未报告原始研究、系统评价或指南推荐；控烟经验能否迁移到毒品预防属于未经验证的类比假设，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文只是重申既有的毒品预防政策主张与控烟公共卫生类比，没有新增试验、数据或系统评价结果，故不构成新增循证证据。",
+"key_points": [
+"作者主张毒品危机应侧重青少年预防教育，而非仅依赖执法与查缉。",
+"以美国控烟成功经验作为可迁移类比，但未给出迁移有效性的实证支持。",
+"属于观点文章，并非原始研究，不应作为疗效或政策效果的证据来源。"
+],
+"limitations": [
+"无研究设计、无样本、无结局指标，无法评估干预有效性。",
+"将控烟经验类比至毒品预防缺乏对照数据支持，类比推理本身不构成证据。",
+"以评论文章形式发表，无同行评议的原始数据；来源类型标注为research，实际应为commentary，二者不符，需注意溯源。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究方法，属于观点评论，无法评分方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有数据或研究结果，证据确定性无法判断，只能视为个人主张。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "讨论的是公共卫生政策与教育方向，对临床实践无直接可操作影响，无法评分。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅重复既有禁毒预防理念与控烟类比，相较现有政策讨论无可核查的增量证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定具体干预方案、人群或实施场景，可适用性无法评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与结局数据，获益与风险不能量化评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T10:00:53Z"
+}
+},
+"ce8089d2e146": {
+"hash": "9e5729eb29e2c575",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STAT+：2026年医疗AI爆发，研究者如何用证据回应",
+"summary_zh": "这是一篇年度盘点报道：STAT邀请近20位产业、政策与学术界的临床AI专家，提名2026年最重要的临床AI学术论文，并讨论其影响力、是否被过度炒作，以及方法学缺口。正文需订阅付费，摘要中没有具体研究设计、样本或结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "文章是行业年度盘点与专家提名综述，但全文付费、摘要未列出任何被提名论文及其结论，无法判断所涉证据的具体内容与明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属于二手解读类新闻，未呈现可核查的研究方法、结果或指南推荐；所涉原始论文本身需要单独检索评估，本文自身不提供证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "文中可能提及2026年发表的重要临床试验或方法学论文，但摘要中没有提及任何一项具体论文、研究设计或结果，无法判断是否对应新增证据，需回到原始文献核实。",
+"key_points": [
+"由近20位临床AI专家提名2026年度重要论文，属于专家观点与年度盘点。",
+"关注点包括AI研究的真实影响、是否被过度炒作以及方法学缺口。",
+"摘要不含任何具体研究结果或效应数据，全文需付费订阅。"
+],
+"limitations": [
+"付费内容，摘要没有具体研究设计、样本量或结果，无法评估证据强度。",
+"专家提名带有主观性和选择性，不构成对临床AI证据的系统性评估。",
+"属于新闻/评论而非原始研究，不应作为临床实践或指南推荐依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "本文为专家提名式盘点报道，未描述自身方法学；被提名论文的方法学质量在摘要中不可见。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要未列出任何研究结果，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "讨论主题涉及医疗AI应用，可能间接提示领域发展方向，但未提供可影响临床决策的具体结果。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "作为年度盘点，可能提示重要文献线索，但摘要中未给出具体论文或数据，增量价值有限。"
+},
+"applicability": {
+"score": null,
+"reason": "未给出具体AI工具、适应人群或实施场景，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及任何干预的效益或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T10:00:53Z"
 }
 }
 }

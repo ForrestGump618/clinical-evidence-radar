@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T02:00:19Z",
+ "updated_at": "2026-12-29T10:00:24Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T02:00:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 62 条；从当前候选池保留的 62 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T10:00:24Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 64 条；从当前候选池保留的 64 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 62,
-    "total_items": 1140,
+    "new_items": 64,
+    "total_items": 1142,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -948,6 +948,7 @@
    "ce5ddc694c9d",
    "ce6517bcb1dd",
    "ce687aa4b9a7",
+   "ce8089d2e146",
    "ce83932b88c5",
    "ce850632eacd",
    "ce90ade0b445",
@@ -956,6 +957,7 @@
    "ce965f64692b",
    "ce97b158c437",
    "ce97c7c0af8c",
+   "ce9c2d9c6ab4",
    "cea71176920c",
    "cea8d98da23e",
    "ceaed679e6b8",
@@ -2038,6 +2040,40 @@
     "type": "drug_news",
     "score": 23.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce9c2d9c6ab4",
+    "title": "观点文章：我们教会了美国人戒烟，也能对毒品做到同样的事",
+    "original_title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
+    "summary": "这是一篇来自STAT News的评论文章，作者以前是美国缉毒局（DEA）官员，主张应对毒品危机应从青少年预防教育入手，并类比美国控烟的成功经验。文中没有提供研究设计、样本量、干预措施或任何量化结果，属于个人观点与政策倡议。",
+    "url": "https://www.statnews.com/2026/12/29/smoking-drugs-quit-education-schools-dea-prevention-overdose/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce9c2d9c6ab4",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce9c2d9c6ab4.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-29T09:30:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce8089d2e146",
+    "title": "STAT+：2026年医疗AI爆发，研究者如何用证据回应",
+    "original_title": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
+    "summary": "这是一篇年度盘点报道：STAT邀请近20位产业、政策与学术界的临床AI专家，提名2026年最重要的临床AI学术论文，并讨论其影响力、是否被过度炒作，以及方法学缺口。正文需订阅付费，摘要中没有具体研究设计、样本或结果数据。",
+    "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce8089d2e146",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce8089d2e146.html",
+    "source_name": "STAT News",
+    "venue": "STAT News",
+    "published_at": "2026-12-29T09:30:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
