@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T10:00:53Z",
+"updated_at": "2026-12-29T12:01:37Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -50907,6 +50907,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T10:00:53Z"
+}
+},
+"ce6128865987": {
+"hash": "4838845c1a4268e6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AACR编辑精选（2026年12月）：胰腺癌疫苗、可能促进癌症发生的真菌及其他",
+"summary_zh": "这是AACR旗下10本同行评议期刊的月度编辑精选导读，提到胰腺癌前病变拦截性疫苗的临床试验结果、可能与口腔癌和皮肤癌发生相关的真菌，以及胰腺癌复发机制等研究，并附有In vivo CAR-T细胞治疗综述摘要。该条目本身是编辑汇总与导读，而非原创研究全文，摘要信息被截断，未提供可核查的疗效或安全性数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "材料仅为期刊编辑推荐导读，混合多项研究且摘要截断，没有给出具体研究设计、样本量、终点或结果数值，无法判断所涉结论的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属于二手编辑导读，不是原始研究、系统综述或指南；摘要未呈现可评估的试验结果，无法形成可靠循证结论，仅可作为检索原始文献的线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条目未提供新的原始数据或完整证据报告；其所指研究本身可能具有新增证据，但本条目的内容只是二次汇编与评论，不能视为新增循证证据。",
+"key_points": [
+"AACR旗下10本期刊的月度编辑精选导读，非原创研究论文。",
+"提及胰腺癌前病变疫苗试验、致癌相关真菌和胰腺癌复发机制等多项研究，但未给出结果数值。",
+"包含对in vivo CAR-T细胞治疗的综述性摘要，摘要被截断，无法评估疗效与安全性。"
+],
+"limitations": [
+"仅提供导读性文本，缺少原始研究设计、样本量、终点和统计结果。",
+"摘要截断，部分内容不可见，无法判断研究质量与结论可靠性。",
+"非同行评议的完整研究报告，不能作为临床决策或指南推荐依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未呈现原始研究的设计、样本量、对照和分析方法，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无具体结果数据或效应量，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "仅为编辑导读，不提供可直接改变临床实践的数据或推荐。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "未新增原始证据，仅提示可能值得检索的相关研究。"
+},
+"applicability": {
+"score": null,
+"reason": "未明确目标人群、干预和结局，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "缺乏疗效与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T12:01:37Z"
 }
 }
 }

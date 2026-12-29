@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T10:00:24Z",
+ "updated_at": "2026-12-29T12:00:22Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T10:00:24Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 64 条；从当前候选池保留的 64 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T12:00:22Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 65 条；从当前候选池保留的 65 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 64,
-    "total_items": 1142,
+    "new_items": 65,
+    "total_items": 1143,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -946,6 +946,7 @@
    "ce57c6e284e1",
    "ce5d025ed971",
    "ce5ddc694c9d",
+   "ce6128865987",
    "ce6517bcb1dd",
    "ce687aa4b9a7",
    "ce8089d2e146",
@@ -2073,6 +2074,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 1.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce6128865987",
+    "title": "AACR编辑精选（2026年12月）：胰腺癌疫苗、可能促进癌症发生的真菌及其他",
+    "original_title": "Editors’ Picks, December 2026: A Vaccine for Pancreatic Cancer, A Fungus That May Drive Cancer Development, and More",
+    "summary": "这是AACR旗下10本同行评议期刊的月度编辑精选导读，提到胰腺癌前病变拦截性疫苗的临床试验结果、可能与口腔癌和皮肤癌发生相关的真菌，以及胰腺癌复发机制等研究，并附有In vivo CAR-T细胞治疗综述摘要。该条目本身是编辑汇总与导读，而非原创研究全文，摘要信息被截断，未提供可核查的疗效或安全性数据。",
+    "url": "https://www.aacr.org/blog/2026/12/29/editors-picks-december-2026-a-vaccine-for-pancreatic-cancer-a-fungus-that-may-drive-cancer-development-and-more/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce6128865987",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce6128865987.html",
+    "source_name": "American Association for Cancer Research (AACR)",
+    "venue": "American Association for Cancer Research (AACR)",
+    "published_at": "2026-12-29T11:03:54Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 4.5,
     "score_label": "信息不足",
     "tags": []
    }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T10:00:24Z",
+ "updated_at": "2026-12-29T12:00:22Z",
  "items": {
+  "ce6128865987": {
+   "title": "Editors’ Picks, December 2026: A Vaccine for Pancreatic Cancer, A Fungus That May Drive Cancer Development, and More",
+   "title_zh": "AACR编辑精选（2026年12月）：胰腺癌疫苗、可能促进癌症发生的真菌及其他",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-29T11:03:54Z",
+   "first_seen_at": "2026-12-29T12:00:22Z",
+   "organization": "AACR",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.aacr.org/blog/2026/12/29/editors-picks-december-2026-a-vaccine-for-pancreatic-cancer-a-fungus-that-may-drive-cancer-development-and-more/",
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce9c2d9c6ab4": {
    "title": "Opinion: We taught Americans to quit smoking. We can do the same for drugs",
    "title_zh": "观点文章：我们教会了美国人戒烟，也能对毒品做到同样的事",
