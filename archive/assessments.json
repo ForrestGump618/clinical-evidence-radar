@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T13:40:35Z",
+"updated_at": "2026-12-29T14:23:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -1461,58 +1461,58 @@
 }
 },
 "ce6c017ca6a1": {
-"hash": "9347eafe64420d61",
+"hash": "05b86fef3b8ed4f5",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "ALCHEMIST治疗试验：在非小细胞肺癌常规化疗基础上加用免疫治疗（Chemo-IO [ACCIO]）",
-"summary_zh": "III期ALCHEMIST治疗试验，计划纳入1210例已手术切除的IIA-IIIB期非小细胞肺癌，评估在常规化疗基础上加用pembrolizumab的疗效。当前Recruiting且无结果、未列主要结局，尚不能判断辅助免疫治疗的增量获益。",
+"title_zh": "在非小细胞肺癌常规化疗基础上加用免疫治疗（pembrolizumab）的ALCHEMIST治疗试验（Chemo-IO [ACCIO]）",
+"summary_zh": "该III期ALCHEMIST治疗试验评估在已手术切除的IIA–IIIB期非小细胞肺癌中，将pembrolizumab加入常规辅助化疗是否能改善生存。计划入组约1210例，目前为招募中，注册信息未提供结果或主要终点数据。该条目仅为注册信息，不能据此判断疗效或安全性。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅注册信息，无结果和主要结局，无法明确pembrolizumab联合化疗是否改善生存。",
+"clarity_reason_zh": "仅有注册信息，无结果数据且主要终点未列出，无法判断疗效与安全性。",
 "evidence_value_level": "insufficient",
 "evidence_value_score": 22,
-"evidence_value_reason_zh": "为大规模III期研究，设计具潜在价值，但当前无结果，不能作为新增循证证据。",
+"evidence_value_reason_zh": "来源为ClinicalTrials.gov注册条目，无结果或主要终点信息；虽为大型III期随机试验，但当前不构成可评价的疗效证据。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "试验若完成可能新增术后NSCLC辅助免疫治疗证据，但目前无结果，增量证据尚不存在。",
+"new_evidence_reason_zh": "尚无结果，当前不新增循证证据；试验完成后才可能提供辅助化疗联合免疫治疗的高级别证据。",
 "key_points": [
-"III期、计划1210例，针对术后IIA-IIIB期NSCLC",
-"比较pembrolizumab联合常规化疗与常规化疗",
-"当前无结果、主要结局未列"
+"III期、计划入组1210例，针对已切除IIA–IIIB期NSCLC",
+"干预为pembrolizumab联合常规辅助化疗，目前招募中",
+"无结果与主要终点数据，不能形成疗效结论"
 ],
 "limitations": [
-"仅注册信息，无疗效或安全性结果",
-"主要结局未列出",
-"注册摘要未提供随机化、盲法和统计分析细节"
+"仅注册信息，无结果数据",
+"主要终点、盲法及分析计划未在条目中列出",
+"注册状态不等于疗效或安全性结论"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": 65.0,
-"reason": "III期、计划样本量较大且为治疗性对照研究，但注册摘要未充分说明随机化、盲法及分析计划，且无结果。"
+"reason": "注册信息显示III期随机、多中心、计划入组1210例；但主要终点、盲法及分析计划未列出，无法完整评价方法学质量。"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "无结果，证据确定性未知。"
+"reason": "尚无任何结果数据，无法判断证据确定性。"
 },
 "clinical_impact": {
 "score": null,
-"reason": "无结果，无法判断对术后NSCLC辅助治疗实践的影响。"
+"reason": "无疗效或安全性结果，对临床实践的影响无法评估。"
 },
 "incremental_value": {
-"score": null,
-"reason": "尚无结果，相较现有围手术期免疫治疗证据的增量未知。"
+"score": 50.0,
+"reason": "针对可切除II–IIIB期NSCLC术后辅助化疗联合免疫治疗这一重要问题，但已有围手术期免疫治疗证据，增量需待结果。"
 },
 "applicability": {
 "score": 75.0,
-"reason": "研究人群为术后IIA-IIIB期NSCLC，干预和对照较明确，适用性需结果验证。"
+"reason": "人群为已手术切除的IIA–IIIB期NSCLC，适用范围明确；具体入组标准与地区分布未详。"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无疗效和安全性数据，获益风险无法判断。"
+"reason": "无安全性数据，获益风险未知。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-21T19:41:57Z"
+"assessed_at": "2026-12-29T14:23:34Z"
 }
 },
 "ce64be235894": {
@@ -51292,6 +51292,611 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T13:40:35Z"
+}
+},
+"ce50175ac732": {
+"hash": "ceb00354a9943125",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Viltolarsen 治疗可行走 DMD 男童的安全性与疗效研究（RACER53-X）",
+"summary_zh": "这是一项针对已完成 NS-065/NCNP-01-301 研究 48 周治疗期的可行走 Duchenne 肌营养不良男童的 III 期、多中心、开放标签延伸研究，共 74 例，已登记结果。登记的主要终点为治疗中出现的不良事件（TEAE），单臂 Viltolarsen 组列出 6 个数值（68、3、3、0、0、0），但未标注对应的具体事件类别或分母。该研究为单臂设计，没有同期对照，也未提供肌营养不良蛋白或运动功能等疗效结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "结果字段只有数值而无事件类别标签和分母说明，主要终点仅限安全性/耐受性，未呈现疗效终点，无法据此判断疗效结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属于开放标签、单臂延伸研究，仅能提供长期安全性/耐受性的描述性信息，缺乏对照，不能用于推断疗效；且登记结果呈现不完整（无数值标签、无统计分析），循证价值有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "既往已有 viltolarsen 的随机对照与开放标签延伸安全性数据，本研究或可补充治疗时长更长的安全性随访，但由于结果标注不清、无对照，难以确认是否构成实质性新增证据。",
+"key_points": [
+"III 期开放标签延伸研究，74 例可行走 DMD 男童，全部接受 viltolarsen。",
+"主要终点为安全性（TEAE/TESAE 等），登记数值 68、3、3、0、0、0，但未标注类别与分母。",
+"无对照组，未报告疗效终点，不能作为疗效证据。"
+],
+"limitations": [
+"单臂开放标签，缺乏同期对照，存在混杂与报告偏倚风险。",
+"结果字段缺乏事件名称、分母和统计分析，无法量化风险。",
+"仅有登记信息，无同行评议全文；登记日期为未来日期，可能为占位或不完整更新。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "开放标签、单臂延伸设计，无对照，且结果字段缺少分类标签和统计分析描述。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "仅有描述性安全计数，无置信区间或组间比较，结论确定性低。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "主要终点为安全性，不直接改变疗效认知，最多对长期耐受性监测有参考意义。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "或可补充更长治疗时长的安全性随访，但呈现不完整，增量有限。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群为完成前期 48 周治疗的可行走 DMD 男童，适用面限于该特定人群。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "未报告疗效结局，不良事件分类不明，无法权衡获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:22:16Z"
+}
+},
+"ce3bae237be8": {
+"hash": "13410fd663943137",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "mRNA-1083（COVID-19 与流感联合疫苗）在 ≥50 岁成人中的免疫原性、反应原性与安全性研究",
+"summary_zh": "该 III 期研究在 2457 名 ≥50 岁成人（日本、台湾、韩国）中评价 mRNA-1083 与已上市流感疫苗 + mRNA-1273 的免疫原性、反应原性与安全性。已登记结果显示，各研究部分中 mRNA-1083 的流感血凝抑制 GMT（细胞培养法与鸡胚法）及 SARS-CoV-2 假病毒中和 GMT 的数值均高于对照组合（如 Part 3 流感细胞法 GMT 159.5 vs 94.7，中和抗体 1339.4 vs 1057.9），但登记结果未提供各组间比较分析。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "免疫原性终点数值方向一致地偏向 mRNA-1083，但组间比较分析、非劣效/优效性检验以及安全性和反应原性结果均未在登记结果中呈现。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "大样本随机 III 期、多部分设计并同时覆盖细胞培养法与鸡胚法流感株和新冠中和抗体，具有方法学可信度；但终点为免疫原性替代指标，缺乏临床保护效力终点，且结果呈现不完整。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了 mRNA 联合疫苗与已上市流感疫苗加 mRNA-1273 在亚洲 ≥50 岁人群中的直接随机对照免疫原性数据，属于相对于现有疫苗策略的增量证据。",
+"key_points": [
+"III 期随机研究，n=2457，人群为日本、台湾、韩国的 ≥50 岁成人。",
+"mRNA-1083 的流感 HI GMT 与 SARS-CoV-2 中和 GMT 数值均高于对照组合，方向一致。",
+"未报告组间比较统计、安全性/反应原性结果，也无临床保护效力终点。"
+],
+"limitations": [
+"仅免疫原性替代终点，不能直接换算为临床保护效力。",
+"结果字段为数值列表，缺少假设检验、CI 重叠与安全性数据。",
+"仅有登记信息，未经同行评议全文验证；局限地区人群（东亚）。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "随机、多部分、活性对照设计，样本量 2457，并使用细胞培养法与鸡胚法双平台检测。"
+},
+"certainty_of_evidence": {
+"score": 65.0,
+"reason": "多组、多部分结果方向一致，但登记信息缺少统计分析，确定性受限。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "若确有优势，可支持联合疫苗提高接种便利性与免疫原性，但需效力与安全性数据支撑。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "针对东亚 ≥50 岁人群的直接随机对照免疫原性数据为现有证据提供增量。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "仅覆盖日本、台湾、韩国 ≥50 岁成人，对其他地区/年龄段的适用性未知。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "研究设计包含安全性与反应原性，但登记结果未呈现，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:22:16Z"
+}
+},
+"ce15d433a0c1": {
+"hash": "2ca76723d5a22d1c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "4C-MenB（Bexsero）疫苗预防淋球菌实验性尿道感染的 II 期研究",
+"summary_zh": "该双盲随机对照 II 期研究在 ≥18 岁男性中用对照人体感染模型检验 B 群脑膜炎球菌疫苗 4C-MenB 能否预防淋球菌尿道感染。登记结果显示，实验组与对照组在接种后抗生素治疗日的淋球菌阳性比例分别为 0.58 与 0.48（p=0.843），未见保护作用。研究状态为已终止，实际入组 85 例（原计划约 120–140 例）。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点直接比较两组的感染率并给出 p=0.843，结果方向明确，提示无保护作用。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 52,
+"evidence_value_reason_zh": "采用随机双盲对照与受控人体感染模型，可直接验证交叉保护假设；但样本量小、研究提前终止、单一人群与单一淋球菌株（FA1090）、尿道感染模型的外推性有限。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了随机对照+受控人体感染的直接证据，用于检验基于观察性数据提出的脑膜炎球菌 B 组疫苗交叉保护淋球菌的假设，结果为阴性，对既往推断构成实质性补充。",
+"key_points": [
+"随机双盲 RCT，受控人体尿道感染模型，n=85。",
+"淋球菌阳性率 0.58 vs 0.48，p=0.843，未显示保护作用。",
+"研究已终止，入组数低于原计划的 120–140 例。"
+],
+"limitations": [
+"样本量小且提前终止，检验效能不足以排除小幅效应。",
+"仅用单一淋球菌株 FA1090 与尿道感染模型，外推至女性、直肠/咽部感染受限。",
+"仅有登记结果，缺乏完整同行评议报告与安全性细节。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "双盲随机对照加受控人体感染模型设计严谨，但样本量小、研究终止导致效能不足。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "主要终点 p=0.843 方向明确，但 CI 未报告且研究提前终止，估计精度有限。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若为阴性，将影响是否推进脑膜炎球菌 B 组疫苗用于淋病预防的策略判断。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "直接随机对照验证长期依赖观察性数据的交叉保护假设，属于重要增量信息。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "受试者为 ≥18 岁<36 岁健康男性且无既往 4C-MenB 接种史，适用人群窄。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "疫苗本身为已批准产品，但用于淋病预防未见获益，登记结果未提供安全性详情。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:22:16Z"
+}
+},
+"ce85ac3e432e": {
+"hash": "050ecc2f0098c2b0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CBT-004 治疗血管化 pinguecula（结膜黄斑）的安全性及疗效 II 期研究",
+"summary_zh": "该研究为多中心、随机、双盲、溶媒对照、平行组 II 期试验，88 例血管化 pinguecula 患者接受 CBT-004 低/高浓度或溶媒滴眼，每日 3 次，共 4 周，并随访 4 周。第 28 天由独立阅片中心评估的结膜充血分级为：溶媒组 2.8、低浓度组 3.0、高浓度组 2.8，各剂量组均未优于溶媒。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点在第 28 天的分级在三个组间几乎无差异，提示无疗效信号；但登记结果未提供统计分析、样本量分布与量纲/评分范围说明，因此判断偏保守。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "设计为随机双盲、独立阅片中心评估、设溶媒对照，方法学尚可；但为 II 期小样本研究（n=88）、治疗期短（4 周）、结果未显示与溶媒的分离，且无统计分析数据，循证价值有限。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对血管化 pinguecula 这一尚无获批药物治疗的适应证，提供了随机对照的早期疗效数据，结果为阴性，属于新增但方向为阴性的证据。",
+"key_points": [
+"II 期随机、双盲、溶媒对照，n=88，CBT-004 滴眼 4 周。",
+"第 28 天结膜充血分级：2.8（溶媒） vs 3.0（低浓度） vs 2.8（高浓度），未见疗效分离。",
+"由独立影像阅片中心集中评估，减少评估者偏倚。"
+],
+"limitations": [
+"样本量小、疗程短（4 周），难以评估长期获益。",
+"登记结果无数值量纲说明、无统计分析或置信区间。",
+"仅有登记信息，无同行评议全文；主要终点为影像学分级而非症状或患者报告结局。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "随机、双盲、溶媒对照、平行组，并采用独立阅片中心集中判读，偏倚控制较好。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "终点数值在组间几无差异，但缺少统计分析与 CI，无法精确判断阴性结论强度。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "未见疗效信号，短期内不太可能改变临床实践。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "该适应证缺乏药物治疗证据，此阴性 II 期结果为早期增量信息但价值有限。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "限单眼（病变眼）局部给药，人群与适应证高度特化，外推性有限。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "登记结果以疗效终点为主，未呈现完整不良事件数据，获益-风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:22:16Z"
+}
+},
+"cec2209abdd2": {
+"hash": "c1ce223de006781f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MET097（PF-08653944）每周一次治疗超重或肥胖成人的疗效与安全性III期研究",
+"summary_zh": "辉瑞登记的一项III期研究，计划入组3578例超重/肥胖且伴体重相关合并症（排除2型糖尿病）的成人，比较每周一次皮下注射PF-08653944与安慰剂的疗效和安全性。研究持续78周，主要终点在治疗68周时评估。目前仅有注册信息、无结果披露，尚不能对疗效或安全性作任何结论。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有ClinicalTrials.gov注册信息，尚未公布任何结果或主要终点数据，无法判断有效性与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "注册信息不等于同行评议结果报告；无结果数据、无主要终点指标明细，无法评估效应量或确定性，当前循证价值不足以支持任何结论。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "截至登记时点未产生可引用结果，未相对现有减重药物（如GLP-1/GIP类）证据体系新增有效性或安全性证据。",
+"key_points": [
+"大样本（n=3578）III期、68周主要终点，随访设计符合肥胖药物研发常规框架",
+"人群限定为超重/肥胖伴体重相关合并症且排除2型糖尿病，适用人群界定清晰",
+"尚无结果披露，任何疗效/安全性判断均为时过早"
+],
+"limitations": [
+"仅有注册信息，无结果与主要终点明细，无法评价效应量与统计假设",
+"摘要未说明随机化、盲法及对照设置等关键方法学细节",
+"标题使用MET097、干预栏使用PF-08653944，命名不一致，需以正式方案/结果报告核对"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未描述随机化、盲法、对照类型与统计分析计划，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "疗效与安全性未披露，对临床实践的影响未知"
+},
+"incremental_value": {
+"score": null,
+"reason": "分子机制与既有减重药物差异未说明，相对现有证据的增量无法判断"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为超重/肥胖伴体重相关合并症且排除T2D，样本量大、以68周体重相关终点评估，适用性与可推广性框架较清晰"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与不良事件数据，获益-风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:23:17Z"
+}
+},
+"ce9a2ea5b736": {
+"hash": "aaae17f22f3054d5",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Talazoparib联合恩扎卢胺治疗DDR基因突变转移性激素敏感性前列腺癌（mCSPC）的III期研究",
+"summary_zh": "一项III期研究，计划入组599例DDR基因缺陷的mCSPC患者，评估talazoparib联合恩扎卢胺与安慰剂联合恩扎卢胺的疗效和安全性比较。目前仅登记、无结果披露，尚不能判断联合PARP抑制剂是否在此早期激素敏感阶段带来获益。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅登记信息，无主要终点数据与结果，无法得出疗效或安全性结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "无结果数据，仅能从登记信息了解设计与人群；尚未形成可用于评价联合治疗价值的证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "PARP抑制剂联合新型内分泌治疗在DDR突变前列腺癌（尤其去势抵抗阶段）已有同类证据，本研究将其前移至mCSPC阶段，是否新增证据需待结果披露后判定。",
+"key_points": [
+"III期随机对照设计，样本量599例，针对DDR基因缺陷的mCSPC人群",
+"研究将PARP抑制剂的适用阶段前移至激素敏感期",
+"无结果披露，现有登记信息不构成疗效证据"
+],
+"limitations": [
+"仅有注册信息，无主要终点定义（如rPFS/OS）明细与结果",
+"未说明随机化、盲法、分子检测方法与DDR基因谱定义，影响外推性判断",
+"摘要未写明安全性终点与随访时长"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供随机化、盲法、统计假设与中心评估方式等细节，无法评分"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "若为阳性可能影响mCSPC治疗策略，但当前无数据支持"
+},
+"incremental_value": {
+"score": null,
+"reason": "同类PARP联合方案在去势抵抗阶段已有数据，本研究的增量取决于mCSPC阶段结果，目前未明"
+},
+"applicability": {
+"score": 45.0,
+"reason": "目标人群为DDR基因缺陷mCSPC，需要分子筛查，依赖检测可及性，推广面受限"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与毒性数据（PARP抑制剂联合方案的骨髓抑制等风险无法量化）"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:23:17Z"
+}
+},
+"ce94fd031db6": {
+"hash": "af27e7f26228e116",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HSK31858在非囊性纤维化支气管扩张症（NCFBE）患者中安全性的III期研究",
+"summary_zh": "海思科登记的一项III期、单臂、开放标签、多中心研究，计划入组669例非囊性纤维化支气管扩张症患者，评估HSK31858片剂的安全性。该研究以安全性为主要目的、无同期对照，目前无结果披露。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅注册信息，无安全性或疗效结果，研究目的与结论均待结果披露。",
+"evidence_value_level": "low",
+"evidence_value_score": 26,
+"evidence_value_reason_zh": "单臂开放标签、以安全性为主要目的的III期设计，缺乏随机对照，难以支持疗效推断；且当前尚无数据，证据价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "尚无结果披露，且单臂开放标签安全性设计即使完成后也难以改变现有诊疗标准，未新增疗效证据。",
+"key_points": [
+"III期单臂开放标签安全性研究，n=669，非囊性纤维化支气管扩张症",
+"无对照设计与盲法，不能用于评估有效性大小",
+"目前无结果，安全性档案尚未建立"
+],
+"limitations": [
+"单臂开放标签设计，缺乏对照，安全性事件的归因与发生率解释受限",
+"仅登记信息，无结果或主要安全性终点明细",
+"标题仅强调安全性，未说明是否包含疾病相关疗效终点（如急性加重）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 25.0,
+"reason": "单臂、开放标签、无对照，仅登记摘要信息，方法学强度有限"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评价"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "以安全性评估为主，即使完成也主要补充耐受性信息，对治疗决策影响有限"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "可能为该药申报所需的支持性安全性数据，相对现有NCFBE证据增量有限"
+},
+"applicability": {
+"score": 50.0,
+"reason": "目标人群(n=669)为NCFBE，适用明确，但开放标签设计对真实使用场景外推有限"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无不良事件与疗效数据，获益-风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:23:17Z"
+}
+},
+"ce946805816b": {
+"hash": "0e3c5d4ab22f73d0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AMT-676用于标准治疗失败后晚期MSS/pMMR结直肠癌的III期研究",
+"summary_zh": "一项随机、开放标签、多中心III期研究，计划入组321例至少接受过两线标准治疗后进展的MSS/pMMR晚期结直肠癌患者，对比AMT-676与研究者选择的呋喹替尼、瑞戈非尼或曲氟尿苷替匹嘧啶。主要终点为盲态独立中心评估（BICR）的PFS，关键次要终点为OS。目前处于招募阶段，无结果披露。",
+"clarity_level": "pending",
+"clarity_reason_zh": "登记摘要给出了设计与终点，但尚无任何结果数据，无法判断疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "设计要素（随机、活性对照、BICR评估PFS、OS次要终点）具备较高潜在价值，但当前仅有注册信息、无结果，无法作为循证依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "后线MSS/pMMR结直肠癌已有呋喹替尼、瑞戈非尼、TAS-102等标准选择；AMT-676是否带来增量需待PFS/OS结果，目前不能判定。",
+"key_points": [
+"随机活性对照III期，n=321，针对≥2线治疗失败的MSS/pMMR晚期结直肠癌",
+"主要终点为BICR评估PFS，关键次要终点OS，并包含ORR/DCR/QoL与安全性",
+"对照组采用研究者选择的已上市标准药物，贴近真实临床决策"
+],
+"limitations": [
+"仅有注册信息，无结果数据",
+"开放标签设计，PFS依赖BICR降低偏倚但仍可能受评估差异影响",
+"样本量321例对OS次要终点与亚组分析效力有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "随机、活性对照、BICR评估主要终点并设OS关键次要终点，设计规范；但为开放标签且仅基于登记摘要，细节（分层、假设）未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，确定性无法评估"
+},
+"clinical_impact": {
+"score": null,
+"reason": "若PFS/OS优效可能进入后线治疗选择，但目前无数据"
+},
+"incremental_value": {
+"score": null,
+"reason": "对照为已确立后线标准，增量取决于结果，目前不确定"
+},
+"applicability": {
+"score": 58.0,
+"reason": "人群为多线失败后的MSS/pMMR结直肠癌，对照药均为可用标准治疗，场景与常规实践贴近"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与不良事件数据，且AMT-676机制相关毒性未知，无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:23:17Z"
+}
+},
+"ce59504d419d": {
+"hash": "0341dfab64958c5b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "PF-08653944（berobenatide）每月一次对比安慰剂治疗中国超重或肥胖成人的研究",
+"summary_zh": "该III期研究在中国超重或肥胖成人中比较berobenatide（PF-08653944）与安慰剂，计划入组约432例，主要观察体重和安全性。目前为招募中，注册信息未提供结果。该条目仅为注册信息，不能据此评价疗效。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，无结果数据，主要终点未列出，无法判断疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "来源为ClinicalTrials.gov注册条目，无结果；当前不能提供可评价的疗效或安全性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果，当前不新增循证证据；完成后方可能补充中国人群证据。",
+"key_points": [
+"III期、随机、安慰剂对照，计划入组约432例中国超重或肥胖成人",
+"研究药物为berobenatide（PF-08653944），皮下注射，并配合生活方式咨询",
+"无结果数据，不能形成疗效结论"
+],
+"limitations": [
+"仅注册信息，无结果数据",
+"主要终点、盲法及统计分析计划未在条目中列出",
+"注册状态不等于疗效或安全性结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "III期随机、安慰剂对照、计划432例，设计基本合理；但主要终点和盲法未在条目中体现。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性结果，对临床实践的影响无法评估。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "中国超重或肥胖人群的III期注册研究，可能补充区域性证据；当前无结果。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "针对中国超重或肥胖成人，部分合并T2D；适用人群较明确。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:23:34Z"
+}
+},
+"ce4fa688bf8d": {
+"hash": "d8e48caca17a5cd4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "PF-08653944治疗肥胖或超重合并2型糖尿病（T2D）患者的研究",
+"summary_zh": "该III期研究评估每周一次注射PF-08653944在肥胖或超重合并2型糖尿病成人中的疗效和安全性，计划入组约1078例，疗程74周，主要终点在治疗64周后评估。目前为已启动但未招募，注册信息未提供结果。该条目仅为注册信息，不能据此评价疗效。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，无结果数据，无法判断疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "来源为ClinicalTrials.gov注册条目，无结果；当前不能提供可评价的疗效或安全性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果，当前不新增循证证据；完成后方可能补充肥胖合并T2D人群证据。",
+"key_points": [
+"III期、随机、安慰剂对照，计划入组约1078例肥胖或超重合并T2D成人",
+"PF-08653944每周一次皮下注射，疗程74周，主要终点在64周评估",
+"无结果数据，不能形成疗效结论"
+],
+"limitations": [
+"仅注册信息，无结果数据",
+"与同药另一注册条目对给药频率描述不同（每月一次 vs 每周一次），需以方案为准",
+"注册状态不等于疗效或安全性结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "III期、随机、安慰剂对照，计划1078例，疗程与评估时点较明确；但主要终点未列出且无结果。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性结果，对临床实践的影响无法评估。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "针对肥胖或超重合并T2D人群的III期研究，若阳性可补充代谢获益证据；当前无数据。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "肥胖或超重合并T2D成人，适用人群明确；地区与入组标准未详。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:23:34Z"
+}
+},
+"ce47ed1ba7d8": {
+"hash": "5b72d8df1c3a57cc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "RC118联合RC148一线治疗Claudin 18.2阳性、HER2阴性晚期胃/胃食管结合部腺癌",
+"summary_zh": "该随机、对照、开放标签II/III期研究评估RC118（靶向Claudin 18.2的抗体偶联药物）联合RC148，对照替雷利珠单抗联合CAPOX化疗，一线治疗Claudin 18.2阳性、HER2阴性局部晚期不可切除或转移性胃/胃食管结合部腺癌。计划入组约680例，目前招募中，注册信息未提供结果。该条目仅为注册信息，不能据此判断疗效。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有注册信息，无结果数据且主要终点未在条目中列出，无法判断疗效与安全性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 20,
+"evidence_value_reason_zh": "来源为ClinicalTrials.gov注册条目，无结果；虽为随机对照II/III期设计，但当前不能提供可评价的疗效证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果，当前不新增循证证据；完成后方可能提供Claudin 18.2阳性胃癌一线治疗的新证据。",
+"key_points": [
+"随机、对照、开放标签II/III期，计划入组约680例",
+"试验组为RC118联合RC148，对照组为替雷利珠单抗联合CAPOX",
+"针对Claudin 18.2阳性、HER2阴性晚期胃/胃食管结合部腺癌一线人群"
+],
+"limitations": [
+"仅注册信息，无结果数据",
+"开放标签设计可能影响偏倚控制",
+"主要终点与统计假设未在条目中详细列出"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "随机、对照、开放标签II/III期，计划680例；但主要终点未列出，开放标签可能影响偏倚控制。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性结果，对临床实践的影响无法评估。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "Claudin 18.2 ADC联合方案一线对照PD-1联合化疗，针对未满足需求；但尚属早期，结果未知。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "Claudin 18.2阳性、HER2阴性晚期胃/胃食管结合部腺癌一线人群，需生物标志物筛选。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性数据，获益风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:23:34Z"
 }
 }
 }
