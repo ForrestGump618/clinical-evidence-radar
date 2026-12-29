@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T01:40:19Z",
+ "updated_at": "2026-12-29T02:00:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T01:40:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 61 条；从当前候选池保留的 61 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T02:00:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 62 条；从当前候选池保留的 62 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 61,
-    "total_items": 1139,
+    "new_items": 62,
+    "total_items": 1140,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -176,6 +176,23 @@
      "name": "新药、监管与解读",
      "items": [
       {
+       "id": "ce058bee1f7d",
+       "title": "IASO Bio全球扩张：沙特阿拉伯（SFDA）批准伊基奥仑赛注射液（Equecabtagene Autoleucel，FUCASO）",
+       "original_title": "IASO Bio's Global Expansion: Saudi Arabia | Saudi Food and Drug Authority (SFDA) Approves Equecabtagene Autoleucel Injection (FUCASO)",
+       "summary": "企业新闻稿称，沙特食品药品监督管理局（SFDA）已批准IASO Bio的BCMA CAR-T产品伊基奥仑赛注射液（FUCASO）上市，这是该产品在中国以外市场的注册进展。可获取的信息仅为被截断的新闻稿开头，未包含适应人群、注册依据的试验数据、疗效/安全性结果或批准的具体条件。",
+       "url": "https://www.prnewswire.com/news-releases/iaso-bios-global-expansion-saudi-arabia--saudi-food-and-drug-authority-sfda-approves-equecabtagene-autoleucel-injection-fucaso-302975612.html",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce058bee1f7d",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce058bee1f7d.html",
+       "source_name": "PR Newswire · Health",
+       "venue": "PR Newswire · Health",
+       "published_at": "2026-12-29T01:53:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 23.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      },
+      {
        "id": "ced106fafb67",
        "title": "皮下剂型 Leqembi（lecanemab）在中国上市用于起始治疗",
        "original_title": "Subcutaneous Leqembi® launched in China for initiation treatment",
@@ -220,23 +237,6 @@
        "source_name": "PR Newswire · Health",
        "venue": "PR Newswire · Health",
        "published_at": "2026-12-28T11:05:00Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 1.5,
-       "score_label": "信息不足",
-       "tags": []
-      },
-      {
-       "id": "ce27288e4c9c",
-       "title": "皮下注射剂型Leqembi®（lecanemab）在中国上市，用于起始治疗",
-       "original_title": "Subcutaneous Leqembi® launched in China for initiation treatment",
-       "summary": "BioArctic的合作伙伴卫材（Eisai）通过新闻稿宣布，lecanemab（Leqembi）皮下注射剂型已在中国上市，用于早期阿尔茨海默病患者的起始治疗。该稿件属企业公告性质的产业资讯，仅提供上市信息，未给出任何疗效、安全性数据，也未提供研究设计或给药方案细节。",
-       "url": "https://www.prnewswire.com/news-releases/subcutaneous-leqembi-launched-in-china-for-initiation-treatment-302975202.html",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce27288e4c9c",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce27288e4c9c.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-28T07:28:00Z",
        "group": "新药、监管与解读",
        "type": "drug_news",
        "score": 1.5,
@@ -924,6 +924,7 @@
   "seen_ids": [
    "ce039151c0dd",
    "ce04f8a8826c",
+   "ce058bee1f7d",
    "ce067f7a2a19",
    "ce0883ea73e9",
    "ce102c480b62",
@@ -2020,6 +2021,23 @@
     "type": "trial",
     "score": 7.5,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce058bee1f7d",
+    "title": "IASO Bio全球扩张：沙特阿拉伯（SFDA）批准伊基奥仑赛注射液（Equecabtagene Autoleucel，FUCASO）",
+    "original_title": "IASO Bio's Global Expansion: Saudi Arabia | Saudi Food and Drug Authority (SFDA) Approves Equecabtagene Autoleucel Injection (FUCASO)",
+    "summary": "企业新闻稿称，沙特食品药品监督管理局（SFDA）已批准IASO Bio的BCMA CAR-T产品伊基奥仑赛注射液（FUCASO）上市，这是该产品在中国以外市场的注册进展。可获取的信息仅为被截断的新闻稿开头，未包含适应人群、注册依据的试验数据、疗效/安全性结果或批准的具体条件。",
+    "url": "https://www.prnewswire.com/news-releases/iaso-bios-global-expansion-saudi-arabia--saudi-food-and-drug-authority-sfda-approves-equecabtagene-autoleucel-injection-fucaso-302975612.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce058bee1f7d",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce058bee1f7d.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T01:53:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 23.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

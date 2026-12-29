@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T01:40:19Z",
+ "updated_at": "2026-12-29T02:00:19Z",
  "items": {
+  "ce058bee1f7d": {
+   "title": "IASO Bio's Global Expansion: Saudi Arabia | Saudi Food and Drug Authority (SFDA) Approves Equecabtagene Autoleucel Injection (FUCASO)",
+   "title_zh": "IASO Bio全球扩张：沙特阿拉伯（SFDA）批准伊基奥仑赛注射液（Equecabtagene Autoleucel，FUCASO）",
+   "item_type": "drug_news",
+   "specialty_id": "hematology",
+   "published_at": "2026-12-29T01:53:00Z",
+   "first_seen_at": "2026-12-29T02:00:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/iaso-bios-global-expansion-saudi-arabia--saudi-food-and-drug-authority-sfda-approves-equecabtagene-autoleucel-injection-fucaso-302975612.html",
+   "evidence_value_score": 28,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce3c958f80e2": {
    "title": "《胡大一名医工作室》双心诊疗视频：同步评估心脏与心理，疏导压力",
    "title_zh": "《胡大一名医工作室》双心诊疗视频：同步评估心脏与心理，疏导压力",
