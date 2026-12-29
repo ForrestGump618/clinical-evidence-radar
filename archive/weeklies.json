@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T12:00:22Z",
+ "updated_at": "2026-12-29T12:10:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T12:00:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 65 条；从当前候选池保留的 65 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T12:10:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 66 条；从当前候选池保留的 66 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 65,
-    "total_items": 1143,
+    "new_items": 66,
+    "total_items": 1144,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -934,6 +934,7 @@
    "ce27288e4c9c",
    "ce31c6e0ac6d",
    "ce328094f4e2",
+   "ce3325314da3",
    "ce3c958f80e2",
    "ce3d97d64620",
    "ce3fcbe6aded",
@@ -2091,6 +2092,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce3325314da3",
+    "title": "Vector Science & Therapeutics 宣布就 VectorMist™ 雾化导管提交 FDA 510(k) 申请",
+    "original_title": "Vector Science & Therapeutics Announces FDA 510(k) Submission for VectorMist™ Atomization Catheter",
+    "summary": "这是一则企业新闻稿，内容仅为 Vector Science & Therapeutics 宣布其 VectorMist™ 雾化导管（atomization catheter）已向 FDA 提交 510(k) 上市前通知。摘要中没有提供任何临床数据、器械性能数据、适应人群或对比研究信息。提交 510(k) 并不等于取得 FDA 许可，因此不能视为疗效或安全性证据。",
+    "url": "https://www.prnewswire.com/news-releases/vector-science--therapeutics-announces-fda-510k-submission-for-vectormist-atomization-catheter-302975374.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce3325314da3",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce3325314da3.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T12:05:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }
