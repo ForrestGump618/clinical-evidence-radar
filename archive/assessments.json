@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-28T22:30:43Z",
+"updated_at": "2026-12-29T00:30:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -50577,6 +50577,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-28T22:30:43Z"
+}
+},
+"cedd01ecb61f": {
+"hash": "ec4910c9637e9944",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "巨细胞病毒（CMV）活性重编程髓系细胞，促进脑转移进展",
+"summary_zh": "Cell Reports 刊发的 Dong 等研究指出，CMV 活性在脑转移灶中富集并与生存期较差相关。该研究显示，CMV 会重编程脑转移微环境中的髓系细胞，而抗病毒治疗可部分逆转这些改变，提示存在一个可能具有干预价值的“病毒-免疫”轴。目前只有一段概括性摘要，没有提供研究设计、样本量或定量结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要只给出方向性结论，没有样本量、模型类型（人源还是动物）、效应量和统计值；抗病毒治疗可“部分逆转”改变的幅度和临床含义均不明确，目前也无法形成任何可操作的推荐。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属于早期机制或临床前探索性研究，提出了新的病毒-免疫轴假说，但缺乏临床终点、人群验证和定量数据，因此不足以影响当前临床实践或指南。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "相对现有标准治疗，它新增的是机制层面的生物学线索，即 CMV 活性塑造脑转移免疫微环境；这并非直接使临床循证证据增加。其能否转化为患者获益证据尚不确定。",
+"key_points": [
+"CMV 活性在脑转移中富集，并与不良生存相关（相关性，非因果）。",
+"CMV 重编程脑转移微环境中的髓系细胞，促进转移进展。",
+"抗病毒治疗在实验体系中可部分逆转上述改变，提示可干预的病毒-免疫轴。"
+],
+"limitations": [
+"仅有一句话式摘要，缺少研究设计、样本量、效应量与统计不确定性的信息，因此无法评估内部真实性。",
+"摘要提示为机制或实验性研究，人体适用性、抗病毒药物的剂量与安全性、对脑转移患者生存的临床终点均未验证。",
+"会议摘要或新闻式压缩摘要与完整同行评议全文可能存在差异，不应据此形成处方或治疗决策。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要未提供研究设计、样本量、对照设置、盲法或统计方法，无法评估，故记为未知。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "仅有方向性结论，无效应量与置信区间，且属早期机制数据，证据确定性低。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "没有临床终点或患者水平结局，对当前脑转移诊疗决策的直接影响有限。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "相对既有脑转移免疫微环境研究，提出的 CMV 相关病毒-免疫轴具有概念新意，但属假设生成层面。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "目标人群未界定（CMV 阳性脑转移亚组？），研究情形与实际临床人群的匹配度无法从摘要判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告抗病毒干预的获益幅度与不良反应数据，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T00:30:31Z"
 }
 }
 }

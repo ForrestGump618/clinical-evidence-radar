@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-28T22:30:29Z",
+ "updated_at": "2026-12-29T00:30:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-28T22:30:29Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 58 条；从当前候选池保留的 58 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T00:30:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 59 条；从当前候选池保留的 59 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 58,
-    "total_items": 1136,
+    "new_items": 59,
+    "total_items": 1137,
     "selected_items": 12,
     "groups": 3,
     "events": 0,
@@ -970,6 +970,7 @@
    "ced0bf3266b9",
    "ced106fafb67",
    "ced853a9f80d",
+   "cedd01ecb61f",
    "cee72733b5b6",
    "ceeab29de6aa",
    "cef0adb4345f",
@@ -1966,6 +1967,23 @@
     "type": "research",
     "score": 1.5,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cedd01ecb61f",
+    "title": "巨细胞病毒（CMV）活性重编程髓系细胞，促进脑转移进展",
+    "original_title": "Cytomegaloviral activity reprograms myeloid cells to promote brain metastasis progression",
+    "summary": "Cell Reports 刊发的 Dong 等研究指出，CMV 活性在脑转移灶中富集并与生存期较差相关。该研究显示，CMV 会重编程脑转移微环境中的髓系细胞，而抗病毒治疗可部分逆转这些改变，提示存在一个可能具有干预价值的“病毒-免疫”轴。目前只有一段概括性摘要，没有提供研究设计、样本量或定量结果。",
+    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01615-3?rss=yes",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedd01ecb61f",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedd01ecb61f.html",
+    "source_name": "Cell Reports · Cell Press",
+    "venue": "Cell Reports · Cell Press",
+    "published_at": "2026-12-28T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 30.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
