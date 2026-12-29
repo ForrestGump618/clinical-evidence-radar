@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T18:10:19Z",
+ "updated_at": "2026-12-29T18:20:18Z",
  "items": {
+  "cef29690c1e2": {
+   "title": "Initiated by ACROBiosystems, the 2026 AIDD Drug Discovery Innovation Conference Concludes Successfully",
+   "title_zh": "由ACROBiosystems发起的2026 AIDD药物发现创新大会圆满落幕",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-29T18:12:00Z",
+   "first_seen_at": "2026-12-29T18:20:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/initiated-by-acrobiosystems-the-2026-aidd-drug-discovery-innovation-conference-concludes-successfully-302975228.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce8f501e23da": {
    "title": "Organ Donor Justice: Ways & Means Report Alleges Corruption and Backs HHS's Launch for Organ Donation Corruption & Safety Task Force. New Jersey Should Be Its First Case",
    "title_zh": "器官捐献公正性：Ways & Means 委员会报告指控腐败并支持 HHS 成立器官捐献腐败与安全工作组",
@@ -2562,6 +2578,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
+  "ce84cd36fbc7": {
+   "title": "Human gut microbiome alterations during cancer chemotherapy are diet dependent",
+   "title_zh": "癌症化疗期间的人体肠道微生物组改变呈饮食依赖性",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-24T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s41564-026-02555-5",
+   "url": "https://www.nature.com/articles/s41564-026-02555-5",
+   "evidence_value_score": 40,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce7bb53f12ca": {
    "title": "A panel of human monoclonal antibodies for tracking the antigenic evolution of clade 2.3.4.4b H5N1 influenza",
    "title_zh": "用于追踪2.3.4.4b分支H5N1抗原进化的全人源单抗组合",
@@ -3473,6 +3505,22 @@
    "evidence_value_score": 38,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce42bdbde356": {
+   "title": "STEP-Risk: a multicenter risk prediction framework for cardiac surgery patients",
+   "title_zh": "STEP-Risk：面向心脏手术患者的多中心风险预测框架",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-23T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s41746-026-03592-4",
+   "url": "https://www.nature.com/articles/s41746-026-03592-4",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ce3f6d100471": {
    "title": "Tumor sequencing uncovers germline FH mutations in hereditary leiomyomatosis and renal cell carcinoma",
@@ -11554,6 +11602,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce7cc96f36f8": {
+   "title": "Crohn’s disease",
+   "title_zh": "克罗恩病（Nature Reviews Disease Primers综述）",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-17T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s41572-026-00762-2",
+   "url": "https://www.nature.com/articles/s41572-026-00762-2",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce7607cfb2f7": {
    "title": "Expert opinion-based recommendations promoted by GTIPO-SEDAR to optimize the therapeutic management of severe nosocomial peritonitis caused by multidrug-resistant Gram-negative bacteria.",
    "title_zh": "GTIPO-SEDAR专家意见推荐：优化多重耐药革兰阴性菌所致重症医院获得性腹膜炎的治疗管理",
@@ -17140,7 +17204,7 @@
   },
   "cef54effeb80": {
    "title": "Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search",
-   "title_zh": "",
+   "title_zh": "神经流形动态编码与转换视觉类别及注意信息以支持人类目标导向视觉搜索",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-10T14:00:00Z",
@@ -17150,7 +17214,7 @@
    "pmid": null,
    "doi": "10.1371/journal.pbio.3004097",
    "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3004097",
-   "evidence_value_score": 55,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -17874,6 +17938,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
   },
+  "ce1eb2f77ca5": {
+   "title": "Liver cancer: translating basic research into transformative care",
+   "title_zh": "肝癌：将基础研究转化为变革性治疗（Nature Reviews 年度回顾）",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-09T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s41575-026-01296-4",
+   "url": "https://www.nature.com/articles/s41575-026-01296-4",
+   "evidence_value_score": 28,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce0d519a08e0": {
    "title": "SABCS 2026: First-Line Sacituzumab Tirumotecan Outperforms Chemotherapy for Advanced Triple-Negative Breast Cancer",
    "title_zh": "SABCS 2026：一线 Sacituzumab Tirumotecan 治疗晚期三阴性乳腺癌优于化疗",
@@ -18562,6 +18642,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "cecd4e6d732f": {
+   "title": "Real-time measures of ICU strain and their association with patient outcomes: a systematic review",
+   "title_zh": "重症监护病房（ICU）负荷的实时测量指标及其与患者结局的关联：一项系统评价",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-03T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:20:18Z",
+   "organization": "Nature Portfolio",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s44401-026-00169-x",
+   "url": "https://www.nature.com/articles/s44401-026-00169-x",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
   "ce430805cf2d": {
    "title": "Repairing circles: MMEJ sustains ecDNA in cancer",
    "title_zh": "修复环状 DNA：MMEJ 维持肿瘤中的 ecDNA",
@@ -18754,6 +18850,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "ce75b1d13692": {
+   "title": "Approval of oveporexton as a pathophysiology-specific treatment for narcolepsy type 1",
+   "title_zh": "oveporexton 获批用于发作性睡病1型：一种针对病理生理机制的治疗",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-01T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s41582-026-01299-4",
+   "url": "https://www.nature.com/articles/s41582-026-01299-4",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce41eb3afb4a": {
    "title": "NCCN Guidelines® Insights: Neuroendocrine and Adrenal Tumors, Version 2.2026.",
    "title_zh": "NCCN指南共识：神经内分泌肿瘤与肾上腺肿瘤 2026年第2版",
@@ -18804,7 +18916,7 @@
   },
   "ce98c526b82f": {
    "title": "Allogeneic CAR123-mbIL15 NK cells in R/R AML: Safety, activity, and multi-omics of exceptional in vivo expansion",
-   "title_zh": "",
+   "title_zh": "异体 CD123 靶向 CAR-NK 细胞（CAR123-mbIL15）治疗复发/难治性 AML：安全性、活性及体内巨大扩增的多组学分析",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-11-30T00:00:00Z",
@@ -18814,7 +18926,7 @@
    "pmid": null,
    "doi": "10.1016/j.medj.2026.101370",
    "url": "https://www.cell.com/med/fulltext/S2666-6340(26)00373-9?rss=yes",
-   "evidence_value_score": 55,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -18884,7 +18996,7 @@
   },
   "ce9db68fb9ca": {
    "title": "[Personal View] Diagnosis and management of facioscapulohumeral muscular dystrophy",
-   "title_zh": "",
+   "title_zh": "[Personal View] 面肩肱型肌营养不良症（FSHD）的诊断与管理：更新版国际推荐",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-11-27T23:30:01Z",
@@ -18894,9 +19006,9 @@
    "pmid": null,
    "doi": "10.1016/s1474-4422(26)00396-0",
    "url": "https://www.thelancet.com/journals/laneur/article/PIIS1474-4422(26)00396-0/fulltext?rss=yes",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 60,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce6d870620c3": {
    "title": "[Comment] Deep brain stimulation for Tourette's syndrome",
@@ -18976,6 +19088,22 @@
    "url": "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&ctNumber=2024-512342-42-01",
    "evidence_value_score": 15,
    "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ceaef83c5bc6": {
+   "title": "Artificial intelligence in nephrology: a year of breakthroughs and a reality check",
+   "title_zh": "肾脏病学中的人工智能：突破之年与现实检验",
+   "item_type": "research",
+   "specialty_id": "nephrology",
+   "published_at": "2026-11-27T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s41581-026-01155-0",
+   "url": "https://www.nature.com/articles/s41581-026-01155-0",
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "ce374dd90aeb": {
@@ -19092,7 +19220,7 @@
   },
   "cef44fa25885": {
    "title": "[Comment] Glycaemic outcomes with CagriSema in type 2 diabetes: relationship to weight loss",
-   "title_zh": "",
+   "title_zh": "[Comment] CagriSema 在 2 型糖尿病中的血糖结局：与体重下降的关系",
    "item_type": "research",
    "specialty_id": "endocrinology",
    "published_at": "2026-11-25T23:30:01Z",
@@ -19102,13 +19230,13 @@
    "pmid": null,
    "doi": "10.1016/s2213-8587(26)00272-x",
    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00272-X/fulltext?rss=yes",
-   "evidence_value_score": 55,
+   "evidence_value_score": 45,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ce2fdb102d10": {
    "title": "[Corrections] Correction to Lancet Diabetes Endocrinol 2026; published online Nov 14. https://doi.org/10.1016/S2213-8587(26)00275-5",
-   "title_zh": "",
+   "title_zh": "REDEFINE 9（CagriSema）3b期试验更正：图2A 95%CI与不良事件致停药脚注修订",
    "item_type": "research",
    "specialty_id": "endocrinology",
    "published_at": "2026-11-25T23:30:01Z",
@@ -19118,9 +19246,9 @@
    "pmid": null,
    "doi": "10.1016/s2213-8587(26)00311-6",
    "url": "https://www.thelancet.com/journals/landia/article/PIIS2213-8587(26)00311-6/fulltext?rss=yes",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce4d06277a13": {
    "title": "Metabolic substrate availability regulates nephron lineage expansion in human kidney organoids",
@@ -19201,6 +19329,22 @@
    "evidence_value_score": 56,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
+  },
+  "ce9db00718b1": {
+   "title": "Mechanisms of kidney protection by semaglutide in type 2 diabetes and CKD",
+   "title_zh": "司美格鲁肽在2型糖尿病合并CKD中肾脏保护机制：REMODEL试验研究亮点",
+   "item_type": "research",
+   "specialty_id": "nephrology",
+   "published_at": "2026-11-24T00:00:00Z",
+   "first_seen_at": "2026-12-29T18:20:18Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s41581-026-01153-2",
+   "url": "https://www.nature.com/articles/s41581-026-01153-2",
+   "evidence_value_score": 38,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce73e3d6f4a6": {
    "title": "The EHRNavigator multi-agent system for patient-level clinical question answering over heterogeneous electronic health records.",
@@ -19524,7 +19668,7 @@
   },
   "ce7fb93e6fe9": {
    "title": "[Articles] Efficacy and safety of upadacitinib in Takayasu arteritis (SELECT-TAK): a multicentre, double-blind, randomised, placebo-controlled, phase 3 trial",
-   "title_zh": "",
+   "title_zh": "乌帕替尼治疗大动脉炎（SELECT-TAK）：多中心3期随机对照试验主要终点未达到",
    "item_type": "research",
    "specialty_id": "immunology",
    "published_at": "2026-11-17T23:30:01Z",
@@ -19535,8 +19679,8 @@
    "doi": "10.1016/s2665-9913(26)00254-7",
    "url": "https://www.thelancet.com/journals/lanrhe/article/PIIS2665-9913(26)00254-7/fulltext?rss=yes",
    "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ced8ac320f4d": {
    "title": "Clinical recommendations on monitoring and management of bone health in adults with Duchenne Muscular Dystrophy and transition to adult care: A national Delphi consensus study.",
@@ -19716,7 +19860,7 @@
   },
   "ce4b3405de63": {
    "title": "RNA sequencing reveals molecular subtypes across adenocarcinoma, squamous, and small cell lung cancer",
-   "title_zh": "",
+   "title_zh": "RNA测序揭示肺腺癌、鳞癌与小细胞肺癌的跨病理类型分子亚型",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-13T00:00:00Z",
@@ -19726,7 +19870,7 @@
    "pmid": null,
    "doi": "10.1016/j.xgen.2026.101426",
    "url": "https://www.cell.com/cell-genomics/fulltext/S2666-979X(26)00288-0?rss=yes",
-   "evidence_value_score": 55,
+   "evidence_value_score": 40,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -19764,7 +19908,7 @@
   },
   "ce1133d46c9a": {
    "title": "Targeting F. nucleatum with metronidazole plus tislelizumab and fruquintinib in MSS colorectal cancer: A multicenter phase 2 study",
-   "title_zh": "",
+   "title_zh": "靶向具核梭杆菌(F. nucleatum)：甲硝唑联合替雷利珠单抗与呋喹替尼治疗MSS转移性结直肠癌的多中心2期研究",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2026-11-13T00:00:00Z",
@@ -19774,9 +19918,9 @@
    "pmid": null,
    "doi": "10.1016/j.ccell.2026.10.012",
    "url": "https://www.cell.com/cancer-cell/fulltext/S1535-6108(26)00478-2?rss=yes",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 45,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "yes"
   },
   "ce05a018f3d1": {
    "title": "Decoding treatment non-response in spondyloarthritis.",

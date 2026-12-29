@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T18:12:09Z",
+"updated_at": "2026-12-29T18:21:49Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -60857,6 +60857,941 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T18:12:09Z"
+}
+},
+"cef29690c1e2": {
+"hash": "3f3f7cfc705574dc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "由ACROBiosystems发起的2026 AIDD药物发现创新大会圆满落幕",
+"summary_zh": "这是一则企业通过PR Newswire发布的会议落幕新闻，内容为2026年AIDD（AI辅助药物发现）创新大会的举办情况。本条没有摘要内容，也没有研究设计、样本量、终点或疗效数据。该条目属于产业资讯和会议宣传线索，不能作为循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "发布内容仅为新闻稿标题，摘要只有“PRNewswire”，没有任何可评估的科学信息或结果陈述。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属于企业公告兼会议资讯，没有研究设计、数据或同行评议内容，因此不构成可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "会议举办与产业活动信息不涉及任何临床或方法学结果，因此不会增加相对于现有标准治疗的证据。",
+"key_points": [
+"PR Newswire发布的企业会议新闻稿，非研究论文",
+"没有摘要、数据或终点信息",
+"属于二手产业线索，不能作为临床处方或决策依据"
+],
+"limitations": [
+"无研究设计、样本、结局等任何可评估信息",
+"新闻稿属于企业自行发布内容，未经同行评议",
+"会议名称含“2026”，与发布时间需注意核实"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "没有研究设计描述，无法评估方法学"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有数据与结果，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "产业会议资讯不涉及临床结局，对实践没有直接影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "不属于新增证据，仅提示行业动态"
+},
+"applicability": {
+"score": null,
+"reason": "未给出人群、干预或场景，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有干预与安全性信息，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:20:38Z"
+}
+},
+"ce84cd36fbc7": {
+"hash": "eb2d4e6ecb029d6c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "癌症化疗期间的人体肠道微生物组改变呈饮食依赖性",
+"summary_zh": "Nature Microbiology在线发表的纵向随访研究提示，在接受结直肠癌治疗的患者中，饮食是改变肠道微生物组的主要因素，并可能影响治疗结局。现有材料仅为期刊编辑摘要，未给出样本量、饮食评估方法、测序策略、对照设计或效应量。该结果属于观察性、假设生成性证据，提示饮食可能是影响化疗期间微生物组与疗效的可干预因素，但尚不足以支持具体饮食处方。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "编辑摘要明确说明了研究类型（纵向随访）与核心结论方向（饮食依赖性、可能影响治疗结局），但缺少关键数据与效应量，结果明确性受限。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "研究问题具有临床相关性，且为纵向设计；但当前可见内容仅为一段摘要，没有样本量、混杂控制、暴露测量和统计学结果，属于探索性和观察性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究提示饮食可调节化疗期间肠道微生物组并影响结局，属于相对既往证据的新机制线索；但是否为真正新增证据、能否改变实践，取决于未见全文的效应量、可重复性与因果性论证。",
+"key_points": [
+"Nature Microbiology在线发表，纵向随访结直肠癌治疗患者",
+"提示饮食是化疗期间肠道微生物组改变的主要驱动因素，可能与更差治疗结局相关",
+"可能指向可干预的饮食–微生物组路径，但当前信息不足以给出饮食建议"
+],
+"limitations": [
+"仅有期刊编辑摘要，无样本量、设计细节与效应量",
+"观察性设计易受饮食、抗生素、肿瘤分期等混杂因素影响，不能推断因果",
+"预印/在线过新，需等待完整同行评议数据与外部验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "纵向随访设计有一定优势，但摘要未报告样本量、测序方法、混杂调整与统计细节"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "单中心或有限队列的观察性关联，因果性与普适性均未确立"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "提示营养与微生物组干预的潜在路径，但尚无干预试验支持改变实践"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "将饮食置于化疗相关微生物组改变的核心位置，提供了相对既有证据的增量线索"
+},
+"applicability": {
+"score": 45.0,
+"reason": "人群限定于接受治疗的结直肠癌患者，外推至其他瘤种有限"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "饮食调整本身风险较低，但潜在获益尚未经干预研究证实"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:20:38Z"
+}
+},
+"ce42bdbde356": {
+"hash": "7cb32f86be00694a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "STEP-Risk：面向心脏手术患者的多中心风险预测框架",
+"summary_zh": "npj Digital Medicine在线发表一篇名为STEP-Risk的多中心风险预测框架论文，但输入材料只有标题，没有摘要或任何结果描述。目前无法评估其建模方法、验证策略、样本量、区分度与校准度。该条目暂按信息不足处理，不能据此判断其临床实用性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名和期刊来源，没有摘要或结果，无法判断研究结论是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "预测模型的价值高度依赖队列规模、外部验证、区分度与校准，这些信息在可见材料中均缺失。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "多中心风险预测框架可能具有增量价值，但没有结果数据，无法判断是否优于既有的心脏手术风险模型（如EuroSCORE II、STS评分）。",
+"key_points": [
+"npj Digital Medicine在线发表，题名提示为多中心心脏手术风险预测框架",
+"材料中没有摘要与任何建模或验证结果",
+"暂无法评估其对临床决策与既有风险模型的相对价值"
+],
+"limitations": [
+"缺少摘要，方法与结果完全未知",
+"未说明与既有心脏手术风险评分的比较",
+"缺少外部验证与前瞻性影响研究信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无方法学描述，无法评估建模与验证质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，确定性未知"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "风险预测工具若经验证可辅助决策，但当前没有任何疗效或影响数据"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "无法确认相对于既有心脏手术风险评分的增量价值"
+},
+"applicability": {
+"score": null,
+"reason": "未说明纳入中心、人群标准与手术类型，适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "预测工具的风险获益依赖校准与阈值选择，材料中均未报告"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:20:38Z"
+}
+},
+"ce7cc96f36f8": {
+"hash": "72f2f04c62c9d444",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "克罗恩病（Nature Reviews Disease Primers综述）",
+"summary_zh": "Nature Reviews Disease Primers发表由Honap等人撰写的克罗恩病综述，系统概述该病的流行病学、病理生理、诊断与治疗管理，并强调生活质量以及未来研究方向。这是权威叙述性综述，并非新增原始研究数据，可作为疾病与诊疗框架的参考性资料。其循证定位取决于综述对证据的引用与鉴别方式，不能在本次输入中确认。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确列出了综述覆盖的领域（流行病学、病理生理、诊断、治疗管理、生活质量、未来研究），但未涉及具体实践推荐或分级。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "期刊与栏目本身具有较高编纂质量，且可作为疾病全貌的权威综述；但叙述性综述没有新增原始数据，也未展示系统检索和证据分级过程。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "综述是对已有文献的整合与解读，不产生新的原始证据，因此不构成相对于既往证据的新增循证证据。",
+"key_points": [
+"Nature Reviews Disease Primers综述，覆盖克罗恩病流行病学、病理生理、诊断与治疗管理",
+"强调患者生活质量与未来研究方向",
+"为二次整合性证据，不新增原始数据"
+],
+"limitations": [
+"摘要未说明检索策略与证据分级，不能视为系统评价或指南推荐",
+"叙述性综述可能存在选择性与时效性偏倚",
+"无具体疗效数据，不能据此比较治疗方案"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "权威期刊约稿综述，编纂规范，但非系统评价、无检索与偏倚控制细节"
+},
+"certainty_of_evidence": {
+"score": 60.0,
+"reason": "整合现有证据的确定性依赖原始文献，摘要未体现证据分级"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "可指导疾病认知与诊疗思路，但不含新的实践改变性数据"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "综述性整合，缺乏相对既往指南或综述的明确新增内容"
+},
+"applicability": {
+"score": 65.0,
+"reason": "涵盖成人克罗恩病诊疗全局，适用面广，但个体化阈值需原始研究支持"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及具体治疗方案的疗效与安全性数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:20:38Z"
+}
+},
+"cef54effeb80": {
+"hash": "4f8aab727a4d72ec",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "神经流形动态编码与转换视觉类别及注意信息以支持人类目标导向视觉搜索",
+"summary_zh": "在神经外科患者中进行单神经元记录，同时采集内侧颞叶（MTL）与内侧额叶皮层（MFC）活动，受试者执行视觉搜索任务。作者报告视觉类别与注意信息均嵌入两脑区的低维神经流形，且流形几何随注视点变化发生动态变换（如重注视时目标压缩、注视目标后干扰项扩张）。MFC在快速搜索中目标可分性更高，提示注意选择信号跨任务泛化，并呈现MTL与MFC的功能解离。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了主要观察方向和若干方向性结论（压缩/扩张、可分性差异、功能解离），但属于机制性描述，缺少样本量、效应量、统计值与多重比较控制等信息，且摘要在结尾处被截断（\"supporting the joi…\"），关键结论不全。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究新增了关于MTL/MFC神经流形动态变换的原始基础神经科学数据，但不涉及任何治疗比较或患者结局，对临床循证证据体系（相对于既有标准治疗）是否增量并不明确。",
+"key_points": [
+"MTL与MFC均以低维神经流形同时承载视觉类别与注意信息。",
+"流形几何随注视过程动态改变：重注视时目标压缩、注视目标后干扰项扩张。",
+"快速搜索时MFC（尤其正交潜在子空间）目标可分性更高；MTL表征稳定但受决策执行调制。"
+],
+"limitations": [
+"摘要被截断，末段结论与统计信息不完整。",
+"样本量、受试者特征、随机化/对照设置等未在可见文本中报告。",
+"终点为神经表征指标，非临床或行为疗效终点，且受试人群为神经外科患者，外推性受限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "采用颅内单神经元同步记录，直接测量人群水平表征，设计具备一定优势；但样本量、电极覆盖与统计控制未在摘要中体现。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "结果方向性一致且跨两个脑区重复，但缺乏效应量与置信区间，且摘要截断，确定性中等偏下。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "纯机制研究，无诊断或治疗干预，对临床实践的直接影响很小。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为注意与视觉类别信息的群体编码提供了新的动态几何证据，属基础科学增量，而非临床证据增量。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "受试者为接受神经外科手术的患者，记录条件特殊，难以推广到一般人群或常规临床场景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "研究不涉及治疗性干预，获益-风险维度不适用或未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:20:54Z"
+}
+},
+"ce1eb2f77ca5": {
+"hash": "31916e7b57f0a212",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肝癌：将基础研究转化为变革性治疗（Nature Reviews 年度回顾）",
+"summary_zh": "该文为 Nature Reviews Gastroenterology & Hepatology 的年度回顾/评论性综述，概述2026年肝癌领域若干研究进展：ATF6α被确定为可成药靶点与预测性生物标志物、嵌合抗原受体T细胞疗法在肝细胞癌中的有效性，以及基于测序的个体化方案将患者匹配至分子靶向治疗。文中未呈现原始数据、样本量或效应量。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "所列举的方向（ATF6α靶点、CAR-T、测序指导个体化用药）表述明确，但均为概述式陈述，没有具体研究设计、人群与结果数值，无法判断推荐的具体适用范围。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容是对他人研究的二次概述，未提供新的原始数据或系统检索结果，相对于既有文献不构成新增循证证据。",
+"key_points": [
+"提出ATF6α作为可成药靶点及预测性生物标志物。",
+"提及CAR-T治疗肝细胞癌显示有效性。",
+"提及基于测序的个体化分子靶向匹配；均为概述，无原始数据。"
+],
+"limitations": [
+"评论/综述性质，缺少原始研究的方法学与结果细节。",
+"未引用具体样本量、效应量与安全性数据。",
+"仅依据摘要文本，无法核验所引研究的偏倚风险与可重复性。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "叙述性年度综述，未描述检索策略、纳入标准或偏倚评估方法。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "无数据支撑，属观点/概述，证据确定性无法建立。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "所指方向（新靶点、CAR-T、测序指导治疗）若被原始研究证实可能影响肝癌实践，但本文本身不构成实践依据。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅为二手汇总，不增加新的原始证据。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "未说明适应人群、分期与治疗线数，适用性无法界定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供疗效与安全性定量信息，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:20:54Z"
+}
+},
+"cecd4e6d732f": {
+"hash": "7fd2804bc6261582",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "重症监护病房（ICU）负荷的实时测量指标及其与患者结局的关联：一项系统评价",
+"summary_zh": "npj Health Systems 在线发表的一篇系统评价，题为“ICU负荷实时测量指标及其与患者结局的关联”。当前仅有题名与出版信息，未提供摘要、纳入研究数量或主要结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与期刊信息，无摘要、无结果描述，无法判断其结论或推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若为规范完成的系统评价，可能汇总该领域既有证据；但当前材料未显示纳入研究与结论，无法判断其是否带来增量证据。",
+"key_points": [
+"主题为ICU实时负荷（strain）指标与患者结局的关联。",
+"研究类型为系统评价。",
+"目前仅有题名级信息，无结果可解读。"
+],
+"limitations": [
+"仅题名，缺乏摘要、纳入研究、异质性与偏倚评估信息。",
+"无法确定结局指标与效应方向，不能形成任何实践推论。",
+"文献与检索时间、数据库范围未知。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "仅有题名，未呈现检索策略、纳入排除标准与偏倚风险工具，方法学质量无法判断。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "ICU负荷指标属管理/系统层面议题，但无结果无法判断其对实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未显示纳入研究与结论，增量价值未知。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明纳入研究的国家、ICU类型与人群，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与获益-风险信息。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:20:54Z"
+}
+},
+"ce75b1d13692": {
+"hash": "62f4eb503e5c310e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "oveporexton 获批用于发作性睡病1型：一种针对病理生理机制的治疗",
+"summary_zh": "Nature Reviews Neurology 报道食欲素2受体（OX2R）激动剂 oveporexton 已在若干国家获批用于治疗发作性睡病1型（NT1），标志该病由对症管理向机制性治疗过渡。文章同时指出，长期耐受性、真实世界疗效，以及儿童发作性睡病和食欲素水平正常的嗜睡症中的治疗反应仍需进一步研究。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "批准事件本身与药物类别（OX2R激动剂）表述清晰，但未列出支持批准的试验设计、样本量、关键终点与效应量，获批国家范围亦未具体说明。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "监管批准属于上市许可动态，本身不等同于新增循证证据；相关的关键试验证据已先行产生，本文只作转述，未呈现可供评估的数据，故判为不确定。",
+"key_points": [
+"OX2R激动剂 oveporexton 在若干国家获批用于发作性睡病1型。",
+"定位为从对症治疗转向针对食欲素通路缺陷的机制性治疗。",
+"长期耐受性、真实世界疗效、儿童NT1及正视食欲素水平嗜睡症数据仍待补足。"
+],
+"limitations": [
+"为监管与领域动态的评述性报道，未提供关键试验设计与结果数值。",
+"未说明具体获批国家、适应人群界定与给药方案。",
+"长期安全性与真实世界疗效尚未确立，属上市后待验证问题。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "文本为批准动态评述，未呈现支持批准的试验设计、随机化与对照设置，方法学质量无法判断。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "缺乏临床终点效应量与置信区间，无法对证据确定性评分。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "若关键试验结论稳健，新增机制性药物将影响NT1治疗选择；但本文未给出与既有标准治疗（如羟丁酸钠、莫达非尼类）的比较数据。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "机制导向治疗获批在治疗理念上具有增量意义，但增量证据来自前期试验而非本文。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "适用人群明确为NT1，但儿童患者及食欲素水平正常的嗜睡症人群尚缺数据，适用边界未定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "长期耐受性与安全性未在文本中量化，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:20:54Z"
+}
+},
+"ce98c526b82f": {
+"hash": "bb2b4b2b710bc46a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "异体 CD123 靶向 CAR-NK 细胞（CAR123-mbIL15）治疗复发/难治性 AML：安全性、活性及体内巨大扩增的多组学分析",
+"summary_zh": "Mu 等在 5 例复发/难治性急性髓系白血病（R/R AML）患者中评估表达膜结合 IL-15 的异体 CD123 靶向 CAR-NK 细胞。缓解为短暂性，细胞因子释放综合征（CRS）在所有患者中发生；多组学分析提示，CAR-NK 细胞的显著体内扩增与基线炎症状态及 KIR-HLA 不匹配相关。作者结论为目前疗效与安全性均需谨慎优化，属于早期探索性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确交代了样本量（5 例）、安全性（CRS 普遍）、疗效（缓解短暂）及机制线索（扩增与基线炎症/KIR-HLA 不匹配相关），方向清楚；但未给出缓解率、缓解持续时间、CRS 分级与处理、细胞剂量等具体数值，结论仍为描述性。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属极早期小样本（n=5）单臂探索性研究，无对照、无统计学比较；虽含多组学机制分析，但疗效为短暂反应且 CRS 普遍，仅能提供假设生成性信号，不足以支持实践推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "异体 CD123 CAR-NK + 膜结合 IL-15 在 AML 中的人体数据与「扩增—基线炎症/KIR-HLA 不匹配」关联属较新线索，可能为首次人体层面观察；但因无既往同类数据可对照，且样本极小、结果多为阴性/谨慎，无法判断其为实质新增循证证据。",
+"key_points": [
+"5 例 R/R AML 患者接受异体 CD123 CAR-NK（mbIL-15），疗效为短暂缓解",
+"CRS 在所有患者中发生，提示安全性窗口尚未确立",
+"体内巨大扩增与基线炎症及 KIR-HLA 不匹配相关，属机制性假设"
+],
+"limitations": [
+"样本仅 5 例，单臂无对照，无法评估相对疗效或因果关系",
+"摘要未报告缓解率、缓解持续时间、CRS 分级与干预、细胞剂量等关键数值",
+"仅摘要可见信息，未经完整同行评议全文核对；异体 CAR-NK 的长期随访与持久性未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "极早期单臂剂量探索，n=5，无对照组与预设统计比较，但含多组学机制分析。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "小样本、结果短暂且 CRS 普遍，效应估计极不稳定，无法从摘要获得置信区间。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "R/R AML 为高度未满足需求领域，但当前结果仅提示可行性问题，尚不能改变临床决策。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "提供异体 CD123 CAR-NK 人体安全性与扩增机制线索，属假设生成而非验证性增量。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "5 例患者的筛选标准、中心与制造可行性未说明，外推至整体 R/R AML 人群受限。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "CRS 普遍发生且缓解短暂，获益-风险比尚未显示有利。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:21:26Z"
+}
+},
+"ce9db68fb9ca": {
+"hash": "30f5ec156b188f73",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "[Personal View] 面肩肱型肌营养不良症（FSHD）的诊断与管理：更新版国际推荐",
+"summary_zh": "该文指出 FSHD 正进入治疗研发新阶段，2015 年国际照护指南需更新。2021—2026 年间一个由临床专家、研究者与 FSHD 患者组成的国际小组制定了修订版推荐，目标是改善照护、优化健康结局与生活质量。文章为 Personal View 形式的共识性推荐更新，未见系统检索或分级方法说明。",
+"clarity_level": "clear",
+"clarity_reason_zh": "推荐的目的（改善照护、健康结局与生活质量）与制定主体、时间范围明确；但具体推荐条目在摘要层面未呈现，仅可见更新这一事实。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "作为国际多学科专家与患者代表共识的推荐更新，对 FSHD 照护实践具有较高实用价值，可影响部分照护流程与试验就绪度；但以 Personal View 形式发表，摘要未说明是否采用系统评价、GRADE 或共识程序（如 Delphi），证据等级与推荐强度不透明。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文属于对既有研究进展的整合与照护推荐更新，不提供新的原始试验数据；其价值在于共识推荐而非新增效应证据。",
+"key_points": [
+"2015 年后首份国际 FSHD 照护推荐更新，制定期为 2021—2026 年",
+"由临床专家、研究者与患者共同参与，强调多学科照护与试验就绪度",
+"发表形式为 Personal View，具体推荐内容与证据分级在摘要中不可见"
+],
+"limitations": [
+"摘要未说明证据检索方法、共识程序与推荐强度分级",
+"Personal View 非完整指南全文，具体推荐条目无法核验",
+"未见对新兴疾病修饰疗法的疗效证据评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "专家+患者小组共识，但摘要未描述系统检索、GRADE 或 Delphi 等规范流程。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "推荐基于专家共识与文献整合，缺可量化的证据确定性评级。"
+},
+"clinical_impact": {
+"score": 65.0,
+"reason": "面向诊断、多学科管理与试验就绪度的国际推荐，可能直接影响照护流程。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "距 2015 版已有十余年，本次更新填补了照护推荐空白，但属整合而非新数据。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "FSHD 为罕见神经肌肉病，国际共识对多地区临床团队具有较广适用性。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "照护与诊断类推荐总体风险较低，但缺乏具体条目无法评估潜在过度诊疗。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:21:26Z"
+}
+},
+"ceaef83c5bc6": {
+"hash": "71d0033523e7e7a7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "肾脏病学中的人工智能：突破之年与现实检验",
+"summary_zh": "该 Nature Reviews Nephrology 年度评述认为，2026 年肾脏病学 AI 研究从单中心模型开发转向更强调泛化性与临床落地，并伴随真实世界临床验证测试及关于负责任、恰当使用的初步指导文件。文章为叙述性综述/评论，摘要未给出具体研究数据或推荐条目。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅给出趋势性判断（转向泛化性与实施、出现初步使用指导），无具体研究结果、效应数值或可操作的推荐意见，难以据此明确临床含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "属综述/评论类文献，无原始数据、无研究设计细节、无可提取效应量，且摘要极简；其作用是概述领域方向，不能满足循证决策所需的证据层级。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文是对年度进展的综述与观点性评论，未报告新的原始研究结果，不构成新增循证证据。",
+"key_points": [
+"2026 年肾脏病学 AI 研究重点向泛化性与临床实施转移",
+"出现真实世界临床测试与 AI 负责任使用的初步指导",
+"文献类型为综述/评论，摘要无具体数据"
+],
+"limitations": [
+"无研究设计、样本、终点或效应量，无法评估证据强度",
+"属叙述性领域评述，非系统评价，未说明文献检索与纳入标准",
+"仅摘要可见信息，具体提及的模型与验证研究无法核验"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 15.0,
+"reason": "综述/评论类文本，无原始研究设计或系统检索方法描述。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "仅趋势性陈述，无数据、无效应量，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "提示 AI 在肾脏病学落地的方向，但摘要未提供可改变实践的结论。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "属领域年度回顾，不提供相对既往证据的增量数据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明目标人群、场景或实施条件，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及 AI 模型的安全性、偏差或临床获益数据，获益风险未知。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:21:26Z"
+}
+},
+"cef44fa25885": {
+"hash": "81b4f8ad4fb2b92e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "[Comment] CagriSema 在 2 型糖尿病中的血糖结局：与体重下降的关系",
+"summary_zh": "该评论讨论固定剂量组合 CagriSema（cagrilintide + semaglutide）在 2 型糖尿病伴超重/肥胖人群中的血糖结局与体重下降的关系，并引用双盲随机对照试验 REDEFINE 2 的数据：按治疗策略估计，体重变化 −13.7%（CagriSema）对 −3.4%（安慰剂），73.5% 的受试者 HbA1c 达 ≤6.5%。文章形式为评论（Comment），非原始主报告。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了体重变化与 HbA1c 达标率两个具体数值，可判断该疗法在 REDEFINE 2 人群中的减重与降糖效应幅度；但评论核心问题「血糖改善与体重下降的关系」在摘要中未给出结论性判断，也未说明校正后结果。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "所引 REDEFINE 2 为双盲随机对照试验，证据层级较高，但本条为对该试验的评论而非主报告，缺少完整方法、样本量、置信区间、安全性与亚组/中介分析细节；作为二手解读不能替代原始全文，价值更接近背景性中等偏低证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "本条是对已发表的 REDEFINE 2 结果的评论与再解读，未报告新的原始试验数据，不构成新增循证证据。",
+"key_points": [
+"CagriSema 为 cagrilintide 与 semaglutide 的固定剂量组合",
+"REDEFINE 2 中体重变化 −13.7% vs 安慰剂 −3.4%（治疗策略估计）",
+"73.5% 受试者 HbA1c ≤6.5%，提示降糖效果显著"
+],
+"limitations": [
+"形式为 Comment，非原始试验全文报告，方法与不良事件信息缺失",
+"摘要未给出血糖改善与体重下降关系的定量分析结果",
+"仅摘要可见，无法核验样本量、置信区间与安全性数据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "引用双盲 RCT，但本文本身为评论，未呈现随机化、盲法、分析集与样本量细节。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "所引用数据来自随机对照试验，但作为二手转述，数值与精度无法核验。"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "该组合对 T2D 伴超重/肥胖者的减重与降糖均具潜在临床意义，但本条不提供可操作结论。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "相对 REDEFINE 2 主报告无新增数据，仅提供关于血糖-体重关系的评论视角。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群限定于 REDEFINE 2 中伴超重/肥胖的 2 型糖尿病受试者，不明确适用于其他人群。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "摘要提供了有效性的关键数值，但未报告 GI 不良事件等安全性信息，获益-风险不完整。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:21:26Z"
+}
+},
+"ce2fdb102d10": {
+"hash": "9088e4d58db8fc60",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "REDEFINE 9（CagriSema）3b期试验更正：图2A 95%CI与不良事件致停药脚注修订",
+"summary_zh": "这是《柳叶刀-糖尿病与内分泌学》对REDEFINE 9（cagrilintide–semaglutide 1.7 mg/1.7 mg与1.0 mg/1.0 mg，成人超重/肥胖）论文的更正通知，将图2A的95%CI更正为ETD −19.0个百分点（−21.8至−16.2），p<0.0001。同时在表3增加脚注，说明试验流程图中4例提前终止治疗者包含3例永久停药、1例暂停。该通知为数据修订，本身不是新的疗效或安全性研究结果。",
+"clarity_level": "clear",
+"clarity_reason_zh": "更正内容明确列出了被修改的具体数值、置信区间及新增脚注原文，修订范围清晰无歧义；但仅涉及局部数据条目，不构成完整的结论陈述。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "更正/勘误本身不提供新的研究设计或结果信息，仅修正置信区间与安全性记录脚注；虽提示原报数值有误，但缺乏全文无法评估其对结论的影响程度。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "更正通知属于对既有论文的数值订正与记录说明，未新增试验数据或比较性疗效证据，不改变现有治疗证据体。",
+"key_points": [
+"图2A的95%CI更正为ETD −19.0个百分点（95% CI −21.8至−16.2），p<0.0001",
+"表3新增脚注：4例因不良事件提前终止治疗者中3例为永久停药、1例为暂停给药",
+"属于勘误文件，非原始研究结果发布"
+],
+"limitations": [
+"仅呈现被更正条目，无法据此判断该误差对原文主要结论的影响",
+"未提供试验样本量、主要终点定义及完整安全性数据",
+"引用信息指向2026年在线发表文献，全文可及性未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "更正通知未描述方法学细节，无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅给出更正后的点估计与CI，缺少完整结果与偏倚信息，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "数值与脚注修订可能影响对效应量与安全性记录的解读，但并不改变临床决策依据"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "勘误本身不增加新的循证证据"
+},
+"applicability": {
+"score": 35.0,
+"reason": "引用信息显示人群为成人超重/肥胖，但剂量分组、地域与实施条件未在更正内容中说明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "仅补记不良事件致停药的计数，缺少发生率与对照组数据，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:21:42Z"
+}
+},
+"ce9db00718b1": {
+"hash": "b78e41dece7490ed",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "司美格鲁肽在2型糖尿病合并CKD中肾脏保护机制：REMODEL试验研究亮点",
+"summary_zh": "《Nature Reviews Nephrology》研究亮点指出，REMODEL是首个在人体肾脏内探索GLP-1受体激动剂肾脏保护机制的随机试验，在同一批患者中结合纵向肾脏影像与肾活检分子分析。结果提示肾血流动力学改变与肾小球内皮生物学变化可能介导相关保护效应。该文为机制性研究亮点的二手概述，未提供效应量或安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究方向表述较明确（血流动力学与内皮生物学），但无具体样本量、指标变化幅度或统计结果，机制通路仍属假设层面。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属二次解读性质的研究亮点，缺少方法学细节与定量结果；虽涉及随机试验与肾活检，但仅作机制假说层面的证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "本条为期刊评论/研究亮点，而非REMODEL原始结果报告；新增证据应归于原始试验全文，此条本身不构成新增临床证据。",
+"key_points": [
+"REMODEL是首个在人体肾脏内开展肾脏保护机制的随机试验",
+"方法为同一患者纵向肾脏影像＋肾活检样本分子分析",
+"提示肾血流动力学与肾小球内皮生物学可能介导保护效应"
+],
+"limitations": [
+"仅为研究亮点摘要，缺少随机化、样本量、终点定义等细节",
+"未报告任何定量结果或安全性数据",
+"机制结论与人肾活检的适用性与可推广性尚待原始全文验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 48.0,
+"reason": "描述为随机试验结合影像与活检，但缺少样本量、对照设置与盲法等细节"
+},
+"certainty_of_evidence": {
+"score": 38.0,
+"reason": "机制性、小样本探索结果经二次概述呈现，缺定量与统计信息"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "机制解释可能影响未来研究设计，不足以改变当前给药或监测实践"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "人肾活检与纵向影像的机制数据在同类GLP-1RA研究中相对少见，但需原始全文验证"
+},
+"applicability": {
+"score": 30.0,
+"reason": "目标人群为2型糖尿病合并CKD，但入组标准、CKD分期与地区未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及不良事件或获益风险比较"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:21:42Z"
+}
+},
+"ce7fb93e6fe9": {
+"hash": "03fc8a24c5071d61",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "乌帕替尼治疗大动脉炎（SELECT-TAK）：多中心3期随机对照试验主要终点未达到",
+"summary_zh": "SELECT-TAK为多中心、双盲、安慰剂对照3期试验，评估乌帕替尼治疗大动脉炎的疗效与安全性。结果显示主要终点未达到；首次复发时间的分析在数值上偏向乌帕替尼，但未跨过预设统计学显著性阈值。未发现新的临床意义安全性事件，作者认为对难治性大动脉炎仍需进一步探索。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点未达到的结论表述明确，并对数值上与统计学差异作了区分；但摘要未给出样本量、HR/CI等具体数值。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "3期随机双盲安慰剂对照设计方法学等级高，阴性主要终点对避免无效治疗具有临床价值；但摘要无效应量，且数值倾向提示需进一步研究，属增量验证性证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了乌帕替尼在大动脉炎这一少见适应症中的首个（或早期）3期随机对照证据，主要终点结果为阴性，填补了该领域的随机化证据空白。",
+"key_points": [
+"3期、多中心、双盲、安慰剂对照设计",
+"主要终点未达到；首次复发时间数值偏向乌帕替尼但未达预设显著性阈值",
+"未发现新的临床意义安全性事件，提示难治性大动脉炎可继续探索"
+],
+"limitations": [
+"摘要未提供样本量、效应量与95%CI，无法评估把握度与效应大小",
+"未说明具体主要终点定义、联合糖皮质激素方案及随访时长",
+"未给出安全性事件的完整数据，仅笼统表述未见新信号"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 75.0,
+"reason": "多中心双盲安慰剂对照3期设计属高等级方法学，但摘要缺样本量与统计分析细节"
+},
+"certainty_of_evidence": {
+"score": 64.0,
+"reason": "阴性主要终点结论较为可靠，但数值倾向与统计不显著并存，且缺少量化指标"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "阴性结果不支持将乌帕替尼用于大动脉炎常规治疗，可能影响临床决策与研究设计"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "该适应症随机对照证据稀缺，本试验提供新的3期随机化数据（阴性）"
+},
+"applicability": {
+"score": 52.0,
+"reason": "提示关注难治性大动脉炎人群，但入组标准、糖皮质激素背景与地区未说明"
+},
+"benefit_risk": {
+"score": 54.0,
+"reason": "报告无新临床意义安全事件，但疗效未证，获益风险总体偏中性"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:21:42Z"
+}
+},
+"ce4b3405de63": {
+"hash": "2b81aa6a401112f7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "RNA测序揭示肺腺癌、鳞癌与小细胞肺癌的跨病理类型分子亚型",
+"summary_zh": "Arora等整合1824例肺肿瘤基因表达谱构建统一分子图谱，识别出跨越传统病理诊断的九种转录状态。图谱突出了谱系、免疫与代谢程序的差异，并为患者肿瘤与实验模型的比对提供参考。该研究为描述性分子分型，未报告临床终点或治疗效应。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "九种转录状态与谱系/免疫/代谢程序的主要描述清晰，但未给出各亚型的频率、命名标准与临床关联，临床含义尚不明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "大样本整合性基因组学研究具有参考价值，但仅依据未见结果数值的摘要，属描述性分子图谱，尚无临床终点或干预效应证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "新增了大量肿瘤转录组整合数据与跨病理类型的分子分类，但相对于治疗标准或临床决策的证据增量尚不明确，未提供结果验证或临床获益数据。",
+"key_points": [
+"整合1824例肺肿瘤表达谱，覆盖腺癌、鳞癌与小细胞肺癌",
+"识别九种跨病理诊断的转录状态，体现谱系/免疫/代谢差异",
+"可为患者肿瘤与实验模型比对提供参考"
+],
+"limitations": [
+"仅有研究摘要，缺少队列来源、平台批次校正与外部验证信息",
+"未报告与临床结局（疗效、预后）的关联",
+"属探索性分子分类，距离临床分层应用尚有距离"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 52.0,
+"reason": "样本量较大且整合多组学数据，但摘要未说明平台标准化、批次处理与验证策略"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "描述性分类结果缺少统计与外部验证细节，确定性有限"
+},
+"clinical_impact": {
+"score": 22.0,
+"reason": "未涉及治疗或预后终点，短期难以改变临床实践"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "统一跨病理类型的分子图谱具参考价值，但证据增量主要在基础研究层面"
+},
+"applicability": {
+"score": 28.0,
+"reason": "为研究场景的分子地图，人群构成、检测流程与临床可实施性未描述"
+},
+"benefit_risk": {
+"score": null,
+"reason": "不涉及治疗干预，无法评估获益风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:21:42Z"
+}
+},
+"ce1133d46c9a": {
+"hash": "10de993239f4a98d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "靶向具核梭杆菌(F. nucleatum)：甲硝唑联合替雷利珠单抗与呋喹替尼治疗MSS转移性结直肠癌的多中心2期研究",
+"summary_zh": "该多中心2期研究提示，对具核梭杆菌(F. nucleatum)阳性的MSS转移性结直肠癌患者，在替雷利珠单抗联合呋喹替尼基础上加用甲硝唑具有“令人鼓舞”的抗肿瘤活性，且毒性可控。转化研究提示，甲硝唑可降低具核梭杆菌负荷，且不会造成广泛的菌群失调，并使CD8+ T细胞应答增强。摘要没有报告样本量、客观缓解率、PFS/OS数值或具体不良事件发生率；该研究定位仍属早期探索性，尚不足以改变MSS结直肠癌的标准治疗。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有“鼓舞人心的临床活性”和“毒性可控”等定性描述，未给出样本量、主要终点、ORR/PFS/OS数值及置信区间，也未说明是否有同期对照组；因此无法判断效应的大小与不确定性。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "该研究为多中心2期，并包含机制学与菌群转化数据，在MSS结直肠癌这一免疫治疗不敏感的难治人群中有合理生物学依据；但缺乏随机对照，关键效应量与样本量未知，且依赖微生物组标志物富集入组。摘要未充分展示研究设计，因此该证据目前只能视为假设生成级别。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "相对于现有标准（MSS mCRC以化疗±抗VEGF为主，免疫单药获益有限），该研究提出先用抗生素靶向瘤内具核梭杆菌，再联合PD-1与VEGFR-TKI的策略，并提供了菌群与T细胞机制层面的早期人体证据；属于新增的探索性证据，但尚未确立相对现有治疗的临床净获益。",
+"key_points": [
+"在F. nucleatum阳性MSS转移性结直肠癌中，甲硝唑+替雷利珠单抗+呋喹替尼显示初步抗肿瘤活性与可接受毒性（摘要为定性描述）。",
+"机制数据提示甲硝唑降低瘤内具核梭杆菌且不引起广泛菌群失调，伴随CD8+ T细胞应答增强。",
+"该研究属于生物标志物富集、无对照的早期研究，不能据此推断优于标准治疗。"
+],
+"limitations": [
+"摘要未提供样本量、终点定义、缓解率与生存数据、不良事件分级等关键数值，无法评估效应量与统计精度。",
+"研究为2期、无明显随机对照（推断为单臂），易受选择偏倚和评价偏倚影响。",
+"依赖具核梭杆菌检测进行筛选，检测方法、阈值与可及性未在摘要中说明，外推性受限；甲硝唑长期使用对菌群及耐药的影响亦未描述。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "多中心2期且含转化研究为优点，但摘要未说明是否单臂、样本量、终点定义与统计分析方案，方法学细节不足以评级较高。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "无任何数值型效应量与区间估计，仅有定性表述，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "针对MSS mCRC这一未满足需求人群，但早期无对照结果尚不足以改变临床实践或指南。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "瘤内菌群靶向联合免疫与抗血管生成是相对新颖的策略，且提供机制验证，属增量探索性贡献。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "需在F. nucleatum阳性人群中使用，检测标准化、阳性阈值及抗生素选择等实施细节未知，适用人群较窄。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "三联方案（抗生素+PD-1抑制剂+VEGFR-TKI）存在毒性叠加及抗生素相关风险，摘要仅称“可控”，无安全性数据支撑。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T18:21:49Z"
 }
 }
 }
