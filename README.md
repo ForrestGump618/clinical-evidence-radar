@@ -6,6 +6,16 @@ https://forrestgump618.github.io/clinical-evidence-radar/
 
 与 Echo 博客、AI4S 雷达同属科研站点网络；同网络的 [BioLib](https://forrestgump618.github.io/BioLib/) 聚焦形式化生物学与自动发现。
 
+## 检索与追踪
+
+从首页进入「检索与追踪」，按题名、机构、学科、干预或 DOI、PMID、NCT 查询。关键词之间用空格分隔；勾选「含原始摘要」后才下载完整的摘要索引。检索链接只包含条件，追踪记录和上次查阅时间保存在当前浏览器，最多 16 组。再次打开已保存的条件，查看新增记录、题名、摘要、入组、状态与结局变化。这里的查新基于本网站快照，并非对外部数据库全量检索。
+
+新增 Europe PMC 的随机对照试验、Ⅲ 期研究、系统综述与荟萃分析、Cochrane 综述四组查询，每三小时各取最近 8 条符合条件的结果。Nature 订阅失败时按刊名补采并单独标记。另接入 FDA 原始申请批准、召回报告和 EMA 新药意见、评估报告更新，每六小时刷新。在同一份审批提交中复核申请类型和批准状态，区分审评意见与正式批准。接口资料见 [Europe PMC](https://europepmc.org/RestfulWebService)、[Drugs@FDA](https://open.fda.gov/apis/drug/drugsfda/)、[FDA Enforcement](https://open.fda.gov/apis/drug/enforcement/) 与 [EMA RSS](https://www.ema.europa.eu/en/news-events/rss-feeds)。
+
+同一文献优先按 DOI 合并，缺失时参考 PMID，保留来源与最早收录信息。共享登记号的不同文献仅关联展示。首页从 AI 高分研究、指南和已公布结果的试验中选出四项，按评分乘以 45 日半衰期的时间权重排序并优先覆盖不同学科。规则预评只衡量信息完整性，不按显著性判断结论。
+
+本地构建后运行 `python scripts/check_budget.py dist`。可选的交互测试需另装 Playwright 和 Chromium，命令为 `python scripts/check_interactions.py dist`。
+
 ## 功能
 
 - **临床试验**：ClinicalTrials.gov API v2 的 II/III 期近期公开结果 + 关键 III 期在研试验 + 含中国地区研究中心的 III 期关键试验；并接入 **EU CTIS 欧盟临床试验信息系统**公开 API。
@@ -52,7 +62,7 @@ python -m http.server 8790 --directory dist
 
 ## 高质量信源与热点聚合（2026-12-17 修订）
 
-- 来源目录严格收敛为 **112 个高质量来源定义**：12 个核心采集器（ClinicalTrials.gov、EU CTIS、PubMed 权威指南、ASCO Post、药企/监管/技术博客/公众号等）+ 100 个高选择性公开 RSS/Atom 来源。
+- 历史版本的来源目录曾包含 **112 个来源定义**：12 个核心采集器（ClinicalTrials.gov、EU CTIS、PubMed 权威指南、ASCO Post、药企/监管/技术博客/公众号等）+ 100 个高选择性公开 RSS/Atom 来源。
 - **明确排除 MDPI 与 Frontiers**：目录加载器、采集条目、跨源转载（carry-forward）与历史归档均设置强制黑名单；旧快照与归档中的 MDPI/Frontiers 条目会被主动清除，不靠自然过期。
 - 高质量目录包括：Nature Portfolio、The Lancet 系列、NEJM、JAMA/BMJ 系列专刊、Cell Press、Science / Science Advances / Science Immunology / Science Robotics、PLOS 高选择性专刊（不含 PLOS ONE）、eLife、AHA 与 ASCO 系列期刊、Oxford/UK Government 官方卫生机构、WHO、哈佛医学院等。Markets/press aggregator 类来源（Medical Xpress、ScienceDaily）与广谱预印本不再进入临床站。
 - 开放期刊目录按 **2 小时节奏交错轮询**，只保留临床研究相关的最新摘要；新增「期刊研究 / 预印本研究」类型并进入同一套 AI 证据评估队列。

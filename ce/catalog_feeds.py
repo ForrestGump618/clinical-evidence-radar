@@ -38,13 +38,21 @@ CLINICAL_RESEARCH_RE = re.compile(
     r"\bguideline\b|\bconsensus\b|\bsystematic review\b|\bmeta-analysis\b|\bcohort\b|\bmortality\b|"
     r"\bsurvival\b|\boutcomes?\b|\bdiagnos[ie]s\b|\btherapy\b|\btreatment\b|\bpatients?\b|\bdrug\b|\bvaccin\w*|"
     r"\bantibod\w*|\bcancer\b|\btumou?r\b|\boncol\w*|\bdiabet\w*|\bobesity\b|\bcardio\w*|\bstroke\b|"
-    r"\balzheimer\w*|\binfect\w*|\bimmun\w*|\bsurgery\b|\bnursing\b|\brehahabilitation\b|\bdepression\b|"
+    r"\balzheimer\w*|\binfect\w*|\bimmun\w*|\bsurgery\b|\bnursing\b|\brehabilitation\b|\bdepression\b|"
     r"\bschizophrenia\b|\bsepsis\b|\bhepatitis\b|\bkidney\b|\brenal\b|\brespiratory\b|\bcovid\b|"
     r"临床试验|随机对照|临床研究|疗效|安全性|患者|适应证|适应症|指南|共识|Meta分析|队列研究)",
     re.I,
 )
+# 忽略仅在背景中提到肿瘤、药物、免疫等泛词的基础研究。
+CLINICAL_STUDY_RE = re.compile(
+    r"\b(?:patients?|participants?|clinical (?:trial|practice|outcome|decision|study|studies)|"
+    r"real[- ]world|human cohort|clinical guideline|consensus statement|diagnostic accuracy|"
+    r"systematic review|meta-analysis|prospective cohort|retrospective study|phase (?:[123]|i{1,3}) trial)\b|"
+    r"临床试验|临床研究|患者|队列研究|指南|共识", re.I,
+)
+
 RESEARCH_NOISE_RE = re.compile(
-    r"^\s*(?:editorial board|masthead|table of contents|issue information|cover image|correction|erratum|retraction notice|"
+    r"^\s*(?:opinion:|editors?.{0,2} picks|editorial board|masthead|table of contents|issue information|cover image|correction|erratum|retraction notice|"
     r"front cover|back cover|contents|index|author index|subject index|thanks to (?:our )?reviewers|announcement)\b",
     re.I,
 )
@@ -67,15 +75,30 @@ def collect_catalog_feed(session: Any, now: Any, feed: dict[str, Any]) -> list[d
         "url": feed["url"], "homepage": feed.get("homepage") or feed["url"],
         "label": "期刊研究", "group": "research", "group_id": feed["id"],
         "include": CLINICAL_RESEARCH_RE.pattern, "exclude": RESEARCH_NOISE_RE.pattern,
-        "item_type": "drug_news", "max_items": 2, "max_age": 120,
+        "item_type": "drug_news", "max_items": 12, "max_age": 120,
         "venue": feed["name"],
     }
     rows, err = _fetch_one(cfg, now)
+    if err and "nature.com/" in feed["url"]:
+        # 正式刊名里的句点会影响 MED 题名匹配，例如 Nature reviews. Clinical oncology。
+        from .evidence_sources import europe_pmc
+        title = feed["name"].split(" · ")[0]
+        indexed = title.replace("Nature Reviews ", "Nature Reviews. ")
+        try:
+            matched = europe_pmc(session, now, sid=feed["id"], label=title,
+                              query=f'JOURNAL:"{indexed}"', journal=True)
+            if not matched:
+                raise ValueError("本次未检出符合条件的临床研究")
+            return matched
+        except Exception as fallback:
+            raise RuntimeError(f"{err} / {str(fallback)[:95]}") from fallback
     if err:
         raise RuntimeError(err)
     kind = str(feed.get("kind") or "journal_feed")
     out: list[dict[str, Any]] = []
     for row in rows:
+        if not CLINICAL_STUDY_RE.search(f"{row.get('title')} {row.get('abstract')}"):
+            continue
         row = dict(row)
         row["item_type"] = "research"
         row["source_kind"] = kind
@@ -91,7 +114,7 @@ def collect_catalog_feed(session: Any, now: Any, feed: dict[str, Any]) -> list[d
         row["meta"] = {"feed_id": feed["id"], "feed_url": feed["url"], "homepage": feed.get("homepage", ""),
                        "platform": feed.get("platform", ""), "channel_label": row["research_label"]}
         out.append(row)
-    return out
+    return out[:2]
 
 
 CATALOG_FEEDS = _load_catalog()
@@ -100,6 +123,6 @@ for _feed in CATALOG_FEEDS:
     CATALOG_SOURCE_DEFS.append({
         "id": _feed["id"], "name": _feed["name"], "kind": _feed.get("kind") or "journal_feed",
         "homepage": _feed.get("homepage") or _feed.get("url") or "", "platform": _feed.get("platform") or "",
-        "method": "公开 RSS/Atom；按临床研究、试验、指南与治疗相关性筛选，最多保留最近 2 条，交错刷新",
+        "method": "公开 RSS/Atom；按临床研究、试验、指南与治疗相关性筛选，最多保留最近 2 条，交错刷新" + ("。RSS 异常时按刊名从 Europe PMC 补采" if "nature.com/" in _feed["url"] else ""),
         "fetcher": functools.partial(collect_catalog_feed, feed=_feed), "interval_minutes": 120, "catalog": True,
     })

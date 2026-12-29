@@ -19,6 +19,11 @@ def main() -> int:
     storage = meta.get("storage") or {}
     problems: list[str] = []
     print("[budget] clinical evidence payload report (gzip)")
+    for name, budget in [("start.json", 60), ("version.json", 1), ("quick.json", 1800)]:
+        size = gz(data / name)
+        print(f"  {name}: {size/1024:.1f} KB")
+        if size > budget * 1024:
+            problems.append(f"{name} {size/1024:.1f}KB > {budget}KB")
     home = data / "home.json"
     if home.exists():
         size = gz(home)

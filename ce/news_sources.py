@@ -179,6 +179,9 @@ def _fetch_one(feed: dict[str, Any], now: datetime) -> tuple[list[dict[str, Any]
                 "trial_results": None, "guideline": None,
                 "meta": {"feed_id": feed["id"], "feed_url": feed["url"], "homepage": feed.get("homepage", ""), "channel_label": feed.get("label") or feed.get("group") or ""},
             }
+            if feed.get("group") == "research":
+                row["doi"] = next((v for v in fields.get("doi", []) + fields.get("identifier", [])
+                                   if re.match(r"^(?:https?://(?:dx\.)?doi\.org/|doi:\s*)?10\.\d{4,9}/", v, re.I)), None)
             # Only use feed-declared media/enclosure/thumbnail URLs; never scrape article pages.
             image_url = ""
             for node in el.iter():
@@ -204,7 +207,8 @@ def _fetch_one(feed: dict[str, Any], now: datetime) -> tuple[list[dict[str, Any]
         rows.sort(key=lambda x: x["published_at"], reverse=True)
         return rows[: int(feed.get("max_items", 8))], ""
     except Exception as exc:
-        return [], f"{feed['id']}: {type(exc).__name__}"
+        status = getattr(getattr(exc, "response", None), "status_code", "")
+        return [], f"{feed['id']}: {type(exc).__name__} {status}".strip()
     finally:
         session.close()
 

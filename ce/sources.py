@@ -220,7 +220,7 @@ def _pubmed_date(article: ET.Element) -> str:
     for year, month, day in candidates:
         try:
             m = int(month) if str(month).isdigit() else months.get(str(month)[:3].title(), 1)
-            return f"{int(year):04d}-{max(1, min(12, m)):02d}-{max(1, min(28, int(day))):02d}"
+            return datetime(int(year), m, int(day)).date().isoformat()
         except (TypeError, ValueError):
             continue
     return ""
@@ -259,9 +259,10 @@ def _fetch_pubmed(term: str, *, retmax: int) -> list[dict[str, Any]]:
         if not abstract:
             continue
         doi = ""
-        for aid in art.findall(".//ArticleId"):
+        for aid in art.findall("./PubmedData/ArticleIdList/ArticleId"):
             if aid.attrib.get("IdType") == "doi" and aid.text:
                 doi = aid.text.strip().lower()
+                break
         pub_date = _pubmed_date(art)
         if not pub_date:
             continue

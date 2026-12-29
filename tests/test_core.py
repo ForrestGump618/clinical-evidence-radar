@@ -31,11 +31,13 @@ class CoreTests(unittest.TestCase):
         self.assertEqual(a["clarity_level"], "pending")
         self.assertEqual(a["adds_new_evidence"], "uncertain")
 
-    def test_rule_assessment_clear_signal(self):
+    def test_significance_alone_does_not_establish_clarity(self):
         item = {"item_type": "trial", "phase_label": "III", "status": "Completed", "trial_results": {"ongoing": False, "has_results": True, "primary_outcomes": [{"title": "OS", "analyses": [{"p_value": "0.001"}]}]}}
         a = rule_assessment(item)
-        self.assertEqual(a["clarity_level"], "clear")
-        self.assertEqual(a["evidence_value_level"], "high")
+        self.assertEqual(a["clarity_level"], "unclear")
+        self.assertEqual(a["evidence_value_level"], "moderate")
+        item["trial_results"]["primary_outcomes"][0]["analyses"][0]["p_value"] = "0.8"
+        self.assertEqual(rule_assessment(item)["evidence_value_score"], a["evidence_value_score"])
 
     def test_guideline_rule(self):
         item = {"item_type": "guideline", "guideline": {"guideline_type": "临床实践指南", "journal": "J Test"}}
