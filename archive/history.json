@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T14:20:17Z",
+ "updated_at": "2026-12-29T14:30:17Z",
  "items": {
   "ce88582481ab": {
    "title": "Beyond Gastric Cancer: Signet's SIGX1094, First Clinical Candidate from Its Organoid+AI Collaboration with XtalPi, Shows Early Ovarian Cancer Activity as Lung Cancer Combination Trial Gains Phase 2/3 Clearance",
@@ -532,7 +532,7 @@
   },
   "ce1ec66dd93e": {
    "title": "A Study to Learn About Study Medicine Called Berobenatide in Adults With Knee Pain and Overweight or Obesity (VESPER-OA 1)",
-   "title_zh": "",
+   "title_zh": "评估 Berobenatide（PF-08653944）治疗伴超重或肥胖的成人膝痛/膝骨关节炎的 III 期研究（VESPER-OA 1）",
    "item_type": "trial",
    "specialty_id": "endocrinology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -542,7 +542,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT07919678",
-   "evidence_value_score": 35,
+   "evidence_value_score": 12,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },

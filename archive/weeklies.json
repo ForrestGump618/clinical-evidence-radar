@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T14:20:17Z",
+ "updated_at": "2026-12-29T14:30:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T14:20:17Z",
+   "generated_at": "2026-12-29T14:30:17Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 95 条；从当前候选池保留的 95 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 95,
@@ -2585,9 +2585,9 @@
    },
    {
     "id": "ce1ec66dd93e",
-    "title": "A Study to Learn About Study Medicine Called Berobenatide in Adults With Knee Pain and Overweight or Obesity (VESPER-OA 1)",
+    "title": "评估 Berobenatide（PF-08653944）治疗伴超重或肥胖的成人膝痛/膝骨关节炎的 III 期研究（VESPER-OA 1）",
     "original_title": "A Study to Learn About Study Medicine Called Berobenatide in Adults With Knee Pain and Overweight or Obesity (VESPER-OA 1)",
-    "summary": "关键在研试验，尚未公开主要结果，处于追踪阶段。",
+    "summary": "这是一项由 Pfizer 申办的 III 期、随机、安慰剂对照研究（计划入组 656 例），评估 berobenatide（PF-08653944）在伴超重或肥胖的膝骨关节炎成人中的安全性，以及膝痛、躯体功能和体重变化，疗程 52 周。目前仅有 ClinicalTrials.gov 注册信息，状态为招募中，无任何结果数据。因此还无法判断疗效、安全性与循证价值。",
     "url": "https://clinicaltrials.gov/study/NCT07919678",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1ec66dd93e",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1ec66dd93e.html",
@@ -2596,8 +2596,8 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 23.0,
-    "score_label": "信息不足 · 规则预评",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T14:23:34Z",
+"updated_at": "2026-12-29T14:32:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -51897,6 +51897,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T14:23:34Z"
+}
+},
+"ce1ec66dd93e": {
+"hash": "b5293a821251374f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "评估 Berobenatide（PF-08653944）治疗伴超重或肥胖的成人膝痛/膝骨关节炎的 III 期研究（VESPER-OA 1）",
+"summary_zh": "这是一项由 Pfizer 申办的 III 期、随机、安慰剂对照研究（计划入组 656 例），评估 berobenatide（PF-08653944）在伴超重或肥胖的膝骨关节炎成人中的安全性，以及膝痛、躯体功能和体重变化，疗程 52 周。目前仅有 ClinicalTrials.gov 注册信息，状态为招募中，无任何结果数据。因此还无法判断疗效、安全性与循证价值。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有试验注册信息，无结果发布，也无主要终点细节（primary_outcomes 为空），无法判断疗效与安全性结论，属待结果状态。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "按评分锚点，仅有注册信息、无同行评议结果报告属于信息不足（0–24）。虽然该研究为 III 期并采用随机和安慰剂对照、样本量较大（656 例）、疗程 52 周，显示其设计框架具备一定方法学潜力，但尚无任何可评估的数据产出，因此当前不能作为循证依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "尚无结果，无法判断其是否会新增相对现有膝骨关节炎标准治疗（运动、减重、镇痛、关节腔注射）及既有 GLP-1 类减重药物证据的增量。若研究完成并阳性，可能补充“减重药物改善膝 OA 疼痛与功能”的高等级证据；目前只能视为待验证计划。",
+"key_points": [
+"III 期随机安慰剂对照设计，计划入组 656 例，52 周，评估 berobenatide（PF-08653944）在膝骨关节炎合并超重或肥胖成人中的疗效与安全性",
+"关注终点包括膝痛、躯体功能问卷与体重等；注册信息未列出具体主要终点",
+"当前为招募中、无结果状态，不构成可用于实践的循证证据"
+],
+"limitations": [
+"仅有注册信息，无结果与主要终点明细，无法评估疗效、安全性与统计假设",
+"注册信息未提供盲法、随机化与统计分析细节及入选排除标准，方法学质量无法核实",
+"尚无长期安全性数据，也未与现有减重药物或膝 OA 标准治疗进行头对头比较"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "注册信息显示为 III 期、随机、安慰剂对照、样本量 656 例、疗程 52 周，设计框架较为规范；但盲法、随机化方式、终点定义与统计分析计划未见，无法进一步核实。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，疗效与安全性的证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚无结果，对膝痛、躯体功能与体重的实际影响未知，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "尚无结果，也未说明与现有减重药物（如 GLP-1 受体激动剂）或膝 OA 标准治疗的关系，相对现有证据的增量未知。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "研究人群（伴超重/肥胖的膝骨关节炎成人）是临床常见且治疗需求未满足的群体，III 期多中心试验通常外部适用性较好；但具体入选排除标准与地区分布未披露，适用性仅能初步判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "注册信息未提供任何疗效或安全性数据，获益-风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T14:32:40Z"
 }
 }
 }
