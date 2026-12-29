@@ -67,11 +67,11 @@ def rule_assessment(item: dict[str, Any]) -> dict[str, Any]:
     if itype == "conference":
         c = item.get("conference") or {}
         return {
-            "status": "rule", "title_zh": "", "summary_zh": "已收录会议代表性报告，AI 正在整理研究结果与证据增量。",
+            "status": "rule", "title_zh": "", "summary_zh": "已收录会议报告，AI 正在整理研究结果与证据增量。",
             "clarity_level": "moderate", "clarity_label": "",
             "clarity_reason_zh": "规则预评：来自会议报道的摘要通常不包含完整方法学与统计细节，需结合原始报告或后续全文判断结论是否明确。",
             "evidence_value_level": "moderate", "evidence_value_score": 55,
-            "evidence_value_reason_zh": "规则预评：会议代表性报告计中等基础价值；是否改变实践需等待 AI 评估与后续证据。",
+            "evidence_value_reason_zh": "规则预评：会议报告计中等基础价值；是否改变实践需等待 AI 评估与后续证据。",
             "adds_new_evidence": "uncertain", "new_evidence_reason_zh": "尚未完成 AI 评估，无法判断是否新增循证证据。",
             "key_points": [f"会议：{c.get('name') or ''} {c.get('year') or ''}", c.get("headline") or item.get("title") or ""],
             "limitations": ["会议报告摘要可能缺少完整方法、统计与安全性数据；尚未完成 AI 评估。"], "model": "", "assessed_at": now,

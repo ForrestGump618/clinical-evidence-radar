@@ -31,6 +31,11 @@ def exercise(browser, base, width):
     expect(page.locator(".hero-title")).to_be_visible()
     assert not any("search.json" in url or "quick.json" in url for url in requests)
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    expect(page.locator(".hero-desc, .hero-card + .section .section-sub")).to_have_count(0)
+    with page.expect_response("**/data/version.json*"):
+        page.reload()
+    expect(page.locator(".hero-title")).to_be_visible()
+    assert sum("start.json" in url for url in requests) == 1
     page.locator('[data-action="track"]').click()
     page.locator("#search-input").fill("NCT03737643")
     expect(page.locator(".search-row").first).to_be_visible()
@@ -72,6 +77,9 @@ def exercise(browser, base, width):
     page.locator('[data-action="set-spec"][data-value="oncology"]').click()
     expect(page.locator(".item-card").first).to_be_visible()
     expect(page.locator(".result-line")).to_contain_text("已显示")
+    page.goto(base + "#/conferences")
+    expect(page.locator(".page-title")).to_have_text("关键临床会议")
+    expect(page.locator(".section").first).to_contain_text("近期会议报告")
     page.goto(base + "#/about")
     expect(page.locator(".source-list")).to_contain_text("Europe PMC")
     page.locator(".network-toggle").click()

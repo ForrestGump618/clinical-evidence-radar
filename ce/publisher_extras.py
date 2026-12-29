@@ -126,7 +126,7 @@ def _score_label(site_key: str, item: dict[str, Any]) -> str:
         base = labels.get(a.get("evidence_value_level"), "待评估")
         return base if a.get("status") == "ai" else f"{base} · 规则预评"
     if item.get("featured"):
-        return "编辑精选"
+        return "周报收录"
     types = {"paper": "期刊论文", "preprint": "预印本", "trial": "临床试验", "news": "机构/产业动态", "repository": "开源项目"}
     return types.get(item.get("item_type"), item.get("study_type") or "研究记录")
 
@@ -263,7 +263,7 @@ def _render_item_page(site_key: str, item: dict[str, Any], site_url: str) -> str
         f'<h2>原始摘要</h2><p class="abstract">{_esc(abstract)}</p>{dim_html}{kv_html}{tags_block}'
         f'<div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:20px">'
         f'<a class="pill" style="height:34px;padding:0 14px;text-decoration:none" href="{_esc(app_url)}">打开交互详情</a>{original_link}'
-        f'<a class="pill score" style="height:34px;padding:0 14px;text-decoration:none" href="{_esc(site_url)}#/weekly">查看每周周报</a></div></article>'
+        f'<a class="pill score" style="height:34px;padding:0 14px;text-decoration:none" href="{_esc(site_url)}#/weekly">查看临床周报</a></div></article>'
     )
     desc_meta = _clean(desc, 160)
     lang = "zh-CN"
@@ -403,7 +403,7 @@ def _build_weekly(site_key: str, site_url: str, items: list[dict[str, Any]], met
     stats = {"new_items": len(week_items), "total_items": len(items), "selected_items": len(records), "groups": len(sections), "events": len(events), "sources_total": len(sources), "sources_ok": sum(1 for s in sources if isinstance(s, dict) and s.get("status") == "ok")}
     site = SITE_META[site_key]
     domain_text = "学科与证据类型" if site_key == "clinical" else "研究方向"
-    overview = f"{start_date} 至 {end_date}，新增公开记录 {len(week_items)} 条；周报从 {len(period)} 条本周候选中精选 {len(records)} 条，覆盖 {len(sections)} 个{domain_text}，整理 {len(events)} 个多来源事件。"
+    overview = f"{start_date} 至 {end_date}，新增公开记录 {len(week_items)} 条；周报从 {len(period)} 条本周候选中选取 {len(records)} 条，覆盖 {len(sections)} 个{domain_text}，整理 {len(events)} 个多来源事件。"
     return {"schema": "weekly-report-v1", "site": site_key, "site_name": site["name"], "site_en": site["en"], "week_id": week_id, "year": local_now.isocalendar().year, "week_number": local_now.isocalendar().week, "title": f"{site['weekly_title']} · {week_id}", "date_range": f"{start_date} — {end_date}", "start_date": start_date, "end_date": end_date, "generated_at": _iso(now), "overview": overview, "stats": stats, "sections": sections, "events": events, "config": {k: cfg[k] for k in WEEKLY_DEFAULTS}}
 
 
@@ -449,7 +449,7 @@ def _report_from_pool(site_key: str, site_url: str, items: list[dict[str, Any]],
     stats = {"new_items": max(int(new_count), len(pool)), "total_items": len(items), "selected_items": len(selected), "groups": len(sections), "events": len(events), "sources_total": len(sources), "sources_ok": sum(1 for s in sources if isinstance(s, dict) and s.get("status") == "ok")}
     site = SITE_META[site_key]
     domain_text = "学科与证据类型" if site_key == "clinical" else "研究方向"
-    overview = f"{start_date} 至 {end_date}，本周累计收录 {stats['new_items']} 条；从当前候选池保留的 {len(pool)} 条中精选 {len(selected)} 条，覆盖 {len(sections)} 个{domain_text}，整理 {len(events)} 个多来源事件。"
+    overview = f"{start_date} 至 {end_date}，本周累计收录 {stats['new_items']} 条；从当前候选池保留的 {len(pool)} 条中选取 {len(selected)} 条，覆盖 {len(sections)} 个{domain_text}，整理 {len(events)} 个多来源事件。"
     return {"schema": "weekly-report-v1", "site": site_key, "site_name": site["name"], "site_en": site["en"], "week_id": week_id, "year": local_now.isocalendar().year, "week_number": local_now.isocalendar().week, "title": f"{site['weekly_title']} · {week_id}", "date_range": f"{start_date} — {end_date}", "start_date": start_date, "end_date": end_date, "generated_at": _iso(now), "overview": overview, "stats": stats, "sections": sections, "events": events, "config": {k: cfg[k] for k in WEEKLY_DEFAULTS}}
 
 
@@ -459,11 +459,11 @@ def _render_weekly_page(site_key: str, site_url: str, report: dict[str, Any], ar
     card_prefix = prefix
     parts = [f'<section class="hero"><span class="eyebrow">WEEKLY REPORT · {_esc(report["week_id"])}</span><h1>{_esc(report["title"])}</h1><p class="range">{_esc(report["date_range"])} · 生成于 {_esc(report["generated_at"][:16].replace("T", " "))} UTC</p><p class="overview">{_esc(report["overview"])}</p><div class="stats">']
     st = report["stats"]
-    for label, key in (("本周新增", "new_items"), ("周报精选", "selected_items"), ("覆盖方向/类型", "groups"), ("多来源事件", "events")):
+    for label, key in (("本周新增", "new_items"), ("周报收录", "selected_items"), ("覆盖方向/类型", "groups"), ("多来源事件", "events")):
         parts.append(f'<div class="stat"><b>{_esc(st.get(key, 0))}</b><small>{label}</small></div>')
     parts.append("</div></section>")
     for section in report.get("sections") or []:
-        parts.append(f'<section class="section"><div class="section-head"><h2 class="section-title">{_esc(section["name"])}</h2><span class="section-count">{len(section["items"])} 条精选</span></div><div class="grid">')
+        parts.append(f'<section class="section"><div class="section-head"><h2 class="section-title">{_esc(section["name"])}</h2><span class="section-count">{len(section["items"])} 条</span></div><div class="grid">')
         for it in section["items"]:
             item_href = _esc(card_prefix + "items/" + quote(_safe_filename(it["id"]), safe="") + ".html")
             app_link = f'<a href="{_esc(it.get("app_url") or "")}">交互阅读</a>' if it.get("app_url") else ""
@@ -492,7 +492,7 @@ def _render_weekly_page(site_key: str, site_url: str, report: dict[str, Any], ar
         if not is_latest and w["week_id"] == report["week_id"]:
             href = prefix + "weekly/" + w["week_id"] + "/index.html"
         parts.append(f'<a class="{"active" if w["week_id"] == report["week_id"] else ""}" href="{_esc(href)}">{_esc(w["week_id"])} · {_esc(w.get("date_range") or "")}</a>')
-    parts.append('</div><p class="range" style="margin-top:10px">周报独立配置：每期最多精选 ' + _esc(str(report["config"].get("max_items"))) + ' 条，每组最多 ' + _esc(str(report["config"].get("max_per_group"))) + ' 条；配置位于仓库 weekly_config.json。</p></section>')
+    parts.append('</div><p class="range" style="margin-top:10px">周报独立配置：每期最多选取 ' + _esc(str(report["config"].get("max_items"))) + ' 条，每组最多 ' + _esc(str(report["config"].get("max_per_group"))) + ' 条；配置位于仓库 weekly_config.json。</p></section>')
     body = "".join(parts)
     ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": report["title"], "description": report["overview"], "url": canonical, "mainEntityOfPage": canonical, "datePublished": report["start_date"], "dateModified": report["generated_at"], "inLanguage": "zh-CN", "isPartOf": {"@type": "Periodical", "name": meta["weekly_title"], "url": site_url + "weekly/"}}
     desc = _clean(report["overview"], 160)
@@ -591,6 +591,13 @@ def publish_extras(*, site_key: str, dist_dir: Path, site_url: str, items: list[
         data_weekly = dist_dir / "data" / "weekly"
         data_weekly.mkdir(parents=True, exist_ok=True)
         for r in ordered:
+            # 仅更新旧周报的展示文案，保留归档快照与研究原文。
+            if site_key == "clinical":
+                r["overview"] = r.get("overview", "").replace("中精选 ", "中选取 ")
+                for section in r.get("sections", []):
+                    for row in section.get("items", []):
+                        if row.get("type") == "conference" and (row.get("source_name") or "").startswith("The ASCO Post · "):
+                            row["source_name"] = "The ASCO Post · 会议报告"
             (data_weekly / f"{r['week_id']}.json").write_text(json.dumps(r, ensure_ascii=False, indent=1), encoding="utf-8")
         _write_json(dist_dir / "data" / "weekly.json", {"schema": "weekly-latest-v1", "week_id": report["week_id"], "report": report})
         _write_json(dist_dir / "data" / "weekly" / "index.json", {"schema": "weekly-index-v1", "updated_at": _iso(now), "weeks": [{"week_id": r["week_id"], "title": r["title"], "date_range": r["date_range"], "generated_at": r["generated_at"], "stats": r["stats"], "latest": r["week_id"] == ordered[0]["week_id"]} for r in ordered]})
@@ -598,12 +605,12 @@ def publish_extras(*, site_key: str, dist_dir: Path, site_url: str, items: list[
         if weekly_dir.exists():
             shutil.rmtree(weekly_dir)
         weekly_dir.mkdir(parents=True, exist_ok=True)
-        # Weekly lives inside the SPA under 每日简报 → 每周周报. Only a tiny redirect
+        # Weekly lives inside the SPA under 每日简报 → 临床周报. Only a tiny redirect
         # remains at /weekly/ so old bookmarks land on the in-app archive route.
         (weekly_dir / "index.html").write_text(
             '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
             f'<meta http-equiv="refresh" content="0;url={_esc(site_url)}#/weekly"><link rel="canonical" href="{_esc(site_url)}#/weekly">'
-            f'<title>每周周报</title></head><body><p>正在打开每周周报… <a href="{_esc(site_url)}#/weekly">继续</a></p></body></html>', encoding="utf-8")
+            f'<title>临床周报</title></head><body><p>正在打开临床周报… <a href="{_esc(site_url)}#/weekly">继续</a></p></body></html>', encoding="utf-8")
         weekly_summary = {"enabled": True, "generated": True, "week_id": report["week_id"], "latest_url": site_url + "#/weekly", "stats": report["stats"], "archive_weeks": len(ordered)}
     # 3) RSS (clinical; AI4S already writes its richer feed), sitemap, robots.
     if write_feed:

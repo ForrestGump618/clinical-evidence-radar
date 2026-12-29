@@ -410,7 +410,7 @@ def collect_asco_post_conferences(session: requests.Session, now: datetime) -> l
         venue = f"{conf['name']} {conf['year']}"
         abstract = desc or title
         out.append({
-            "source": "asco_post_conferences", "source_name": "The ASCO Post · 会议代表性成果", "source_kind": "conference_news",
+            "source": "asco_post_conferences", "source_name": "The ASCO Post · 会议报告", "source_kind": "conference_news",
             "external_id": f"conf:{link}", "item_type": "conference", "title": title, "abstract": abstract, "summary_en": abstract,
             "authors": [], "venue": venue, "organization": conf["org"],
             "published_at": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "updated_at": dt.strftime("%Y-%m-%dT%H:%M:%SZ"),

@@ -15,7 +15,8 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"临床证据雷达","alternateName":"Clinical Evidence Radar","url":"https://forrestgump618.github.io/clinical-evidence-radar/","description":"追踪关键临床试验结果与权威临床指南，按医学学科整理，并用可解释评分区分证据价值、确定性与临床意义。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"临床证据雷达","url":"https://forrestgump618.github.io/clinical-evidence-radar/"}}</script>
 <style>.weekly-top-link{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 10px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.72);color:var(--text-2);font-size:11.5px;font-weight:650;text-decoration:none;white-space:nowrap}.weekly-top-link:hover{color:var(--accent);border-color:var(--line-strong)}.visit-counter{display:flex;flex-wrap:wrap;align-items:center;gap:3px 9px;margin-top:8px;color:var(--text-3);font-size:10px;line-height:1.6}.visit-counter b{color:var(--text);font-variant-numeric:tabular-nums}.visit-fallback{opacity:.72}body:has(#busuanzi_value_site_pv:not(:empty)) .visit-fallback{display:none}</style>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/app.css?v=20261230a">
+  <link rel="stylesheet" href="./assets/app.css?v=20261230c">
+  <script src="./assets/app.js?v=20261230c" defer></script>
   <script>
     function clinicalPreferredTheme() {
       try {
@@ -43,7 +44,7 @@
         <a class="side-link" href="#/" data-nav="home"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10.5V20h12v-9.5"/></svg></span>总览</a>
         <a class="side-link" href="#/all" data-nav="all"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></span>全部证据</a>
 <a class="side-link" href="#/hot" data-nav="hot"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.6 4.7L18 9.5l-4.4 1.8L12 16l-1.6-4.7L6 9.5l4.4-1.8L12 3Z"/><path d="m19 15 .7 2.1L22 18l-2.3.8L19 21l-.7-2.2L16 18l2.3-.9L19 15Z"/></svg></span><span class="side-label">热点聚合</span></a>
-        <a class="side-link" href="#/weekly" data-nav="weekly"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="M8.5 14h3M8.5 17h6"/></svg></span>每周周报</a>
+        <a class="side-link" href="#/weekly" data-nav="weekly"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="M8.5 14h3M8.5 17h6"/></svg></span>临床周报</a>
         <a class="side-link" href="#/trials" data-nav="trials"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.5h6M10 3.5v5.2L5.3 17a2.3 2.3 0 0 0 2 3.5h9.4a2.3 2.3 0 0 0 2-3.5L14 8.7V3.5"/><path d="M7.3 15h9.4"/></svg></span>关键试验</a>
         <a class="side-link" href="#/guidelines" data-nav="guidelines"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.8h9a2.4 2.4 0 0 1 2.4 2.4v14H8.4A2.4 2.4 0 0 1 6 17.8V3.8Z"/><path d="M6 17.8a2.4 2.4 0 0 1 2.4-2.4h9"/><path d="M9 7.8h5.2M9 11.2h4"/></svg></span>临床指南</a>
         <a class="side-link" href="#/conferences" data-nav="conferences"><span class="side-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14.5" rx="2.5"/><path d="M8 3.5v4M16 3.5v4M4 10h16"/><path d="M8.5 14h3M8.5 17h6"/></svg></span>临床会议</a>
@@ -64,7 +65,7 @@
       <div class="side-status" aria-label="数据更新状态">
         <div class="status-top"><span class="live-dot"></span><strong>持续追踪</strong><span class="status-beta">GitHub · DeepSeek</span></div>
         <p id="side-updated">正在读取最新数据…</p>
-        <a href="#/about" class="status-link">查看信源与评估方法 <span aria-hidden="true">→</span></a>
+        <a href="#/about" class="status-link">方法与信源 <span aria-hidden="true">→</span></a>
       </div>
     </aside>
 
@@ -73,7 +74,7 @@
         <a class="mobile-brand" href="#/" aria-label="临床证据雷达首页"><span class="brand-mark brand-mark-sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5v5.2a4 4 0 0 0 8 0V3.5"/><path d="M5 3.5h2.2M12.8 3.5H15"/><path d="M10 12.7v2.5a4.3 4.3 0 0 0 8.6 0v-1.4"/><circle cx="18.8" cy="12.2" r="1.6"/></svg></span><span class="mobile-brand-text">临床证据雷达</span></a>
         <span class="topbar-context" id="topbar-title">临床指南与关键临床试验追踪</span>
         <button class="search-trigger" id="search-open" type="button" aria-label="搜索"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.6 4.6"/></svg><span>检索与追踪…</span><kbd>⌘ K</kbd></button>
-        <div class="topbar-actions"><a class="weekly-top-link" href="#/weekly" title="每周精选周报">周报</a>
+        <div class="topbar-actions"><a class="weekly-top-link" href="#/weekly" title="临床周报">周报</a>
           <div class="network-switch" data-network>
             <button class="network-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="network-menu" aria-label="打开站点导航"><span class="network-mark" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="17.5" r="2.2"/><circle cx="19" cy="17.5" r="2.2"/><path d="M10.6 6.9 6.3 15.6M13.4 6.9l4.3 8.7M7.2 17.5h9.6"/></svg></span><span class="network-toggle-label">站点网络</span><svg class="network-chevron" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
             <div class="network-menu" id="network-menu" role="menu" aria-label="站点导航" hidden>
@@ -91,7 +92,7 @@
         </div>
       </header>
       <main id="view" tabindex="-1" aria-live="polite"><div class="loading-page"><div class="skeleton skeleton-title"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-line"></div><div class="skeleton skeleton-card"></div><div class="skeleton skeleton-card"></div></div></main>
-      <footer class="site-footer"><span>临床证据雷达 · 公开数据静态追踪</span><span><a href="https://forrestgump618.github.io/ai4s-medicine-hot/">AI4S 雷达</a> · <a href="https://forrestgump618.github.io/">Echo 博客</a> · <a href="https://forrestgump618.github.io/BioLib/">BioLib</a> · AI 评估仅作研究辅助，不构成医疗建议 · <a href="./llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a> · <a href="./data/items.json" target="_blank" rel="noopener noreferrer">JSON</a> · <a href="#/weekly">周报</a> · <a href="./feed.xml">RSS</a></span></footer>
+      <footer class="site-footer"><span>临床证据雷达</span><span><a href="https://forrestgump618.github.io/ai4s-medicine-hot/">AI4S 雷达</a> · <a href="https://forrestgump618.github.io/">Echo 博客</a> · <a href="https://forrestgump618.github.io/BioLib/">BioLib</a> · 仅供研究，不作医疗建议 · <a href="./llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a> · <a href="./data/items.json" target="_blank" rel="noopener noreferrer">JSON</a> · <a href="#/weekly">周报</a> · <a href="./feed.xml">RSS</a></span></footer>
     </div>
   </div>
 
@@ -134,6 +135,5 @@
       window.addEventListener('pageshow',function(){ closeTimer=null; root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); menu.hidden=true; });
     })();
   </script>
-  <script src="./assets/app.js?v=20261230b" defer></script>
 </body>
 </html>

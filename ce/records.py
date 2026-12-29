@@ -96,6 +96,9 @@ def merge_records(raw, seen, now):
                 key = (src.get("source"), src.get("url") or "")
                 sources.setdefault(key, {k: src.get(k) for k in ("source", "source_name", "url")})
         item["sources"] = list(sources.values())
+        for entry in [item, *item["sources"]]:
+            if entry.get("source") == "asco_post_conferences":
+                entry["source_name"] = "The ASCO Post · 会议报告"
         # 从摘要提取的登记号只做关联，不用它合并随访、二次分析和试验原始登记。
         text = " ".join(str(item.get(k) or "") for k in ("nct_id", "title", "abstract"))
         item["trial_refs"] = sorted(set(re.findall(r"\bNCT\d{8}\b", text.upper())))

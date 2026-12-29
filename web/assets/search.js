@@ -116,7 +116,7 @@ export function setup({ state, fetchVersioned, specialtyOf, typeLabel, dateText,
         return '<a class="search-row" href="#/item/' + encodeURIComponent(doc.id) + '">' +
           '<span class="search-row-main"><span class="search-row-title">' + esc(doc.title_zh || doc.title) + '</span>' +
           '<span class="search-row-meta">' + esc([typeLabel(doc), specialtyOf(doc.specialty_id).short,
-            dateText(doc.published_at), doc.identifiers?.join(' · '), flag].filter(Boolean).join(' · ')) +
+            dateText(doc.published_at), [...new Set(doc.identifiers)].join(' · '), flag].filter(Boolean).join(' · ')) +
           '</span></span></a>';
       }).join('') + (list.length > limit ? '<button class="btn" data-search-action="more">加载更多</button>' : '');
       if (!list.length) result.innerHTML = '<div class="search-empty">' + (onlyNew ? '没有未读更新。' :

@@ -41,8 +41,8 @@ SOURCE_DEFS: list[dict[str, Any]] = [
      "method": "ClinicalTrials.gov API v2：III 期、含中国地区研究中心、入组≥100 的关键试验", "fetcher": collect_ctgov_china},
     {"id": "pubmed_china_guidelines", "name": "PubMed · 中国指南与共识", "kind": "guideline_index", "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
      "method": "PubMed E-utilities：近 180 天与中国机构/全国指南相关的 guideline、practice guideline、consensus", "fetcher": collect_china_guidelines},
-    {"id": "asco_post_conferences", "name": "The ASCO Post · 会议代表性成果", "kind": "conference_news", "homepage": "https://ascopost.com/",
-     "method": "The ASCO Post RSS：ASH、SABCS、ASCO、ESMO 等主要肿瘤学会议的代表性研究报告", "fetcher": collect_asco_post_conferences},
+    {"id": "asco_post_conferences", "name": "The ASCO Post · 会议报告", "kind": "conference_news", "homepage": "https://ascopost.com/",
+     "method": "The ASCO Post RSS：ASH、SABCS、ASCO、ESMO 等主要肿瘤学会议的研究报告", "fetcher": collect_asco_post_conferences},
     {"id": "pharma_news", "name": "药企与产业资讯", "kind": "industry_news", "homepage": "https://www.astrazeneca.com/media-centre.html",
      "method": "公开 RSS：AstraZeneca 官方新闻中心、PR Newswire Health、Endpoints News、BioPharma Dive、GEN、Labiotech、PharmaTimes、Pharmaceutical Business Review；聚焦药企临床进展、新药管线与合作", "fetcher": collect_pharma_news},
     {"id": "drug_regulators", "name": "新药审评与监管动态", "kind": "regulator_news", "homepage": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
@@ -169,7 +169,11 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
     for item in items:
         for source in {s.get("source") for s in item["sources"]}:
             retained[source] = retained.get(source, 0) + 1
+    # 增量重建沿用抓取状态，来源名称和说明始终以当前配置为准。
+    source_defs = {d["id"]: d for d in SOURCE_DEFS}
     for s in health:
+        if s["id"] in source_defs:
+            s.update(_source_meta(source_defs[s["id"]]))
         s["retained"] = retained.get(s["id"], 0)
         prev = prev_h.get(s["id"], {})
         s["last_success_at"] = now_s if s["status"] == "ok" and not s.get("skipped") else prev.get("last_success_at")
@@ -251,7 +255,7 @@ def build_snapshot(now: datetime, *, raw_items: list[dict[str, Any]], health: li
         "latest_run": {"status": status, "errors": errors, "degraded": degraded_health, "started_at": now_s, "duration_ms": 0, "ai_counts": assess_counts},
         "conferences": conferences_meta,
         "methodology": {
-            "evidence": "Europe PMC 补充随机试验、Ⅲ 期研究、系统综述与 Cochrane 综述。openFDA 提供原始申请批准和药品召回，EMA 提供人用药品评估更新。临床试验来自 ClinicalTrials.gov API v2（全球结果/在研 + 中国地区关键试验）与 EU CTIS 欧盟临床试验信息系统；指南/共识来自 PubMed 近 120–180 天 guideline / practice guideline / consensus 文献，并优先纳入 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构及中国指南。会议代表性成果来自 The ASCO Post RSS。药企动态、新药资讯与监管审批来自 AstraZeneca、PR Newswire Health、MHRA、CDC 及公开产业媒体 RSS；技术博客与微信公众号文章按临床、药物、试验关键词筛选，作为解读线索而非原始证据。",
+            "evidence": "Europe PMC 补充随机试验、Ⅲ 期研究、系统综述与 Cochrane 综述。openFDA 提供原始申请批准和药品召回，EMA 提供人用药品评估更新。临床试验来自 ClinicalTrials.gov API v2（全球结果/在研 + 中国地区关键试验）与 EU CTIS 欧盟临床试验信息系统；指南/共识来自 PubMed 近 120–180 天 guideline / practice guideline / consensus 文献，并优先纳入 WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等权威机构及中国指南。会议报告来自 The ASCO Post RSS。药企动态、新药资讯与监管审批来自 AstraZeneca、PR Newswire Health、MHRA、CDC 及公开产业媒体 RSS；技术博客与微信公众号文章按临床、药物、试验关键词筛选，作为解读线索而非原始证据。",
             "ai": "AI 评估使用 DeepSeek 对公开登记/摘要与主要结局做结构化判断；仅作研究辅助，不替代系统评价、临床判断或正式指南解读。",
             "clarity": "结论明确性（clear/moderate/unclear/pending）评估现有结果是否足以回答预设问题；证据价值（practice_changing/high/moderate/low/insufficient）评估可能影响实践或指南的程度；新增证据（yes/no/uncertain）评估相对既有证据的增量。",
             "disclaimer": "本页面为临床研究信息追踪工具，不构成医疗建议；试验登记与会议/AI 评估不等同于同行评议全文或正式临床决策。",
@@ -471,7 +475,7 @@ def publish(data: dict[str, Any], *, dist_dir: Path, web_dir: Path, archive_dir:
     shell = {k: data["meta"][k] for k in ("site", "stats", "specialties", "storage")}
     shell["latest_run"] = {"status": data["meta"]["latest_run"]["status"]}
     write_json(data_dir / "start.json", {**shell, "home": home})
-    write_json(data_dir / "version.json", {"version": version})
+    write_json(data_dir / "version.json", {"version": version, "generated_at_local": data["meta"]["site"]["generated_at_local"]})
     lines = [f"# {SITE_TITLE}（{SITE_SUBTITLE}）", "", SITE_DESCRIPTION, "", f"- 数据版本：{data['meta']['site']['data_version']}",
              f"- 更新时间：{data['meta']['site']['generated_at_local']}（北京时间）",
              f"- 记录：{data['meta']['stats']['total']}（试验 {data['meta']['stats']['trials']}，指南 {data['meta']['stats']['guidelines']}）",

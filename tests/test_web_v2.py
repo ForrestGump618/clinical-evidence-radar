@@ -64,6 +64,13 @@ class WebV2Tests(unittest.TestCase):
         self.assertIn(".ev-dimensions", css)
         self.assertIn(".hot-importance", css)
 
+    def test_conference_copy_is_descriptive(self):
+        root = Path(__file__).resolve().parents[1]
+        for filename in ("web/assets/app.js", "web/index.html", "ce/pipeline.py", "ce/sources.py"):
+            copy = (root / filename).read_text(encoding="utf8")
+            self.assertNotRegex(copy, "代表性|代表工作|代表作")
+        self.assertIn("会议报告", (root / "web/assets/app.js").read_text(encoding="utf8"))
+
     def test_network_menu_lists_all_four_sites_and_keeps_clinical_current(self):
         root = Path(__file__).resolve().parents[1]
         html = (root / "web" / "index.html").read_text(encoding="utf-8")
