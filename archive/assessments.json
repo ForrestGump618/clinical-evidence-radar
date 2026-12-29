@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T13:30:34Z",
+"updated_at": "2026-12-29T13:40:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -51127,6 +51127,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T13:30:34Z"
+}
+},
+"ce88582481ab": {
+"hash": "0d6fdcc4512cf94a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "胃癌之外：Signet 与 XtalPi（晶泰科技）类器官+AI 合作的首个临床候选药 SIGX1094 显示早期卵巢癌活性，肺癌联合治疗试验获 2/3 期许可",
+"summary_zh": "这是一则企业新闻稿标题，称与 XtalPi 通过“类器官+AI”合作发现的首个临床候选药 SIGX1094 在卵巢癌中显示早期活性，且其肺癌联合治疗试验获得 2/3 期临床试验许可。摘要栏无任何正文、研究设计、样本量、给药方案或疗效/安全性数值。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有企业新闻稿标题，无研究设计、病例数、疗效指标或试验注册号，无法判断“早期活性”的证据层级与具体结论，属于等待数据公开的状态。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "材料仅为药企新闻稿标题，未提供可核查的原始试验数据、同行评议全文或注册结果，不能作为循证依据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若后续公开卵巢癌活性数据或肺癌联合治疗 2/3 期试验结果，可能构成增量证据；但当前新闻稿本身不构成新增循证医学证据，且未经同行评议验证。",
+"key_points": [
+"SIGX1094 被描述为类器官+AI 平台合作产生的首个临床候选药",
+"标题声称在卵巢癌中观察到“早期活性”，无具体数据",
+"肺癌联合治疗试验获得 2/3 期临床许可，仅为监管/伦理进程节点"
+],
+"limitations": [
+"无正文摘要，所有结论仅来自标题表述",
+"药企新闻稿属二手线索，可能存在选择性报告与宣传性措辞",
+"未提供试验注册号、样本量、终点与随访信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计、模型体系（细胞/类器官/人体）或统计方法，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无数据、无置信区间或统计学信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "尚处早期（含 2/3 期许可），对当前临床实践影响无法评估。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅提供研发进展与早期活动性表述，相较现有证据无可评估的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明卵巢癌人群的分型、既往治疗线数或联合方案，适用人群未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性/耐受性信息，获益-风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T13:40:35Z"
+}
+},
+"ce21cb8b1c0c": {
+"hash": "f5fe5188b3a3482e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA 批准 BIOTRONIK Neuro 的 Prospera® RM+：具备每日活动自动监测功能的脊髓刺激器（SCS）",
+"summary_zh": "新闻稿标题称 FDA 已批准 BIOTRONIK Neuro 的 Prospera® RM+ 脊髓刺激器，其特点为可自动进行每日活动监测。摘要栏无正文，未提供该器械的审批路径、临床数据来源、适应证范围或安全性信息。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "“FDA 批准某器械”这一监管事实在标题中表述明确，但缺乏适应证范围、审批类别（如 PMA/510(k)）与支撑数据，临床层面的意义仍不清晰。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "器械获批是重要临床可用性节点，但新闻稿未呈现任何支撑审批的疗效或安全性数据，无法据此评估循证价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该公告为企业新闻稿，所述批准应基于此前提交的既有数据；公告本身未新增可供评价的原始证据，也不等同于同行评议报告或指南推荐。",
+"key_points": [
+"FDA 批准 Prospera® RM+ 脊髓刺激器，新增每日活动自动监测功能",
+"未披露临床证据、适应证细则与审批途径",
+"属产业公告与监管事件，非原始研究数据发布"
+],
+"limitations": [
+"无研究设计、样本量或终点数据",
+"未区分监管批准与临床疗效证据",
+"未提供与既往 SCS 产品的对照信息或安全性资料"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未呈现任何试验设计或数据来源，方法学质量无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无支撑数据与统计信息，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "新器械获批可能扩大可选产品，但缺乏疗效/安全性数据，对实践的实质影响未知。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "相对既往 SCS 产品，仅描述新增活动监测功能，未给出增量临床获益证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未明确批准适应证与目标疼痛人群，适用性无法判定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告不良事件、植入风险或获益数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T13:40:35Z"
+}
+},
+"ce3869d35b0c": {
+"hash": "3f16ceff2bc3e03f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FibroBiologics 宣布普通股自愿转至 OTC 市场交易",
+"summary_zh": "该条为公司公告，称 FibroBiologics 将把普通股交易自愿转至 OTC 市场。内容仅涉及资本市场安排，摘要栏无正文，不包含任何临床、疗效或安全性信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "公司股票交易市场变更这一事实本身明确，但材料与临床结果或治疗推荐无关，临床层面的明确性无从判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "内容为资本市场/上市地点变更，不涉及任何研究与临床证据，循证价值可忽略。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "公司股票交易市场调整属于资本市场信息，与医学证据或临床实践无关，不新增任何循证医学证据。",
+"key_points": [
+"FibroBiologics 普通股自愿从主要交易所转至 OTC 市场",
+"内容属公司资本市场安排，不含临床数据",
+"与治疗、诊断或指南推荐无直接关联"
+],
+"limitations": [
+"无任何研究或临床信息",
+"企业公告属二手线索，需区分财务事项与医学证据",
+"不能作为药物/疗法证据评价的输入"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "不涉及研究或数据，方法学不可评。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无医学证据内容，确定性无从判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "资本市场变动对临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "相较既有医学证据无任何增量。"
+},
+"applicability": {
+"score": null,
+"reason": "无目标人群或临床情境信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性信息，获益-风险不可评。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T13:40:35Z"
 }
 }
 }
