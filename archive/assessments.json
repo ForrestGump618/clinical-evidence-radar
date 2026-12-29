@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T18:21:49Z",
+"updated_at": "2026-12-29T19:30:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -61792,6 +61792,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T18:21:49Z"
+}
+},
+"ce3f929b8c0a": {
+"hash": "22d65b920192c226",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Moderna在与Roivant、Arbutus的专利诉讼上诉中胜诉",
+"summary_zh": "Endpoints News报道，美国联邦上诉法院在Moderna与Roivant/Arbutus的专利纠纷中支持Moderna，Moderna可能无需继续向Roivant和Arbutus支付和解款项。该报道属于产业法律资讯，不涉及任何临床终点、疗效或安全性结果。因摘要被截断，裁决理由、涉及专利范围及赔付影响尚不完整。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道仅给出“上诉法院支持Moderna”这一方向性结论，摘要被截断，未说明裁决依据、专利范围、是否发回重审及对和解支付的实际影响；内容为法律纠纷，不含临床结果或诊疗推荐，因此无法支撑任何临床层面的明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该条目为药企专利诉讼的产业新闻，并非研究论文、系统评价或指南，不含研究设计、样本量、终点或统计分析，对临床实践与循证决策无直接证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "专利诉讼裁决改变的是企业间的许可与赔付关系，不产生关于疫苗有效性或安全性的新证据，因此不构成相较于现有标准治疗的新增循证医学证据。",
+"key_points": [
+"联邦上诉法院在Moderna与Roivant、Arbutus的专利案中支持Moderna。",
+"报道称Moderna可能无需继续支付相关和解款项，但金额与范围未在摘要中披露。",
+"该内容属于企业/法律资讯，不包含临床疗效或安全性数据。"
+],
+"limitations": [
+"摘要被截断，裁决理由、专利权利要求范围与后续法律程序不明。",
+"来源为产业媒体二手报道，非法院判决书原文，也不是经同行评议的研究。",
+"与临床疗效、安全性或指南推荐无关联，不能用于处方或治疗决策。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "该条目为法律资讯报道，不存在研究设计、对照、盲法或统计方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "没有临床结局数据与效应量，无法评估证据确定性；法律裁决结果亦不等同于证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "专利纠纷结果可能影响企业的商业与供应安排，但本条未提供任何与此相关的临床或可及性数据，无法判断临床影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "相对于既往疫苗有效性与安全性证据，该法律动态未新增任何临床证据，增量价值为零。"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及特定患者人群、干预方案或适应症，适用人群无法界定。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或不良反应数据，无法进行获益-风险评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T19:30:32Z"
 }
 }
 }

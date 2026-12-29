@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T18:20:18Z",
+ "updated_at": "2026-12-29T19:30:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T18:20:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 257 条；从当前候选池保留的 257 条中选取 14 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T19:30:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 258 条；从当前候选池保留的 258 条中选取 14 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 257,
-    "total_items": 1350,
+    "new_items": 258,
+    "total_items": 1351,
     "selected_items": 14,
     "groups": 4,
     "events": 0,
@@ -1033,6 +1033,7 @@
    "ce3dbef6fec5",
    "ce3e6dcbd744",
    "ce3edb18537b",
+   "ce3f929b8c0a",
    "ce3fcbe6aded",
    "ce40e1917c18",
    "ce414736cdb8",
@@ -5587,6 +5588,23 @@
     "type": "research",
     "score": 33.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce3f929b8c0a",
+    "title": "Moderna在与Roivant、Arbutus的专利诉讼上诉中胜诉",
+    "original_title": "Moderna wins appeal in patent case against Roivant, Arbutus",
+    "summary": "Endpoints News报道，美国联邦上诉法院在Moderna与Roivant/Arbutus的专利纠纷中支持Moderna，Moderna可能无需继续向Roivant和Arbutus支付和解款项。该报道属于产业法律资讯，不涉及任何临床终点、疗效或安全性结果。因摘要被截断，裁决理由、涉及专利范围及赔付影响尚不完整。",
+    "url": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce3f929b8c0a",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce3f929b8c0a.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-29T19:25:45Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

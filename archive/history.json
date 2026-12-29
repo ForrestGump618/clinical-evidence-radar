@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T18:20:18Z",
+ "updated_at": "2026-12-29T19:30:21Z",
  "items": {
+  "ce3f929b8c0a": {
+   "title": "Moderna wins appeal in patent case against Roivant, Arbutus",
+   "title_zh": "Moderna在与Roivant、Arbutus的专利诉讼上诉中胜诉",
+   "item_type": "drug_news",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-29T19:25:45Z",
+   "first_seen_at": "2026-12-29T19:30:21Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/moderna-wins-appeal-in-patent-case-against-roivant-arbutus/",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cef29690c1e2": {
    "title": "Initiated by ACROBiosystems, the 2026 AIDD Drug Discovery Innovation Conference Concludes Successfully",
    "title_zh": "由ACROBiosystems发起的2026 AIDD药物发现创新大会圆满落幕",
