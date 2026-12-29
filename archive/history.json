@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T22:20:19Z",
+ "updated_at": "2026-12-29T23:30:15Z",
  "items": {
+  "ce7026e7bcc8": {
+   "title": "CCAPP unveils compliance system saving treatment providers $11,500 annually",
+   "title_zh": "CCAPP 推出合规系统，称每年可为治疗机构节省 11,500 美元",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-29T23:20:00Z",
+   "first_seen_at": "2026-12-29T23:30:15Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/ccapp-unveils-compliance-system-saving-treatment-providers-11-500-annually-302976127.html",
+   "evidence_value_score": 6,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce8a180d3963": {
    "title": "Kettering Health reaches new agreement with Anthem, ensuring patients can maintain in-network access to care",
    "title_zh": "Kettering Health 与 Anthem 达成新协议，保障患者维持网络内就医可及性",

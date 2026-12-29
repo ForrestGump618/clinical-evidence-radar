@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T22:20:19Z",
+ "updated_at": "2026-12-29T23:30:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T22:20:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 263 条；从当前候选池保留的 263 条中选取 14 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-29T23:30:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 264 条；从当前候选池保留的 264 条中选取 14 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 263,
-    "total_items": 1356,
+    "new_items": 264,
+    "total_items": 1357,
     "selected_items": 14,
     "groups": 4,
     "events": 0,
@@ -1072,6 +1072,7 @@
    "ce6c3e607254",
    "ce6db96ba8dc",
    "ce6e32b2cdd9",
+   "ce7026e7bcc8",
    "ce71087e0b59",
    "ce7126e971d7",
    "ce73e3d6f4a6",
@@ -5694,6 +5695,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 4.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce7026e7bcc8",
+    "title": "CCAPP 推出合规系统，称每年可为治疗机构节省 11,500 美元",
+    "original_title": "CCAPP unveils compliance system saving treatment providers $11,500 annually",
+    "summary": "这是一则行业新闻稿，CCAPP（加州成瘾项目与专业机构联盟）宣布上线一套合规管理系统，宣称可为治疗服务提供者每年节省约 11,500 美元。该信息没有研究报告或监管批准，没有患者结局、研究设计、样本量或对照组信息。",
+    "url": "https://www.prnewswire.com/news-releases/ccapp-unveils-compliance-system-saving-treatment-providers-11-500-annually-302976127.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7026e7bcc8",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7026e7bcc8.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-29T23:20:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }

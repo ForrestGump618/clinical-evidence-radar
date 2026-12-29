@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T22:20:33Z",
+"updated_at": "2026-12-29T23:30:24Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -62121,6 +62121,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T22:20:33Z"
+}
+},
+"ce7026e7bcc8": {
+"hash": "94681c41dbc5ebf2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "CCAPP 推出合规系统，称每年可为治疗机构节省 11,500 美元",
+"summary_zh": "这是一则行业新闻稿，CCAPP（加州成瘾项目与专业机构联盟）宣布上线一套合规管理系统，宣称可为治疗服务提供者每年节省约 11,500 美元。该信息没有研究报告或监管批准，没有患者结局、研究设计、样本量或对照组信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "该信息只有企业或协会的新闻稿标题与一句声明，未说明成本节省的计算方法、基线、机构规模或样本，无法核实，也没有疗效或临床实践信息；因此既无法归为明确结论，也无法归为研究结果。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 6,
+"evidence_value_reason_zh": "这是二手产业资讯，并非原始临床研究或指南；没有研究设计、数据和方法学描述，不能为任何临床或政策决策提供循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该内容涉及行政合规软件的成本声明，并不涉及新的干预效果数据，也不涉及与既有标准治疗的比较，因此不构成新增循证医学证据。",
+"key_points": [
+"CCAPP 发布合规管理系统，并称每年为治疗机构节省约 11,500 美元；这属于协会或供应商的商业声明",
+"该内容没有研究设计、样本、对照组或成本测算方法",
+"未涉及患者结局、临床疗效或监管批准状态"
+],
+"limitations": [
+"只有新闻稿级别信息，无法核实成本节省声明的测算依据",
+"行业协会或供应商自述可能有利益相关引发的发表偏倚",
+"不涉及任何临床疗效或安全性数据，不能用于实践决策"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "没有研究设计、数据来源或成本测算方法，方法学质量无法评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "该信息仅为企业或协会声明，没有可核查的证据基础，确定性无法评定"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "该内容只涉及行政合规工具的成本，与患者结局或临床决策没有直接关联"
+},
+"incremental_value": {
+"score": null,
+"reason": "没有与既往证据或现有实践的比较，无法判断增量价值"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用机构规模、所在州或监管环境，因此适用性未知"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有安全性或风险数据，受益与风险无法评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T23:30:24Z"
 }
 }
 }
