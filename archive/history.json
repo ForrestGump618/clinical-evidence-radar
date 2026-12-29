@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T16:10:19Z",
+ "updated_at": "2026-12-29T16:20:30Z",
  "items": {
   "cebdb83d126c": {
    "title": "Florida Cancer Specialists & Research Institute Introduces First-in-Class PET Imaging to Guide Personalized Breast Cancer Treatment Planning",
@@ -388,7 +388,7 @@
   },
   "ce7bba2c315f": {
    "title": "GEN1042 Safety Trial and Anti-tumor Activity in Participants With Malignant Solid Tumors",
-   "title_zh": "",
+   "title_zh": "GEN1042治疗晚期恶性实体瘤的安全性及抗肿瘤活性I/II期试验",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -398,13 +398,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04083599",
-   "evidence_value_score": 58,
-   "clarity_level": "moderate",
+   "evidence_value_score": 42,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce7ad9c02dfc": {
    "title": "Effects of CBD/CBD-A Oral Extract on Resting-state EEG and Neuropathic Pain Symptoms After SCI",
-   "title_zh": "",
+   "title_zh": "口服CBD/CBD-A提取物对脊髓损伤后静息态EEG及神经病理性疼痛症状的影响",
    "item_type": "trial",
    "specialty_id": "dermatology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -414,13 +414,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05630235",
-   "evidence_value_score": 62,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 22,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce75e5ac157c": {
    "title": "PLX038 for Treatment of Metastatic Platinum-resistant Ovarian, Primary Peritoneal, and Fallopian Tube Cancer",
-   "title_zh": "",
+   "title_zh": "PLX038治疗转移性铂耐药卵巢癌、原发腹膜癌及输卵管癌的II期研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -430,9 +430,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT05465941",
-   "evidence_value_score": 62,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce6c017ca6a1": {
    "title": "Testing the Addition of a Type of Drug Called Immunotherapy to the Usual Chemotherapy Treatment for Non-small Cell Lung Cancer, an ALCHEMIST Treatment Trial (Chemo-IO [ACCIO])",
@@ -452,7 +452,7 @@
   },
   "ce6001a801fb": {
    "title": "A Study of Avapritinib in Pediatric Patients With Solid Tumors Dependent on KIT or PDGFRA Signaling",
-   "title_zh": "",
+   "title_zh": "Avapritinib治疗KIT或PDGFRA信号依赖的儿童实体瘤研究",
    "item_type": "trial",
    "specialty_id": "oncology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -462,9 +462,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://clinicaltrials.gov/study/NCT04773782",
-   "evidence_value_score": 62,
+   "evidence_value_score": 40,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce59504d419d": {
    "title": "A Study to Learn About the Study Medicine Called PF-08653944 Taken Once-Monthly Compared to Placebo in Chinese Adults With Overweight or Obesity",

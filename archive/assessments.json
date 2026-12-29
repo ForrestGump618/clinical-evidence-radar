@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T16:11:50Z",
+"updated_at": "2026-12-29T16:21:36Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -52282,6 +52282,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T16:11:50Z"
+}
+},
+"ce7bba2c315f": {
+"hash": "847583b042c9f0d4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "GEN1042治疗晚期恶性实体瘤的安全性及抗肿瘤活性I/II期试验",
+"summary_zh": "GEN1042（CD40×4-1BB双特异性抗体）在晚期实体瘤中的I/II期开放标签单臂试验，共纳入350例，覆盖NSCLC、结直肠癌、黑色素瘤、头颈鳞癌、胰腺癌等。结果显示，单用GEN1042的剂量递增队列中DLT极少，仅200 mg组出现1例；各联合队列（联合帕博利珠单抗和/或化疗）报告的DLT均为0例。剂量扩展期的ORR只报告为达到CR或PR的患者例数（单药1例，各联合方案1–18例），没有给出各组样本量或百分比，因此无法换算率值，也无法进行方案间比较。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "有登记结果，但关键疗效指标ORR仅报告为“发生应答的患者例数”，缺少各组可评估人数或分母，无法计算ORR，也无法比较组间差异；也没有统计检验和置信区间。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "这属于首次人体、开放标签、单臂、无对照的剂量探索研究；各队列异质性大，且缺少分母，只能对新药的安全性和初步抗肿瘤信号提供早期线索，不足以支撑疗效结论或改变现有标准治疗。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "对于GEN1042这一新靶点双抗，这是首次公开的人体安全性和初步活性数据，属于增量信息；但因缺少分母、无对照和统计推断，并且联合化疗本身即可能产生应答，故不能确定为可靠的新增循证证据。",
+"key_points": [
+"单药剂量递增从≤1 mg至400 mg，仅200 mg组报告1例DLT，其余队列为0例。",
+"联合帕博利珠单抗±化疗的多队列DLT均为0例，安全性信号未显示明显叠加毒性。",
+"ORR只报告为应答例数，无分母或率值，无法判断实际疗效幅度。"
+],
+"limitations": [
+"ORR各组缺失样本量或百分比，无法计算可信区间。",
+"单臂无对照设计，联合化疗队列的应答无法归因于GEN1042。",
+"登记结果页缺乏生存终点（PFS/OS）、缓解持续时间和完整不良反应汇总。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "开放标签、单臂、多队列剂量探索设计，无随机对照；结果报告缺少分母与统计推断。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "早期I/II期探索性数据，异质性瘤种和方案混杂，确定性低。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "试验性药物，既非已批准方案也非对照研究，对当前实践影响很小。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "为新分子首次人体数据，但缺乏可量化的疗效对比。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "瘤种广泛但各队列样本量不明，难以推断特定人群的适用性。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "DLT发生极少提示早期耐受性可接受，但未提供完整AE谱与长期安全性，获益-风险尚无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:21:36Z"
+}
+},
+"ce7ad9c02dfc": {
+"hash": "3ea001fe93d98446",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "口服CBD/CBD-A提取物对脊髓损伤后静息态EEG及神经病理性疼痛症状的影响",
+"summary_zh": "迈阿密大学开展的I/II期、安慰剂对照小样本研究（n=5），评估口服CBD/CBD-A对脊髓损伤后神经病理性疼痛强度、不适感及冷热敏感性的影响，以及静息态EEG的改变。结果显示，两组的疼痛NRS变化中位数为0（CBD组范围约−1.5至0.5，安慰剂组−4.0至0.5），未报告组间差异检验。EEG报告为若干频段或指标的数值，未作统计学比较。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "结果仅为极小样本（n=5）的合并数值和范围，未提供组间差异、置信区间或p值；EEG数值缺少频段标签及对照比较，无法据此判断效应是否存在。",
+"evidence_value_level": "low",
+"evidence_value_score": 22,
+"evidence_value_reason_zh": "样本量极小、结果报告不完整，属于探索性机制/可行性研究，既不能确定疼痛疗效，也不能为CBD用于脊髓损伤后神经病理性疼痛提供循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "样本仅5例且无有效统计比较，未形成可引用或可推广的疗效证据，对现有CBD用于神经病理性疼痛的证据体系无实质增量。",
+"key_points": [
+"CBD/CBD-A组与安慰剂组的疼痛NRS变化中位数均为0，未见明确差异信号。",
+"研究对象为脊髓损伤后神经病理性疼痛，同时探索静息态EEG作为机制指标。",
+"研究已完成，但报告方式为数值范围，缺少统计检验。"
+],
+"limitations": [
+"样本量仅5例，统计效能极低，容易受偶然波动影响。",
+"缺少组间比较、效应量与置信区间，结果无法解读为阴性或阳性。",
+"安全性或耐受性数据未在可见结果中报告。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 20.0,
+"reason": "样本量极小（n=5），结果报告缺少统计分析与频段定义，方法学报告不完整。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "几乎没有可量化的组间比较，证据确定性极低。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "不涉及处方决策，对临床实践无影响。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅为探索性机制线索，未构成可引用的新增证据。"
+},
+"applicability": {
+"score": 15.0,
+"reason": "脊髓损伤后神经病理性疼痛人群高度特异，且5例样本无法外推。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "可见结果未报告不良事件或耐受性信息，获益-风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:21:36Z"
+}
+},
+"ce75e5ac157c": {
+"hash": "893bea6629b7117d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "PLX038治疗转移性铂耐药卵巢癌、原发腹膜癌及输卵管癌的II期研究",
+"summary_zh": "Mayo Clinic开展的II期单臂试验，评估聚乙二醇化SN-38偶联物PLX038在铂耐药卵巢癌、原发腹膜癌及输卵管癌中的疗效，计划入组20例，最终提前终止。登记结果显示，原始剂量组与减量组的确认肿瘤缓解例数均为0。该结果构成小样本的阴性信号，提示在测试剂量下单药活性有限。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "主要终点为确认缓解比例，两个剂量组均报告0例缓解，方向明确；但缺少各组可评价例数或百分比以及置信区间，并且研究提前终止，终止原因未说明。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "小样本单臂II期研究提前终止，且无客观缓解，属于阴性但样本量有限的结果；对开发决策有参考价值，但不足以确立无效结论或改变铂耐药卵巢癌的标准治疗。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "为PLX038在铂耐药卵巢癌人群提供了已完成的阴性疗效数据，相对于既往早期数据属于新增（负向）证据，可影响后续研发方向。",
+"key_points": [
+"原始剂量组与减量组确认缓解例数均为0。",
+"研究状态为已终止，入组20例，未达到预期疗效信号。",
+"铂耐药卵巢癌目前仍是预后不良、亟需新方案的领域。"
+],
+"limitations": [
+"无对照组，且缺少各组可评价患者数或精确缓解率与置信区间。",
+"样本量小且提前终止，不能排除在特定亚组中存在活性。",
+"未见PFS/OS、缓解持续时间及安全性数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "单臂II期设计，样本量小（20例）且提前终止，结果报告缺少分母与统计区间。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "无对照、样本有限，零缓解结果方向明确但精确度不足。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "研究性药物未获批，阴性结果不改变现有铂耐药卵巢癌治疗路径。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "补足了该药在此适应症中的阴性临床数据，有助于研发决策。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "针对明确的铂耐药卵巢、腹膜和输卵管癌人群，但剂型与剂量方案尚在探索。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "无客观缓解而采用细胞毒类载荷偶联物，提示获益-风险不理想；但可见结果缺少安全性数据，评估受限。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:21:36Z"
+}
+},
+"ce6001a801fb": {
+"hash": "ff5748a2e1536830",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Avapritinib治疗KIT或PDGFRA信号依赖的儿童实体瘤研究",
+"summary_zh": "Blueprint Medicines（Sanofi旗下）开展的多中心、开放标签、单臂I/II期研究，纳入29例2–18岁、携带PDGFRA/KIT突变或扩增，或为DMG-H3K27改变的复发或难治性实体瘤（含CNS肿瘤）患儿，评估avapritinib的安全性、PK及初步疗效。Part 1中，儿童或青少年分别接受80%和100%剂量时，TEAE例数分别为3/8/4/7例，TESAEs为0/6/2/5例；Part 2中，80%剂量组与青少年100%剂量组的ORR均为0%（置信区间上限分别约为52.2%和84.2%）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "Part 2的ORR为0%并给出置信区间上限，方向明确；但缺少各剂量组的完整例数、合并或分层依据，以及Part 1中AE的分级明细，结果解读仍有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "在极少见的儿童生物标志物选择人群中提供了安全性和初步疗效数据（未见客观缓解）；样本量29例且为单臂，属早期探索性证据，不足以改写儿童实体瘤的常规治疗。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "这是avapritinib在该儿童KIT/PDGFRA驱动实体瘤及DMG-H3K27人群中的临床数据，填补了儿童人群证据空白（尽管为阴性疗效结果），但尚不足以支持超适应症用药。",
+"key_points": [
+"入组29例复发或难治性儿童实体瘤（含CNS肿瘤），以KIT/PDGFRA改变或DMG-H3K27为选择依据。",
+"Part 2两个报告组ORR均为0%，但95%CI上限宽（约52%、84%），不能排除有限活性。",
+"TEAE和TESAE在各剂量组中报告，高剂量组SAE例数较多，提示需关注安全性。"
+],
+"limitations": [
+"单臂、极小样本，缺少对照与生物标志物阴性对照。",
+"ORR为0%但置信区间极宽，统计学上不能确立“无效”。",
+"可见结果缺少PK参数、缓解持续时间及AE具体类型或分级的细节。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "开放标签单臂I/II期，生物标志物富集设计合理，但无对照、样本量29例、结果报告细节不足。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "小样本单臂数据，ORR点估计为0但CI极宽，确定性低。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "该数据用于支撑儿童人群剂量与研发决策，但目前不改变儿童实体瘤的标准治疗。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "为罕见儿童KIT/PDGFRA驱动肿瘤与DMG-H3K27人群补充了此前缺失的临床数据。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "适用人群由分子标志物明确界定，但极为罕见、样本少，代表性受限。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "可见结果缺少客观缓解而报告了多例TEAE/TESAE，提示需谨慎权衡获益风险；但缺少AE分级与剂量-暴露关系，评估不完全。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-29T16:21:36Z"
 }
 }
 }

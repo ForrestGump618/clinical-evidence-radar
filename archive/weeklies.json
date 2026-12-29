@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T16:10:19Z",
+ "updated_at": "2026-12-29T16:20:30Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T16:10:19Z",
+   "generated_at": "2026-12-29T16:20:30Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 97 条；从当前候选池保留的 97 条中精选 12 条，覆盖 3 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 97,
@@ -2434,9 +2434,9 @@
    },
    {
     "id": "ce7bba2c315f",
-    "title": "GEN1042 Safety Trial and Anti-tumor Activity in Participants With Malignant Solid Tumors",
+    "title": "GEN1042治疗晚期恶性实体瘤的安全性及抗肿瘤活性I/II期试验",
     "original_title": "GEN1042 Safety Trial and Anti-tumor Activity in Participants With Malignant Solid Tumors",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "GEN1042（CD40×4-1BB双特异性抗体）在晚期实体瘤中的I/II期开放标签单臂试验，共纳入350例，覆盖NSCLC、结直肠癌、黑色素瘤、头颈鳞癌、胰腺癌等。结果显示，单用GEN1042的剂量递增队列中DLT极少，仅200 mg组出现1例；各联合队列（联合帕博利珠单抗和/或化疗）报告的DLT均为0例。剂量扩展期的ORR只报告为达到CR或PR的患者例数（单药1例，各联合方案1–18例），没有给出各组样本量或百分比，因此无法换算率值，也无法进行方案间比较。",
     "url": "https://clinicaltrials.gov/study/NCT04083599",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7bba2c315f",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7bba2c315f.html",
@@ -2445,15 +2445,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 63.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 40.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce7ad9c02dfc",
-    "title": "Effects of CBD/CBD-A Oral Extract on Resting-state EEG and Neuropathic Pain Symptoms After SCI",
+    "title": "口服CBD/CBD-A提取物对脊髓损伤后静息态EEG及神经病理性疼痛症状的影响",
     "original_title": "Effects of CBD/CBD-A Oral Extract on Resting-state EEG and Neuropathic Pain Symptoms After SCI",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "迈阿密大学开展的I/II期、安慰剂对照小样本研究（n=5），评估口服CBD/CBD-A对脊髓损伤后神经病理性疼痛强度、不适感及冷热敏感性的影响，以及静息态EEG的改变。结果显示，两组的疼痛NRS变化中位数为0（CBD组范围约−1.5至0.5，安慰剂组−4.0至0.5），未报告组间差异检验。EEG报告为若干频段或指标的数值，未作统计学比较。",
     "url": "https://clinicaltrials.gov/study/NCT05630235",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7ad9c02dfc",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7ad9c02dfc.html",
@@ -2462,15 +2462,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 20.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce75e5ac157c",
-    "title": "PLX038 for Treatment of Metastatic Platinum-resistant Ovarian, Primary Peritoneal, and Fallopian Tube Cancer",
+    "title": "PLX038治疗转移性铂耐药卵巢癌、原发腹膜癌及输卵管癌的II期研究",
     "original_title": "PLX038 for Treatment of Metastatic Platinum-resistant Ovarian, Primary Peritoneal, and Fallopian Tube Cancer",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "Mayo Clinic开展的II期单臂试验，评估聚乙二醇化SN-38偶联物PLX038在铂耐药卵巢癌、原发腹膜癌及输卵管癌中的疗效，计划入组20例，最终提前终止。登记结果显示，原始剂量组与减量组的确认肿瘤缓解例数均为0。该结果构成小样本的阴性信号，提示在测试剂量下单药活性有限。",
     "url": "https://clinicaltrials.gov/study/NCT05465941",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce75e5ac157c",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce75e5ac157c.html",
@@ -2479,15 +2479,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 33.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce6001a801fb",
-    "title": "A Study of Avapritinib in Pediatric Patients With Solid Tumors Dependent on KIT or PDGFRA Signaling",
+    "title": "Avapritinib治疗KIT或PDGFRA信号依赖的儿童实体瘤研究",
     "original_title": "A Study of Avapritinib in Pediatric Patients With Solid Tumors Dependent on KIT or PDGFRA Signaling",
-    "summary": "已公开主要结局数据；以下为规则预评，AI 评估待完成。",
+    "summary": "Blueprint Medicines（Sanofi旗下）开展的多中心、开放标签、单臂I/II期研究，纳入29例2–18岁、携带PDGFRA/KIT突变或扩增，或为DMG-H3K27改变的复发或难治性实体瘤（含CNS肿瘤）患儿，评估avapritinib的安全性、PK及初步疗效。Part 1中，儿童或青少年分别接受80%和100%剂量时，TEAE例数分别为3/8/4/7例，TESAEs为0/6/2/5例；Part 2中，80%剂量组与青少年100%剂量组的ORR均为0%（置信区间上限分别约为52.2%和84.2%…",
     "url": "https://clinicaltrials.gov/study/NCT04773782",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce6001a801fb",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce6001a801fb.html",
@@ -2496,8 +2496,8 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "关键临床试验",
     "type": "trial",
-    "score": 67.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 38.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
