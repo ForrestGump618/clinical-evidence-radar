@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T01:30:19Z",
+ "updated_at": "2026-12-30T01:50:18Z",
  "items": {
   "ce59566a7aa0": {
    "title": "Caliway Initiates CBL-514 China Trial Enrollment, Advancing Global Clinical Development",
@@ -1716,7 +1716,7 @@
   },
   "ce8eddf55639": {
    "title": "Economic Evaluation of Screening for Emotional and Cognitive Problems After Stroke: A Multicenter, Cluster-Randomized Controlled Trial.",
-   "title_zh": "",
+   "title_zh": "卒中后情绪与认知问题筛查的经济学评价：一项多中心整群随机对照试验",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1726,8 +1726,8 @@
    "pmid": "43250227",
    "doi": "10.1212/cpj.0000000000200695",
    "url": "https://europepmc.org/article/MED/43250227",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 58,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce8a60a50de5": {
@@ -1780,7 +1780,7 @@
   },
   "ce7b34e3773b": {
    "title": "Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial.",
-   "title_zh": "",
+   "title_zh": "经颅直流电刺激对焦虑症状及神经生理标志物的影响：一项随机对照试验",
    "item_type": "research",
    "specialty_id": "psychiatry",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1790,8 +1790,8 @@
    "pmid": "43251962",
    "doi": "10.1155/da/3647472",
    "url": "https://europepmc.org/article/MED/43251962",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 42,
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
   "ce6517bcb1dd": {
@@ -1876,7 +1876,7 @@
   },
   "ce50dd5ecde7": {
    "title": "Migration patterns of cemented femoral stems in hip replacement: a systematic review and meta-analysis of clinical radiostereometric analysis cohort studies.",
-   "title_zh": "",
+   "title_zh": "全髋置换骨水泥股骨柄移位模式：临床放射立体测量分析队列研究的系统评价与Meta分析",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1886,9 +1886,9 @@
    "pmid": "43253025",
    "doi": "10.2340/17453674.2026.46988",
    "url": "https://europepmc.org/article/MED/43253025",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 73,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce4254be69ae": {
    "title": "Study of GS-5718 in Participants With Cutaneous Lupus Erythematosus (CLE)",
@@ -1972,7 +1972,7 @@
   },
   "ce26378aa998": {
    "title": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence.",
-   "title_zh": "",
+   "title_zh": "足踝手术中的清醒局部麻醉无止血带（WALANT）：当前证据的系统评价",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1982,7 +1982,7 @@
    "pmid": "43251093",
    "doi": "10.5435/jaaosglobal-d-25-00436",
    "url": "https://europepmc.org/article/MED/43251093",
-   "evidence_value_score": 55,
+   "evidence_value_score": 56,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },

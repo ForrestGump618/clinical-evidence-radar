@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T01:32:03Z",
+"updated_at": "2026-12-30T01:51:10Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -62946,6 +62946,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T01:32:03Z"
+}
+},
+"ce8eddf55639": {
+"hash": "b7052b58ef138685",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "卒中后情绪与认知问题筛查的经济学评价：一项多中心整群随机对照试验",
+"summary_zh": "该研究为荷兰社会视角下的试验内卫生经济学评价，纳入12家医院、531例未接受住院或门诊康复的缺血性卒中患者，整群随机分为ECO-stroke筛查与照护干预组或常规照护组，随访至1年。可见结果显示干预组QALY增量更高（均差0.046，95%CI 0.017-0.074）。摘要被截断，未显示费用差异、ICER/ICUR数值及敏感性分析结论，故成本效果方向无法判定。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "可见部分仅报告QALY增量及其置信区间，成本结果、ICER/ICUR方向与敏感性分析结论均未在摘要中呈现，无法判断干预是否具有成本效果。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "基于多中心整群RCT的试验内经济学评价，采用基线校正线性混合模型与2000次bootstrap，方法学框架合理；但仅单一国家、单一试验、摘要截断且无完整成本-效果结论，循证价值受限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该领域确实缺乏筛查干预的成本效果证据，研究设计上有增量价值；但可见摘要未报告成本与ICER结果，无法确认其是否真正新增了可用的经济学结论。",
+"key_points": [
+"荷兰12家医院整群RCT，531例卒中患者，社会视角成本效果分析",
+"QALY增量0.046（95%CI 0.017-0.074），提示小幅健康效用获益",
+"成本与增量成本效果比未在可见摘要中报告，结局方向不明"
+],
+"limitations": [
+"摘要截断，缺少费用、ICER/ICUR及敏感性分析结果",
+"仅荷兰社会视角，医疗体系与费用结构外推性受限",
+"试验内经济学评价依赖单一试验，样本量与随访期限制长期结论"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 72.0,
+"reason": "整群随机、患者盲法、基线校正混合模型加bootstrap及敏感性分析，设计较规范，但摘要不完整无法核查成本测算与缺失数据处理。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "随机化设计提升因果性，但结果仅部分可见、成本侧不确定，整体结论确定性中等偏低。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "若成本可接受，将支持卒中后情绪与认知常规筛查的落地；QALY增益较小，临床影响取决于成本阈值。"
+},
+"incremental_value": {
+"score": 62.0,
+"reason": "针对筛查干预成本效果证据空白，属填补性研究，但结论尚未可读。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为未接受住院/门诊康复的缺血性卒中成人，与荷兰社会视角下的费用结构相关，跨体系外推需谨慎。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "QALY显示轻度获益，但成本与风险侧信息缺失，净获益无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:51:10Z"
+}
+},
+"ce7b34e3773b": {
+"hash": "65006ae90564386e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "经颅直流电刺激对焦虑症状及神经生理标志物的影响：一项随机对照试验",
+"summary_zh": "双盲安慰剂对照试验纳入60例GAD-7≥10的成人广泛性焦虑症状者，随机接受4周20次（2mA、20分钟、F3-F4）主动或假tDCS，其中18次为家庭远程监督下自施。主要终点GAD-7在两组均随时间显著下降（p=0.001），但无时间×组别交互，主动tDCS不优于假刺激；SDNN等部分生理/脑电指标出现显著交互但方向不一。",
+"clarity_level": "clear",
+"clarity_reason_zh": "主要终点结果与组间比较方向报告明确（主要终点为阴性），次要心理结局模式一致，部分探索性生理指标结果为阳性但属探索性。",
+"evidence_value_level": "low",
+"evidence_value_score": 42,
+"evidence_value_reason_zh": "小样本（n=60）单中心双盲RCT，主要终点为阴性，阳性发现集中在探索性生理与脑电指标，易受多重比较影响；即便完整报告也难以改变实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为家庭化tDCS治疗焦虑增添了小样本阴性主要终点证据，但样本量与探索性指标性质使其难以改变既有证据综合或实践推荐。",
+"key_points": [
+"60例GAD-7≥10成人，双盲假刺激对照，18/20次为家庭自施",
+"主要终点GAD-7两组均改善但无组间差异，主动tDCS不优于假刺激",
+"SDNN等探索性生理/脑电指标出现组别交互，方向不一致，需谨慎解读"
+],
+"limitations": [
+"样本量小（每组30例），难以排除小效应或亚组获益",
+"生理与EEG指标为探索性终点，多重比较未在摘要中说明校正",
+"仅依据摘要，未核查盲法成功度、依从性与家庭自施的质量控制"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "随机、双盲、安慰剂对照、明确主要终点与随访节点，但样本量小、家庭自施依从与盲法维持难以从摘要核实。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "主要终点未见组间差异，阳性信号限于探索性生物标志物，结论确定性低。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "主要临床终点为阴性，不支持将家庭tDCS用于焦虑症状的临床推广。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "提供阴性证据有一定参考价值，但规模小、指标探索性，增量有限。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "GAD-7≥10的社区成人、家庭自施模式贴近实际应用，但设备与远程监督要求限制普适性。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "tDCS总体低风险、未见安全性问题；但疗效不确定，获益-风险比无法确立。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:51:10Z"
+}
+},
+"ce50dd5ecde7": {
+"hash": "fd3a050f31cd2ab9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "全髋置换骨水泥股骨柄移位模式：临床放射立体测量分析队列研究的系统评价与Meta分析",
+"summary_zh": "系统检索4个数据库后纳入47项研究（72个队列、2118枚骨水泥柄），汇总6周至10年的下沉与后倾数据。2年时复合梁型柄平均下沉0.19mm、后倾0.56°，锥滑型柄下沉1.10mm、后倾1.15°；复合梁型1年后趋于稳定，锥滑型未见稳定，表面置换髋移位几乎可忽略。",
+"clarity_level": "clear",
+"clarity_reason_zh": "研究问题、检索与纳入标准、统计分析及按假体类型分层的结果均具体报告，结论与数据一致且方向明确。",
+"evidence_value_level": "high",
+"evidence_value_score": 73,
+"evidence_value_reason_zh": "大样本汇总（47研究、72队列、2118枚柄）系统评价，采用随机效应模型并区分假体设计，结果稳定且具可解释的机制含义；但基于队列级数据、RSA为替代终点，未直接关联翻修等硬结局。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "系统整合分散的RSA队列并按复合梁型/锥滑型/表面置换分层给出时间曲线，为假体设计选择与随访监测提供了新的汇总证据。",
+"key_points": [
+"47项RSA研究72队列2118枚骨水泥柄，随机效应模型汇总",
+"锥滑型柄下沉与后倾明显大于复合梁型，且2年内未趋于稳定",
+"复合梁型柄1年后趋于稳定，表面置换髋移位可忽略"
+],
+"limitations": [
+"RSA移位为替代终点，与无菌性松动、翻修等临床硬结局的关联需间接推断",
+"纳入为队列级汇总，存在研究间异质性、手术入路与植入年代等混杂",
+"检索限于2025年前发表文献，未包含未发表数据，可能存在发表偏倚"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 78.0,
+"reason": "多数据库系统检索、明确纳入排除标准、随机效应合并与多时间点提取，方法较规范；但为队列级而非个体数据的汇总。"
+},
+"certainty_of_evidence": {
+"score": 75.0,
+"reason": "样本量大、结果在不同时间点与假体亚型间一致，方向稳健；受观察性研究性质限制，确定性中高。"
+},
+"clinical_impact": {
+"score": 65.0,
+"reason": "可指导假体设计选择与术后RSA随访策略，但因缺乏硬结局关联，对指南与实践的改变为间接影响。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "首次按假体类型系统量化移位时间模式，较单项RSA队列研究有明确增量。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "针对初次全髋置换的骨水泥柄，适用于关节外科假体评估，但需结合本地说手术入路与假体使用情况。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "仅评估移位替代指标，未报告并发症与翻修风险，获益-风险需结合其他证据判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:51:10Z"
+}
+},
+"ce26378aa998": {
+"hash": "0cef278e8a6536aa",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "足踝手术中的清醒局部麻醉无止血带（WALANT）：当前证据的系统评价",
+"summary_zh": "系统检索三个数据库后纳入12项研究（4项随机试验、8项观察性研究、540例成人患者）。WALANT与术中疼痛低、术后疼痛与非WALANT麻醉相当、焦虑低及围术期效率提高相关，未报告WALANT相关严重并发症，但罕见不良事件不能排除。作者认为对严格选择的患者和特定术式可能可行，需更大样本对照试验。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "纳入研究数、设计与总体结论方向明确，但为定性汇总，未提供合并效应量，且结论以'可能可行'的谨慎措辞表达，适用条件依赖患者与术式选择。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 56,
+"evidence_value_reason_zh": "系统评价纳入4项RCT与8项观察性研究，证据体量有限且以观察性为主、术式异质，缺少定量合并；属新兴应用的证据梳理，不足以形成强推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "属对已有证据的汇总而非新增原始数据，可提高可读性；因未定量合并且原始研究薄弱，对既有证据基础的实质增量有限。",
+"key_points": [
+"12项研究540例，含4项RCT与8项观察性研究",
+"术中疼痛低、术后疼痛与常规麻醉相当、围术期效率改善，未见严重WALANT相关并发症",
+"结论为谨慎可行，强调患者与术式选择、焦虑与血管状态评估"
+],
+"limitations": [
+"以观察性研究为主、样本量小、术式与结局异质，未行定量合并",
+"仅依据摘要，未核查偏倚风险评估与安全性监测完整性",
+"罕见不良事件（如肾上腺素相关缺血）因样本量不足无法排除"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "系统检索三数据库并纳入12项研究，但原始研究多为观察性、样本小、结局定义不统一，缺乏定量合并。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "RCT数量少且总样本540例，证据确定性低至中等，安全性结论受样本量限制。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "可支持在严格选择的足踝术式中尝试WALANT，但不足以改变标准麻醉流程或形成强推荐。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "将WALANT在足踝领域的分散证据汇总，属增量整理而非新证据生成。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "适用于成人足踝择期手术，但需评估患者焦虑程度、血管状态与术式条件，推广需本地条件配合。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "观察到围术期效率与疼痛控制获益且无严重并发症报告，但罕见缺血等风险不能排除，需更大样本验证。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:51:10Z"
 }
 }
 }

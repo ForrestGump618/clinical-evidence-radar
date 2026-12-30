@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T01:30:19Z",
+ "updated_at": "2026-12-30T01:50:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T01:30:19Z",
+   "generated_at": "2026-12-30T01:50:18Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 282 条；从当前候选池保留的 282 条中选取 15 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 282,
@@ -5922,9 +5922,9 @@
    },
    {
     "id": "ce8eddf55639",
-    "title": "Economic Evaluation of Screening for Emotional and Cognitive Problems After Stroke: A Multicenter, Cluster-Randomized Controlled Trial.",
+    "title": "卒中后情绪与认知问题筛查的经济学评价：一项多中心整群随机对照试验",
     "original_title": "Economic Evaluation of Screening for Emotional and Cognitive Problems After Stroke: A Multicenter, Cluster-Randomized Controlled Trial.",
-    "summary": "已收录一篇随机对照试验，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该研究为荷兰社会视角下的试验内卫生经济学评价，纳入12家医院、531例未接受住院或门诊康复的缺血性卒中患者，整群随机分为ECO-stroke筛查与照护干预组或常规照护组，随访至1年。可见结果显示干预组QALY增量更高（均差0.046，95%CI 0.017-0.074）。摘要被截断，未显示费用差异、ICER/ICUR数值及敏感性分析结论，故成本效果方向无法判定。",
     "url": "https://europepmc.org/article/MED/43250227",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce8eddf55639",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce8eddf55639.html",
@@ -5933,15 +5933,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 61.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "ce7b34e3773b",
-    "title": "Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial.",
+    "title": "经颅直流电刺激对焦虑症状及神经生理标志物的影响：一项随机对照试验",
     "original_title": "Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial.",
-    "summary": "已收录一篇随机对照试验，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "双盲安慰剂对照试验纳入60例GAD-7≥10的成人广泛性焦虑症状者，随机接受4周20次（2mA、20分钟、F3-F4）主动或假tDCS，其中18次为家庭远程监督下自施。主要终点GAD-7在两组均随时间显著下降（p=0.001），但无时间×组别交互，主动tDCS不优于假刺激；SDNN等部分生理/脑电指标出现显著交互但方向不一。",
     "url": "https://europepmc.org/article/MED/43251962",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7b34e3773b",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7b34e3773b.html",
@@ -5950,15 +5950,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 37.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce50dd5ecde7",
-    "title": "Migration patterns of cemented femoral stems in hip replacement: a systematic review and meta-analysis of clinical radiostereometric analysis cohort studies.",
+    "title": "全髋置换骨水泥股骨柄移位模式：临床放射立体测量分析队列研究的系统评价与Meta分析",
     "original_title": "Migration patterns of cemented femoral stems in hip replacement: a systematic review and meta-analysis of clinical radiostereometric analysis cohort studies.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "系统检索4个数据库后纳入47项研究（72个队列、2118枚骨水泥柄），汇总6周至10年的下沉与后倾数据。2年时复合梁型柄平均下沉0.19mm、后倾0.56°，锥滑型柄下沉1.10mm、后倾1.15°；复合梁型1年后趋于稳定，锥滑型未见稳定，表面置换髋移位几乎可忽略。",
     "url": "https://europepmc.org/article/MED/43253025",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce50dd5ecde7",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce50dd5ecde7.html",
@@ -5967,15 +5967,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 81.5,
+    "score_label": "高证据价值",
     "tags": []
    },
    {
     "id": "ce26378aa998",
-    "title": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence.",
+    "title": "足踝手术中的清醒局部麻醉无止血带（WALANT）：当前证据的系统评价",
     "original_title": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "系统检索三个数据库后纳入12项研究（4项随机试验、8项观察性研究、540例成人患者）。WALANT与术中疼痛低、术后疼痛与非WALANT麻醉相当、焦虑低及围术期效率提高相关，未报告WALANT相关严重并发症，但罕见不良事件不能排除。作者认为对严格选择的患者和特定术式可能可行，需更大样本对照试验。",
     "url": "https://europepmc.org/article/MED/43251093",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce26378aa998",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce26378aa998.html",
@@ -5984,8 +5984,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 59.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
