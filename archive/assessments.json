@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-29T23:30:24Z",
+"updated_at": "2026-12-30T00:00:37Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -62176,6 +62176,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-29T23:30:24Z"
+}
+},
+"ceb6fed6c0d0": {
+"hash": "47bb628e6f092440",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "报告称新泽西州器官移植组织做法使患者处于风险",
+"summary_zh": "该条目为NPR健康新闻，转述一份国会报告称新泽西州一家器官获取组织及纽约一家医院存在不道德行为，并可能使患者处于风险。材料未提供研究方法、样本、具体事件、患者结局或可核验数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有新闻报道对国会报告的概括性转述，未提供报告全文、具体指控、数据或建议，结果与推荐不明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "虽标注为research，但实际是媒体报道的二手信息，无原始研究设计、样本、结局数据或同行评议全文，不能作为临床疗效或安全性证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该信息涉及器官获取机构伦理与监管问题，未提供相对于现有标准治疗的比较性临床数据，不构成新增循证医学证据。",
+"key_points": [
+"国会报告据称指控新泽西州器官获取组织及纽约一家医院存在不道德行为。",
+"材料未报告患者结局、事件规模、研究方法或可核验数据。",
+"该条目属于新闻报道/二手转述，不应据此推断临床疗效或安全性结论。"
+],
+"limitations": [
+"仅有新闻摘要，未提供国会报告全文或具体证据。",
+"未说明研究设计、样本、数据来源及统计方法，无法评估方法学质量。",
+"不能把该报道等同于监管批准、召回或同行评议临床研究。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究方法、数据来源、样本量或统计方法；实为新闻报道。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "仅有国会报告指控的二手转述，无原始数据或同行评议全文，证据确定性很低。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告患者结局、风险大小或可操作的临床建议，临床影响无法量化。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "不构成相对于现有标准治疗的临床疗效或安全性比较证据，仅提示监管或伦理审查线索。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明涉及人群、机构范围及时间，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预措施与获益/风险数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T00:00:37Z"
 }
 }
 }

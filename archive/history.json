@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T23:30:15Z",
+ "updated_at": "2026-12-30T00:00:22Z",
  "items": {
   "ce7026e7bcc8": {
    "title": "CCAPP unveils compliance system saving treatment providers $11,500 annually",
@@ -32,6 +32,22 @@
    "url": "https://www.prnewswire.com/news-releases/kettering-health-reaches-new-agreement-with-anthem-ensuring-patients-can-maintain-in-network-access-to-care-302976113.html",
    "evidence_value_score": 8,
    "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
+  "ceb6fed6c0d0": {
+   "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+   "title_zh": "报告称新泽西州器官移植组织做法使患者处于风险",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-29T22:08:49Z",
+   "first_seen_at": "2026-12-30T00:00:22Z",
+   "organization": "NPR",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "ce415bb01dbc": {
@@ -20486,7 +20502,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "gastroenterology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",

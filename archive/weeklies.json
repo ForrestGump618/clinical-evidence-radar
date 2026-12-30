@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-29T23:30:15Z",
+ "updated_at": "2026-12-30T00:00:22Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-29T23:30:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 264 条；从当前候选池保留的 264 条中选取 14 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T00:00:22Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 265 条；从当前候选池保留的 265 条中选取 14 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 264,
-    "total_items": 1357,
+    "new_items": 265,
+    "total_items": 1358,
     "selected_items": 14,
     "groups": 4,
     "events": 0,
@@ -1140,6 +1140,7 @@
    "ceb4ed015e2e",
    "ceb55fdc3872",
    "ceb61852c349",
+   "ceb6fed6c0d0",
    "ceb7637c97c2",
    "ceb886cc8494",
    "ceb903b73c88",
@@ -5712,6 +5713,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceb6fed6c0d0",
+    "title": "报告称新泽西州器官移植组织做法使患者处于风险",
+    "original_title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+    "summary": "该条目为NPR健康新闻，转述一份国会报告称新泽西州一家器官获取组织及纽约一家医院存在不道德行为，并可能使患者处于风险。材料未提供研究方法、样本、具体事件、患者结局或可核验数据。",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb6fed6c0d0",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb6fed6c0d0.html",
+    "source_name": "NPR Topics: Health",
+    "venue": "NPR Topics: Health",
+    "published_at": "2026-12-29T22:08:49Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 1.5,
     "score_label": "信息不足",
     "tags": []
    }
