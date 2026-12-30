@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T22:20:18Z",
+ "updated_at": "2026-12-30T22:40:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T22:20:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 305 条；从当前候选池保留的 305 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T22:40:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 306 条；从当前候选池保留的 306 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 305,
-    "total_items": 1398,
+    "new_items": 306,
+    "total_items": 1399,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1214,6 +1214,7 @@
    "ceba738cc747",
    "ceba7dcdef83",
    "cebacafc8c83",
+   "cebaf0d7e84c",
    "cebb009797c8",
    "cebdb83d126c",
    "cebe122dd91f",
@@ -6483,6 +6484,23 @@
     "published_at": "2026-12-30T22:15:00Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cebaf0d7e84c",
+    "title": "AI 智能体如何改变医疗：Dhruv Parthasarathy（Commure）访谈",
+    "original_title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+    "summary": "这是一篇技术与研究博客的访谈类内容，Commure 联合创始人介绍其 AI 智能体已代为撰写并发出 70% 的医保申诉，并称首轮理赔被拒比例达 15%–20%，部分保险公司合同禁止自动呼叫。对话还涉及与 Epic 生态的竞争、AI 医疗文书（AI scribe）创业、企业孵化医院系统等产业话题。全文为企业家个人观点与经验描述，无研究设计、终点指标或可核查原始数据。",
+    "url": "https://latent.space/p/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebaf0d7e84c",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebaf0d7e84c.html",
+    "source_name": "Latent Space",
+    "venue": "技术与研究博客",
+    "published_at": "2026-12-30T22:38:12Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
     "score": 0.0,
     "score_label": "信息不足",
     "tags": []

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T22:20:30Z",
+"updated_at": "2026-12-30T22:40:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -64431,6 +64431,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T22:20:30Z"
+}
+},
+"cebaf0d7e84c": {
+"hash": "531d3ccae9fbbece",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI 智能体如何改变医疗：Dhruv Parthasarathy（Commure）访谈",
+"summary_zh": "这是一篇技术与研究博客的访谈类内容，Commure 联合创始人介绍其 AI 智能体已代为撰写并发出 70% 的医保申诉，并称首轮理赔被拒比例达 15%–20%，部分保险公司合同禁止自动呼叫。对话还涉及与 Epic 生态的竞争、AI 医疗文书（AI scribe）创业、企业孵化医院系统等产业话题。全文为企业家个人观点与经验描述，无研究设计、终点指标或可核查原始数据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "内容是企业高管访谈与观点陈述，不含研究设计、样本量、对照或预设终点；文中“70% 申诉由 AI 撰写”“首轮拒付 15–20%”等数字未注明数据来源、统计口径或核查方法，属于单一供应商自述，无法判断结论指向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "该条目是产业博客访谈，无原始临床或卫生服务研究数据，无法进行偏倚评价或效应估计；其价值仅在于提示医保理赔自动化这一行业议题，不构成可引用的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为企业家经验与行业观察，未提出新试验、新队列或新系统评价；其中的效率与拒付比例数字无法溯源，相对于既有医疗行政与收入周期管理证据未构成增量证据。",
+"key_points": [
+"Commure 声称 AI 智能体已承担约 70% 的医保申诉撰写与发送，并出现“智能体对接智能体”的客服场景",
+"访谈称即便运营良好的机构首轮理赔被拒仍达 15%–20%，且部分保险公司合同明文禁止自动呼叫",
+"访谈还谈到与 Epic 的平台竞争、AI 医疗文书创业及“前置部署工程”等产业观点；均为单方经验之谈"
+],
+"limitations": [
+"属二手产业评论/访谈，无同行评议，无研究设计、样本量或效应估计",
+"关键比例数据由企业方自述，未提供来源、口径或独立验证，存在选择性报告风险",
+"语境为美国医保理赔与支付方合同，对中国及其他支付体系的外推性未知，且不涉及临床疗效或患者结局"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无研究设计、抽样、对照或统计分析可供方法学评价，故无法评分。"
+},
+"certainty_of_evidence": {
+"score": 10.0,
+"reason": "证据形态为单方访谈自述，关键数字无可核查出处，证据确定性极低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "涉及的是理赔自动化与行政流程效率，未报告任何临床结局、安全性或患者层面获益指标。"
+},
+"incremental_value": {
+"score": 8.0,
+"reason": "未提供新试验或系统评价数据，仅重复行业已有讨论，相对既有证据增量有限。"
+},
+"applicability": {
+"score": 18.0,
+"reason": "绑定美国商业保险理赔与支付方合同条款，其他支付体系与临床场景的可迁移性不明。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告错误率、申诉质量、合规或患者风险数据，部分保险公司禁止自动呼叫的潜在合同风险也无量化信息，无法评估获益风险平衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T22:40:33Z"
 }
 }
 }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T22:20:18Z",
+ "updated_at": "2026-12-30T22:40:17Z",
  "items": {
+  "cebaf0d7e84c": {
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "title_zh": "AI 智能体如何改变医疗：Dhruv Parthasarathy（Commure）访谈",
+   "item_type": "commentary",
+   "specialty_id": "general",
+   "published_at": "2026-12-30T22:38:12Z",
+   "first_seen_at": "2026-12-30T22:40:17Z",
+   "organization": "Latent Space",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://latent.space/p/how_ai_agents_are_transforming_healthcare_dhruv_parthasarathy_commure/",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ceafd8b222b3": {
    "title": "Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib (ELVN-001) in Patients with Previously Treated Chronic Myeloid Leukemia",
    "title_zh": "Enliven Therapeutics宣布Relcobatinib（ELVN-001）治疗既往接受过治疗的慢性髓性白血病患者的关键III期ENABLE-2试验已完成首例给药",
