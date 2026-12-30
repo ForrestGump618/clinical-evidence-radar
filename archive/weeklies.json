@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T12:50:25Z",
+ "updated_at": "2026-12-30T13:00:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T12:50:25Z",
+   "generated_at": "2026-12-30T13:00:21Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 294 条；从当前候选池保留的 294 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 294,
@@ -23,7 +23,7 @@
     "groups": 4,
     "events": 0,
     "sources_total": 118,
-    "sources_ok": 109
+    "sources_ok": 110
    },
    "sections": [
     {
@@ -110,7 +110,7 @@
        "url": "https://pubmed.ncbi.nlm.nih.gov/43255278/",
        "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce24ad7160a5",
        "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce24ad7160a5.html",
-       "source_name": "PubMed · 权威机构指南",
+       "source_name": "PubMed · 最新临床指南",
        "venue": "The American journal of gastroenterology",
        "published_at": "2026-12-30T00:00:00Z",
        "group": "临床指南与共识",
@@ -6161,7 +6161,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43255278/",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce24ad7160a5",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce24ad7160a5.html",
-    "source_name": "PubMed · 权威机构指南",
+    "source_name": "PubMed · 最新临床指南",
     "venue": "The American journal of gastroenterology",
     "published_at": "2026-12-30T00:00:00Z",
     "group": "临床指南与共识",
