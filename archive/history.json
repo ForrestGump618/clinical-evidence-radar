@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T21:30:18Z",
+ "updated_at": "2026-12-30T22:00:18Z",
  "items": {
+  "ceabae82ad45": {
+   "title": "MemorialCare Medical Foundation Nationally Recognized for High-Quality Blood Pressure and Diabetes Care",
+   "title_zh": "MemorialCare Medical Foundation 因高血压与糖尿病高质量诊疗获全国性表彰",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-30T21:48:00Z",
+   "first_seen_at": "2026-12-30T22:00:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/memorialcare-medical-foundation-nationally-recognized-for-high-quality-blood-pressure-and-diabetes-care-302976644.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce9a8ecadea7": {
    "title": "JANUARY IS GLAUCOMA AWARENESS MONTH - HERE'S A NEW YEAR'S RESOLUTION THAT COULD SAVE YOUR SIGHT",
    "title_zh": "一月为青光眼宣传月——一项可能挽救视力的新年决议",

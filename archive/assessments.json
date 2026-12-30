@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T19:20:49Z",
+"updated_at": "2026-12-30T22:00:30Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -64321,6 +64321,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T19:20:49Z"
+}
+},
+"ceabae82ad45": {
+"hash": "b33640a235b86cb8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "MemorialCare Medical Foundation 因高血压与糖尿病高质量诊疗获全国性表彰",
+"summary_zh": "该条目为 PR Newswire 发布的产业/机构新闻稿，仅报道 MemorialCare Medical Foundation 在高血压和糖尿病诊疗质量方面获得全国性认可，摘要仅为通讯社名称，未提供任何研究设计、样本量、临床结局或质量指标数据。此类表彰属机构宣传信息，不构成对降压或降糖治疗方案疗效与安全性的证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有标题与\"PRNewswire\"字样，无具体认可机构、评价指标、达标率或患者结局数据，无法判断其所述质量表现的具体内容与含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该条目为新闻稿/机构表彰公告，不含原始研究数据、对照比较或可核查的临床结局，不能作为循证医学证据使用，证据价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "机构获得质量认可并不提供新的治疗或管理方案证据，也未与既有标准治疗或既往证据进行比较，不构成新增循证医学证据。",
+"key_points": [
+"PR Newswire 发布的机构表彰类新闻稿，主题为高血压与糖尿病诊疗质量获全国认可",
+"摘要信息极少，未报告具体评价标准、质量指标数值或患者临床结局",
+"属二手宣传线索，不可作为疗效、安全性或指南推荐的依据"
+],
+"limitations": [
+"仅有标题与通讯社名称，缺少任何可核查的数据与方法学细节",
+"机构表彰/认可标准（如质量认证项目）与临床疗效证据属不同范畴，不能相互替代",
+"新闻稿可能含机构自述信息，未见于同行评议全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供任何研究设计、数据采集方法或评价标准，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无具体结果数据，无法判断证据确定性"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告患者结局或诊疗流程改变，无法评估对临床实践的影响"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅为机构获奖/表彰公告，相较既有降压降糖诊疗证据无任何增量信息"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群、机构规模或患者特征，无法判断可推广性"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预措施与安全性数据，无法进行获益-风险评估"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T22:00:30Z"
 }
 }
 }
