@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T12:00:22Z",
+ "updated_at": "2026-12-30T12:10:21Z",
  "items": {
+  "cedc280611e1": {
+   "title": "StimCardio Announces First Patient Enrollment in NeuroPulse Pivotal Study for Atrial Fibrillation",
+   "title_zh": "StimCardio宣布NeuroPulse房颤关键性研究完成首例患者入组",
+   "item_type": "drug_news",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-30T12:03:00Z",
+   "first_seen_at": "2026-12-30T12:10:21Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/stimcardio-announces-first-patient-enrollment-in-neuropulse-pivotal-study-for-atrial-fibrillation-302976211.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce1863d46751": {
    "title": "Mibro Introduces Ciora, an Ultra-Slim Smartwatch Blending Everyday Style, Wellness and Safety for Women",
    "title_zh": "Mibro发布Ciora超薄智能手表，主打日常风格、健康与女性安全功能",

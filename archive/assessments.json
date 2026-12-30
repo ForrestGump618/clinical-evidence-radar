@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T10:50:56Z",
+"updated_at": "2026-12-30T12:10:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -63441,6 +63441,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T10:50:56Z"
+}
+},
+"cedc280611e1": {
+"hash": "d39843beb8339707",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "StimCardio宣布NeuroPulse房颤关键性研究完成首例患者入组",
+"summary_zh": "StimCardio通过PR Newswire发布企业公告，称其NeuroPulse用于心房颤动的关键性（pivotal）研究已完成首例患者入组。公告未披露研究设计细节、样本量、主要终点或任何疗效与安全性结果，也未提供监管批准或指南相关信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有企业公告口径的“首例入组”信息，属于研究启动/进度声明；缺少设计、终点、样本量和结果，无法形成任何结果或推荐层面的结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "新闻稿且无任何原始数据，研究尚未产出结果，不构成可评估的循证证据；仅可作为在研管线线索。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "首例入组公告不提供疗效或安全性数据，相对于现有房颤标准治疗证据没有新增任何循证证据。",
+"key_points": [
+"企业公告：NeuroPulse房颤关键性研究首例患者入组",
+"未披露研究设计、样本量、主要终点或结果",
+"无监管批准、指南推荐或疗效安全性数据"
+],
+"limitations": [
+"仅为药企新闻稿（二手线索），非同行评议原始报告",
+"无任何结果数据，研究处于早期入组阶段",
+"未说明对照设置、终点定义与随访时长，无法评估临床价值"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "公告未提供研究设计、盲法、对照、样本量等任何方法学信息，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "研究尚未产出结果，对当前房颤临床实践无已知影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无数据可比对既往标准治疗证据，增量价值未知。"
+},
+"applicability": {
+"score": null,
+"reason": "未披露入组人群、入选排除标准与中心分布，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或有效性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T12:10:34Z"
 }
 }
 }

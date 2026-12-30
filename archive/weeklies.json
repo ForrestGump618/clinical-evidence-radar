@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T12:00:22Z",
+ "updated_at": "2026-12-30T12:10:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T12:00:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 287 条；从当前候选池保留的 287 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T12:10:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 288 条；从当前候选池保留的 288 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 287,
-    "total_items": 1380,
+    "new_items": 288,
+    "total_items": 1381,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1239,6 +1239,7 @@
    "ced96661490c",
    "cedaaf589008",
    "cedbfd7fd905",
+   "cedc280611e1",
    "cedd01ecb61f",
    "cee00d75daa5",
    "cee0188e5346",
@@ -6161,6 +6162,23 @@
     "type": "guideline",
     "score": 88.5,
     "score_label": "高证据价值",
+    "tags": []
+   },
+   {
+    "id": "cedc280611e1",
+    "title": "StimCardio宣布NeuroPulse房颤关键性研究完成首例患者入组",
+    "original_title": "StimCardio Announces First Patient Enrollment in NeuroPulse Pivotal Study for Atrial Fibrillation",
+    "summary": "StimCardio通过PR Newswire发布企业公告，称其NeuroPulse用于心房颤动的关键性（pivotal）研究已完成首例患者入组。公告未披露研究设计细节、样本量、主要终点或任何疗效与安全性结果，也未提供监管批准或指南相关信息。",
+    "url": "https://www.prnewswire.com/news-releases/stimcardio-announces-first-patient-enrollment-in-neuropulse-pivotal-study-for-atrial-fibrillation-302976211.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedc280611e1",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedc280611e1.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T12:03:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
