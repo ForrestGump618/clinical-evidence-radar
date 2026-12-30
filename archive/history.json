@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T00:10:17Z",
+ "updated_at": "2026-12-30T01:00:16Z",
  "items": {
+  "cecd12a5d833": {
+   "title": "United Breast Cancer Foundation upgrades holiday presence with 3-screen Times Square display",
+   "title_zh": "United Breast Cancer Foundation 在时代广场三屏展示中升级节日宣传",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-30T00:50:00Z",
+   "first_seen_at": "2026-12-30T01:00:16Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/united-breast-cancer-foundation-upgrades-holiday-presence-with-3-screen-times-square-display-302976110.html",
+   "evidence_value_score": 4,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ceb903509595": {
    "title": "Lynk Pharmaceuticals Announces First Patient Dosed in Phase II Clinical Trial of LNK01004 Ointment for Chronic Hand Eczema",
    "title_zh": "凌科药业宣布LNK01004软膏治疗慢性手部湿疹II期临床试验完成首例患者给药",
@@ -19936,6 +19952,22 @@
    "url": "https://europepmc.org/article/MED/43040061",
    "evidence_value_score": 50,
    "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce47b6d0bafb": {
+   "title": "Navigating improvement activities in the diagnostic radiology MIPS value pathway: Practical guidance for radiology practices.",
+   "title_zh": "诊断放射学 MIPS 价值路径中的改善活动（IA）：面向放射科实践的实用指南",
+   "item_type": "guideline",
+   "specialty_id": "general",
+   "published_at": "2026-11-14T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:00:16Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43052169",
+   "doi": "10.1067/j.cpradiol.2026.11.010",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43052169/",
+   "evidence_value_score": 38,
+   "clarity_level": "clear",
    "adds_new_evidence": "no"
   },
   "ceb64fa8f843": {

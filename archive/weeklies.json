@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T00:10:17Z",
+ "updated_at": "2026-12-30T01:00:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T00:10:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 266 条；从当前候选池保留的 266 条中选取 14 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T01:00:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 268 条；从当前候选池保留的 268 条中选取 15 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 266,
-    "total_items": 1359,
-    "selected_items": 14,
+    "new_items": 268,
+    "total_items": 1361,
+    "selected_items": 15,
     "groups": 4,
     "events": 0,
     "sources_total": 118,
@@ -117,6 +117,23 @@
        "type": "guideline",
        "score": 86.5,
        "score_label": "高证据价值",
+       "tags": []
+      },
+      {
+       "id": "ce47b6d0bafb",
+       "title": "诊断放射学 MIPS 价值路径中的改善活动（IA）：面向放射科实践的实用指南",
+       "original_title": "Navigating improvement activities in the diagnostic radiology MIPS value pathway: Practical guidance for radiology practices.",
+       "summary": "该文由专家梳理 CMS 指南及诊断放射学 MIPS 价值路径（DR MVP）要求，指出许多经 CMS 批准的改善活动（IA）原为面向患者的专科设计，不易直接适用于诊断放射学。作者建议将同行学习、临床决策支持、结构化报告、剂量优化、质量协作、注册登记和沟通项目等现有放射科举措与 MVP 要求对齐，并强调活动选择、流程嵌入和便于审计的记录保存。这是一份质量报告与合规实施层面的实践指导，并非患者结局研究，也未提供疗效或比较性数据。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43052169/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce47b6d0bafb",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce47b6d0bafb.html",
+       "source_name": "PubMed · 最新临床指南",
+       "venue": "Current problems in diagnostic radiology",
+       "published_at": "2026-11-14T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 33.5,
+       "score_label": "有限证据价值",
        "tags": []
       },
       {
@@ -1046,6 +1063,7 @@
    "ce452484feb6",
    "ce459a6a867e",
    "ce4766b7e5c6",
+   "ce47b6d0bafb",
    "ce47ed1ba7d8",
    "ce49f8b0ca9c",
    "ce49fe8d915b",
@@ -1168,6 +1186,7 @@
    "cecad49b12cd",
    "cecb1f716b94",
    "cecc38474892",
+   "cecd12a5d833",
    "cecd4e6d732f",
    "cece2a644c78",
    "cece79235880",
@@ -5749,6 +5768,40 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cecd12a5d833",
+    "title": "United Breast Cancer Foundation 在时代广场三屏展示中升级节日宣传",
+    "original_title": "United Breast Cancer Foundation upgrades holiday presence with 3-screen Times Square display",
+    "summary": "这是 PR Newswire 发布的公关稿，内容为 United Breast Cancer Foundation 在时代广场投放三块屏幕的节日宣传展示。稿件不含任何研究设计、样本、临床结局或监管批准信息，属于慈善/企业宣传类二手资讯。",
+    "url": "https://www.prnewswire.com/news-releases/united-breast-cancer-foundation-upgrades-holiday-presence-with-3-screen-times-square-display-302976110.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cecd12a5d833",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cecd12a5d833.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T00:50:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce47b6d0bafb",
+    "title": "诊断放射学 MIPS 价值路径中的改善活动（IA）：面向放射科实践的实用指南",
+    "original_title": "Navigating improvement activities in the diagnostic radiology MIPS value pathway: Practical guidance for radiology practices.",
+    "summary": "该文由专家梳理 CMS 指南及诊断放射学 MIPS 价值路径（DR MVP）要求，指出许多经 CMS 批准的改善活动（IA）原为面向患者的专科设计，不易直接适用于诊断放射学。作者建议将同行学习、临床决策支持、结构化报告、剂量优化、质量协作、注册登记和沟通项目等现有放射科举措与 MVP 要求对齐，并强调活动选择、流程嵌入和便于审计的记录保存。这是一份质量报告与合规实施层面的实践指导，并非患者结局研究，也未提供疗效或比较性数据。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43052169/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce47b6d0bafb",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce47b6d0bafb.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "Current problems in diagnostic radiology",
+    "published_at": "2026-11-14T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 33.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

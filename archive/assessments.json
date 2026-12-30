@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T00:10:28Z",
+"updated_at": "2026-12-30T01:00:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -62286,6 +62286,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T00:10:28Z"
+}
+},
+"ce47b6d0bafb": {
+"hash": "2554319965cccdf3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "诊断放射学 MIPS 价值路径中的改善活动（IA）：面向放射科实践的实用指南",
+"summary_zh": "该文由专家梳理 CMS 指南及诊断放射学 MIPS 价值路径（DR MVP）要求，指出许多经 CMS 批准的改善活动（IA）原为面向患者的专科设计，不易直接适用于诊断放射学。作者建议将同行学习、临床决策支持、结构化报告、剂量优化、质量协作、注册登记和沟通项目等现有放射科举措与 MVP 要求对齐，并强调活动选择、流程嵌入和便于审计的记录保存。这是一份质量报告与合规实施层面的实践指导，并非患者结局研究，也未提供疗效或比较性数据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "文中推荐方向明确（活动筛选、纳入现有工作流程、保存审计文档），但针对的是 MIPS 报告与质量项目管理流程，不是临床治疗决策推荐。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "证据基础是专家对 CMS 规则与放射学资源的叙述性梳理，无样本、无对照、无结局数据，属行政/质量改进实施指导，对临床实践的循证价值有限，仅对质量报告合规操作有参考意义。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文没有提供新的患者结局或比较性研究数据，只是对既有 CMS 质量框架和放射科质量项目的整合与操作建议，不构成相对于既有标准治疗或质量管理证据的新增循证证据。",
+"key_points": [
+"CMS 批准的许多改善活动面向直接患者诊疗专科，映射到诊断放射学存在不匹配",
+"可将同行学习、CDS、结构化报告、剂量优化、质量协作、登记参与等现有举措与 DR MVP 要求对应",
+"成功参与的关键是活动选择、流程整合与可审计的文档保存"
+],
+"limitations": [
+"专家叙述性意见，未描述系统检索、评分或共识形成方法",
+"无任何患者结局、成本或报告负担的实证数据",
+"适用性限于美国 CMS MIPS/DR MVP 支付与报告体系，不直接外推其他医疗体系"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 28.0,
+"reason": "仅描述专家审阅 CMS 指南和放射学资源，未说明系统检索、证据分级或共识流程。"
+},
+"certainty_of_evidence": {
+"score": 32.0,
+"reason": "结论为基于政策文件的叙述性建议，无量化数据支持其实际效果。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "聚焦质量报告与合规管理，未评估对患者诊断或治疗结局的影响。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为既有 CMS 政策和质量项目的整合性操作说明，非新增研究证据。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "对参与美国 DR MVP 的放射科实践可直接参考，但局限于特定支付与报告体系。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "预期获益为提高报告效率与质量项目对齐，风险主要是实施与文档负担，文中无量化数据评估获益-风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:00:31Z"
+}
+},
+"cecd12a5d833": {
+"hash": "4bcd9b2e736924a3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "United Breast Cancer Foundation 在时代广场三屏展示中升级节日宣传",
+"summary_zh": "这是 PR Newswire 发布的公关稿，内容为 United Breast Cancer Foundation 在时代广场投放三块屏幕的节日宣传展示。稿件不含任何研究设计、样本、临床结局或监管批准信息，属于慈善/企业宣传类二手资讯。",
+"clarity_level": "pending",
+"clarity_reason_zh": "条目仅为宣传稿标题与发布信息，无可评估的临床结果或推荐，无法判断其结果与推荐是否明确。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 4,
+"evidence_value_reason_zh": "属公关/慈善宣传稿，无研究数据、无临床或监管实质内容，不能作为任何循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未涉及任何试验、登记结果或监管批准内容，不构成相对于既有证据的新增循证证据。",
+"key_points": [
+"内容为慈善基金会的时代广场节日宣传展示",
+"无研究设计、样本量、临床结局或监管审批信息",
+"属企业/机构公关资讯，非原始数据或同行评议文献"
+],
+"limitations": [
+"无任何临床或研究方法学信息可供评估",
+"新闻稿属二手线索，不能作为疗效或适应证依据",
+"与诊断、治疗或筛查决策无直接关联"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学内容，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "内容与临床实践无关联，无法评估影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无科研或监管信息，无法评估相较现有证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未涉及具体人群或临床场景，无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何干预、获益或风险信息，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:00:31Z"
 }
 }
 }
