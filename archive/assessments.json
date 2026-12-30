@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T15:20:32Z",
+"updated_at": "2026-12-30T15:50:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -64046,6 +64046,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T15:20:32Z"
+}
+},
+"ce474e7cbd93": {
+"hash": "91981d965a0b6dea",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Marler Clark 提交两份公民请愿书，要求 FDA 对生乳奶酪和生豆芽加注警示声明",
+"summary_zh": "这是一则产业/法律新闻（PR Newswire 稿），报道律师事务所 Marler Clark 向 FDA 提交两份公民请愿书，要求对生乳奶酪和生豆芽强制加注健康警示声明。材料中除标题与通讯社来源标注外无任何研究设计、样本或结果数据，仅反映请愿行为本身，未包含 FDA 的受理、审评意见或批准信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅知晓“已提交请愿书”这一行为；FDA 是否受理、是否采纳、是否形成监管要求均未披露，结果状态待定，无法给出明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属法律/政策请愿类新闻稿，非研究性证据，无研究方法、人群数据或结局指标；摘要字段仅有通讯社标记，信息量极低，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "公民请愿是监管倡导行为，不产生新的临床或流行病学数据；相对于生乳制品与生豆芽食品安全的既有证据，未新增循证证据。",
+"key_points": [
+"内容为向 FDA 提交的两份公民请愿书，要求对生乳奶酪和生豆芽加警示声明。",
+"属产业/法律新闻稿，无研究设计、样本量或结果数据。",
+"未涉及 FDA 审评意见、批准或召回等监管决定，不能据此推论干预效果或与现有措施的优劣。"
+],
+"limitations": [
+"仅有标题与通讯社来源，摘要实质内容缺失，无法核实请愿书的具体诉求与科学依据。",
+"新闻稿属二手线索，未经同行评议，不代表监管机构立场。",
+"缺少可比较的结局数据，无法评估警示声明对食源性疾病负担的实际影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，不存在研究设计、对照或统计方法可供评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据或结局报告，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "若警示声明最终实施，理论上可能影响消费者选择与食源性感染暴露，但材料未提供任何效应量或人群数据支持。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "仅为监管请愿线索，相较既有生乳制品/生豆芽食品安全证据无新增信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定目标人群、地区监管适用范围或实施细节，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据，无法进行获益-风险权衡。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T15:50:29Z"
 }
 }
 }

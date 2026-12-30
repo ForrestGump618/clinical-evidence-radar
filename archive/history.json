@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T15:40:18Z",
+ "updated_at": "2026-12-30T15:50:17Z",
  "items": {
+  "ce474e7cbd93": {
+   "title": "Marler Clark Files Two Citizen Petitions Asking FDA to Require Warning Statements on Raw Milk Cheese and Raw Sprouts",
+   "title_zh": "Marler Clark 提交两份公民请愿书，要求 FDA 对生乳奶酪和生豆芽加注警示声明",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-30T15:45:00Z",
+   "first_seen_at": "2026-12-30T15:50:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/marler-clark-files-two-citizen-petitions-asking-fda-to-require-warning-statements-on-raw-milk-cheese-and-raw-sprouts-302976171.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce265b6349e7": {
    "title": "SAY HELLO TO DRILL-FREE, NEEDLE-FREE DENTISTRY: MEET THE FOUNDERS AND DENTISTS BEHIND vVARDIS",
    "title_zh": "认识 vVARDIS 背后的创始人与牙医：无钻、无针牙科",
