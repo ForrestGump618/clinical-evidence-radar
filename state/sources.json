@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-30T16:50:19Z",
+"updated_at": "2026-12-30T17:00:19Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -11,11 +11,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 381,
-"last_attempt_at": "2026-12-30T16:50:19Z",
+"duration_ms": 472,
+"last_attempt_at": "2026-12-30T17:00:19Z",
 "count": 18,
 "retained": 93,
-"last_success_at": "2026-12-30T16:50:19Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -27,11 +27,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 311,
-"last_attempt_at": "2026-12-30T16:50:19Z",
+"duration_ms": 233,
+"last_attempt_at": "2026-12-30T17:00:19Z",
 "count": 10,
 "retained": 60,
-"last_success_at": "2026-12-30T16:50:19Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -39,14 +39,15 @@
 "kind": "guideline_index",
 "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
 "method": "PubMed E-utilities：近 120 天 guideline / practice guideline / consensus 文献",
-"status": "error",
-"fetched": 0,
-"error": "RetryError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/efetch.fcgi (Caused by ResponseError('too many 500 error responses'))",
-"duration_ms": 4098,
-"last_attempt_at": "2026-12-30T16:50:19Z",
-"count": 0,
+"status": "ok",
+"fallback": "",
+"fetched": 18,
+"error": "",
+"duration_ms": 3245,
+"last_attempt_at": "2026-12-30T17:00:19Z",
+"count": 18,
 "retained": 39,
-"last_success_at": "2026-12-30T16:38:56Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -54,14 +55,15 @@
 "kind": "guideline_index",
 "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
 "method": "PubMed E-utilities：WHO、NICE、USPSTF、CDC、ASCO、ESMO、ACC/AHA、ESC、KDIGO、IDSA 等机构近 150 天指南/共识",
-"status": "error",
-"fetched": 0,
-"error": "RetryError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/efetch.fcgi (Caused by ResponseError('too many 500 error responses'))",
-"duration_ms": 4334,
-"last_attempt_at": "2026-12-30T16:50:19Z",
-"count": 0,
+"status": "ok",
+"fallback": "",
+"fetched": 18,
+"error": "",
+"duration_ms": 3124,
+"last_attempt_at": "2026-12-30T17:00:19Z",
+"count": 18,
 "retained": 34,
-"last_success_at": "2026-12-30T16:38:56Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "ctis_trials",
@@ -73,11 +75,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 1603,
-"last_attempt_at": "2026-12-30T16:50:19Z",
+"duration_ms": 1697,
+"last_attempt_at": "2026-12-30T17:00:19Z",
 "count": 10,
 "retained": 15,
-"last_success_at": "2026-12-30T16:50:19Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "ctgov_china",
@@ -89,11 +91,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 287,
-"last_attempt_at": "2026-12-30T16:50:19Z",
+"duration_ms": 216,
+"last_attempt_at": "2026-12-30T17:00:19Z",
 "count": 10,
 "retained": 48,
-"last_success_at": "2026-12-30T16:50:19Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -101,14 +103,15 @@
 "kind": "guideline_index",
 "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
 "method": "PubMed E-utilities：近 180 天与中国机构/全国指南相关的 guideline、practice guideline、consensus",
-"status": "error",
-"fetched": 0,
-"error": "RetryError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/efetch.fcgi (Caused by ResponseError('too many 500 error responses'))",
-"duration_ms": 4199,
-"last_attempt_at": "2026-12-30T16:50:19Z",
-"count": 0,
+"status": "ok",
+"fallback": "",
+"fetched": 10,
+"error": "",
+"duration_ms": 3076,
+"last_attempt_at": "2026-12-30T17:00:19Z",
+"count": 10,
 "retained": 19,
-"last_success_at": "2026-12-30T16:38:56Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "asco_post_conferences",
@@ -120,11 +123,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 262,
-"last_attempt_at": "2026-12-30T16:50:19Z",
+"duration_ms": 453,
+"last_attempt_at": "2026-12-30T17:00:19Z",
 "count": 24,
 "retained": 29,
-"last_success_at": "2026-12-30T16:50:19Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "pharma_news",
@@ -136,11 +139,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 415,
-"last_attempt_at": "2026-12-30T16:50:19Z",
+"duration_ms": 488,
+"last_attempt_at": "2026-12-30T17:00:19Z",
 "count": 24,
 "retained": 360,
-"last_success_at": "2026-12-30T16:50:19Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "drug_regulators",
@@ -152,11 +155,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 293,
-"last_attempt_at": "2026-12-30T16:50:19Z",
+"duration_ms": 854,
+"last_attempt_at": "2026-12-30T17:00:19Z",
 "count": 8,
 "retained": 10,
-"last_success_at": "2026-12-30T16:50:19Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "tech_blogs",
@@ -168,11 +171,11 @@
 "fallback": "",
 "fetched": 12,
 "error": "",
-"duration_ms": 1414,
-"last_attempt_at": "2026-12-30T16:50:19Z",
+"duration_ms": 3860,
+"last_attempt_at": "2026-12-30T17:00:19Z",
 "count": 12,
 "retained": 15,
-"last_success_at": "2026-12-30T16:50:19Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "wechat_clinical",
@@ -184,11 +187,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 893,
-"last_attempt_at": "2026-12-30T16:50:19Z",
+"duration_ms": 680,
+"last_attempt_at": "2026-12-30T17:00:19Z",
 "count": 10,
 "retained": 27,
-"last_success_at": "2026-12-30T16:50:19Z"
+"last_success_at": "2026-12-30T17:00:19Z"
 },
 {
 "id": "epmc_rct",
