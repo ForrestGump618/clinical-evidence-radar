@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T13:00:21Z",
+ "updated_at": "2026-12-30T13:10:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T13:00:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 294 条；从当前候选池保留的 294 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T13:10:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 295 条；从当前候选池保留的 295 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 294,
-    "total_items": 1387,
+    "new_items": 295,
+    "total_items": 1388,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1247,6 +1247,7 @@
    "cedc280611e1",
    "cedc68698ae2",
    "cedd01ecb61f",
+   "cedf27073011",
    "cee00d75daa5",
    "cee0188e5346",
    "cee127f1cf8c",
@@ -6287,6 +6288,23 @@
     "type": "research",
     "score": 61.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "cedf27073011",
+    "title": "在HelloNation平台，ABA治疗专家Rob Shapiro讲解ABA治疗如何在家培养日常生活技能",
+    "original_title": "In HelloNation, ABA Therapy Expert Rob Shapiro Explains How ABA Therapy Builds Daily Living Skills at Home",
+    "summary": "这是一则PR Newswire发布的产业/媒体资讯，内容为ABA（应用行为分析）治疗专家Rob Shapiro在HelloNation平台的科普讲解，主题为如何在家中通过ABA治疗建立日常生活技能。摘要字段仅有“PRNewswire”，没有提供研究设计、样本量、结局指标或任何定量结果，属于观点性、科普性二手线索，不是原始临床试验或系统评价报告。",
+    "url": "https://www.prnewswire.com/news-releases/in-hellonation-aba-therapy-expert-rob-shapiro-explains-how-aba-therapy-builds-daily-living-skills-at-home-302974399.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedf27073011",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedf27073011.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T13:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

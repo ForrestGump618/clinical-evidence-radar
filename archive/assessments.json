@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T12:51:56Z",
+"updated_at": "2026-12-30T13:11:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -63606,6 +63606,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T12:51:56Z"
+}
+},
+"cedf27073011": {
+"hash": "77fe0c88d2f133ca",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "在HelloNation平台，ABA治疗专家Rob Shapiro讲解ABA治疗如何在家培养日常生活技能",
+"summary_zh": "这是一则PR Newswire发布的产业/媒体资讯，内容为ABA（应用行为分析）治疗专家Rob Shapiro在HelloNation平台的科普讲解，主题为如何在家中通过ABA治疗建立日常生活技能。摘要字段仅有“PRNewswire”，没有提供研究设计、样本量、结局指标或任何定量结果，属于观点性、科普性二手线索，不是原始临床试验或系统评价报告。",
+"clarity_level": "pending",
+"clarity_reason_zh": "输入仅有标题和“PRNewswire”占位摘要，没有可提取的推荐内容、研究结果或具体做法细节，无法判断其所依据的证据和结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "该条目为企业/媒体新闻稿性质的科普解读，没有研究设计、样本、对照或结局数据，不能作为疗效或实践推荐的循证依据；按评分基准落在insufficient(0-24)区间。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为专家观点与科普说明，未呈现任何新试验数据、系统评价或指南更新，因此相对于现有ABA与日常生活技能训练的既有证据不构成新增循证证据。",
+"key_points": [
+"属于PR Newswire的产业/媒体资讯（drug_news），是二手线索而非原始研究。",
+"主题为ABA治疗对家庭日常生活技能的培养，由专家Rob Shapiro在HelloNation平台讲解。",
+"摘要仅有“PRNewswire”占位，无可核实的样本、结局或定量数据。"
+],
+"limitations": [
+"仅有标题与占位摘要，缺少研究设计、样本量、对照组与结局指标，无法评估效应。",
+"新闻稿/科普报道未经同行评议，且可能带有机构或平台推广导向。",
+"未区分专家个人观点、既有指南推荐与原始试验数据，不能作为处方或治疗决策依据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计、对照、盲法或统计方法，仅有科普讲解标题，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果与数据来源，证据等级无法判定。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供任何实践结局或效果量，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "属观点性科普内容，材料中无可与既往证据比较的新数据，增量无法定量评估。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定目标人群、年龄、诊断或家庭实施条件，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告获益或不良事件信息，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T13:11:33Z"
 }
 }
 }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T13:00:21Z",
+ "updated_at": "2026-12-30T13:10:17Z",
  "items": {
+  "cedf27073011": {
+   "title": "In HelloNation, ABA Therapy Expert Rob Shapiro Explains How ABA Therapy Builds Daily Living Skills at Home",
+   "title_zh": "在HelloNation平台，ABA治疗专家Rob Shapiro讲解ABA治疗如何在家培养日常生活技能",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-30T13:00:00Z",
+   "first_seen_at": "2026-12-30T13:10:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/in-hellonation-aba-therapy-expert-rob-shapiro-explains-how-aba-therapy-builds-daily-living-skills-at-home-302974399.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cedc280611e1": {
    "title": "StimCardio Announces First Patient Enrollment in NeuroPulse Pivotal Study for Atrial Fibrillation",
    "title_zh": "StimCardio宣布NeuroPulse房颤关键性研究完成首例患者入组",
