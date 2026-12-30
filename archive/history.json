@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T14:10:20Z",
+ "updated_at": "2026-12-30T15:20:19Z",
  "items": {
+  "ce265b6349e7": {
+   "title": "SAY HELLO TO DRILL-FREE, NEEDLE-FREE DENTISTRY: MEET THE FOUNDERS AND DENTISTS BEHIND vVARDIS",
+   "title_zh": "认识 vVARDIS 背后的创始人与牙医：无钻、无针牙科",
+   "item_type": "drug_news",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-30T15:17:00Z",
+   "first_seen_at": "2026-12-30T15:20:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/say-hello-to-drill-free-needle-free-dentistry-meet-the-founders-and-dentists-behind-vvardis-302975902.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ceca75490e71": {
    "title": "Locus Bio-Energy Reports Widening Oil Production Gains at 18 Months in Delaware Basin Trial",
    "title_zh": "Locus Bio-Energy 称特拉华盆地试验18个月时增产幅度扩大",

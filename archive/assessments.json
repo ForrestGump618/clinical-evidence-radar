@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T14:10:32Z",
+"updated_at": "2026-12-30T15:20:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -63991,6 +63991,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T14:10:32Z"
+}
+},
+"ce265b6349e7": {
+"hash": "2f58bdab06546ed6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "认识 vVARDIS 背后的创始人与牙医：无钻、无针牙科",
+"summary_zh": "这是一篇由 PR Newswire 发布的企业/产品宣传稿，介绍瑞士 vVARDIS 公司及其“无钻、无针”牙科理念与团队，背景部分仅提及龋病是全球最常见的非传染性疾病、约影响 25 亿人。全文未提供任何临床试验设计、样本量、终点或结果数据，也未说明监管批准状态。属于产业资讯/营销线索，不能作为疗效或安全性的循证依据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有宣传性背景与人物介绍，未给出任何可评估的临床结果、推荐意见或监管决定，结果明确性无法判断。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属企业新闻稿/营销内容，无研究设计、无原始数据、无同行评议，不构成可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告任何新增试验或数据，仅为公司与产品理念介绍；相较既有龋病预防与微创治疗证据体系无增量。",
+"key_points": [
+"属 PR Newswire 企业宣传稿，介绍 vVARDIS 团队与“无钻无针”牙科理念",
+"仅引用龋病全球负担背景（约 25 亿人），未提供任何疗效或安全性数据",
+"无监管批准信息、无原始研究引用，仅可作为后续检索线索"
+],
+"limitations": [
+"新闻稿属二手线索，非同行评议研究全文",
+"缺少研究设计、样本量、终点与统计结果",
+"产品声明未经独立验证，不可作为处方或治疗决策依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计或方法，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果与数据，证据确定性无从判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未提供临床终点或实践影响信息。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未报告任何新增数据，增量价值不可评估。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用人群、禁忌或使用条件。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供获益与风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T15:20:32Z"
 }
 }
 }
