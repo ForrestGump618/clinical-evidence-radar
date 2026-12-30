@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T13:40:19Z",
+ "updated_at": "2026-12-30T13:50:20Z",
  "items": {
   "ce2e8f84a624": {
    "title": "Piedmont Orthopedics | OrthoAtlanta Provides On-Site Medical Coverage for 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
@@ -628,7 +628,7 @@
   },
   "cedc68698ae2": {
    "title": "Comparison of immunogenicity and safety of PCV20 vs PCV13 in infants: A systematic review and meta-analysis.",
-   "title_zh": "",
+   "title_zh": "婴儿中PCV20与PCV13免疫原性和安全性的比较：系统综述与Meta分析",
    "item_type": "research",
    "specialty_id": "pediatrics",
    "published_at": "2026-12-29T00:00:00Z",
@@ -638,9 +638,9 @@
    "pmid": "43253227",
    "doi": "10.1080/21645515.2026.2773806",
    "url": "https://europepmc.org/article/MED/43253227",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 65,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ced78aa7fdf5": {
    "title": "Nivolumab After Surgery and Chemotherapy in Treating Patients With Stage IB-IIIA Non-small Cell Lung Cancer (An ALCHEMIST Treatment Trial)",
@@ -708,7 +708,7 @@
   },
   "cebfd34ad3d5": {
    "title": "Virtual Reality vs Screen-Based 3D Anatomy Applications for Teaching Lower Gastrointestinal Anatomy: Pilot Randomized Controlled Trial.",
-   "title_zh": "",
+   "title_zh": "虚拟现实与屏幕式3D解剖应用用于下消化道解剖教学：探索性随机对照试验",
    "item_type": "research",
    "specialty_id": "gastroenterology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -718,8 +718,8 @@
    "pmid": "43253588",
    "doi": "10.2196/109652",
    "url": "https://europepmc.org/article/MED/43253588",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cebb009797c8": {
@@ -836,7 +836,7 @@
   },
   "ce7a8369af78": {
    "title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis.",
-   "title_zh": "",
+   "title_zh": "大语言模型基于放射学报告诊断局灶性肝病变的表现：系统综述与Meta分析",
    "item_type": "research",
    "specialty_id": "gastroenterology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -846,8 +846,8 @@
    "pmid": "43253192",
    "doi": "10.2196/104270",
    "url": "https://europepmc.org/article/MED/43253192",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 38,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce75e5ac157c": {
@@ -884,7 +884,7 @@
   },
   "ce62e0ebbf59": {
    "title": "Ocular Motor Abnormalities in Neurologic Syndromes Associated With Neuronal Antibodies: A Systematic Review.",
-   "title_zh": "",
+   "title_zh": "神经元抗体相关神经系统综合征中的眼球运动异常：系统综述",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -894,9 +894,9 @@
    "pmid": "43253573",
    "doi": "10.1212/nxi.0000000000200686",
    "url": "https://europepmc.org/article/MED/43253573",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 58,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce6001a801fb": {
    "title": "A Study of Avapritinib in Pediatric Patients With Solid Tumors Dependent on KIT or PDGFRA Signaling",
@@ -20998,7 +20998,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "gastroenterology",
+   "specialty_id": "endocrinology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",

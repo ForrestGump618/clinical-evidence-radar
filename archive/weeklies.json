@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T13:40:19Z",
+ "updated_at": "2026-12-30T13:50:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T13:40:19Z",
+   "generated_at": "2026-12-30T13:50:20Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 296 条；从当前候选池保留的 296 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 296,
@@ -6191,9 +6191,9 @@
    },
    {
     "id": "cedc68698ae2",
-    "title": "Comparison of immunogenicity and safety of PCV20 vs PCV13 in infants: A systematic review and meta-analysis.",
+    "title": "婴儿中PCV20与PCV13免疫原性和安全性的比较：系统综述与Meta分析",
     "original_title": "Comparison of immunogenicity and safety of PCV20 vs PCV13 in infants: A systematic review and meta-analysis.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该系统综述与Meta分析纳入3项3期随机对照试验、共3641名婴儿，比较PCV20与PCV13在基础免疫和幼儿加强免疫后的免疫原性及安全性。基础免疫后13个共有血清型中有12个达到GMR非劣效界值，幼儿加强后11个达界值；但至少1项试验中有7个血清型的血清阳性率非劣效未达到。PCV20对新增7个血清型应答更高，安全性总体相似，但安全性证据有限，需进一步有效性与监测研究。",
     "url": "https://europepmc.org/article/MED/43253227",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedc68698ae2",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedc68698ae2.html",
@@ -6202,15 +6202,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 68.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "cebfd34ad3d5",
-    "title": "Virtual Reality vs Screen-Based 3D Anatomy Applications for Teaching Lower Gastrointestinal Anatomy: Pilot Randomized Controlled Trial.",
+    "title": "虚拟现实与屏幕式3D解剖应用用于下消化道解剖教学：探索性随机对照试验",
     "original_title": "Virtual Reality vs Screen-Based 3D Anatomy Applications for Teaching Lower Gastrointestinal Anatomy: Pilot Randomized Controlled Trial.",
-    "summary": "已收录一篇随机对照试验，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "这项多中心探索性随机对照试验在4个工作坊比较沉浸式VR平台与屏幕式3D解剖平台对医学生下消化道解剖知识、信心和空间理解的影响。主要结局为两组10题多选题得分变化的组间差异，并采用交叉设计进行直接比较。所提供的摘要在中途截断，未报告主要结局或统计结果，无法据此判断教学效果。",
     "url": "https://europepmc.org/article/MED/43253588",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebfd34ad3d5",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebfd34ad3d5.html",
@@ -6219,15 +6219,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 7.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "ce7a8369af78",
-    "title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis.",
+    "title": "大语言模型基于放射学报告诊断局灶性肝病变的表现：系统综述与Meta分析",
     "original_title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该系统综述检索2020年至2025年数据库，最终纳入7项研究，评估大语言模型基于文本放射学报告诊断局灶性肝病变的性能。叙述性综合显示分类性能在不同任务和报告来源间差异较大，模型或提示词改变未带来一致改善，与人类读者比较及辅助流程效果也不一致。探索性Meta分析仅纳入4项研究且摘要截断，当前结果不足以支持临床常规应用。",
     "url": "https://europepmc.org/article/MED/43253192",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7a8369af78",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7a8369af78.html",
@@ -6236,15 +6236,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 33.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce62e0ebbf59",
-    "title": "Ocular Motor Abnormalities in Neurologic Syndromes Associated With Neuronal Antibodies: A Systematic Review.",
+    "title": "神经元抗体相关神经系统综合征中的眼球运动异常：系统综述",
     "original_title": "Ocular Motor Abnormalities in Neurologic Syndromes Associated With Neuronal Antibodies: A Systematic Review.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该系统综述按PRISMA筛选511篇文献，纳入155篇报告、共306例神经元抗体相关神经系统综合征患者，系统描述眼球运动异常及其解剖基础。起病时主要综合征为自身免疫性脑炎和共济失调，常见抗体为anti-GAD、anti-Ma2和anti-Ri；凝视麻痹最常见，且74%患者脑MRI无异常。该综述有助于临床识别此类综合征，但证据主要来自病例报告和病例系列，不能提供人群患病率或诊断准确性估计。",
     "url": "https://europepmc.org/article/MED/43253573",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce62e0ebbf59",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce62e0ebbf59.html",
@@ -6253,8 +6253,8 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 61.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {

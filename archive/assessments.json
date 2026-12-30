@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T13:41:14Z",
+"updated_at": "2026-12-30T13:50:46Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -63716,6 +63716,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T13:41:14Z"
+}
+},
+"cedc68698ae2": {
+"hash": "b031f262fd29fb16",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "婴儿中PCV20与PCV13免疫原性和安全性的比较：系统综述与Meta分析",
+"summary_zh": "该系统综述与Meta分析纳入3项3期随机对照试验、共3641名婴儿，比较PCV20与PCV13在基础免疫和幼儿加强免疫后的免疫原性及安全性。基础免疫后13个共有血清型中有12个达到GMR非劣效界值，幼儿加强后11个达界值；但至少1项试验中有7个血清型的血清阳性率非劣效未达到。PCV20对新增7个血清型应答更高，安全性总体相似，但安全性证据有限，需进一步有效性与监测研究。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出非劣效界值、各血清型GMR范围及达标数量，免疫原性结果表述清楚；但临床意义仍待确定。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 65,
+"evidence_value_reason_zh": "纳入3项3期随机对照试验的系统综述与Meta分析，方法学较规范，但主要依据免疫原性替代终点，且安全性证据有限，尚不足以单独改变婴儿免疫接种实践。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在既有PCV20与PCV13比较证据基础上，额外整合了安全性、加强免疫应答及接种程序分层分析，提供了增量证据，但仍属免疫原性证据。",
+"key_points": [
+"3项3期随机对照试验、3641名婴儿，比较PCV20与PCV13。",
+"基础免疫后12/13个共有血清型达到GMR非劣效，加强后11个达到；血清阳性率非劣效在7个血清型至少1项试验中未达到。",
+"PCV20对新增7个血清型应答更高，反应原性和严重不良事件总体相似但安全性证据有限。"
+],
+"limitations": [
+"仅纳入3项试验，安全性数据有限，难以评估罕见不良事件。",
+"主要终点为免疫原性替代指标，不能直接等同于肺炎球菌疾病保护效果。",
+"摘要未提供各试验异质性、偏倚风险及血清阳性率非劣效失败的具体临床影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 75.0,
+"reason": "PRISMA 2020导向的系统综述，检索3个数据库并限定3期随机对照试验，按基础免疫和加强免疫分层合并，方法较规范。"
+},
+"certainty_of_evidence": {
+"score": 65.0,
+"reason": "纳入随机对照试验且样本量尚可，但仅3项试验、以免疫原性替代终点为主，血清阳性率非劣效结果不一致，确定性中等。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "结果可能支持PCV20更广血清型覆盖，但共有血清型应答较低且临床保护意义未明，对当前接种策略影响有限。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "补充了安全性、加强免疫和接种程序特异性分析，但核心比较并非全新证据。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "研究对象为6周至15月龄健康婴儿，适用于婴儿接种评估，但具体接种程序与地区流行病学差异未在摘要中体现。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "新增血清型覆盖更广且反应原性总体相似，但共有血清型免疫应答较低、安全性证据有限，获益风险仍需有效性数据支持。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T13:50:46Z"
+}
+},
+"cebfd34ad3d5": {
+"hash": "94cc3c3b7b572980",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "虚拟现实与屏幕式3D解剖应用用于下消化道解剖教学：探索性随机对照试验",
+"summary_zh": "这项多中心探索性随机对照试验在4个工作坊比较沉浸式VR平台与屏幕式3D解剖平台对医学生下消化道解剖知识、信心和空间理解的影响。主要结局为两组10题多选题得分变化的组间差异，并采用交叉设计进行直接比较。所提供的摘要在中途截断，未报告主要结局或统计结果，无法据此判断教学效果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要仅描述研究设计和主要结局，结果部分缺失，无法判断VR与屏幕式3D应用孰优孰劣。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "虽为遵循CONSORT e-Health的随机对照试验，但仅为探索性试验且所给摘要无任何效果数据，当前信息不足以评价教学效果或形成实践建议。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "研究问题具有增量性，但因结果未报告，无法判断是否新增有效证据。",
+"key_points": [
+"多中心探索性随机对照试验，比较沉浸式VR与屏幕式3D解剖平台。",
+"主要结局为下消化道解剖多选题得分变化，并包含交叉直接比较及信心、空间理解、临场感和可用性问卷。",
+"所给摘要截断，未提供主要或次要结局结果。"
+],
+"limitations": [
+"摘要截断，缺少结果和样本量信息。",
+"探索性试验，教学场景和短期知识测验不能直接外推至临床能力。",
+"单次20分钟任务，干预剂量有限且未说明盲法实施细节。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "采用随机对照、多中心、交叉设计和CONSORT e-Health报告框架，但为探索性试验且摘要缺失结果，无法充分评估偏倚风险。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要未报告任何结局数据，无法判断效果确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "教学干预的临床实践影响需依据学习结果和后续能力转化判断，当前信息不足。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "VR与屏幕式3D教学比较具有探索价值，但无结果，增量贡献无法确认。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "对象为医学生解剖教学，适用于教育场景；但设备、课程整合和成本可推广性未报告。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告不良影响、晕动症或设备耐受性数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T13:50:46Z"
+}
+},
+"ce7a8369af78": {
+"hash": "30f62db3999b12c6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "大语言模型基于放射学报告诊断局灶性肝病变的表现：系统综述与Meta分析",
+"summary_zh": "该系统综述检索2020年至2025年数据库，最终纳入7项研究，评估大语言模型基于文本放射学报告诊断局灶性肝病变的性能。叙述性综合显示分类性能在不同任务和报告来源间差异较大，模型或提示词改变未带来一致改善，与人类读者比较及辅助流程效果也不一致。探索性Meta分析仅纳入4项研究且摘要截断，当前结果不足以支持临床常规应用。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要明确提示性能不一致，但缺少具体合并估计和完整结果，且探索性合并仅限4项研究，无法形成明确结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "系统综述仅纳入7项高度异质性研究，主要依靠叙述性综合，探索性合并证据有限，且摘要不完整，属于早期探索性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "对LLM诊断局灶性肝病变的现有研究进行了系统汇总，但因研究数量少、异质性大且缺少完整合并结果，是否构成稳定新增证据仍不确定。",
+"key_points": [
+"系统检索后仅纳入7项研究，评估LLM基于放射学报告诊断局灶性肝病变。",
+"不同任务、报告来源和模型配置下分类性能差异较大，模型或提示词改变未带来一致提升。",
+"与人类读者比较及LLM辅助流程的增益不一致；探索性Meta分析仅纳入4项研究且摘要截断。"
+],
+"limitations": [
+"仅7项研究，任务、参考标准和报告来源异质，难以合并。",
+"探索性Meta分析仅4项研究，统计把握度有限且摘要未给出完整合并结果。",
+"LLM模型和提示策略快速演变，结论可能迅速过时；未涉及临床安全性和实施影响。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "系统检索多个数据库并按任务和参考标准叙述性综合，但纳入研究少、异质性高，探索性合并仅4项且摘要不完整。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "性能结果不一致、研究数量有限，且缺少完整合并估计，证据确定性低。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "结果显示LLM辅助未稳定提高准确性，尚不能支持临床诊断流程改变。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "提供了该领域现有证据的系统汇总，但受限于研究少和异质性，增量价值有限。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "主要基于文本放射学报告和真实或合成病例，尚未覆盖多中心临床部署、工作流和监管要求。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告患者安全、误诊后果或临床实施风险，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T13:50:46Z"
+}
+},
+"ce62e0ebbf59": {
+"hash": "34b6dd296154d8c2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "神经元抗体相关神经系统综合征中的眼球运动异常：系统综述",
+"summary_zh": "该系统综述按PRISMA筛选511篇文献，纳入155篇报告、共306例神经元抗体相关神经系统综合征患者，系统描述眼球运动异常及其解剖基础。起病时主要综合征为自身免疫性脑炎和共济失调，常见抗体为anti-GAD、anti-Ma2和anti-Ri；凝视麻痹最常见，且74%患者脑MRI无异常。该综述有助于临床识别此类综合征，但证据主要来自病例报告和病例系列，不能提供人群患病率或诊断准确性估计。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确报告纳入文献数、患者数、主要综合征、抗体类型及眼球运动异常分布，描述性结果清楚。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "PRISMA系统综述汇总155篇报告、306例患者，对临床识别有实用价值，但以病例报告和病例系列为主，缺乏对照和诊断准确性数据，证据价值中等。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "首次或系统性地汇总神经元抗体相关综合征的眼球运动异常谱及其解剖关联，为临床识别提供增量描述性证据。",
+"key_points": [
+"纳入155篇报告、306例患者，起病以自身免疫性脑炎和共济失调为主，常见抗体为anti-GAD、anti-Ma2和anti-Ri。",
+"凝视麻痹最常见，在IgLON5综合征、anti-Ma2和anti-KLHL11病例中比例较高；下跳性眼震和凝视诱发性眼震常见于anti-GAD综合征。",
+"13%患者眼球运动异常为起病时孤立表现，74%患者脑MRI无异常。"
+],
+"limitations": [
+"主要基于病例报告和病例系列，存在选择与发表偏倚，无法估计人群患病率。",
+"缺乏对照、统一评估标准和诊断准确性数据，不能直接推导诊断流程。",
+"摘要未提供各综合征的眼球运动异常完整谱系及随访结局。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "遵循PRISMA并筛选511篇文献、纳入155篇报告，但原始证据多为病例报告和病例系列，异质且偏倚风险高。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "描述性汇总较一致，但无对照和系统诊断验证，频率估计受报告偏倚影响，确定性中等偏低。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "可帮助神经科医生识别神经元抗体相关综合征的眼球运动线索，尤其MRI正常时，但不足以单独改变诊断标准。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "系统梳理了眼球运动异常与特定抗体综合征的关联，补充了既往零散描述。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "直接面向神经科临床识别，适用性较好，但需结合抗体检测和完整临床表型，且病例来源可能存在专科中心偏倚。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "系统综述不涉及治疗干预，未提供获益风险或安全性数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T13:50:46Z"
 }
 }
 }
