@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T01:00:31Z",
+"updated_at": "2026-12-30T01:12:40Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -62396,6 +62396,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T01:00:31Z"
+}
+},
+"ce7f6a59a2e4": {
+"hash": "50683581b1640b5e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
+"summary_zh": "该评论回顾ARMYDA系列及一项纳入13项随机对照研究、3341例PCI患者的荟萃分析，指出术前大剂量他汀可降低围术期心肌损伤和30天不良心脏事件。作者强调相关原始研究多为小样本、单中心，终点依赖CK-MB升高，证据链不足以支持将其作为所有PCI患者的常规预处理。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "评论的核心观点较明确：对常规术前大剂量他汀预处理持谨慎态度；但属于观点性评论，未给出正式推荐强度或指南意见。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "为微信公众号评论，基于既有研究的二手解读，未报告新试验或系统评价方法，不能作为新增循证证据；其价值主要在于提示关注小样本、单中心与替代终点问题。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅评论ARMYDA系列和既有荟萃分析，未提供新的原始数据或新的系统评价结果。",
+"key_points": [
+"评论指出ARMYDA等阳性研究多为小样本、单中心，易受选择偏倚和操作习惯影响。",
+"荟萃分析显示围术期心梗和30天不良事件风险相对下降约44%，但作者认为证据基础仍有限。",
+"评论提示CK-MB轻度升高不等同于临床硬终点，替代终点可能放大获益幅度。"
+],
+"limitations": [
+"微信公众号评论/二手解读，非原始研究或系统评价。",
+"未提供检索策略、参考文献全文及偏倚风险评估细节。",
+"结论为评论观点，不能替代指南推荐或个体化决策。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "评论文章，非原始研究，无法按研究设计评分方法学质量。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "未展示完整研究数据与系统评价流程，所引用证据的确定性有限。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "可能促使临床医生更谨慎看待术前他汀常规预处理，但单独难以改变实践。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "未新增试验数据，仅提供对既有证据的批判性解读。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "讨论对象为PCI患者，与临床场景相关，但未提供人群分层或个体化适用条件。"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "提示获益可能被替代终点放大，但未定量评估大剂量他汀的肌病等风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:12:40Z"
+}
+},
+"ce48c5f9edc1": {
+"hash": "8b07b2c4d53e22af",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "胡大一：说说肌痛——他汀类药物的副作用",
+"summary_zh": "该科普评论介绍他汀相关肌痛的三种表现：肌痛不伴肌酸激酶升高、肌痛伴肌酸激酶升高以及罕见的横纹肌溶解。文章列出高龄、肾功能不全、多药合用、甲状腺功能减退等风险因素，并强调剂量相关性和监测肌酸激酶的必要性。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "对肌痛分类、危险因素和监测原则表述较清楚，但属于患者教育/评论，未形成正式指南推荐或分级建议。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "为微信公众号科普评论，未报告原始研究或系统评价，不能作为新增循证证据；内容主要复述已知他汀不良反应管理常识。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅汇总他汀相关肌痛的临床表现与风险因素，未提供新试验、新数据或新的循证评价。",
+"key_points": [
+"他汀相关肌痛可分为肌酸激酶不高、肌酸激酶升高和罕见横纹肌溶解三种情况。",
+"高龄、肾功能不全、多药合用、甲状腺功能减退和大剂量他汀等增加肌病风险。",
+"出现肌痛、乏力应检测肌酸激酶，必要时减量、换药或停药。"
+],
+"limitations": [
+"微信公众号科普评论，非同行评议研究或系统评价。",
+"未提供各风险因素的量化效应、引用证据或监测频率依据。",
+"不能替代指南中的他汀不良反应管理流程和个体化诊疗。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "科普评论，非原始研究，无法评价研究设计质量。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "内容与已知他汀肌病知识一致，但未引用具体研究或定量证据。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "有助于提高对肌痛和肌酸激酶监测的认识，但本身不改变标准管理。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "未提供新证据或新分析，属于既有知识传播。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "涉及他汀使用者的常见不良反应和风险因素，适用面较广，但缺少分层管理细节。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "强调剂量相关肌病风险和监测必要性，但未定量比较降脂获益与肌病风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:12:40Z"
 }
 }
 }

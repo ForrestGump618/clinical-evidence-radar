@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T01:00:16Z",
+ "updated_at": "2026-12-30T01:10:19Z",
  "items": {
   "cecd12a5d833": {
    "title": "United Breast Cancer Foundation upgrades holiday presence with 3-screen Times Square display",
@@ -32,6 +32,54 @@
    "url": "https://www.prnewswire.com/news-releases/lynk-pharmaceuticals-announces-first-patient-dosed-in-phase-ii-clinical-trial-of-lnk01004-ointment-for-chronic-hand-eczema-302975859.html",
    "evidence_value_score": 8,
    "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce96e6f9cbb1": {
+   "title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
+   "title_zh": "",
+   "item_type": "commentary",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-29T23:46:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "胡大一谈医说病",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=3&sn=2e7948710f66de91aae0eca607f8d1ac",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce7f6a59a2e4": {
+   "title": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
+   "title_zh": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
+   "item_type": "commentary",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-29T23:46:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "胡大一谈医说病",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=2&sn=5766fa2f8db0e1f3d5188ba39e045710",
+   "evidence_value_score": 32,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce48c5f9edc1": {
+   "title": "胡大一：说说肌痛——他汀类药物的副作用",
+   "title_zh": "胡大一：说说肌痛——他汀类药物的副作用",
+   "item_type": "commentary",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-29T23:46:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "胡大一谈医说病",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=1&sn=855522710184edb5409f808799dddb5e",
+   "evidence_value_score": 28,
+   "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "ce7026e7bcc8": {
@@ -786,6 +834,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce1dd2574ad9": {
+   "title": "Feasibility of an Internet-Based Support and Education Program for Patients Awaiting Kidney Transplantation: Randomized Controlled Pilot Trial.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "nephrology",
+   "published_at": "2026-12-29T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Journal of medical Internet research",
+   "nct_id": null,
+   "pmid": "43253082",
+   "doi": "10.2196/93979",
+   "url": "https://europepmc.org/article/MED/43253082",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce15d433a0c1": {
    "title": "Efficacy of Immunization With 4C-MenB in Preventing Experimental Urethral Infection With Neisseria Gonorrhoeae",
    "title_zh": "4C-MenB（Bexsero）疫苗预防淋球菌实验性尿道感染的 II 期研究",
@@ -1282,6 +1346,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cee3215561b2": {
+   "title": "One-Year Clinical Outcomes of a Chatbot-Assisted Home Rehabilitation Program After Reverse Shoulder Arthroplasty: A Randomized Controlled Follow-up Study.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2026-12-28T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
+   "nct_id": null,
+   "pmid": "43251106",
+   "doi": "10.5435/jaaosglobal-d-26-00183",
+   "url": "https://europepmc.org/article/MED/43251106",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cee0188e5346": {
    "title": "Patterns in communication about prognosis during oncology visits for patients initiating immunotherapy.",
    "title_zh": "肿瘤科就诊中开始免疫检查点抑制剂（ICI）治疗时的预后沟通模式",
@@ -1312,6 +1392,22 @@
    "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01615-3?rss=yes",
    "evidence_value_score": 35,
    "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "cedbfd7fd905": {
+   "title": "Eptinezumab treatment is associated with longer interictal periods and improvements in migraine-related quality of life: Post hoc analysis of the DELIVER trial.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-28T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Cephalalgia : an international journal of headache",
+   "nct_id": null,
+   "pmid": "43251477",
+   "doi": "10.1177/03331024261511848",
+   "url": "https://europepmc.org/article/MED/43251477",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ced853a9f80d": {
@@ -1460,7 +1556,7 @@
   },
   "ceb4ed015e2e": {
    "title": "Alleviating Dementia Caregiver Stress: Randomized Controlled Trial of a Novel Mobile App.",
-   "title_zh": "母亲声音与摇篮曲对早产儿生理稳定性、应激及睡眠-觉醒组织的影响：一项随机对照试验",
+   "title_zh": "",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1470,7 +1566,7 @@
    "pmid": "43245276",
    "doi": "10.2196/99745",
    "url": "https://europepmc.org/article/MED/43245276",
-   "evidence_value_score": 45,
+   "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1602,6 +1698,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
+  "ce8eddf55639": {
+   "title": "Economic Evaluation of Screening for Emotional and Cognitive Problems After Stroke: A Multicenter, Cluster-Randomized Controlled Trial.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-28T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Neurology. Clinical practice",
+   "nct_id": null,
+   "pmid": "43250227",
+   "doi": "10.1212/cpj.0000000000200695",
+   "url": "https://europepmc.org/article/MED/43250227",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce8a60a50de5": {
    "title": "Anti-vascular endothelial growth factor therapy for corneal neovascularization in sterile inflammatory conditions: A systematic review.",
    "title_zh": "抗VEGF治疗无菌性炎症相关角膜新生血管的系统评价",
@@ -1649,6 +1761,22 @@
    "evidence_value_score": 20,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce7b34e3773b": {
+   "title": "Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "psychiatry",
+   "published_at": "2026-12-28T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Depression and anxiety",
+   "nct_id": null,
+   "pmid": "43251962",
+   "doi": "10.1155/da/3647472",
+   "url": "https://europepmc.org/article/MED/43251962",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce6517bcb1dd": {
    "title": "Effect of RBT-1 on Reducing the Risk of Post-Operative Complications in Subjects Undergoing Cardiac Surgery",
@@ -1730,6 +1858,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "ce50dd5ecde7": {
+   "title": "Migration patterns of cemented femoral stems in hip replacement: a systematic review and meta-analysis of clinical radiostereometric analysis cohort studies.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-28T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Acta orthopaedica",
+   "nct_id": null,
+   "pmid": "43253025",
+   "doi": "10.2340/17453674.2026.46988",
+   "url": "https://europepmc.org/article/MED/43253025",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce4254be69ae": {
    "title": "Study of GS-5718 in Participants With Cutaneous Lupus Erythematosus (CLE)",
    "title_zh": "Edecesertib（GS-5718）治疗皮肤型红斑狼疮的II期研究",
@@ -1809,6 +1953,22 @@
    "evidence_value_score": 50,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce26378aa998": {
+   "title": "Wide-Awake Local Anesthesia No Tourniquet in Foot and Ankle Surgery: A Systematic Review of Current Evidence.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-28T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
+   "nct_id": null,
+   "pmid": "43251093",
+   "doi": "10.5435/jaaosglobal-d-25-00436",
+   "url": "https://europepmc.org/article/MED/43251093",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce25e5836bc5": {
    "title": "Matching individuals to digital single-session interventions for depression: a machine-learning analysis of treatment-effect heterogeneity.",
@@ -1906,6 +2066,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce01e1a38ad7": {
+   "title": "Survivorship and Complications of Cemented Short Femoral Stems in Primary Total Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2026-12-28T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Journal of the American Academy of Orthopaedic Surgeons. Global research & reviews",
+   "nct_id": null,
+   "pmid": "43251091",
+   "doi": "10.5435/jaaosglobal-d-25-00425",
+   "url": "https://europepmc.org/article/MED/43251091",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce37fd202c75": {
    "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
    "title_zh": "痴呆的精神行为症状可引发精神科急症，而医疗系统尚未做好准备",
@@ -1942,7 +2118,7 @@
    "title": "胡大一：迎接失配性疾病的挑战",
    "title_zh": "胡大一：迎接失配性疾病的挑战",
    "item_type": "commentary",
-   "specialty_id": "cardiology",
+   "specialty_id": "public_health",
    "published_at": "2026-12-27T00:00:00Z",
    "first_seen_at": "2026-12-27T01:10:18Z",
    "organization": "胡大一谈医说病",
@@ -9170,6 +9346,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "cee5fef6ecb7": {
+   "title": "Long-term outcomes of ultra-high-dose methylcobalamin in amyotrophic lateral sclerosis by disease duration: An exploratory post-hoc integrated analysis of a randomized phase 2/3 trial and open-label extension.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-18T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Journal of the neurological sciences",
+   "nct_id": null,
+   "pmid": "43217889",
+   "doi": "10.1016/j.jns.2026.126285",
+   "url": "https://europepmc.org/article/MED/43217889",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "cee40831e1ee": {
    "title": "Emotionally and interactionally adaptive real-time voice virtual patients for clinical communication training",
    "title_zh": "情感与互动自适应实时语音虚拟病人用于临床沟通培训",
@@ -16353,6 +16545,22 @@
    "evidence_value_score": 55,
    "clarity_level": "clear",
    "adds_new_evidence": "no"
+  },
+  "ce7a8e656038": {
+   "title": "Efficacy and safety of a novel buccal film formulation of low-dose doxepin in insomnia disorder: a multicenter randomized phase 3 trial.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-14T00:00:00Z",
+   "first_seen_at": "2026-12-30T01:10:19Z",
+   "organization": "Sleep medicine",
+   "nct_id": null,
+   "pmid": "43216452",
+   "doi": "10.1016/j.sleep.2026.109436",
+   "url": "https://europepmc.org/article/MED/43216452",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce771b7951d4": {
    "title": "Drugs@FDA · KHONDAYA · BLA761479",
