@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T08:00:22Z",
+ "updated_at": "2026-12-30T08:10:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T08:00:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 284 条；从当前候选池保留的 284 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T08:10:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 285 条；从当前候选池保留的 285 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 284,
-    "total_items": 1377,
+    "new_items": 285,
+    "total_items": 1378,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -998,6 +998,7 @@
    "ce007cd2cdab",
    "ce01e1a38ad7",
    "ce0204250f4d",
+   "ce02a92ab7e0",
    "ce039151c0dd",
    "ce04606a9e73",
    "ce04f8a8826c",
@@ -6107,6 +6108,23 @@
     "type": "guideline",
     "score": 68.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce02a92ab7e0",
+    "title": "Mibro 推出 Ciora 超薄智能手表，主打女性日常风格、健康与安全",
+    "original_title": "Mibro Introduces Ciora, an Ultra-Slim Smartwatch Blending Everyday Style, Wellness and Safety for Women",
+    "summary": "该条目是一则企业新闻稿，仅宣布 Mibro 推出面向女性的超薄智能手表 Ciora，定位日常风格、健康监测与安全功能。未提供任何临床研究设计、样本量、结局数据或监管批准信息。属于消费电子产品资讯，不构成循证医学证据。",
+    "url": "https://www.prnewswire.com/news-releases/mibro-introduces-ciora-an-ultra-slim-smartwatch-blending-everyday-style-wellness-and-safety-for-women-302975823.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce02a92ab7e0",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce02a92ab7e0.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T08:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

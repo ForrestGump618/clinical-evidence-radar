@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T04:40:33Z",
+"updated_at": "2026-12-30T08:10:35Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -63276,6 +63276,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T04:40:33Z"
+}
+},
+"ce02a92ab7e0": {
+"hash": "c8d501b7960ff097",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Mibro 推出 Ciora 超薄智能手表，主打女性日常风格、健康与安全",
+"summary_zh": "该条目是一则企业新闻稿，仅宣布 Mibro 推出面向女性的超薄智能手表 Ciora，定位日常风格、健康监测与安全功能。未提供任何临床研究设计、样本量、结局数据或监管批准信息。属于消费电子产品资讯，不构成循证医学证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有产品发布信息，无研究设计、人群、结局或数据，无法判断任何临床或健康结局的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "为企业产品新闻稿，无同行评议研究、无临床终点、无对照数据，方法学与证据确定性均无法评估，循证价值不足。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "消费级可穿戴产品发布公告不提供相对于现有标准治疗或既往证据的新增临床证据。",
+"key_points": [
+"企业新闻稿宣布 Mibro 推出面向女性的超薄智能手表 Ciora。",
+"未报告任何临床研究设计、样本量、安全性或有效性数据。",
+"属于消费健康电子产品资讯，不能作为疗效或临床推荐依据。"
+],
+"limitations": [
+"仅为 PR Newswire 企业新闻稿，无原始研究或数据支撑。",
+"未说明是否经过同行评议，也未提供监管批准信息。",
+"若援引健康/安全功能宣称，需要对应的验证性研究或监管文件支持，当前材料缺失。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本或分析方法可评估，属于产品公告而非研究。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结局数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 5.0,
+"reason": "面向消费者的可穿戴设备，未提供临床结局或实践影响数据。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无对照或既有证据比较，无法评估增量价值。"
+},
+"applicability": {
+"score": 10.0,
+"reason": "目标人群为一般女性消费者而非特定患者群体，适用性无法从材料确认。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何安全性、不良事件或获益数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T08:10:35Z"
 }
 }
 }
