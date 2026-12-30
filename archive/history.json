@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T17:30:17Z",
+ "updated_at": "2026-12-30T17:40:17Z",
  "items": {
+  "ce9a8ecadea7": {
+   "title": "JANUARY IS GLAUCOMA AWARENESS MONTH - HERE'S A NEW YEAR'S RESOLUTION THAT COULD SAVE YOUR SIGHT",
+   "title_zh": "一月为青光眼宣传月——一项可能挽救视力的新年决议",
+   "item_type": "drug_news",
+   "specialty_id": "ophthalmology",
+   "published_at": "2026-12-30T17:35:00Z",
+   "first_seen_at": "2026-12-30T17:40:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/january-is-glaucoma-awareness-month---heres-a-new-years-resolution-that-could-save-your-sight-302976522.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce474e7cbd93": {
    "title": "Marler Clark Files Two Citizen Petitions Asking FDA to Require Warning Statements on Raw Milk Cheese and Raw Sprouts",
    "title_zh": "Marler Clark 提交两份公民请愿书，要求 FDA 对生乳奶酪和生豆芽加注警示声明",

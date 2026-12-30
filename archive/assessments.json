@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T15:50:29Z",
+"updated_at": "2026-12-30T17:40:30Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -64101,6 +64101,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T15:50:29Z"
+}
+},
+"ce9a8ecadea7": {
+"hash": "62165586bc08c06b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "一月为青光眼宣传月——一项可能挽救视力的新年决议",
+"summary_zh": "这是一篇PR Newswire发布的健康宣传类企业/机构新闻稿，介绍青光眼为可致不可逆视神经损害、导致可预防性失明的眼病群，并援引The Glaucoma Foundation的数据呼吁公众在新年关注筛查。全文为疾病认知宣传内容，摘要片段中未包含任何研究设计、人群、干预或疗效/安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "该条目是宣传月新闻稿，不含任何研究结果、疗效数据或临床推荐，摘要还被截断（'more than 4...'），因此无法评估结果的明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属药企/产业及机构宣传资讯（drug_news），无原始试验、无系统评价、无指南方法学，仅含疾病负担的一般性描述，不能作为循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容是青光眼认知宣传与机构声明，不提供相较既有标准诊疗的任何新增临床证据。",
+"key_points": [
+"聚焦青光眼宣传月与公众筛查意识，属健康传播内容。",
+"援引The Glaucoma Foundation的疾病负担说法，但摘要被截断且未给出可核查数据。",
+"未涉及任何治疗、药物或临床试验结果。"
+],
+"limitations": [
+"新闻稿属二手线索，非同行评议研究或监管批准文件。",
+"摘要文本不完整（'affecting more than 4...'），无法核实具体流行病学数值。",
+"无研究设计、样本量、终点或统计学信息，不能用于疗效或安全性判断。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文献，无研究设计、样本、终点或统计方法可供评价。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要仅含宣传性陈述且文本截断，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告任何干预或结果，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": 5.0,
+"reason": "纯认知宣传类新闻稿，相较既有青光眼诊疗证据无任何新增信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定目标人群、地区或筛查方案，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未提供任何疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T17:40:30Z"
 }
 }
 }
