@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T17:40:17Z",
+ "updated_at": "2026-12-30T19:20:19Z",
  "items": {
   "ce9a8ecadea7": {
    "title": "JANUARY IS GLAUCOMA AWARENESS MONTH - HERE'S A NEW YEAR'S RESOLUTION THAT COULD SAVE YOUR SIGHT",
@@ -65,6 +65,54 @@
    "evidence_value_score": 3,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "cee8b28b0186": {
+   "title": "Simplifying taeniid diagnostics from genus screening to species resolution: A two-step copro-qPCR approach for African Echinococcus species detection",
+   "title_zh": "简化带绦虫诊断：从属水平筛查到种水平鉴定的两步粪便qPCR法用于非洲棘球属物种检测",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-30T14:00:00Z",
+   "first_seen_at": "2026-12-30T19:20:19Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1371/journal.pntd.0014732",
+   "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014732",
+   "evidence_value_score": 58,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
+  "ce8c8e102bd6": {
+   "title": "Physician perspectives on the responsible implementation of ambient AI scribe tools in healthcare",
+   "title_zh": "医师对医疗场景中负责任地实施环境AI记录（AI scribe）工具的看法",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-30T14:00:00Z",
+   "first_seen_at": "2026-12-30T19:20:19Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1371/journal.pdig.0001900",
+   "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001900",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce08ba93f766": {
+   "title": "Digital tracking of temporal breastfeeding patterns and early infant growth: A retrospective observational cohort study",
+   "title_zh": "数字追踪早期婴儿喂养时间模式与生长：一项回顾性观察队列研究",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-30T14:00:00Z",
+   "first_seen_at": "2026-12-30T19:20:19Z",
+   "organization": "PLOS",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1371/journal.pdig.0001894",
+   "url": "https://journals.plos.org/digitalhealth/article?id=10.1371/journal.pdig.0001894",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce2e8f84a624": {
    "title": "Piedmont Orthopedics | OrthoAtlanta Provides On-Site Medical Coverage for 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
@@ -21062,7 +21110,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "gastroenterology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",
