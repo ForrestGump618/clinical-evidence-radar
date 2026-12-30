@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T04:10:17Z",
+ "updated_at": "2026-12-30T04:40:16Z",
  "items": {
   "ce59566a7aa0": {
    "title": "Caliway Initiates CBL-514 China Trial Enrollment, Advancing Global Clinical Development",
@@ -657,6 +657,22 @@
    "evidence_value_score": 22,
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
+  },
+  "ce847878fcbe": {
+   "title": "Best Practice Endurance Training in World-Class Athletes: A Consensus Statement.",
+   "title_zh": "世界级耐力运动运动员最佳实践耐力训练：共识声明",
+   "item_type": "guideline",
+   "specialty_id": "general",
+   "published_at": "2026-12-29T00:00:00Z",
+   "first_seen_at": "2026-12-30T04:40:16Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43254014",
+   "doi": "10.1123/ijspp.2026-0353",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43254014/",
+   "evidence_value_score": 42,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
   },
   "ce7bba2c315f": {
    "title": "GEN1042 Safety Trial and Anti-tumor Activity in Participants With Malignant Solid Tumors",
@@ -19919,6 +19935,22 @@
    "doi": "10.1016/j.ymthe.2026.11.010",
    "url": "https://www.cell.com/molecular-therapy-family/molecular-therapy/fulltext/S1525-0016(26)00950-0?rss=yes",
    "evidence_value_score": 38,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce0204250f4d": {
+   "title": "Updates on management of pretransplant and peritransplant infections: Guidance from the American Society of Transplantation Infectious Diseases Community of Practice.",
+   "title_zh": "移植前及围移植期感染管理更新：美国移植学会移植传染病实践委员会指导",
+   "item_type": "guideline",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-11-20T00:00:00Z",
+   "first_seen_at": "2026-12-30T04:40:16Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43064309",
+   "doi": "10.1016/j.ajt.2026.10.019",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43064309/",
+   "evidence_value_score": 65,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },

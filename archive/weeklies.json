@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T04:10:17Z",
+ "updated_at": "2026-12-30T04:40:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,12 +14,12 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T04:10:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 282 条；从当前候选池保留的 282 条中选取 15 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T04:40:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 284 条；从当前候选池保留的 284 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 282,
-    "total_items": 1375,
-    "selected_items": 15,
+    "new_items": 284,
+    "total_items": 1377,
+    "selected_items": 16,
     "groups": 4,
     "events": 0,
     "sources_total": 118,
@@ -120,6 +120,40 @@
        "tags": []
       },
       {
+       "id": "ce0204250f4d",
+       "title": "移植前及围移植期感染管理更新：美国移植学会移植传染病实践委员会指导",
+       "original_title": "Updates on management of pretransplant and peritransplant infections: Guidance from the American Society of Transplantation Infectious Diseases Community of Practice.",
+       "summary": "美国移植学会传染病实践委员会（AST IDCOP）专家组对2019年版指导进行更新，以5篇系列文章形式覆盖移植感染筛查、诊断与治疗。本篇聚焦供者与受者筛查、供者来源感染评估、移植前心室辅助装置相关感染及围手术期预防，并涉及术后腹腔感染、肺炎、尿路感染与腹泻等感染综合征的评估处理。推荐基于改良GRADE方法形成。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43064309/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0204250f4d",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0204250f4d.html",
+       "source_name": "PubMed · 最新临床指南",
+       "venue": "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons",
+       "published_at": "2026-11-20T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 68.5,
+       "score_label": "中等证据价值",
+       "tags": []
+      },
+      {
+       "id": "ce847878fcbe",
+       "title": "世界级耐力运动运动员最佳实践耐力训练：共识声明",
+       "original_title": "Best Practice Endurance Training in World-Class Athletes: A Consensus Statement.",
+       "summary": "该共识基于8个奥运耐力项目（越野滑雪、冬季两项、长跑、公路自行车、赛艇、速滑、游泳、铁人三项）训练特征文献，由13名研究者通过结构化专家组流程进行解读，归纳周期化、训练量、课次频率、强度分布、高原/热环境训练、减量与峰值安排及性别差异等共性与项目特异性特征。作者指出跨项目差异主要源于比赛需求与机械负荷限制，并承认现有文献仍存在方法学与证据局限。本文件属专家共识性综述，未见分级推荐或具体量化处方。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43254014/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce847878fcbe",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce847878fcbe.html",
+       "source_name": "PubMed · 权威机构指南",
+       "venue": "International journal of sports physiology and performance",
+       "published_at": "2026-12-29T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 37.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      },
+      {
        "id": "ce47b6d0bafb",
        "title": "诊断放射学 MIPS 价值路径中的改善活动（IA）：面向放射科实践的实用指南",
        "original_title": "Navigating improvement activities in the diagnostic radiology MIPS value pathway: Practical guidance for radiology practices.",
@@ -133,23 +167,6 @@
        "group": "临床指南与共识",
        "type": "guideline",
        "score": 33.5,
-       "score_label": "有限证据价值",
-       "tags": []
-      },
-      {
-       "id": "ce8d046f7427",
-       "title": "安大略省早期妊娠评估门诊（EPAC）可及性与复发性流产（RPL）指南推荐检查的开展情况",
-       "original_title": "Access to Early Pregnancy Assessment Clinics and Guideline-Recommended Investigations for Recurrent Pregnancy Loss in Ontario.",
-       "summary": "对安大略省产科/妇科主任进行的横断面调查（2025 年 5–10 月，33 份回复，应答率 61%）显示：50% 机构设有 EPAC，15% 设有 RPL 诊疗规范；RPL 相关检查开展比例差异较大（超声 89%、抗磷脂抗体 85%、妊娠物检测 54%、父母核型 39%、3D 超声/宫腔声学造影 31%）。作者据此呼吁扩大 EPAC 覆盖并整合 RPL 规范。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/42951132/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce8d046f7427",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce8d046f7427.html",
-       "source_name": "PubMed · 最新临床指南",
-       "venue": "Journal of obstetrics and gynaecology Canada : JOGC = Journal d'obstetrique et gynecologie du Canada : JOGC",
-       "published_at": "2026-10-28T00:00:00Z",
-       "group": "临床指南与共识",
-       "type": "guideline",
-       "score": 27.5,
        "score_label": "有限证据价值",
        "tags": []
       }
@@ -980,6 +997,7 @@
   "seen_ids": [
    "ce007cd2cdab",
    "ce01e1a38ad7",
+   "ce0204250f4d",
    "ce039151c0dd",
    "ce04606a9e73",
    "ce04f8a8826c",
@@ -1121,6 +1139,7 @@
    "ce83932b88c5",
    "ce83cce9e08e",
    "ce83d5d9339f",
+   "ce847878fcbe",
    "ce84cd36fbc7",
    "ce850632eacd",
    "ce85ac3e432e",
@@ -6054,6 +6073,40 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce847878fcbe",
+    "title": "世界级耐力运动运动员最佳实践耐力训练：共识声明",
+    "original_title": "Best Practice Endurance Training in World-Class Athletes: A Consensus Statement.",
+    "summary": "该共识基于8个奥运耐力项目（越野滑雪、冬季两项、长跑、公路自行车、赛艇、速滑、游泳、铁人三项）训练特征文献，由13名研究者通过结构化专家组流程进行解读，归纳周期化、训练量、课次频率、强度分布、高原/热环境训练、减量与峰值安排及性别差异等共性与项目特异性特征。作者指出跨项目差异主要源于比赛需求与机械负荷限制，并承认现有文献仍存在方法学与证据局限。本文件属专家共识性综述，未见分级推荐或具体量化处方。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43254014/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce847878fcbe",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce847878fcbe.html",
+    "source_name": "PubMed · 权威机构指南",
+    "venue": "International journal of sports physiology and performance",
+    "published_at": "2026-12-29T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 37.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce0204250f4d",
+    "title": "移植前及围移植期感染管理更新：美国移植学会移植传染病实践委员会指导",
+    "original_title": "Updates on management of pretransplant and peritransplant infections: Guidance from the American Society of Transplantation Infectious Diseases Community of Practice.",
+    "summary": "美国移植学会传染病实践委员会（AST IDCOP）专家组对2019年版指导进行更新，以5篇系列文章形式覆盖移植感染筛查、诊断与治疗。本篇聚焦供者与受者筛查、供者来源感染评估、移植前心室辅助装置相关感染及围手术期预防，并涉及术后腹腔感染、肺炎、尿路感染与腹泻等感染综合征的评估处理。推荐基于改良GRADE方法形成。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43064309/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0204250f4d",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0204250f4d.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons",
+    "published_at": "2026-11-20T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 68.5,
+    "score_label": "中等证据价值",
     "tags": []
    }
   ]
