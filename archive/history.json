@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T22:40:17Z",
+ "updated_at": "2026-12-30T22:50:34Z",
  "items": {
+  "ce4aef82b0af": {
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "title_zh": "AI智能体如何重塑医疗：Commure联合创始人Dhruv Parthasarathy访谈",
+   "item_type": "commentary",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-30T22:45:31Z",
+   "first_seen_at": "2026-12-30T22:50:34Z",
+   "organization": "Latent Space",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "evidence_value_score": 8,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cebaf0d7e84c": {
    "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
    "title_zh": "AI 智能体如何改变医疗：Dhruv Parthasarathy（Commure）访谈",

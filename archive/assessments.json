@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T22:40:33Z",
+"updated_at": "2026-12-30T22:50:46Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -64486,6 +64486,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T22:40:33Z"
+}
+},
+"ce4aef82b0af": {
+"hash": "0866188eb836a4d4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI智能体如何重塑医疗：Commure联合创始人Dhruv Parthasarathy访谈",
+"summary_zh": "这是一篇技术播客/博客访谈，访谈对象为Commure（Athelas与Commure于2023年10月合并）联合创始人兼CTO，介绍其AI智能体已被用于撰写并发送约70%的保险申诉，并讨论美国医疗保险理赔流程中的痛点。文中提到保险公司首次即拒付15%–20%的理赔、部分保险公司合同明确禁止机器人代为致电等运营层面观点，属于企业负责人自述与行业观察。全文不含患者临床结局、对照研究或定量方法学信息。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "原文为访谈式评论，核心观点（如70%的申诉由AI生成、首次拒付率15%–20%）未给出可核查的数据来源、样本范围或统计方法，且不涉及明确的临床问题或推荐结论，无法形成清晰的可评估主张。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于二手评论/产业访谈，非同行评议研究、非系统综述、非指南，亦无原始临床数据；部分描述来自企业高管的商业叙事，不能作为疗效、安全性或标准实践的循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容为企业负责人的经验性描述与行业观点，未提供新的临床试验、真实世界研究或系统评价数据，相对于既有医疗行政自动化证据不构成新增循证证据。",
+"key_points": [
+"Commure称其AI智能体撰写并发送约70%的保险申诉，但未提供可核查的方法学数据",
+"文中提及保险公司首次拒付率约15%–20%、部分保险公司合同禁止机器人致电，为受访者观点",
+"访谈同时涉及Athelas家用血细胞检测设备历史、AI scribe创业及Epic生态竞争等商业话题"
+],
+"limitations": [
+"为博客/播客访谈（type=commentary），非同行评议研究，无研究设计、样本量与结局指标",
+"关键量化说法（70%、15%–20%）来源与统计口径不明，可能存在商业叙事偏倚",
+"不涉及患者临床结局、安全性或成本效果数据，无法用于临床决策参考"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文献，无研究设计、对照、样本量或统计分析信息，无法评估方法学质量"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无原始数据与可核查来源，证据确定性无法量化，标为未知"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "讨论的是保险申诉与理赔自动化等行政流程，未涉及患者临床结局或诊疗决策，临床实践影响极低"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "为企业负责人自述的行业观点，未提供可纳入证据体系的新数据，增量十分有限"
+},
+"applicability": {
+"score": 15.0,
+"reason": "场景特定于美国医保理赔与申诉流程，且缺少可复现的操作细节，向其他医疗体系或人群的外推性不明"
+},
+"benefit_risk": {
+"score": null,
+"reason": "文中提及 insurers 合同中禁止使用机器人可能带来的合规风险，但未提供系统性获益/风险数据，无法评分"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T22:50:46Z"
 }
 }
 }
