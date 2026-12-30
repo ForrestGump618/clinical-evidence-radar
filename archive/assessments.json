@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T12:10:34Z",
+"updated_at": "2026-12-30T12:51:56Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -63496,6 +63496,116 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T12:10:34Z"
+}
+},
+"ce5c6d8ae5a3": {
+"hash": "f43b01881e748117",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "多中心2b期随机试验评估肠内β受体阻滞剂（普萘洛尔）治疗中重度创伤性颅脑损伤（TBI）的安全性与可行性",
+"summary_zh": "印度3家三级医院神经外科ICU开展的开放标签2b期可行性随机试验，纳入中重度TBI后72小时内成人，随机接受肠内普萘洛尔（心率滴定剂量递增）联合标准治疗或单纯标准治疗，共74例（37 vs 37）。可行性指标表现良好：同意率96.1%、93.3%合格剂量得以给药、97.4%的干预组患者至少接受一剂、剂量递增可行。但摘要中安全性/不良事件数据及死亡率、功能预后等探索性结果不完整，无法得出疗效或安全性结论。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "可行性指标与入组、依从率有具体数字，但摘要截断，安全性和不良事件、以及探索性疗效结局的结果均未呈现，无法判断主要安全终点是否达成。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "设计为多中心随机、开放标签、以可行性/安全性为主要终点的2b期探索性试验（n=74，单国资源受限创伤体系），样本量不是按疗效检验效能设计，现有摘要未给出可解读的安全性或疗效结果，只能提供实施可行性信息。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为普萘洛尔用于中重度TBI提供了在资源受限体系中的早期随机可行性数据，但未在可见信息中给出与既有标准治疗比较的结局证据，故不能认定新增了改变实践的循证证据。",
+"key_points": [
+"多中心随机、开放标签2b期可行性试验，74例中重度TBI成人随机分配至肠内普萘洛尔+标准治疗或单纯标准治疗。",
+"可行性结果较好：同意率96.1%、93.3%合格剂量给药、97.4%干预组至少一剂、剂量递增方案可行。",
+"安全性/不良事件与死亡率、功能预后等探索性结局在摘要中未完整呈现。"
+],
+"limitations": [
+"摘要被截断，关键安全性终点与探索性疗效数据缺失，无法评估获益—风险。",
+"开放标签、样本量小（n=74）、单一国家三级医院ICU，外推性受限。",
+"可行性试验的设计不能用于推断疗效或改变现有标准治疗。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 48.0,
+"reason": "有随机化、多中心与预设可行性/剂量递增方案，但开放标签、样本量小、以可行性为主要终点，且摘要截断难以评估偏倚控制细节。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "样本量小、开放标签、探索性结局，摘要未报告效应量与区间估计，确定性低。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "当前可见结果仅为实施可行性，无安全性和疗效结论，对临床实践影响有限。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "为β受体阻滞剂在TBI中的早期随机可行性提供资料，但相对于既有标准治疗尚未提供疗效/安全性增量证据。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "在资源受限创伤体系中开展，对该类场景有参考价值；但单国3家三级医院ICU，向其他医疗体系外推需验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要截断，安全性/不良事件结果未呈现，无法评估获益—风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T12:51:56Z"
+}
+},
+"ce0b72fe32a1": {
+"hash": "4b3925cbb14342fc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "人工智能（AI）用于肺动脉高压（PH）无创诊断：系统评价与贝叶斯网状Meta分析",
+"summary_zh": "系统检索4个数据库至2026年9月，纳入以右心导管（RHC）为参照的成人诊断研究，22项研究、46个数据集、3171例受试者，构建包含常规与AI增强超声心动图、CT/CTPA、CMR、AI胸片及多模态融合共8个节点的贝叶斯网状Meta分析。方案经PROSPERO注册（CRD420261431299），使用PROBAST+AI与GRADE评估偏倚风险和证据确定性。摘要截断，未呈现各节点的敏感性/特异性、DOR、排序或GRADE结论。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "方法与纳入规模清晰可读，但关键结果（各成像策略敏感性/特异性、排序、证据确定性分级）在可见摘要中缺失，无法判断比较结论。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "方法学设计较强（前瞻注册、四库检索、贝叶斯网状模型同时估计敏感性与特异性、PROBAST+AI与GRADE、多项敏感性分析），是同类无创PH诊断证据的较高层级综合；但结果未呈现，无法评估准确性差异的大小与证据确定性。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "将AI增强成像与常规成像置于同一网状框架下比较的综合分析在方向上具有增量，但因摘要未见任何准确性估计，无法确认是否真正提供了新的可比性证据。",
+"key_points": [
+"系统评价与贝叶斯网状Meta分析，比较常规与AI增强成像对PH的无创诊断准确性（8个策略节点）。",
+"纳入22项研究、46个诊断数据集、3171例，全部以右心导管为参照。",
+"采用PROSPERO注册、PROBAST+AI偏倚评估、GRADE证据确定性分级及多项敏感性分析。"
+],
+"limitations": [
+"摘要截断，未报告敏感性/特异性、DOR、排序及GRADE分级结果，无法解读结论。",
+"节点间患者选择、诊断阈值和验证方法差异较大，网状比较依赖跨检验依赖性与合并假设。",
+"以有RHC的转诊人群为参照，可能高估诊断准确性并限制向初级/低患病率筛查场景的外推。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 76.0,
+"reason": "前瞻注册、四数据库检索、贝叶斯网状模型、PROBAST+AI与GRADE及敏感性分析完整，方法学较严谨；仅摘要截断影响细节核查。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "GRADE分级与后验预测区间结果未在可见摘要中报告，无法判断各比较的证据确定性。"
+},
+"clinical_impact": {
+"score": 42.0,
+"reason": "若结果成立，可用于指导PH无创筛查与转诊检查选择；但结果未呈现，对临床决策的影响无法评估。"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "首次在同一网状框架内纳入AI增强超声、CT、CMR与AI胸片/多模态融合，相较既往单模态Meta分析具有综合增量，但需结果验证。"
+},
+"applicability": {
+"score": 48.0,
+"reason": "目标人群为接受RHC的成人转诊患者，中等偏窄；不同机构AI模型与设备可及性差异会影响推广。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "本文为诊断准确性综合、不涉及治疗干预的直接获益—风险，且结果缺失，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T12:51:56Z"
 }
 }
 }

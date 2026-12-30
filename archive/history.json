@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T12:10:21Z",
+ "updated_at": "2026-12-30T12:50:25Z",
  "items": {
   "cedc280611e1": {
    "title": "StimCardio Announces First Patient Enrollment in NeuroPulse Pivotal Study for Atrial Fibrillation",
@@ -594,6 +594,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
+  "cedc68698ae2": {
+   "title": "Comparison of immunogenicity and safety of PCV20 vs PCV13 in infants: A systematic review and meta-analysis.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-29T00:00:00Z",
+   "first_seen_at": "2026-12-30T12:50:25Z",
+   "organization": "Human vaccines & immunotherapeutics",
+   "nct_id": null,
+   "pmid": "43253227",
+   "doi": "10.1080/21645515.2026.2773806",
+   "url": "https://europepmc.org/article/MED/43253227",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ced78aa7fdf5": {
    "title": "Nivolumab After Surgery and Chemotherapy in Treating Patients With Stage IB-IIIA Non-small Cell Lung Cancer (An ALCHEMIST Treatment Trial)",
    "title_zh": "Nivolumab（纳武利尤单抗）用于术后化疗后IB–IIIA期非小细胞肺癌的ALCHEMIST治疗研究",
@@ -657,6 +673,22 @@
    "evidence_value_score": 18,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "cebfd34ad3d5": {
+   "title": "Virtual Reality vs Screen-Based 3D Anatomy Applications for Teaching Lower Gastrointestinal Anatomy: Pilot Randomized Controlled Trial.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-29T00:00:00Z",
+   "first_seen_at": "2026-12-30T12:50:25Z",
+   "organization": "JMIR formative research",
+   "nct_id": null,
+   "pmid": "43253588",
+   "doi": "10.2196/109652",
+   "url": "https://europepmc.org/article/MED/43253588",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "cebb009797c8": {
    "title": "Tumor-binding antibodies coat ovarian tumors but fail to engage FcγRIIIa, precluding antibody-dependent cytotoxicity",
@@ -770,6 +802,22 @@
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
+  "ce7a8369af78": {
+   "title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-29T00:00:00Z",
+   "first_seen_at": "2026-12-30T12:50:25Z",
+   "organization": "Journal of medical Internet research",
+   "nct_id": null,
+   "pmid": "43253192",
+   "doi": "10.2196/104270",
+   "url": "https://europepmc.org/article/MED/43253192",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce75e5ac157c": {
    "title": "PLX038 for Treatment of Metastatic Platinum-resistant Ovarian, Primary Peritoneal, and Fallopian Tube Cancer",
    "title_zh": "PLX038治疗转移性铂耐药卵巢癌、原发腹膜癌及输卵管癌的II期研究",
@@ -802,6 +850,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
+  "ce62e0ebbf59": {
+   "title": "Ocular Motor Abnormalities in Neurologic Syndromes Associated With Neuronal Antibodies: A Systematic Review.",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-29T00:00:00Z",
+   "first_seen_at": "2026-12-30T12:50:25Z",
+   "organization": "Neurology(R) neuroimmunology & neuroinflammation",
+   "nct_id": null,
+   "pmid": "43253573",
+   "doi": "10.1212/nxi.0000000000200686",
+   "url": "https://europepmc.org/article/MED/43253573",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce6001a801fb": {
    "title": "A Study of Avapritinib in Pediatric Patients With Solid Tumors Dependent on KIT or PDGFRA Signaling",
    "title_zh": "Avapritinib治疗KIT或PDGFRA信号依赖的儿童实体瘤研究",
@@ -817,6 +881,22 @@
    "evidence_value_score": 40,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce5c6d8ae5a3": {
+   "title": "Multicentre phase 2b randomised trial assessing safety and feasibility of enteral beta-blocker (propranolol) therapy in moderate-to-severe traumatic brain injury.",
+   "title_zh": "多中心2b期随机试验评估肠内β受体阻滞剂（普萘洛尔）治疗中重度创伤性颅脑损伤（TBI）的安全性与可行性",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-29T00:00:00Z",
+   "first_seen_at": "2026-12-30T12:50:25Z",
+   "organization": "BMJ open",
+   "nct_id": null,
+   "pmid": "43254531",
+   "doi": "10.1136/bmjopen-2026-127074",
+   "url": "https://europepmc.org/article/MED/43254531",
+   "evidence_value_score": 45,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce59504d419d": {
    "title": "A Study to Learn About the Study Medicine Called PF-08653944 Taken Once-Monthly Compared to Placebo in Chinese Adults With Overweight or Obesity",
@@ -961,6 +1041,22 @@
    "evidence_value_score": 52,
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
+  },
+  "ce0b72fe32a1": {
+   "title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
+   "title_zh": "人工智能（AI）用于肺动脉高压（PH）无创诊断：系统评价与贝叶斯网状Meta分析",
+   "item_type": "research",
+   "specialty_id": "respiratory",
+   "published_at": "2026-12-29T00:00:00Z",
+   "first_seen_at": "2026-12-30T12:50:25Z",
+   "organization": "Journal of medical Internet research",
+   "nct_id": null,
+   "pmid": "43253593",
+   "doi": "10.2196/109329",
+   "url": "https://europepmc.org/article/MED/43253593",
+   "evidence_value_score": 58,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
   },
   "ce3fcbe6aded": {
    "title": "New blood test can detect changes associated with Alzheimer's disease",

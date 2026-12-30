@@ -1,5 +1,5 @@
 {
-"updated_at": "2026-12-30T12:30:21Z",
+"updated_at": "2026-12-30T12:50:25Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -11,11 +11,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 536,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 401,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 18,
 "retained": 93,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -27,11 +27,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 222,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 265,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 10,
 "retained": 60,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -39,13 +39,12 @@
 "kind": "guideline_index",
 "homepage": "https://pubmed.ncbi.nlm.nih.gov/",
 "method": "PubMed E-utilities：近 120 天 guideline / practice guideline / consensus 文献",
-"status": "ok",
-"fallback": "",
-"fetched": 18,
-"error": "",
-"duration_ms": 3024,
-"last_attempt_at": "2026-12-30T12:30:21Z",
-"count": 18,
+"status": "error",
+"fetched": 0,
+"error": "HTTPError: 400 Client Error: Bad Request for url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+"duration_ms": 5689,
+"last_attempt_at": "2026-12-30T12:50:25Z",
+"count": 0,
 "retained": 39,
 "last_success_at": "2026-12-30T12:30:21Z"
 },
@@ -59,11 +58,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 3079,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 3335,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 18,
 "retained": 34,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "ctis_trials",
@@ -75,11 +74,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 1978,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 1520,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 10,
 "retained": 15,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "ctgov_china",
@@ -91,11 +90,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 232,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 278,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 10,
 "retained": 48,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -107,11 +106,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 2592,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 2992,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 10,
 "retained": 19,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "asco_post_conferences",
@@ -123,11 +122,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 470,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 504,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 24,
 "retained": 29,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "pharma_news",
@@ -139,11 +138,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 591,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 637,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 24,
 "retained": 355,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "drug_regulators",
@@ -155,11 +154,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 314,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 231,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 8,
 "retained": 10,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "tech_blogs",
@@ -171,11 +170,11 @@
 "fallback": "",
 "fetched": 12,
 "error": "",
-"duration_ms": 1488,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 2441,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 12,
 "retained": 15,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "wechat_clinical",
@@ -187,11 +186,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 680,
-"last_attempt_at": "2026-12-30T12:30:21Z",
+"duration_ms": 629,
+"last_attempt_at": "2026-12-30T12:50:25Z",
 "count": 10,
 "retained": 27,
-"last_success_at": "2026-12-30T12:30:21Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "epmc_rct",
@@ -200,17 +199,14 @@
 "homepage": "https://europepmc.org/",
 "method": "近 120 天 MED 记录中有摘要的随机对照试验，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2026-12-30T09:50:26Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
-"retained": 13,
-"last_success_at": "2026-12-30T09:50:26Z"
+"fetched": 8,
+"error": "",
+"duration_ms": 10512,
+"last_attempt_at": "2026-12-30T12:50:25Z",
+"count": 8,
+"retained": 15,
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "epmc_phase3",
@@ -219,17 +215,14 @@
 "homepage": "https://europepmc.org/",
 "method": "近 120 天 MED 记录中有摘要的Ⅲ 期临床研究，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2026-12-30T09:50:26Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 8,
+"error": "",
+"duration_ms": 1143,
+"last_attempt_at": "2026-12-30T12:50:25Z",
+"count": 8,
 "retained": 11,
-"last_success_at": "2026-12-30T09:50:26Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "epmc_review",
@@ -238,17 +231,14 @@
 "homepage": "https://europepmc.org/",
 "method": "近 120 天 MED 记录中有摘要的系统综述与荟萃分析，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2026-12-30T09:50:26Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
-"retained": 11,
-"last_success_at": "2026-12-30T09:50:26Z"
+"fetched": 8,
+"error": "",
+"duration_ms": 1859,
+"last_attempt_at": "2026-12-30T12:50:25Z",
+"count": 8,
+"retained": 15,
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "epmc_cochrane",
@@ -257,17 +247,14 @@
 "homepage": "https://europepmc.org/",
 "method": "近 120 天 MED 记录中有摘要的Cochrane 综述，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2026-12-30T09:50:26Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 8,
+"error": "",
+"duration_ms": 29971,
+"last_attempt_at": "2026-12-30T12:50:25Z",
+"count": 8,
 "retained": 8,
-"last_success_at": "2026-12-30T09:50:26Z"
+"last_success_at": "2026-12-30T12:50:25Z"
 },
 {
 "id": "ema_opinion",
