@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T13:50:46Z",
+"updated_at": "2026-12-30T14:10:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -63936,6 +63936,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T13:50:46Z"
+}
+},
+"ceca75490e71": {
+"hash": "acd729a66a0bd10b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Locus Bio-Energy 称特拉华盆地试验18个月时增产幅度扩大",
+"summary_zh": "该条目是 PR Newswire 发布的企业新闻稿，称 Locus Bio-Energy 在特拉华盆地油田试验中，18个月时原油增产效果进一步扩大。内容属于油气增产领域，与临床医学、药物或诊疗实践无关；摘要仅给出“PRNewswire”，没有研究设计、样本、结果及统计信息可供核查。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有企业新闻稿标题和“PRNewswire”摘要，缺乏研究设计、样本量、对照、终点定义及具体数值，无法判断结果明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 3,
+"evidence_value_reason_zh": "内容属于油气开采/工业生物技术，不属于临床循证医学证据；此外，它只是单一企业发布的二手新闻线索，没有同行评议全文或可用数据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该条目与既定临床标准治疗或既往医学证据没有关系，不构成任何新增临床循证证据。",
+"key_points": [
+"企业新闻稿，非同行评议研究或监管文件",
+"主题为油田增产，不属于临床医学证据",
+"摘要信息极少，无设计、样本与统计可核查"
+],
+"limitations": [
+"新闻稿属于企业单方面发布，未经独立验证",
+"缺乏研究设计、样本量、对照和终点数据",
+"非医学领域，无法映射到任何临床或指南场景"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "摘要中无研究设计、对照、样本量或统计方法，无法评估方法学质量；且该研究不属于临床研究范畴。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅有企业宣称的增产趋势，无原始数据或置信区间，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 0.0,
+"reason": "油田增产结果对临床实践、患者结局和诊疗路径均无直接影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "相对于现有临床证据体系，该条目没有提供任何增量医学证据。"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群/场景不涉及患者或医疗机构，无法在临床适用性维度评估。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有医学干预的健康获益或风险信息，无法判断获益-风险比。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T14:10:32Z"
 }
 }
 }

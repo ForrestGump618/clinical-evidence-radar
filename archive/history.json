@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T13:50:20Z",
+ "updated_at": "2026-12-30T14:10:20Z",
  "items": {
+  "ceca75490e71": {
+   "title": "Locus Bio-Energy Reports Widening Oil Production Gains at 18 Months in Delaware Basin Trial",
+   "title_zh": "Locus Bio-Energy 称特拉华盆地试验18个月时增产幅度扩大",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-30T14:01:00Z",
+   "first_seen_at": "2026-12-30T14:10:20Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/locus-bio-energy-reports-widening-oil-production-gains-at-18-months-in-delaware-basin-trial-302976394.html",
+   "evidence_value_score": 3,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce2e8f84a624": {
    "title": "Piedmont Orthopedics | OrthoAtlanta Provides On-Site Medical Coverage for 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
    "title_zh": "Piedmont Orthopedics | OrthoAtlanta 为 2027 年 CFP 四分之一决赛（Chick-fil-A Peach Bowl）提供现场医疗保障",
