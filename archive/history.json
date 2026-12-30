@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T00:00:22Z",
+ "updated_at": "2026-12-30T00:10:17Z",
  "items": {
+  "ceb903509595": {
+   "title": "Lynk Pharmaceuticals Announces First Patient Dosed in Phase II Clinical Trial of LNK01004 Ointment for Chronic Hand Eczema",
+   "title_zh": "凌科药业宣布LNK01004软膏治疗慢性手部湿疹II期临床试验完成首例患者给药",
+   "item_type": "drug_news",
+   "specialty_id": "dermatology",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-30T00:10:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/lynk-pharmaceuticals-announces-first-patient-dosed-in-phase-ii-clinical-trial-of-lnk01004-ointment-for-chronic-hand-eczema-302975859.html",
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce7026e7bcc8": {
    "title": "CCAPP unveils compliance system saving treatment providers $11,500 annually",
    "title_zh": "CCAPP 推出合规系统，称每年可为治疗机构节省 11,500 美元",
@@ -20502,7 +20518,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "gastroenterology",
+   "specialty_id": "endocrinology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",

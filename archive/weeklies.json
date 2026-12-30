@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T00:00:22Z",
+ "updated_at": "2026-12-30T00:10:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T00:00:22Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 265 条；从当前候选池保留的 265 条中选取 14 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T00:10:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 266 条；从当前候选池保留的 266 条中选取 14 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 265,
-    "total_items": 1358,
+    "new_items": 266,
+    "total_items": 1359,
     "selected_items": 14,
     "groups": 4,
     "events": 0,
@@ -1143,6 +1143,7 @@
    "ceb6fed6c0d0",
    "ceb7637c97c2",
    "ceb886cc8494",
+   "ceb903509595",
    "ceb903b73c88",
    "ceb941ef2693",
    "ceb9e9372ba8",
@@ -5730,6 +5731,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 1.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ceb903509595",
+    "title": "凌科药业宣布LNK01004软膏治疗慢性手部湿疹II期临床试验完成首例患者给药",
+    "original_title": "Lynk Pharmaceuticals Announces First Patient Dosed in Phase II Clinical Trial of LNK01004 Ointment for Chronic Hand Eczema",
+    "summary": "凌科药业（Lynk Pharmaceuticals）通过新闻稿宣布，其在研免疫/炎症领域药物LNK01004软膏用于慢性手部湿疹（chronic hand eczema）的II期临床试验已完成首例患者给药。该消息仅为研发进度公告，未披露试验设计细节、样本量、主要终点或任何疗效与安全性数据。",
+    "url": "https://www.prnewswire.com/news-releases/lynk-pharmaceuticals-announces-first-patient-dosed-in-phase-ii-clinical-trial-of-lnk01004-ointment-for-chronic-hand-eczema-302975859.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb903509595",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb903509595.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }

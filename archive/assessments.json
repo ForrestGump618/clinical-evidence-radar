@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T00:00:37Z",
+"updated_at": "2026-12-30T00:10:28Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -62231,6 +62231,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T00:00:37Z"
+}
+},
+"ceb903509595": {
+"hash": "9012053c88b21db0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "凌科药业宣布LNK01004软膏治疗慢性手部湿疹II期临床试验完成首例患者给药",
+"summary_zh": "凌科药业（Lynk Pharmaceuticals）通过新闻稿宣布，其在研免疫/炎症领域药物LNK01004软膏用于慢性手部湿疹（chronic hand eczema）的II期临床试验已完成首例患者给药。该消息仅为研发进度公告，未披露试验设计细节、样本量、主要终点或任何疗效与安全性数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅为“首例患者给药”的研发进度公告，没有可用结果、终点定义或疗效/安全性数据，无法对临床问题给出任何明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "属于企业新闻稿（二手线索），不含试验设计要素、样本量、对照设置或结果数据，不能作为循证证据使用；仅能提示某项II期研究已启动。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告任何新数据，仅公告试验启动/首例给药，相对于既有慢性手部湿疹治疗证据（如外用糖皮质激素、钙调神经磷酸酶抑制剂等）不构成新增循证证据。",
+"key_points": [
+"LNK01004软膏在慢性手部湿疹的II期试验完成首例患者给药，属早期临床开发阶段",
+"新闻稿未披露研究设计、样本量、主要终点、对照或任何疗效/安全性结果",
+"企业公告不能等同于监管批准或临床实践推荐"
+],
+"limitations": [
+"仅为公司新闻稿，属二手信息，未经同行评议或监管审评确认",
+"无任何结果数据，无法评估有效性、安全性或获益-风险",
+"药物具体靶点/机制、给药方案、研究人群入排标准及随访时长均未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未提供研究设计信息（对照类型、随机/盲法、样本量、终点），无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无从判断；目前仅能确认试验已启动。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "没有疗效或安全性数据，对当前慢性手部湿疹临床实践无已知影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未报告任何数据，无法判断相对于现有外用治疗的增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述入排标准、疾病严重度分层或人群特征，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性与有效性信息，获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T00:10:28Z"
 }
 }
 }
