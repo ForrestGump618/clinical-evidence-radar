@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T01:20:21Z",
+ "updated_at": "2026-12-30T01:30:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T01:20:21Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 281 条；从当前候选池保留的 281 条中选取 15 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T01:30:19Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 282 条；从当前候选池保留的 282 条中选取 15 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 281,
-    "total_items": 1374,
+    "new_items": 282,
+    "total_items": 1375,
     "selected_items": 15,
     "groups": 4,
     "events": 0,
@@ -232,23 +232,6 @@
      "name": "新药、监管与解读",
      "items": [
       {
-       "id": "ce96e6f9cbb1",
-       "title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
-       "original_title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
-       "summary": "已收录一篇微信解读，AI 正在整理其核心观点与证据边界。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=3&sn=2e7948710f66de91aae0eca607f8d1ac",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce96e6f9cbb1",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce96e6f9cbb1.html",
-       "source_name": "微信公众号 · 胡大一谈医说病",
-       "venue": "微信公众号",
-       "published_at": "2026-12-29T23:46:00Z",
-       "group": "新药、监管与解读",
-       "type": "commentary",
-       "score": 29.0,
-       "score_label": "有限证据价值 · 规则预评",
-       "tags": []
-      },
-      {
        "id": "ce7f6a59a2e4",
        "title": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
        "original_title": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
@@ -297,6 +280,23 @@
        "type": "drug_news",
        "score": 23.5,
        "score_label": "有限证据价值",
+       "tags": []
+      },
+      {
+       "id": "ceec2350b218",
+       "title": "FDA II类召回 D-0202-2027：盐酸哌唑嗪（Prazosin HCl）2 mg 胶囊（Granules Pharmaceuticals 生产、Exelan 经销）检出N-亚硝基哌唑嗪杂质C超可接受摄入限",
+       "original_title": "FDA recall D-0202-2027 · Class II · Prazosin Hydrochloride Capsules, USP, 2 mg, a) 100 capsules (NDC 76282-722-01) and b) 1000 capsules (NDC 76282-722-10) per bottle, Rx only, manufactured by",
+       "summary": "openFDA登记显示，Granules Pharmaceuticals（Chantilly, VA）生产的盐酸哌唑嗪2 mg胶囊（100粒与1000粒瓶装）因CGMP偏差及N-亚硝基哌唑嗪杂质C（N-nitroso-prazosin Impurity C）超过FDA可接受摄入限，被列为II类召回，涉及多个批号。召回于2026-11-19发起，状态Ongoing，未提供暴露量、患者风险或杂质水平具体数值。",
+       "url": "https://api.fda.gov/drug/enforcement.json?search=recall_number%3A%22D-0202-2027%22",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceec2350b218",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceec2350b218.html",
+       "source_name": "FDA 药品召回报告",
+       "venue": "openFDA",
+       "published_at": "2026-12-16T00:00:00Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 11.5,
+       "score_label": "信息不足",
        "tags": []
       }
      ]
@@ -1083,6 +1083,7 @@
    "ce563ecbd273",
    "ce57c6e284e1",
    "ce59504d419d",
+   "ce59566a7aa0",
    "ce5d025ed971",
    "ce5ddc694c9d",
    "ce6001a801fb",
@@ -5821,7 +5822,7 @@
     "id": "ce96e6f9cbb1",
     "title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
     "original_title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
-    "summary": "已收录一篇微信解读，AI 正在整理其核心观点与证据边界。",
+    "summary": "这是一篇微信公众号发布的纪实性报道，记述胡大一教授与精神心理专家在武汉市武昌医院开展“双心”联合坐诊，包括两个个案的问诊与用药调整（恢复降脂针频次、先行动态血压监测判断情绪相关波动、谨慎逐步调整精神睡眠药物等）。全文属于专家个人经验与医院宣传性叙事，未提供研究设计、样本量、结局指标或对照数据。",
     "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=3&sn=2e7948710f66de91aae0eca607f8d1ac",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce96e6f9cbb1",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce96e6f9cbb1.html",
@@ -5830,8 +5831,8 @@
     "published_at": "2026-12-29T23:46:00Z",
     "group": "新药、监管与解读",
     "type": "commentary",
-    "score": 29.0,
-    "score_label": "有限证据价值 · 规则预评",
+    "score": 7.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -5989,9 +5990,9 @@
    },
    {
     "id": "ce01e1a38ad7",
-    "title": "Survivorship and Complications of Cemented Short Femoral Stems in Primary Total Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
+    "title": "骨水泥型短柄股骨假体在初次全髋关节置换中的生存率与并发症：系统评价与Meta分析",
     "original_title": "Survivorship and Complications of Cemented Short Femoral Stems in Primary Total Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该系统评价纳入7项随访≥2年的纵向/横断面研究、共3750例全髋关节置换，探索性合并假体总体失败比例为3.7%（95%CI 1.9%–6%，I²=85.8%）、假体柄失败为3%（1%–5%，I²=91.7%），脱位、假体周围骨折和感染约1%、0%、1%。Harris与Oxford髋关节评分术后均改善；证据提示骨水泥型短柄假体短期结局尚可，但合并估计异质性极高且无对照，长期结论仍待验证。",
     "url": "https://europepmc.org/article/MED/43251091",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce01e1a38ad7",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce01e1a38ad7.html",
@@ -6000,15 +6001,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 58.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "cee5fef6ecb7",
-    "title": "Long-term outcomes of ultra-high-dose methylcobalamin in amyotrophic lateral sclerosis by disease duration: An exploratory post-hoc integrated analysis of a randomized phase 2/3 trial and open-label extension.",
+    "title": "超超高剂量甲钴胺治疗肌萎缩侧索硬化（ALS）：按病程分析的长期结局——随机2/3期试验与开放扩展的探索性事后整合分析",
     "original_title": "Long-term outcomes of ultra-high-dose methylcobalamin in amyotrophic lateral sclerosis by disease duration: An exploratory post-hoc integrated analysis of a randomized phase 2/3 trial and open-label extension.",
-    "summary": "已收录一篇Ⅲ 期临床研究，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该探索性事后分析整合了182周随机双盲安慰剂对照2/3期试验及其开放扩展研究，共373例病程≤3年ALS患者，按1个月间隔的累积病程阈值分层估计至第254周的死亡或全通气支持事件HR及ALSFRS-R、ALS-MITOS结局。总体人群中未见显著差异，结论称“早期启动”与更长的事件时间和更优功能结局相关，但摘要中的HR具体数值缺失。",
     "url": "https://europepmc.org/article/MED/43217889",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cee5fef6ecb7",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cee5fef6ecb7.html",
@@ -6017,15 +6018,15 @@
     "published_at": "2026-12-18T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 30.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce7a8e656038",
-    "title": "Efficacy and safety of a novel buccal film formulation of low-dose doxepin in insomnia disorder: a multicenter randomized phase 3 trial.",
+    "title": "新型低剂量多塞平口腔颊黏膜膜剂治疗失眠障碍的疗效与安全性：多中心随机3期试验",
     "original_title": "Efficacy and safety of a novel buccal film formulation of low-dose doxepin in insomnia disorder: a multicenter randomized phase 3 trial.",
-    "summary": "已收录一篇Ⅲ 期临床研究，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "中国14个中心、141例18–64岁DSM-5失眠障碍成人的随机双盲安慰剂对照3期试验，多塞平盐酸盐颊黏膜膜1.6mg每晚一次共28天；第4周多导睡眠图评估的入睡后觉醒时间（WASO）较安慰剂显著降低（差值-58.25分钟，95%CI -79.39至-37.11）。总睡眠时间、睡眠效率、入睡潜伏期及主观睡眠日记指标亦为次要终点，总体不良事件发生率两组相近但不良反应用谱不同（具体数值在摘要中截断）。",
     "url": "https://europepmc.org/article/MED/43216452",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7a8e656038",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7a8e656038.html",
@@ -6034,8 +6035,25 @@
     "published_at": "2026-12-14T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 69.5,
+    "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce59566a7aa0",
+    "title": "Caliway启动CBL-514中国临床试验入组，推进全球临床开发",
+    "original_title": "Caliway Initiates CBL-514 China Trial Enrollment, Advancing Global Clinical Development",
+    "summary": "这是一篇企业新闻稿形式的二手资讯，仅报道Caliway宣布启动CBL-514在中国的临床试验入组，未提供任何研究设计、样本量、终点或结果数据。属于企业公告类线索，不能作为疗效或安全性证据。",
+    "url": "https://www.prnewswire.com/news-releases/caliway-initiates-cbl-514-china-trial-enrollment-advancing-global-clinical-development-302976163.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce59566a7aa0",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce59566a7aa0.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-30T01:21:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T01:20:21Z",
+ "updated_at": "2026-12-30T01:30:19Z",
  "items": {
+  "ce59566a7aa0": {
+   "title": "Caliway Initiates CBL-514 China Trial Enrollment, Advancing Global Clinical Development",
+   "title_zh": "Caliway启动CBL-514中国临床试验入组，推进全球临床开发",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-30T01:21:00Z",
+   "first_seen_at": "2026-12-30T01:30:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/caliway-initiates-cbl-514-china-trial-enrollment-advancing-global-clinical-development-302976163.html",
+   "evidence_value_score": 6,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "cecd12a5d833": {
    "title": "United Breast Cancer Foundation upgrades holiday presence with 3-screen Times Square display",
    "title_zh": "United Breast Cancer Foundation 在时代广场三屏展示中升级节日宣传",
@@ -36,7 +52,7 @@
   },
   "ce96e6f9cbb1": {
    "title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
-   "title_zh": "",
+   "title_zh": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
    "item_type": "commentary",
    "specialty_id": "psychiatry",
    "published_at": "2026-12-29T23:46:00Z",
@@ -46,9 +62,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=3&sn=2e7948710f66de91aae0eca607f8d1ac",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 18,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "ce7f6a59a2e4": {
    "title": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
@@ -2068,7 +2084,7 @@
   },
   "ce01e1a38ad7": {
    "title": "Survivorship and Complications of Cemented Short Femoral Stems in Primary Total Hip Arthroplasty: A Systematic Review and Meta-Analysis.",
-   "title_zh": "",
+   "title_zh": "骨水泥型短柄股骨假体在初次全髋关节置换中的生存率与并发症：系统评价与Meta分析",
    "item_type": "research",
    "specialty_id": "orthopedics",
    "published_at": "2026-12-28T00:00:00Z",
@@ -9348,7 +9364,7 @@
   },
   "cee5fef6ecb7": {
    "title": "Long-term outcomes of ultra-high-dose methylcobalamin in amyotrophic lateral sclerosis by disease duration: An exploratory post-hoc integrated analysis of a randomized phase 2/3 trial and open-label extension.",
-   "title_zh": "",
+   "title_zh": "超超高剂量甲钴胺治疗肌萎缩侧索硬化（ALS）：按病程分析的长期结局——随机2/3期试验与开放扩展的探索性事后整合分析",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-18T00:00:00Z",
@@ -9358,8 +9374,8 @@
    "pmid": "43217889",
    "doi": "10.1016/j.jns.2026.126285",
    "url": "https://europepmc.org/article/MED/43217889",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 35,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "cee40831e1ee": {
@@ -16548,7 +16564,7 @@
   },
   "ce7a8e656038": {
    "title": "Efficacy and safety of a novel buccal film formulation of low-dose doxepin in insomnia disorder: a multicenter randomized phase 3 trial.",
-   "title_zh": "",
+   "title_zh": "新型低剂量多塞平口腔颊黏膜膜剂治疗失眠障碍的疗效与安全性：多中心随机3期试验",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2026-12-14T00:00:00Z",
@@ -16558,9 +16574,9 @@
    "pmid": "43216452",
    "doi": "10.1016/j.sleep.2026.109436",
    "url": "https://europepmc.org/article/MED/43216452",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 66,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce771b7951d4": {
    "title": "Drugs@FDA · KHONDAYA · BLA761479",
