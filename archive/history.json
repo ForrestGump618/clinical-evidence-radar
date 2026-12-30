@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T08:10:20Z",
+ "updated_at": "2026-12-30T09:00:20Z",
  "items": {
+  "ce1863d46751": {
+   "title": "Mibro Introduces Ciora, an Ultra-Slim Smartwatch Blending Everyday Style, Wellness and Safety for Women",
+   "title_zh": "Mibro发布Ciora超薄智能手表，主打日常风格、健康与女性安全功能",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-30T08:00:00Z",
+   "first_seen_at": "2026-12-30T09:00:20Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/mibro-introduces-ciora-an-ultra-slim-smartwatch-blending-everyday-style-wellness-and-safety-for-women-302975836.html",
+   "evidence_value_score": 5,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ce02a92ab7e0": {
    "title": "Mibro Introduces Ciora, an Ultra-Slim Smartwatch Blending Everyday Style, Wellness and Safety for Women",
    "title_zh": "Mibro 推出 Ciora 超薄智能手表，主打女性日常风格、健康与安全",
