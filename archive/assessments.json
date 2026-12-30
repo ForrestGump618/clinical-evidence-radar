@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T13:11:33Z",
+"updated_at": "2026-12-30T13:41:14Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -63661,6 +63661,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T13:11:33Z"
+}
+},
+"ce2e8f84a624": {
+"hash": "f12da03112e28c95",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Piedmont Orthopedics | OrthoAtlanta 为 2027 年 CFP 四分之一决赛（Chick-fil-A Peach Bowl）提供现场医疗保障",
+"summary_zh": "该条目是 PR Newswire 发布的产业公告，称 Piedmont Orthopedics | OrthoAtlanta 将担任 2027 年 1 月 1 日在亚特兰大 Mercedes-Benz 体育场举行的 CFP 四分之一决赛（Chick-fil-A Peach Bowl）的官方骨科与运动医学服务提供方。条目不含任何研究设计、受试者、干预或临床结局数据，属于赛事现场医疗保障与品牌赞助信息。因此，它不构成可评估的循证医学证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "条目是赛事医疗保障与赞助公告，未提出临床问题、干预措施或可评估的结局，因此无法判断任何疗效或推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 2,
+"evidence_value_reason_zh": "这是企业或机构新闻稿，不含研究设计、样本量、对照或结局指标，对临床实践或指南没有证据价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "内容仅为赛事医疗服务提供方的商业合作公告，既非原始研究，也不是系统评价或指南更新，相对既有标准治疗与既往证据没有任何增量。",
+"key_points": [
+"PR Newswire 发布的机构公告，内容是 OrthoAtlanta 担任 2027 年 CFP 四分之一决赛官方骨科与运动医学服务提供方。",
+"条目中没有患者人群、干预、对照或结局数据。",
+"该信息可视为赛事医疗保障安排；它属于医疗服务组织信息，不是临床证据。"
+],
+"limitations": [
+"产业/机构新闻稿属于二手线索，未经过同行评议或完整数据验证。",
+"没有研究设计、样本与结果信息，无法评估方法学质量与证据确定性。",
+"与治疗疗效、指南推荐或药物获益风险无关，不能用于临床决策。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、无对照、无样本，方法学质量不可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "仅含赛事医疗保障的合作信息，无任何结局数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及治疗干预或患者结局，对临床实践影响不可评估。"
+},
+"incremental_value": {
+"score": null,
+"reason": "属于赛事服务公告，相对既有临床证据没有增量，因此该维度不适用。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定任何患者人群或适用场景，无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有干预与结局数据，无法评估获益与风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T13:41:14Z"
 }
 }
 }

@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T13:10:17Z",
+ "updated_at": "2026-12-30T13:40:19Z",
  "items": {
+  "ce2e8f84a624": {
+   "title": "Piedmont Orthopedics | OrthoAtlanta Provides On-Site Medical Coverage for 2027 CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+   "title_zh": "Piedmont Orthopedics | OrthoAtlanta 为 2027 年 CFP 四分之一决赛（Chick-fil-A Peach Bowl）提供现场医疗保障",
+   "item_type": "drug_news",
+   "specialty_id": "orthopedics",
+   "published_at": "2026-12-30T13:33:00Z",
+   "first_seen_at": "2026-12-30T13:40:19Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/piedmont-orthopedics--orthoatlanta-provides-on-site-medical-coverage-for-2027-cfp-quarterfinal-at-the-chick-fil-a-peach-bowl-302976092.html",
+   "evidence_value_score": 2,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cedf27073011": {
    "title": "In HelloNation, ABA Therapy Expert Rob Shapiro Explains How ABA Therapy Builds Daily Living Skills at Home",
    "title_zh": "在HelloNation平台，ABA治疗专家Rob Shapiro讲解ABA治疗如何在家培养日常生活技能",
@@ -20982,7 +20998,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "gastroenterology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",
