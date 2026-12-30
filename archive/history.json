@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T22:00:18Z",
+ "updated_at": "2026-12-30T22:20:18Z",
  "items": {
+  "ceafd8b222b3": {
+   "title": "Enliven Therapeutics Announces First Patient Dosed in the ENABLE-2 Pivotal Phase 3 Trial of Relcobatinib (ELVN-001) in Patients with Previously Treated Chronic Myeloid Leukemia",
+   "title_zh": "Enliven Therapeutics宣布Relcobatinib（ELVN-001）治疗既往接受过治疗的慢性髓性白血病患者的关键III期ENABLE-2试验已完成首例给药",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-30T22:15:00Z",
+   "first_seen_at": "2026-12-30T22:20:18Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/enliven-therapeutics-announces-first-patient-dosed-in-the-enable-2-pivotal-phase-3-trial-of-relcobatinib-elvn-001-in-patients-with-previously-treated-chronic-myeloid-leukemia-302976651.html",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
   "ceabae82ad45": {
    "title": "MemorialCare Medical Foundation Nationally Recognized for High-Quality Blood Pressure and Diabetes Care",
    "title_zh": "MemorialCare Medical Foundation 因高血压与糖尿病高质量诊疗获全国性表彰",

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T22:00:30Z",
+"updated_at": "2026-12-30T22:20:30Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -64376,6 +64376,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T22:00:30Z"
+}
+},
+"ceafd8b222b3": {
+"hash": "d55bb972849448da",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Enliven Therapeutics宣布Relcobatinib（ELVN-001）治疗既往接受过治疗的慢性髓性白血病患者的关键III期ENABLE-2试验已完成首例给药",
+"summary_zh": "这是一则企业新闻稿，仅宣布ELVN-001（Relcobatinib）用于既往经治CML患者的ENABLE-2 III期试验已入组首例患者，未提供任何疗效或安全性结果。对临床实践而言，这条消息不构成新的循证依据，仅适合作为关注在研药物的线索。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有试验启动和首例患者给药的信息，没有终点、入组规模、结果或统计分析信息；研究结论尚不存在，因此判定为pending，而非clear或unclear。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "该新闻稿由企业自行发布，属于未经同行评议的公告类信息，没有原始数据、研究设计细节或任何结果，无法据此评估疗效与安全性；因此证据价值仅为提示性线索，不构成临床决策依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "首例患者给药只表示试验开始，不产生任何可评估的结果数据，因此相对于现有经治CML治疗（如已批准的BCR::ABL1抑制剂及既往报告）没有新增循证证据。",
+"key_points": [
+"企业新闻稿宣布ELVN-001（Relcobatinib）的ENABLE-2 III期试验已完成首例受试者给药",
+"目标人群为既往接受过治疗的慢性髓性白血病（CML）患者",
+"未披露终点定义、样本量、对照设置或任何疗效/安全性数据"
+],
+"limitations": [
+"仅为新闻稿，没有同行评议全文或注册库结果，且摘要字段仅为“PRNewswire”",
+"缺少既往治疗线数、既往获批药物及T315I突变状态、对照药物、主要终点与样本量等关键设计信息",
+"未提供安全性、耐受性和长期随访数据，因此无法评估风险-获益"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "材料未提供随机化、盲法、对照设置、样本量或终点定义等设计细节，因此无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "尚无任何结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效或安全性数据，无法判断其对临床实践的可能影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法判断相对于现有已批准BCR::ABL1抑制剂及其他在研药物的增量价值。"
+},
+"applicability": {
+"score": null,
+"reason": "仅知人群为既往经治CML，治疗线数、突变状态、地域与合并用药等均未说明，因此适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "没有安全性和有效性数据，因此获益-风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T22:20:30Z"
 }
 }
 }
