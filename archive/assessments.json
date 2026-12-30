@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-30T01:12:40Z",
+"updated_at": "2026-12-30T01:21:05Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -52830,58 +52830,58 @@
 }
 },
 "ceb4ed015e2e": {
-"hash": "16e44b99333479a9",
+"hash": "7e17db81d1ea4e59",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "母亲声音与摇篮曲对早产儿生理稳定性、应激及睡眠-觉醒组织的影响：一项随机对照试验",
-"summary_zh": "一项三臂RCT纳入90例NICU早产儿（母亲声音组、摇篮曲组、对照组各30例），连续5天每日接受干预；心率与呼吸频率在各组间无显著差异，第5天干预组在干预前及干预第1分钟的血氧饱和度高于对照组（P=.013）。结论提出母亲声音与摇篮曲或可降低应激并支持睡眠-觉醒组织，属低成本、可常规实施的干预。摘要被截断，应激与睡眠-觉醒评分的具体结果未呈现。",
+"title_zh": "缓解痴呆照护者压力：新型移动应用随机对照试验",
+"summary_zh": "该研究将150名痴呆患者照护者随机分配至UR Caregiver应用、主动对照应用或非应用对照，进行8周干预并随访4周。完整样本分析显示，UR Caregiver组在结束时感知压力改善优于非应用对照（B=4.04，P=.001，d=0.65）。女性照护者亚组探索性分析提示可能获益更大，但需进一步研究。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "随机分组、干预时长与部分主要生理指标结果表述清楚，但对心率/呼吸频率无差异与部分血氧阳性结果并存；摘要截断导致应激与睡眠-觉醒（关键声称结局）等数据缺失，故明确性评为中等。",
-"evidence_value_level": "low",
-"evidence_value_score": 45,
-"evidence_value_reason_zh": "单中心、每组30例的短期（5天）RCT，干预性质决定无法对家长/护士设盲，摘要未说明结局评估盲法与随机化细节，且主要结论所依赖的应激与睡眠评分数据在摘要中不可见；但作为低成本非药物干预的增量证据仍有一定价值。",
-"adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "母亲声音/摇篮曲等听觉干预对早产儿的生理与应激效应已有既往研究积累，本试验提供一项小样本的补充数据；在缺少可比较的定量结果与既往证据汇总的情况下，难以判定其实质性增量。",
+"clarity_reason_zh": "主要比较和一项压力结局结果明确，但摘要未完整呈现与主动对照应用的比较、其他结局及随访结果。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "三臂随机对照试验提供了新型照护者压力管理应用的初步疗效证据，但样本量中等、结局自我报告、主动对照比较结果不完整，属于中等强度增量证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对痴呆照护者的压力管理应用随机对照证据较少，该试验提供了新的初步证据，但尚需独立重复。",
 "key_points": [
-"90例早产儿随机分为母亲声音、摇篮曲与对照三组，每日干预共5天。",
-"心率、呼吸频率未见组间显著差异；第5天干预组干预前血氧饱和度高于对照组（P=.013）。",
-"作者结论为可能降低应激并支持睡眠-觉醒组织，属低成本可及的NICU辅助措施。"
+"三臂随机对照试验，每组50人，8周应用干预并随访4周。",
+"UR Caregiver组感知压力改善优于非应用对照，效应量中等（d=0.65）。",
+"女性亚组为探索性分析，需进一步验证。"
 ],
 "limitations": [
-"每组仅30例、单中心、5天短期干预，统计效能有限，血氧差异的临床意义未界定。",
-"听觉干预难以设盲，摘要未说明随机化隐藏与结局评估者盲法；应激与睡眠-觉醒的定量结果因摘要截断而不可见。",
-"无长期神经发育或出院结局，且母婴探视/家庭参与等混杂因素难以排除。"
+"摘要未完整报告与主动对照应用的比较结果。",
+"结局均为自我报告，可能存在测量偏倚。",
+"女性亚组为探索性分析，男性样本不足。"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 45.0,
-"reason": "采用三臂随机对照设计并按时点评测，但样本小、单中心、干预无法对提供者设盲，摘要未报告分配隐藏与评估者盲法，且结果文本被截断。"
+"score": 65.0,
+"reason": "三臂随机对照设计并采用线性混合模型，样本量每组50人；但盲法和主动对照结果报告不完整。"
 },
 "certainty_of_evidence": {
-"score": 35.0,
-"reason": "小样本短期试验，主要结局不一致（心率/呼吸无差异，仅部分时点SpO2阳性），关键应激/睡眠数据不可见，效应估计的稳定性不确定。"
+"score": 60.0,
+"reason": "主要压力结局有统计学意义和中等效应量，但单试验、自我报告且部分结果缺失。"
 },
 "clinical_impact": {
-"score": 40.0,
-"reason": "若成立则为零成本或低成本的常规护理辅助措施，但当前证据尚未明确其对临床重要结局（住院时长、神经发育）的影响。"
+"score": 55.0,
+"reason": "若可重复，可为痴呆照护者提供可及的压力管理工具，但尚非标准治疗。"
 },
 "incremental_value": {
-"score": 40.0,
-"reason": "在已有的母亲声音/音乐干预研究中属于小样本补充性结果，增量有限。"
+"score": 60.0,
+"reason": "补充了针对痴呆照护者的移动应用随机对照证据。"
 },
 "applicability": {
-"score": 48.0,
-"reason": "干预实施门槛低，适合资源有限NICU推广；但可行性与效果在不同病房噪声环境、探视政策与早产儿胎龄分布下可能不同。"
+"score": 55.0,
+"reason": "对象为通过广告招募的痴呆照护者，女性亚组外推需谨慎。"
 },
 "benefit_risk": {
-"score": 62.0,
-"reason": "非侵入性听觉干预，潜在伤害风险很低；但获益幅度未确定，需注意已发现差异限于部分时点的血氧指标。"
+"score": 55.0,
+"reason": "移动应用风险较低，但摘要未报告不良事件或依从性数据。"
 }
 },
 "assessment_version": 2,
 "model": "deepseek-flash",
-"assessed_at": "2026-12-29T16:27:09Z"
+"assessed_at": "2026-12-30T01:21:05Z"
 }
 },
 "ce49f8b0ca9c": {
@@ -62506,6 +62506,171 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-30T01:12:40Z"
+}
+},
+"ce1dd2574ad9": {
+"hash": "6916956aa2f0c882",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "等待肾移植患者互联网支持与教育项目的可行性：随机对照预试验",
+"summary_zh": "该研究评估一项为期9周、结合认知行为疗法与接纳承诺疗法的互联网支持与教育项目，用于等待逝者供肾移植的成人患者。设计为随机对照可行性试验，比较立即使用项目与等待名单对照，关注招募、留存、可接受性、实施保真度及患者报告结局的初步疗效。摘要未报告样本量、主要可行性结果或结局数据，无法据此判断疗效。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有背景、目的和方法，摘要中缺少结果与样本量，无法判断可行性终点和初步疗效是否达到。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "研究为可行性预试验，且当前可见摘要未提供任何结果数据，不能形成可用的循证结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该干预可能补充移植等待期的心理社会支持，但缺少结果，无法判断是否较现有支持模式提供新增证据。",
+"key_points": [
+"针对逝者供肾等待者的9周互联网教育+心理支持干预。",
+"随机对照可行性设计，关注招募、留存、可接受性和保真度。",
+"摘要未报告结果，无法评价疗效或可行性。"
+],
+"limitations": [
+"摘要缺少样本量和结果数据。",
+"可行性预试验不足以评价临床疗效。",
+"单一国家（瑞典）等待名单人群，外推性有限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "随机对照可行性设计合理，但摘要未提供样本量、随机化细节和结果，方法学完整性无法评估。"
+},
+"certainty_of_evidence": {
+"score": 15.0,
+"reason": "无结果数据，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "可行性研究且无结果，临床实践影响无法判断。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "可能填补等待期支持空白，但当前信息不足以判断增量。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "目标人群明确为逝者供肾等待者，但仅瑞典招募，适用范围有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告安全性、依从性或不良事件，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:21:05Z"
+}
+},
+"cee3215561b2": {
+"hash": "a91331b7c42b6351",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "反向肩关节置换术后聊天机器人辅助家庭康复的一年临床结局：随机对照随访研究",
+"summary_zh": "该研究是对既往随机对照试验的一年随访，比较聊天机器人辅助家庭康复与标准门诊康复在反向肩关节置换术后的效果。一年时实验组在肩关节活动度、QuickDASH、Constant评分和满意度方面优于对照组，外旋相似。结果提示短期获益可能持续至一年，但摘要未提供样本量和安全性数据。",
+"clarity_level": "clear",
+"clarity_reason_zh": "研究设计、对照、随访时间和多个主要结局方向在摘要中表述明确。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 68,
+"evidence_value_reason_zh": "来自随机对照试验的一年随访，显示功能与生活质量获益持续，支持数字康复作为辅助手段；但缺乏样本量、效应量和安全性信息，且为同一试验的随访分析。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "在既往短期结果基础上补充了一年持续获益的证据，属于对数字康复长期效果的增量证据。",
+"key_points": [
+"随机对照试验的一年随访，比较聊天机器人辅助家庭康复与标准门诊康复。",
+"一年时实验组肩关节活动度、QuickDASH、Constant评分和满意度更优。",
+"外旋活动度两组相似，短期获益可能持续。"
+],
+"limitations": [
+"摘要未提供样本量、效应量或统计学细节。",
+"为同一试验的随访分析，需考虑失访和多重比较。",
+"未报告不良事件和资源使用情况。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "沿用随机对照队列并随访一年，设计较强；但摘要缺少样本量、盲法和失访信息。"
+},
+"certainty_of_evidence": {
+"score": 65.0,
+"reason": "随机对照随访结果方向一致，但单试验且统计信息有限。"
+},
+"clinical_impact": {
+"score": 65.0,
+"reason": "若可复制，聊天机器人辅助家庭康复可作为术后标准康复的辅助手段。"
+},
+"incremental_value": {
+"score": 65.0,
+"reason": "补充一年持续获益数据，超出既往短期结果。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "适用于反向肩关节置换术后成人，但家庭数字康复依赖设备与依从性。"
+},
+"benefit_risk": {
+"score": 65.0,
+"reason": "非侵入性辅助康复且满意度高，但摘要未报告不良事件。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:21:05Z"
+}
+},
+"cedbfd7fd905": {
+"hash": "4012e26359fb731a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Eptinezumab治疗与更长的发作间期及偏头痛相关生活质量改善相关：DELIVER试验事后分析",
+"summary_zh": "该事后分析利用DELIVER试验24周双盲期数据，评估Eptinezumab与安慰剂对最长无头痛发作间期及患者报告结局的影响。结果显示Eptinezumab组最长发作间期数值上更长，更多患者达到超过14天和21天的无头痛间期，并按间期分层评估PGIC和HIT-6反应。摘要未提供组间统计学检验和安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究目的和主要描述性结果可见，但缺少效应量、置信区间和显著性检验，结论明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "为已发表3b期试验的事后分析，仅提供数值趋势和分层描述，未显示推断性统计，属于假设生成和补充性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "可能补充无头痛间期与患者报告结局关系的证据，但事后分析不等同于新增确证性证据。",
+"key_points": [
+"DELIVER试验24周双盲期的事后分析，随机分配Eptinezumab 100 mg、300 mg或安慰剂。",
+"Eptinezumab组最长无头痛间期数值上长于安慰剂（22.4/24.2天 vs 13.8天）。",
+"按无头痛间期分层评估PGIC和HIT-6反应，但缺少推断性统计。"
+],
+"limitations": [
+"事后分析，存在多重比较和选择偏倚风险。",
+"摘要未提供P值、置信区间或效应量。",
+"未报告新的安全性数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "基于随机试验数据，但为事后分析，未说明预设假设和多重性控制。"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "仅描述性数值结果，缺少统计学推断，确定性有限。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "可能帮助解释无头痛间期与生活质量的关系，但不足以改变处方实践。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "在已知DELIVER结果基础上提供事后补充分析，增量有限。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群为既往2-4种预防治疗失败的慢性或发作性偏头痛成人，适用范围较明确。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "未提供新的安全性数据，获益风险无法从该事后分析独立评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-30T01:21:05Z"
 }
 }
 }

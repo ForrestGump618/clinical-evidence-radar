@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T01:10:19Z",
+ "updated_at": "2026-12-30T01:20:21Z",
  "items": {
   "cecd12a5d833": {
    "title": "United Breast Cancer Foundation upgrades holiday presence with 3-screen Times Square display",
@@ -836,7 +836,7 @@
   },
   "ce1dd2574ad9": {
    "title": "Feasibility of an Internet-Based Support and Education Program for Patients Awaiting Kidney Transplantation: Randomized Controlled Pilot Trial.",
-   "title_zh": "",
+   "title_zh": "等待肾移植患者互联网支持与教育项目的可行性：随机对照预试验",
    "item_type": "research",
    "specialty_id": "nephrology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -846,8 +846,8 @@
    "pmid": "43253082",
    "doi": "10.2196/93979",
    "url": "https://europepmc.org/article/MED/43253082",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "ce15d433a0c1": {
@@ -1348,7 +1348,7 @@
   },
   "cee3215561b2": {
    "title": "One-Year Clinical Outcomes of a Chatbot-Assisted Home Rehabilitation Program After Reverse Shoulder Arthroplasty: A Randomized Controlled Follow-up Study.",
-   "title_zh": "",
+   "title_zh": "反向肩关节置换术后聊天机器人辅助家庭康复的一年临床结局：随机对照随访研究",
    "item_type": "research",
    "specialty_id": "orthopedics",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1358,9 +1358,9 @@
    "pmid": "43251106",
    "doi": "10.5435/jaaosglobal-d-26-00183",
    "url": "https://europepmc.org/article/MED/43251106",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 68,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "cee0188e5346": {
    "title": "Patterns in communication about prognosis during oncology visits for patients initiating immunotherapy.",
@@ -1396,7 +1396,7 @@
   },
   "cedbfd7fd905": {
    "title": "Eptinezumab treatment is associated with longer interictal periods and improvements in migraine-related quality of life: Post hoc analysis of the DELIVER trial.",
-   "title_zh": "",
+   "title_zh": "Eptinezumab治疗与更长的发作间期及偏头痛相关生活质量改善相关：DELIVER试验事后分析",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1406,7 +1406,7 @@
    "pmid": "43251477",
    "doi": "10.1177/03331024261511848",
    "url": "https://europepmc.org/article/MED/43251477",
-   "evidence_value_score": 55,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1556,7 +1556,7 @@
   },
   "ceb4ed015e2e": {
    "title": "Alleviating Dementia Caregiver Stress: Randomized Controlled Trial of a Novel Mobile App.",
-   "title_zh": "",
+   "title_zh": "缓解痴呆照护者压力：新型移动应用随机对照试验",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-28T00:00:00Z",
@@ -1566,9 +1566,9 @@
    "pmid": "43245276",
    "doi": "10.2196/99745",
    "url": "https://europepmc.org/article/MED/43245276",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ceaed679e6b8": {
    "title": "Polypill Strategy for Heart Failure With Reduced Ejection Fraction",

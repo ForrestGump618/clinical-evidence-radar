@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T01:10:19Z",
+ "updated_at": "2026-12-30T01:20:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T01:10:19Z",
+   "generated_at": "2026-12-30T01:20:21Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 281 条；从当前候选池保留的 281 条中选取 15 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 281,
@@ -2946,9 +2946,9 @@
    },
    {
     "id": "ceb4ed015e2e",
-    "title": "Alleviating Dementia Caregiver Stress: Randomized Controlled Trial of a Novel Mobile App.",
+    "title": "缓解痴呆照护者压力：新型移动应用随机对照试验",
     "original_title": "Alleviating Dementia Caregiver Stress: Randomized Controlled Trial of a Novel Mobile App.",
-    "summary": "已收录一篇随机对照试验，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该研究将150名痴呆患者照护者随机分配至UR Caregiver应用、主动对照应用或非应用对照，进行8周干预并随访4周。完整样本分析显示，UR Caregiver组在结束时感知压力改善优于非应用对照（B=4.04，P=.001，d=0.65）。女性照护者亚组探索性分析提示可能获益更大，但需进一步研究。",
     "url": "https://europepmc.org/article/MED/43245276",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb4ed015e2e",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb4ed015e2e.html",
@@ -2957,8 +2957,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 61.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
@@ -5870,9 +5870,9 @@
    },
    {
     "id": "ce1dd2574ad9",
-    "title": "Feasibility of an Internet-Based Support and Education Program for Patients Awaiting Kidney Transplantation: Randomized Controlled Pilot Trial.",
+    "title": "等待肾移植患者互联网支持与教育项目的可行性：随机对照预试验",
     "original_title": "Feasibility of an Internet-Based Support and Education Program for Patients Awaiting Kidney Transplantation: Randomized Controlled Pilot Trial.",
-    "summary": "已收录一篇随机对照试验，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该研究评估一项为期9周、结合认知行为疗法与接纳承诺疗法的互联网支持与教育项目，用于等待逝者供肾移植的成人患者。设计为随机对照可行性试验，比较立即使用项目与等待名单对照，关注招募、留存、可接受性、实施保真度及患者报告结局的初步疗效。摘要未报告样本量、主要可行性结果或结局数据，无法据此判断疗效。",
     "url": "https://europepmc.org/article/MED/43253082",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce1dd2574ad9",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce1dd2574ad9.html",
@@ -5881,15 +5881,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 7.5,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "cee3215561b2",
-    "title": "One-Year Clinical Outcomes of a Chatbot-Assisted Home Rehabilitation Program After Reverse Shoulder Arthroplasty: A Randomized Controlled Follow-up Study.",
+    "title": "反向肩关节置换术后聊天机器人辅助家庭康复的一年临床结局：随机对照随访研究",
     "original_title": "One-Year Clinical Outcomes of a Chatbot-Assisted Home Rehabilitation Program After Reverse Shoulder Arthroplasty: A Randomized Controlled Follow-up Study.",
-    "summary": "已收录一篇随机对照试验，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该研究是对既往随机对照试验的一年随访，比较聊天机器人辅助家庭康复与标准门诊康复在反向肩关节置换术后的效果。一年时实验组在肩关节活动度、QuickDASH、Constant评分和满意度方面优于对照组，外旋相似。结果提示短期获益可能持续至一年，但摘要未提供样本量和安全性数据。",
     "url": "https://europepmc.org/article/MED/43251106",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cee3215561b2",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cee3215561b2.html",
@@ -5898,15 +5898,15 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 71.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "cedbfd7fd905",
-    "title": "Eptinezumab treatment is associated with longer interictal periods and improvements in migraine-related quality of life: Post hoc analysis of the DELIVER trial.",
+    "title": "Eptinezumab治疗与更长的发作间期及偏头痛相关生活质量改善相关：DELIVER试验事后分析",
     "original_title": "Eptinezumab treatment is associated with longer interictal periods and improvements in migraine-related quality of life: Post hoc analysis of the DELIVER trial.",
-    "summary": "已收录一篇随机对照试验，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该事后分析利用DELIVER试验24周双盲期数据，评估Eptinezumab与安慰剂对最长无头痛发作间期及患者报告结局的影响。结果显示Eptinezumab组最长发作间期数值上更长，更多患者达到超过14天和21天的无头痛间期，并按间期分层评估PGIC和HIT-6反应。摘要未提供组间统计学检验和安全性数据。",
     "url": "https://europepmc.org/article/MED/43251477",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedbfd7fd905",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedbfd7fd905.html",
@@ -5915,8 +5915,8 @@
     "published_at": "2026-12-28T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 33.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
