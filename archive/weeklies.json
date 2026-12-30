@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-30T10:00:19Z",
+ "updated_at": "2026-12-30T10:50:34Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-30T10:00:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 286 条；从当前候选池保留的 286 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-30T10:50:34Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 287 条；从当前候选池保留的 287 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 286,
-    "total_items": 1379,
+    "new_items": 287,
+    "total_items": 1380,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -103,6 +103,23 @@
      "name": "临床指南与共识",
      "items": [
       {
+       "id": "ce24ad7160a5",
+       "title": "ACG临床指南：免疫检查点抑制剂相关胃肠道、肝脏和胰腺毒性",
+       "original_title": "ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity.",
+       "summary": "该ACG临床实践指南针对免疫检查点抑制剂（ICI）相关胃肠道、肝脏和胰腺毒性提出循证管理建议。摘要强调ICI结肠炎和肝毒性常见、高脂肪酶血症常见但ICI胰腺炎罕见，需系统排除其他病因；低级别毒性并非均需停用ICI，激素为结肠炎/肝炎一线治疗，难治性肠炎可用英夫利西单抗或维得利珠单抗，难治性肝炎可用霉酚酸酯或他克莫司。胰腺损伤的激素获益不确定，挽救治疗选择证据不足，再挑战需评估复发风险。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43255278/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce24ad7160a5",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce24ad7160a5.html",
+       "source_name": "PubMed · 最新临床指南",
+       "venue": "The American journal of gastroenterology",
+       "published_at": "2026-12-30T00:00:00Z",
+       "group": "临床指南与共识",
+       "type": "guideline",
+       "score": 88.5,
+       "score_label": "高证据价值",
+       "tags": []
+      },
+      {
        "id": "ce4b6c1800ac",
        "title": "日本骨科学会（JOA）肱骨外上髁炎（网球肘）诊疗临床实践指南 2024 版（二次发表）",
        "original_title": "Japanese Orthopaedic Association (JOA) clinical practice guidelines on the management of lateral epicondylitis 2024-secondary publication.",
@@ -150,23 +167,6 @@
        "group": "临床指南与共识",
        "type": "guideline",
        "score": 37.5,
-       "score_label": "有限证据价值",
-       "tags": []
-      },
-      {
-       "id": "ce47b6d0bafb",
-       "title": "诊断放射学 MIPS 价值路径中的改善活动（IA）：面向放射科实践的实用指南",
-       "original_title": "Navigating improvement activities in the diagnostic radiology MIPS value pathway: Practical guidance for radiology practices.",
-       "summary": "该文由专家梳理 CMS 指南及诊断放射学 MIPS 价值路径（DR MVP）要求，指出许多经 CMS 批准的改善活动（IA）原为面向患者的专科设计，不易直接适用于诊断放射学。作者建议将同行学习、临床决策支持、结构化报告、剂量优化、质量协作、注册登记和沟通项目等现有放射科举措与 MVP 要求对齐，并强调活动选择、流程嵌入和便于审计的记录保存。这是一份质量报告与合规实施层面的实践指导，并非患者结局研究，也未提供疗效或比较性数据。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43052169/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce47b6d0bafb",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce47b6d0bafb.html",
-       "source_name": "PubMed · 最新临床指南",
-       "venue": "Current problems in diagnostic radiology",
-       "published_at": "2026-11-14T00:00:00Z",
-       "group": "临床指南与共识",
-       "type": "guideline",
-       "score": 33.5,
        "score_label": "有限证据价值",
        "tags": []
       }
@@ -1036,6 +1036,7 @@
    "ce1ec66dd93e",
    "ce21cb8b1c0c",
    "ce23f946056e",
+   "ce24ad7160a5",
    "ce24fd36c4ef",
    "ce2532f9efdd",
    "ce25e5836bc5",
@@ -6143,6 +6144,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce24ad7160a5",
+    "title": "ACG临床指南：免疫检查点抑制剂相关胃肠道、肝脏和胰腺毒性",
+    "original_title": "ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity.",
+    "summary": "该ACG临床实践指南针对免疫检查点抑制剂（ICI）相关胃肠道、肝脏和胰腺毒性提出循证管理建议。摘要强调ICI结肠炎和肝毒性常见、高脂肪酶血症常见但ICI胰腺炎罕见，需系统排除其他病因；低级别毒性并非均需停用ICI，激素为结肠炎/肝炎一线治疗，难治性肠炎可用英夫利西单抗或维得利珠单抗，难治性肝炎可用霉酚酸酯或他克莫司。胰腺损伤的激素获益不确定，挽救治疗选择证据不足，再挑战需评估复发风险。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43255278/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce24ad7160a5",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce24ad7160a5.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "The American journal of gastroenterology",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 88.5,
+    "score_label": "高证据价值",
     "tags": []
    }
   ]

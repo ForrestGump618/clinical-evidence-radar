@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-30T10:00:19Z",
+ "updated_at": "2026-12-30T10:50:34Z",
  "items": {
   "ce1863d46751": {
    "title": "Mibro Introduces Ciora, an Ultra-Slim Smartwatch Blending Everyday Style, Wellness and Safety for Women",
@@ -80,6 +80,22 @@
    "url": "https://www.prnewswire.com/news-releases/lynk-pharmaceuticals-announces-first-patient-dosed-in-phase-ii-clinical-trial-of-lnk01004-ointment-for-chronic-hand-eczema-302975859.html",
    "evidence_value_score": 8,
    "clarity_level": "pending",
+   "adds_new_evidence": "no"
+  },
+  "ce24ad7160a5": {
+   "title": "ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity.",
+   "title_zh": "ACG临床指南：免疫检查点抑制剂相关胃肠道、肝脏和胰腺毒性",
+   "item_type": "guideline",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-30T10:50:34Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43255278",
+   "doi": "10.14309/ajg.0000000000004258",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255278/",
+   "evidence_value_score": 80,
+   "clarity_level": "clear",
    "adds_new_evidence": "no"
   },
   "ce96e6f9cbb1": {
