@@ -1,7 +1,39 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T00:50:19Z",
+ "updated_at": "2026-12-31T01:10:20Z",
  "items": {
+  "cef6fe2fbbdc": {
+   "title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
+   "title_zh": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
+   "item_type": "commentary",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-31T00:00:00Z",
+   "first_seen_at": "2026-12-31T01:10:20Z",
+   "organization": "胡大一谈医说病",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530996&idx=1&sn=ae433fa0e903fe72d0a7e3f05424fd06",
+   "evidence_value_score": 30,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce6873982c3a": {
+   "title": "吃他汀真会吃出糖尿病？",
+   "title_zh": "吃他汀真会吃出糖尿病？",
+   "item_type": "commentary",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-31T00:00:00Z",
+   "first_seen_at": "2026-12-31T01:10:20Z",
+   "organization": "胡大一谈医说病",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530996&idx=2&sn=a203ec227b4b29a0219907367eaa741c",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "ce4aef82b0af": {
    "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
    "title_zh": "AI智能体如何重塑医疗：Commure联合创始人Dhruv Parthasarathy访谈",
@@ -10546,6 +10578,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
+  "ce451b9f6111": {
+   "title": "[News] Abuja forum puts African cancer care under scrutiny",
+   "title_zh": "《柳叶刀·肿瘤学》新闻：阿布贾论坛聚焦非洲癌症诊疗落实",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-17T23:30:05Z",
+   "first_seen_at": "2026-12-31T01:10:20Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s1470-2045(26)00693-5",
+   "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00693-5/fulltext?rss=yes",
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "ce941f209e75": {
    "title": "Why a military healthcare program is denying histotripsy, a new liver tumor treatment",
    "title_zh": "为何军队医疗体系拒绝提供肝肿瘤新疗法 histotripsy",
@@ -18002,6 +18050,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce931660bda6": {
+   "title": "[News] England to introduce routine genomic liquid biopsy to identify cancers",
+   "title_zh": "《柳叶刀·肿瘤学》新闻：英格兰将常规开展基因组液体活检以识别原发灶不明肿瘤",
+   "item_type": "research",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-10T23:30:01Z",
+   "first_seen_at": "2026-12-31T01:10:20Z",
+   "organization": "The Lancet",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1016/s1470-2045(26)00679-0",
+   "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00679-0/fulltext?rss=yes",
+   "evidence_value_score": 28,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
   "cef54effeb80": {
    "title": "Neural manifolds dynamically encode and transform visual category and attentional information to support human goal-directed visual search",
    "title_zh": "神经流形动态编码与转换视觉类别及注意信息以支持人类目标导向视觉搜索",
@@ -21206,7 +21270,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "gastroenterology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",
