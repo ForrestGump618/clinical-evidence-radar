@@ -317,6 +317,10 @@ def _compact_item(x: dict[str, Any]) -> dict[str, Any]:
         },
         "summary_fallback": ((tr.get("outcome_line") or "") if x.get("item_type") == "trial" else (x.get("abstract") or ""))[:260],
     }
+    # 与公开详情使用同一原文链接，慢网时无需等摘要和结果表下载完成。
+    url = x.get("url")
+    if isinstance(url, str) and url.startswith(("https://", "http://")):
+        out["url"] = url
     itype = x.get("item_type")
     if itype == "trial":
         out.update({"phase_label": x.get("phase_label") or "", "status": x.get("status") or "",

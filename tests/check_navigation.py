@@ -54,6 +54,25 @@ def check(browser, url):
     page.wait_for_function("y=>Math.abs(scrollY-y)<3", arg=y)
     context.close()
 
+    mobile = browser.new_context(
+        viewport={"width": 320, "height": 720}, has_touch=True, is_mobile=True,
+        service_workers="block",
+    )
+    page = mobile.new_page()
+    page.goto(url.rstrip("/") + "/")
+    page.locator('.item-card [data-action="bookmark"]').first.tap()
+    tab = page.locator('.tab-link[href="#/bookmarks"]')
+    expect(tab).to_be_in_viewport()
+    assert page.locator(".tabbar").evaluate("el => el.scrollWidth <= el.clientWidth")
+    tab.tap()
+    expect(tab).to_have_attribute("aria-current", "page")
+    page.reload()
+    saved = page.locator('#view [data-action="bookmark"]')
+    expect(saved).to_have_count(1)
+    saved.tap()
+    expect(saved).to_have_count(0)
+    mobile.close()
+
 
 if __name__ == "__main__":
     with sync_playwright() as pw:
