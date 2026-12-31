@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T15:50:17Z",
+ "updated_at": "2026-12-31T16:00:35Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T15:50:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 330 条；从当前候选池保留的 330 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T16:00:35Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 331 条；从当前候选池保留的 331 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 330,
-    "total_items": 1408,
+    "new_items": 331,
+    "total_items": 1409,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -249,6 +249,23 @@
      "name": "新药、监管与解读",
      "items": [
       {
+       "id": "cea431445f3f",
+       "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+       "original_title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+       "summary": "已收录一条产业资讯，AI 正在整理其临床与监管含义。",
+       "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea431445f3f",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea431445f3f.html",
+       "source_name": "Endpoints News",
+       "venue": "Endpoints News",
+       "published_at": "2026-12-31T15:54:51Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 52.0,
+       "score_label": "中等证据价值 · 规则预评",
+       "tags": []
+      },
+      {
        "id": "ce6873982c3a",
        "title": "吃他汀真会吃出糖尿病？",
        "original_title": "吃他汀真会吃出糖尿病？",
@@ -296,23 +313,6 @@
        "group": "新药、监管与解读",
        "type": "commentary",
        "score": 27.5,
-       "score_label": "有限证据价值",
-       "tags": []
-      },
-      {
-       "id": "cef6fe2fbbdc",
-       "title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
-       "original_title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
-       "summary": "这是一篇微信公众号科普评论。它介绍了他汀在肝内代谢后经胆汁/粪便和肾脏排泄的途径，指出粪便排泄为主、经肾排泄比例因品种而异（匹伐他汀<2%、洛伐他汀<10%、瑞舒伐他汀10%、辛伐他汀13%、普伐他汀20%、氟伐他汀5%）。它建议慢性肝病患者谨慎选择、避免大剂量，并称匹伐他汀的肝酶升高比例可能低于阿托伐他汀（某16周研究少约50%）。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530996&idx=1&sn=ae433fa0e903fe72d0a7e3f05424fd06",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef6fe2fbbdc",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef6fe2fbbdc.html",
-       "source_name": "微信公众号 · 胡大一谈医说病",
-       "venue": "微信公众号",
-       "published_at": "2026-12-31T00:00:00Z",
-       "group": "新药、监管与解读",
-       "type": "commentary",
-       "score": 25.5,
        "score_label": "有限证据价值",
        "tags": []
       }
@@ -1201,6 +1201,7 @@
    "ce9df41b43c0",
    "cea026b6e8ed",
    "cea23289ed34",
+   "cea431445f3f",
    "cea6819afe0e",
    "cea6dcc3799f",
    "cea71176920c",
@@ -6935,6 +6936,23 @@
     "type": "commentary",
     "score": 29.0,
     "score_label": "有限证据价值 · 规则预评",
+    "tags": []
+   },
+   {
+    "id": "cea431445f3f",
+    "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+    "original_title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+    "summary": "已收录一条产业资讯，AI 正在整理其临床与监管含义。",
+    "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea431445f3f",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea431445f3f.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-31T15:54:51Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 52.0,
+    "score_label": "中等证据价值 · 规则预评",
     "tags": []
    }
   ]
