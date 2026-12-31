@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T13:00:18Z",
+ "updated_at": "2026-12-31T14:00:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T13:00:18Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 326 条；从当前候选池保留的 326 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T14:00:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 327 条；从当前候选池保留的 327 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 326,
-    "total_items": 1404,
+    "new_items": 327,
+    "total_items": 1405,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1234,6 +1234,7 @@
    "cebe61e81d07",
    "cebe87076eaa",
    "cebfd34ad3d5",
+   "cec0433930c0",
    "cec0f11f6b1a",
    "cec128b1cfbc",
    "cec14090f01f",
@@ -6863,6 +6864,23 @@
     "type": "research",
     "score": 29.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "cec0433930c0",
+    "title": "NMPA受理江苏Vcare PharmaTech（维可爱）VC005片NDA，为公司第三个自主研发1类创新药",
+    "original_title": "NDA Accepted by NMPA for Vcare PharmaTech's VC005 Tablets, the Company's Third Self-Developed Class 1 Innovative Drug",
+    "summary": "企业新闻稿称，江苏Vcare PharmaTech自主研发的VC005片用于中重度特应性皮炎（AD）的新药上市申请（NDA）已获NMPA药品审评中心（CDE）正式受理，为公司第三个自主研发的1类创新药。稿件未披露任何临床试验设计、样本量、疗效或安全性结果，也未提及既往研究阶段数据。NDA获受理仅为监管审评程序的开始，不等于获批，更不构成疗效或相对现有疗法的比较证据。",
+    "url": "https://www.prnewswire.com/news-releases/nda-accepted-by-nmpa-for-vcare-pharmatechs-vc005-tablets-the-companys-third-self-developed-class-1-innovative-drug-302976962.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec0433930c0",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec0433930c0.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-31T13:50:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 7.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

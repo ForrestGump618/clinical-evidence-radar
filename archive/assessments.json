@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-31T12:20:51Z",
+"updated_at": "2026-12-31T14:00:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -65585,6 +65585,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-31T12:20:51Z"
+}
+},
+"cec0433930c0": {
+"hash": "2aa7cbc60c1e2bfa",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NMPA受理江苏Vcare PharmaTech（维可爱）VC005片NDA，为公司第三个自主研发1类创新药",
+"summary_zh": "企业新闻稿称，江苏Vcare PharmaTech自主研发的VC005片用于中重度特应性皮炎（AD）的新药上市申请（NDA）已获NMPA药品审评中心（CDE）正式受理，为公司第三个自主研发的1类创新药。稿件未披露任何临床试验设计、样本量、疗效或安全性结果，也未提及既往研究阶段数据。NDA获受理仅为监管审评程序的开始，不等于获批，更不构成疗效或相对现有疗法的比较证据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "信息仅停留在“NDA被CDE受理”这一监管里程碑，无任何结果数据（疗效、安全性、对照、终点），无法对临床价值或推荐形成明确判断，故判为pending。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "属于企业新闻稿（drug_news），内容为监管申报状态而非研究结果；无研究设计、样本量、终点与统计信息，不能作为循证证据用于评估疗效或安全性；按锚点归为insufficient（0-24）。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "NDA受理是注册监管事件，不产生新的疗效/安全性证据；相较现有中重度AD标准治疗（如生物制剂、JAK抑制剂、外用疗法）未提供任何增量临床数据。",
+"key_points": [
+"VC005片用于中重度特应性皮炎（AD）的NDA获NMPA/CDE受理，属注册审评节点",
+"企业自述为第三个自主研发1类创新药，属企业公告口径",
+"未披露任何临床研究设计、样本量、主要终点或疗效/安全性数据"
+],
+"limitations": [
+"仅有监管受理信息，无原始试验数据，无法评估疗效与安全性",
+"NDA受理不等于批准，不得据此推断可及性或临床获益",
+"未提供与现有中重度AD标准治疗的对照或间接比较信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未披露任何研究设计、样本量、随机/盲法、终点或统计方法，无法评价方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法评估（仅有监管状态信息）。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "目前仅NMPA受理NDA，距离影响临床处方决策尚需获批及完整审评数据支持；即便未来获批，也需疗效/安全性数据方可判断实践影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "相较现有中重度AD治疗，本条目未提供任何增量临床证据，仅提示在研产品进入审评阶段。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群标为中重度AD，但未披露入组标准、年龄范围、既往治疗史等，适用性无法判断。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-31T14:00:29Z"
 }
 }
 }
