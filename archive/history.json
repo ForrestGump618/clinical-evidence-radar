@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T03:10:16Z",
+ "updated_at": "2026-12-31T03:30:35Z",
  "items": {
   "cef6fe2fbbdc": {
    "title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
@@ -338,6 +338,22 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "ce5d44b66173": {
+   "title": "Recombinant lactoferrin preserves ferritin levels but does not improve endurance performance in healthy active adults.",
+   "title_zh": "重组乳铁蛋白可维持铁蛋白水平但未改善健康活跃成人的耐力表现",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-31T03:30:35Z",
+   "organization": "Journal of the International Society of Sports Nutrition",
+   "nct_id": null,
+   "pmid": "43257475",
+   "doi": "10.1080/15502783.2026.2779916",
+   "url": "https://europepmc.org/article/MED/43257475",
+   "evidence_value_score": 52,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ce278e907816": {
    "title": "Global disparities and clinical implications of familial pattern in Hidradenitis suppurativa: a meta-analysis with Asian cohort comparison.",
    "title_zh": "化脓性汗腺炎家族聚集模式的全球差异及临床意义：一项荟萃分析并亚洲队列比较",
@@ -369,6 +385,22 @@
    "evidence_value_score": 80,
    "clarity_level": "clear",
    "adds_new_evidence": "no"
+  },
+  "ce123c958616": {
+   "title": "School-based supplementation with iron and folic acid or multiple micronutrient tablets to address anaemia among adolescents in Burkina Faso and Zanzibar, Tanzania: a pooled analysis of two cluster-randomised trials.",
+   "title_zh": "布基纳法索与坦桑尼亚桑给巴尔学校铁叶酸或多种微量营养素补充改善青少年贫血：两项整群随机试验的合并分析",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-31T03:30:35Z",
+   "organization": "Journal of global health",
+   "nct_id": null,
+   "pmid": "43256880",
+   "doi": "10.7189/jogh.16.04305",
+   "url": "https://europepmc.org/article/MED/43256880",
+   "evidence_value_score": 72,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce96e6f9cbb1": {
    "title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
@@ -1249,6 +1281,22 @@
    "evidence_value_score": 60,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce30e6e335a7": {
+   "title": "Comparison of the Farra Eye Model and Kitaro dry lab for capsulorhexis training: A pilot study.",
+   "title_zh": "Farra 人工眼模型与 Kitaro 干性实验室模型用于连续环形撕囊训练的比较：一项先导研究",
+   "item_type": "research",
+   "specialty_id": "ophthalmology",
+   "published_at": "2026-12-29T00:00:00Z",
+   "first_seen_at": "2026-12-31T03:30:35Z",
+   "organization": "Indian journal of ophthalmology",
+   "nct_id": null,
+   "pmid": "43256981",
+   "doi": "10.4103/ijo.ijo_888_26",
+   "url": "https://europepmc.org/article/MED/43256981",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce2cffe4170a": {
    "title": "Evaluation of <i>Toxoplasma gondii</i> Positive Cases in Immunosuppressed Patients Reported From Türkiye using Pool Analysis Method.",
