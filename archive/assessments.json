@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-31T04:40:35Z",
+"updated_at": "2026-12-31T07:00:33Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -65090,6 +65090,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-31T04:40:35Z"
+}
+},
+"cefde05a3db7": {
+"hash": "683e9242b85f0b27",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Edopi Health Care Clinic 强调在越南使用超声手术技术进行隆乳",
+"summary_zh": "这是一则发布于 PR Newswire 的诊所宣传稿，宣称其采用超声手术器械并结合个体化手术规划开展隆乳手术，由 MD, MSc. Ho Cao Vu 主刀，强调对组织的保护。稿件未提供任何研究设计、病例数、结局指标或安全性数据，内容为机构自我推广性陈述。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有机构宣传性描述，摘要被截断，无明确研究问题、样本量、疗效或并发症数据，无法形成可核验的结论或推荐。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属企业或医疗机构资讯（type=drug_news）的二手宣传线索，非同行评议研究，无对照、无结局数据，对循证实践无贡献。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未报告任何新试验、新数据或系统性结果，超声手术器械用于隆乳的概念已有既往文献，本文未提供增量证据。",
+"key_points": [
+"为诊所自我宣传稿，非研究论文或监管文件",
+"未报告病例数、疗效、并发症或随访数据",
+"超声手术器械在整形外科的应用属既有技术，本文未提供新证据"
+],
+"limitations": [
+"无研究设计、样本量及结局指标，不能用于评估疗效或安全性",
+"宣传稿性质，存在选择性表述与商业利益冲突，未经同行评议",
+"摘要文本不完整，缺少可核验的临床细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "未描述任何研究设计、对照、样本量或测量方法，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无原始数据或统计结果，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告任何临床或患者报告结局，无法评估对实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未与现有技术或标准术式比较，无法评估相较既有证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未界定患者人群、适应证或排除标准，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益与并发症或不良事件数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-31T07:00:33Z"
 }
 }
 }

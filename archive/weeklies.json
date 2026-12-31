@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T05:10:15Z",
+ "updated_at": "2026-12-31T07:00:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T05:10:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 317 条；从当前候选池保留的 317 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T07:00:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 318 条；从当前候选池保留的 318 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 317,
-    "total_items": 1410,
+    "new_items": 318,
+    "total_items": 1411,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1308,6 +1308,7 @@
    "cefc6bab1409",
    "cefce4ec43a1",
    "cefddb1e22d6",
+   "cefde05a3db7",
    "cefea2f0a239",
    "cefec2f4bd6c",
    "ceff677b4e9f",
@@ -6701,6 +6702,23 @@
     "type": "guideline",
     "score": 58.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "cefde05a3db7",
+    "title": "Edopi Health Care Clinic 强调在越南使用超声手术技术进行隆乳",
+    "original_title": "Edopi Health Care Clinic Highlights the Use of Ultrasonic Surgical Technology in Breast Augmentation in Vietnam",
+    "summary": "这是一则发布于 PR Newswire 的诊所宣传稿，宣称其采用超声手术器械并结合个体化手术规划开展隆乳手术，由 MD, MSc. Ho Cao Vu 主刀，强调对组织的保护。稿件未提供任何研究设计、病例数、结局指标或安全性数据，内容为机构自我推广性陈述。",
+    "url": "https://www.prnewswire.com/news-releases/edopi-health-care-clinic-highlights-the-use-of-ultrasonic-surgical-technology-in-breast-augmentation-in-vietnam-302976876.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cefde05a3db7",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cefde05a3db7.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2026-12-31T06:50:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

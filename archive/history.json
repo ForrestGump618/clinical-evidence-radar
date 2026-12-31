@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T05:10:15Z",
+ "updated_at": "2026-12-31T07:00:17Z",
  "items": {
+  "cefde05a3db7": {
+   "title": "Edopi Health Care Clinic Highlights the Use of Ultrasonic Surgical Technology in Breast Augmentation in Vietnam",
+   "title_zh": "Edopi Health Care Clinic 强调在越南使用超声手术技术进行隆乳",
+   "item_type": "drug_news",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-31T06:50:00Z",
+   "first_seen_at": "2026-12-31T07:00:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/edopi-health-care-clinic-highlights-the-use-of-ultrasonic-surgical-technology-in-breast-augmentation-in-vietnam-302976876.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cef6fe2fbbdc": {
    "title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
    "title_zh": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
@@ -21334,7 +21350,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "gastroenterology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",
