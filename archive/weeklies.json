@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T14:00:15Z",
+ "updated_at": "2026-12-31T14:20:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T14:00:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 327 条；从当前候选池保留的 327 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T14:20:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 328 条；从当前候选池保留的 328 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 327,
-    "total_items": 1405,
+    "new_items": 328,
+    "total_items": 1406,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1199,6 +1199,7 @@
    "ce9df41b43c0",
    "cea026b6e8ed",
    "cea23289ed34",
+   "cea6819afe0e",
    "cea6dcc3799f",
    "cea71176920c",
    "cea7d3b44954",
@@ -6880,6 +6881,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 7.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cea6819afe0e",
+    "title": "礼来将Zepbound降价以应对诺和诺德新肥胖药Glemway",
+    "original_title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+    "summary": "Endpoints News报道，礼来将Zepbound前两个月的价格下调100美元，以应对诺和诺德新上市的肥胖药Glemway。该报道属于产业资讯，未提供临床试验结果、疗效或安全性数据，也未提供指南推荐。价格与可及性信息可能影响市场，但不能据此比较两药疗效，也不构成新增循证医学证据。",
+    "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea6819afe0e",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea6819afe0e.html",
+    "source_name": "Endpoints News",
+    "venue": "Endpoints News",
+    "published_at": "2026-12-31T14:12:16Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 1.5,
     "score_label": "信息不足",
     "tags": []
    }

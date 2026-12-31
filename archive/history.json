@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T14:00:15Z",
+ "updated_at": "2026-12-31T14:20:15Z",
  "items": {
+  "cea6819afe0e": {
+   "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
+   "title_zh": "礼来将Zepbound降价以应对诺和诺德新肥胖药Glemway",
+   "item_type": "drug_news",
+   "specialty_id": "endocrinology",
+   "published_at": "2026-12-31T14:12:16Z",
+   "first_seen_at": "2026-12-31T14:20:15Z",
+   "organization": "Endpoints News",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://endpoints.news/lilly-cuts-zepbound-price-to-take-on-novos-new-obesity-med-glemway/",
+   "evidence_value_score": 12,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
+  },
   "cec0433930c0": {
    "title": "NDA Accepted by NMPA for Vcare PharmaTech's VC005 Tablets, the Company's Third Self-Developed Class 1 Innovative Drug",
    "title_zh": "NMPA受理江苏Vcare PharmaTech（维可爱）VC005片NDA，为公司第三个自主研发1类创新药",

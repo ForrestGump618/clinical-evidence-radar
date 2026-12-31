@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-31T14:00:29Z",
+"updated_at": "2026-12-31T14:20:31Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -65640,6 +65640,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-31T14:00:29Z"
+}
+},
+"cea6819afe0e": {
+"hash": "178574ba810964da",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "礼来将Zepbound降价以应对诺和诺德新肥胖药Glemway",
+"summary_zh": "Endpoints News报道，礼来将Zepbound前两个月的价格下调100美元，以应对诺和诺德新上市的肥胖药Glemway。该报道属于产业资讯，未提供临床试验结果、疗效或安全性数据，也未提供指南推荐。价格与可及性信息可能影响市场，但不能据此比较两药疗效，也不构成新增循证医学证据。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "报道对降价这一商业信息的表述较明确，但没有提供临床结果、终点数据或治疗推荐；因此无法形成关于疗效、安全性或临床选择的明确结论。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属于二手产业新闻，无研究设计、样本量、对照、终点或安全性数据，也未经同行评议全文验证；只能作为价格与市场动态线索，不能作为疗效或指南依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未新增相较现有标准治疗或既往证据的临床证据；仅有药品定价与商业竞争信息，不改变疗效或安全性证据体系。",
+"key_points": [
+"礼来将Zepbound前两个月价格下调100美元。",
+"报道将这一降价描述为应对诺和诺德新肥胖药Glemway的竞争举措。",
+"报道未提供临床试验数据或指南推荐，不能据此推断两药疗效或安全性差异。"
+],
+"limitations": [
+"无原始研究数据或同行评议全文，属于二手产业资讯。",
+"价格细节可能随地区、支付方和合同条款变化，报道未说明适用范围。",
+"不能从定价信息推断比较疗效、安全性或成本效果。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计、样本或统计分析，属新闻报道，方法学质量不可评。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床终点或安全性数据，疗效证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "价格调整可能影响可及性和用药选择，但无临床结局数据支持直接临床影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "未提供相较现有治疗的新临床证据，仅商业定价信息。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适用患者、地区与支付体系，无法评估适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效和安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-31T14:20:31Z"
 }
 }
 }
