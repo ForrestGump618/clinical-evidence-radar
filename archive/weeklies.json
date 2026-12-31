@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T07:10:30Z",
+ "updated_at": "2026-12-31T09:00:21Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T07:10:30Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 318 条；从当前候选池保留的 318 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T09:00:21Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 320 条；从当前候选池保留的 320 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 318,
-    "total_items": 1411,
+    "new_items": 320,
+    "total_items": 1413,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1183,6 +1183,7 @@
    "ce94fd056078",
    "ce965f64692b",
    "ce96e6f9cbb1",
+   "ce9785f35736",
    "ce97b158c437",
    "ce97c7c0af8c",
    "ce98c526b82f",
@@ -1229,6 +1230,7 @@
    "cebdb83d126c",
    "cebe122dd91f",
    "cebe61e81d07",
+   "cebe87076eaa",
    "cebfd34ad3d5",
    "cec0f11f6b1a",
    "cec128b1cfbc",
@@ -6719,6 +6721,40 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce9785f35736",
+    "title": "分析显示部分999急救呼叫从拨打到入院或出院耗时近18小时",
+    "original_title": "Some 999 calls take almost 18 hours to resolve, analysis finds",
+    "summary": "英国智库King's Fund基于NHS England数据（2026年10月）分析第2类急救呼叫（包括卒中、癫痫、烧伤等）的救护车响应、交接、急诊救治等待及入院/出院等待时间。结果发现延迟最长的患者从拨打999到入院或出院等待1065分钟（近18小时），较2019年的10小时42分钟上升66%。本文为BMJ新闻报道而非同行评议原始研究，摘要被截断，平均等待时间等结果不完整。",
+    "url": "http://www.bmj.com/content/395/bmj-2026-101819.short?rss=1",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce9785f35736",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce9785f35736.html",
+    "source_name": "BMJ · Recent Articles",
+    "venue": "BMJ · Recent Articles",
+    "published_at": "2026-12-31T07:55:48Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 27.5,
+    "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "cebe87076eaa",
+    "title": "分析显示60岁以上人群酒精相关肝病住院治疗量激增",
+    "original_title": "Alcohol related liver disease: Hospital care surges among over 60s, analysis finds",
+    "summary": "NHS England数据分析显示，疫情后60岁及以上人群严重酒精相关肝病的住院治疗量上升：2025-26年60-79岁患者因酒精性肝硬化住院12,395例次，较2019-20年的9,167例次增加35%。75-79岁组增幅更大，由大流行前的926例次升至1,387例次（近50%）。同期Health Survey for England显示65-74岁人群29%每周饮酒超过推荐14单位，为25-34岁人群（14%）的两倍以上。",
+    "url": "http://www.bmj.com/content/395/bmj-2026-101815.short?rss=1",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebe87076eaa",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebe87076eaa.html",
+    "source_name": "BMJ · Recent Articles",
+    "venue": "BMJ · Recent Articles",
+    "published_at": "2026-12-31T07:40:47Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
