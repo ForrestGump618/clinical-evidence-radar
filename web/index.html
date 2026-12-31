@@ -15,8 +15,18 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"临床证据雷达","alternateName":"Clinical Evidence Radar","url":"https://forrestgump618.github.io/clinical-evidence-radar/","description":"追踪关键临床试验结果与权威临床指南，按医学学科整理，并用可解释评分区分证据价值、确定性与临床意义。","inLanguage":"zh-CN","publisher":{"@type":"Organization","name":"临床证据雷达","url":"https://forrestgump618.github.io/clinical-evidence-radar/"}}</script>
 <style>.weekly-top-link{display:inline-flex;align-items:center;justify-content:center;height:32px;padding:0 10px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.72);color:var(--text-2);font-size:11.5px;font-weight:650;text-decoration:none;white-space:nowrap}.weekly-top-link:hover{color:var(--accent);border-color:var(--line-strong)}.visit-counter{display:flex;flex-wrap:wrap;align-items:center;gap:3px 9px;margin-top:8px;color:var(--text-3);font-size:10px;line-height:1.6}.visit-counter b{color:var(--text);font-variant-numeric:tabular-nums}.visit-fallback{opacity:.72}body:has(#busuanzi_value_site_pv:not(:empty)) .visit-fallback{display:none}</style>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/app.css?v=20261230c">
-  <script src="./assets/app.js?v=20261230c" defer></script>
+  <script>
+    // 首次访问让首屏快照和样式、脚本并行传输。回访继续用 IndexedDB 与轻量版本检查。
+    (function () {
+      try {
+        if (sessionStorage.getItem('ce-boot') || document.hidden) return;
+        window.radarBoot = fetch('./data/start.json', { cache: 'no-store', signal: AbortSignal.timeout?.(12000) })
+          .then(response => response.ok ? response.json() : null).catch(() => null);
+      } catch (_) { /* 本地存储受限时交由应用按常规路径加载 */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="./assets/app.css?v=20261231e">
+  <script src="./assets/app.js?v=20261231e" defer></script>
   <script>
     function clinicalPreferredTheme() {
       try {
@@ -119,20 +129,55 @@
     (function(){
       var root=document.querySelector('[data-network]'); if(!root) return;
       var btn=root.querySelector('.network-toggle'), menu=root.querySelector('.network-menu');
-      var closeTimer=null, reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var closeTimer=null, frame=0, focusTimer=0, timer=0, reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       function finish(){ if(!root.classList.contains('is-open')) menu.hidden=true; }
-      function open(){ clearTimeout(closeTimer); menu.hidden=false; requestAnimationFrame(function(){ root.classList.add('is-open'); btn.setAttribute('aria-expanded','true'); }); }
-      function close(focus){ root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); clearTimeout(closeTimer); closeTimer=setTimeout(finish, reduce?0:190); if(focus) btn.focus(); }
-      btn.addEventListener('click',function(event){ event.stopPropagation(); if(root.classList.contains('is-open')) close(false); else open(); });
-      btn.addEventListener('keydown',function(event){ if(event.key==='ArrowDown'){ event.preventDefault(); open(); setTimeout(function(){ var first=menu.querySelector('a.network-link'); if(first) first.focus(); },40); } });
+      function open(){
+        clearTimeout(closeTimer); cancelAnimationFrame(frame);
+        menu.hidden=false; menu.inert=false; btn.setAttribute('aria-expanded','true');
+        frame=requestAnimationFrame(function(){ root.classList.add('is-open'); });
+      }
+      function close(focus){
+        clearTimeout(timer); clearTimeout(focusTimer); cancelAnimationFrame(frame);
+        menu.inert=true; root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false');
+        clearTimeout(closeTimer); closeTimer=setTimeout(finish, reduce?0:190); if(focus) btn.focus();
+      }
+      function expanded(){ return btn.getAttribute('aria-expanded')==='true'; }
+      btn.addEventListener('click',function(event){ event.stopPropagation(); if(expanded()) close(false); else open(); });
+      btn.addEventListener('keydown',function(event){
+        if(event.key!=='ArrowDown') return;
+        event.preventDefault(); open();
+        var attempts=0;
+        function focusFirst(){
+          if(!expanded()) return;
+          var first=menu.querySelector('a.network-link');
+          first?.focus({preventScroll:true});
+          if(first && document.activeElement!==first && attempts++<12) focusTimer=setTimeout(focusFirst,20);
+        }
+        clearTimeout(focusTimer); focusTimer=setTimeout(focusFirst,20);
+      });
       menu.addEventListener('keydown',function(event){ var items=Array.prototype.slice.call(menu.querySelectorAll('a.network-link')); if(!items.length) return; var i=items.indexOf(document.activeElement); if(event.key==='ArrowDown'){ event.preventDefault(); items[(i+1)%items.length].focus(); } else if(event.key==='ArrowUp'){ event.preventDefault(); items[(i-1+items.length)%items.length].focus(); } else if(event.key==='Home'){ event.preventDefault(); items[0].focus(); } else if(event.key==='End'){ event.preventDefault(); items[items.length-1].focus(); } });
-      document.addEventListener('click',function(event){ if(!root.contains(event.target)) close(false); });
-      document.addEventListener('keydown',function(event){ if(event.key==='Escape' && root.classList.contains('is-open')) close(true); });
-      var prefetched={};
-      function prefetch(href){ if(prefetched[href]) return; prefetched[href]=true; var link=document.createElement('link'); link.rel='prefetch'; link.as='document'; link.href=href; document.head.appendChild(link); }
-      root.querySelectorAll('a.network-link').forEach(function(a){ a.addEventListener('pointerenter',function(){ prefetch(a.href); }); a.addEventListener('focus',function(){ prefetch(a.href); }); a.addEventListener('click',function(){ close(false); }); });
-
-      window.addEventListener('pageshow',function(){ closeTimer=null; root.classList.remove('is-open'); btn.setAttribute('aria-expanded','false'); menu.hidden=true; });
+      document.addEventListener('click',function(e){ if(expanded() && !root.contains(e.target)) close(false); });
+      document.addEventListener('keydown',function(e){ if(e.key==='Escape' && expanded()) close(true); });
+      root.addEventListener('focusout',function(e){ if(expanded() && e.relatedTarget && !root.contains(e.relatedTarget)) close(false); });
+      var prefetched=new Set();
+      function cancel(){ clearTimeout(timer); }
+      function schedule(e){
+        cancel();
+        var a=e.currentTarget;
+        if(e.pointerType==='touch'||navigator.connection?.saveData||navigator.connection?.effectiveType?.includes('2g')) return;
+        timer=setTimeout(function(){
+          if(!expanded()||document.hidden||prefetched.has(a.href)) return;
+          prefetched.add(a.href);
+          var link=document.createElement('link'); link.rel='prefetch'; link.as='document'; link.href=a.href; document.head.appendChild(link);
+        },160);
+      }
+      root.querySelectorAll('a.network-link').forEach(function(a){
+        a.addEventListener('pointerenter',schedule); a.addEventListener('pointerleave',cancel);
+        a.addEventListener('focus',schedule); a.addEventListener('blur',cancel);
+        a.addEventListener('click',function(){ close(false); });
+      });
+      document.addEventListener('visibilitychange', cancel);
+      window.addEventListener('pageshow',function(e){ if(e.persisted){ close(false); menu.hidden=true; } });
     })();
   </script>
 </body>

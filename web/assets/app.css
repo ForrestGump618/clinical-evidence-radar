@@ -743,3 +743,11 @@ body:has(#busuanzi_value_site_uv:not(:empty)) .site-visit-panel .visit-fallback 
   .view-enter .hero-metrics { animation-delay:150ms }
   @keyframes echo-rise { from { opacity:0; transform:translateY(12px) } }
 }
+
+.missing-bookmark { display:flex; flex-wrap:wrap; align-items:center; gap:10px; padding:16px 0; overflow-wrap:anywhere; }
+.missing-bookmark span { flex:1 1 14rem; }
+.source-unavailable { font-size:.85rem; opacity:.8; }
+[data-action="bookmark"] { touch-action:manipulation; }
+@media (pointer:coarse) {
+  .bookmark-btn, .feed-side .bookmark-btn, .spotlight-card.compact .bookmark-btn { min-width:44px; min-height:44px; }
+}

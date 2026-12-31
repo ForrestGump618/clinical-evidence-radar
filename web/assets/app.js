@@ -36,7 +36,7 @@
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const num = (n) => Number(n || 0).toLocaleString('en-US');
-  const safeUrl = (u) => { try { const x = new URL(String(u), location.href); return ['http:', 'https:'].includes(x.protocol) ? x.href : '#'; } catch (_) { return '#'; } };
+  const safeUrl = (u) => { try { const x = new URL(String(u || '')); return ['http:', 'https:'].includes(x.protocol) ? x.href : '#'; } catch (_) { return '#'; } };
   const pad2 = (n) => String(n).padStart(2, '0');
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -105,14 +105,224 @@
       };
     } catch (_) {}
   }
-  function loadBookmarks() {
-    try {
-      const saved = JSON.parse(localStorage.getItem('ce-bookmarks') || '[]');
-      if (Array.isArray(saved)) { state.bookmarkOrder = saved.filter((x) => typeof x === 'string'); state.bookmarks = new Set(state.bookmarkOrder); }
-    } catch (_) {}
+  // 收藏只保存稳定 ID。写入失败时保留上一次成功的状态，避免误报。
+  const BOOKMARK_KEY = 'ce-bookmarks';
+  function readBookmarks() {
+    const raw = localStorage.getItem(BOOKMARK_KEY);
+    if (!raw) return [];
+    let rows;
+    try { rows = JSON.parse(raw); } catch (_) { return []; }
+    return Array.isArray(rows) ? [...new Set(rows.filter(id => typeof id === 'string' && id.trim()))] : [];
   }
-  function saveBookmarks() { try { localStorage.setItem('ce-bookmarks', JSON.stringify(state.bookmarkOrder)); } catch (_) {} }
-  function updateBookmarkCount() { const n = state.bookmarks.size; const el = $('#bookmark-count'); if (el) el.textContent = String(n); }
+  function applyBookmarks(rows) {
+    state.bookmarkOrder = rows;
+    state.bookmarks = new Set(rows);
+  }
+  function loadBookmarks() {
+    try { applyBookmarks(readBookmarks()); } catch (_) { /* 禁用存储时仍可浏览 */ }
+  }
+  function updateBookmarkCount() {
+    const count = $('#bookmark-count');
+    if (!count) return;
+    count.textContent = String(state.bookmarks.size);
+
+  }
+  function syncBookmarkButtons() {
+    updateBookmarkCount();
+    for (const button of $$('[data-action="bookmark"]')) {
+      const active = state.bookmarks.has(button.dataset.id);
+      if (button.getAttribute('aria-pressed') === String(active)) continue;
+      const action = active ? '取消收藏' : '收藏';
+      const label = button.getAttribute('aria-label') || '';
+      const title = label.includes('：') ? label.substring(label.indexOf('：') + 1) : '';
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+      button.setAttribute('aria-label', title ? action + '：' + title : action);
+      button.title = action;
+      const text = $('.bookmark-label', button);
+      if (text) text.textContent = active ? '已收藏' : '收藏';
+    }
+  }
+  function bookmarkItem(id) {
+    return state.details.get(id) || state.itemMap.get(id) || state.catalogMap?.[id] || state.homeItems?.get(id);
+  }
+  async function ensureBookmarks() {
+    const missing = state.bookmarkOrder.filter(id => !bookmarkItem(id));
+    if (!missing.length) return;
+    // 少量收藏按分片读取，大清单用单个索引，避免并发成百上千个请求。
+    if (missing.length > 8) {
+      await loadCatalog();
+      return;
+    }
+    await Promise.allSettled(missing.map(ensureDetail));
+  }
+  function bookmarkRows(card) {
+    return state.bookmarkOrder.map(id => {
+      const item = bookmarkItem(id);
+      if (item) return card(item);
+      return `<div class="missing-bookmark"><span>当前快照暂未载入这条收藏 · ${esc(id)}</span>
+        <button type="button" class="btn btn-sm" data-action="retry-bookmarks">重试</button>
+        <button type="button" class="btn btn-sm" data-action="bookmark" aria-pressed="true" data-id="${esc(id)}">取消收藏</button></div>`;
+    }).join('');
+  }
+  async function refreshBookmarks(focusIndex = -1) {
+    syncBookmarkButtons();
+    if (!state.meta || state.route.name !== 'bookmarks') return;
+    const route = state.route;
+    try { await ensureBookmarks(); } catch (_) { toast('收藏读取失败，已保留本机记录'); }
+    if (state.route !== route || parseHash().name !== 'bookmarks') return;
+    render({ silent: true });
+    if (focusIndex >= 0) {
+      const buttons = $$('#view [data-action="bookmark"]');
+      (buttons[Math.min(focusIndex, buttons.length - 1)] || $('#view a'))?.focus({ preventScroll: true });
+    }
+  }
+  function toggleBookmark(button) {
+    const id = button.dataset.id;
+    if (!id) return;
+    const index = state.route.name === 'bookmarks' ? state.bookmarkOrder.indexOf(id) : -1;
+    const add = button.getAttribute('aria-pressed') !== 'true';
+    try {
+      const next = readBookmarks().filter(key => key !== id);
+      if (add) next.unshift(id);
+      localStorage.setItem(BOOKMARK_KEY, JSON.stringify(next));
+      applyBookmarks(next);
+    } catch (_) {
+      toast('本机存储不可用或空间不足，收藏未更改');
+      return;
+    }
+    toast(add ? '已加入收藏' : '已取消收藏', 'bookmark');
+    refreshBookmarks(index);
+  }
+  function reloadBookmarks() {
+    const old = state.bookmarkOrder;
+    loadBookmarks();
+    if (old.length !== state.bookmarkOrder.length || old.some((id, i) => id !== state.bookmarkOrder[i])) refreshBookmarks();
+  }
+  window.addEventListener('storage', event => {
+    if (event.key === BOOKMARK_KEY || event.key === null) reloadBookmarks();
+  });
+  window.addEventListener('pageshow', event => { if (event.persisted) reloadBookmarks(); });
+
+  // 只在同一个详情目标上持续停留才预读。卡片内的书签、摘要、分类链接各自独立。
+  function itemTarget(target) {
+    if (!(target instanceof Element) || target.closest('button, input, summary, select, textarea, [contenteditable], [data-action]')) return '';
+    const el = target.closest('a, [data-href]');
+    const raw = el?.getAttribute('href') || el?.dataset.href || '';
+    return raw.startsWith('#/item/') ? raw.slice(7) : '';
+  }
+  function bindIntent() {
+    let timer, hovered = '';
+    function cancel() { clearTimeout(timer); hovered = ''; }
+    function request(id) {
+      if (!id || !state.meta || document.hidden || navigator.connection?.saveData || navigator.connection?.effectiveType?.includes('2g')) return;
+      try { ensureDetail(decodeURIComponent(id)).catch(() => {}); } catch (_) { /* 非法链接交由路由处理 */ }
+    }
+    function schedule(event) {
+      const id = itemTarget(event.target);
+      if (event.pointerType === 'touch' || id === hovered) return;
+      cancel();
+      if (!id) return;
+      hovered = id;
+      timer = setTimeout(() => {
+        if (event.target.isConnected && hovered === id) request(id);
+      }, 160);
+    }
+    document.addEventListener('pointerover', schedule, { passive: true });
+    document.addEventListener('pointerout', e => {
+      if (hovered && itemTarget(e.relatedTarget) !== hovered) cancel();
+    }, { passive: true });
+    document.addEventListener('pointerdown', e => {
+      cancel();
+      if (e.button === 0 && e.pointerType !== 'touch') request(itemTarget(e.target));
+    }, { passive: true });
+    document.addEventListener('focusin', e => { if (e.target.matches(':focus-visible') && !(e.target.closest('#view') && state.restoring)) schedule(e); });
+    document.addEventListener('focusout', cancel);
+    document.addEventListener('pointercancel', cancel);
+    document.addEventListener('visibilitychange', cancel);
+    window.addEventListener('hashchange', cancel);
+    window.addEventListener('pagehide', cancel);
+    // 鼠标中键在卡片空白区会被浏览器的自动滚动接管。真实链接保留原生行为。
+    document.addEventListener('mousedown', e => {
+      if (e.button === 1 && !e.target.closest('a, button, input, textarea, select, summary, [contenteditable], .feed-abstract, .card-abstract') &&
+          e.target.closest('[data-href], [data-external]')) e.preventDefault();
+    });
+    document.addEventListener('auxclick', e => { if (e.button === 1) followCard(e); });
+  }
+  function followCard(event) {
+    const target = event.target;
+    if (event.defaultPrevented || event.altKey || target.closest('a, button, summary, input, textarea, select, [contenteditable], .feed-abstract, .card-abstract')) return;
+    const card = target.closest('[data-href], [data-external]');
+    const selection = window.getSelection();
+    if (!card || (selection && !selection.isCollapsed && card.contains(selection.anchorNode))) return;
+    const href = card.dataset.href || safeUrl(card.dataset.external);
+    if (!href || href === '#') return;
+    if (card.dataset.external || event.button === 1 || event.ctrlKey || event.metaKey || event.shiftKey) {
+      window.open(href, '_blank', 'noopener,noreferrer');
+    } else if (event.button === 0) {
+      if (state.searchOpen) closeSearch(false);
+      location.hash = href;
+    }
+  }
+
+  // 返回信息与浏览器历史条目绑定。刷新详情仍可回到入口，直达链接不会借用别的列表。
+  function rememberListPosition(event) {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.shiftKey || event.altKey || event.metaKey || !itemTarget(event.target)) return;
+    if (state.route.name === 'detail') {
+      state.returnState = history.state?.radarOrigin || state.returnState;
+      return;
+    }
+    const selection = window.getSelection();
+    if (selection && !selection.isCollapsed && !event.target.closest('a')) return;
+    const saved = {
+      hash: location.hash || '#/', scrollY: Math.round(window.scrollY), filters: { ...state.filters },
+      page: state.list?.page, unreadOnly: state.unreadOnly, watchLimit: state.watchLimit,
+      target: itemTarget(event.target), rails: $$('[data-edge-scroll]').map(el => el.scrollLeft)
+    };
+    state.returnState = saved;
+    try { history.replaceState({ ...history.state, radarList: saved }, ''); } catch (_) { /* 保留内存中的返回位置 */ }
+  }
+  function enterRoute(previous, next) {
+    const entry = history.state;
+    if (next.name === 'detail') {
+      const saved = entry?.radarOrigin || state.returnState;
+      if (saved && !entry?.radarOrigin) {
+        const depth = previous.name === 'detail' ? (saved.depth || 1) + 1 : 1;
+        state.returnState = { ...saved, depth };
+        try { history.replaceState({ ...entry, radarOrigin: state.returnState }, ''); } catch (_) { /* 仍可通过列表地址返回 */ }
+      } else state.returnState = saved;
+      return null;
+    }
+    const saved = entry?.radarList || (previous.name === 'detail' && state.returnState);
+    state.returnState = null;
+    if (!saved || saved.hash !== (location.hash || '#/')) return null;
+    Object.assign(state.filters, saved.filters);
+    if (saved.watchLimit) { state.unreadOnly = saved.unreadOnly; state.watchLimit = saved.watchLimit; }
+    return saved;
+  }
+  function backToList() {
+    const saved = history.state?.radarOrigin;
+    if (saved?.depth && saved.depth < history.length) history.go(-saved.depth);
+    else location.hash = state.returnState?.hash || '#/all';
+  }
+  function restorePosition(saved) {
+    const route = state.route;
+    function place() {
+      if (state.route !== route || saved.hash !== (location.hash || '#/')) return;
+      scrollInstant(saved.scrollY);
+      $$('[data-edge-scroll]').forEach((el, i) => { if (saved.rails?.[i]) el.scrollLeft = saved.rails[i]; });
+    }
+    place();
+    requestAnimationFrame(() => {
+      place();
+      if (state.route !== route || document.activeElement !== document.body) return;
+      const link = $$('#view a[href^="#/item/"]').find(el => itemTarget(el) === saved.target && el.getBoundingClientRect().bottom > 0 && el.getBoundingClientRect().top < innerHeight);
+      state.restoring = true;
+      link?.focus({ preventScroll: true });
+      state.restoring = false;
+    });
+  }
+
   function bookmarked(id) { return state.bookmarks.has(id); }
   function bookmarkBtn(item) { return `<button class="bookmark-btn${bookmarked(item.id) ? ' active' : ''}" type="button" data-action="bookmark" data-id="${esc(item.id)}" aria-label="${bookmarked(item.id) ? '取消收藏' : '收藏'}：${esc(item.assessment?.title_zh || item.title)}" aria-pressed="${bookmarked(item.id)}">${icon('bookmark', 16)}</button>`; }
 
@@ -128,8 +338,15 @@
     if (parts[0] === 'specialty' && parts[1]) return { name: 'specialty', id: parts[1] };
     return { name: 'notfound' };
   }
+  async function firstSnapshot() {
+    const early = window.radarBoot;
+    delete window.radarBoot;
+    const data = (early && await early) || await fetchJSON('./data/start.json');
+    try { sessionStorage.setItem('ce-boot', '1'); } catch (_) {}
+    return data;
+  }
   async function fetchJSON(path) {
-    const r = await fetch(path + (path.includes('?') ? '&' : '?') + 't=' + Date.now(), { cache: 'no-store' });
+    const r = await fetch(path, { cache: 'no-store', signal: AbortSignal.timeout?.(15000) });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.json();
   }
@@ -148,7 +365,7 @@
     if (memCache.has(key)) return memCache.get(key);
     const cached = await idbGet(key);
     if (cached !== null && cached !== undefined) { memCache.set(key, cached); return cached; }
-    const response = await fetch(url, { cache: 'default' });
+    const response = await fetch(url, { cache: 'default', signal: AbortSignal.timeout?.(15000) });
     if (!response.ok) throw new Error('HTTP ' + response.status);
     const data = await response.json();
     if (version !== state.meta?.site?.data_version) throw new Error('数据版本已切换');
@@ -161,13 +378,14 @@
     state.loading = false; state.error = '';
     updateStatus(); updateBookmarkCount();
   }
-  async function fetchFreshMeta() {
-    const meta = await fetchJSON('./data/start.json').catch(() => fetchJSON('./data/meta.json'));
+  async function fetchFreshMeta(initial = false) {
+    const meta = await (initial ? firstSnapshot() : fetchJSON('./data/start.json')).catch(() => fetchJSON('./data/meta.json'));
     applyMeta(meta); idbSet('ce:meta', meta);
     return meta;
   }
   function resetVersionedState() {
-    state.details = new Map(); state.detailBuckets = new Map(); state.abstracts = new Map(); state.abstractBuckets = new Map();
+    state.detailPromises = new Map(); state.details = new Map(); state.detailBuckets = new Map(); state.abstracts = new Map(); state.abstractBuckets = new Map();
+    state.homeItems = null; state.items = []; state.itemMap = new Map(); state.listToken++;
     memCache.clear(); searchUI?.invalidate(); state.home = null; state.catalog = null; state.catalogMap = null;
     state.hot = null; state.hotLoading = false; state.hotError = '';
     state.weeklyIndex = null; state.weeklyData = null; state.weeklyLoading = false; state.weeklyError = ''; state.weeklyReq = 0;
@@ -177,6 +395,8 @@
     const version = state.meta?.site?.data_version || '';
     if (state.home && state.home.version === version) return;
     state.home = state.meta?.home || await fetchVersioned(state.meta?.storage?.home || './data/home.json');
+    const groups = ['priorities', 'latest', 'insights', 'conferences'];
+    state.homeItems = new Map(groups.flatMap(group => state.home[group] || []).map(item => [item.id, item]));
   }
   async function loadCatalog() {
     if (state.catalogMap) return state.catalogMap;
@@ -192,6 +412,8 @@
     finally { state.hotLoading = false; }
   }
   async function ensureDetail(id) {
+    if (!/^[a-z0-9_-]{2,128}$/i.test(id)) return null;
+    const epoch = state.details;
     if (state.details.has(id)) return state.details.get(id);
     state.detailPromises = state.detailPromises || new Map();
     if (state.detailPromises.has(id)) return state.detailPromises.get(id);
@@ -199,21 +421,16 @@
     const promise = (async () => {
       if (!state.detailBuckets.has(bucket)) {
         const data = await fetchVersioned(`${state.meta?.storage?.details_base || './data/details'}/${bucket}.json`);
+
+        if (epoch !== state.details) return null;
         state.detailBuckets.set(bucket, data);
         for (const [key, value] of Object.entries(data || {})) state.details.set(key, value);
       }
       return state.details.get(id) || null;
     })();
     state.detailPromises.set(id, promise);
-    try { return await promise; } finally { state.detailPromises.delete(id); }
+    try { return await promise; } finally { if (state.detailPromises.get(id) === promise) state.detailPromises.delete(id); }
   }
-  function detailIdFromTarget(target) {
-    const el = target && target.closest && target.closest('a[href^="#/item/"], [data-href^="#/item/"]'); if (!el) return '';
-    const raw = el.getAttribute('href') || el.dataset.href || ''; const m = raw.match(/#\/item\/([^/?#]+)/); if (!m) return '';
-    try { return decodeURIComponent(m[1]); } catch (_) { return m[1]; }
-  }
-  let clinicalPrefetchTimer = 0;
-  function prefetchClinicalDetail(id) { if (!id || state.details.has(id)) return; ensureDetail(id).catch(() => {}); }
   async function ensureAbstract(id) {
     if (state.abstracts.has(id)) return state.abstracts.get(id);
     const bucket = (String(id).slice(-2) || '00').toLowerCase();
@@ -259,10 +476,14 @@
       const full = await fetchVersioned('./data/meta.json');
       state.meta = { ...state.meta, source_health: full.source_health, conferences: full.conferences, methodology: full.methodology };
     }
-    if (r.name === 'detail') { await ensureDetail(r.id); return; }
+    if (r.name === 'detail') {
+      try { await ensureDetail(r.id); }
+      catch (_) { if (r === state.route) state.detailError = '详情加载失败，请重试'; }
+      return;
+    }
     if (r.name === 'weekly') { await loadWeeklyForRoute(); return; }
     if (r.name === 'home') { await loadHomeData(); return; }
-    if (r.name === 'bookmarks') { await loadCatalog(); return; }
+    if (r.name === 'bookmarks') { try { await ensureBookmarks(); } catch (_) { toast('收藏索引暂不可用，已保留本机记录'); } return; }
     if (r.name === 'hot') { await loadHotData(); return; }
     if (['about', 'specialties', 'notfound'].includes(r.name)) return;
     const view = computeViewKey(); if (!view) return;
@@ -306,7 +527,8 @@
     if (needsFetch) {
       const token = ++state.routeToken;
       const view = $('#view'); if (view) { view.classList.add('is-refreshing'); view.setAttribute('aria-busy', 'true'); }
-      try { await ensureRouteData(true); } catch (_) {}
+      try { await ensureRouteData(true); }
+      catch (_) { if (token === state.routeToken && next.name === 'detail') state.detailError = '详情加载失败'; }
       if (token !== state.routeToken) return;
       state.routeLoading = false; render(); view?.classList.remove('is-refreshing'); scrollInstant(0);
     } else {
@@ -335,13 +557,15 @@
     return true;
   }
   async function checkForUpdate() {
-    if (document.hidden || !state.meta || state.searchOpen) return;
+    if (document.hidden || !state.meta || state.searchOpen || state.polling || state.pendingMeta) return;
+    state.polling = true;
     try {
       if (await versionCurrent()) return;
       const m = await fetchJSON('./data/start.json');
       if (m.site?.data_version && m.site.data_version !== state.meta.site?.data_version) {
         const typing = Boolean(document.activeElement && /INPUT|TEXTAREA/.test(document.activeElement.tagName));
-        if (state.route.name === 'detail' || typing || state.searchOpen) {
+        if (state.route.name === 'detail' || typing || state.searchOpen || window.scrollY > 160 || document.hidden ||
+            document.querySelector('[data-action="card-abstract"][aria-expanded="true"]')) {
           state.pendingMeta = m;
           toast('发现新版本，返回列表后自动更新');
           return;
@@ -350,7 +574,7 @@
         await ensureRouteData(true); render({ silent: true });
         toast('数据已更新至最新快照');
       }
-    } catch (_) {}
+    } catch (_) {} finally { state.polling = false; }
   }
   function toast(msg) {
     const region = $('#toast-region'); if (!region) return;
@@ -361,22 +585,6 @@
     const top = Math.max(0, Number(y) || 0);
     try { window.scrollTo({ top, left: 0, behavior: 'instant' }); } catch (_) { window.scrollTo(0, top); }
   }
-  const RETURN_KEY = 'ce-return-v1';
-  function readReturnState() {
-    if (state.returnState) return state.returnState;
-    try { const saved = JSON.parse(sessionStorage.getItem(RETURN_KEY) || 'null'); return saved && typeof saved === 'object' ? saved : null; } catch (_) { return null; }
-  }
-  function rememberListPosition() {
-    if (state.route.name === 'detail') return;
-    const saved = { hash: location.hash || '#/', scrollY: Math.round(window.scrollY), filters: JSON.parse(JSON.stringify(state.filters)) };
-    state.returnState = saved;
-    try { sessionStorage.setItem(RETURN_KEY, JSON.stringify(saved)); } catch (_) {}
-  }
-  function clearReturnState() {
-    state.returnState = null;
-    try { sessionStorage.removeItem(RETURN_KEY); } catch (_) {}
-  }
-
   /* ---------- labels / helpers ---------- */
   function specialtyOf(id) { return state.specMap[id] || state.specMap.general || { id: 'general', name: '综合 / 其他', short: '综合', color: '#64748b' }; }
   function specVars(sid) { const s = specialtyOf(sid); return `--sc:${esc(s.color || '#64748b')};--tc:${esc(s.color || '#64748b')};`; }
@@ -568,12 +776,12 @@ function evidenceDimensionsHtml(a) {
     return `<div class="page view-enter" style="${specVars(s.id)}"><header class="page-header"><span class="eyebrow">MEDICAL SPECIALTY</span><h1 class="page-title">${esc(s.name)}</h1><p class="page-subtitle">${num(s.count || 0)} 条证据记录 · ${num(s.trials || 0)} 项临床试验 · ${num(s.guidelines || 0)} 份指南/共识</p></header>${toolbar('specialty')}<div class="result-line"><span>已显示 ${num(visible.length)} / ${num(state.list.totalItems)} 条</span></div>${body}${more}</div>`;
   }
   function bookmarksPage() {
-    const catalog = state.catalogMap || {};
-    const items = state.bookmarkOrder.map((id) => catalog[id] || state.itemMap.get(id)).filter(Boolean);
-    return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">本机浏览器 · ${items.length} 条</p></header>${items.length ? `<div class="evidence-list">${items.map(itemCard).join('')}</div>` : `<div class="empty-state"><strong>还没有收藏</strong><p>点击书签即可收藏。</p><a class="btn btn-primary btn-sm" href="#/all">全部证据</a></div>`}</div>`;
+    const items = state.bookmarkOrder;
+    return `<div class="page view-enter"><header class="page-header"><span class="eyebrow">READING LIST</span><h1 class="page-title">我的收藏</h1><p class="page-subtitle">本机浏览器 · ${items.length} 条</p></header>${items.length ? `<div class="evidence-list">${bookmarkRows(itemCard)}</div>` : `<div class="empty-state"><strong>还没有收藏</strong><p>点击书签即可收藏。</p><a class="btn btn-primary btn-sm" href="#/all">全部证据</a></div>`}</div>`;
   }
   function detailPage(id) {
-    const item = state.details.get(id) || state.itemMap.get(id) || (state.catalogMap && state.catalogMap[id]);
+    const item = bookmarkItem(id);
+    if (state.detailError && !item) return errorPage(state.detailError);
     if (!item) return notFoundPage('这条记录可能已被新的快照替换，或链接有误。');
     const a = assessmentOf(item), s = specialtyOf(item.specialty_id), zh = a.title_zh || '';
     const isTrial = item.item_type === 'trial'; const isGuideline = item.item_type === 'guideline';
@@ -627,7 +835,7 @@ function evidenceDimensionsHtml(a) {
       ${isTrial ? `<section class="detail-section"><h2 class="detail-section-title">关键结果<small>登记平台公开主要结局</small></h2>${outcomesHtml || `<p class="abstract-text">${item.trial_results?.ongoing ? '这是一项正在追踪的关键在研试验，尚未公开可解析的主要结局。' : '登记记录未提供可解析的主要结局测量值；请查看原始登记与论文。'}</p>`}${item.trial_results?.limitations ? `<p class="abstract-text" style="margin-top:8px"><strong>登记方限制说明：</strong>${esc(item.trial_results.limitations)}</p>` : ''}</section>` : ''}
       <section class="detail-section"><h2 class="detail-section-title">${isTrial ? '研究与登记信息' : isGuideline ? '指南信息' : item.item_type === 'conference' ? '会议信息' : '资讯与来源信息'}</h2><div class="kv-grid">${kvHtml}</div></section>
       <section class="detail-section"><h2 class="detail-section-title">${isTrial ? '研究摘要（原文）' : isGuideline ? '指南摘要（原文）' : item.item_type === 'conference' ? '会议报道摘要（原文）' : '报道 / 文章摘要（原文）'}</h2><div class="abstract-text abstract-collapsed" id="detail-abstract" lang="en">${esc(item.abstract || '源记录未提供摘要。')}</div><button class="abstract-toggle" type="button" data-action="toggle-abstract">展开完整摘要</button></section>
-      <div class="detail-actions"><a class="btn btn-primary" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">${icon('external', 14)}${isTrial ? '查看试验登记' : isGuideline ? '查看 PubMed 记录' : item.item_type === 'conference' ? '查看会议报告原文' : '查看原始记录'}${icon('arrowUpRight', 13)}</a><span class="spacer"></span><span class="fineprint">AI 评估与中文摘要仅作辅助；以原始公开记录和正式发表版本为准</span></div></article>
+      <div class="detail-actions">${safeUrl(item.url) === '#' ? (state.detailError ? '<button class="btn" data-action="reload-data">重试加载原文</button>' : '<span class="source-unavailable">原始链接暂不可用</span>') : `<a class="btn btn-primary" href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer">${icon('external', 14)}${isTrial ? '查看试验登记' : isGuideline ? '查看 PubMed 记录' : item.item_type === 'conference' ? '查看会议报告原文' : '查看原始记录'}${icon('arrowUpRight', 13)}</a>`}<span class="spacer"></span><span class="fineprint">AI 评估与中文摘要仅作辅助；以原始公开记录和正式发表版本为准</span></div></article>
       ${commentsHtml(item)}${relatedHtml(item)}</div>`;
   }
   function commentsHtml(item) {
@@ -773,6 +981,12 @@ function evidenceDimensionsHtml(a) {
     if (silent) document.documentElement.classList.add('silent-render');
     reveal?.disconnect();
     view.innerHTML = html;
+    for (const link of view.querySelectorAll('a[target="_blank"][href="#"]')) {
+      const note = document.createElement('span');
+      note.className = 'source-unavailable';
+      note.textContent = '原始链接暂不可用';
+      link.replaceWith(note);
+    }
     if (!silent && reveal) for (const section of $$('.section', view)) reveal.observe(section);
     if (silent) { $$('.view-enter', view).forEach((n) => n.classList.remove('view-enter')); scrollInstant(scrollY); requestAnimationFrame(() => document.documentElement.classList.remove('silent-render')); }
     view.setAttribute('aria-busy', 'false');
@@ -833,14 +1047,14 @@ function evidenceDimensionsHtml(a) {
     if (commentsObserver) { commentsObserver.disconnect(); commentsObserver = null; }
     const slot = $('#comments-slot', root); if (!slot) return;
     const load = () => {
-      if (slot.dataset.loaded === '1') return; slot.dataset.loaded = '1';
+      if (!slot.isConnected || slot.dataset.loaded === '1') return; slot.dataset.loaded = '1';
       const script = document.createElement('script'); script.src = 'https://utteranc.es/client.js'; script.async = true; script.crossOrigin = 'anonymous';
       script.setAttribute('repo', 'ForrestGump618/clinical-evidence-radar'); script.setAttribute('issue-term', 'title'); script.setAttribute('theme', commentTheme());
       script.onerror = () => { slot.innerHTML = `<p class="comments-note">评论组件暂时没有加载成功，可直接前往 <a href="https://github.com/ForrestGump618/clinical-evidence-radar/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a> 参与讨论。</p>`; };
       slot.replaceChildren(script);
     };
     if ('IntersectionObserver' in window) {
-      commentsObserver = new IntersectionObserver((entries) => { for (const entry of entries) if (entry.isIntersecting) { commentsObserver.disconnect(); commentsObserver = null; load(); break; } }, { rootMargin: '240px 0px' });
+      commentsObserver = new IntersectionObserver((entries) => { for (const entry of entries) if (entry.isIntersecting) { if (slot.isConnected) { commentsObserver?.disconnect(); commentsObserver = null; load(); } break; } }, { rootMargin: '240px 0px' });
       commentsObserver.observe(slot);
     } else load();
   }
@@ -880,11 +1094,11 @@ function evidenceDimensionsHtml(a) {
     const target = event.target;
     const railBtn = target.closest('[data-action="rail-scroll"]'); if (railBtn) return;
     const actionEl = target.closest('[data-action]');
-    const itemNav = target.closest('a[href^="#/item/"], [data-href^="#/item/"]');
-    if (itemNav && state.route.name !== 'detail' && !(actionEl && actionEl.dataset.action === 'bookmark')) rememberListPosition();
+    rememberListPosition(event);
     if (actionEl) {
       const action = actionEl.dataset.action, value = actionEl.dataset.value;
-      if (action === 'bookmark') { event.preventDefault(); event.stopPropagation(); const id = actionEl.dataset.id; if (state.bookmarks.has(id)) { state.bookmarks.delete(id); state.bookmarkOrder = state.bookmarkOrder.filter((x) => x !== id); } else { state.bookmarks.add(id); state.bookmarkOrder.unshift(id); } saveBookmarks(); if (state.route.name === 'bookmarks' || state.route.name === 'detail') render({ silent: true }); else { $$(`[data-action="bookmark"][data-id="${CSS.escape(id)}"]`).forEach((b) => { const on = state.bookmarks.has(id); b.classList.toggle('active', on); b.setAttribute('aria-pressed', String(on)); b.setAttribute('aria-label', (on ? '取消收藏' : '收藏') + '：'); }); } updateBookmarkCount(); toast(state.bookmarks.has(id) ? '已加入收藏' : '已取消收藏'); return; }
+      if (action === 'bookmark') { event.preventDefault(); toggleBookmark(actionEl); return; }
+      if (action === 'retry-bookmarks') { refreshBookmarks(); return; }
       if (action === 'set-type' && ['all', 'trial', 'guideline', 'conference', 'drug_news', 'commentary', 'research'].includes(value)) { refreshListView(() => { state.filters.type = value; }, true); return; }
       if (action === 'set-insight' && ['all', 'drug_news', 'tech_blog', 'wechat'].includes(value)) { refreshListView(() => { state.filters.insight = value; }, true); return; }
       if (action === 'set-spec') { refreshListView(() => { state.filters.spec = value === 'all' || state.specMap[value] ? value : 'all'; }, true); return; }
@@ -912,7 +1126,7 @@ function evidenceDimensionsHtml(a) {
         return;
       }
       if (action === 'back') {
-        if (state.route.name === 'detail') { const saved = readReturnState(); if (saved && saved.hash) go(saved.hash); else go('#/all'); }
+        if (state.route.name === 'detail') backToList();
         else history.length > 1 ? history.back() : go('#/');
         return;
       }
@@ -921,9 +1135,8 @@ function evidenceDimensionsHtml(a) {
       if (action === 'copy-link') { copyText(location.href); return; }
       if (action === 'toggle-abstract') { const el = $('#detail-abstract'); if (el) { const collapsed = el.classList.toggle('abstract-collapsed'); actionEl.textContent = collapsed ? '展开完整摘要' : '收起摘要'; } return; }
     }
-    const card = target.closest('[data-href]');
-    if (card && !target.closest('a,button')) { go(card.dataset.href); }
-    const result = target.closest('.search-row'); if (result) closeSearch();
+    followCard(event);
+    const result = target.closest('.search-row'); if (result && !event.ctrlKey && !event.metaKey && !event.shiftKey) closeSearch();
   });
   document.addEventListener('keydown', (event) => {
     if (event.isComposing) return;
@@ -940,6 +1153,7 @@ function evidenceDimensionsHtml(a) {
   }
   async function reloadData() {
     try {
+      state.detailError = '';
       toast('正在刷新数据…');
       const meta = await fetchFreshMeta();
       cleanupOldCache(meta.site?.data_version || ''); resetVersionedState();
@@ -956,55 +1170,60 @@ function evidenceDimensionsHtml(a) {
     });
     window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', syncPreferredTheme);
     window.addEventListener('pageshow', event => { if (event.persisted) syncPreferredTheme(); });
-    $('#reload-data')?.addEventListener('click', reloadData);
+    if (!$('#reload-data')?.dataset.action) $('#reload-data')?.addEventListener('click', reloadData);
     $('#search-open')?.addEventListener('click', () => openSearch());
     window.addEventListener('hashchange', async () => {
       closeSearch();
-      const previous = state.route; const next = parseHash(); let restore = null;
-      if (previous.name === 'detail' && next.name !== 'detail') {
-        const saved = readReturnState();
-        if (saved && saved.hash === (location.hash || '#/')) restore = saved;
-      }
+      const next = parseHash();
+      const token = ++state.routeToken;
+      const restore = enterRoute(state.route, next);
+      state.detailError = '';
       state.route = next;
       if (next.search) openSearch(next.search);
-      let pendingScroll = null;
       if (state.pendingMeta && next.name !== 'detail') {
         const pending = state.pendingMeta; state.pendingMeta = null;
         applyMeta(pending); idbSet('ce:meta', pending); cleanupOldCache(pending.site?.data_version || ''); resetVersionedState();
-        if (restore) pendingScroll = restore.scrollY;
       }
       if (restore) {
         state.filters = { type: 'all', spec: 'all', value: 'all', sort: 'latest', insight: 'all', limit: 14, ...(restore.filters || {}) };
-        clearReturnState();
       } else {
         state.filters.limit = 14;
         if (next.name === 'all') { state.filters.type = 'all'; state.filters.value = 'all'; state.filters.spec = 'all'; }
         if (next.name === 'insights') { state.filters.insight = 'all'; state.filters.sort = 'latest'; }
       }
       if (!state.meta) return;
-      if (restore && pendingScroll === null) {
+      if (restore) {
+        // 刷新后应用内列表已丢失，按原筛选与页数重新组装，再还原滚动位置。
+        try {
+          await ensureRouteData(false);
+          while (token === state.routeToken && computeViewKey() && state.list.page < (restore.page || 1) &&
+              state.list.page > 0 && state.list.page < state.list.totalPages) {
+            if (!await fetchListPage(state.list.view, state.list.page + 1)) break;
+          }
+        } catch (_) { if (token === state.routeToken) toast('部分内容暂时未载入，请重试'); }
+        if (token !== state.routeToken) return;
         state.routeLoading = false;
         render({ silent: true });
-        scrollInstant(restore.scrollY);
-        requestAnimationFrame(() => { scrollInstant(restore.scrollY); requestAnimationFrame(() => scrollInstant(restore.scrollY)); });
+        restorePosition(restore);
         return;
       }
       if (next.name === 'weekly') {
         if (!state.weeklyData || (next.week && state.weeklyData.week_id !== next.week)) state.weeklyData = null;
         state.weeklyLoading = true; state.weeklyError = ''; state.routeLoading = false; render();
-        if (pendingScroll !== null) scrollInstant(pendingScroll);
         await loadWeeklyForRoute();
         return;
       }
-      const token = ++state.routeToken;
       if (next.name === 'detail') {
-        const quick = state.details.get(next.id) || state.itemMap.get(next.id) || (state.catalogMap && state.catalogMap[next.id]);
+        const quick = bookmarkItem(next.id);
         if (quick) {
-          // Paint the clicked article immediately from the loaded list/catalog item; hydrate the full record in place.
-          state.routeLoading = false; render();
+          state.routeLoading = false;
+          render();
           if (!state.details.has(next.id)) {
-            prefetchClinicalDetail(next.id);
-            ensureDetail(next.id).then((full) => { if (full && token === state.routeToken && state.route.name === 'detail' && state.route.id === next.id) render({ silent: true }); }).catch(() => {});
+            try {
+              const full = await ensureDetail(next.id);
+              if (!full && token === state.routeToken) state.detailError = '详情暂不可用';
+            } catch (_) { if (token === state.routeToken) state.detailError = '详情加载失败'; }
+            if (token === state.routeToken && state.route === next) render({ silent: true });
           }
           return;
         }
@@ -1013,14 +1232,9 @@ function evidenceDimensionsHtml(a) {
       try { await ensureRouteData(true); } catch (_) {}
       if (token !== state.routeToken) return;
       state.routeLoading = false; render();
-      if (pendingScroll !== null) { scrollInstant(pendingScroll); requestAnimationFrame(() => scrollInstant(pendingScroll)); }
     });
-    document.addEventListener('pointerover', (event) => { const id = detailIdFromTarget(event.target); if (!id || event.pointerType === 'touch') return; clearTimeout(clinicalPrefetchTimer); clinicalPrefetchTimer = setTimeout(() => prefetchClinicalDetail(id), 45); }, { passive: true });
-    document.addEventListener('pointerdown', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchClinicalDetail(id); }, { passive: true });
-    document.addEventListener('touchstart', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchClinicalDetail(id); }, { passive: true });
-    document.addEventListener('focusin', (event) => { const id = detailIdFromTarget(event.target); if (id) prefetchClinicalDetail(id); });
+    bindIntent();
     document.addEventListener('change', (event) => { if (event.target && event.target.id === 'weekly-archive-select') { const w = event.target.value; if (/^\d{4}-W\d{2}$/.test(w)) location.hash = '#/weekly/' + w; } });
-    window.addEventListener('resize', () => { clearTimeout(state.rafResize); state.rafResize = setTimeout(() => railUpdaters.forEach((f) => { try { f(); } catch (_) {} }), 120); });
   }
   document.addEventListener('pointerdown', (event) => {
     if (event.button !== 0 || event.pointerType === 'touch') return;
@@ -1039,8 +1253,14 @@ function evidenceDimensionsHtml(a) {
       state.routeLoading = false; render();
     }
     try {
-      const unchanged = cachedMeta?.home && await versionCurrent().catch(() => false);
-      const fresh = unchanged ? cachedMeta : await fetchFreshMeta();
+      const unchanged = cachedMeta?.home && (window.radarBoot
+        ? (await window.radarBoot)?.site?.data_version === cachedMeta.site.data_version
+        : await versionCurrent().catch(() => false));
+      const defer = !unchanged && cachedMeta && (state.route.name === 'detail' || window.scrollY > 160 || state.searchOpen);
+      if (defer) void checkForUpdate();
+      const fresh = unchanged || defer ? cachedMeta : await fetchFreshMeta(true);
+      delete window.radarBoot;
+      try { sessionStorage.setItem('ce-boot', '1'); } catch (_) {}
       const changed = !cachedMeta || fresh.site?.data_version !== cachedMeta.site?.data_version;
       if (changed) {
         cleanupOldCache(fresh.site?.data_version || ''); resetVersionedState();

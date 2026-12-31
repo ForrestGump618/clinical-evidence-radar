@@ -1,0 +1,64 @@
+"""可选浏览器回归。在已构建的站点运行 python tests/check_navigation.py <站点地址>。"""
+import sys
+from urllib.parse import urlsplit
+
+from playwright.sync_api import expect, sync_playwright
+
+
+def check(browser, url):
+    context = browser.new_context(service_workers="block")
+    page = context.new_page()
+    page.goto(url.rstrip("/") + "/")
+    card = page.locator(".item-card").first
+    button = card.locator('[data-action="bookmark"]')
+    expect(button).to_be_visible()
+    requests = []
+    page.on("request", lambda req: requests.append(req.url) if "/data/details/" in req.url else None)
+    button.click()
+    expect(button).to_have_attribute("aria-pressed", "true")
+    page.wait_for_timeout(250)
+    assert not requests, "只点收藏时不应预读详情"
+    assert not urlsplit(page.url).fragment
+    link = card.locator('a[href^="#/item/"]').first
+    link.evaluate("""el => {
+      for (const type of ['pointerover','pointerout'])
+        el.dispatchEvent(new PointerEvent(type,{bubbles:true,pointerType:'mouse',relatedTarget:document.body}));
+    }""")
+    page.wait_for_timeout(250)
+    assert not requests, "已离开卡片的指针不应触发预读"
+    link.click()
+    expect(page.locator(".detail-card h1")).to_be_visible()
+    expect(page.locator(".detail-actions a").first).to_have_attribute("target", "_blank")
+    saved = page.locator('.detail-toolbar [data-action="bookmark"]')
+    expect(saved).to_have_attribute("aria-pressed", "true")
+    other = context.new_page()
+    other.goto(url.rstrip("/") + "/#/bookmarks")
+    other.locator('#view [data-action="bookmark"]').first.click()
+    expect(saved).to_have_attribute("aria-pressed", "false")
+    other.close()
+    page.bring_to_front()
+    page.evaluate("location.hash = '#/all'")
+    page.locator('[data-action="load-more"]').click()
+    rows = page.locator(".item-card")
+    expect(rows.nth(40)).to_be_visible()
+    count = rows.count()
+    target = rows.nth(40).locator('a[href^="#/item/"]').first
+    target.evaluate("el => el.scrollIntoView({behavior:'instant',block:'center'})")
+    page.wait_for_timeout(350)
+    y = page.evaluate("scrollY")
+    target.click()
+    expect(page.locator(".detail-card h1")).to_be_visible()
+    page.reload()
+    page.locator(".back-btn").click()
+    expect(rows).to_have_count(count)
+    page.wait_for_function("y=>Math.abs(scrollY-y)<3", arg=y)
+    context.close()
+
+
+if __name__ == "__main__":
+    with sync_playwright() as pw:
+        chromium = pw.chromium.launch(headless=True)
+        try:
+            check(chromium, sys.argv[1])
+        finally:
+            chromium.close()
