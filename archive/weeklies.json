@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T01:20:16Z",
+ "updated_at": "2026-12-31T02:10:42Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T01:20:16Z",
+   "generated_at": "2026-12-31T02:10:42Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 313 条；从当前候选池保留的 313 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 313,
@@ -6276,9 +6276,9 @@
    },
    {
     "id": "ce5c6d8ae5a3",
-    "title": "Multicentre phase 2b randomised trial assessing safety and feasibility of enteral beta-blocker (propranolol) therapy in moderate-to-severe traumatic brain injury.",
+    "title": "评估肠内β受体阻滞剂（普萘洛尔）治疗中重度创伤性脑损伤安全性与可行性的多中心2b期随机试验",
     "original_title": "Multicentre phase 2b randomised trial assessing safety and feasibility of enteral beta-blocker (propranolol) therapy in moderate-to-severe traumatic brain injury.",
-    "summary": "已收录一篇随机对照试验，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "印度3家三级医院的神经外科ICU开展开放标签、多中心2b期随机试验，纳入中重度TBI 74例（普萘洛尔+标准治疗37例，单纯标准治疗37例），采用心率控制导向的剂量递增方案。主要终点是可行性（筛查率、知情同意率96.1%、93.3%的合格剂量完成给药）与安全性；死亡与功能结局为探索性终点。摘要显示结果部分被截断，疗效与安全性细节尚不能完整评估。",
     "url": "https://europepmc.org/article/MED/43254531",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5c6d8ae5a3",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5c6d8ae5a3.html",
@@ -6287,15 +6287,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 35.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce0b72fe32a1",
-    "title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
+    "title": "人工智能用于肺动脉高压无创诊断的系统评价与贝叶斯网络Meta分析",
     "original_title": "AI for the Noninvasive Diagnosis of Pulmonary Hypertension: Systematic Review and Bayesian Network Meta-Analysis.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该研究检索四大数据库至2026年9月，纳入以右心导管（RHC）为参照的成人研究，用贝叶斯网络Meta分析比较8种常规与AI增强影像（超声心动图、CT/CTPA、CMR、AI胸片、多模态融合）诊断PH的敏感度与特异度。共22项研究贡献46个数据点，使用PROBAST+AI与GRADE评估偏倚与证据确定性，并做敏感性分析与后验预测区间。结果部分在摘要中被截断。",
     "url": "https://europepmc.org/article/MED/43253593",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0b72fe32a1",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0b72fe32a1.html",
@@ -6304,8 +6304,8 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 63.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
@@ -6548,9 +6548,9 @@
    },
    {
     "id": "ce2cffe4170a",
-    "title": "Evaluation of Toxoplasma gondii Positive Cases in Immunosuppressed Patients Reported From Türkiye using Pool Analysis Method.",
+    "title": "采用Pool分析法评估土耳其报告的免疫抑制患者弓形虫（Toxoplasma gondii）阳性病例",
     "original_title": "Evaluation of Toxoplasma gondii Positive Cases in Immunosuppressed Patients Reported From Türkiye using Pool Analysis Method.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "系统检索NCBI与Google Scholar后纳入13项研究、1993例免疫抑制患者，汇总土耳其该人群的弓形虫血清阳性率。阳性率区间为43.5%至78%，CKD、恶性肿瘤与HIV亚组更高，8项含对照的研究多数报告患者组显著高于对照。结论认为免疫抑制人群血清阳性率高于普通人群，长病程者风险更高，宜对高风险者加强监测。",
     "url": "https://europepmc.org/article/MED/43256714",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2cffe4170a",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2cffe4170a.html",
@@ -6559,8 +6559,8 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 40.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
