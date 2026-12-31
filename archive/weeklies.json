@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T15:10:16Z",
+ "updated_at": "2026-12-31T15:40:20Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T15:10:16Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 328 条；从当前候选池保留的 328 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T15:40:20Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 329 条；从当前候选池保留的 329 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 328,
-    "total_items": 1406,
+    "new_items": 329,
+    "total_items": 1407,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1132,6 +1132,7 @@
    "ce6873982c3a",
    "ce687aa4b9a7",
    "ce68e2053ba9",
+   "ce6bc1f7bfbf",
    "ce6c3e607254",
    "ce6db96ba8dc",
    "ce6e32b2cdd9",
@@ -6899,6 +6900,23 @@
     "type": "drug_news",
     "score": 1.5,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce6bc1f7bfbf",
+    "title": "Drugs@FDA · YAIRPA · NDA219107",
+    "original_title": "Drugs@FDA · YAIRPA · NDA219107",
+    "summary": "FDA 原始申请批准。请核对原始公告中的日期、产品、适用范围与状态。",
+    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219107",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce6bc1f7bfbf",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce6bc1f7bfbf.html",
+    "source_name": "FDA 原始申请批准",
+    "venue": "openFDA",
+    "published_at": "2026-12-18T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 8.0,
+    "score_label": "信息不足 · 规则预评",
     "tags": []
    }
   ]

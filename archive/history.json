@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T15:10:16Z",
+ "updated_at": "2026-12-31T15:40:20Z",
  "items": {
   "cea6819afe0e": {
    "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
@@ -10496,6 +10496,22 @@
    "url": "https://clinicaltrials.gov/study/NCT06921785",
    "evidence_value_score": 12,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce6bc1f7bfbf": {
+   "title": "Drugs@FDA · YAIRPA · NDA219107",
+   "title_zh": "",
+   "item_type": "drug_news",
+   "specialty_id": "general",
+   "published_at": "2026-12-18T00:00:00Z",
+   "first_seen_at": "2026-12-31T15:40:20Z",
+   "organization": "U.S. FDA",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219107",
+   "evidence_value_score": 20,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ce691de786b5": {
