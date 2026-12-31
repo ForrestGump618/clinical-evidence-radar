@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T10:23:38Z",
+ "updated_at": "2026-12-31T11:00:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T10:23:38Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 320 条；从当前候选池保留的 320 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T11:00:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 321 条；从当前候选池保留的 321 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 320,
-    "total_items": 1398,
+    "new_items": 321,
+    "total_items": 1399,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1258,6 +1258,7 @@
    "ced106fafb67",
    "ced13cba0f36",
    "ced21b55e8b3",
+   "ced62b619c10",
    "ced754b332e8",
    "ced78aa7fdf5",
    "ced84dddf8b6",
@@ -6755,6 +6756,23 @@
     "type": "research",
     "score": 25.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ced62b619c10",
+    "title": "阿奇霉素用于预防霍乱患者儿童接触者感染",
+    "original_title": "Azithromycin to Prevent Infection in Child Contacts of Patients with Cholera",
+    "summary": "该条目为NEJM“Ahead of Print”在线预发表记录，仅有标题，指出研究主题为阿奇霉素用于霍乱患者儿童接触者的感染预防。目前未提供摘要、研究设计、样本量、终点或结果数据，无法评估其疗效与安全性。",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2600885?af=R&rss=currentIssue",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ced62b619c10",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ced62b619c10.html",
+    "source_name": "New England Journal of Medicine",
+    "venue": "New England Journal of Medicine",
+    "published_at": "2026-12-09T10:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

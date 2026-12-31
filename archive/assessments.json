@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-31T09:00:46Z",
+"updated_at": "2026-12-31T11:00:32Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -65255,6 +65255,61 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-31T09:00:46Z"
+}
+},
+"ced62b619c10": {
+"hash": "c95ccd6e0dab7bc2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "阿奇霉素用于预防霍乱患者儿童接触者感染",
+"summary_zh": "该条目为NEJM“Ahead of Print”在线预发表记录，仅有标题，指出研究主题为阿奇霉素用于霍乱患者儿童接触者的感染预防。目前未提供摘要、研究设计、样本量、终点或结果数据，无法评估其疗效与安全性。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题和“Ahead of Print”，无摘要、研究设计、样本量、主要终点或任何结果数据，无法判断结论方向或推荐强度。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "缺乏摘要与结果信息，无法评估方法学质量、偏倚风险与效应量；仅凭标题和期刊名不能推断证据强度，属信息不足。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "霍乱密切接触者化学预防（如单剂多西环素/阿奇霉素）已有既往研究基础，但本条未提供任何新数据，无法判断是否相对于现有证据构成增量。",
+"key_points": [
+"NEJM在线预发表（Ahead of Print）记录，主题为阿奇霉素预防霍乱患者儿童接触者感染",
+"无摘要与结果数据，无法评估设计与终点",
+"尚未经完整发表流程呈现，不能作为实践依据"
+],
+"limitations": [
+"仅有标题，缺摘要、研究设计、样本量、主要终点与结果",
+"无法评估偏倚风险、效应量与安全性数据",
+"预发表阶段信息可能随后续正式发表而改变"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计（随机化、盲法、对照设置）与样本量均未知。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，无法判断效应估计及置信区间与证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "终点设置与效应量未知，无法判断对霍乱接触者预防策略的潜在影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未提供新数据，无法与既往接触者化学预防证据比较增量。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群（儿童接触者）、流行区环境与给药方案均未描述，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效与不良事件数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-31T11:00:32Z"
 }
 }
 }
