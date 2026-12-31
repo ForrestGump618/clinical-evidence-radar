@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T11:10:19Z",
+ "updated_at": "2026-12-31T12:20:17Z",
  "items": {
   "ce9785f35736": {
    "title": "Some 999 calls take almost 18 hours to resolve, analysis finds",
@@ -370,6 +370,54 @@
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
+  "ceff0e183f51": {
+   "title": "AI-Assisted Fidelity Monitoring in a Secondary Analysis of a Randomized Controlled Trial: Method Comparison of Human Review of AI-Generated Session Summaries vs Audio Review.",
+   "title_zh": "AI辅助治疗保真度监测：一项随机对照试验二次分析中，人工审阅AI生成会谈摘要与音频审阅的方法学比较",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-31T12:20:17Z",
+   "organization": "Journal of medical Internet research",
+   "nct_id": null,
+   "pmid": "43258051",
+   "doi": "10.2196/109606",
+   "url": "https://europepmc.org/article/MED/43258051",
+   "evidence_value_score": 45,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
+  "ced614871c3f": {
+   "title": "Home-initiated kangaroo mother care and neonatal mortality: a secondary analysis of data from a cluster randomised controlled trial in Shivgarh, India.",
+   "title_zh": "家庭启动袋鼠式母亲照护与新生儿死亡：印度Shivgarh整群随机试验数据的二次分析",
+   "item_type": "research",
+   "specialty_id": "pediatrics",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-31T12:20:17Z",
+   "organization": "BMJ paediatrics open",
+   "nct_id": null,
+   "pmid": "43258937",
+   "doi": "10.1136/bmjpo-2026-005118",
+   "url": "https://europepmc.org/article/MED/43258937",
+   "evidence_value_score": 58,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "ced5a482c494": {
+   "title": "Nurse-Led Self-Disclosure Facilitation and Virtual Reality Preoperative Visitation to Improve Sleep, Anxiety, and Cognition in Cardiac Surgery Intensive Care Unit Patients: Randomized Controlled Trial.",
+   "title_zh": "护士引导的自我披露结合虚拟现实术前访视改善心脏外科ICU患者睡眠、焦虑与认知：随机对照试验",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-31T12:20:17Z",
+   "organization": "Journal of medical Internet research",
+   "nct_id": null,
+   "pmid": "43258126",
+   "doi": "10.2196/104655",
+   "url": "https://europepmc.org/article/MED/43258126",
+   "evidence_value_score": 48,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ceb903509595": {
    "title": "Lynk Pharmaceuticals Announces First Patient Dosed in Phase II Clinical Trial of LNK01004 Ointment for Chronic Hand Eczema",
    "title_zh": "凌科药业宣布LNK01004软膏治疗慢性手部湿疹II期临床试验完成首例患者给药",
@@ -401,6 +449,22 @@
    "evidence_value_score": 52,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce44b52070f6": {
+   "title": "Impact of a Virtual Character (Avatar) in Medical Mixed Reality Telecollaboration Across 4 Randomized Crossover Trials: Qualitative Post Hoc Study.",
+   "title_zh": "虚拟角色（Avatar）在4项随机交叉试验的医学混合现实远程协作中的影响：定性事后研究",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-31T12:20:17Z",
+   "organization": "JMIR human factors",
+   "nct_id": null,
+   "pmid": "43258124",
+   "doi": "10.2196/92175",
+   "url": "https://europepmc.org/article/MED/43258124",
+   "evidence_value_score": 30,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce278e907816": {
    "title": "Global disparities and clinical implications of familial pattern in Hidradenitis suppurativa: a meta-analysis with Asian cohort comparison.",
@@ -449,6 +513,22 @@
    "evidence_value_score": 72,
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
+  },
+  "ce1170eeec81": {
+   "title": "Patient Engagement With AI-Enabled Tailored Text Messaging for Cardiovascular Health Among Adults With Cardiovascular Risk Factors: Secondary Analysis of a Pilot Randomized Controlled Trial.",
+   "title_zh": "AI赋能个体化短信促进心血管风险成人患者参与度：一项试点随机对照试验的二次分析",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-31T12:20:17Z",
+   "organization": "JMIR cardio",
+   "nct_id": null,
+   "pmid": "43257896",
+   "doi": "10.2196/77896",
+   "url": "https://europepmc.org/article/MED/43257896",
+   "evidence_value_score": 34,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce96e6f9cbb1": {
    "title": "心脏不适和情绪低落要“一起看”！胡大一教授走进武汉市武昌医院开展双心守护联合坐诊",
@@ -22278,7 +22358,7 @@
    "title": "Guidelines for prevention and management of complications of injection drug use: A WikiGuidelines group consensus statement.",
    "title_zh": "注射毒品使用并发症的预防与管理指南：WikiGuidelines工作组共识声明",
    "item_type": "guideline",
-   "specialty_id": "psychiatry",
+   "specialty_id": "public_health",
    "published_at": "2026-08-27T00:00:00Z",
    "first_seen_at": "2026-12-18T23:20:16Z",
    "organization": "同行评议期刊 / 学会",

@@ -1,7 +1,7 @@
 {
-  "last_run_at": "2026-12-31T11:10:19Z",
-  "last_run_local": "2026-12-31 19:10",
-  "status": "ok",
-  "total": 1399,
-  "data_version": "v2-e5e55cc980ad"
+  "last_run_at": "2026-12-31T12:20:17Z",
+  "last_run_local": "2026-12-31 20:20",
+  "status": "partial",
+  "total": 1404,
+  "data_version": "v2-a81c16326cb7"
 }

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-31T11:00:32Z",
+"updated_at": "2026-12-31T12:20:51Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -65310,6 +65310,281 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-31T11:00:32Z"
+}
+},
+"ceff0e183f51": {
+"hash": "5231f16f16336321",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI辅助治疗保真度监测：一项随机对照试验二次分析中，人工审阅AI生成会谈摘要与音频审阅的方法学比较",
+"summary_zh": "该研究在CBT-I vs 教育对照的随机对照试验中，对35名参与者的144份AI生成会谈摘要与119份音频审阅记录应用访视特异性保真度清单，主配对分析纳入113次会谈、678个配对条目，采用一致率、诊断准确性及混合效应模型分析。摘要显示为目的：评估通用型AI工具能否替代人工音频审阅以减轻保真度监查负担。摘要结果部分（总体一致率等）在可见文本中被截断，无法获取具体数值。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "研究目的、设计和部分分析样本明确，但摘要至少效度、诊断准确性等核心结果被截断，未给出可解读的效应量或一致率结论。",
+"evidence_value_level": "low",
+"evidence_value_score": 45,
+"evidence_value_reason_zh": "属于嵌入RCT的方法学二次分析，样本小（35人、113次会谈配对）且为便利抽样，结局是保真度编码一致性，并不直接是患者临床结局；结果信息缺失，只能作为方法学探索线索。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "探索“通用型AI”替代“干预特异性训练模型”的监查路径，属方法学增量；但结果不完整且非患者结局，尚不能算新增循证医学证据。",
+"key_points": [
+"设计为RCT内的二次方法学比较，探索通用型AI摘要是否可替代人工音频审阅。",
+"主配对分析含113次会谈、678个保真度条目，采用混合效应模型处理聚类。",
+"摘要结果被截断，未报告一致率/准确性的具体数值。"
+],
+"limitations": [
+"摘要结果不完整，无法评估一致率与诊断准确性。",
+"便利抽样、样本量小（35人），且限于美国IBD中心的CBT-I试验情境，外推性有限。",
+"评估对象为保真度监查流程，非患者治疗效果终点。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "配对方法学比较、按先验样本量终止并校正聚类；但便利抽样、样本小且摘要报告不完整。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "缺具体一致率/准确性数据，无法判断估计精度。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "影响的是试验保真度监查效率，不直接改变患者治疗或结局。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "若成立可提供无需模型训练的通用AI监查方案，属方法学增量。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "单一试验背景（CBT-I、美国IBD项目）、样本小，向其他行为干预推广待验证。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未给出AI摘要误判保真度的准确性数据，无法权衡减轻负担与错分风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-31T12:20:45Z"
+}
+},
+"ced614871c3f": {
+"hash": "3459f34676e9d9df",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "家庭启动袋鼠式母亲照护与新生儿死亡：印度Shivgarh整群随机试验数据的二次分析",
+"summary_zh": "在Shivgarh整群随机试验框架内二次分析2500对母婴，12.8%缺少KMC暴露数据，主分析（n=2180）显示家庭启动KMC与新生儿死亡降低相关（校正RR 0.084，95%CI 0.024–0.29）。四项敏感性分析中三项方向一致，但在最保守假设下效应减弱且无统计学意义。作者提示缺失暴露数据及“更健康的婴儿更可能接受KMC”带来的偏倚限制因果解释。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "关联方向与效应量报告清晰，但对因果效应的解释被作者明确限定，且在保守假设下不稳健，结论表述为“关联”而非因果。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "基于整群随机试验数据的二次、非随机化暴露比较，方法（Poisson GEE、聚类校正、多项敏感性分析）尚可，但效应量极大（RR≈0.08）且对缺失假设敏感，存在健康婴儿偏倚，只能视为支持性/假说强化证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "KMC对早产/低出生体重的益处已有既定证据，本研究新增的是“家庭启动”场景下的关联证据，但属观察性暴露分析，不能作为新的因果证据。",
+"key_points": [
+"家庭启动KMC与新生儿死亡降低强相关（校正RR 0.084）。",
+"皮肤接触与早母乳开奶分别亦与死亡降低相关。",
+"12.8%暴露数据缺失，最保守敏感性分析下关联减弱且不显著。"
+],
+"limitations": [
+"二次观察性比较，KMC暴露非随机分配，可能存在健康婴儿偏倚。",
+"KMC暴露缺失比例高（12.8%），结论对缺失值假设敏感。",
+"效应量异常大，提示残余混杂或暴露测量问题。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "使用聚类校正的GEE模型与多项敏感性分析，但暴露为观察性、缺失率高且非试验随机比较。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "效应估计在保守假设下不稳健，存在明显偏倚风险。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "若因果成立可支持资源有限地区推广家庭启动KMC，但目前不足以改变指南推荐。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "补充了院外/家庭启动KMC的证据空白，但为二次分析、增量有限。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "印度农村整群试验情境，向其他低资源地区可参考但需本地验证。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "KMC本身为低风险、指南已推荐的非药物干预；风险主要在证据解读层面的夸大因果风险。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-31T12:20:45Z"
+}
+},
+"ced5a482c494": {
+"hash": "131ad717f7ece991",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "护士引导的自我披露结合虚拟现实术前访视改善心脏外科ICU患者睡眠、焦虑与认知：随机对照试验",
+"summary_zh": "单中心RCT纳入194例择期心脏手术成人，1:1随机分组至常规术前访视或常规+护士引导患者自我披露与VR-based ICU术前熟悉（术前24小时内，转回病房48小时内强化访视）。主要结局为Richards-Campbell睡眠问卷综合评分，次要结局为SAS焦虑原始分与中文简易精神状态评分，术后48小时内评估。摘要结果部分被截断，未给出组间效应量。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "设计与干预流程描述明确，但结果（组间差异、效应量、P值）在可见摘要中缺失，无法判断有效性。",
+"evidence_value_level": "low",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "为单中心、样本量中等（194例）、短期（术后48小时内）结局的RCT，设计上可提供中等强度证据，但目前无结果数据，只能作为待验证的探索性研究。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "将护士引导自我披露与VR术前访视联合应用于心脏外科ICU属较新干预组合，但结果未报告，不能确认是否新增有效性证据。",
+"key_points": [
+"单中心RCT，194例择期心脏手术患者，1:1随机。",
+"干预为术前24小时内护士引导自我披露+VR ICU熟悉，术后病房强化访视。",
+"主要结局为RCSQ睡眠质量，次要为SAS焦虑与CMMS认知；结果未显示。"
+],
+"limitations": [
+"摘要结果截断，缺乏主要与次要结局的效应估计。",
+"单中心、仅两个月的入组期、术后48小时短期随访，外推与持久性受限。",
+"复合干预（自我披露+VR）无法区分各自贡献。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "随机对照、1:1分组、明确主要结局与评估时点；但单中心、样本中等、结果未报告。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "无可用效应量与置信区间，证据确定性无法评估。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "若有效可改善心脏外科ICU恢复体验，但缺乏数据支撑实际影响。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "干预组合具新意，但需与既有非药物术前教育/放松干预证据比较，目前无法判断增量。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "单一中国三甲医院、择期心脏手术、VR资源依赖，可推广性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供疗效与不良事件数据，无法权衡获益与VR/额外访视的负担。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-31T12:20:45Z"
+}
+},
+"ce44b52070f6": {
+"hash": "01fcdf8f6646ba1a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "虚拟角色（Avatar）在4项随机交叉试验的医学混合现实远程协作中的影响：定性事后研究",
+"summary_zh": "基于ArtekMed项目5项模拟中心随机交叉试验的事后定性分析，56名医护人员以增强现实用户身份与由虚拟角色代表的远程专家协作。39人提供avatar相关评论，共52个编码片段，其中10个（19.2%）为正面、42个（80.8%）为负面，常被描述为不必要甚至干扰；在更复杂场景（如急诊开颅规划）中可能有不同评价。",
+"clarity_level": "clear",
+"clarity_reason_zh": "作为定性研究，其核心发现（多数用户认为avatar无帮助，负面编码占80.8%）表述明确，边界也已被作者限定为模拟情境下的主观感知。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "事后定性分析、模拟中心、仅有52个编码片段，评估的是用户主观感知而非临床或团队绩效结局，不能作为疗效或临床实践依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该研究提供的是混合现实远程协作中avatar的人因学/可用性线索，不是相对于既有标准诊疗的新增临床有效性证据。",
+"key_points": [
+"基于5项随机交叉模拟试验的事后定性分析，56名医护人员参与。",
+"52个编码片段中80.8%为负面，avatar常被视为不必要或分散注意力。",
+"复杂高负荷场景下的感知可能不同，提示按场景区分设计。"
+],
+"limitations": [
+"事后定性分析，仅39/56人提供avatar评论，样本与编码量小。",
+"在模拟中心开展，非真实临床环境，无患者结局或团队绩效指标。",
+"随机交叉试验的原始对照数据未在摘要中呈现。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "结构化访后访谈与编码流程可，但为事后亚组定性分析、编码片段少（52个）。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "定性感知结果方向一致（以负面为主），但仅反映模拟环境主观体验。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "无患者结局或临床流程指标，对诊疗实践直接影响很小。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为远程医疗用户界面设计提供人因线索，非新的有效性证据。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "限于特定MR系统和模拟培训情境，向真实临床推广需再验证。"
+},
+"benefit_risk": {
+"score": 25.0,
+"reason": "提示avatar可能带来干扰而非获益，但缺乏客观绩效与安全数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-31T12:20:45Z"
+}
+},
+"ce1170eeec81": {
+"hash": "8d51f3d5f2365cb2",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "AI赋能个体化短信促进心血管风险成人患者参与度：一项试点随机对照试验的二次分析",
+"summary_zh": "该研究为一项在联邦合格健康中心（FQHC）开展的试点RCT的二次分析，纳入87例受试者（3组各29例）：普通短信、AI聊天机器人个体化短信+行为激励、AI短信+药师参与，干预4周。参与者平均发送2.5条回复短信；饮食、体力活动、体重管理、睡眠等生活方式主题的参与度高于临床类主题。摘要显示部分统计方法（Kruskal-Wallis、Wilcoxon检验），但对比结果被截断。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了样本量、分组、干预时长及平均参与度等描述性结果，但摘要在讨论临床相关主题比较处被截断，组间比较结果、显著性水平及语言差异结果不完整，结论方向仅部分明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 34,
+"evidence_value_reason_zh": "这是小型试点RCT的二次分析（N=87，每组29例），主要结局是患者回复短信的条数这一过程性参与指标，并非临床风险或行为改变的终点；样本小、随访仅4周、信息截断，只能作为实施性研究与可行性线索，不足以支持疗效结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究提供了在FQHC这类服务不足人群中，AI个体化短信参与度的初步描述性数据，具有一定实施学增量；但未报告心血管危险因素控制或行为改变的临床终点，不构成相对于现有标准治疗的新疗效证据。",
+"key_points": [
+"试点RCT二次分析，N=87（3组各29例），4周干预，基于AHA Life's Essential 8的每周教育短信",
+"参与度以患者回复短信数衡量，平均每人2.5条，生活方式（饮食、体力活动、体重、睡眠）主题参与度高于临床主题",
+"采用Kruskal-Wallis与Bonferroni校正的事后比较、Wilcoxon符号秩/秩和检验评估组间、工作日/周末及语言差异"
+],
+"limitations": [
+"仅二次分析、样本量小（每组29例），统计效能有限，易受偶然性影响",
+"以短信回复条数作为参与度指标，未经验证且不等同于行为改变或临床获益",
+"摘要被截断，组间比较、语言差异与结论未完整呈现；无同行评议全文细节可供核对"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "设计基于试点RCT二次分析，方法学描述尚可（含非参数检验与多重比较校正），但样本小、参与度指标为回复计数、缺乏临床终点且摘要信息截断。"
+},
+"certainty_of_evidence": {
+"score": 28.0,
+"reason": "单一小型试点研究的探索性分析，4周随访，结果不确定性高，无法确认组间差异的稳健性。"
+},
+"clinical_impact": {
+"score": 22.0,
+"reason": "测量的是患者与短信的互动过程，未评估心血管危险因素控制或自我管理行为的实际改变，距离临床实践改变较远。"
+},
+"incremental_value": {
+"score": 34.0,
+"reason": "为AI个体化短信在服务不足人群中的参与度与主题偏好提供初步实施学线索，但属增量探索性信息，不构成新的疗效证据。"
+},
+"applicability": {
+"score": 52.0,
+"reason": "在FQHC开展，覆盖英语/西班牙语、基于AHA LE8，目标人群与基层场景贴切；但样本小、特定试点设置，外推性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告安全性、不良事件或获益-风险结局，仅涉及参与度，无法判断。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2026-12-31T12:20:51Z"
 }
 }
 }
