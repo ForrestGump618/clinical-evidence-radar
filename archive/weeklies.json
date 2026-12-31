@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T15:40:20Z",
+ "updated_at": "2026-12-31T15:50:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T15:40:20Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 329 条；从当前候选池保留的 329 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T15:50:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 330 条；从当前候选池保留的 330 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 329,
-    "total_items": 1407,
+    "new_items": 330,
+    "total_items": 1408,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -266,6 +266,23 @@
        "tags": []
       },
       {
+       "id": "ce109537df1b",
+       "title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
+       "original_title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
+       "summary": "已收录一篇微信解读，AI 正在整理其核心观点与证据边界。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=1&sn=99912d6733082df4a813f61ba8433902",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce109537df1b",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce109537df1b.html",
+       "source_name": "微信公众号 · 新智元",
+       "venue": "微信公众号",
+       "published_at": "2026-12-31T04:26:00Z",
+       "group": "新药、监管与解读",
+       "type": "commentary",
+       "score": 29.0,
+       "score_label": "有限证据价值 · 规则预评",
+       "tags": []
+      },
+      {
        "id": "ce7f6a59a2e4",
        "title": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
        "original_title": "心脏支架术前他汀预处理的故事也是循证医学很好的一课",
@@ -296,23 +313,6 @@
        "group": "新药、监管与解读",
        "type": "commentary",
        "score": 25.5,
-       "score_label": "有限证据价值",
-       "tags": []
-      },
-      {
-       "id": "ce48c5f9edc1",
-       "title": "胡大一：说说肌痛——他汀类药物的副作用",
-       "original_title": "胡大一：说说肌痛——他汀类药物的副作用",
-       "summary": "该科普评论介绍他汀相关肌痛的三种表现：肌痛不伴肌酸激酶升高、肌痛伴肌酸激酶升高以及罕见的横纹肌溶解。文章列出高龄、肾功能不全、多药合用、甲状腺功能减退等风险因素，并强调剂量相关性和监测肌酸激酶的必要性。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530992&idx=1&sn=855522710184edb5409f808799dddb5e",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce48c5f9edc1",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce48c5f9edc1.html",
-       "source_name": "微信公众号 · 胡大一谈医说病",
-       "venue": "微信公众号",
-       "published_at": "2026-12-29T23:46:00Z",
-       "group": "新药、监管与解读",
-       "type": "commentary",
-       "score": 23.5,
        "score_label": "有限证据价值",
        "tags": []
       }
@@ -1013,6 +1013,7 @@
    "ce0bf8f82a8b",
    "ce0fe93d7a1c",
    "ce102c480b62",
+   "ce109537df1b",
    "ce10d9c0f374",
    "ce1133d46c9a",
    "ce1170eeec81",
@@ -6917,6 +6918,23 @@
     "type": "drug_news",
     "score": 8.0,
     "score_label": "信息不足 · 规则预评",
+    "tags": []
+   },
+   {
+    "id": "ce109537df1b",
+    "title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
+    "original_title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
+    "summary": "已收录一篇微信解读，AI 正在整理其核心观点与证据边界。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=1&sn=99912d6733082df4a813f61ba8433902",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce109537df1b",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce109537df1b.html",
+    "source_name": "微信公众号 · 新智元",
+    "venue": "微信公众号",
+    "published_at": "2026-12-31T04:26:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 29.0,
+    "score_label": "有限证据价值 · 规则预评",
     "tags": []
    }
   ]

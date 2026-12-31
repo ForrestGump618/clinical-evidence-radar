@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T15:40:20Z",
+ "updated_at": "2026-12-31T15:50:17Z",
  "items": {
   "cea6819afe0e": {
    "title": "Lilly cuts Zepbound price to take on Novo’s new obesity med Glemway",
@@ -81,6 +81,22 @@
    "evidence_value_score": 5,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "ce109537df1b": {
+   "title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
+   "title_zh": "",
+   "item_type": "commentary",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-31T04:26:00Z",
+   "first_seen_at": "2026-12-31T15:50:17Z",
+   "organization": "新智元",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=1&sn=99912d6733082df4a813f61ba8433902",
+   "evidence_value_score": 35,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "cef6fe2fbbdc": {
    "title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
