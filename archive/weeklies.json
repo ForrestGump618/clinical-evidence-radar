@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T16:20:29Z",
+ "updated_at": "2026-12-31T16:50:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T16:20:29Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 331 条；从当前候选池保留的 331 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T16:50:16Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 332 条；从当前候选池保留的 332 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 331,
-    "total_items": 1409,
+    "new_items": 332,
+    "total_items": 1410,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1201,6 +1201,7 @@
    "ce9df41b43c0",
    "cea026b6e8ed",
    "cea23289ed34",
+   "cea404f30fed",
    "cea431445f3f",
    "cea6819afe0e",
    "cea6dcc3799f",
@@ -6952,6 +6953,23 @@
     "group": "新药、监管与解读",
     "type": "drug_news",
     "score": 52.0,
+    "score_label": "中等证据价值 · 规则预评",
+    "tags": []
+   },
+   {
+    "id": "cea404f30fed",
+    "title": "Christmas flu admissions up 76% on last year, NHS data show",
+    "original_title": "Christmas flu admissions up 76% on last year, NHS data show",
+    "summary": "已收录一篇期刊研究，AI 正在整理研究设计、主要发现与证据边界。",
+    "url": "http://www.bmj.com/content/395/bmj-2026-101828.short?rss=1",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea404f30fed",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea404f30fed.html",
+    "source_name": "BMJ · Recent Articles",
+    "venue": "BMJ · Recent Articles",
+    "published_at": "2026-12-31T14:41:18Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 57.0,
     "score_label": "中等证据价值 · 规则预评",
     "tags": []
    }

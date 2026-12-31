@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T16:20:29Z",
+ "updated_at": "2026-12-31T16:50:16Z",
  "items": {
   "cea431445f3f": {
    "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
@@ -15,6 +15,22 @@
    "doi": null,
    "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
    "evidence_value_score": 50,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
+  "cea404f30fed": {
+   "title": "Christmas flu admissions up 76% on last year, NHS data show",
+   "title_zh": "",
+   "item_type": "research",
+   "specialty_id": "infectious",
+   "published_at": "2026-12-31T14:41:18Z",
+   "first_seen_at": "2026-12-31T16:50:16Z",
+   "organization": "BMJ",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "http://www.bmj.com/content/395/bmj-2026-101828.short?rss=1",
+   "evidence_value_score": 55,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -19606,7 +19622,7 @@
    "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
    "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-12-04T23:30:02Z",
    "first_seen_at": "2026-12-24T00:30:36Z",
    "organization": "The Lancet",
@@ -21558,7 +21574,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "gastroenterology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",
