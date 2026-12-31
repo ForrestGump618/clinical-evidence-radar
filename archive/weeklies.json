@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T00:40:16Z",
+ "updated_at": "2026-12-31T00:50:19Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T00:40:16Z",
+   "generated_at": "2026-12-31T00:50:19Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 309 条；从当前候选池保留的 309 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 309,
@@ -6221,9 +6221,9 @@
    },
    {
     "id": "cebfd34ad3d5",
-    "title": "Virtual Reality vs Screen-Based 3D Anatomy Applications for Teaching Lower Gastrointestinal Anatomy: Pilot Randomized Controlled Trial.",
+    "title": "沉浸式虚拟现实与屏幕式三维解剖应用用于下消化道解剖教学比较：一项先导随机对照试验",
     "original_title": "Virtual Reality vs Screen-Based 3D Anatomy Applications for Teaching Lower Gastrointestinal Anatomy: Pilot Randomized Controlled Trial.",
-    "summary": "已收录一篇随机对照试验，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该多中心先导RCT在布里斯托与埃克塞特大学4个工作坊中，将医学生随机分配至沉浸式VR（PICO 4 Ultra）或屏幕式三维解剖平台，完成相同的20分钟下消化道结构识别任务，主要终点为10题多选题（MCQ）分数变化，并交叉至另一模式进行直接比较。摘要被截断，未提供样本量、组间差异或统计结果，仅报告评估了知识、信心、空间理解、临场感与可用性。",
     "url": "https://europepmc.org/article/MED/43253588",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebfd34ad3d5",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebfd34ad3d5.html",
@@ -6232,15 +6232,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce7a8369af78",
-    "title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis.",
+    "title": "大语言模型基于影像报告诊断局灶性肝病变的性能：系统评价与荟萃分析",
     "original_title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该系统评价检索6个数据库（2020-01-01至2025-12-29），最终仅纳入7项研究；叙述性综合显示在专家共识评估与合成报告评估中分类性能差异较大，更换模型与提示策略未见一致性提升，与人读片者的相对表现因读者与指标而异，LLM辅助未带来一致改善。探索性双变量随机效应meta分析仅针对通用模型、真实病例与病理或复合临床参考标准，覆盖HCC、总体恶性与非HCC恶性，并做了多种敏感性分析。",
     "url": "https://europepmc.org/article/MED/43253192",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce7a8369af78",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce7a8369af78.html",
@@ -6249,15 +6249,15 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 33.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "ce62e0ebbf59",
-    "title": "Ocular Motor Abnormalities in Neurologic Syndromes Associated With Neuronal Antibodies: A Systematic Review.",
+    "title": "神经元抗体相关神经系统综合征的眼动异常：系统评价",
     "original_title": "Ocular Motor Abnormalities in Neurologic Syndromes Associated With Neuronal Antibodies: A Systematic Review.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该系统评价按PRISMA筛查511篇文献、纳入155篇报告共306例神经元抗体相关综合征患者，主要起病综合征为自身免疫性脑炎（n=64）与小脑性共济失调（n=180），最常见抗体为抗GAD（n=76）、抗Ma2（n=45）、抗Ri（n=40）。13%的患者以孤立眼动异常起病，74%脑MRI无异常；凝视麻痹最常见（n=82），在IgLON5（72%）、抗Ma2（56%）、抗KLHL11（50%）中多见，凝视诱发眼震与下跳性眼震多见于抗GAD，眼球扑动（opsoclonus）多与抗Ri相关。",
     "url": "https://europepmc.org/article/MED/43253573",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce62e0ebbf59",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce62e0ebbf59.html",
@@ -6266,8 +6266,8 @@
     "published_at": "2026-12-29T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 61.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
@@ -6527,9 +6527,9 @@
    },
    {
     "id": "ce278e907816",
-    "title": "Global disparities and clinical implications of familial pattern in Hidradenitis suppurativa: a meta-analysis with Asian cohort comparison.",
+    "title": "化脓性汗腺炎家族聚集模式的全球差异及临床意义：一项荟萃分析并亚洲队列比较",
     "original_title": "Global disparities and clinical implications of familial pattern in Hidradenitis suppurativa: a meta-analysis with Asian cohort comparison.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该系统评价与单臂荟萃分析纳入103项研究、25,278例化脓性汗腺炎（HS）患者，合并家族史阳性率（PFH）为28.0%（95%CI 26.0%~31.0%），亚洲最低（8.0%），明显低于欧洲（32.0%）和北美（26.0%）。研究还纳入中国单中心前瞻队列（n=101）作对比，并进行亚组分析与meta回归探索异质性；摘要被截断，家族史与临床表型、共病及治疗反应的关联数值与结论未完整呈现。",
     "url": "https://europepmc.org/article/MED/43256782",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce278e907816",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce278e907816.html",
@@ -6538,8 +6538,8 @@
     "published_at": "2026-12-30T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 67.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {

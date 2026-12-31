@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T00:40:16Z",
+ "updated_at": "2026-12-31T00:50:19Z",
  "items": {
   "ce4aef82b0af": {
    "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
@@ -308,7 +308,7 @@
   },
   "ce278e907816": {
    "title": "Global disparities and clinical implications of familial pattern in Hidradenitis suppurativa: a meta-analysis with Asian cohort comparison.",
-   "title_zh": "",
+   "title_zh": "化脓性汗腺炎家族聚集模式的全球差异及临床意义：一项荟萃分析并亚洲队列比较",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2026-12-30T00:00:00Z",
@@ -318,9 +318,9 @@
    "pmid": "43256782",
    "doi": "10.7189/jogh.16.04405",
    "url": "https://europepmc.org/article/MED/43256782",
-   "evidence_value_score": 55,
+   "evidence_value_score": 64,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce24ad7160a5": {
    "title": "ACG Clinical Guideline: Immune Checkpoint Inhibitor Gastrointestinal, Hepatic, and Pancreatic Toxicity.",
@@ -900,7 +900,7 @@
   },
   "cebfd34ad3d5": {
    "title": "Virtual Reality vs Screen-Based 3D Anatomy Applications for Teaching Lower Gastrointestinal Anatomy: Pilot Randomized Controlled Trial.",
-   "title_zh": "",
+   "title_zh": "沉浸式虚拟现实与屏幕式三维解剖应用用于下消化道解剖教学比较：一项先导随机对照试验",
    "item_type": "research",
    "specialty_id": "gastroenterology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -910,8 +910,8 @@
    "pmid": "43253588",
    "doi": "10.2196/109652",
    "url": "https://europepmc.org/article/MED/43253588",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 30,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cebb009797c8": {
@@ -1028,7 +1028,7 @@
   },
   "ce7a8369af78": {
    "title": "Performance of Large Language Models in Diagnosing Focal Liver Lesions From Radiology Reports: Systematic Review and Meta-Analysis.",
-   "title_zh": "",
+   "title_zh": "大语言模型基于影像报告诊断局灶性肝病变的性能：系统评价与荟萃分析",
    "item_type": "research",
    "specialty_id": "gastroenterology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -1038,7 +1038,7 @@
    "pmid": "43253192",
    "doi": "10.2196/104270",
    "url": "https://europepmc.org/article/MED/43253192",
-   "evidence_value_score": 55,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1076,7 +1076,7 @@
   },
   "ce62e0ebbf59": {
    "title": "Ocular Motor Abnormalities in Neurologic Syndromes Associated With Neuronal Antibodies: A Systematic Review.",
-   "title_zh": "",
+   "title_zh": "神经元抗体相关神经系统综合征的眼动异常：系统评价",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2026-12-29T00:00:00Z",
@@ -1086,9 +1086,9 @@
    "pmid": "43253573",
    "doi": "10.1212/nxi.0000000000200686",
    "url": "https://europepmc.org/article/MED/43253573",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 58,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce6001a801fb": {
    "title": "A Study of Avapritinib in Pediatric Patients With Solid Tumors Dependent on KIT or PDGFRA Signaling",
