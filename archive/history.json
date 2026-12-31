@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T18:50:18Z",
+ "updated_at": "2026-12-31T19:40:13Z",
  "items": {
   "cea431445f3f": {
    "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
@@ -65,6 +65,22 @@
    "evidence_value_score": 18,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce1a1aedfdc3": {
+   "title": "Formycon and Zydus agree European licence for biosimilar FYB206",
+   "title_zh": "",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-31T08:51:48Z",
+   "first_seen_at": "2026-12-31T19:40:13Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/formycon-zydus-europe-fyb206/",
+   "evidence_value_score": 50,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce9785f35736": {
    "title": "Some 999 calls take almost 18 hours to resolve, analysis finds",
@@ -385,6 +401,22 @@
    "evidence_value_score": 8,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "cee4b3920877": {
+   "title": "FDA accepts Samsung Bioepis’ SB27 BLA for review",
+   "title_zh": "",
+   "item_type": "drug_news",
+   "specialty_id": "oncology",
+   "published_at": "2026-12-30T09:02:16Z",
+   "first_seen_at": "2026-12-31T19:40:13Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/fda-samsung-bioepis-sb27-bla/",
+   "evidence_value_score": 50,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce1863d46751": {
    "title": "Mibro Introduces Ciora, an Ultra-Slim Smartwatch Blending Everyday Style, Wellness and Safety for Women",
@@ -976,6 +1008,22 @@
    "url": "https://www.statnews.com/2026/12/29/most-important-health-ai-medicine-research-2026/?utm_campaign=rss",
    "evidence_value_score": 12,
    "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
+  },
+  "ce416fe38b28": {
+   "title": "Eisai and Biogen roll out Leqembi in China",
+   "title_zh": "",
+   "item_type": "drug_news",
+   "specialty_id": "neurology",
+   "published_at": "2026-12-29T07:38:17Z",
+   "first_seen_at": "2026-12-31T19:40:13Z",
+   "organization": "Pharmaceutical Business Review",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.pharmaceutical-business-review.com/news/eisai-biogen-leqembi-china/",
+   "evidence_value_score": 50,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ceb9e9372ba8": {
