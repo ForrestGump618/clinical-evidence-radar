@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2026-12-31T03:30:35Z",
+ "updated_at": "2026-12-31T04:40:18Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2026-12-31T03:30:35Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 316 条；从当前候选池保留的 316 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2026-12-31T04:40:18Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 317 条；从当前候选池保留的 317 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 316,
-    "total_items": 1409,
+    "new_items": 317,
+    "total_items": 1410,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -154,20 +154,20 @@
        "tags": []
       },
       {
-       "id": "ce847878fcbe",
-       "title": "世界级耐力运动运动员最佳实践耐力训练：共识声明",
-       "original_title": "Best Practice Endurance Training in World-Class Athletes: A Consensus Statement.",
-       "summary": "该共识基于8个奥运耐力项目（越野滑雪、冬季两项、长跑、公路自行车、赛艇、速滑、游泳、铁人三项）训练特征文献，由13名研究者通过结构化专家组流程进行解读，归纳周期化、训练量、课次频率、强度分布、高原/热环境训练、减量与峰值安排及性别差异等共性与项目特异性特征。作者指出跨项目差异主要源于比赛需求与机械负荷限制，并承认现有文献仍存在方法学与证据局限。本文件属专家共识性综述，未见分级推荐或具体量化处方。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43254014/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce847878fcbe",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce847878fcbe.html",
-       "source_name": "PubMed · 权威机构指南",
-       "venue": "International journal of sports physiology and performance",
-       "published_at": "2026-12-29T00:00:00Z",
+       "id": "ce65e846bba9",
+       "title": "心脏电生理操作须由受过培训的电生理专科医师独自完成：HRS 与 Heart Rhythm Advocates 立场声明",
+       "original_title": "Cardiac electrophysiology procedures must be performed exclusively by trained electrophysiologists: A statement from the Heart Rhythm Society and Heart Rhythm Advocates.",
+       "summary": "该文为 HRS 与倡导组织 Heart Rhythm Advocates 联合发表的立场声明，主张永久起搏器植入、ICD 植入、CRT、经静脉导线拔除等心脏电生理操作应仅由完成 CCEP 认证培训的医师施行。文章引用同行评议的结局数据、HRS/ACC/AHA 培训标准（含 2026 年 ACC/AHA/HRS CCEP 高级培训声明）以及数十万患者的登记研究分析，指出操作者专科化是手术安全与长期结局最强的独立预测因素之一，在某些分析中，其重要性不亚于机构手术量。作者呼吁医院资格认证委员会据此调整授权。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42998070/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce65e846bba9",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce65e846bba9.html",
+       "source_name": "PubMed · 最新临床指南",
+       "venue": "Heart rhythm",
+       "published_at": "2026-11-06T00:00:00Z",
        "group": "临床指南与共识",
        "type": "guideline",
-       "score": 37.5,
-       "score_label": "有限证据价值",
+       "score": 58.5,
+       "score_label": "中等证据价值",
        "tags": []
       }
      ]
@@ -1126,6 +1126,7 @@
    "ce62e0ebbf59",
    "ce6479d698ca",
    "ce6517bcb1dd",
+   "ce65e846bba9",
    "ce6873982c3a",
    "ce687aa4b9a7",
    "ce68e2053ba9",
@@ -6683,6 +6684,23 @@
     "type": "research",
     "score": 30.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce65e846bba9",
+    "title": "心脏电生理操作须由受过培训的电生理专科医师独自完成：HRS 与 Heart Rhythm Advocates 立场声明",
+    "original_title": "Cardiac electrophysiology procedures must be performed exclusively by trained electrophysiologists: A statement from the Heart Rhythm Society and Heart Rhythm Advocates.",
+    "summary": "该文为 HRS 与倡导组织 Heart Rhythm Advocates 联合发表的立场声明，主张永久起搏器植入、ICD 植入、CRT、经静脉导线拔除等心脏电生理操作应仅由完成 CCEP 认证培训的医师施行。文章引用同行评议的结局数据、HRS/ACC/AHA 培训标准（含 2026 年 ACC/AHA/HRS CCEP 高级培训声明）以及数十万患者的登记研究分析，指出操作者专科化是手术安全与长期结局最强的独立预测因素之一，在某些分析中，其重要性不亚于机构手术量。作者呼吁医院资格认证委员会据此调整授权。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42998070/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce65e846bba9",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce65e846bba9.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "Heart rhythm",
+    "published_at": "2026-11-06T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 58.5,
+    "score_label": "中等证据价值",
     "tags": []
    }
   ]

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T03:30:35Z",
+ "updated_at": "2026-12-31T04:40:18Z",
  "items": {
   "cef6fe2fbbdc": {
    "title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
@@ -21233,6 +21233,22 @@
    "evidence_value_score": 62,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce65e846bba9": {
+   "title": "Cardiac electrophysiology procedures must be performed exclusively by trained electrophysiologists: A statement from the Heart Rhythm Society and Heart Rhythm Advocates.",
+   "title_zh": "心脏电生理操作须由受过培训的电生理专科医师独自完成：HRS 与 Heart Rhythm Advocates 立场声明",
+   "item_type": "guideline",
+   "specialty_id": "cardiology",
+   "published_at": "2026-11-06T00:00:00Z",
+   "first_seen_at": "2026-12-31T04:40:18Z",
+   "organization": "ACC/AHA",
+   "nct_id": null,
+   "pmid": "42998070",
+   "doi": "10.1016/j.hrthm.2026.09.046",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42998070/",
+   "evidence_value_score": 55,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "cee03cc97730": {
    "title": "[Correspondence] Humoral immunity after mRNA SARS-CoV-2 XFG vaccination",
