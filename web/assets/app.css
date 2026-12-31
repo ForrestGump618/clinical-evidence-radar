@@ -199,6 +199,8 @@ svg { flex: none; }
 .priority-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
 .priority-card { display: flex; flex-direction: column; gap: 8px; padding: 16px 17px 14px; border: 1px solid var(--line); border-radius: 0; background: var(--surface); box-shadow: var(--shadow); transition: border-color .2s, box-shadow .2s; }
 .priority-card:hover { border-color: color-mix(in srgb, var(--tc, var(--accent)) 28%, var(--line)); box-shadow: var(--shadow-hover); }
+.priority-card .bookmark-btn { margin: -10px -8px -10px auto; color: var(--text-2); }
+.priority-card .bookmark-btn.active, .priority-card .bookmark-btn:hover { color:var(--accent-ink); }
 .priority-card .item-title { font-size: 19px; }
 .priority-card .item-summary { margin-top: 0; -webkit-line-clamp: 3; }
 .priority-card .priority-bottom { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 6px; }

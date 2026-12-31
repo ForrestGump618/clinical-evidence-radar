@@ -46,9 +46,21 @@ def _quality(item):
     )
 
 
+def _article_key(versions):
+    """同一深链的采集值和库存副本只参与一次跨来源归并。"""
+    if not any(v.get("item_type") in {"research", "guideline"} for v in versions):
+        return None, None
+    pmids = {str(v["pmid"]) for v in versions if v.get("pmid")}
+    dois = {v["doi"] for v in versions if v["doi"]}
+    if len(dois) > 1:
+        # 有冲突时仅接受本轮采集到的唯一 DOI，避免用旧引用把两篇文章串起来。
+        dois = {v["doi"] for v in versions if v["doi"] and not v.get("first_seen_at")}
+    return (next(iter(pmids)) if len(pmids) == 1 else None,
+            next(iter(dois)) if len(dois) == 1 else None)
+
+
 def merge_records(raw, seen, now):
-    valid = []
-    doi_by_pmid = defaultdict(set)
+    by_external = defaultdict(list)
     for row in raw:
         dt = parse_iso(row.get("published_at"))
         ext = str(row.get("external_id") or "").strip()
@@ -63,22 +75,26 @@ def merge_records(raw, seen, now):
             dt = now.replace(hour=0, minute=0, second=0, microsecond=0)
         item["published_at"] = iso(dt)
         item["id"] = item_id(item)
-        if item.get("pmid") and item["doi"]:
-            doi_by_pmid[str(item["pmid"])].add(item["doi"])
-        valid.append(item)
+        by_external[ext].append(item)
+
+    keys = {ext: _article_key(versions) for ext, versions in by_external.items()}
+    doi_by_pmid = defaultdict(set)
+    for pmid, doi in keys.values():
+        if pmid and doi:
+            doi_by_pmid[pmid].add(doi)
 
     groups = defaultdict(list)
-    for item in valid:
-        pmid = str(item.get("pmid") or "")
-        key = ("external", item["external_id"])
-        if item.get("item_type") in {"research", "guideline"}:
-            if not item["doi"] and pmid and len(doi_by_pmid[pmid]) == 1:
-                item["doi"] = next(iter(doi_by_pmid[pmid]))
-            if item["doi"]:
-                key = ("doi", item["doi"])
-            elif pmid:
-                key = ("pmid", pmid)
-        groups[key].append(item)
+    for ext, versions in by_external.items():
+        pmid, doi = keys[ext]
+        if not doi and pmid and len(doi_by_pmid[pmid]) == 1:
+            doi = next(iter(doi_by_pmid[pmid]))
+        key = ("doi", doi) if doi else ("pmid", pmid) if pmid else ("external", ext)
+        for item in versions:
+            if item.get("item_type") in {"research", "guideline"}:
+                item["doi"] = doi
+                if isinstance(item.get("meta"), dict) and "doi" in item["meta"]:
+                    item["meta"] = dict(item["meta"], doi=doi)
+        groups[key].extend(versions)
 
     def first(row):
         return (seen.get(row["id"]) or {}).get("first_seen") or row.get("first_seen_at") or iso(now)

@@ -60,7 +60,10 @@ def check(browser, url):
     )
     page = mobile.new_page()
     page.goto(url.rstrip("/") + "/")
-    page.locator('.item-card [data-action="bookmark"]').first.tap()
+    priority = page.locator('.priority-card [data-action="bookmark"]').first
+    priority.tap()
+    expect(priority).to_have_attribute("aria-pressed", "true")
+    assert not urlsplit(page.url).fragment
     tab = page.locator('.tab-link[href="#/bookmarks"]')
     expect(tab).to_be_in_viewport()
     assert page.locator(".tabbar").evaluate("el => el.scrollWidth <= el.clientWidth")

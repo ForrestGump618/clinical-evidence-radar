@@ -27,6 +27,35 @@ def merge(*rows):
 
 
 class ClinicalIndexTests(TestCase):
+    def test_adding_doi_to_a_saved_link_does_not_duplicate_the_card(self):
+        old = fixture(url="https://example.org/paper", first_seen_at="2026-12-21T00:00:00Z")
+        new = dict(old, doi="10.1000/paper", source="crossref")
+        for pair in ((old, new), (new, old)):
+            result, = merge(*pair)
+            self.assertEqual(result["id"], item_id(old))
+            self.assertEqual(result["doi"], new["doi"])
+            self.assertEqual({s["source"] for s in result["sources"]}, {"crossref", "journal"})
+            self.assertEqual(len(merge(result, *pair)), 1)
+
+    def test_conflicting_stored_dois_keep_the_pmid_and_do_not_absorb_other_articles(self):
+        old = fixture(external_id="pmid:123", pmid="123", url="https://pubmed.ncbi.nlm.nih.gov/123/",
+                      first_seen_at="2026-12-21T00:00:00Z", doi="10.1000/old", meta={"doi": "10.1000/old"})
+        other = dict(old, doi="10.1000/new")
+        separate = fixture(external_id="journal:ref", doi="10.1000/old")
+        for pair in ((old, other), (other, old)):
+            rows = merge(*pair, separate)
+            self.assertEqual(len(rows), 2)
+            saved = next(x for x in rows if x["id"] == item_id(old))
+            self.assertEqual(saved["url"], old["url"])
+            self.assertEqual(saved["pmid"], "123")
+            self.assertIsNone(saved["doi"])
+            self.assertIsNone(saved["meta"]["doi"])
+            fresh = dict(other, first_seen_at=None)
+            result, = merge(*pair, fresh)
+            self.assertEqual(result["doi"], fresh["doi"])
+            self.assertEqual(result["meta"]["doi"], fresh["doi"])
+            self.assertEqual(old["meta"]["doi"], "10.1000/old")
+
     def test_earliest_identity_and_every_source_survive_duplicate_feeds(self):
         old = fixture(first_seen_at="2026-12-21T00:00:00Z",
                       sources=[{"source": "journal", "url": fixture()["url"]}])

@@ -646,7 +646,7 @@ function evidenceDimensionsHtml(a) {
   function priorityCard(item) {
     const a = assessmentOf(item); const s = specialtyOf(item.specialty_id);
     return `<article class="priority-card" data-href="#/item/${encodeURIComponent(item.id)}" style="${specVars(item.specialty_id)}">
-      <div class="item-top">${badgeType(item)}<span class="badge badge-spec">${esc(s.short || s.name)}</span></div>
+      <div class="item-top">${badgeType(item)}<span class="badge badge-spec">${esc(s.short || s.name)}</span>${bookmarkBtn(item)}</div>
       <a class="item-title" href="#/item/${encodeURIComponent(item.id)}"${a.title_zh ? ` title="${esc(item.title)}"` : ''} lang="${a.title_zh ? 'zh-CN' : 'en'}">${esc(titleOf(item))}</a>
       <p class="item-summary" lang="${a.summary_zh ? 'zh-CN' : 'en'}">${esc(summaryOf(item, 280))}</p>
       <div class="priority-bottom"><div class="item-assess">${clarityChip(a)}${newChip(a)}</div><span class="priority-score">${a.status === 'ai' ? Math.round(a.evidence_value_score || 0) : '—'}<small>价值 /100</small></span></div>
