@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T12:50:18Z",
+ "updated_at": "2026-12-31T13:00:18Z",
  "items": {
   "ce9785f35736": {
    "title": "Some 999 calls take almost 18 hours to resolve, analysis finds",
@@ -19526,7 +19526,7 @@
    "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
    "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
    "item_type": "research",
-   "specialty_id": "pediatrics",
+   "specialty_id": "infectious",
    "published_at": "2026-12-04T23:30:02Z",
    "first_seen_at": "2026-12-24T00:30:36Z",
    "organization": "The Lancet",
@@ -21478,7 +21478,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "gastroenterology",
+   "specialty_id": "endocrinology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",
