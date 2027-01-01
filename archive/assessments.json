@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-01T01:24:15Z",
+"updated_at": "2027-01-01T01:30:34Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -65917,59 +65917,1124 @@
 "assessed_at": "2027-01-01T01:14:24Z"
 }
 },
+"ceb11924cbc0": {
+"hash": "65fe4e7ffce49178",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "HRS科学声明：人工智能在房颤患者全程管理中的应用",
+"summary_zh": "美国心律学会（HRS）科学声明提出以患者为中心的框架，梳理AI在房颤风险预测与筛查、可穿戴连续监测、门诊文书与沟通、电生理手术规划及AI登记平台等环节的应用。声明同时指出泛化性有限、前瞻性结局数据不足、可解释性与偏倚、隐私与监管治理等挑战。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "声明对AI应用场景与挑战的定位较清晰，但摘要为叙述性框架，未给出具体推荐强度、适用条件或可操作的临床路径，且摘要末尾被截断。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "作为学会科学声明，具有领域共识与框架价值，但摘要显示其基于现有证据综述而非系统评价/GRADE，且明确承认前瞻性结局数据缺口，故证据价值为中等。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "科学声明整合并映射既有AI证据，未报告新的原始研究数据或新的对照试验结果，属于对现有证据的框架化梳理。",
+"key_points": [
+"AI可用于房颤风险预测、筛查、连续节律监测与数字生物标志物开发",
+"门诊大语言模型工具用于文书、患者沟通与教育，电生理实验室用于手术规划与标测",
+"主要局限：泛化性、前瞻性结局数据、可解释性与偏倚、隐私与治理框架"
+],
+"limitations": [
+"摘要为叙述性概述，未提供具体推荐强度或PICO式问题",
+"摘要末尾截断，无法确认完整推荐内容",
+"未报告系统评价方法学或证据分级细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "科学声明通常基于专家共识与文献综述，摘要未显示系统评价或GRADE流程。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "声明自身承认前瞻性结局数据不足、泛化性有限，整体确定性中等偏低。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "提供AI整合框架，可能影响机构层面的工作流设计与治理，但非直接改变具体治疗决策。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "对既有AI房颤证据进行场景化梳理，增量有限，未提供新数据。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "框架面向广泛临床场景，但实际落地依赖本地数据、监管与治理条件，适用性因机构而异。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "潜在效率与筛查获益明确，但偏倚、可解释性与隐私风险需治理框架约束，净获益尚不确定。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:29:49Z"
+}
+},
+"ce939d74ff68": {
+"hash": "2c84daed5205fa5c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "按需吸入性糖皮质激素治疗哮喘：美国胸科学会官方临床实践指南",
+"summary_zh": "ATS指南针对青少年和成人哮喘NAEPP 1-5级，评估含ICS缓解剂治疗。对1-2级强烈推荐按需ICS-SABA或ICS-福莫特罗优于单用SABA；对3-5级强烈推荐ICS-福莫特罗维持-缓解治疗优于规律ICS-LABA加按需SABA；对已用规律ICS-LABA者条件推荐ICS+SABA缓解剂优于SABA缓解剂。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确列出6个PICO问题、系统评价与GRADE方法，并按NAEPP分级给出强推荐与条件推荐，推荐方向与比较对象清晰。",
+"evidence_value_level": "high",
+"evidence_value_score": 80,
+"evidence_value_reason_zh": "基于系统文献综述与GRADE评估的官方临床实践指南，覆盖哮喘全严重度谱，推荐明确且针对重要结局（严重急性发作），具有较强实践影响力；但摘要未提供效应量与证据确定性分级细节。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "指南通过系统评价整合含ICS缓解剂证据并形成分级推荐，尤其对3-5级维持-缓解治疗给出强推荐，构成对现有实践标准的更新性证据综合。",
+"key_points": [
+"1-2级：强推荐按需ICS-SABA或ICS-福莫特罗优于单用SABA",
+"3-5级：强推荐ICS-福莫特罗维持-缓解治疗优于规律ICS-LABA加按需SABA",
+"已用规律ICS-LABA者：条件推荐ICS+SABA缓解剂优于SABA缓解剂"
+],
+"limitations": [
+"摘要未报告各PICO的效应量、置信区间与证据确定性等级",
+"仅覆盖青少年与成人，未涉及儿童",
+"摘要末尾截断，获益风险讨论不完整"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "采用系统文献综述与GRADE评估，方法学规范，但摘要未展示偏倚风险与证据分级细节。"
+},
+"certainty_of_evidence": {
+"score": 75.0,
+"reason": "强推荐提示证据确定性较高，但摘要未逐项列出证据等级，无法完全核实。"
+},
+"clinical_impact": {
+"score": 85.0,
+"reason": "直接改变哮喘缓解剂选择与维持-缓解策略，覆盖1-5级广泛人群，可能影响处方实践。"
+},
+"incremental_value": {
+"score": 75.0,
+"reason": "将含ICS缓解剂证据系统化并扩展至全严重度谱，较既往以SABA为主的实践有明确增量。"
+},
+"applicability": {
+"score": 80.0,
+"reason": "按NAEPP分级给出推荐，便于临床直接应用，但药物可及性与吸入装置差异可能影响落地。"
+},
+"benefit_risk": {
+"score": 80.0,
+"reason": "以减少严重急性发作为核心价值，含ICS缓解剂可降低SABA单用风险，获益风险比总体有利。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:29:49Z"
+}
+},
+"ce4d1910cadc": {
+"hash": "9e19627b5a5367e8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "世界胃肠病学组织实践指南（乙型肝炎）",
+"summary_zh": "WGO指南更新乙型肝炎治疗路径，强调全球消除目标、资源有限地区的筛查与照护衔接、母婴传播抗病毒预防，并讨论诊断工具不可及时的经验性检测-治疗策略。指南指出全球范围内可广泛采用的HBV管理路线图仍缺乏共识。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要描述了指南的全球视角、照护级联算法与检测-治疗思路，但未列出具体推荐条目、推荐强度或证据分级，且摘要末尾截断。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "WGO指南以全球资源有限场景为特色，整合WHO与区域肝病学会更新，具有实践参考价值；但摘要显示证据有限处依赖专家意见，且未呈现具体推荐与分级，证据价值中等。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "指南整合WHO 2024更新与区域学会指南，可能提供全球适用性框架，但摘要未显示新的原始证据或系统评价结果，增量不确定。",
+"key_points": [
+"强调全球消除目标下的筛查与照护衔接，适用于资源有限地区",
+"讨论母婴传播抗病毒预防与检测-治疗策略",
+"证据有限时采用全球代表性专家意见，照护级联算法保障可及性"
+],
+"limitations": [
+"摘要未提供具体推荐条目、推荐强度与证据分级",
+"证据有限部分依赖专家意见，确定性受限",
+"摘要末尾截断，完整推荐内容不可见"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "摘要提及证据基础推荐与专家意见补充，但未说明系统评价或GRADE流程细节。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "指南自述证据有限处依赖专家意见，且全球共识路线图仍缺乏，确定性中等。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "可能影响资源有限地区的筛查、治疗资格扩展与母婴阻断实践，但具体推荐未在摘要中呈现。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "整合WHO与区域学会更新并提供全球视角，但增量取决于具体推荐是否超出既有指南。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "专为全球与资源有限场景设计，照护级联算法提升可操作性，但地区差异大。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "筛查与治疗扩展潜在获益明确，但诊断工具可及性不足时的检测-治疗策略需权衡过度治疗风险。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:29:49Z"
+}
+},
+"cef2ffb24f87": {
+"hash": "eccb412a70a1997c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "膝部与髋部静态拉伸对远端腘绳肌腱力学的急性效应",
+"summary_zh": "一项随机交叉研究纳入15名年轻成人，比较膝部拉伸、髋部拉伸与不拉伸对照对远端腘绳肌腱形态与力学的影响。膝部拉伸主要降低内侧肌腱（半腱肌、半膜肌）刚度并增加其应变，髋部拉伸主要影响股二头肌长头与短头肌腱；静息时肌腱横截面积、宽度与体积未变。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确报告随机交叉设计、样本量、干预方案与主要结果方向，结果表述具体。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "小样本（15人，仅2名女性）急性机制研究，非临床结局，属于早期探索性证据，对临床实践影响有限。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "提供了膝部与髋部拉伸对特定腘绳肌腱力学影响的直接比较数据，属于新的机制性证据，但非临床疗效证据。",
+"key_points": [
+"膝部拉伸主要降低内侧腘绳肌腱刚度并增加应变",
+"髋部拉伸主要影响股二头肌长头与短头肌腱",
+"静息状态下肌腱横截面积、宽度与体积未改变"
+],
+"limitations": [
+"样本量小且性别构成高度偏倚（15人中仅2名女性）",
+"仅评估急性力学与形态学指标，无临床或功能结局",
+"摘要末尾截断，长期效应与安全性信息不可见"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "随机交叉设计合理，但样本量小、性别失衡，摘要未报告盲法与统计细节。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "小样本急性机制研究，结果外推性有限，确定性低。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "仅涉及肌腱力学与形态学指标，未连接临床结局，对实践影响有限。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "提供两种拉伸方式对特定肌腱的差异化影响，属机制性增量。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "年轻成人小样本，难以推广至不同年龄、性别与运动人群。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "拉伸本身风险低，但研究未评估临床获益或损伤风险，获益风险无法判断。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:29:49Z"
+}
+},
+"cef2b60fa2f1": {
+"hash": "ba513605372e0e11",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Inclisiran 在不同心血管疾病谱中降低 LDL-C 的随机对照试验荟萃分析",
+"summary_zh": "该荟萃分析纳入 11 项 RCT、7447 名受试者，显示 inclisiran 使 LDL-C 平均降低约 48%，且在有或无 ASCVD 人群中效果一致。MACE 发生率降低被作者明确标注为探索性结果，心血管结局获益仍需专门结局试验长期随访确认。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出纳入研究数、样本量、主要效应量及置信区间，并清楚区分 LDL-C 疗效与探索性 MACE 结果。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "基于多项 RCT 的荟萃分析，方法学描述较完整（随机效应模型、亚组与敏感性分析），但摘要中 MACE 数据被截断且为探索性，心血管硬终点证据仍不足。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "LDL-C 降低效应与既往 inclisiran 试验一致，属验证性汇总；MACE 信号为探索性，尚不能视为新增确证性证据。",
+"key_points": [
+"11 项 RCT、7447 人，LDL-C 平均降低约 48%（95% CI -53.35 至 -42.67）",
+"一级与二级预防人群疗效一致",
+"MACE 降低为探索性，需专门结局试验确认"
+],
+"limitations": [
+"摘要中 MACE 具体数值被截断，无法评估硬终点效应量",
+"纳入试验随访时间与异质性未在摘要中充分呈现",
+"荟萃分析不能替代长期心血管结局试验"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "随机效应模型、亚组及多种敏感性分析描述较完整，但摘要未提供异质性指标与偏倚评估细节。"
+},
+"certainty_of_evidence": {
+"score": 65.0,
+"reason": "LDL-C 效应在多项 RCT 中一致，但硬终点证据为探索性，确定性有限。"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "支持 inclisiran 降脂疗效，但未改变心血管结局层面的实践决策。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "主要为既有降脂证据的汇总验证，增量有限。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "覆盖一级与二级预防人群，适用面较广，但长期依从性与成本未评估。"
+},
+"benefit_risk": {
+"score": 60.0,
+"reason": "降脂获益明确，安全性数据在摘要中未完整呈现。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:29:57Z"
+}
+},
+"cede9d93773f": {
+"hash": "fdd1e4d724e17b33",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于连续护理模式的干预对帕金森病患者疲劳与生活质量影响的随机对照试验",
+"summary_zh": "该 RCT 纳入 79 名完成试验的帕金森病患者，比较连续护理模式（CCM）项目与标准药物治疗对疲劳和生活质量的影响。摘要结果显示组间无显著差异，但结果部分被截断，具体效应量与置信区间不可见。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究设计与干预流程描述清楚，但结果仅显示“无显著差异”且文本截断，缺乏效应量与置信区间。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "单中心、便利抽样、样本量小（79 人），结果无显著差异且摘要不完整，证据价值有限。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未显示干预优于标准治疗，且样本与方法学局限，不构成新增循证证据。",
+"key_points": [
+"79 名帕金森病患者完成 RCT，干预组 39 人、对照组 40 人",
+"CCM 项目含面对面教育、电话随访与行为强化",
+"摘要显示疲劳与生活质量无显著组间差异"
+],
+"limitations": [
+"便利抽样、单中心、样本量小",
+"结果部分截断，缺少效应量与置信区间",
+"随访仅至干预后 1 个月，长期效果未知"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "随机对照设计但便利抽样、样本量小，统计方法为重复测量 ANOVA，摘要未报告盲法与分配隐藏。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "结果无显著差异且数据截断，无法评估效应确定性。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "未显示对疲劳或生活质量的改善，对实践影响有限。"
+},
+"incremental_value": {
+"score": 25.0,
+"reason": "阴性小样本结果，增量证据有限。"
+},
+"applicability": {
+"score": 35.0,
+"reason": "单中心便利样本，外推性受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告不良事件或安全性数据，无法判断。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:29:57Z"
+}
+},
+"ced77ab14640": {
+"hash": "426107f834e186c7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "图式治疗评估工具：实用性系统综述",
+"summary_zh": "该系统综述检索至 2026 年 9 月，纳入 105 项研究，识别出 36 种图式治疗评估工具，涵盖图式、图式模式与应对方式及图式发展前因。YSQ-S3 与 SMI 证据基础最广，多数专用工具验证证据有限或初步。",
+"clarity_level": "clear",
+"clarity_reason_zh": "综述目的、检索范围、纳入研究数与工具分类均明确，结论指向工具选择指导。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "系统综述方法学描述较完整，但属心理测量工具综述，不直接提供治疗疗效证据，临床影响限于评估工具选择。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "汇总既有心理测量学证据，可能为工具选择提供增量参考，但不构成疗效层面新证据。",
+"key_points": [
+"纳入 105 项研究，识别 36 种图式治疗评估工具",
+"YSQ-S3 与 SMI 验证证据最广，跨语言与人群",
+"多数专用工具验证证据有限或初步"
+],
+"limitations": [
+"摘要未提供偏倚风险评估与证据分级细节",
+"未涉及工具对治疗结局的预测效度",
+"仅基于摘要，无法评估检索与筛选的完整性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 60.0,
+"reason": "系统检索 PubMed、Embase、PsycINFO 并汇总验证证据，但摘要未报告偏倚评估方法。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "工具验证证据分布不均，多数工具证据有限。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "可辅助临床选择评估工具，但不直接改变治疗决策。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "首次系统汇总 36 种工具，具一定参考增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "覆盖多语言与临床/非临床人群，但专用工具适用性受限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "评估工具综述不涉及获益风险比，无法判断。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:29:57Z"
+}
+},
+"ced130fe8ddc": {
+"hash": "ab60d2f374cd0bce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "急性吸入与口服哮喘相关皮质类固醇对 40 km 自行车计时赛及后续 10 km 恢复的影响",
+"summary_zh": "该随机交叉试验在 9 名健康训练男性自行车运动员中比较口服泼尼松龙、超治疗剂量吸入倍氯米松与安慰剂对 40 km 及后续 10 km 计时赛表现的影响。各条件下完成时间无显著差异，口服皮质类固醇后运动后 IL-6 较低。",
+"clarity_level": "clear",
+"clarity_reason_zh": "交叉设计、剂量、样本与主要结果（p 值与效应量）均明确报告。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "样本量极小（9 人）、健康非哮喘运动员、单次急性给药，属探索性运动生理研究，外推性有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为 WADA 现行立场提供支持性数据，但样本小、急性单次给药，增量证据有限。",
+"key_points": [
+"9 名健康训练男性完成随机交叉试验",
+"40 km 与 10 km 计时赛完成时间各条件无显著差异",
+"口服泼尼松龙后运动后 IL-6 较低"
+],
+"limitations": [
+"样本量仅 9 人，统计效能低",
+"受试者为健康非哮喘运动员，不能外推至哮喘患者",
+"仅单次急性给药，未评估长期使用"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 45.0,
+"reason": "随机交叉设计合理，但样本量极小，摘要未报告盲法与洗脱期细节。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "小样本阴性结果，置信区间与效能有限。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "对临床实践影响有限，主要涉及运动与反兴奋剂领域。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "在生态效度较高的计时赛场景补充数据，但增量有限。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "仅适用于健康训练男性运动员，外推性差。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "未观察到性能提升，但样本小且未系统报告不良事件。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:29:57Z"
+}
+},
+"cebdd58ea458": {
+"hash": "028ecda238877f5c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "阿米卡星脂质体吸入混悬液用于新诊断鸟分枝杆菌复合群肺病：3b期双盲随机临床试验（ENCORE）",
+"summary_zh": "ENCORE为3b期双盲安慰剂对照优效性试验，纳入425例未开始抗生素治疗的新诊断MAC肺病患者，随机接受ALIS 590 mg或安慰剂联合阿奇霉素+乙胺丁醇12个月。主要终点第13个月呼吸症状评分（RSS）改善在ALIS组更优（差值3.11分，P=0.0299），第15个月持续改善（差值4.80分）；第13个月培养转阴率82.4% vs 55.6%，第15个月持久培养转阴率76.2% vs 47.6%。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出随机双盲设计、样本量、主要终点及关键次要终点的方向与数值，结论方向清晰；但摘要末尾被截断，安全性数据与完整结论不可见。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "3b期随机双盲安慰剂对照优效性试验，样本量425例，主要终点达到统计学优效且培养转阴率差异幅度大（约27个百分点），对MAC肺病一线治疗有较强实践影响；但摘要截断、安全性信息缺失，且RSS差值3.11分的临床意义需结合最小重要差值判断。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "ALIS既往仅获批用于难治性MAC肺病，本研究首次在新诊断、未开始抗生素治疗人群中提供随机对照证据，属于新增循证证据。",
+"key_points": [
+"新诊断MAC肺病中ALIS+MDT较安慰剂+MDT改善呼吸症状评分（第13个月差值3.11分，P=0.0299）",
+"培养转阴率82.4% vs 55.6%，持久培养转阴率76.2% vs 47.6%，差异幅度大",
+"研究为3b期双盲随机优效性设计，N=425，随访至治疗后3个月"
+],
+"limitations": [
+"摘要末尾截断，安全性/不良事件数据与完整结论不可见",
+"RSS差值3.11分是否达到最小临床重要差值未在摘要中说明",
+"仅依据摘要评估，未核对全文的盲法实施、缺失数据处理与统计计划"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "随机双盲安慰剂对照优效性设计，样本量425例，主要终点预设；但摘要截断，缺失数据处理与盲法细节不可见。"
+},
+"certainty_of_evidence": {
+"score": 75.0,
+"reason": "主要终点P=0.0299达到预设显著性，次要终点差异大且方向一致；但为单一试验摘要，安全性信息缺失。"
+},
+"clinical_impact": {
+"score": 78.0,
+"reason": "若安全性可接受，可能改变新诊断MAC肺病的一线治疗选择，培养转阴率提升幅度具有临床意义。"
+},
+"incremental_value": {
+"score": 82.0,
+"reason": "填补ALIS在新诊断人群中的证据空白，此前仅用于难治性MAC肺病。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "人群为成人新诊断MAC肺病，中位年龄68岁、79.3%女性；但摘要未提供地域分布与合并用药细节，外推性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要截断，未提供不良事件、肾毒性/耳毒性等安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:05Z"
+}
+},
+"ceb3d1ecdae3": {
+"hash": "a0724a29e23392bb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "运动对结直肠癌患者血糖稳态与循环肿瘤DNA的影响：一项随机试验",
+"summary_zh": "该研究为一项12周有氧运动随机试验的探索性二次分析，纳入52例I-III期结直肠癌患者，评估OGTT血糖稳态指标与超低深度全基因组测序ctDNA。基线血糖状态修饰运动效应（p值截断），71%患者基线血糖正常、17%糖尿病前期、12%糖尿病，提示糖尿病前期/糖尿病在结直肠癌患者中常见且常未被诊断。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要中关键结果被截断（p值后内容缺失），ctDNA结果、效应方向与具体数值均不可见，无法判断主要发现。",
+"evidence_value_level": "low",
+"evidence_value_score": 32,
+"evidence_value_reason_zh": "探索性二次分析、样本量仅52例、关键结果截断，仅能提示血糖异常常见这一描述性发现，不足以支持机制或临床结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "作为探索性机制分析，可能提供假设生成线索，但结果截断且样本小，无法确认是否新增可靠证据。",
+"key_points": [
+"12周有氧运动随机试验的探索性二次分析，n=52",
+"基线血糖状态可能修饰运动对血糖稳态的效应（具体结果截断）",
+"糖尿病前期/糖尿病在结直肠癌患者中常见且部分未诊断"
+],
+"limitations": [
+"摘要关键结果被截断，ctDNA与血糖结局数值不可见",
+"探索性二次分析、样本量小，统计效能有限",
+"未提供运动依从性、ctDNA可检测率等关键方法学细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "随机试验的探索性二次分析，n=52，摘要截断导致主要分析方法与结果不可见。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "关键p值与效应量截断，无法判断结果确定性与方向。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "探索性机制分析，不直接改变临床实践。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "可能为运动降低复发风险的机制提供假设，但证据强度有限。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "I-III期结直肠癌、n=52，样本小且人群特征描述有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供运动干预的安全性/不良事件信息，无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:05Z"
+}
+},
+"cea38b614f75": {
+"hash": "cb3a28e926ab41aa",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "一线bemarituzumab联合mFOLFOX6对比安慰剂联合mFOLFOX6治疗FGFR2b过表达晚期胃癌或胃食管结合部癌（FORTITUDE-101）：随机双盲3期研究",
+"summary_zh": "FORTITUDE-101为多中心双盲安慰剂对照3期试验，在33个国家193家医院入组既往未治疗、不可切除或转移性FGFR2b过表达、非HER2阳性胃癌/胃食管结合部腺癌患者，随机接受bemarituzumab（首创新药抗FGFR2b抗体）或安慰剂联合mFOLFOX6。摘要仅描述设计与给药方案，未提供疗效或安全性结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "摘要仅含研究设计与入排标准，无任何疗效或安全性结果，无法判断结论方向。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 18,
+"evidence_value_reason_zh": "3期随机双盲设计本身方法学价值高，但摘要无结果数据，无法评估证据价值；仅登记/设计信息不等于疗效结论。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "若结果阳性可能为FGFR2b过表达胃癌新增靶向治疗证据，但当前摘要无结果，无法确认。",
+"key_points": [
+"3期多中心双盲安慰剂对照设计，33国193家医院",
+"人群为FGFR2b过表达、非HER2阳性、既往未治疗的晚期胃癌/胃食管结合部腺癌",
+"bemarituzumab 15 mg/kg每14天，第1周期第8天加7.5 mg/kg，联合mFOLFOX6"
+],
+"limitations": [
+"摘要无疗效与安全性结果，无法评估主要终点与获益风险",
+"摘要截断，随机化分层与统计计划细节不完整",
+"仅依据摘要，未核对全文"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "3期随机双盲安慰剂对照、多中心设计，方法学框架较强；但摘要截断，统计计划与终点定义不可见。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要未报告任何结果数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无疗效结果，无法判断对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无结果数据，无法判断相较现有证据的增量。"
+},
+"applicability": {
+"score": 55.0,
+"reason": "人群定义明确（FGFR2b过表达、非HER2阳性、ECOG 0-1），但摘要未提供地域与人群特征分布。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供不良事件或安全性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:05Z"
+}
+},
+"cea0fa9bb155": {
+"hash": "c04cedf28926fadc",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "平衡训练联合疼痛管理针对疼痛感知与活动回避以预防社区老年人跌倒：一项随机对照试验",
+"summary_zh": "该RCT纳入114名有疼痛的社区老年人，干预组接受12周泡沫垫平衡训练联合针对疼痛感知和活动回避的疼痛管理，对照组接受每月教育课程。干预组跌倒发生率降低58%（率比0.42，95%CI 0.23-0.76，p=0.005），疼痛强度、疼痛灾难化、坐立测试、反应性平衡和每日步数等指标均有利于干预组。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确报告了随机分组、样本量、干预时长、主要结局（跌倒率比及置信区间）和多项次要结局的时间×组交互作用，结果方向与统计量清晰。",
+"evidence_value_level": "high",
+"evidence_value_score": 76,
+"evidence_value_reason_zh": "随机对照设计、样本量适中、主要结局为客观跌倒事件且效应量较大并给出置信区间，属于较强的新证据；但为单中心/单研究、摘要未报告盲法、脱落与不良事件，且跌倒为自我报告月度采集，故未达改变指南级别。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对“有疼痛的社区老年人”这一特定人群，将平衡训练与靶向疼痛感知/活动回避的疼痛管理联合用于跌倒预防，摘要称此前无既定跌倒预防干预针对该机制，属于新增的干预策略证据。",
+"key_points": [
+"12周平衡训练联合疼痛管理使跌倒率降低58%（RR 0.42，95%CI 0.23-0.76）",
+"疼痛强度、疼痛灾难化、坐立测试、反应性平衡和每日步数均显著改善",
+"样本为114名有疼痛的社区老年人，对照组为每月教育课程"
+],
+"limitations": [
+"仅依据摘要，未报告盲法、分配隐藏、脱落率及不良事件",
+"跌倒数据为每月自我报告，可能存在回忆偏倚",
+"单研究结果，缺乏独立重复验证，且随访仅至12周"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "随机对照设计、样本量与主要结局明确，但摘要未提供盲法、分配隐藏、脱落与依从性信息。"
+},
+"certainty_of_evidence": {
+"score": 68.0,
+"reason": "主要结局效应量大且置信区间不跨1，但为单一试验、自我报告跌倒、随访短，确定性中等偏上。"
+},
+"clinical_impact": {
+"score": 72.0,
+"reason": "若可重复，联合干预为有疼痛老年人跌倒预防提供可操作方案，可能影响部分实践。"
+},
+"incremental_value": {
+"score": 75.0,
+"reason": "针对疼痛感知与活动回避机制的联合干预在跌倒预防领域属新增策略。"
+},
+"applicability": {
+"score": 65.0,
+"reason": "社区有疼痛老年人常见，但泡沫垫平衡训练需场地与指导，可推广性受资源限制。"
+},
+"benefit_risk": {
+"score": 70.0,
+"reason": "干预为非药物性训练与教育，风险低；摘要未报告运动相关不良事件。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:15Z"
+}
+},
+"ce9fa6d30c0e": {
+"hash": "b660539ba207d9e4",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "吸入曲前列尼尔治疗特发性肺纤维化的TETON-1与TETON-2试验合并结果",
+"summary_zh": "两项重复的3期双盲试验共随机1191例IPF患者，吸入曲前列尼尔组52周FVC中位下降45.4 mL，安慰剂组下降161.7 mL，组间差异111.8 mL（95%CI 79.7-144.0）。吸入曲前列尼尔延缓肺功能下降、延迟临床恶化和IPF急性加重，并在DlCO和生活质量方面显示获益。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确报告了两项3期双盲随机试验的合并样本量、主要终点（52周绝对FVC变化）及组间差异与置信区间，次要终点方向一致。",
+"evidence_value_level": "high",
+"evidence_value_score": 82,
+"evidence_value_reason_zh": "两项重复3期双盲RCT合并分析，样本量逾千，主要终点为客观肺功能指标且效应量明确，证据强度高；但摘要中P值文本被截断、未报告不良事件与停药率，且为同一药物两项试验的合并分析而非独立外部验证。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "摘要称此前两项独立研究已显示吸入曲前列尼尔减缓肺功能下降，本次为完全整合的合并分析，提供更精确的疗效估计并支持在IPF中使用，属于对既有证据的强化与精确化，而非全新机制证据。",
+"key_points": [
+"1191例IPF患者随机接受吸入曲前列尼尔或安慰剂，主要终点为52周绝对FVC变化",
+"FVC组间差异111.8 mL（95%CI 79.7-144.0），有利于曲前列尼尔",
+"次要终点显示临床恶化与IPF急性加重延迟，DlCO和生活质量获益"
+],
+"limitations": [
+"摘要中P值文本被截断，无法核对精确显著性",
+"未报告不良事件、停药率及吸入给药相关耐受性问题",
+"为同一药物两项试验的合并分析，非独立外部验证"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 85.0,
+"reason": "两项重复3期双盲随机对照试验合并，样本量大、主要终点客观，方法学质量高。"
+},
+"certainty_of_evidence": {
+"score": 82.0,
+"reason": "主要终点效应量明确且置信区间窄，两项试验结果一致，但摘要缺P值与安全性数据。"
+},
+"clinical_impact": {
+"score": 80.0,
+"reason": "若安全性可接受，可能影响IPF治疗选择，属于较强的新证据。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "为既有两项研究的整合精确化分析，增量在于更稳健的疗效估计而非全新发现。"
+},
+"applicability": {
+"score": 72.0,
+"reason": "IPF患者人群明确，但吸入给药需设备与培训，且需评估耐受性。"
+},
+"benefit_risk": {
+"score": 65.0,
+"reason": "疗效明确，但摘要未报告不良事件与停药率，获益风险比无法完整评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:15Z"
+}
+},
+"ce983c99c044": {
+"hash": "0f71db229b0f375e",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "年龄是80岁以上卵巢癌患者初次肿瘤细胞减灭术的障碍吗？一项系统综述",
+"summary_zh": "该系统综述纳入6项回顾性队列研究（7240例，其中1133例≥80岁），发现高龄患者术后早期死亡率更高（30天死亡率5.7% vs 1.3%等，合并≥2种共病时达31.3%），卵巢癌特异性死亡率更高（HR 1.36，95%CI 1.17-1.58），住院时间更长。PDS与化疗的比较结论不一致，且无生活质量结局报告。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "综述问题、检索策略、纳入研究和主要观察性结果描述清晰，但治疗比较结论不一致、无QoL数据，且仅叙述性合成未做荟萃分析，结论明确性受限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "遵循PRISMA并注册PROSPERO，但纳入证据均为回顾性队列、异质性大、偏倚风险不一（3项中等、1项高、2项低），且治疗比较结论不确定，属于中等价值的观察性证据综合。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该综述整合既有回顾性队列数据，提示高龄患者手术风险更高，但未提供新的原始数据，且PDS与化疗比较结论不一致，是否改变实践不确定。",
+"key_points": [
+"6项回顾性队列研究，1133例≥80岁卵巢癌患者",
+"高龄患者30天死亡率更高，合并≥2种共病时达31.3%",
+"PDS与初次化疗比较结论不一致，无生活质量结局"
+],
+"limitations": [
+"全部为回顾性观察性研究，存在选择偏倚与混杂",
+"仅叙述性合成，未进行荟萃分析",
+"无生活质量结局，治疗比较结论不确定"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "遵循PRISMA并使用NOS评估偏倚，但纳入研究均为回顾性队列且偏倚风险不一。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "观察性证据异质性大、治疗比较结论不一致，确定性中等偏低。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "提示高龄患者手术风险，可能影响术前评估与决策讨论，但不足以改变标准实践。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "整合既有观察性数据，提供风险量化，但无新原始证据。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "针对≥80岁晚期卵巢癌人群，临床相关，但研究间分期与治疗定义不一。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "提示高龄手术风险升高，但缺乏对照比较的确定性，获益风险比难以量化。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:15Z"
+}
+},
+"ce88f5d805cd": {
+"hash": "cc1f8b54552395c0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Elunetirom（脑靶向甲状腺素模拟物）首次人体研究：安全性、耐受性、药代动力学与药效学",
+"summary_zh": "Elunetirom（ABX-002）是一种中枢神经系统靶向的口服前药甲状腺素模拟物，活性代谢物LL-340001在脑组织经FAAH水解形成。首次人体研究在32名和16名健康成人中分别评估单次和多次给药，因活性代谢物暴露超预期而需下调剂量；所有剂量水平安全且耐受良好，并观察到甲状腺激素受体激动早期信号（脑功能连接改变和情绪变化）。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "研究设计、样本量和安全性结论描述清晰，但药代动力学/药效学具体数值未报告，且“情绪改变”等信号为探索性、无对照组量化，结果明确性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "首次人体1期研究，样本量小（32+16名健康志愿者），无疗效终点，仅报告安全性和探索性药效学信号，属于早期探索性证据。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "作为新分子首次人体研究，提供了该脑靶向甲状腺素模拟物的人体安全性、耐受性和初步药效学数据，属于新增的早期证据，但尚不构成疗效证据。",
+"key_points": [
+"32名健康成人单次给药、16名多次给药，评估安全性、PK和PD",
+"因活性代谢物暴露超预期而需下调剂量",
+"所有剂量安全耐受，观察到脑功能连接和情绪的早期信号"
+],
+"limitations": [
+"1期首次人体研究，样本量小，健康志愿者，无疗效终点",
+"摘要未报告具体PK/PD数值和不良事件细节",
+"探索性情绪与脑功能信号无对照量化，不能推断临床获益"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 40.0,
+"reason": "首次人体剂量递增设计合理，但样本量小、摘要缺具体PK/PD与安全性数据。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "早期1期研究，无对照疗效终点，证据确定性低。"
+},
+"clinical_impact": {
+"score": 20.0,
+"reason": "尚处早期开发阶段，对当前临床实践无直接影响。"
+},
+"incremental_value": {
+"score": 35.0,
+"reason": "提供新分子的人体安全性初步数据，属早期增量证据。"
+},
+"applicability": {
+"score": 20.0,
+"reason": "健康志愿者数据，目标人群（抑郁症/双相抑郁）尚未研究。"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "短期安全耐受良好，但长期安全性和疗效未知，获益风险比无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:15Z"
+}
+},
+"ce6fa2c09c5f": {
+"hash": "26c66ccb8d824ba6",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "巨细胞病毒相关免疫介导性溶血性贫血：诊断表型、临床特征、治疗与结局的系统综述",
+"summary_zh": "该系统综述纳入40篇文献共56例患者，儿童占62.5%，60.7%在溶血起病时免疫功能正常，中位血红蛋白最低值4.4 g/dL，81.8%接受红细胞输注。仅26.8%患者有足够免疫血液学资料可判定具体自身免疫性溶血亚型，治疗模式多达18种，末次随访时17.9%为慢性溶血、14.3%死亡。作者认为该病是临床与免疫血液学异质性综合征而非单一疾病实体。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确给出病例数、比例、亚型分布与结局等描述性结果，结论方向清晰；但为病例系列汇总，无对照比较，无法给出疗效或推荐强度。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "证据全部来自病例报告/小样本病例系列，缺乏对照与统一评估标准，仅能描述疾病谱与结局分布，不能支持因果或疗效推断。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该综述系统汇总了既往零散病例并做患者层面判定，可能补充疾病表型谱认识，但未提供新的前瞻性数据，也未改变现有诊疗标准。",
+"key_points": [
+"56例患者，儿童占62.5%，多数起病时免疫功能正常",
+"仅26.8%具备足够免疫血液学资料判定具体亚型，评估不完整是主要障碍",
+"治疗模式高度异质（18种），17.9%慢性溶血、14.3%死亡"
+],
+"limitations": [
+"证据来源为病例报告，存在发表偏倚与报告不完整",
+"无对照组，无法评估抗病毒或免疫抑制治疗的疗效",
+"摘要未提供检索时间范围与偏倚评估细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "系统检索与预设纳入标准、患者层面判定是优点，但原始证据均为病例报告，无法控制混杂与报告偏倚。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "描述性病例汇总，证据确定性低，亚型与结局数据缺失较多。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "可提高对该罕见综合征异质性的认识，但不足以改变治疗决策。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "首次系统汇总该主题病例并做表型判定，属增量描述性证据。"
+},
+"applicability": {
+"score": 40.0,
+"reason": "人群以儿童和免疫正常者为主，与成人免疫抑制人群的适用性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供干预与对照的获益风险比较数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:26Z"
+}
+},
+"ce626a10fb55": {
+"hash": "26017188f2353995",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "现代类癌心脏病外科治疗：系统综述与元回归分析",
+"summary_zh": "纳入19项回顾性队列共784例患者，96%行三尖瓣置换、88%使用生物瓣，72%合并其他心脏手术，60%为双瓣干预。汇总手术死亡率为10.9%（95%CI 8.4%-14.0%）；探索性元回归中研究层面NT-proBNP较高与手术死亡率呈名义相关，但经Benjamini-Hochberg校正后不显著。基于656例重建生存数据给出1年生存汇总估计。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "汇总手术死亡率与置信区间明确，但元回归结果经多重校正后不显著，生存数据摘要被截断，结论强度有限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "大样本汇总的观察性证据可提供当代手术风险基准，但全部为回顾性队列，存在选择偏倚与中心效应，且关键预测因素未通过多重校正。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了较既往单中心系列更全面的当代手术死亡率与生存汇总，属验证性/基准性证据，但未提出新的治疗策略。",
+"key_points": [
+"784例汇总手术死亡率10.9%，以三尖瓣生物瓣置换为主",
+"NT-proBNP与研究规模对手术死亡率的关联经多重校正后不稳健",
+"重建个体生存数据提示可评估长期生存与瓣膜类型差异"
+],
+"limitations": [
+"全部为回顾性队列，无随机对照，存在适应证与中心选择偏倚",
+"元回归为探索性且经校正后不显著，不能作为预测工具",
+"摘要中1年生存等关键结果被截断，无法完整评估"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "随机效应模型、个体时间-事件数据重建与分层Cox分析较规范，但原始研究均为回顾性队列。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "汇总估计较稳定，但异质性与偏倚风险限制确定性。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "可为术前风险沟通与手术决策提供参考基准，但不改变术式选择。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "较既往单中心报告提供更大样本的当代结局汇总。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "适用于接受三尖瓣手术的类癌心脏病患者，但中心经验差异大。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供瓣膜类型或术式间的获益风险比较结果，无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:26Z"
+}
+},
+"ce49b4ac5ab3": {
+"hash": "ffabf6c395b1cdc1",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "营养受损与衰弱作为老年人不良临床结局的独立及共存预后因素：系统综述与叙述性综合",
+"summary_zh": "纳入31项队列研究（27项可做亚组分析：社区3项、内科住院9项、外科15项），因异质性大未行元分析而采用叙述性综合。结果显示衰弱与营养受损均为独立危险因素，二者共存时风险更高，在外科围手术期人群中最为突出。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "方向性结论明确（独立及联合预测作用），但因未做定量合并，效应量大小与精确度不清晰。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "纳入研究数量较多且按场景分层，但均为观察性预后研究、异质性大且仅叙述性综合，无法给出合并效应量。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "将两种高度重叠的老年综合征联合评估并按社区/住院/外科分层，属对既有预后证据的整合与细化，而非全新证据。",
+"key_points": [
+"31项队列研究，按社区、内科住院、外科三类场景分层",
+"衰弱与营养受损独立预测死亡、并发症、再入院与功能丧失",
+"二者共存风险更高，围手术期人群最明显"
+],
+"limitations": [
+"异质性大未行元分析，缺乏合并效应量与精确度",
+"观察性预后研究，残余混杂与测量工具差异难以排除",
+"摘要未给出具体效应量及QUIPS偏倚评估结果"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 50.0,
+"reason": "双人筛选、数据提取与QUIPS偏倚评估规范，但受原始研究异质性限制无法定量合并。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "多队列方向一致，但缺乏合并估计与剂量-反应信息。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "支持在老年患者中联合筛查衰弱与营养状态，尤其围手术期。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "整合两类重叠综合征并做场景分层，属增量证据。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "覆盖社区与住院老年人群，适用面较广，但工具与阈值不统一。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及干预措施，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:26Z"
+}
+},
+"ce41fba969d6": {
+"hash": "d07dc5087d7c9682",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "益生菌补充对竞技游泳运动员肠道菌群、体能及上呼吸道感染的影响：随机试验",
+"summary_zh": "38名15-20岁竞技游泳运动员在8周训练期接受双盲安慰剂对照随机试验，干预组补充单株Lacticaseibacillus casei。两组有氧与无氧体能均随训练改善，补充未显著改变菌群α/β多样性、多数菌属、体能或上呼吸道感染发生；仅Clostridiaceae存在组×时间交互（FDR校正p=0.042）。短跑与长距离选手的Veillonella及运动后乳酸水平存在差异，与补充无关。",
+"clarity_level": "clear",
+"clarity_reason_zh": "随机双盲安慰剂对照设计，主要终点结果明确为阴性，并报告了唯一显著交互项及其校正方法。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "样本量小（38人）、单中心、单菌株、8周短期干预，主要终点为阴性，仅一项菌属交互经多重校正后显著，属探索性发现。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "结果为阴性，未提供支持益生菌改善运动员菌群、体能或呼吸道感染的新证据，仅提示单株短期补充无效。",
+"key_points": [
+"38名竞技游泳运动员，8周双盲安慰剂对照随机试验",
+"单株L. casei未显著改变菌群多样性、体能或URTI发生",
+"仅Clostridiaceae组×时间交互显著（FDR校正p=0.042），属探索性"
+],
+"limitations": [
+"样本量小，统计效能不足以排除小效应",
+"URTI为自报结局，存在测量偏倚",
+"单菌株、短期、单一运动人群，外推性有限"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "随机双盲安慰剂对照、16S测序与客观体能测试设计合理，但样本量小且多重比较需谨慎解读。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "主要终点阴性且样本小，唯一显著交互项为探索性，确定性有限。"
+},
+"clinical_impact": {
+"score": 25.0,
+"reason": "阴性结果对运动营养实践影响有限，不支持常规补充。"
+},
+"incremental_value": {
+"score": 30.0,
+"reason": "为阴性验证性结果，未新增支持性证据。"
+},
+"applicability": {
+"score": 30.0,
+"reason": "仅限15-20岁竞技游泳运动员，外推至其他人群受限。"
+},
+"benefit_risk": {
+"score": 40.0,
+"reason": "短期单株益生菌未见明显获益，亦未报告不良事件，风险信息有限。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:30:26Z"
+}
+},
 "ce0e3fcb359a": {
 "hash": "b4c8d8ec568be1a7",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "[社论] 网络安全：患者安全的一个维度",
-"summary_zh": "《柳叶刀》社论指出，2026年全球近七分之一的网络事件针对卫生领域，逾半数涉及供水、能源等卫生相关关键基础设施。社论认为医疗系统对数字基础设施的依赖使临床服务、患者数据和患者安全暴露于攻击风险。人工智能的快速应用正在放大并加速难以识别的自动化攻击。",
+"title_zh": "网络安全：患者安全的一个维度",
+"summary_zh": "《柳叶刀》社论指出，2026年全球近七分之一的网络事件针对卫生领域，超过半数涉及水、能源等卫生相关关键基础设施。文章强调医疗系统对数字基础设施的依赖使临床服务和患者数据面临风险，AI的快速发展正在放大并加速网络攻击。",
 "clarity_level": "moderate",
-"clarity_reason_zh": "社论语立场明确（呼吁将网络安全纳入患者安全框架），但属观点性论述，未给出可操作的推荐条目、量化风险估计或系统检索方法，方向清楚但可执行性有限。",
+"clarity_reason_zh": "社论观点明确（网络安全是患者安全维度），但属于评论性论述，未提供具体研究设计、样本或可量化的干预效果。",
 "evidence_value_level": "low",
-"evidence_value_score": 28,
-"evidence_value_reason_zh": "属期刊社论/评论，不是原始研究或系统评价；仅引用第三方事件登记库的计数性描述，无研究设计、样本定义或混杂控制说明，不能作为疗效或干预效果的证据来源，仅有议题倡导与风险提示价值。",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "社论引用欧洲网络事件库的统计描述，属于问题陈述与观点表达，非原始研究或系统评价，不能作为疗效或干预效果证据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "该文为既有议题的观点陈述与二手数据引用，未提供新的对照研究、结局数据或系统综合，不构成相对于既往证据的新增循证证据。",
+"new_evidence_reason_zh": "内容为对既有网络安全威胁态势的评论与呼吁，未提供新的对照研究或可验证的干预数据，不构成新增循证医学证据。",
 "key_points": [
-"2026年全球近1/7网络事件针对卫生领域，逾半数涉及卫生相关关键基础设施。",
-"数字基础设施依赖使临床服务、患者数据与患者安全成为受攻击面。",
-"AI 应用可能放大攻击的自动化程度与隐蔽性。"
+"2026年全球近1/7网络事件针对卫生领域，超半数涉及卫生相关关键基础设施",
+"医疗数字化依赖使临床服务、患者数据与安全暴露于网络攻击",
+"AI使攻击更隐蔽、更自动化，放大威胁"
 ],
 "limitations": [
-"社论/评论体裁，无研究设计、无系统检索与偏倚控制。",
-"所引事件统计来自第三方登记库，缺少人群、口径与数据质量说明。",
-"未提出具体干预措施或效果评估数据。"
+"社论性质，无原始研究设计与样本信息",
+"引用统计来源为欧洲网络事件库，未给出方法学细节",
+"未提供干预措施或效果评估数据"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 15.0,
-"reason": "社论体裁，无原始研究方法与数据来源细节。"
+"score": null,
+"reason": "社论无研究设计、样本或统计方法描述，无法评估方法学质量"
 },
 "certainty_of_evidence": {
-"score": 25.0,
-"reason": "基于第三方事件计数描述，无对照或验证性分析，结论确定性有限。"
+"score": null,
+"reason": "仅引用第三方事件库统计，未说明数据收集与验证方法，确定性无法判断"
 },
 "clinical_impact": {
 "score": 30.0,
-"reason": "提示潜在安全问题，但未与任何具体临床结局或干预效果挂钩。"
+"reason": "提出患者安全议题，但未量化对临床结局的影响"
 },
 "incremental_value": {
-"score": 15.0,
-"reason": "为议题倡导性评论，未提供新增数据或综合证据。"
+"score": 25.0,
+"reason": "属问题陈述与观点，未提供相较既往证据的新增数据"
 },
 "applicability": {
-"score": 45.0,
-"reason": "面向全球卫生系统的一般性风险提示，适用范围广但缺乏本地化可操作路径。"
+"score": null,
+"reason": "未界定具体适用人群、机构或干预场景"
 },
 "benefit_risk": {
 "score": null,
-"reason": "材料不涉及具体干预的获益-风险比较，无法评估。"
+"reason": "未涉及具体干预的获益与风险比较"
 }
 },
 "assessment_version": 2,
+"provider": "deepseek",
 "model": "deepseek-flash",
-"assessed_at": "2027-01-01T01:24:15Z"
+"assessed_at": "2027-01-01T01:30:34Z"
 }
 },
 "cedc7484a220": {
@@ -65977,54 +67042,55 @@
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "SOHO举办多发性骨髓瘤抗体偶联药物治疗网络研讨会",
-"summary_zh": "该条目仅为企业/学会活动新闻稿标题，提示SOHO将举办关于多发性骨髓瘤抗体偶联药物（ADC）治疗的网络研讨会。摘要字段无实质内容，未包含任何研究设计、样本或结果数据。",
+"title_zh": "SOHO举办多发性骨髓瘤抗体偶联药物疗法网络研讨会",
+"summary_zh": "该条目为PR Newswire Health发布的产业资讯，仅显示SOHO将举办关于多发性骨髓瘤抗体偶联药物（ADC）疗法的网络研讨会，摘要仅有“PRNewswire”字样，无任何研究或结果信息。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有标题与“PRNewswire”占位摘要，无研究内容、推荐或结果可判断，信息处于待补充状态。",
+"clarity_reason_zh": "仅有标题与来源，摘要无实质内容，无法判断研讨会内容、数据或结论。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 8,
-"evidence_value_reason_zh": "为会议活动类新闻稿线索，无任何原始数据或研究描述，不能作为疗效或实践依据。",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "产业新闻稿且无摘要内容，不包含原始试验数据或同行评议结果，证据价值不足。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "仅报道学术活动安排，不含试验数据或系统性证据，不构成新增循证证据。",
+"new_evidence_reason_zh": "仅为会议活动公告，未报告任何研究结果，不构成新增循证证据。",
 "key_points": [
-"新闻稿仅为活动预告（SOHO网络研讨会）。",
-"主题为多发性骨髓瘤ADC治疗，但无任何数据。",
-"无研究设计、样本量或结局信息。"
+"SOHO将举办多发性骨髓瘤ADC疗法网络研讨会",
+"摘要无实质内容，无研究数据",
+"属产业新闻稿线索"
 ],
 "limitations": [
-"摘要缺失，仅有标题。",
-"属企业/学会传播材料，非同行评议研究。",
-"无法评估其内容是否反映已发表证据。"
+"摘要仅有“PRNewswire”，信息严重不足",
+"新闻稿非同行评议来源",
+"未提供任何疗效或安全性数据"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "无摘要与研究信息，无法评估方法学质量。"
+"reason": "无研究设计或方法学信息"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "无任何数据，无法判断证据确定性。"
+"reason": "无任何结果数据，确定性无法判断"
 },
 "clinical_impact": {
 "score": null,
-"reason": "未涉及具体结局或推荐，无法判断临床影响。"
+"reason": "无临床结局信息"
 },
 "incremental_value": {
-"score": null,
-"reason": "活动预告不涉及证据增量，无法评估。"
+"score": 5.0,
+"reason": "仅为活动公告，无新增证据"
 },
 "applicability": {
 "score": null,
-"reason": "无目标人群与使用场景信息。"
+"reason": "未界定适用人群或场景"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无安全性或获益数据。"
+"reason": "无获益风险数据"
 }
 },
 "assessment_version": 2,
+"provider": "deepseek",
 "model": "deepseek-flash",
-"assessed_at": "2027-01-01T01:24:15Z"
+"assessed_at": "2027-01-01T01:30:34Z"
 }
 },
 "cea431445f3f": {
@@ -66032,54 +67098,55 @@
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "Seres在2026年末为活体生物药寻找新归属",
-"summary_zh": "Endpoints News报道称，Seres Therapeutics 在历经15年将粪便来源微生物转化为疗法的研发历程后，于2026年末宣布为其活体生物药业务寻找新的承接方。摘要未写明该业务已进入的具体交易、监管或临床阶段。",
+"title_zh": "Seres以寻找活体生物治疗产品新归宿结束2026年",
+"summary_zh": "Endpoints News报道称，Seres Therapeutics历时15年将粪便转化为疗法的历程可能接近尾声，公司于年末表示正在为其活体生物治疗产品寻找新归宿。摘要内容被截断，未提供具体研究或监管信息。",
 "clarity_level": "unclear",
-"clarity_reason_zh": "仅有被截断的新闻摘要，可判断为企业战略/资产处置动向，但未说明具体交易、管线品种或临床与监管状态，内容指向不清。",
+"clarity_reason_zh": "摘要截断，仅提及公司战略动向，未说明具体产品、试验结果或监管决定，结论不明确。",
 "evidence_value_level": "insufficient",
-"evidence_value_score": 10,
-"evidence_value_reason_zh": "为企业经营动态类二手报道，无临床研究设计、样本或疗效数据，不构成循证依据。",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "产业媒体报道公司商业动向，无原始试验数据、样本或结果，不能作为循证证据。",
 "adds_new_evidence": "no",
-"new_evidence_reason_zh": "属于公司经营与资产处置信息，不涉及新的临床或流行病学证据。",
+"new_evidence_reason_zh": "内容为企业战略与商业动态报道，未报告新的临床研究结果。",
 "key_points": [
-"Seres 正为其活体生物药业务寻找新的承接方。",
-"报道为行业媒体对公司的公开表态转述。",
-"未含任何临床或监管结果数据。"
+"Seres正为其活体生物治疗产品寻找新归宿",
+"报道提及15年粪便疗法研发历程可能接近尾声",
+"摘要截断，无具体研究或监管细节"
 ],
 "limitations": [
-"摘要被截断，关键细节缺失。",
-"行业媒体报道（二手线索），非研究论文或监管公告。",
-"不涉及疗效与安全性评估。"
+"摘要被截断，信息不完整",
+"产业媒体二手报道，非同行评议",
+"无疗效、安全性或监管批准信息"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
 "score": null,
-"reason": "非研究性报道，无方法学可评估。"
+"reason": "无研究设计信息"
 },
 "certainty_of_evidence": {
 "score": null,
-"reason": "无临床数据，无法判断证据确定性。"
+"reason": "无结果数据，确定性无法判断"
 },
 "clinical_impact": {
 "score": null,
-"reason": "未报告临床结局或适应症信息。"
+"reason": "无临床结局信息"
 },
 "incremental_value": {
-"score": null,
-"reason": "企业经营信息，不构成证据增量。"
+"score": 8.0,
+"reason": "仅为商业动态，无新增临床证据"
 },
 "applicability": {
 "score": null,
-"reason": "无目标人群或临床应用场景。"
+"reason": "未界定适用人群"
 },
 "benefit_risk": {
 "score": null,
-"reason": "无获益或风险数据。"
+"reason": "无获益风险数据"
 }
 },
 "assessment_version": 2,
+"provider": "deepseek",
 "model": "deepseek-flash",
-"assessed_at": "2027-01-01T01:24:15Z"
+"assessed_at": "2027-01-01T01:30:34Z"
 }
 },
 "cea404f30fed": {
@@ -66087,54 +67154,56 @@
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "圣诞期间流感住院人数同比增加76%，NHS数据显示",
-"summary_zh": "BMJ报道英国NHS数据显示，圣诞期间每日流感住院患者平均4711例，较前一周下降12%，但比去年同期高76%；新冠住院约1705例（去年同期607例），RSV住院儿童122例（去年同期68例，+79%）。文中提及UKHSA数据提示本季流感疫苗在65岁及以上成人中有效性可能仅约25%，并称本季流感住院达到创纪录水平。",
-"clarity_level": "clear",
-"clarity_reason_zh": "数字口径明确（日均住院人数、同比与周环比变化），并明确区分了流感、新冠与RSV数据来源，读者可清楚把握所报告的内容；但未报告年龄分层、疫苗覆盖率校正或置信区间，仅为描述性计数。",
-"evidence_value_level": "low",
-"evidence_value_score": 38,
-"evidence_value_reason_zh": "属常规监测数据的新闻转述，为描述性、非对照数据，无混杂控制与不确定性表达；所述疫苗有效性25%为二手引用且为初步/未经同行评议完整报告的数字，只能提示公共卫生信号，不足以改变临床或接种策略标准实践。",
+"title_zh": "NHS数据显示圣诞期间流感住院人数同比上升76%",
+"summary_zh": "BMJ报道NHS监测数据显示，圣诞期间流感日均住院4711人，较去年同期上升76%；新冠住院人数约为去年同期三倍，RSV住院儿童同比上升79%。文中引用UKHSA数据称本季流感疫苗对65岁及以上成人有效性可能仅约25%，摘要末尾被截断。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监测数据与同比变化描述清晰，但摘要截断，且疫苗有效性数据为引用性表述，未给出研究设计与置信区间。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "属于基于常规监测的流行病学描述性数据，可反映疾病负担与疫苗有效性信号，但非对照研究，不能直接推断因果或干预效果。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "提供了更新的季节性住院监测数值（可视为新增流行病学监测信息），但未提供新的对照研究或疫苗有效性完整分析，且数据经新闻转述而非原始报告，无法确认其相对于既有监测数据的证据增量。",
+"new_evidence_reason_zh": "提供了本季流感、新冠、RSV住院负担的监测数据及疫苗有效性初步信号，但为描述性监测报告，是否构成相较既往证据的实质性新增尚不明确。",
 "key_points": [
-"圣诞节期间日均流感住院4711例，周环比降12%，同比升76%。",
-"新冠住院1705例、儿童RSV住院122例（同比+79%）。",
-"UKHSA数据提示本季疫苗在≥65岁成人有效性可能约25%。"
+"圣诞期间流感日均住院4711人，同比上升76%，但较前一周下降12%",
+"新冠住院人数约为去年同期三倍（1705 vs 607）",
+"RSV住院儿童同比上升79%（122 vs 68）",
+"UKHSA数据提示本季流感疫苗对65岁及以上成人有效性可能仅约25%"
 ],
 "limitations": [
-"新闻转述常规监测计数，无对照、无混杂与不确定性处理。",
-"疫苗有效性为二手引用且属初步数字，缺少研究设计、病例判定与置信区间。",
-"数据仅限英格兰/NHS体系，外推性受限。"
+"摘要截断，后续内容缺失",
+"监测数据为描述性，未控制混杂因素",
+"疫苗有效性数据未给出研究设计、样本与置信区间"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 30.0,
-"reason": "常规监测描述性计数经新闻转述，无研究设计说明、无对照与偏倚控制。"
+"score": 45.0,
+"reason": "基于常规监测的描述性统计，无对照设计与混杂控制，方法学强度有限"
 },
 "certainty_of_evidence": {
-"score": 35.0,
-"reason": "数据来源（NHS/UKHSA）可追溯但未报告置信区间，VE数字为初步引用。"
+"score": 50.0,
+"reason": "监测数据来源明确（NHS/UKHSA），但疫苗有效性为引用性初步估计，确定性中等偏低"
 },
 "clinical_impact": {
-"score": 45.0,
-"reason": "对医疗服务负荷与接种动员有提示意义，但不直接改变个体诊疗决策。"
+"score": 55.0,
+"reason": "反映呼吸道疾病住院负担上升，对公共卫生与疫苗策略有提示意义"
 },
 "incremental_value": {
-"score": 40.0,
-"reason": "更新了本季监测数值，属增量流行病学信息而非新的比较性证据。"
+"score": 50.0,
+"reason": "提供本季疾病负担与疫苗有效性信号，属增量监测信息而非新干预证据"
 },
 "applicability": {
-"score": 70.0,
-"reason": "针对英国NHS监测与接种工作，本地适用性强，跨体系外推需谨慎。"
+"score": 60.0,
+"reason": "适用于英国NHS人群与公共卫生决策场景，外推至其他地区需谨慎"
 },
 "benefit_risk": {
 "score": null,
-"reason": "材料未系统评估任何干预的获益与风险，无法评分。"
+"reason": "未涉及具体干预的获益风险比较，疫苗有效性仅为初步信号"
 }
 },
 "assessment_version": 2,
+"provider": "deepseek",
 "model": "deepseek-flash",
-"assessed_at": "2027-01-01T01:24:15Z"
+"assessed_at": "2027-01-01T01:30:34Z"
 }
 }
 }

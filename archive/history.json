@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T01:20:16Z",
+ "updated_at": "2027-01-01T01:29:31Z",
  "items": {
   "cea217e0ee1d": {
    "title": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
@@ -20,7 +20,7 @@
   },
   "ce0e3fcb359a": {
    "title": "[Editorial] Cybersecurity: a dimension of patient safety",
-   "title_zh": "[社论] 网络安全：患者安全的一个维度",
+   "title_zh": "网络安全：患者安全的一个维度",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2027-01-02T00:00:00Z",
@@ -30,13 +30,13 @@
    "pmid": null,
    "doi": "10.1016/s0140-6736(26)02639-5",
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes",
-   "evidence_value_score": 28,
+   "evidence_value_score": 35,
    "clarity_level": "moderate",
    "adds_new_evidence": "no"
   },
   "cef2ffb24f87": {
    "title": "The Acute Effects of Knee- Versus Hip-Based Static Stretching Maneuvers on Distal Hamstring Tendon Mechanics.",
-   "title_zh": "",
+   "title_zh": "膝部与髋部静态拉伸对远端腘绳肌腱力学的急性效应",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2027-01-01T00:00:00Z",
@@ -46,13 +46,13 @@
    "pmid": "43255281",
    "doi": "10.1002/ejsc.70301",
    "url": "https://europepmc.org/article/MED/43255281",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 35,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "cef2b60fa2f1": {
    "title": "Inclisiran for LDL-C Lowering Across Cardiovascular Disease Spectrum: Meta-Analysis of Randomised Controlled Trials.",
-   "title_zh": "",
+   "title_zh": "Inclisiran 在不同心血管疾病谱中降低 LDL-C 的随机对照试验荟萃分析",
    "item_type": "research",
    "specialty_id": "endocrinology",
    "published_at": "2027-01-01T00:00:00Z",
@@ -62,13 +62,13 @@
    "pmid": "43258088",
    "doi": "10.1002/edm2.70413",
    "url": "https://europepmc.org/article/MED/43258088",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 62,
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
   "cede9d93773f": {
    "title": "The Effect of a Continuous Care Model-Based Programme on Fatigue and Quality of Life in Patients With Parkinson's Disease: A Randomized Controlled Trial.",
-   "title_zh": "",
+   "title_zh": "基于连续护理模式的干预对帕金森病患者疲劳与生活质量影响的随机对照试验",
    "item_type": "research",
    "specialty_id": "neurology",
    "published_at": "2027-01-01T00:00:00Z",
@@ -78,13 +78,13 @@
    "pmid": "43255241",
    "doi": "10.1002/nop2.71169",
    "url": "https://europepmc.org/article/MED/43255241",
-   "evidence_value_score": 55,
+   "evidence_value_score": 38,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ced77ab14640": {
    "title": "Assessment Instruments in Schema Therapy: A Practical Systematic Overview.",
-   "title_zh": "",
+   "title_zh": "图式治疗评估工具：实用性系统综述",
    "item_type": "research",
    "specialty_id": "general",
    "published_at": "2027-01-01T00:00:00Z",
@@ -95,12 +95,12 @@
    "doi": "10.1002/cpp.70385",
    "url": "https://europepmc.org/article/MED/43254933",
    "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
   "ced130fe8ddc": {
    "title": "Effect of Acute Inhaled and Oral Doses of Asthma-Related Corticosteroid Therapy on Initial 40 km Cycling Time Trial, and Recovery for a Subsequent 10 km Time Trial.",
-   "title_zh": "",
+   "title_zh": "急性吸入与口服哮喘相关皮质类固醇对 40 km 自行车计时赛及后续 10 km 恢复的影响",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2027-01-01T00:00:00Z",
@@ -110,13 +110,13 @@
    "pmid": "43259232",
    "doi": "10.1111/sms.70423",
    "url": "https://europepmc.org/article/MED/43259232",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 35,
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
   "cebdd58ea458": {
    "title": "Amikacin liposome inhalation suspension in newly diagnosed Mycobacterium avium complex lung disease: a phase 3b, double-blind, randomized clinical trial (ENCORE).",
-   "title_zh": "",
+   "title_zh": "阿米卡星脂质体吸入混悬液用于新诊断鸟分枝杆菌复合群肺病：3b期双盲随机临床试验（ENCORE）",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2027-01-01T00:00:00Z",
@@ -126,13 +126,13 @@
    "pmid": "42814876",
    "doi": "10.1093/ajrccm/aamag530",
    "url": "https://europepmc.org/article/MED/42814876",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 78,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ceb3d1ecdae3": {
    "title": "The Effects of Exercise on Glucose Homeostasis and Circulating Tumor DNA in Colorectal Cancer: A Randomized Trial.",
-   "title_zh": "",
+   "title_zh": "运动对结直肠癌患者血糖稳态与循环肿瘤DNA的影响：一项随机试验",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2027-01-01T00:00:00Z",
@@ -142,13 +142,13 @@
    "pmid": "43254979",
    "doi": "10.1002/cam4.72620",
    "url": "https://europepmc.org/article/MED/43254979",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 32,
+   "clarity_level": "unclear",
    "adds_new_evidence": "uncertain"
   },
   "ceb11924cbc0": {
    "title": "HRS scientific statement on the use of artificial intelligence in the journey of a patient with atrial fibrillation.",
-   "title_zh": "",
+   "title_zh": "HRS科学声明：人工智能在房颤患者全程管理中的应用",
    "item_type": "guideline",
    "specialty_id": "public_health",
    "published_at": "2027-01-01T00:00:00Z",
@@ -158,13 +158,13 @@
    "pmid": "43257538",
    "doi": "10.1016/j.hrthm.2026.09.003",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43257538/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 55,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cea38b614f75": {
    "title": "First-line bemarituzumab plus mFOLFOX6 versus placebo plus mFOLFOX6 for FGFR2b-overexpressing, advanced gastric or gastro-oesophageal junction cancer (FORTITUDE-101): a randomised, double-blind, phase 3 study.",
-   "title_zh": "",
+   "title_zh": "一线bemarituzumab联合mFOLFOX6对比安慰剂联合mFOLFOX6治疗FGFR2b过表达晚期胃癌或胃食管结合部癌（FORTITUDE-101）：随机双盲3期研究",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2027-01-01T00:00:00Z",
@@ -174,8 +174,8 @@
    "pmid": "43258580",
    "doi": "10.1016/s1470-2045(26)00452-3",
    "url": "https://europepmc.org/article/MED/43258580",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 18,
+   "clarity_level": "pending",
    "adds_new_evidence": "uncertain"
   },
   "cea2ae9d6bb3": {
@@ -196,7 +196,7 @@
   },
   "cea0fa9bb155": {
    "title": "Combining Balance Training and Pain Management to Target Pain Perception and Activity Avoidance for Fall Prevention in Community-Dwelling Older Adults With Pain: A Randomized Controlled Trial.",
-   "title_zh": "",
+   "title_zh": "平衡训练联合疼痛管理针对疼痛感知与活动回避以预防社区老年人跌倒：一项随机对照试验",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2027-01-01T00:00:00Z",
@@ -206,13 +206,13 @@
    "pmid": "43253137",
    "doi": "10.1002/ejp.70494",
    "url": "https://europepmc.org/article/MED/43253137",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 76,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce9fa6d30c0e": {
    "title": "Combined results of the TETON-1 and TETON-2 trials of inhaled treprostinil for idiopathic pulmonary fibrosis.",
-   "title_zh": "",
+   "title_zh": "吸入曲前列尼尔治疗特发性肺纤维化的TETON-1与TETON-2试验合并结果",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2027-01-01T00:00:00Z",
@@ -222,13 +222,13 @@
    "pmid": "42776606",
    "doi": "10.1093/ajrccm/aamag507",
    "url": "https://europepmc.org/article/MED/42776606",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 82,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce983c99c044": {
    "title": "Is Age a Barrier to Primary Debulking Surgery in Octogenarians With Ovarian Cancer? A Systematic Review.",
-   "title_zh": "",
+   "title_zh": "年龄是80岁以上卵巢癌患者初次肿瘤细胞减灭术的障碍吗？一项系统综述",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2027-01-01T00:00:00Z",
@@ -244,7 +244,7 @@
   },
   "ce939d74ff68": {
    "title": "As-needed inhaled corticosteroids in asthma: an official American Thoracic Society Clinical Practice Guideline.",
-   "title_zh": "",
+   "title_zh": "按需吸入性糖皮质激素治疗哮喘：美国胸科学会官方临床实践指南",
    "item_type": "guideline",
    "specialty_id": "respiratory",
    "published_at": "2027-01-01T00:00:00Z",
@@ -254,13 +254,13 @@
    "pmid": "42974958",
    "doi": "10.1093/ajrccm/aamag577",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42974958/",
-   "evidence_value_score": 60,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 80,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce88f5d805cd": {
    "title": "A First-In-Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Elunetirom, a Brain-Targeting Thyromimetic.",
-   "title_zh": "",
+   "title_zh": "Elunetirom（脑靶向甲状腺素模拟物）首次人体研究：安全性、耐受性、药代动力学与药效学",
    "item_type": "research",
    "specialty_id": "psychiatry",
    "published_at": "2027-01-01T00:00:00Z",
@@ -270,13 +270,13 @@
    "pmid": "43254729",
    "doi": "10.1002/jcph.70306",
    "url": "https://europepmc.org/article/MED/43254729",
-   "evidence_value_score": 55,
+   "evidence_value_score": 30,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce6fa2c09c5f": {
    "title": "Cytomegalovirus-Associated Immune-Mediated Haemolytic Anaemia: A Systematic Review of Diagnostic Phenotypes, Clinical Characteristics, Treatment, and Outcomes.",
-   "title_zh": "",
+   "title_zh": "巨细胞病毒相关免疫介导性溶血性贫血：诊断表型、临床特征、治疗与结局的系统综述",
    "item_type": "research",
    "specialty_id": "pediatrics",
    "published_at": "2027-01-01T00:00:00Z",
@@ -286,13 +286,13 @@
    "pmid": "43254977",
    "doi": "10.1002/rmv.70242",
    "url": "https://europepmc.org/article/MED/43254977",
-   "evidence_value_score": 55,
+   "evidence_value_score": 40,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce626a10fb55": {
    "title": "Carcinoid heart disease surgery in the modern era: A systematic review and meta-regression.",
-   "title_zh": "",
+   "title_zh": "现代类癌心脏病外科治疗：系统综述与元回归分析",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2027-01-01T00:00:00Z",
@@ -302,13 +302,13 @@
    "pmid": "43258912",
    "doi": "10.1111/jne.70374",
    "url": "https://europepmc.org/article/MED/43258912",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce4d1910cadc": {
    "title": "World Gastroenterology Organisation Practice Guidelines.",
-   "title_zh": "",
+   "title_zh": "世界胃肠病学组织实践指南（乙型肝炎）",
    "item_type": "guideline",
    "specialty_id": "infectious",
    "published_at": "2027-01-01T00:00:00Z",
@@ -318,13 +318,13 @@
    "pmid": "42816874",
    "doi": "10.1097/mcg.0000000000002440",
    "url": "https://pubmed.ncbi.nlm.nih.gov/42816874/",
-   "evidence_value_score": 60,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "ce49b4ac5ab3": {
    "title": "Nutritional Impairment and Frailty as Independent and Co-Occurring Prognostic Factors for Adverse Clinical Outcomes in Older Adults: A Systematic Review and Narrative Synthesis.",
-   "title_zh": "",
+   "title_zh": "营养受损与衰弱作为老年人不良临床结局的独立及共存预后因素：系统综述与叙述性综合",
    "item_type": "research",
    "specialty_id": "surgery_critical",
    "published_at": "2027-01-01T00:00:00Z",
@@ -340,7 +340,7 @@
   },
   "ce41fba969d6": {
    "title": "Impact of Probiotic Supplementation on Gut Microbiota, Physical Fitness and Upper Respiratory Tract Infections in Competitive Swimmers: A Randomized Trial.",
-   "title_zh": "",
+   "title_zh": "益生菌补充对竞技游泳运动员肠道菌群、体能及上呼吸道感染的影响：随机试验",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2027-01-01T00:00:00Z",
@@ -350,9 +350,9 @@
    "pmid": "43255247",
    "doi": "10.1002/ejsc.70305",
    "url": "https://europepmc.org/article/MED/43255247",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 38,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce2c07aadfb4": {
    "title": "A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.",
@@ -404,7 +404,7 @@
   },
   "cedc7484a220": {
    "title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma",
-   "title_zh": "SOHO举办多发性骨髓瘤抗体偶联药物治疗网络研讨会",
+   "title_zh": "SOHO举办多发性骨髓瘤抗体偶联药物疗法网络研讨会",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-12-31T19:44:00Z",
@@ -414,13 +414,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.prnewswire.com/news-releases/soho-holds-webinar-on-antibody-drug-conjugate-therapies-for-multiple-myeloma-302977125.html",
-   "evidence_value_score": 8,
+   "evidence_value_score": 5,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
   },
   "cea431445f3f": {
    "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
-   "title_zh": "Seres在2026年末为活体生物药寻找新归属",
+   "title_zh": "Seres以寻找活体生物治疗产品新归宿结束2026年",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-31T15:54:51Z",
@@ -430,13 +430,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
-   "evidence_value_score": 10,
+   "evidence_value_score": 8,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "cea404f30fed": {
    "title": "Christmas flu admissions up 76% on last year, NHS data show",
-   "title_zh": "圣诞期间流感住院人数同比增加76%，NHS数据显示",
+   "title_zh": "NHS数据显示圣诞期间流感住院人数同比上升76%",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-12-31T14:41:18Z",
@@ -446,8 +446,8 @@
    "pmid": null,
    "doi": null,
    "url": "http://www.bmj.com/content/395/bmj-2026-101828.short?rss=1",
-   "evidence_value_score": 38,
-   "clarity_level": "clear",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
   "cea6819afe0e": {
