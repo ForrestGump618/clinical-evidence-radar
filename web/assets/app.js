@@ -670,6 +670,11 @@ function evidenceDimensionsHtml(a) {
     return `<div class="page view-enter">
       <section class="hero-card" aria-label="站点概览">
         <div class="hero-main"><div><h1 class="hero-title">临床证据雷达</h1></div>
+        <svg class="echo-wave" viewBox="0 0 180 64" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M2 33C43 33 45 10 77 23S106 46 132 39 148 33 178 33" stroke="var(--green)" opacity=".6"/>
+          <path d="M2 33H38Q45 33 49 25T58 33L67 51 83 6 97 57 108 33H130Q138 33 142 28T152 33H178" stroke="var(--signal)"/>
+          <circle cx="178" cy="32" r="2.6" fill="var(--signal)"/>
+        </svg>
           <div class="hero-actions"><button type="button" class="btn btn-primary" data-action="track">检索与追踪 ${icon("arrowRight",14)}</button><a class="btn" href="#/all">${icon('all', 14)}全部证据</a><a class="btn" href="#/about">方法与信源${icon('arrowRight', 13)}</a></div></div>
         <div class="hero-metrics">
           <div class="metric"><span class="metric-value num">${num(stats.total)}</span><span class="metric-label">追踪记录</span></div>
@@ -1063,7 +1068,7 @@ function evidenceDimensionsHtml(a) {
   function currentTheme() { return document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light'; }
   function applyTheme(theme) {
     document.documentElement.dataset.theme = theme === 'dark' ? 'dark' : 'light';
-    const meta = $('meta[name="theme-color"]'); if (meta) meta.setAttribute('content', theme === 'dark' ? '#111111' : '#ffffff');
+    const meta = $('meta[name="theme-color"]'); if (meta) meta.setAttribute('content', theme === 'dark' ? '#101620' : '#ffffff');
     const btn = $('#theme-toggle'); if (btn) btn.setAttribute('aria-label', theme === 'dark' ? '切换到浅色主题' : '切换到深色主题');
     syncCommentTheme();
   }

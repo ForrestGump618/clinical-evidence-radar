@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-import requests
+from .chat import Chat
 
 from .config import read_json, write_json
 
@@ -182,23 +182,17 @@ def _parse_content(text: str) -> Any:
     return json.loads(value)
 
 
-def _call(api_key: str, endpoint: str, model: str, batch: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
-    r = requests.post(
-        endpoint.rstrip("/") + "/chat/completions",
-        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-        json={"model": model, "temperature": 0.1, "max_tokens": 4200,
+def _call(chat: Chat, batch: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+    content = chat.complete({"temperature": 0.1, "max_tokens": 4200,
               "response_format": {"type": "json_object"},
               "messages": [{"role": "system", "content": _system_prompt()},
-                           {"role": "user", "content": json.dumps({"items": [_prompt_record(x) for x in batch]}, ensure_ascii=False)}]},
-        timeout=(12, 180),
-    )
-    if r.status_code != 200:
-        raise RuntimeError(f"DeepSeek HTTP {r.status_code}")
-    content = ((r.json().get("choices") or [{}])[0].get("message") or {}).get("content") or ""
+                           {"role": "user", "content": json.dumps({"items": [_prompt_record(x) for x in batch]}, ensure_ascii=False)}]}, timeout=(12, 180))
     parsed = _parse_content(content)
     out: dict[str, dict[str, Any]] = {}
     for row in parsed.get("items") or []:
         iid = str(row.get("id") or "")
+        if iid not in {item["id"] for item in batch}:
+            continue
         if not iid:
             continue
         clarity = str(row.get("clarity_level") or "pending").lower()
@@ -235,15 +229,13 @@ def _call(api_key: str, endpoint: str, model: str, batch: list[dict[str, Any]]) 
             "limitations": [str(x).strip()[:320] for x in (row.get("limitations") or []) if str(x).strip()][:4],
             "evidence_dimensions": dims,
             "assessment_version": 2,
-            "model": model, "assessed_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "provider": chat.provider, "model": chat.model, "assessed_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         }
     return out
 
 
 def assess_and_attach(items: list[dict[str, Any]], archive_dir: Path) -> dict[str, int]:
-    key = (os.getenv("DEEPSEEK_API_KEY") or "").strip()
-    endpoint = (os.getenv("DEEPSEEK_BASE_URL") or "https://api.deepseek.com").strip()
-    model = (os.getenv("DEEPSEEK_MODEL") or "deepseek-flash").strip()
+    chat = Chat()
     try:
         limit = max(0, int(os.getenv("CE_ASSESS_LIMIT") or "24"))
     except ValueError:
@@ -276,16 +268,20 @@ def assess_and_attach(items: list[dict[str, Any]], archive_dir: Path) -> dict[st
         return (3, x.get("published_at") or "")
     pending.sort(key=lambda x: x.get("published_at") or "", reverse=True)
     pending.sort(key=lambda x: priority(x)[0])
-    chosen = pending[:limit] if key and limit else []
+    chosen = pending[:limit] if chat.enabled and limit else []
     for start in range(0, len(chosen), 4):
+        if not chat.enabled:
+            break
         batch = chosen[start:start + 4]
         result: dict[str, dict[str, Any]] = {}
         for attempt in range(2):
             try:
-                result = _call(key, endpoint, model, batch)
+                result = _call(chat, batch)
                 break
             except Exception as exc:
                 print(f"[ce] AI assessment batch attempt {attempt + 1} failed: {type(exc).__name__}", flush=True)
+                if not chat.enabled:
+                    break
                 if attempt == 0:
                     time.sleep(2)
         if not result:

@@ -8,6 +8,8 @@ from playwright.sync_api import expect, sync_playwright
 def check(browser, url):
     context = browser.new_context(service_workers="block")
     page = context.new_page()
+    calls = []
+    page.on("request", lambda r: calls.append(r.url) if urlsplit(r.url).hostname in {"api.deepseek.com", "ciyuanweb.cn"} else None)
     page.goto(url.rstrip("/") + "/")
     card = page.locator(".item-card").first
     button = card.locator('[data-action="bookmark"]')
@@ -52,6 +54,11 @@ def check(browser, url):
     page.locator(".back-btn").click()
     expect(rows).to_have_count(count)
     page.wait_for_function("y=>Math.abs(scrollY-y)<3", arg=y)
+    assert not calls, "浏览器只应读取静态数据"
+    page.emulate_media(reduced_motion="reduce")
+    page.evaluate("location.hash = '#/'")
+    expect(page.locator(".echo-wave").first).to_be_attached()
+    assert page.locator(".echo-wave").first.evaluate("el => el.getAnimations({subtree:true}).length === 0")
     context.close()
 
     mobile = browser.new_context(

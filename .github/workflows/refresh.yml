@@ -47,9 +47,12 @@ jobs:
         env:
           PYTHONIOENCODING: utf-8
           CE_SITE_URL: https://forrestgump618.github.io/clinical-evidence-radar/
+          CIYUAN_API_KEY: ${{ secrets.CIYUAN_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: deepseek-flash
           CE_ASSESS_LIMIT: "24"
+      - name: Minify static assets
+        run: npx --yes esbuild@0.28.1 web/assets/app.js web/assets/app.css web/assets/search.js --outdir=dist/assets --minify --charset=utf8 --target=es2022
       - name: Check generated site
         run: |
           test -s dist/index.html
