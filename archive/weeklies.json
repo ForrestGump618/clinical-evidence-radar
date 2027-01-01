@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T04:10:19Z",
+ "updated_at": "2027-01-01T04:12:54Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T04:10:19Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 370 条；从当前候选池保留的 370 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2027-01-01T04:12:54Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 371 条；从当前候选池保留的 371 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 370,
-    "total_items": 1448,
+    "new_items": 371,
+    "total_items": 1449,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -266,6 +266,23 @@
        "tags": []
       },
       {
+       "id": "ceb540f4a757",
+       "title": "Incyte Japan 获准将 axatilimab 用于慢性 GVHD",
+       "original_title": "Incyte Japan wins approval for axatilimab in chronic GVHD",
+       "summary": "产业媒体报道 Incyte Japan 获批 axatilimab（Niktimvo）用于造血干细胞移植后慢性移植物抗宿主病（cGVHD），适用人群为既往至少接受两线系统治疗仍复发或难治的活动性 cGVHD。报道引用 AGAVE-201（全球 II 期，n=241，开放标签随机多中心）6 个周期内总缓解率 73.8%（95%CI 62.7–83.0）及日本 III 期 Study 358 的 71.4%（95%CI 47.8–88.7）。属监管批准与二手报道，非新增同行评议证据。",
+       "url": "https://www.pharmaceutical-business-review.com/news/incyte-japan-axatilimab-chronic-gvhd/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb540f4a757",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb540f4a757.html",
+       "source_name": "Pharmaceutical Business Review",
+       "venue": "Pharmaceutical Business Review",
+       "published_at": "2026-12-28T08:02:19Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 35.5,
+       "score_label": "有限证据价值",
+       "tags": []
+      },
+      {
        "id": "ce6873982c3a",
        "title": "吃他汀真会吃出糖尿病？",
        "original_title": "吃他汀真会吃出糖尿病？",
@@ -296,23 +313,6 @@
        "group": "新药、监管与解读",
        "type": "commentary",
        "score": 27.5,
-       "score_label": "有限证据价值",
-       "tags": []
-      },
-      {
-       "id": "cef6fe2fbbdc",
-       "title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
-       "original_title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
-       "summary": "这是一篇微信公众号科普评论。它介绍了他汀在肝内代谢后经胆汁/粪便和肾脏排泄的途径，指出粪便排泄为主、经肾排泄比例因品种而异（匹伐他汀<2%、洛伐他汀<10%、瑞舒伐他汀10%、辛伐他汀13%、普伐他汀20%、氟伐他汀5%）。它建议慢性肝病患者谨慎选择、避免大剂量，并称匹伐他汀的肝酶升高比例可能低于阿托伐他汀（某16周研究少约50%）。",
-       "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530996&idx=1&sn=ae433fa0e903fe72d0a7e3f05424fd06",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cef6fe2fbbdc",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cef6fe2fbbdc.html",
-       "source_name": "微信公众号 · 胡大一谈医说病",
-       "venue": "微信公众号",
-       "published_at": "2026-12-31T00:00:00Z",
-       "group": "新药、监管与解读",
-       "type": "commentary",
-       "score": 25.5,
        "score_label": "有限证据价值",
        "tags": []
       }
@@ -1247,6 +1247,7 @@
    "ceb234fac603",
    "ceb3d1ecdae3",
    "ceb4ed015e2e",
+   "ceb540f4a757",
    "ceb55fdc3872",
    "ceb61852c349",
    "ceb6fed6c0d0",
@@ -7655,6 +7656,23 @@
     "type": "research",
     "score": 61.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ceb540f4a757",
+    "title": "Incyte Japan 获准将 axatilimab 用于慢性 GVHD",
+    "original_title": "Incyte Japan wins approval for axatilimab in chronic GVHD",
+    "summary": "产业媒体报道 Incyte Japan 获批 axatilimab（Niktimvo）用于造血干细胞移植后慢性移植物抗宿主病（cGVHD），适用人群为既往至少接受两线系统治疗仍复发或难治的活动性 cGVHD。报道引用 AGAVE-201（全球 II 期，n=241，开放标签随机多中心）6 个周期内总缓解率 73.8%（95%CI 62.7–83.0）及日本 III 期 Study 358 的 71.4%（95%CI 47.8–88.7）。属监管批准与二手报道，非新增同行评议证据。",
+    "url": "https://www.pharmaceutical-business-review.com/news/incyte-japan-axatilimab-chronic-gvhd/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ceb540f4a757",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ceb540f4a757.html",
+    "source_name": "Pharmaceutical Business Review",
+    "venue": "Pharmaceutical Business Review",
+    "published_at": "2026-12-28T08:02:19Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 35.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

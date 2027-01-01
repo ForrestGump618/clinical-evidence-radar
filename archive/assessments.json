@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-01T03:00:41Z",
+"updated_at": "2027-01-01T04:13:52Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -68039,6 +68039,62 @@
 "provider": "deepseek",
 "model": "deepseek-flash",
 "assessed_at": "2027-01-01T03:00:41Z"
+}
+},
+"ceb540f4a757": {
+"hash": "8aadad8505bb57ce",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Incyte Japan 获准将 axatilimab 用于慢性 GVHD",
+"summary_zh": "产业媒体报道 Incyte Japan 获批 axatilimab（Niktimvo）用于造血干细胞移植后慢性移植物抗宿主病（cGVHD），适用人群为既往至少接受两线系统治疗仍复发或难治的活动性 cGVHD。报道引用 AGAVE-201（全球 II 期，n=241，开放标签随机多中心）6 个周期内总缓解率 73.8%（95%CI 62.7–83.0）及日本 III 期 Study 358 的 71.4%（95%CI 47.8–88.7）。属监管批准与二手报道，非新增同行评议证据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "批准适应症、给药方案（0.3 mg/kg 每两周一次）与关键缓解率数据表述明确，但来源为产业媒体转述，未提供完整试验设计细节、对照臂结果、缓解持续时间与安全性数据，且摘要文本在 Study 358 描述处被截断。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "仅依据新闻稿式报道的监管批准与单臂/开放标签缓解率，缺少对照组、盲法、缓解持续时间、器官特异性反应及安全性完整数据，无法独立评估方法学质量与效应量；批准本身不等同于高质量疗效证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "axatilimab 为抗 CSF-1R 新机制药物，若 AGAVE-201 与 Study 358 的完整结果此前未发表，则可能构成增量证据；但本条目仅为批准新闻，未提供可核验的原始数据或全文，无法确认是否新增循证证据。",
+"key_points": [
+"日本批准 axatilimab 用于既往≥2线系统治疗失败的复发/难治活动性 cGVHD",
+"AGAVE-201 6 周期内 ORR 73.8%（95%CI 62.7–83.0），Study 358 ORR 71.4%（95%CI 47.8–88.7）",
+"给药方案 0.3 mg/kg 每两周一次；报道称其机制为抗 CSF-1R（新机制）"
+],
+"limitations": [
+"产业媒体二手报道，非同行评议全文，未提供对照臂、盲法与统计检验细节",
+"摘要文本在 Study 358 描述处截断，缺少缓解持续时间、器官反应与安全性数据",
+"监管批准不能用于推断与其他疗法的疗效比较"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "报道仅提及开放标签随机多中心 II 期与日本 III 期，未提供随机化、盲法、对照设置、样本量计算与统计分析细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "仅有单组缓解率及置信区间，无对照比较与持久性数据，证据确定性有限。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "针对≥2线治疗失败的难治 cGVHD 存在未满足需求，新机制药物获批可能影响部分临床选择，但缺乏比较性数据。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "新机制（抗 CSF-1R）具潜在增量价值，但本条目未提供可核验的原始试验全文，增量证据强度不确定。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "适用人群限定为移植后复发/难治活动性 cGVHD 且既往≥2线系统治疗，日本人群有 Study 358 数据，但报道未给出亚组与器官受累分布。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "报道未提供不良事件、感染、纤维化相关安全性或停药率数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T04:13:52Z"
 }
 }
 }
