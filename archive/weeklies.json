@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T01:10:12Z",
+ "updated_at": "2027-01-01T01:20:16Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T01:10:12Z",
+   "generated_at": "2027-01-01T01:20:16Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 366 条；从当前候选池保留的 366 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 366,
@@ -249,40 +249,6 @@
      "name": "新药、监管与解读",
      "items": [
       {
-       "id": "cedc7484a220",
-       "title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma",
-       "original_title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma",
-       "summary": "已收录一条新药资讯，AI 正在整理其临床与监管含义。",
-       "url": "https://www.prnewswire.com/news-releases/soho-holds-webinar-on-antibody-drug-conjugate-therapies-for-multiple-myeloma-302977125.html",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedc7484a220",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedc7484a220.html",
-       "source_name": "PR Newswire · Health",
-       "venue": "PR Newswire · Health",
-       "published_at": "2026-12-31T19:44:00Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 52.0,
-       "score_label": "中等证据价值 · 规则预评",
-       "tags": []
-      },
-      {
-       "id": "cea431445f3f",
-       "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
-       "original_title": "Seres caps 2026 with search for a new home for live biotherapeutics",
-       "summary": "已收录一条产业资讯，AI 正在整理其临床与监管含义。",
-       "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea431445f3f",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea431445f3f.html",
-       "source_name": "Endpoints News",
-       "venue": "Endpoints News",
-       "published_at": "2026-12-31T15:54:51Z",
-       "group": "新药、监管与解读",
-       "type": "drug_news",
-       "score": 52.0,
-       "score_label": "中等证据价值 · 规则预评",
-       "tags": []
-      },
-      {
        "id": "ce1a1aedfdc3",
        "title": "Formycon and Zydus agree European licence for biosimilar FYB206",
        "original_title": "Formycon and Zydus agree European licence for biosimilar FYB206",
@@ -314,6 +280,40 @@
        "type": "drug_news",
        "score": 52.0,
        "score_label": "中等证据价值 · 规则预评",
+       "tags": []
+      },
+      {
+       "id": "ce416fe38b28",
+       "title": "Eisai and Biogen roll out Leqembi in China",
+       "original_title": "Eisai and Biogen roll out Leqembi in China",
+       "summary": "已收录一条产业资讯，AI 正在整理其临床与监管含义。",
+       "url": "https://www.pharmaceutical-business-review.com/news/eisai-biogen-leqembi-china/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce416fe38b28",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce416fe38b28.html",
+       "source_name": "Pharmaceutical Business Review",
+       "venue": "Pharmaceutical Business Review",
+       "published_at": "2026-12-29T07:38:17Z",
+       "group": "新药、监管与解读",
+       "type": "drug_news",
+       "score": 52.0,
+       "score_label": "中等证据价值 · 规则预评",
+       "tags": []
+      },
+      {
+       "id": "ce6873982c3a",
+       "title": "吃他汀真会吃出糖尿病？",
+       "original_title": "吃他汀真会吃出糖尿病？",
+       "summary": "这是一篇微信公众号科普评论，转述他汀与血糖的现有认识：普通人群新发糖尿病风险整体约增9%，品种差异明显（匹伐他汀约-18%、普伐他汀约-30%，阿托伐他汀约+14%、辛伐他汀约+15%，瑞舒伐他汀在代谢高危者可达+26%）。它强调大剂量强化降脂在新发糖尿病增加约12%的同时严重心脑血管事件减少约16%，并称每避免5.4例死亡/心梗仅多1例新发糖尿病；建议不擅自停药、高危者选血糖友好品种、优先中等剂量并监测血糖。",
+       "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247530996&idx=2&sn=a203ec227b4b29a0219907367eaa741c",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce6873982c3a",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce6873982c3a.html",
+       "source_name": "微信公众号 · 胡大一谈医说病",
+       "venue": "微信公众号",
+       "published_at": "2026-12-31T00:00:00Z",
+       "group": "新药、监管与解读",
+       "type": "commentary",
+       "score": 30.5,
+       "score_label": "有限证据价值",
        "tags": []
       }
      ]
@@ -6975,9 +6975,9 @@
    },
    {
     "id": "cea431445f3f",
-    "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
+    "title": "Seres在2026年末为活体生物药寻找新归属",
     "original_title": "Seres caps 2026 with search for a new home for live biotherapeutics",
-    "summary": "已收录一条产业资讯，AI 正在整理其临床与监管含义。",
+    "summary": "Endpoints News报道称，Seres Therapeutics 在历经15年将粪便来源微生物转化为疗法的研发历程后，于2026年末宣布为其活体生物药业务寻找新的承接方。摘要未写明该业务已进入的具体交易、监管或临床阶段。",
     "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea431445f3f",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea431445f3f.html",
@@ -6986,15 +6986,15 @@
     "published_at": "2026-12-31T15:54:51Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
-    "score": 52.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    },
    {
     "id": "cea404f30fed",
-    "title": "Christmas flu admissions up 76% on last year, NHS data show",
+    "title": "圣诞期间流感住院人数同比增加76%，NHS数据显示",
     "original_title": "Christmas flu admissions up 76% on last year, NHS data show",
-    "summary": "已收录一篇期刊研究，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "BMJ报道英国NHS数据显示，圣诞期间每日流感住院患者平均4711例，较前一周下降12%，但比去年同期高76%；新冠住院约1705例（去年同期607例），RSV住院儿童122例（去年同期68例，+79%）。文中提及UKHSA数据提示本季流感疫苗在65岁及以上成人中有效性可能仅约25%，并称本季流感住院达到创纪录水平。",
     "url": "http://www.bmj.com/content/395/bmj-2026-101828.short?rss=1",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea404f30fed",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea404f30fed.html",
@@ -7003,8 +7003,8 @@
     "published_at": "2026-12-31T14:41:18Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 33.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
@@ -7060,9 +7060,9 @@
    },
    {
     "id": "cedc7484a220",
-    "title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma",
+    "title": "SOHO举办多发性骨髓瘤抗体偶联药物治疗网络研讨会",
     "original_title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma",
-    "summary": "已收录一条新药资讯，AI 正在整理其临床与监管含义。",
+    "summary": "该条目仅为企业/学会活动新闻稿标题，提示SOHO将举办关于多发性骨髓瘤抗体偶联药物（ADC）治疗的网络研讨会。摘要字段无实质内容，未包含任何研究设计、样本或结果数据。",
     "url": "https://www.prnewswire.com/news-releases/soho-holds-webinar-on-antibody-drug-conjugate-therapies-for-multiple-myeloma-302977125.html",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedc7484a220",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedc7484a220.html",
@@ -7071,8 +7071,8 @@
     "published_at": "2026-12-31T19:44:00Z",
     "group": "新药、监管与解读",
     "type": "drug_news",
-    "score": 52.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    },
    {
@@ -7570,9 +7570,9 @@
    },
    {
     "id": "ce0e3fcb359a",
-    "title": "[Editorial] Cybersecurity: a dimension of patient safety",
+    "title": "[社论] 网络安全：患者安全的一个维度",
     "original_title": "[Editorial] Cybersecurity: a dimension of patient safety",
-    "summary": "已收录一篇期刊研究，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "《柳叶刀》社论指出，2026年全球近七分之一的网络事件针对卫生领域，逾半数涉及供水、能源等卫生相关关键基础设施。社论认为医疗系统对数字基础设施的依赖使临床服务、患者数据和患者安全暴露于攻击风险。人工智能的快速应用正在放大并加速难以识别的自动化攻击。",
     "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0e3fcb359a",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0e3fcb359a.html",
@@ -7581,8 +7581,8 @@
     "published_at": "2027-01-02T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 23.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]

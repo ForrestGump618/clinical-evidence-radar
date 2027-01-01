@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T01:10:12Z",
+ "updated_at": "2027-01-01T01:20:16Z",
  "items": {
   "cea217e0ee1d": {
    "title": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
@@ -20,7 +20,7 @@
   },
   "ce0e3fcb359a": {
    "title": "[Editorial] Cybersecurity: a dimension of patient safety",
-   "title_zh": "",
+   "title_zh": "[社论] 网络安全：患者安全的一个维度",
    "item_type": "research",
    "specialty_id": "public_health",
    "published_at": "2027-01-02T00:00:00Z",
@@ -30,9 +30,9 @@
    "pmid": null,
    "doi": "10.1016/s0140-6736(26)02639-5",
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes",
-   "evidence_value_score": 55,
+   "evidence_value_score": 28,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cef2ffb24f87": {
    "title": "The Acute Effects of Knee- Versus Hip-Based Static Stretching Maneuvers on Distal Hamstring Tendon Mechanics.",
@@ -404,7 +404,7 @@
   },
   "cedc7484a220": {
    "title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma",
-   "title_zh": "",
+   "title_zh": "SOHO举办多发性骨髓瘤抗体偶联药物治疗网络研讨会",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-12-31T19:44:00Z",
@@ -414,13 +414,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.prnewswire.com/news-releases/soho-holds-webinar-on-antibody-drug-conjugate-therapies-for-multiple-myeloma-302977125.html",
-   "evidence_value_score": 50,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 8,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "cea431445f3f": {
    "title": "Seres caps 2026 with search for a new home for live biotherapeutics",
-   "title_zh": "",
+   "title_zh": "Seres在2026年末为活体生物药寻找新归属",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-31T15:54:51Z",
@@ -430,13 +430,13 @@
    "pmid": null,
    "doi": null,
    "url": "https://endpoints.news/seres-caps-2026-with-search-for-a-new-home-for-live-biotherapeutics/",
-   "evidence_value_score": 50,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 10,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "cea404f30fed": {
    "title": "Christmas flu admissions up 76% on last year, NHS data show",
-   "title_zh": "",
+   "title_zh": "圣诞期间流感住院人数同比增加76%，NHS数据显示",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-12-31T14:41:18Z",
@@ -446,8 +446,8 @@
    "pmid": null,
    "doi": null,
    "url": "http://www.bmj.com/content/395/bmj-2026-101828.short?rss=1",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 38,
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
   "cea6819afe0e": {

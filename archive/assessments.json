@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-01T01:14:24Z",
+"updated_at": "2027-01-01T01:24:15Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -65915,6 +65915,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2027-01-01T01:14:24Z"
+}
+},
+"ce0e3fcb359a": {
+"hash": "b4c8d8ec568be1a7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "[社论] 网络安全：患者安全的一个维度",
+"summary_zh": "《柳叶刀》社论指出，2026年全球近七分之一的网络事件针对卫生领域，逾半数涉及供水、能源等卫生相关关键基础设施。社论认为医疗系统对数字基础设施的依赖使临床服务、患者数据和患者安全暴露于攻击风险。人工智能的快速应用正在放大并加速难以识别的自动化攻击。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "社论语立场明确（呼吁将网络安全纳入患者安全框架），但属观点性论述，未给出可操作的推荐条目、量化风险估计或系统检索方法，方向清楚但可执行性有限。",
+"evidence_value_level": "low",
+"evidence_value_score": 28,
+"evidence_value_reason_zh": "属期刊社论/评论，不是原始研究或系统评价；仅引用第三方事件登记库的计数性描述，无研究设计、样本定义或混杂控制说明，不能作为疗效或干预效果的证据来源，仅有议题倡导与风险提示价值。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该文为既有议题的观点陈述与二手数据引用，未提供新的对照研究、结局数据或系统综合，不构成相对于既往证据的新增循证证据。",
+"key_points": [
+"2026年全球近1/7网络事件针对卫生领域，逾半数涉及卫生相关关键基础设施。",
+"数字基础设施依赖使临床服务、患者数据与患者安全成为受攻击面。",
+"AI 应用可能放大攻击的自动化程度与隐蔽性。"
+],
+"limitations": [
+"社论/评论体裁，无研究设计、无系统检索与偏倚控制。",
+"所引事件统计来自第三方登记库，缺少人群、口径与数据质量说明。",
+"未提出具体干预措施或效果评估数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 15.0,
+"reason": "社论体裁，无原始研究方法与数据来源细节。"
+},
+"certainty_of_evidence": {
+"score": 25.0,
+"reason": "基于第三方事件计数描述，无对照或验证性分析，结论确定性有限。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "提示潜在安全问题，但未与任何具体临床结局或干预效果挂钩。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "为议题倡导性评论，未提供新增数据或综合证据。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "面向全球卫生系统的一般性风险提示，适用范围广但缺乏本地化可操作路径。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料不涉及具体干预的获益-风险比较，无法评估。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:24:15Z"
+}
+},
+"cedc7484a220": {
+"hash": "2d8c9032b46ae1b0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "SOHO举办多发性骨髓瘤抗体偶联药物治疗网络研讨会",
+"summary_zh": "该条目仅为企业/学会活动新闻稿标题，提示SOHO将举办关于多发性骨髓瘤抗体偶联药物（ADC）治疗的网络研讨会。摘要字段无实质内容，未包含任何研究设计、样本或结果数据。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与“PRNewswire”占位摘要，无研究内容、推荐或结果可判断，信息处于待补充状态。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 8,
+"evidence_value_reason_zh": "为会议活动类新闻稿线索，无任何原始数据或研究描述，不能作为疗效或实践依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅报道学术活动安排，不含试验数据或系统性证据，不构成新增循证证据。",
+"key_points": [
+"新闻稿仅为活动预告（SOHO网络研讨会）。",
+"主题为多发性骨髓瘤ADC治疗，但无任何数据。",
+"无研究设计、样本量或结局信息。"
+],
+"limitations": [
+"摘要缺失，仅有标题。",
+"属企业/学会传播材料，非同行评议研究。",
+"无法评估其内容是否反映已发表证据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与研究信息，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及具体结局或推荐，无法判断临床影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "活动预告不涉及证据增量，无法评估。"
+},
+"applicability": {
+"score": null,
+"reason": "无目标人群与使用场景信息。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或获益数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:24:15Z"
+}
+},
+"cea431445f3f": {
+"hash": "62e40f1bd404b4a0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Seres在2026年末为活体生物药寻找新归属",
+"summary_zh": "Endpoints News报道称，Seres Therapeutics 在历经15年将粪便来源微生物转化为疗法的研发历程后，于2026年末宣布为其活体生物药业务寻找新的承接方。摘要未写明该业务已进入的具体交易、监管或临床阶段。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "仅有被截断的新闻摘要，可判断为企业战略/资产处置动向，但未说明具体交易、管线品种或临床与监管状态，内容指向不清。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "为企业经营动态类二手报道，无临床研究设计、样本或疗效数据，不构成循证依据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "属于公司经营与资产处置信息，不涉及新的临床或流行病学证据。",
+"key_points": [
+"Seres 正为其活体生物药业务寻找新的承接方。",
+"报道为行业媒体对公司的公开表态转述。",
+"未含任何临床或监管结果数据。"
+],
+"limitations": [
+"摘要被截断，关键细节缺失。",
+"行业媒体报道（二手线索），非研究论文或监管公告。",
+"不涉及疗效与安全性评估。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性报道，无方法学可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床数据，无法判断证据确定性。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未报告临床结局或适应症信息。"
+},
+"incremental_value": {
+"score": null,
+"reason": "企业经营信息，不构成证据增量。"
+},
+"applicability": {
+"score": null,
+"reason": "无目标人群或临床应用场景。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益或风险数据。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:24:15Z"
+}
+},
+"cea404f30fed": {
+"hash": "055eeb5482c635f3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "圣诞期间流感住院人数同比增加76%，NHS数据显示",
+"summary_zh": "BMJ报道英国NHS数据显示，圣诞期间每日流感住院患者平均4711例，较前一周下降12%，但比去年同期高76%；新冠住院约1705例（去年同期607例），RSV住院儿童122例（去年同期68例，+79%）。文中提及UKHSA数据提示本季流感疫苗在65岁及以上成人中有效性可能仅约25%，并称本季流感住院达到创纪录水平。",
+"clarity_level": "clear",
+"clarity_reason_zh": "数字口径明确（日均住院人数、同比与周环比变化），并明确区分了流感、新冠与RSV数据来源，读者可清楚把握所报告的内容；但未报告年龄分层、疫苗覆盖率校正或置信区间，仅为描述性计数。",
+"evidence_value_level": "low",
+"evidence_value_score": 38,
+"evidence_value_reason_zh": "属常规监测数据的新闻转述，为描述性、非对照数据，无混杂控制与不确定性表达；所述疫苗有效性25%为二手引用且为初步/未经同行评议完整报告的数字，只能提示公共卫生信号，不足以改变临床或接种策略标准实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了更新的季节性住院监测数值（可视为新增流行病学监测信息），但未提供新的对照研究或疫苗有效性完整分析，且数据经新闻转述而非原始报告，无法确认其相对于既有监测数据的证据增量。",
+"key_points": [
+"圣诞节期间日均流感住院4711例，周环比降12%，同比升76%。",
+"新冠住院1705例、儿童RSV住院122例（同比+79%）。",
+"UKHSA数据提示本季疫苗在≥65岁成人有效性可能约25%。"
+],
+"limitations": [
+"新闻转述常规监测计数，无对照、无混杂与不确定性处理。",
+"疫苗有效性为二手引用且属初步数字，缺少研究设计、病例判定与置信区间。",
+"数据仅限英格兰/NHS体系，外推性受限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "常规监测描述性计数经新闻转述，无研究设计说明、无对照与偏倚控制。"
+},
+"certainty_of_evidence": {
+"score": 35.0,
+"reason": "数据来源（NHS/UKHSA）可追溯但未报告置信区间，VE数字为初步引用。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "对医疗服务负荷与接种动员有提示意义，但不直接改变个体诊疗决策。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "更新了本季监测数值，属增量流行病学信息而非新的比较性证据。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "针对英国NHS监测与接种工作，本地适用性强，跨体系外推需谨慎。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "材料未系统评估任何干预的获益与风险，无法评分。"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:24:15Z"
 }
 }
 }
