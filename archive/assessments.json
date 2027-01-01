@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-01T04:13:52Z",
+"updated_at": "2027-01-01T05:50:26Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -68095,6 +68095,118 @@
 "provider": "deepseek",
 "model": "deepseek-flash",
 "assessed_at": "2027-01-01T04:13:52Z"
+}
+},
+"cedf322e6647": {
+"hash": "44f03b7ba6848992",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "ACR 适宜性标准® 慢性肝病：2026 更新",
+"summary_zh": "ACR 多学科专家小组基于年度文献回顾，采用 RAND/UCLA 适宜性方法与 GRADE 对慢性肝病（血色病、脂肪变、纤维化等）的影像学检查适宜性进行评级。摘要仅说明方法学与覆盖范围，未列出具体推荐条目或证据强度。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确了指南类型、方法学（RAND/UCLA + GRADE）与覆盖的临床场景，但未呈现具体推荐内容与分级，无法判断推荐明确程度。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 60,
+"evidence_value_reason_zh": "属学会循证适宜性标准，方法学规范且每年更新，但摘要未提供具体证据汇总与推荐强度，无法评估其证据基础强度。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为年度更新版，可能纳入新文献，但摘要未说明相较既往版本的新增证据或变更内容。",
+"key_points": [
+"ACR 适宜性标准，针对慢性肝病影像学检查的适宜性评级",
+"采用 RAND/UCLA 适宜性方法与 GRADE 分级",
+"证据不足或不确定时以专家意见补充"
+],
+"limitations": [
+"摘要未列出具体推荐条目、评分或证据等级",
+"未说明与既往版本的差异",
+"适宜性标准不等同于疗效比较证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 75.0,
+"reason": "明确采用 RAND/UCLA 适宜性方法与 GRADE，多学科专家小组年度评审，方法学规范。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "摘要未提供各临床场景的证据等级或确定性汇总，无法判断。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "影像学适宜性标准可影响检查选择，但摘要未展示具体推荐，影响幅度未知。"
+},
+"incremental_value": {
+"score": null,
+"reason": "未说明相较既往版本的更新内容，增量未知。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "面向慢性肝病影像评估的通用临床场景，适用面较广，但具体适用条件未在摘要中列出。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未涉及具体检查的获益与风险权衡信息。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T05:50:26Z"
+}
+},
+"cec37025b90f": {
+"hash": "10c989793fc3d67a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "硬膜外电刺激治疗慢性疼痛的循证临床实践指南：北美神经调控学会多学科工作组共识报告",
+"summary_zh": "北美神经调控学会多学科专家组系统检索至 2025 年 7 月的文献，评估 SCS 与 DRG 刺激在 PSPS I、痛性糖尿病神经病变、周围神经病变、脊髓损伤、卒中后中枢痛、纤维肌痛和多发性硬化等适应证中的证据。采用 USPSTF 推荐分级与确定性等级，并经改良 Delphi 共识形成分层推荐；摘要显示推荐强度与确定性因适应证而异，PSPS I 的 SCS 获 Grade A 推荐。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出系统检索范围、纳入适应证、分级方法与部分具体推荐（PSPS I 的 SCS 为 Grade A），推荐方向较清晰。",
+"evidence_value_level": "high",
+"evidence_value_score": 78,
+"evidence_value_reason_zh": "基于系统文献检索、USPSTF 分级与改良 Delphi 共识的学会指南，方法学较严谨，且按适应证分层给出推荐，对部分适应证（如 PSPS I）可能影响实践；但摘要未呈现完整证据表与各适应证推荐细节。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "针对扩展适应证（PDN、LDPN、SCI、CPSP、纤维肌痛、MS 等）缺乏综合分析的问题，进行了系统证据评估并形成分层推荐，属新增的循证综合证据。",
+"key_points": [
+"系统检索 Ovid MEDLINE、Embase、Cochrane CENTRAL、Scopus 至 2025 年 7 月",
+"采用 USPSTF 推荐分级与确定性等级，结合改良 Delphi 共识",
+"PSPS I 的 SCS 获 Grade A 推荐；其他适应证推荐强度与确定性不一"
+],
+"limitations": [
+"摘要未列出各适应证的具体推荐等级与证据确定性",
+"未呈现纳入研究数量、样本量与偏倚风险评估细节",
+"学会共识指南可能受产业利益影响，摘要仅提及利益冲突治理"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 80.0,
+"reason": "系统文献检索、预设纳入标准、USPSTF 分级与改良 Delphi 共识，并有利益冲突治理与指南监督委员会。"
+},
+"certainty_of_evidence": {
+"score": 65.0,
+"reason": "摘要显示确定性因适应证而异，仅部分适应证（如 PSPS I）达 Grade A，整体确定性中等。"
+},
+"clinical_impact": {
+"score": 75.0,
+"reason": "分层推荐可指导 SCS/DRG 在特定慢性疼痛适应证中的使用，PSPS I 的 Grade A 推荐可能影响实践。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "针对扩展适应证缺乏综合分析的问题提供系统评估与分层推荐，具增量价值。"
+},
+"applicability": {
+"score": 70.0,
+"reason": "覆盖多种常见慢性疼痛适应证，面向成人患者，适用面较广，但具体适用条件需见全文。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供安全性或获益风险的具体数据。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T05:50:26Z"
 }
 }
 }

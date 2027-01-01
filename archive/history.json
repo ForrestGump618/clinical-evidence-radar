@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T04:12:54Z",
+ "updated_at": "2027-01-01T05:50:12Z",
  "items": {
   "cea217e0ee1d": {
    "title": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
@@ -21362,6 +21362,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "cedf322e6647": {
+   "title": "ACR Appropriateness Criteria® Chronic Liver Disease: 2026 Update.",
+   "title_zh": "ACR 适宜性标准® 慢性肝病：2026 更新",
+   "item_type": "guideline",
+   "specialty_id": "gastroenterology",
+   "published_at": "2026-11-19T00:00:00Z",
+   "first_seen_at": "2027-01-01T05:50:12Z",
+   "organization": "ACR",
+   "nct_id": null,
+   "pmid": "43055695",
+   "doi": "10.1016/j.jacr.2026.10.007",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43055695/",
+   "evidence_value_score": 60,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce4addc0f9f7": {
    "title": "Managing post-bariatric weight recurrence with new obesity management medications.",
    "title_zh": "用新型肥胖管理药物处理减重代谢手术后的体重反弹",
@@ -22977,6 +22993,22 @@
    "evidence_value_score": 38,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
+  },
+  "cec37025b90f": {
+   "title": "Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group From the North American Neuromodulation Society.",
+   "title_zh": "硬膜外电刺激治疗慢性疼痛的循证临床实践指南：北美神经调控学会多学科工作组共识报告",
+   "item_type": "guideline",
+   "specialty_id": "neurology",
+   "published_at": "2026-09-05T00:00:00Z",
+   "first_seen_at": "2027-01-01T05:50:12Z",
+   "organization": "同行评议期刊 / 学会",
+   "nct_id": null,
+   "pmid": "43179264",
+   "doi": "10.1016/j.neurom.2026.08.009",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43179264/",
+   "evidence_value_score": 78,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "cee6dd8d0320": {
    "title": "Transfer learning for genomic prediction in underrepresented populations",

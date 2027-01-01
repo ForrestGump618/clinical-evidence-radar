@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T04:12:54Z",
+ "updated_at": "2027-01-01T05:50:12Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T04:12:54Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 371 条；从当前候选池保留的 371 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2027-01-01T05:50:12Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 373 条；从当前候选池保留的 373 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 371,
-    "total_items": 1449,
+    "new_items": 373,
+    "total_items": 1451,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -154,20 +154,20 @@
        "tags": []
       },
       {
-       "id": "ce0204250f4d",
-       "title": "移植前及围移植期感染管理更新：美国移植学会移植传染病实践委员会指导",
-       "original_title": "Updates on management of pretransplant and peritransplant infections: Guidance from the American Society of Transplantation Infectious Diseases Community of Practice.",
-       "summary": "美国移植学会传染病实践委员会（AST IDCOP）专家组对2019年版指导进行更新，以5篇系列文章形式覆盖移植感染筛查、诊断与治疗。本篇聚焦供者与受者筛查、供者来源感染评估、移植前心室辅助装置相关感染及围手术期预防，并涉及术后腹腔感染、肺炎、尿路感染与腹泻等感染综合征的评估处理。推荐基于改良GRADE方法形成。",
-       "url": "https://pubmed.ncbi.nlm.nih.gov/43064309/",
-       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce0204250f4d",
-       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce0204250f4d.html",
+       "id": "cec37025b90f",
+       "title": "硬膜外电刺激治疗慢性疼痛的循证临床实践指南：北美神经调控学会多学科工作组共识报告",
+       "original_title": "Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group From the North American Neuromodulation Society.",
+       "summary": "北美神经调控学会多学科专家组系统检索至 2025 年 7 月的文献，评估 SCS 与 DRG 刺激在 PSPS I、痛性糖尿病神经病变、周围神经病变、脊髓损伤、卒中后中枢痛、纤维肌痛和多发性硬化等适应证中的证据。采用 USPSTF 推荐分级与确定性等级，并经改良 Delphi 共识形成分层推荐；摘要显示推荐强度与确定性因适应证而异，PSPS I 的 SCS 获 Grade A 推荐。",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43179264/",
+       "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec37025b90f",
+       "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec37025b90f.html",
        "source_name": "PubMed · 最新临床指南",
-       "venue": "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons",
-       "published_at": "2026-11-20T00:00:00Z",
+       "venue": "Neuromodulation : journal of the International Neuromodulation Society",
+       "published_at": "2026-09-05T00:00:00Z",
        "group": "临床指南与共识",
        "type": "guideline",
-       "score": 68.5,
-       "score_label": "中等证据价值",
+       "score": 86.5,
+       "score_label": "高证据价值",
        "tags": []
       }
      ]
@@ -1278,6 +1278,7 @@
    "cec272b85898",
    "cec2fbe732e1",
    "cec318316954",
+   "cec37025b90f",
    "cec40f22f941",
    "cec5abdfde59",
    "cec93df151a3",
@@ -1317,6 +1318,7 @@
    "cedd01ecb61f",
    "cede9d93773f",
    "cedf27073011",
+   "cedf322e6647",
    "cee00d75daa5",
    "cee0188e5346",
    "cee127f1cf8c",
@@ -7673,6 +7675,40 @@
     "type": "drug_news",
     "score": 35.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "cedf322e6647",
+    "title": "ACR 适宜性标准® 慢性肝病：2026 更新",
+    "original_title": "ACR Appropriateness Criteria® Chronic Liver Disease: 2026 Update.",
+    "summary": "ACR 多学科专家小组基于年度文献回顾，采用 RAND/UCLA 适宜性方法与 GRADE 对慢性肝病（血色病、脂肪变、纤维化等）的影像学检查适宜性进行评级。摘要仅说明方法学与覆盖范围，未列出具体推荐条目或证据强度。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43055695/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cedf322e6647",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cedf322e6647.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "Journal of the American College of Radiology : JACR",
+    "published_at": "2026-11-19T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 63.5,
+    "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "cec37025b90f",
+    "title": "硬膜外电刺激治疗慢性疼痛的循证临床实践指南：北美神经调控学会多学科工作组共识报告",
+    "original_title": "Evidence-Based Clinical Practice Guidelines on Epidural Stimulation for Chronic Pain: A Consensus Report From a Multispecialty Working Group From the North American Neuromodulation Society.",
+    "summary": "北美神经调控学会多学科专家组系统检索至 2025 年 7 月的文献，评估 SCS 与 DRG 刺激在 PSPS I、痛性糖尿病神经病变、周围神经病变、脊髓损伤、卒中后中枢痛、纤维肌痛和多发性硬化等适应证中的证据。采用 USPSTF 推荐分级与确定性等级，并经改良 Delphi 共识形成分层推荐；摘要显示推荐强度与确定性因适应证而异，PSPS I 的 SCS 获 Grade A 推荐。",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43179264/",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cec37025b90f",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cec37025b90f.html",
+    "source_name": "PubMed · 最新临床指南",
+    "venue": "Neuromodulation : journal of the International Neuromodulation Society",
+    "published_at": "2026-09-05T00:00:00Z",
+    "group": "临床指南与共识",
+    "type": "guideline",
+    "score": 86.5,
+    "score_label": "高证据价值",
     "tags": []
    }
   ]
