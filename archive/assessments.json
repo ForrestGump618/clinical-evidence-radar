@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-01T01:40:38Z",
+"updated_at": "2027-01-01T03:00:41Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -66530,59 +66530,59 @@
 }
 },
 "ced130fe8ddc": {
-"hash": "ab60d2f374cd0bce",
+"hash": "120aee44f0f7cb74",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "急性吸入与口服哮喘相关皮质类固醇对 40 km 自行车计时赛及后续 10 km 恢复计时赛的影响",
-"summary_zh": "随机交叉试验纳入 9 名健康训练男性自行车手，比较口服泼尼松龙、超治疗剂量吸入倍氯米松与安慰剂对 40 km 及后续 10 km 计时赛成绩的影响。各条件下完成时间无显著差异，口服激素后运动后 IL-6 较低。",
+"title_zh": "急性吸入与口服哮喘相关皮质类固醇治疗对初始40公里自行车计时赛及随后10公里计时赛恢复的影响",
+"summary_zh": "该随机交叉研究纳入9名健康训练男性自行车手，比较口服泼尼松龙、超治疗剂量吸入倍氯米松及安慰剂/对照对40公里计时赛及随后10公里计时赛成绩的影响。结果显示各条件下40公里和10公里计时赛完成时间均无显著差异，但口服皮质类固醇后40公里赛后IL-6浓度低于其他条件。作者认为结果支持WADA现行吸入皮质类固醇政策，并提示口服皮质类固醇在赛期仍需TUE。",
 "clarity_level": "clear",
-"clarity_reason_zh": "摘要明确给出设计、样本、各条件完成时间与统计结果，结论与 WADA 立场对应。",
+"clarity_reason_zh": "摘要明确给出随机交叉设计、样本量、干预条件、主要终点及统计结果，结论方向清晰。",
 "evidence_value_level": "low",
-"evidence_value_score": 38,
-"evidence_value_reason_zh": "样本仅 9 人、健康非哮喘人群、单次急性给药，属探索性运动生理研究，外推至临床或反兴奋剂政策有限。",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "样本量仅9人，属小样本探索性运动生理研究，虽采用生态效度较高的计时赛设计，但统计效能有限，且仅涉及健康非哮喘男性自行车手，外推性受限。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "支持现有 WADA 对 ICS 的立场，但样本小、急性单次给药，是否构成新证据有限。",
+"new_evidence_reason_zh": "该研究补充了重复计时赛场景下吸入/口服皮质类固醇的运动表现数据，但样本小、结果阴性，是否构成对WADA政策的新增循证支持尚不明确。",
 "key_points": [
-"9 名健康训练男性，随机交叉设计",
-"40 km 与 10 km 计时赛完成时间各条件无显著差异（p=0.724、0.556）",
-"口服激素后运动后 IL-6 较低，但未转化为成绩差异"
+"9名健康训练男性自行车手随机交叉接受口服泼尼松龙、超治疗剂量吸入倍氯米松、安慰剂或对照。",
+"40公里及随后10公里计时赛完成时间在各条件间均无显著差异。",
+"口服皮质类固醇后40公里赛后IL-6浓度低于其他条件，但未转化为成绩差异。"
 ],
 "limitations": [
-"样本量极小（n=9），统计效能有限",
-"仅健康非哮喘人群、单次急性给药，不能外推至哮喘患者或长期使用",
-"未报告盲法细节与不良事件"
+"样本量仅9人，统计效能低，阴性结果不能排除小效应。",
+"仅纳入健康非哮喘男性自行车手，不能外推至哮喘运动员或女性。",
+"摘要未提供完整方法学细节与盲法实施情况。"
 ],
 "evidence_dimensions": {
 "methodology_quality": {
-"score": 45.0,
-"reason": "随机交叉设计合理，但样本极小、盲法与洗脱期细节未描述。"
+"score": 55.0,
+"reason": "随机交叉设计且采用生态效度较高的计时赛，但样本量极小、摘要方法细节有限。"
 },
 "certainty_of_evidence": {
 "score": 35.0,
-"reason": "小样本阴性结果，置信区间与效能未报告，确定性低。"
+"reason": "小样本阴性结果，置信区间与效能未报告，证据确定性低。"
 },
 "clinical_impact": {
 "score": 30.0,
-"reason": "对临床哮喘治疗决策影响有限，主要涉及运动表现与反兴奋剂。"
+"reason": "主要涉及运动表现与反兴奋剂政策，对临床实践影响有限。"
 },
 "incremental_value": {
-"score": 35.0,
-"reason": "采用生态效度较高的计时赛设计，但增量有限。"
+"score": 40.0,
+"reason": "补充了重复计时赛场景数据，但增量有限且结果不确定。"
 },
 "applicability": {
 "score": 25.0,
-"reason": "仅限健康训练男性自行车手，适用人群窄。"
+"reason": "仅适用于健康训练男性自行车手，外推至哮喘患者或其他人群受限。"
 },
 "benefit_risk": {
-"score": null,
-"reason": "未报告安全性或不良事件数据。"
+"score": 40.0,
+"reason": "未观察到成绩获益，口服皮质类固醇的IL-6抑制提示潜在生理影响，但风险信息有限。"
 }
 },
 "assessment_version": 2,
 "provider": "deepseek",
 "model": "deepseek-flash",
-"assessed_at": "2027-01-01T01:31:38Z"
+"assessed_at": "2027-01-01T03:00:38Z"
 }
 },
 "cebdd58ea458": {
@@ -67815,6 +67815,230 @@
 "provider": "deepseek",
 "model": "deepseek-flash",
 "assessed_at": "2027-01-01T01:40:38Z"
+}
+},
+"ce6950a6c347": {
+"hash": "0b4259bf1cab4677",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Asundexian在心血管疾病中的应用：XIa因子抑制是否改善临床结局？系统综述与荟萃分析",
+"summary_zh": "该荟萃分析汇总5项已完成随机对照试验共31,301名参与者，评估口服XIa因子抑制剂asundexian在不同心血管适应证中的疗效与出血风险。结果显示效应因适应证而异：房颤中疗效劣于阿哌沙班但出血更少；非心源性卒中后降低缺血事件主要由OCEANIC-STROKE驱动，出血效应不确定；心梗证据仅限一项2期试验。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出研究设计、纳入试验、样本量和主要结论方向，但部分具体效应量数值在摘要中缺失或截断，结果呈现不够完整。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "纳入全部5项已完成RCT、样本量大且按适应证分层并做GRADE分析，方法学较规范；但适应证间异质性高、部分适应证证据仅来自单项2期试验，整体证据强度受限。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该荟萃分析整合了asundexian全部已完成RCT，提供了按适应证分层的综合证据，尤其明确了房颤中劣于阿哌沙班及卒中后潜在获益的信号，属于对现有证据的增量整合。",
+"key_points": [
+"汇总PACIFIC-AF、PACIFIC-AMI、PACIFIC-STROKE、OCEANIC-AF、OCEANIC-STROKE共31,301人。",
+"效应因适应证而异：房颤中疗效劣于阿哌沙班但出血更少。",
+"非心源性卒中后缺血事件降低主要由OCEANIC-STROKE驱动，出血效应不确定；心梗证据仅限一项2期试验。"
+],
+"limitations": [
+"摘要中部分效应量数值缺失或截断，无法完整评估具体估计值。",
+"适应证间异质性高（I²达75%-86%），合并估计的解释受限。",
+"心梗适应证证据仅来自单项2期试验，证据不足。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 70.0,
+"reason": "遵循PRISMA 2020、随机效应模型、按适应证分层并做剂量、留一法和GRADE分析，方法较规范。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "样本量大但异质性高，部分适应证证据仅来自单项2期试验，整体确定性中等。"
+},
+"clinical_impact": {
+"score": 65.0,
+"reason": "房颤中劣于阿哌沙班的结论可能影响asundexian在该适应证的开发与使用决策。"
+},
+"incremental_value": {
+"score": 70.0,
+"reason": "首次整合全部已完成RCT并按适应证分层，提供明确的适应证特异性证据。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "覆盖房颤、非心源性卒中和心梗人群，但心梗证据有限，适用性因适应证而异。"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "房颤中出血减少但疗效不足，卒中后缺血获益与出血风险平衡尚不确定。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T03:00:38Z"
+}
+},
+"ce509b58a902": {
+"hash": "0637548407387236",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "左心室整体纵向应变诊断心脏结节病的准确性：系统综述与荟萃分析",
+"summary_zh": "该系统综述与荟萃分析纳入6项研究共802名参与者，评估独立超声心动图左心室整体纵向应变（LV-GLS）诊断心脏结节病的准确性。合并敏感度为65.4%、特异度为81.0%，但敏感度异质性极高（I²=93.4%），所有研究均存在至少一个高偏倚风险域，初始筛查证据确定性极低。作者认为LV-GLS可作为补充评估，但单独筛查效用有限，正常LV-GLS不能可靠排除心脏结节病。",
+"clarity_level": "clear",
+"clarity_reason_zh": "摘要明确给出纳入研究数、样本量、合并敏感度与特异度、异质性及确定性评级，结论清晰。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "系统综述方法较规范并做了多种敏感性分析，但纳入研究仅6项、敏感度异质性极高、所有研究存在高偏倚风险，证据确定性被评为极低，限制了临床推广价值。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "该荟萃分析综合了LV-GLS诊断心脏结节病的现有诊断准确性数据，量化了其敏感度不足与异质性，为临床不将其作为单独筛查工具提供了综合证据。",
+"key_points": [
+"6项研究共802名参与者，合并敏感度65.4%、特异度81.0%。",
+"敏感度异质性极高（I²=93.4%），不同阈值下敏感度范围18.6%-93.5%。",
+"所有研究存在至少一个高偏倚风险域，初始筛查证据确定性极低。"
+],
+"limitations": [
+"纳入研究仅6项，部分诊断分母为重建数据，存在不确定性。",
+"敏感度异质性极高，合并估计的临床解释受限。",
+"所有研究存在高偏倚风险，证据确定性极低。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "系统综述做了排除、替代阈值和替代模型等稳健性分析，但纳入研究少且部分分母为重建数据。"
+},
+"certainty_of_evidence": {
+"score": 30.0,
+"reason": "作者明确评定初始筛查证据确定性极低，敏感度异质性极高。"
+},
+"clinical_impact": {
+"score": 50.0,
+"reason": "提示LV-GLS不能单独用于筛查或排除心脏结节病，可能影响诊断路径选择。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "综合量化了LV-GLS诊断准确性及其局限，为现有诊断证据提供整合。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "诊断队列人群与参考标准不一，适用性受异质性限制。"
+},
+"benefit_risk": {
+"score": 45.0,
+"reason": "敏感度不足可能导致漏诊，正常结果不能可靠排除疾病，获益风险平衡不利。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T03:00:38Z"
+}
+},
+"ce3603db3710": {
+"hash": "dc59739e6cccf6af",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "母亲与父亲养育行为作为养育干预影响肯尼亚农村儿童发展的中介：结构方程模型分析",
+"summary_zh": "该研究基于肯尼亚农村Moments that Matter养育项目的整群随机对照试验数据，纳入420名主要照护者及其≤36月龄儿童，用结构方程模型分析母亲和父亲刺激行为与严厉管教的中介作用。结果显示干预显著改善母亲和父亲养育行为，但仅母亲刺激行为是干预与儿童早期发展结局之间显著且较小的间接路径。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出研究设计、样本量和主要中介结果，但部分统计数值在摘要中截断，父亲刺激路径的完整结果未完全呈现。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "基于整群随机对照试验的二次中介分析，样本量适中且使用标准测量工具，但为探索性中介分析、间接效应较小，且摘要信息不完整，证据强度中等。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该研究提供了养育干预通过母亲刺激行为影响儿童发展的中介证据，但为二次分析且效应较小，是否构成对现有干预机制证据的实质性新增尚不明确。",
+"key_points": [
+"基于肯尼亚农村整群随机对照试验，纳入420名照护者及≤36月龄儿童。",
+"干预显著改善母亲和父亲养育行为。",
+"仅母亲刺激行为是干预与儿童早期发展结局之间显著但较小的间接路径。"
+],
+"limitations": [
+"为整群RCT的二次中介分析，因果推断受限。",
+"摘要中部分统计数值截断，父亲刺激路径的完整结果未呈现。",
+"间接效应较小，临床/公共卫生意义有限。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "基于整群RCT并使用标准UNICEF工具和结构方程模型，但为二次分析且摘要方法细节有限。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "中介分析属观察性路径推断，间接效应小，证据确定性中等偏低。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "提示干预设计应侧重母亲刺激行为，对项目设计有一定参考价值但影响有限。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "补充了养育干预机制的中介证据，但效应小且为二次分析。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "适用于肯尼亚农村低资源环境，外推至其他地区需谨慎。"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "干预改善养育行为，未见明显风险信息，但获益路径有限。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T03:00:38Z"
+}
+},
+"cece2f7c7096": {
+"hash": "3b22b956a708659f",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Anrikefon（HSK21542）在腹腔镜胆囊切除术后镇痛疗效与胃肠道耐受性：两项III期随机对照试验的汇总事后分析",
+"summary_zh": "该文为两项III期RCT（NCT04738357、NCT05390905）的汇总事后分析，纳入135例腹腔镜胆囊切除术后患者，比较外周限制性κ阿片受体激动剂Anrikefon与曲马多、安慰剂的镇痛效果。摘要显示Anrikefon在SPID 0-24h优于安慰剂，与曲马多无显著差异，并可能较曲马多减少恶心呕吐。摘要中多处P值缺失，无法核实具体效应量与安全性数据。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了主要终点方向性结论（优于安慰剂、与曲马多相当、恶心呕吐可能更少），但多个P值在摘要中缺失，效应量、置信区间及安全性具体数值不可见，结论明确性受限。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "基于两项III期RCT的汇总事后分析，样本量仅135例，属事后亚组/汇总分析而非预设主要分析，存在选择性与多重比较风险；摘要信息不完整，证据价值为中等偏下。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "母试验结果此前已报告，本文为事后汇总分析，可能提供胃肠道耐受性方面的增量信息，但摘要不足以判断其是否构成相对于既有证据的新增循证证据。",
+"key_points": [
+"Anrikefon在SPID 0-24h优于安慰剂，与曲马多无显著差异（P=0.960）。",
+"Anrikefon较安慰剂减少0-12h和0-24h补救镇痛需求。",
+"Anrikefon恶心呕吐发生率可能低于曲马多。"
+],
+"limitations": [
+"事后汇总分析，非预设主要分析，存在多重比较与选择性报告风险。",
+"样本量小（n=135），摘要中多个P值缺失，效应量与置信区间不可见。",
+"仅依据摘要评估，未获取完整全文与母试验原始数据。"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "母试验为随机双盲对照，但本文为事后汇总分析，样本量小且摘要未报告效应量与置信区间。"
+},
+"certainty_of_evidence": {
+"score": 50.0,
+"reason": "摘要中多个P值缺失，无法核实统计显著性与精确度，确定性受限。"
+},
+"clinical_impact": {
+"score": 55.0,
+"reason": "若胃肠道耐受性优势成立，可能影响术后镇痛选择，但需完整数据验证。"
+},
+"incremental_value": {
+"score": 45.0,
+"reason": "母试验结果已报告，本文为事后汇总，增量信息有限且不确定。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为腹腔镜胆囊切除术后患者，适用场景明确但样本量小、代表性有限。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供完整不良事件数据，获益风险无法量化评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T03:00:41Z"
 }
 }
 }

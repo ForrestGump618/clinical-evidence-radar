@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T02:20:25Z",
+ "updated_at": "2027-01-01T03:00:18Z",
  "items": {
   "cea217e0ee1d": {
    "title": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
@@ -100,7 +100,7 @@
   },
   "ced130fe8ddc": {
    "title": "Effect of Acute Inhaled and Oral Doses of Asthma-Related Corticosteroid Therapy on Initial 40 km Cycling Time Trial, and Recovery for a Subsequent 10 km Time Trial.",
-   "title_zh": "急性吸入与口服哮喘相关皮质类固醇对 40 km 自行车计时赛及后续 10 km 恢复计时赛的影响",
+   "title_zh": "急性吸入与口服哮喘相关皮质类固醇治疗对初始40公里自行车计时赛及随后10公里计时赛恢复的影响",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2027-01-01T00:00:00Z",
@@ -110,7 +110,7 @@
    "pmid": "43259232",
    "doi": "10.1111/sms.70423",
    "url": "https://europepmc.org/article/MED/43259232",
-   "evidence_value_score": 38,
+   "evidence_value_score": 40,
    "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
@@ -290,6 +290,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce6950a6c347": {
+   "title": "Asundexian in Cardiovascular Disease: Does Factor XIa Inhibition Improve Clinical Outcomes? A Systematic Review and Meta-Analysis.",
+   "title_zh": "Asundexian在心血管疾病中的应用：XIa因子抑制是否改善临床结局？系统综述与荟萃分析",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-01T03:00:18Z",
+   "organization": "Clinical cardiology",
+   "nct_id": null,
+   "pmid": "43261666",
+   "doi": "10.1002/clc.70573",
+   "url": "https://europepmc.org/article/MED/43261666",
+   "evidence_value_score": 62,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ce626a10fb55": {
    "title": "Carcinoid heart disease surgery in the modern era: A systematic review and meta-regression.",
    "title_zh": "现代类癌心脏病外科治疗：系统综述与元回归",
@@ -304,6 +320,22 @@
    "url": "https://europepmc.org/article/MED/43258912",
    "evidence_value_score": 58,
    "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
+  "ce509b58a902": {
+   "title": "Diagnostic Accuracy of Left Ventricular Global Longitudinal Strain for Cardiac Sarcoidosis: A Systematic Review and Meta-Analysis.",
+   "title_zh": "左心室整体纵向应变诊断心脏结节病的准确性：系统综述与荟萃分析",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-01T03:00:18Z",
+   "organization": "Echocardiography (Mount Kisco, N.Y.)",
+   "nct_id": null,
+   "pmid": "43262011",
+   "doi": "10.1111/echo.70721",
+   "url": "https://europepmc.org/article/MED/43262011",
+   "evidence_value_score": 55,
+   "clarity_level": "clear",
    "adds_new_evidence": "yes"
   },
   "ce4d1910cadc": {
@@ -353,6 +385,22 @@
    "evidence_value_score": 38,
    "clarity_level": "clear",
    "adds_new_evidence": "no"
+  },
+  "ce3603db3710": {
+   "title": "Maternal and Paternal Parenting as Mediators of a Parenting Intervention on Child Development in Rural Kenya: A Structural Equation Model Analysis.",
+   "title_zh": "母亲与父亲养育行为作为养育干预影响肯尼亚农村儿童发展的中介：结构方程模型分析",
+   "item_type": "research",
+   "specialty_id": "obgyn",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-01T03:00:18Z",
+   "organization": "Child: care, health and development",
+   "nct_id": null,
+   "pmid": "43259603",
+   "doi": "10.1111/cch.70415",
+   "url": "https://europepmc.org/article/MED/43259603",
+   "evidence_value_score": 55,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce2c07aadfb4": {
    "title": "A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.",
@@ -3409,6 +3457,22 @@
    "evidence_value_score": 3,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
+  },
+  "cece2f7c7096": {
+   "title": "Analgesic Efficacy and Gastrointestinal Tolerability of Anrikefon After Laparoscopic Cholecystectomy: A Pooled Post-Hoc Analysis of Two Phase III Randomized Controlled Trials.",
+   "title_zh": "Anrikefon（HSK21542）在腹腔镜胆囊切除术后镇痛疗效与胃肠道耐受性：两项III期随机对照试验的汇总事后分析",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2026-12-26T00:00:00Z",
+   "first_seen_at": "2027-01-01T03:00:18Z",
+   "organization": "Drug design, development and therapy",
+   "nct_id": null,
+   "pmid": "43261396",
+   "doi": "10.2147/dddt.s646489",
+   "url": "https://europepmc.org/article/MED/43261396",
+   "evidence_value_score": 58,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ceb7129a0c5f": {
    "title": "胡大一：肥厚型心肌病患者进行中等强度运动安全有益",
