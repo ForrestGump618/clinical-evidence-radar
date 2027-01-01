@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-01T05:50:26Z",
+"updated_at": "2027-01-01T09:50:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -68207,6 +68207,62 @@
 "provider": "deepseek",
 "model": "deepseek-flash",
 "assessed_at": "2027-01-01T05:50:26Z"
+}
+},
+"ce34d7f3c847": {
+"hash": "3bef512034186816",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "腹主动脉瘤附壁血栓的纤维蛋白靶向PET/MRI：[64Cu]FBP8首次疾病内试点研究",
+"summary_zh": "这是一项纳入6例腹主动脉瘤伴附壁血栓患者的首次疾病内试点研究，使用纤维蛋白靶向PET示踪剂[64Cu]FBP8进行PET/MRI显像。结果显示6例患者慢性附壁血栓内均可见摄取，且摄取在血栓内及血栓间呈空间异质性，非动脉瘤性肾上主动脉未见高于血池的摄取。摘要为Ahead of Print且结果部分被截断，未报告与生长速率等临床结局的关联分析。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "摘要结果段落在'inte'处被截断，关键结论（如与年化生长速率的关联、安全性）缺失，无法判断研究结论的明确性。",
+"evidence_value_level": "low",
+"evidence_value_score": 35,
+"evidence_value_reason_zh": "属首次人体疾病内可行性/概念验证试点，样本仅6例，无对照、无临床结局关联，仅证明示踪剂可在血栓内显像，属早期探索性证据。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "提供了[64Cu]FBP8在AAA附壁血栓中可显像的初步可行性数据，但样本极小、无临床结局验证，尚不能确认为改变实践的新增循证证据。",
+"key_points": [
+"6例AAA伴附壁血栓患者接受185 MBq [64Cu]FBP8 PET/MRI，全部血栓内可见摄取",
+"纤维蛋白亲和体积中位30.1 cm3，SUVmax 3.2–8.0，摄取呈空间异质性",
+"非动脉瘤性肾上主动脉未见高于血池的摄取，提示一定靶向特异性"
+],
+"limitations": [
+"样本量仅6例，无对照组，属可行性试点",
+"摘要结果部分被截断，缺少与动脉瘤生长速率等临床结局的关联及安全性数据",
+"Ahead of Print，未经完整同行评议全文验证，不能作为临床决策依据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 30.0,
+"reason": "单臂小样本试点，无对照，摘要截断导致方法学细节（如盲法、重复性）不可评估。"
+},
+"certainty_of_evidence": {
+"score": 20.0,
+"reason": "仅6例、无结局关联，证据确定性很低。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "目前仅为显像可行性，未证明对治疗决策或预后的影响。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "首次在AAA附壁血栓中应用纤维蛋白靶向PET，具概念新颖性，但增量证据有限。"
+},
+"applicability": {
+"score": 25.0,
+"reason": "需PET/MRI设备与新型示踪剂，适用人群与可推广性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未报告不良事件或辐射剂量相关安全性数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T09:50:29Z"
 }
 }
 }

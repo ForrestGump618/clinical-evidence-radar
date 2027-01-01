@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T08:10:15Z",
+ "updated_at": "2027-01-01T09:50:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T08:10:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 373 条；从当前候选池保留的 373 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2027-01-01T09:50:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 374 条；从当前候选池保留的 374 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 373,
-    "total_items": 1451,
+    "new_items": 374,
+    "total_items": 1452,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1078,6 +1078,7 @@
    "ce3325314da3",
    "ce33d7da7797",
    "ce34696b1403",
+   "ce34d7f3c847",
    "ce3603db3710",
    "ce361f11e9e8",
    "ce36b4ce2651",
@@ -7709,6 +7710,23 @@
     "type": "guideline",
     "score": 86.5,
     "score_label": "高证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce34d7f3c847",
+    "title": "腹主动脉瘤附壁血栓的纤维蛋白靶向PET/MRI：[64Cu]FBP8首次疾病内试点研究",
+    "original_title": "Fibrin-Targeted PET/MRI of Mural Thrombus in Abdominal Aortic Aneurysm: A First-in-Disease Pilot Study Using [64Cu]FBP8",
+    "summary": "这是一项纳入6例腹主动脉瘤伴附壁血栓患者的首次疾病内试点研究，使用纤维蛋白靶向PET示踪剂[64Cu]FBP8进行PET/MRI显像。结果显示6例患者慢性附壁血栓内均可见摄取，且摄取在血栓内及血栓间呈空间异质性，非动脉瘤性肾上主动脉未见高于血池的摄取。摘要为Ahead of Print且结果部分被截断，未报告与生长速率等临床结局的关联分析。",
+    "url": "https://www.ahajournals.org/doi/abs/10.1161/CIRCIMAGING.126.020469?af=R",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce34d7f3c847",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce34d7f3c847.html",
+    "source_name": "Circulation: Cardiovascular Imaging",
+    "venue": "Circulation: Cardiovascular Imaging",
+    "published_at": "2026-12-31T10:00:02Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 30.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
