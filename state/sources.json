@@ -1,5 +1,5 @@
 {
-"updated_at": "2027-01-01T14:00:17Z",
+"updated_at": "2027-01-01T14:30:10Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -11,11 +11,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 314,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 155,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 18,
 "retained": 93,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -27,11 +27,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 327,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 205,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 10,
 "retained": 60,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -43,11 +43,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2630,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 2383,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 18,
 "retained": 40,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -59,11 +59,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2892,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 2630,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 18,
 "retained": 36,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "ctis_trials",
@@ -75,11 +75,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 1652,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 1511,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 10,
 "retained": 15,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "ctgov_china",
@@ -91,11 +91,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 260,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 176,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 10,
 "retained": 48,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -107,11 +107,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 2571,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 2358,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 10,
 "retained": 19,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "asco_post_conferences",
@@ -123,11 +123,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 307,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 77,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 24,
 "retained": 29,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "pharma_news",
@@ -139,11 +139,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 435,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 347,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 24,
 "retained": 372,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "drug_regulators",
@@ -155,11 +155,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 359,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 143,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 8,
 "retained": 10,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "tech_blogs",
@@ -171,11 +171,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 3216,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 2312,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 10,
 "retained": 17,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "wechat_clinical",
@@ -187,11 +187,11 @@
 "fallback": "",
 "fetched": 11,
 "error": "",
-"duration_ms": 583,
-"last_attempt_at": "2027-01-01T14:00:17Z",
+"duration_ms": 610,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 11,
 "retained": 30,
-"last_success_at": "2027-01-01T14:00:17Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "epmc_rct",
@@ -1625,17 +1625,14 @@
 "homepage": "https://gut.bmj.com",
 "method": "公开 RSS/Atom；按临床研究、试验、指南与治疗相关性筛选，最多保留最近 2 条，交错刷新",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T12:30:34Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 2,
+"error": "",
+"duration_ms": 110,
+"last_attempt_at": "2027-01-01T14:30:10Z",
+"count": 2,
 "retained": 2,
-"last_success_at": "2027-01-01T12:30:34Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "hq_bmj_thorax",
@@ -1644,17 +1641,14 @@
 "homepage": "https://thorax.bmj.com",
 "method": "公开 RSS/Atom；按临床研究、试验、指南与治疗相关性筛选，最多保留最近 2 条，交错刷新",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T12:30:34Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 2,
+"error": "",
+"duration_ms": 147,
+"last_attempt_at": "2027-01-01T14:30:10Z",
+"count": 2,
 "retained": 2,
-"last_success_at": "2027-01-01T12:30:34Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "hq_bmj_heart",
@@ -1682,17 +1676,14 @@
 "homepage": "https://ard.bmj.com",
 "method": "公开 RSS/Atom；按临床研究、试验、指南与治疗相关性筛选，最多保留最近 2 条，交错刷新",
 "status": "ok",
+"fallback": "",
 "fetched": 0,
 "error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T12:30:34Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
-"fallback": "",
+"duration_ms": 116,
+"last_attempt_at": "2027-01-01T14:30:10Z",
 "count": 0,
 "retained": 0,
-"last_success_at": "2027-01-01T12:30:34Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "hq_bmj_jnnp",
@@ -1701,17 +1692,14 @@
 "homepage": "https://jnnp.bmj.com",
 "method": "公开 RSS/Atom；按临床研究、试验、指南与治疗相关性筛选，最多保留最近 2 条，交错刷新",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T12:30:34Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 2,
+"error": "",
+"duration_ms": 158,
+"last_attempt_at": "2027-01-01T14:30:10Z",
+"count": 2,
 "retained": 3,
-"last_success_at": "2027-01-01T12:30:34Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "hq_bmj_sti",
@@ -1758,17 +1746,14 @@
 "homepage": "https://adc.bmj.com",
 "method": "公开 RSS/Atom；按临床研究、试验、指南与治疗相关性筛选，最多保留最近 2 条，交错刷新",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T12:30:34Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 2,
+"error": "",
+"duration_ms": 195,
+"last_attempt_at": "2027-01-01T14:30:10Z",
+"count": 2,
 "retained": 2,
-"last_success_at": "2027-01-01T12:30:34Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "hq_bmj_jcp",
@@ -1777,17 +1762,14 @@
 "homepage": "https://jcp.bmj.com",
 "method": "公开 RSS/Atom；按临床研究、试验、指南与治疗相关性筛选，最多保留最近 2 条，交错刷新",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T12:30:34Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 2,
+"error": "",
+"duration_ms": 143,
+"last_attempt_at": "2027-01-01T14:30:10Z",
+"count": 2,
 "retained": 3,
-"last_success_at": "2027-01-01T12:30:34Z"
+"last_success_at": "2027-01-01T14:30:10Z"
 },
 {
 "id": "hq_bmj_ebn",
