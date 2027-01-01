@@ -1,5 +1,5 @@
 {
-"updated_at": "2027-01-01T15:20:15Z",
+"updated_at": "2027-01-01T15:30:15Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -11,11 +11,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 354,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 405,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 18,
 "retained": 93,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -27,11 +27,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 258,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 310,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 10,
 "retained": 60,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -43,11 +43,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2853,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 2920,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 18,
 "retained": 40,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -59,11 +59,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2934,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 3215,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 18,
 "retained": 36,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "ctis_trials",
@@ -75,11 +75,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 1407,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 1932,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 10,
 "retained": 15,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "ctgov_china",
@@ -91,11 +91,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 198,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 258,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 10,
 "retained": 48,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -107,11 +107,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 2804,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 2712,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 10,
 "retained": 19,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "asco_post_conferences",
@@ -123,11 +123,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 428,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 459,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 24,
 "retained": 29,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "pharma_news",
@@ -139,11 +139,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 652,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 684,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 24,
 "retained": 372,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "drug_regulators",
@@ -155,11 +155,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 186,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 388,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 8,
 "retained": 10,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "tech_blogs",
@@ -171,11 +171,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 2425,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 2366,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 10,
 "retained": 17,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "wechat_clinical",
@@ -187,11 +187,11 @@
 "fallback": "",
 "fetched": 11,
 "error": "",
-"duration_ms": 535,
-"last_attempt_at": "2027-01-01T15:20:15Z",
+"duration_ms": 639,
+"last_attempt_at": "2027-01-01T15:30:15Z",
 "count": 11,
 "retained": 30,
-"last_success_at": "2027-01-01T15:20:15Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "epmc_rct",
@@ -276,17 +276,14 @@
 "homepage": "https://www.ema.europa.eu/en/new-human-medicine-new.xml",
 "method": "EMA 人用药品 RSS，以条目更新时间排序。审评意见与批准状态分别标注。",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T09:40:12Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 9,
+"error": "",
+"duration_ms": 623,
+"last_attempt_at": "2027-01-01T15:30:15Z",
+"count": 9,
 "retained": 9,
-"last_success_at": "2027-01-01T09:40:12Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "ema_epar",
@@ -295,17 +292,14 @@
 "homepage": "https://www.ema.europa.eu/en/human-medicine-new.xml",
 "method": "EMA 人用药品 RSS，以条目更新时间排序。审评意见与批准状态分别标注。",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T09:40:12Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 12,
+"error": "",
+"duration_ms": 527,
+"last_attempt_at": "2027-01-01T15:30:15Z",
+"count": 12,
 "retained": 12,
-"last_success_at": "2027-01-01T09:40:12Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "fda_recall",
@@ -314,17 +308,14 @@
 "homepage": "https://open.fda.gov/apis/drug/enforcement/",
 "method": "openFDA · 药品召回报告，近 120 天，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T09:40:12Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 8,
+"error": "",
+"duration_ms": 235,
+"last_attempt_at": "2027-01-01T15:30:15Z",
+"count": 8,
 "retained": 8,
-"last_success_at": "2027-01-01T09:40:12Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "fda_approval",
@@ -333,17 +324,14 @@
 "homepage": "https://open.fda.gov/apis/drug/drugsfda/",
 "method": "openFDA · 原始申请批准，近 120 天，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T09:40:12Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 6,
+"error": "",
+"duration_ms": 275,
+"last_attempt_at": "2027-01-01T15:30:15Z",
+"count": 6,
 "retained": 7,
-"last_success_at": "2027-01-01T09:40:12Z"
+"last_success_at": "2027-01-01T15:30:15Z"
 },
 {
 "id": "nature_nm",
