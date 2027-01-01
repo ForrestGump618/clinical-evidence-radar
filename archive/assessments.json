@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-01T01:32:17Z",
+"updated_at": "2027-01-01T01:40:38Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -67423,6 +67423,398 @@
 "provider": "deepseek",
 "model": "deepseek-flash",
 "assessed_at": "2027-01-01T01:32:17Z"
+}
+},
+"cea2ae9d6bb3": {
+"hash": "a7484741f7187978",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "基于3期研究数据的elinzanetant在绝经后血管舒缩症状女性中的群体PK模型",
+"summary_zh": "该研究基于OASIS-1/2/3三项3期试验数据建立elinzanetant 120 mg每日一次及其主要代谢物的群体药代动力学模型，评估内在与外在协变量对PK变异的影响，并模拟NK-1/NK-3受体占有率。结果显示BMI升高与elinzanetant及M30/34清除率下降相关，年龄升高与M30/34清除率下降相关，未发现种族或肝肾功能的影响，弱CYP3A4抑制剂慢性使用无相关影响；稳态下两靶点接近完全抑制，连续漏服1-2次剂量不太可能显著影响疗效。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要给出了明确的模型结论（协变量关系、受体占有率模拟、漏服影响），但为popPK/PD模拟结果而非临床终点，且摘要末尾被截断，具体参数估计与不确定性未呈现。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 58,
+"evidence_value_reason_zh": "基于三项3期试验的群体PK分析属于方法学扎实的支持性证据，可解释PK变异与给药方案合理性，但属药代/药效模拟而非疗效或安全性终点比较，不直接改变临床实践。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该分析为elinzanetant既有3期数据的二次建模，提供协变量与漏服剂量的新认识，但未新增临床结局证据；是否构成相对于既有标准的增量证据取决于elinzanetant本身是否已获批及既往PK资料。",
+"key_points": [
+"BMI升高与elinzanetant及M30/34清除率下降相关，年龄升高与M30/34清除率下降相关",
+"未发现种族、肝肾功能或慢性弱CYP3A4抑制剂对PK/PD的相关影响",
+"稳态下NK-1与NK-3受体接近完全抑制，连续漏服1-2次剂量不太可能显著影响疗效"
+],
+"limitations": [
+"仅为群体PK/PD建模与模拟，非临床疗效或安全性终点",
+"摘要被截断，缺少参数估计值、模型评价与不确定性信息",
+"未提供与既往PK模型或临床暴露-反应关系的直接比较"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 62.0,
+"reason": "基于三项3期试验数据的popPK建模，方法学框架合理，但摘要未呈现模型评价、拟合优度或参数精度。"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "协变量关系与受体占有率来自模型模拟，确定性受模型假设与摘要信息不完整限制。"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "可支持给药方案与漏服管理解释，但不直接改变疗效或安全性临床决策。"
+},
+"incremental_value": {
+"score": 50.0,
+"reason": "补充了协变量与漏服剂量的PK/PD认识，属支持性增量而非新临床证据。"
+},
+"applicability": {
+"score": 60.0,
+"reason": "人群为绝经后中重度VMS女性，与elinzanetant目标人群一致，但外推至其他人群需谨慎。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供安全性或获益-风险终点数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:40:31Z"
+}
+},
+"ce0546f6e137": {
+"hash": "43a5a3f5cf9c0db8",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "麦地那龙线虫根除最后阶段生物标本诊断：诊断准确性、部署方案与拴养依从性的影响",
+"summary_zh": "该研究使用乍得麦地那龙线虫根除项目的犬感染数据构建基于个体的模拟模型，评估检测潜伏期或既往感染的诊断工具在不同准确性水平与部署方案（初筛加反射检测）下对干预效果的影响。结果显示在现有主动拴养依从性低的地区，诊断检测配合靶向拴养可产生正向影响，而降低水体感染性（如水处理）带来的犬感染增量下降最大。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "摘要明确给出模拟结论与方向性比较，但为建模研究，未报告具体效应量、置信区间或模型验证细节。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 55,
+"evidence_value_reason_zh": "基于真实项目数据的agent-based模拟可为根除策略提供决策支持，但属模型推演而非现场诊断准确性验证或干预试验，证据强度有限。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "为尚在开发中的诊断工具提供策略模拟，属探索性增量；尚无实际部署的诊断性能或干预效果数据，不能视为已确立的新证据。",
+"key_points": [
+"在拴养依从性低的地区，诊断检测配合靶向拴养可产生正向影响",
+"降低水体感染性（如水处理）带来的犬感染增量下降最大",
+"诊断工具尚在开发中，结果为模拟推演"
+],
+"limitations": [
+"为agent-based模拟，依赖模型假设与输入数据质量",
+"诊断工具尚未实际部署，缺乏现场准确性验证",
+"摘要未报告效应量、敏感性分析或模型校准细节"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "使用真实项目数据的个体模拟模型，设计合理，但摘要未呈现模型校准与敏感性分析。"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "结论依赖模拟假设，缺乏现场验证数据，确定性有限。"
+},
+"clinical_impact": {
+"score": 40.0,
+"reason": "面向公共卫生根除策略而非个体临床决策，影响限于项目层面。"
+},
+"incremental_value": {
+"score": 55.0,
+"reason": "为开发中的诊断工具提供部署策略的探索性增量信息。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "针对乍得犬感染场景，外推至其他流行区需考虑当地依从性与传播条件。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "摘要未提供诊断干预的直接获益-风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:40:31Z"
+}
+},
+"ce1a1aedfdc3": {
+"hash": "34d0769d1abe84f7",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Formycon与Zydus就生物类似药FYB206达成欧洲许可协议",
+"summary_zh": "Formycon与Zydus就帕博利珠单抗生物类似药FYB206达成欧洲许可协议，覆盖法国、德国、意大利、西班牙、瑞士和英国等主要西欧国家；Formycon负责开发与供应，Zydus负责商业化。欧洲监管申报计划于2027年第一季度启动，美国BLA已于2026年10月获FDA受理、目标行动日期为2027年第三季度，加拿大NDS于2026年12月获受理。",
+"clarity_level": "clear",
+"clarity_reason_zh": "新闻稿明确陈述了许可范围、分工与监管申报时间表，信息具体。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "属企业商业许可与监管申报动态，不含任何疗效、安全性或生物类似性比对数据，不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅为许可协议与监管受理状态公告，未提供新的临床或生物类似性研究数据。",
+"key_points": [
+"FYB206为帕博利珠单抗生物类似药，欧洲许可覆盖主要西欧国家",
+"欧洲监管申报计划2027年第一季度启动",
+"美国BLA与加拿大NDS已获受理，尚无审评结论"
+],
+"limitations": [
+"为企业新闻稿，非同行评议研究",
+"无疗效、安全性或生物类似性比对数据",
+"监管受理不等于批准，不能据此推断疗效或可及性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性材料，无方法学可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无临床或生物类似性证据，无法评估确定性。"
+},
+"clinical_impact": {
+"score": 10.0,
+"reason": "仅涉及未来可及性与商业布局，当前无临床实践影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "未新增循证医学证据，仅为监管与商业动态。"
+},
+"applicability": {
+"score": null,
+"reason": "尚无获批适应症与数据，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益-风险数据。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:40:31Z"
+}
+},
+"ce109537df1b": {
+"hash": "00507ac35c5b90f3",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "老黄对医疗AI的判断，让京东健康干出了眉目！",
+"summary_zh": "该微信公众号文章讨论英伟达、DeepMind等对医疗AI的判断，并介绍京东健康医疗大模型京医千询的评测成绩（正高职称考试封闭笔试均分72.3、HealthBench 71.35、MedBench v5 77.8、3D影像准确率82%）及与上海人工智能实验室合作的论文被NeurIPS 2026与AAAI 2027录用。文章主张医疗AI的分水岭是从“答得对”到“办得成”，强调专业性与服务衔接。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "文章为观点性报道，引用企业自报评测分数与会议录用信息，但未提供评测方法、对照或临床验证细节，结论方向明确但证据基础不清。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 15,
+"evidence_value_reason_zh": "属二手评论与企业宣传性报道，评测分数为自报且缺乏同行评议的临床验证，不能作为循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "未提供原始临床研究数据或同行评议的临床结局证据，仅为观点与自报评测信息。",
+"key_points": [
+"文章为观点性报道，介绍医疗AI从问答到服务闭环的转变",
+"引用京东健康自报的京医千询评测分数与会议录用信息",
+"未提供临床验证或对照研究数据"
+],
+"limitations": [
+"微信公众号评论文章，非同行评议研究",
+"评测分数为企业自报，缺乏独立验证与方法学细节",
+"会议录用不等于临床有效性证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性评论文章，无方法学可评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无原始临床数据，无法评估证据确定性。"
+},
+"clinical_impact": {
+"score": 15.0,
+"reason": "未提供临床结局数据，对临床实践无直接证据支持。"
+},
+"incremental_value": {
+"score": 15.0,
+"reason": "仅为行业观点与自报评测，未新增循证医学证据。"
+},
+"applicability": {
+"score": null,
+"reason": "缺乏临床验证数据，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益-风险数据。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:40:31Z"
+}
+},
+"cee4b3920877": {
+"hash": "805478e02cf2f5d0",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "FDA受理Samsung Bioepis的SB27生物类似药BLA申请",
+"summary_zh": "Samsung Bioepis宣布FDA已受理其帕博利珠单抗生物类似药SB27的生物制品许可申请（BLA）。申报资料包含一项555例转移性非鳞NSCLC患者的随机双盲III期试验（NCT06348199），第24周总缓解率与参照药相当；另有一项随机双盲三臂I期试验（NCT06268613）显示药代动力学生物等效。两项试验报告安全性和免疫原性可比。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "监管受理状态与试验设计、样本量、主要终点方向描述较明确，但仅为新闻稿转述，缺少具体数值、置信区间及完整结果，且III期试验尚未结束。",
+"evidence_value_level": "low",
+"evidence_value_score": 40,
+"evidence_value_reason_zh": "属于企业公告/产业资讯，非同行评议原始报告；虽提及III期与I期试验，但无完整数据，无法独立评估方法学质量与结果稳健性。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "生物类似药申报本身不构成新的疗效证据；若III期完整数据发表，可能为帕博利珠单抗生物类似药的等效性提供增量证据，但目前仅有新闻稿层面的方向性描述。",
+"key_points": [
+"FDA受理SB27（帕博利珠单抗生物类似药）BLA，属监管审评动态，非批准结论",
+"III期试验555例转移性非鳞NSCLC，第24周ORR与参照药相当",
+"I期三臂试验显示PK生物等效，安全性与免疫原性可比"
+],
+"limitations": [
+"仅为产业新闻稿，未经同行评议全文验证",
+"缺少具体ORR数值、置信区间、统计方法与安全性事件细节",
+"III期试验预计2027年中结束，当前数据不完整"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "新闻稿仅提及随机双盲多中心设计，未提供随机化、盲法、样本量计算、统计分析方法等细节，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无完整结果数据与置信区间，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 35.0,
+"reason": "生物类似药若获批可能影响可及性与成本，但当前仅为受理阶段，对临床实践尚无直接影响。"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "生物类似药等效性数据属验证性增量证据，但尚未以完整报告形式公开。"
+},
+"applicability": {
+"score": 50.0,
+"reason": "研究人群为转移性非鳞NSCLC及可切除II–IIIA期NSCLC，适用人群明确但结果未完整披露。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "仅笼统称安全性与免疫原性可比，缺少不良事件与免疫原性具体数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:40:38Z"
+}
+},
+"ce416fe38b28": {
+"hash": "5cf355228120e590",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Eisai与Biogen在中国推出Leqembi（仑卡奈单抗）自动注射器",
+"summary_zh": "",
+"clarity_level": "moderate",
+"clarity_reason_zh": "给药方案、剂型切换与监测要求描述较明确，但属商业上市信息，未提供支持皮下剂型的具体疗效与安全性数据。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "为产业资讯/上市公告，非原始研究或系统评价；未呈现皮下剂型的试验数据，不能作为新增循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "该报道描述的是已获批药物的新给药装置与商业化推广，未提供新的对照试验结果；皮下剂型的证据应来自既往已发表的试验，而非本新闻。",
+"key_points": [
+"Leqembi皮下自动注射器在中国上市，起始500mg/周（两次250mg），可居家给药",
+"仍需治疗前及定期脑MRI监测ARIA",
+"2024年6月已以静脉剂型进入中国，现已在54个市场获批"
+],
+"limitations": [
+"仅为商业上市新闻，未引用皮下剂型的疗效/安全性原始数据",
+"未说明适用人群筛选标准（如生物标志物确认、APOE ε4状态）",
+"未提供与静脉剂型比较的完整证据或成本可及性信息"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或数据来源描述，无法评估方法学质量。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "未提供任何试验结果或统计信息，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "给药便利性可能降低治疗负担，但缺乏本报道中的临床结局数据支持实践改变。"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "属已获批药物的剂型/装置推广，不构成新的循证医学证据增量。"
+},
+"applicability": {
+"score": 45.0,
+"reason": "目标人群为MCI或轻度痴呆患者，但未说明生物标志物确认与监测可及性等适用条件。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "报道仅提及需MRI监测ARIA，未提供发生率或风险-获益数据，无法评分。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:40:38Z"
+}
+},
+"ce6bc1f7bfbf": {
+"hash": "7185e46129b7270d",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "Drugs@FDA：YAIRPA（NDA219107）原始申请获批",
+"summary_zh": "openFDA记录显示，APIJECT SYSTEMS CORP的YAIRPA（NDA219107）于2026-12-18获得原始申请批准。该条目仅含批准状态、申请号、日期与申请人，无适应症、剂型或临床数据信息。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有监管批准记录，缺少适应症、给药途径、疗效与安全性信息，无法判断临床意义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "纯监管登记条目，无研究设计、样本或结果数据，不构成可评估的循证证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "批准记录本身不是新增疗效证据；其背后的试验数据未在本条目中呈现。",
+"key_points": [
+"YAIRPA（NDA219107）于2026-12-18获FDA原始申请批准",
+"申请人为APIJECT SYSTEMS CORP",
+"条目无适应症、剂型或临床数据"
+],
+"limitations": [
+"仅有批准元数据，无适应症与临床结果信息",
+"无法评估方法学质量、证据确定性或获益风险",
+"不能据此推断疗效或与其他治疗比较"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或数据来源信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "缺少适应症与临床数据，无法判断对实践的影响。"
+},
+"incremental_value": {
+"score": 10.0,
+"reason": "仅为监管批准登记，不提供新的循证证据。"
+},
+"applicability": {
+"score": null,
+"reason": "未说明适应症与目标人群，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无安全性或有效性数据，无法评估获益风险。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:40:38Z"
 }
 }
 }

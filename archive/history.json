@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T01:31:10Z",
+ "updated_at": "2027-01-01T01:40:13Z",
  "items": {
   "cea217e0ee1d": {
    "title": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
@@ -180,7 +180,7 @@
   },
   "cea2ae9d6bb3": {
    "title": "Population PK Model of Elinzanetant in Postmenopausal Women With Vasomotor Symptoms Based on Data From Phase 3 Studies.",
-   "title_zh": "",
+   "title_zh": "基于3期研究数据的elinzanetant在绝经后血管舒缩症状女性中的群体PK模型",
    "item_type": "research",
    "specialty_id": "obgyn",
    "published_at": "2027-01-01T00:00:00Z",
@@ -190,7 +190,7 @@
    "pmid": "43216011",
    "doi": "10.1002/psp4.70387",
    "url": "https://europepmc.org/article/MED/43216011",
-   "evidence_value_score": 55,
+   "evidence_value_score": 58,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -532,7 +532,7 @@
   },
   "ce0546f6e137": {
    "title": "Diagnostics to detect Dracunculus medinensis analytes in biospecimens in the last mile of disease eradication: The impacts of diagnostic accuracy, deployment protocol and tethering compliance",
-   "title_zh": "",
+   "title_zh": "麦地那龙线虫根除最后阶段生物标本诊断：诊断准确性、部署方案与拴养依从性的影响",
    "item_type": "research",
    "specialty_id": "infectious",
    "published_at": "2026-12-31T14:00:00Z",
@@ -564,7 +564,7 @@
   },
   "ce1a1aedfdc3": {
    "title": "Formycon and Zydus agree European licence for biosimilar FYB206",
-   "title_zh": "",
+   "title_zh": "Formycon与Zydus就生物类似药FYB206达成欧洲许可协议",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-12-31T08:51:48Z",
@@ -574,9 +574,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.pharmaceutical-business-review.com/news/formycon-zydus-europe-fyb206/",
-   "evidence_value_score": 50,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 12,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce9785f35736": {
    "title": "Some 999 calls take almost 18 hours to resolve, analysis finds",
@@ -628,7 +628,7 @@
   },
   "ce109537df1b": {
    "title": "老黄对医疗AI的判断，让京东健康干出了眉目！",
-   "title_zh": "",
+   "title_zh": "老黄对医疗AI的判断，让京东健康干出了眉目！",
    "item_type": "commentary",
    "specialty_id": "oncology",
    "published_at": "2026-12-31T04:26:00Z",
@@ -638,9 +638,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753597&idx=1&sn=99912d6733082df4a813f61ba8433902",
-   "evidence_value_score": 35,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 15,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "no"
   },
   "cef6fe2fbbdc": {
    "title": "胡大一：说说肝病、肾病患者需谨慎服用降脂药",
@@ -900,7 +900,7 @@
   },
   "cee4b3920877": {
    "title": "FDA accepts Samsung Bioepis’ SB27 BLA for review",
-   "title_zh": "",
+   "title_zh": "FDA受理Samsung Bioepis的SB27生物类似药BLA申请",
    "item_type": "drug_news",
    "specialty_id": "oncology",
    "published_at": "2026-12-30T09:02:16Z",
@@ -910,7 +910,7 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.pharmaceutical-business-review.com/news/fda-samsung-bioepis-sb27-bla/",
-   "evidence_value_score": 50,
+   "evidence_value_score": 40,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
@@ -1508,7 +1508,7 @@
   },
   "ce416fe38b28": {
    "title": "Eisai and Biogen roll out Leqembi in China",
-   "title_zh": "",
+   "title_zh": "Eisai与Biogen在中国推出Leqembi（仑卡奈单抗）自动注射器",
    "item_type": "drug_news",
    "specialty_id": "neurology",
    "published_at": "2026-12-29T07:38:17Z",
@@ -1518,9 +1518,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.pharmaceutical-business-review.com/news/eisai-biogen-leqembi-china/",
-   "evidence_value_score": 50,
+   "evidence_value_score": 30,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "ceb9e9372ba8": {
    "title": "上海市市场监管系统最美服务窗口 | 上海市医疗器械化妆品审评核查中心化妆品审评核查部团队：做好营商“店小二”，当好美妆“沪航者”",
@@ -11092,7 +11092,7 @@
   },
   "ce6bc1f7bfbf": {
    "title": "Drugs@FDA · YAIRPA · NDA219107",
-   "title_zh": "",
+   "title_zh": "Drugs@FDA：YAIRPA（NDA219107）原始申请获批",
    "item_type": "drug_news",
    "specialty_id": "general",
    "published_at": "2026-12-18T00:00:00Z",
@@ -11102,9 +11102,9 @@
    "pmid": null,
    "doi": null,
    "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=219107",
-   "evidence_value_score": 20,
-   "clarity_level": "unclear",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "no"
   },
   "ce691de786b5": {
    "title": "ESMO AI & Digital Oncology 2026",
