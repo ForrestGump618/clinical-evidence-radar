@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T00:20:33Z",
+ "updated_at": "2027-01-01T01:10:12Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,7 +14,7 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T00:20:33Z",
+   "generated_at": "2027-01-01T01:10:12Z",
    "overview": "2026-12-28 至 2027-01-03，本周累计收录 366 条；从当前候选池保留的 366 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
     "new_items": 366,
@@ -7502,9 +7502,9 @@
    },
    {
     "id": "ce2c07aadfb4",
-    "title": "A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.",
+    "title": "抗精神病药相关治疗中出现失眠的贝叶斯网络荟萃分析：按疾病分期与治疗持续时间分层",
     "original_title": "A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "该贝叶斯网络荟萃分析纳入65项RCT（25 640例精神分裂症患者），比较不同抗精神病药相较安慰剂发生治疗中出现失眠的比值比。ziprasidone的失眠OR最高（1.70，95%CrI 1.34–2.18），clozapine最低（0.23，0.06–0.67）；在慢性稳定期患者中，aripiprazole、haloperidol、risperidone、ziprasidone的失眠OR均高于olanzapine，而急性加重或住院患者中未见明确差异。",
     "url": "https://europepmc.org/article/MED/43253005",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2c07aadfb4",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2c07aadfb4.html",
@@ -7513,15 +7513,15 @@
     "published_at": "2027-01-01T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 65.5,
+    "score_label": "中等证据价值",
     "tags": []
    },
    {
     "id": "ce217bf40617",
-    "title": "Erectile and Urinary Function in Men After Robotic Versus Laparoscopic Total Mesorectal Excision for Rectal Cancer: A Systematic Review and Meta-Analysis.",
+    "title": "直肠癌机器人对比腹腔镜全直肠系膜切除术后男性勃起与排尿功能：系统评价与荟萃分析",
     "original_title": "Erectile and Urinary Function in Men After Robotic Versus Laparoscopic Total Mesorectal Excision for Rectal Cancer: A Systematic Review and Meta-Analysis.",
-    "summary": "已收录一篇系统综述与荟萃分析，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "纳入20项研究（5项RCT，5863例）的PRISMA 2020系统评价，比较机器人与腹腔镜TME后男性IIEF-5与IPSS。机器人组术后3、6、12个月IIEF-5更高（3个月MD 1.91；RCT约3分），3、6、12个月IPSS约低1分且所有区间均在MCID（3分）以内；GRADE判定勃起功能3个月为中等确定性、12个月为几乎没有重要差异（中等）、排尿症状为低确定性。",
     "url": "https://europepmc.org/article/MED/43251631",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce217bf40617",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce217bf40617.html",
@@ -7530,15 +7530,15 @@
     "published_at": "2027-01-01T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 82.5,
+    "score_label": "高证据价值",
     "tags": []
    },
    {
     "id": "ce179e58b416",
-    "title": "Exposure-Efficacy Analyses of Talazoparib in Combination With Enzalutamide in Patients With Metastatic Castration-Resistant Prostate Cancer.",
+    "title": "talazoparib联合enzalutamide治疗转移性去势抵抗性前列腺癌的暴露-疗效分析",
     "original_title": "Exposure-Efficacy Analyses of Talazoparib in Combination With Enzalutamide in Patients With Metastatic Castration-Resistant Prostate Cancer.",
-    "summary": "已收录一篇Ⅲ 期临床研究，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "基于3期TALAPRO-2试验第2部分的药物计量学二次分析，采用时变平均血药浓度（Cavg,t）的Cox模型，发现talazoparib暴露量越高与OS和rPFS越长显著相关，且与HRR缺陷状态无关。在enzalutamide联合安慰剂组中HRR缺陷状态与OS/rPFS相关，但该预后关联在联合talazoparib组未观察到。",
     "url": "https://europepmc.org/article/MED/43251809",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce179e58b416",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce179e58b416.html",
@@ -7547,15 +7547,15 @@
     "published_at": "2027-01-01T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 43.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {
     "id": "cea217e0ee1d",
-    "title": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
+    "title": "[通讯] 如何解读ADVANCE OUTCOMES中的临床恶化",
     "original_title": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
-    "summary": "已收录一篇期刊研究，AI 正在整理研究设计、主要发现与证据边界。",
+    "summary": "针对ADVANCE OUTCOMES（ralinepag，HR 0.45）的通讯：首事件64/350对121/337的57例差异中，死亡与PAH相关住院在两组各约30例，差异几乎全部来自吸入/肠外前列环素启动、疾病进展和长期疗效不满意等较软终点。作者提醒复合终点的显著降低不等同于严重结局的同等下降。",
     "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02000-3/fulltext?rss=yes",
     "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cea217e0ee1d",
     "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cea217e0ee1d.html",
@@ -7564,8 +7564,8 @@
     "published_at": "2027-01-02T00:00:00Z",
     "group": "研究证据",
     "type": "research",
-    "score": 57.0,
-    "score_label": "中等证据价值 · 规则预评",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    },
    {

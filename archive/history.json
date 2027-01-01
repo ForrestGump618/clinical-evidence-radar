@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T00:20:33Z",
+ "updated_at": "2027-01-01T01:10:12Z",
  "items": {
   "cea217e0ee1d": {
    "title": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
-   "title_zh": "",
+   "title_zh": "[通讯] 如何解读ADVANCE OUTCOMES中的临床恶化",
    "item_type": "research",
    "specialty_id": "respiratory",
    "published_at": "2027-01-02T00:00:00Z",
@@ -14,9 +14,9 @@
    "pmid": null,
    "doi": "10.1016/s0140-6736(26)02000-3",
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02000-3/fulltext?rss=yes",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "evidence_value_score": 30,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
   },
   "ce0e3fcb359a": {
    "title": "[Editorial] Cybersecurity: a dimension of patient safety",
@@ -356,7 +356,7 @@
   },
   "ce2c07aadfb4": {
    "title": "A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.",
-   "title_zh": "",
+   "title_zh": "抗精神病药相关治疗中出现失眠的贝叶斯网络荟萃分析：按疾病分期与治疗持续时间分层",
    "item_type": "research",
    "specialty_id": "psychiatry",
    "published_at": "2027-01-01T00:00:00Z",
@@ -366,13 +366,13 @@
    "pmid": "43253005",
    "doi": "10.1002/pds.70579",
    "url": "https://europepmc.org/article/MED/43253005",
-   "evidence_value_score": 55,
+   "evidence_value_score": 62,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "yes"
   },
   "ce217bf40617": {
    "title": "Erectile and Urinary Function in Men After Robotic Versus Laparoscopic Total Mesorectal Excision for Rectal Cancer: A Systematic Review and Meta-Analysis.",
-   "title_zh": "",
+   "title_zh": "直肠癌机器人对比腹腔镜全直肠系膜切除术后男性勃起与排尿功能：系统评价与荟萃分析",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2027-01-01T00:00:00Z",
@@ -382,13 +382,13 @@
    "pmid": "43251631",
    "doi": "10.1111/codi.70732",
    "url": "https://europepmc.org/article/MED/43251631",
-   "evidence_value_score": 55,
-   "clarity_level": "moderate",
+   "evidence_value_score": 74,
+   "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
   "ce179e58b416": {
    "title": "Exposure-Efficacy Analyses of Talazoparib in Combination With Enzalutamide in Patients With Metastatic Castration-Resistant Prostate Cancer.",
-   "title_zh": "",
+   "title_zh": "talazoparib联合enzalutamide治疗转移性去势抵抗性前列腺癌的暴露-疗效分析",
    "item_type": "research",
    "specialty_id": "oncology",
    "published_at": "2027-01-01T00:00:00Z",
@@ -398,9 +398,9 @@
    "pmid": "43251809",
    "doi": "10.1002/psp4.70394",
    "url": "https://europepmc.org/article/MED/43251809",
-   "evidence_value_score": 55,
+   "evidence_value_score": 48,
    "clarity_level": "moderate",
-   "adds_new_evidence": "uncertain"
+   "adds_new_evidence": "no"
   },
   "cedc7484a220": {
    "title": "SOHO holds webinar on antibody-drug conjugate therapies for multiple myeloma",

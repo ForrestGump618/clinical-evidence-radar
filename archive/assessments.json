@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2026-12-31T14:20:31Z",
+"updated_at": "2027-01-01T01:14:24Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -65695,6 +65695,226 @@
 "assessment_version": 2,
 "model": "deepseek-flash",
 "assessed_at": "2026-12-31T14:20:31Z"
+}
+},
+"ce2c07aadfb4": {
+"hash": "59e9effa43779bfb",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "抗精神病药相关治疗中出现失眠的贝叶斯网络荟萃分析：按疾病分期与治疗持续时间分层",
+"summary_zh": "该贝叶斯网络荟萃分析纳入65项RCT（25 640例精神分裂症患者），比较不同抗精神病药相较安慰剂发生治疗中出现失眠的比值比。ziprasidone的失眠OR最高（1.70，95%CrI 1.34–2.18），clozapine最低（0.23，0.06–0.67）；在慢性稳定期患者中，aripiprazole、haloperidol、risperidone、ziprasidone的失眠OR均高于olanzapine，而急性加重或住院患者中未见明确差异。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "各药物间失眠风险排序及各阶段比较的方向有明确估计值与可信区间，但摘要被截断（结论句未完整结束），也未报告异质性、一致性检验、偏倚风险评估或GRADE分级，clozapine的CrI较宽。",
+"evidence_value_level": "moderate",
+"evidence_value_score": 62,
+"evidence_value_reason_zh": "大样本（65项RCT、2.5万例）网络荟萃分析，方法学遵循PRISMA-NMA并PROSPERO注册，按疾病分期与疗程分层是增量信息；但仅为单个安全性终点（失眠），摘要无偏倚风险与证据确定性评估，无法判断是否改变指南。",
+"adds_new_evidence": "yes",
+"new_evidence_reason_zh": "将RCT安全性数据按精神分裂症分期/治疗时长进行分层合成，填补了抗精神病药相关失眠证据空白，较既往不分层的整体比较属新增证据。",
+"key_points": [
+"65项RCT、25 640例患者的贝叶斯NMA，按疾病分期与治疗时长分层",
+"ziprasidone失眠OR最高（1.70 vs 安慰剂），clozapine最低（0.23）",
+"慢性稳定期患者中多种药物失眠风险高于olanzapine；急性加重/住院患者未见明确差异"
+],
+"limitations": [
+"摘要被截断，结论句不完整，缺少异质性、一致性及小样本效应评估",
+"未报告纳入研究偏倚风险评估与GRADE证据确定性分级",
+"仅评价失眠这一主观安全性终点，未涵盖整体获益-风险（如体重、代谢、疗效）"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 65.0,
+"reason": "PRISMA-NMA和PROSPERO注册；但未见偏倚风险、网络一致性及异质性报告"
+},
+"certainty_of_evidence": {
+"score": 55.0,
+"reason": "多数估计CrI较窄但clozapine区间宽，且缺GRADE分级与稳健性检验，确定性判断受限"
+},
+"clinical_impact": {
+"score": 60.0,
+"reason": "可提示慢性稳定期患者选药时的失眠风险差异，但属单一症状性终点"
+},
+"incremental_value": {
+"score": 60.0,
+"reason": "按疾病分期与治疗时长做分层合成，比既往整体安全性比较提供更多信息"
+},
+"applicability": {
+"score": 60.0,
+"reason": "纳入RCT人群为精神分裂症患者，普适性较好；但摘要截断影响人群细节判断"
+},
+"benefit_risk": {
+"score": 50.0,
+"reason": "仅呈现失眠风险，未综合疗效、代谢与锥体外系等关键风险，无法据此直接权衡获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:14:24Z"
+}
+},
+"ce217bf40617": {
+"hash": "4c7a580365114e7a",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "直肠癌机器人对比腹腔镜全直肠系膜切除术后男性勃起与排尿功能：系统评价与荟萃分析",
+"summary_zh": "纳入20项研究（5项RCT，5863例）的PRISMA 2020系统评价，比较机器人与腹腔镜TME后男性IIEF-5与IPSS。机器人组术后3、6、12个月IIEF-5更高（3个月MD 1.91；RCT约3分），3、6、12个月IPSS约低1分且所有区间均在MCID（3分）以内；GRADE判定勃起功能3个月为中等确定性、12个月为几乎没有重要差异（中等）、排尿症状为低确定性。",
+"clarity_level": "clear",
+"clarity_reason_zh": "作者对主要比较给出了点估计、95%CI、GRADE确定性分级并以MCID解释临床意义（2分 vs 4分阈值），结论明确且设有边界说明。",
+"evidence_value_level": "high",
+"evidence_value_score": 74,
+"evidence_value_reason_zh": "方法学严谨（PRISMA 2020、PROSPERO注册、RoB 2/ROBINS-I、改良Hartung-Knapp区间、按MCID解释GRADE），为外科功能结局提供了可分级证据；但所有研究偏倚风险高或严重（多数为未盲法自报），且提升幅度接近而非远超MCID，尚不足以改变标准术式推荐。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "该领域已有同类荟萃分析，本评估通过MCID锚定与GRADE分级提高了证据可解释性，但属对既有证据的加强而非全新方向；5项RCT的加入使稳定性提升。",
+"key_points": [
+"20项研究、5863例，13项纳入合并分析（5项RCT）",
+"机器人TME后3个月IIEF-5高约1.9–3分，12个月差异缩小至约1分",
+"IPSS差异约1分，全部区间未超MCID；GRADE：勃起功能中等、排尿症状低确定性"
+],
+"limitations": [
+"多数研究为未盲法患者自报结局，整体偏倚风险高或严重",
+"排尿症状差异全部落在MCID内，临床意义有限，且部分区间跨0",
+"未报告肿瘤学结局（切缘、淋巴结、生存），无法评估术式整体获益-风险"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 78.0,
+"reason": "PROSPERO注册、PRISMA 2020检索、RoB 2/ROBINS-I与GRADE、改良HK随机效应区间、MCID锚定"
+},
+"certainty_of_evidence": {
+"score": 70.0,
+"reason": "作者已明确GRADE分级（勃起功能中等/排尿症状低），但偏倚风险高限制确定性"
+},
+"clinical_impact": {
+"score": 68.0,
+"reason": "可在术前咨询中提示机器人短期勃起功能获益，但幅度接近MCID且12个月无重要差异"
+},
+"incremental_value": {
+"score": 66.0,
+"reason": "以MCID和GRADE重新量化已知术式差异，属证据加强而非全新证据"
+},
+"applicability": {
+"score": 70.0,
+"reason": "男性直肠癌TME人群直接适用，RCT与观察性研究兼备，外推性较好"
+},
+"benefit_risk": {
+"score": 55.0,
+"reason": "仅评估功能终点，缺乏肿瘤学结局与费用/机器人可及性信息，获益-风险不完整"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:14:24Z"
+}
+},
+"ce179e58b416": {
+"hash": "efdfa76ecf671c03",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "talazoparib联合enzalutamide治疗转移性去势抵抗性前列腺癌的暴露-疗效分析",
+"summary_zh": "基于3期TALAPRO-2试验第2部分的药物计量学二次分析，采用时变平均血药浓度（Cavg,t）的Cox模型，发现talazoparib暴露量越高与OS和rPFS越长显著相关，且与HRR缺陷状态无关。在enzalutamide联合安慰剂组中HRR缺陷状态与OS/rPFS相关，但该预后关联在联合talazoparib组未观察到。",
+"clarity_level": "moderate",
+"clarity_reason_zh": "暴露-疗效正相关的方向清楚，但摘要未报告效应量（HR及区间）、剂量调整等协变量细节，且HRR分层的阴性结果源自探索性KM与单变量Cox，明确属探索性。",
+"evidence_value_level": "low",
+"evidence_value_score": 48,
+"evidence_value_reason_zh": "为3期RCT内的二次暴露-反应分析，可支持剂量优化与暴露量假设生成，但不是新的随机比较证据；属探索性，事件量与调整方法细节不全，不足以改变给药方案或指南。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "主要疗效结论已由TALAPRO-2主分析确定，本分析提供的是机制性/剂量-暴露的补充证据，而非新增随机对照疗效证据。",
+"key_points": [
+"基于TALAPRO-2第2部分的时变暴露-疗效Cox分析",
+"talazoparib暴露较高与更长OS和rPFS相关，似不受HRR缺陷状态影响",
+"HRR缺陷状态在对照组具预后意义，但在联合治疗组未显示该关联（探索性）"
+],
+"limitations": [
+"二次/事后分析，摘要未给出效应量、样本量与模型调整协变量",
+"暴露随剂量调整时变，存在剂量-反应与预后因果方向难以区分的风险",
+"阴性HRR结果来自探索性分析与小样本亚组，不能作为无差异证据"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 55.0,
+"reason": "使用时变Cavg,t的Cox模型处理剂量调整，但为随机试验内二次分析，摘要未提供模型细节与事件数"
+},
+"certainty_of_evidence": {
+"score": 45.0,
+"reason": "暴露-反应属观察性关联，存在残余混杂与时间相关偏倚，未提供置信区间"
+},
+"clinical_impact": {
+"score": 45.0,
+"reason": "可支持剂量/暴露优化研究，但当前不构成改变给药的直接依据"
+},
+"incremental_value": {
+"score": 40.0,
+"reason": "属既有3期试验的机制补充分析，未改变比较性证据格局"
+},
+"applicability": {
+"score": 50.0,
+"reason": "mCRPC人群与HRR分层相关，但不同剂量调整临床场景外推受限"
+},
+"benefit_risk": {
+"score": 35.0,
+"reason": "仅评价疗效终点，摘要未涉及贫血、血小板减少等talazoparib关键毒性，风险面缺失"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:14:24Z"
+}
+},
+"cea217e0ee1d": {
+"hash": "ad9c58c1d48daa8c",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "[通讯] 如何解读ADVANCE OUTCOMES中的临床恶化",
+"summary_zh": "针对ADVANCE OUTCOMES（ralinepag，HR 0.45）的通讯：首事件64/350对121/337的57例差异中，死亡与PAH相关住院在两组各约30例，差异几乎全部来自吸入/肠外前列环素启动、疾病进展和长期疗效不满意等较软终点。作者提醒复合终点的显著降低不等同于严重结局的同等下降。",
+"clarity_level": "clear",
+"clarity_reason_zh": "论证基于原始试验公开的事件计数，指出终点各组成部分构成差异，逻辑与结论表述明确。",
+"evidence_value_level": "low",
+"evidence_value_score": 30,
+"evidence_value_reason_zh": "属致编辑通讯，不是新研究也不提供新数据系统评价；其价值在于对复合终点与临床重要性分层的判读提示，属于方法学评论性线索，不足以改变指南。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "仅对已发表试验事件计数进行再解读，未提供新患者数据或新试验证据。",
+"key_points": [
+"ralinepag组首事件减少57例，但死亡与PAH相关住院在两组均约30例",
+"组间差异主要来自前列腺素启动、疾病进展及疗效不满意等易受临床判断影响的成分",
+"提示复合终点的显著HR不等同于严重结局同幅度下降"
+],
+"limitations": [
+"仅为通讯评论，未做系统评价或统计再分析（如亚分布分析）",
+".事件分类的细微裁定标准未在本文详细展开",
+"不提供对ralinepag疗效的整体结论，不能单独用于处方决策"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": 35.0,
+"reason": "基于公开事件计数的论证性评论，非预设方案的系统评价或正式统计再分析"
+},
+"certainty_of_evidence": {
+"score": 40.0,
+"reason": "引用事件计数是可靠的，但对其临床重要性排序属评判性观点"
+},
+"clinical_impact": {
+"score": 30.0,
+"reason": "可影响读者对复合终点的解读方式，不直接改变治疗决策"
+},
+"incremental_value": {
+"score": 20.0,
+"reason": "无新增数据，仅提供对已发表结果的再解读"
+},
+"applicability": {
+"score": 45.0,
+"reason": "针对肺动脉高压试验的复合终点，可推广至相似终点设计的试验解读"
+},
+"benefit_risk": {
+"score": 30.0,
+"reason": "明确指出严重结局获益不明确，但未系统量化获益-风险"
+}
+},
+"assessment_version": 2,
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T01:14:24Z"
 }
 }
 }
