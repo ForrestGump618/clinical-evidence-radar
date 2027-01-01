@@ -1,5 +1,5 @@
 {
-"updated_at": "2027-01-01T10:10:28Z",
+"updated_at": "2027-01-01T10:20:16Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -11,11 +11,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 92,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 419,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 18,
 "retained": 93,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -27,11 +27,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 157,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 254,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 10,
 "retained": 60,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -43,11 +43,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2362,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 2792,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 18,
 "retained": 40,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -59,11 +59,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2840,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 3016,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 18,
 "retained": 36,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "ctis_trials",
@@ -75,11 +75,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 976,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 1929,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 10,
 "retained": 15,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "ctgov_china",
@@ -91,11 +91,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 110,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 203,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 10,
 "retained": 48,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -107,11 +107,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 2311,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 2922,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 10,
 "retained": 19,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "asco_post_conferences",
@@ -123,11 +123,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 53,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 369,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 24,
 "retained": 29,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "pharma_news",
@@ -139,11 +139,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 1242,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 432,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 24,
 "retained": 372,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "drug_regulators",
@@ -155,11 +155,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 170,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 284,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 8,
 "retained": 10,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "tech_blogs",
@@ -169,13 +169,13 @@
 "method": "公开 RSS/Atom：Google DeepMind、Google Research、Microsoft Research、Hugging Face、NVIDIA、AWS ML、GitHub AI、BAIR、Simon Willison、Latent Space、MIT Technology Review（Biotech/AI）；按临床、药物、患者、医学等关键词筛选",
 "status": "ok",
 "fallback": "",
-"fetched": 12,
+"fetched": 10,
 "error": "",
-"duration_ms": 1227,
-"last_attempt_at": "2027-01-01T10:10:28Z",
-"count": 12,
+"duration_ms": 2564,
+"last_attempt_at": "2027-01-01T10:20:16Z",
+"count": 10,
 "retained": 17,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "wechat_clinical",
@@ -187,11 +187,11 @@
 "fallback": "",
 "fetched": 11,
 "error": "",
-"duration_ms": 397,
-"last_attempt_at": "2027-01-01T10:10:28Z",
+"duration_ms": 499,
+"last_attempt_at": "2027-01-01T10:20:16Z",
 "count": 11,
 "retained": 30,
-"last_success_at": "2027-01-01T10:10:28Z"
+"last_success_at": "2027-01-01T10:20:16Z"
 },
 {
 "id": "epmc_rct",
