@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T19:40:14Z",
+ "updated_at": "2027-01-01T20:10:17Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T19:40:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 374 条；从当前候选池保留的 374 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2027-01-01T20:10:17Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 375 条；从当前候选池保留的 375 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 374,
-    "total_items": 1452,
+    "new_items": 375,
+    "total_items": 1453,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1137,6 +1137,7 @@
    "ce59566a7aa0",
    "ce5c6d8ae5a3",
    "ce5d025ed971",
+   "ce5d3a65fa48",
    "ce5d44b66173",
    "ce5ddc694c9d",
    "ce6001a801fb",
@@ -7727,6 +7728,23 @@
     "type": "research",
     "score": 30.5,
     "score_label": "有限证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce5d3a65fa48",
+    "title": "RxWellness Spine & Health 收购 Olympia Chiropractic & Physical Therapy 并新增四家芝加哥诊所，启动全国扩张",
+    "original_title": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+    "summary": "这是一则企业新闻稿，报道 RxWellness Spine & Health 通过收购 Olympia Chiropractic & Physical Therapy 新增四家芝加哥诊所，作为其全国扩张的第一步。内容为商业并购与机构扩张信息，未涉及任何临床研究设计、患者样本或疗效/安全性结果。",
+    "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce5d3a65fa48",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce5d3a65fa48.html",
+    "source_name": "PR Newswire · Health",
+    "venue": "PR Newswire · Health",
+    "published_at": "2027-01-01T20:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "drug_news",
+    "score": 0.0,
+    "score_label": "信息不足",
     "tags": []
    }
   ]

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-01T19:40:14Z",
+ "updated_at": "2027-01-01T20:10:17Z",
  "items": {
   "cea217e0ee1d": {
    "title": "[Correspondence] Interpreting clinical worsening in ADVANCE OUTCOMES",
@@ -32,6 +32,22 @@
    "url": "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)02639-5/fulltext?rss=yes",
    "evidence_value_score": 28,
    "clarity_level": "moderate",
+   "adds_new_evidence": "no"
+  },
+  "ce5d3a65fa48": {
+   "title": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+   "title_zh": "RxWellness Spine & Health 收购 Olympia Chiropractic & Physical Therapy 并新增四家芝加哥诊所，启动全国扩张",
+   "item_type": "drug_news",
+   "specialty_id": "orthopedics",
+   "published_at": "2027-01-01T20:00:00Z",
+   "first_seen_at": "2027-01-01T20:10:17Z",
+   "organization": "PR Newswire Health",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
+   "evidence_value_score": 5,
+   "clarity_level": "unclear",
    "adds_new_evidence": "no"
   },
   "cef2ffb24f87": {

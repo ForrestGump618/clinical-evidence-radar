@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-01T09:50:29Z",
+"updated_at": "2027-01-01T20:10:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -68263,6 +68263,62 @@
 "provider": "deepseek",
 "model": "deepseek-flash",
 "assessed_at": "2027-01-01T09:50:29Z"
+}
+},
+"ce5d3a65fa48": {
+"hash": "ca80f95356291f7b",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "RxWellness Spine & Health 收购 Olympia Chiropractic & Physical Therapy 并新增四家芝加哥诊所，启动全国扩张",
+"summary_zh": "这是一则企业新闻稿，报道 RxWellness Spine & Health 通过收购 Olympia Chiropractic & Physical Therapy 新增四家芝加哥诊所，作为其全国扩张的第一步。内容为商业并购与机构扩张信息，未涉及任何临床研究设计、患者样本或疗效/安全性结果。",
+"clarity_level": "unclear",
+"clarity_reason_zh": "新闻稿仅陈述并购与扩张事实，未提供任何临床结局、研究问题或推荐意见，无法判断其对临床实践的含义。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 5,
+"evidence_value_reason_zh": "属产业/商业资讯，无研究设计、样本量、对照或结局数据，不构成循证医学证据。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "并购与诊所扩张信息不涉及任何治疗比较或临床结局，相对于既有标准治疗证据无新增。",
+"key_points": [
+"RxWellness 收购 Olympia Chiropractic & Physical Therapy，新增四家芝加哥诊所",
+"定位为全国扩张的起点",
+"全文无临床研究或疗效/安全性数据"
+],
+"limitations": [
+"仅为 PR Newswire 企业新闻稿，属二手线索",
+"无研究设计、样本、对照或结局信息",
+"不能据此推断服务效果、疗效或安全性"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无研究设计或方法学信息，无法评估。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无任何临床数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "未涉及临床结局或实践推荐，无法评估临床影响。"
+},
+"incremental_value": {
+"score": 0.0,
+"reason": "商业并购信息不构成相对于既往证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未描述目标人群或适用条件，无法判断适用性。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无疗效或安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-01T20:10:29Z"
 }
 }
 }
