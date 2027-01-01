@@ -1,5 +1,5 @@
 {
-"updated_at": "2027-01-01T23:30:14Z",
+"updated_at": "2027-01-01T23:40:11Z",
 "sources": [
 {
 "id": "ctgov_results",
@@ -11,11 +11,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 279,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 150,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 18,
 "retained": 93,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "ctgov_ongoing",
@@ -27,11 +27,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 327,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 223,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 10,
 "retained": 60,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "pubmed_guidelines",
@@ -43,11 +43,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2689,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 2435,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 18,
 "retained": 40,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "pubmed_authoritative_guidelines",
@@ -59,11 +59,11 @@
 "fallback": "",
 "fetched": 18,
 "error": "",
-"duration_ms": 2787,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 2556,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 18,
 "retained": 36,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "ctis_trials",
@@ -75,11 +75,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 1749,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 1159,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 10,
 "retained": 15,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "ctgov_china",
@@ -91,11 +91,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 309,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 181,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 10,
 "retained": 48,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "pubmed_china_guidelines",
@@ -107,11 +107,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 2579,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 2796,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 10,
 "retained": 19,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "asco_post_conferences",
@@ -123,11 +123,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 283,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 71,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 24,
 "retained": 29,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "pharma_news",
@@ -139,11 +139,11 @@
 "fallback": "",
 "fetched": 24,
 "error": "",
-"duration_ms": 472,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 488,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 24,
 "retained": 373,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "drug_regulators",
@@ -155,11 +155,11 @@
 "fallback": "",
 "fetched": 8,
 "error": "",
-"duration_ms": 196,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 255,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 8,
 "retained": 10,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "tech_blogs",
@@ -171,11 +171,11 @@
 "fallback": "",
 "fetched": 10,
 "error": "",
-"duration_ms": 3469,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 1161,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 10,
 "retained": 17,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "wechat_clinical",
@@ -187,11 +187,11 @@
 "fallback": "",
 "fetched": 11,
 "error": "",
-"duration_ms": 629,
-"last_attempt_at": "2027-01-01T23:30:14Z",
+"duration_ms": 608,
+"last_attempt_at": "2027-01-01T23:40:11Z",
 "count": 11,
 "retained": 30,
-"last_success_at": "2027-01-01T23:30:14Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "epmc_rct",
@@ -200,17 +200,14 @@
 "homepage": "https://europepmc.org/",
 "method": "近 120 天 MED 记录中有摘要的随机对照试验，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T20:48:32Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 8,
+"error": "",
+"duration_ms": 912,
+"last_attempt_at": "2027-01-01T23:40:11Z",
+"count": 8,
 "retained": 32,
-"last_success_at": "2027-01-01T20:48:32Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "epmc_phase3",
@@ -219,17 +216,14 @@
 "homepage": "https://europepmc.org/",
 "method": "近 120 天 MED 记录中有摘要的Ⅲ 期临床研究，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T20:48:32Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 8,
+"error": "",
+"duration_ms": 780,
+"last_attempt_at": "2027-01-01T23:40:11Z",
+"count": 8,
 "retained": 18,
-"last_success_at": "2027-01-01T20:48:32Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "epmc_review",
@@ -238,17 +232,14 @@
 "homepage": "https://europepmc.org/",
 "method": "近 120 天 MED 记录中有摘要的系统综述与荟萃分析，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T20:48:32Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 8,
+"error": "",
+"duration_ms": 986,
+"last_attempt_at": "2027-01-01T23:40:11Z",
+"count": 8,
 "retained": 27,
-"last_success_at": "2027-01-01T20:48:32Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "epmc_cochrane",
@@ -257,17 +248,14 @@
 "homepage": "https://europepmc.org/",
 "method": "近 120 天 MED 记录中有摘要的Cochrane 综述，每次最多 8 条",
 "status": "ok",
-"fetched": 0,
-"error": "",
-"duration_ms": 0,
-"skipped": true,
-"last_attempt_at": "2027-01-01T20:48:32Z",
-"consecutive_failures": 0,
-"quarantine_until": "",
 "fallback": "",
-"count": 0,
+"fetched": 8,
+"error": "",
+"duration_ms": 714,
+"last_attempt_at": "2027-01-01T23:40:11Z",
+"count": 8,
 "retained": 8,
-"last_success_at": "2027-01-01T20:48:32Z"
+"last_success_at": "2027-01-01T23:40:11Z"
 },
 {
 "id": "ema_opinion",
