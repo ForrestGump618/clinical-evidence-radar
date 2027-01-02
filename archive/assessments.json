@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-02T17:40:27Z",
+"updated_at": "2027-01-02T18:10:29Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -69075,6 +69075,62 @@
 "provider": "deepseek",
 "model": "deepseek-flash",
 "assessed_at": "2027-01-02T16:50:24Z"
+}
+},
+"ce015055433a": {
+"hash": "53325d614c15acf9",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "NSCLC患者中通过全面基因组分析检测到的异质性ALK耐药突变的谱系及临床影响",
+"summary_zh": "该条目为npj Precision Oncology在线发表的研究记录，仅提供标题与DOI，未提供摘要或结果数据。标题提示研究关注NSCLC患者中ALK耐药突变的异质性谱系及其临床影响，但具体设计、样本量、检测方法与结局均不可见。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有标题与期刊/DOI信息，无摘要、无结果、无结论，无法判断研究问题与推荐明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "缺少摘要与任何结果数据，无法评估研究设计、样本量、偏倚控制与效应估计，证据价值无法判定。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "标题提示可能涉及ALK耐药突变谱系的增量信息，但无可见数据，无法确认是否相对既往证据新增循证证据。",
+"key_points": [
+"研究主题为NSCLC中ALK耐药突变的异质性与临床影响",
+"发表于npj Precision Oncology（Nature Portfolio），在线日期2026-12-30",
+"输入仅含标题与DOI，无摘要与结果"
+],
+"limitations": [
+"无摘要，无法评估研究设计、样本量与统计方法",
+"无结果数据，不能形成任何疗效或预后结论",
+"仅凭标题不能推断检测平台、突变谱系或临床结局"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要，研究设计、样本来源、检测方法与偏倚控制均未知"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果与效应估计，证据确定性无法判断"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无临床结局数据，无法评估对实践的影响"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法与既往ALK耐药突变证据比较，增量未知"
+},
+"applicability": {
+"score": null,
+"reason": "适用人群、检测可及性与场景均未描述"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性信息，获益风险无法评估"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-02T18:10:29Z"
 }
 }
 }

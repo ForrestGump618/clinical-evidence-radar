@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T17:40:15Z",
+ "updated_at": "2027-01-02T18:10:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T17:40:15Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 388 条；从当前候选池保留的 388 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T18:10:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 389 条；从当前候选池保留的 389 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 388,
-    "total_items": 1466,
+    "new_items": 389,
+    "total_items": 1467,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -996,6 +996,7 @@
   "week_id": "2026-W53",
   "seen_ids": [
    "ce007cd2cdab",
+   "ce015055433a",
    "ce01e1a38ad7",
    "ce0204250f4d",
    "ce02a92ab7e0",
@@ -7978,6 +7979,23 @@
     "group": "新药、监管与解读",
     "type": "commentary",
     "score": 0.0,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce015055433a",
+    "title": "NSCLC患者中通过全面基因组分析检测到的异质性ALK耐药突变的谱系及临床影响",
+    "original_title": "Landscape and clinical impact of heterogeneous ALK resistance mutations detected by comprehensive genomic profiling in patients with NSCLC",
+    "summary": "该条目为npj Precision Oncology在线发表的研究记录，仅提供标题与DOI，未提供摘要或结果数据。标题提示研究关注NSCLC患者中ALK耐药突变的异质性谱系及其临床影响，但具体设计、样本量、检测方法与结局均不可见。",
+    "url": "https://www.nature.com/articles/s41698-026-01760-z",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce015055433a",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce015055433a.html",
+    "source_name": "npj Precision Oncology · Nature Portfolio",
+    "venue": "npj Precision Oncology · Nature Portfolio",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 1.5,
     "score_label": "信息不足",
     "tags": []
    }
