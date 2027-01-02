@@ -59,6 +59,32 @@ def check(browser, url):
     page.evaluate("location.hash = '#/'")
     expect(page.locator(".echo-wave").first).to_be_attached()
     assert page.locator(".echo-wave").first.evaluate("el => el.getAnimations({subtree:true}).length === 0")
+
+    # 首页和筛选区都要完整展示，不能依赖横向滚动或悬停。
+    page.emulate_media(color_scheme="dark")
+    home = page.locator(".specialty-rail")
+    expect(home).to_be_visible()
+    assert home.evaluate("e => e.scrollWidth <= e.clientWidth")
+    page.evaluate("location.hash='#/all'")
+    choices = page.locator('[data-action="set-spec"]')
+    expect(choices.last).to_be_visible()
+    assert choices.count() > 2
+    for width in (320, 390, 768, 1360):
+        page.set_viewport_size({"width": width, "height": 860})
+        assert choices.evaluate_all("""els => els.every(el => {
+          const r = el.getBoundingClientRect();
+          return r.left >= 0 && r.right <= innerWidth && r.width > 0 && el.scrollWidth <= el.clientWidth + 1;
+        })""")
+        assert page.locator(".segmented, .chip-scroll, .direction-grid").evaluate_all(
+            "els=>els.every(el=>el.scrollWidth<=el.clientWidth+1)")
+    choices.last.focus()
+    choices.last.press("Enter")
+    expect(choices.last).to_have_attribute("aria-pressed", "true")
+    expect(choices.last).to_be_focused()
+    assert choices.last.evaluate("""el => {
+      const css = getComputedStyle(el);
+      return css.color !== css.backgroundColor && css.borderRadius === "0px";
+    }""")
     context.close()
 
     mobile = browser.new_context(

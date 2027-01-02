@@ -58,7 +58,7 @@
   const state = {
     meta: null, items: [], itemMap: new Map(), specMap: {}, loading: true, error: '',
     route: { name: 'home' }, filters: { type: 'all', spec: 'all', value: 'all', sort: 'latest', insight: 'all', limit: 14 },
-    bookmarks: new Set(), bookmarkOrder: [], searchOpen: false, searchQuery: '', pollTimer: 0, rafResize: 0,
+    bookmarks: new Set(), bookmarkOrder: [], searchOpen: false, searchQuery: '', pollTimer: 0,
     returnState: null, list: { view: '', page: 0, totalPages: 0, totalItems: 0, version: '', loading: false, error: '' }, listToken: 0,
     home: null, details: new Map(), detailBuckets: new Map(), abstracts: new Map(), abstractBuckets: new Map(),
     catalog: null, catalogMap: null,
@@ -277,7 +277,7 @@
     const saved = {
       hash: location.hash || '#/', scrollY: Math.round(window.scrollY), filters: { ...state.filters },
       page: state.list?.page, unreadOnly: state.unreadOnly, watchLimit: state.watchLimit,
-      target: itemTarget(event.target), rails: $$('[data-edge-scroll]').map(el => el.scrollLeft)
+      target: itemTarget(event.target)
     };
     state.returnState = saved;
     try { history.replaceState({ ...history.state, radarList: saved }, ''); } catch (_) { /* 保留内存中的返回位置 */ }
@@ -310,7 +310,6 @@
     function place() {
       if (state.route !== route || saved.hash !== (location.hash || '#/')) return;
       scrollInstant(saved.scrollY);
-      $$('[data-edge-scroll]').forEach((el, i) => { if (saved.rails?.[i]) el.scrollLeft = saved.rails[i]; });
     }
     place();
     requestAnimationFrame(() => {
@@ -518,22 +517,27 @@
       return ok;
     } catch (err) { state.list.loading = false; state.list.error = err.message || '加载失败'; toast('加载更多失败，请稍后重试'); return false; }
   }
-  async function refreshListView(mutator, scrollTop = false) {
+  async function refreshListView(mutator, trigger) {
     const previous = { ...state.filters };
     if (mutator) mutator();
     if (!state.meta) return;
+    state.filters.limit = 14;
     const previousView = state.list.view; const nextView = computeViewKey();
     const needsFetch = nextView && (nextView !== previousView || previous.value !== state.filters.value || previous.spec !== state.filters.spec || previous.type !== state.filters.type || state.list.version !== (state.meta.site?.data_version || '') || state.list.page === 0);
     if (needsFetch) {
       const token = ++state.routeToken;
       const view = $('#view'); if (view) { view.classList.add('is-refreshing'); view.setAttribute('aria-busy', 'true'); }
       try { await ensureRouteData(true); }
-      catch (_) { if (token === state.routeToken && next.name === 'detail') state.detailError = '详情加载失败'; }
+      catch (_) { if (token === state.routeToken) state.list.error = '加载失败'; }
       if (token !== state.routeToken) return;
-      state.routeLoading = false; render(); view?.classList.remove('is-refreshing'); scrollInstant(0);
-    } else {
-      render({ silent: true });
-      if (scrollTop) scrollInstant(Math.min(window.scrollY, 240));
+      state.routeLoading = false;
+    }
+    const restore = document.activeElement === trigger || document.activeElement === document.body;
+    render({ silent: true });
+    if (restore) {
+      const action = trigger.dataset.action;
+      const active = action === 'reset-filters' ? $('.toolbar [aria-pressed=true]') : $(`[data-action="${action}"][aria-pressed=true]`);
+      active?.focus({ preventScroll: true });
     }
   }
   function updateStatus() {
@@ -687,7 +691,7 @@ function evidenceDimensionsHtml(a) {
       </section>
       ${priorities.length ? `<section class="section"><div class="section-head"><div><h2 class="section-title">${hasHigh ? '近期研究与指南' : '最新证据'}</h2></div><a class="section-link" href="#/all">查看全部${icon('arrowRight', 13)}</a></div><div class="priority-grid">${priorities.map(priorityCard).join('')}</div></section>` : ''}
       <section class="section"><div class="section-head"><div><h2 class="section-title">按学科浏览</h2></div><a class="section-link" href="#/specialties">全部学科${icon('arrowRight', 13)}</a></div>
-        <div class="rail-shell"><button class="rail-control rail-prev" data-action="rail-scroll" data-value="-1" type="button" aria-label="向左查看更多学科" disabled>${icon('chevronRight', 15)}</button><div class="specialty-rail" data-edge-scroll>${allSpecs.map(specCard).join('')}</div><button class="rail-control rail-next" data-action="rail-scroll" data-value="1" type="button" aria-label="向右查看更多学科" disabled>${icon('chevronRight', 15)}</button></div>
+        <nav class="specialty-rail" aria-label="医学学科">${allSpecs.map(specCard).join('')}</nav>
       </section>
       ${(() => { const confItems = home.conferences || []; return confItems.length ? `<section class="section"><div class="section-head"><div><h2 class="section-title">会议报告</h2></div><a class="section-link" href="#/conferences">会议日历${icon('arrowRight', 13)}</a></div><div class="evidence-list">${confItems.map(itemCard).join('')}</div></section>` : ''; })()}
       ${(() => { const insightItems = home.insights || []; return insightItems.length ? `<section class="section"><div class="section-head"><div><h2 class="section-title">新药资讯与临床解读</h2></div><a class="section-link" href="#/insights">查看全部${icon('arrowRight', 13)}</a></div><div class="priority-grid">${insightItems.map(priorityCard).join('')}</div></section>` : ''; })()}
@@ -720,8 +724,8 @@ function evidenceDimensionsHtml(a) {
     const sortSeg = `<div class="segmented" role="group" aria-label="排序方式">${[['latest', '最新'], ['score', '证据价值']].map(([v, l]) => `<button class="seg-btn${f.sort === v ? ' active' : ''}" type="button" data-action="set-sort" data-value="${v}" aria-pressed="${f.sort === v}">${l}</button>`).join('')}</div>`;
     const values = [['all', '全部价值'], ['practice_changing', '可能改变实践'], ['high', '高价值及以上'], ['moderate', '中等价值'], ['low', '有限 / 信息不足']];
     const valChips = values.map(([v, l]) => `<button class="chip${f.value === v ? ' active' : ''}" type="button" data-action="set-value" data-value="${v}" aria-pressed="${f.value === v}">${l}</button>`).join('');
-    const specs = hideSpec ? '' : `<div class="chip-scroll" role="group" aria-label="医学学科">${[['all', '全部学科'], ...(state.meta.specialties || []).filter((s) => s.count > 0).map((s) => [s.id, s.short || s.name])].map(([v, l]) => `<button class="chip${f.spec === v ? ' active' : ''}" type="button" data-action="set-spec" data-value="${v}" aria-pressed="${f.spec === v}">${esc(l)}</button>`).join('')}</div>`;
-    return `<div class="toolbar"><div class="toolbar-row">${typeSeg}<div style="display:flex;gap:7px;flex-wrap:wrap">${sortSeg}</div></div>${specs}<div class="chip-scroll" role="group" aria-label="证据价值筛选">${valChips}</div></div>`;
+    const specs = hideSpec ? '' : `<div class="chip-scroll disciplines" role="group" aria-label="医学学科">${[['all', '全部学科'], ...(state.meta.specialties || []).filter((s) => s.count > 0).map((s) => [s.id, s.short || s.name])].map(([v, l]) => `<button class="chip${f.spec === v ? ' active' : ''}" type="button" data-action="set-spec" data-value="${v}" aria-pressed="${f.spec === v}">${esc(l)}</button>`).join('')}</div>`;
+    return `<div class="toolbar"><div class="toolbar-row">${typeSeg}${sortSeg}</div>${specs}<div class="chip-scroll" role="group" aria-label="证据价值筛选">${valChips}</div></div>`;
   }
   function listPage(title, eyebrow, pageType) {
     const pool = filteredItems(pageType); const visible = state.list.combined ? pool.slice(0, state.filters.limit) : pool;
@@ -996,49 +1000,11 @@ function evidenceDimensionsHtml(a) {
     if (silent) { $$('.view-enter', view).forEach((n) => n.classList.remove('view-enter')); scrollInstant(scrollY); requestAnimationFrame(() => document.documentElement.classList.remove('silent-render')); }
     view.setAttribute('aria-busy', 'false');
     view.classList.remove('is-refreshing');
-    updateChrome(); initRails(view); setupComments(view);
+    updateChrome(); setupComments(view);
     if (!silent) scrollInstant(0);
   }
   function go(hash) { if (location.hash === hash) { render(); } else location.hash = hash; }
 
-  /* ---------- rail auto-pan ---------- */
-  const railUpdaters = [];
-  function initRails(root) {
-    railUpdaters.length = 0;
-    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    $$('[data-edge-scroll]', root).forEach((rail) => {
-      const shell = rail.closest('.rail-shell'); if (!shell) return;
-      const controls = $$('.rail-control', shell); let dir = 0, strength = 0, raf = 0, lastTs = 0, dwellUntil = 0, hover = false;
-      const maxScroll = () => Math.max(0, rail.scrollWidth - rail.clientWidth);
-      const update = () => {
-        const max = maxScroll(), overflow = max > 4, canPrev = overflow && rail.scrollLeft > 2, canNext = overflow && rail.scrollLeft < max - 2;
-        shell.classList.toggle('can-prev', canPrev); shell.classList.toggle('can-next', canNext);
-        controls.forEach((btn) => { const on = Number(btn.dataset.value) < 0 ? canPrev : canNext; btn.disabled = !on; btn.tabIndex = on ? 0 : -1; });
-      };
-      const stop = () => { dir = 0; strength = 0; lastTs = 0; if (raf) cancelAnimationFrame(raf); raf = 0; };
-      const step = (ts) => {
-        raf = 0; if (!rail.isConnected || !dir || !hover || document.hidden) return; if (ts < dwellUntil) { raf = requestAnimationFrame(step); return; }
-        if (!lastTs) lastTs = ts; const dt = Math.min(40, ts - lastTs); lastTs = ts; const max = maxScroll();
-        if ((dir < 0 && rail.scrollLeft <= .5) || (dir > 0 && rail.scrollLeft >= max - .5)) { stop(); update(); return; }
-        const speed = 65 + 580 * Math.pow(strength, 1.35); rail.scrollLeft = Math.max(0, Math.min(max, rail.scrollLeft + dir * speed * dt / 1000)); update(); if (dir) raf = requestAnimationFrame(step);
-      };
-      shell.addEventListener('pointermove', (event) => {
-        if (reduced || event.pointerType === 'touch') return; const rect = rail.getBoundingClientRect(); if (!rect.width) return; hover = true;
-        const x = event.clientX - rect.left, zone = Math.min(72, Math.max(44, rect.width * .11)); let nd = 0, ns = 0;
-        if (x <= zone) { nd = -1; ns = (zone - Math.max(0, x)) / zone; } else if (x >= rect.width - zone) { nd = 1; ns = (Math.min(rect.width, x) - (rect.width - zone)) / zone; }
-        if (nd && nd !== dir) { dwellUntil = performance.now() + 120; lastTs = 0; } dir = nd; strength = Math.max(0, Math.min(1, ns));
-        if (dir) { if (!raf) raf = requestAnimationFrame(step); } else if (raf) { cancelAnimationFrame(raf); raf = 0; } update();
-      });
-      shell.addEventListener('pointerleave', () => { hover = false; stop(); update(); });
-      controls.forEach((btn) => btn.addEventListener('click', () => {
-        const stepBy = Math.max(160, rail.clientWidth * .55, 160); const target = Number(btn.dataset.value) > 0 ? Math.min(maxScroll(), rail.scrollLeft + stepBy) : Math.max(0, rail.scrollLeft - stepBy);
-        if (reduced) { rail.scrollLeft = target; update(); } else rail.scrollTo({ left: target, behavior: 'smooth' });
-      }));
-      rail.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
-      railUpdaters.push(update); requestAnimationFrame(update);
-    });
-  }
-  window.addEventListener('resize', () => { clearTimeout(state.rafResize); state.rafResize = setTimeout(() => railUpdaters.forEach((f) => { try { f(); } catch (_) {} }), 120); });
   function renderMore() {
     const scrollY = window.scrollY; render({ silent: true }); scrollInstant(scrollY);
     requestAnimationFrame(() => { const next = $('[data-action="load-more"]'); if (next) next.focus({ preventScroll: true }); scrollInstant(scrollY); requestAnimationFrame(() => scrollInstant(scrollY)); });
@@ -1097,20 +1063,19 @@ function evidenceDimensionsHtml(a) {
   /* ---------- events ---------- */
   document.addEventListener('click', (event) => {
     const target = event.target;
-    const railBtn = target.closest('[data-action="rail-scroll"]'); if (railBtn) return;
     const actionEl = target.closest('[data-action]');
     rememberListPosition(event);
     if (actionEl) {
       const action = actionEl.dataset.action, value = actionEl.dataset.value;
       if (action === 'bookmark') { event.preventDefault(); toggleBookmark(actionEl); return; }
       if (action === 'retry-bookmarks') { refreshBookmarks(); return; }
-      if (action === 'set-type' && ['all', 'trial', 'guideline', 'conference', 'drug_news', 'commentary', 'research'].includes(value)) { refreshListView(() => { state.filters.type = value; }, true); return; }
-      if (action === 'set-insight' && ['all', 'drug_news', 'tech_blog', 'wechat'].includes(value)) { refreshListView(() => { state.filters.insight = value; }, true); return; }
-      if (action === 'set-spec') { refreshListView(() => { state.filters.spec = value === 'all' || state.specMap[value] ? value : 'all'; }, true); return; }
-      if (action === 'set-value' && ['all', 'practice_changing', 'high', 'moderate', 'low'].includes(value)) { refreshListView(() => { state.filters.value = value; }, true); return; }
-      if (action === 'set-sort' && ['latest', 'score'].includes(value)) { refreshListView(() => { state.filters.sort = value; }, true); return; }
+      if (action === 'set-type' && ['all', 'trial', 'guideline', 'conference', 'drug_news', 'commentary', 'research'].includes(value)) { refreshListView(() => { state.filters.type = value; }, actionEl); return; }
+      if (action === 'set-insight' && ['all', 'drug_news', 'tech_blog', 'wechat'].includes(value)) { refreshListView(() => { state.filters.insight = value; }, actionEl); return; }
+      if (action === 'set-spec') { refreshListView(() => { state.filters.spec = value === 'all' || state.specMap[value] ? value : 'all'; }, actionEl); return; }
+      if (action === 'set-value' && ['all', 'practice_changing', 'high', 'moderate', 'low'].includes(value)) { refreshListView(() => { state.filters.value = value; }, actionEl); return; }
+      if (action === 'set-sort' && ['latest', 'score'].includes(value)) { refreshListView(() => { state.filters.sort = value; }, actionEl); return; }
       if (action === 'load-more') { if (state.list.combined) { state.filters.limit += 24; renderMore(); return; } loadNextPage().then((ok) => { if (ok) renderMore(); }); return; }
-      if (action === 'reset-filters') { refreshListView(() => { resetFilters(); }, true); return; }
+      if (action === 'reset-filters') { refreshListView(() => { resetFilters(); }, actionEl); return; }
       if (action === 'retry-list') { retryRouteList(); return; }
       if (action === 'track') { openSearch(); return; }
       if (action === 'card-abstract') {
