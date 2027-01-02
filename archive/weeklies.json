@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-01T23:30:14Z",
+ "updated_at": "2027-01-02T01:10:15Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-01T23:30:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 375 条；从当前候选池保留的 375 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T01:10:15Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 376 条；从当前候选池保留的 376 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 375,
-    "total_items": 1453,
+    "new_items": 376,
+    "total_items": 1454,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1269,6 +1269,7 @@
    "cebdd58ea458",
    "cebe122dd91f",
    "cebe61e81d07",
+   "cebe81e4e09a",
    "cebe87076eaa",
    "cebfd34ad3d5",
    "cec0433930c0",
@@ -7745,6 +7746,23 @@
     "type": "drug_news",
     "score": 0.0,
     "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "cebe81e4e09a",
+    "title": "胡大一：动脉粥样硬化性心血管病一级预防的五大处方（上）",
+    "original_title": "胡大一：动脉粥样硬化性心血管病一级预防的五大处方（上）",
+    "summary": "该文为微信公众号科普评论，围绕动脉粥样硬化性心血管病一级预防提出运动、营养、戒烟限酒、精神心理/睡眠等“处方”，并强调体重管理、限盐限油限糖、零吸烟及识别焦虑/抑郁相关躯体症状。内容为专家个人观点与经验性建议，未提供系统检索、证据分级或原始研究数据。",
+    "url": "https://mp.weixin.qq.com/s?__biz=MzI0NzY1NzgwNA==&mid=2247531012&idx=1&sn=51370eaed77e12e59d61f37c765622f6",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/cebe81e4e09a",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/cebe81e4e09a.html",
+    "source_name": "微信公众号 · 胡大一谈医说病",
+    "venue": "微信公众号",
+    "published_at": "2027-01-02T00:00:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 25.5,
+    "score_label": "有限证据价值",
     "tags": []
    }
   ]
