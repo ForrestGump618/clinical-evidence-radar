@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T01:20:12Z",
+ "updated_at": "2027-01-02T02:30:15Z",
  "items": {
   "cebe81e4e09a": {
    "title": "胡大一：动脉粥样硬化性心血管病一级预防的五大处方（上）",
@@ -146,6 +146,38 @@
    "clarity_level": "clear",
    "adds_new_evidence": "uncertain"
   },
+  "ced0e78a4620": {
+   "title": "Tunnel Convergence in Anterior Cruciate Ligament Reconstruction Augmented With a Lateral Extra-articular Procedure: A Systematic Review.",
+   "title_zh": "前交叉韧带重建联合外侧关节外手术中的骨隧道汇聚：系统综述",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "The American journal of sports medicine",
+   "nct_id": null,
+   "pmid": "43263923",
+   "doi": "10.1177/03635465261464774",
+   "url": "https://europepmc.org/article/MED/43263923",
+   "evidence_value_score": 60,
+   "clarity_level": "clear",
+   "adds_new_evidence": "uncertain"
+  },
+  "cec53d1164aa": {
+   "title": "Interlaminar full-endoscopic compared with conventional decompression for lumbar spinal stenosis: a multicentre, assessor-blind, randomized controlled trial.",
+   "title_zh": "椎板间全内镜与传统减压治疗腰椎管狭窄：多中心、评估者盲法随机对照等效性试验",
+   "item_type": "research",
+   "specialty_id": "gastroenterology",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "The bone & joint journal",
+   "nct_id": null,
+   "pmid": "43263193",
+   "doi": "10.1302/0301-620x.109b1.bjj-2026-1176.r1",
+   "url": "https://europepmc.org/article/MED/43263193",
+   "evidence_value_score": 78,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
+  },
   "cebdd58ea458": {
    "title": "Amikacin liposome inhalation suspension in newly diagnosed Mycobacterium avium complex lung disease: a phase 3b, double-blind, randomized clinical trial (ENCORE).",
    "title_zh": "阿米卡星脂质体吸入混悬液治疗新诊断鸟分枝杆菌复合群肺病：3b期双盲随机临床试验（ENCORE）",
@@ -161,6 +193,22 @@
    "evidence_value_score": 78,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ceb467b8305a": {
+   "title": "Return-to-Sport Outcomes After Hook of Hamate Excision in Baseball Players: A Systematic Review.",
+   "title_zh": "棒球运动员钩骨钩切除术后重返运动结局：系统综述",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "The American journal of sports medicine",
+   "nct_id": null,
+   "pmid": "43263913",
+   "doi": "10.1177/03635465261480903",
+   "url": "https://europepmc.org/article/MED/43263913",
+   "evidence_value_score": 40,
+   "clarity_level": "clear",
+   "adds_new_evidence": "uncertain"
   },
   "ceb3d1ecdae3": {
    "title": "The Effects of Exercise on Glucose Homeostasis and Circulating Tumor DNA in Colorectal Cancer: A Randomized Trial.",
@@ -258,6 +306,38 @@
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
   },
+  "ce9bf5fd8553": {
+   "title": "Effectiveness of High-Intensity Neuromuscular Electrical Stimulation and Eccentric Exercise on Quadriceps Strength Following Anterior Cruciate Ligament Reconstruction: Results From the MiACLR Trial.",
+   "title_zh": "高强度神经肌肉电刺激联合离心运动对ACLR后股四头肌力量的影响：MiACLR试验结果",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "The Journal of orthopaedic and sports physical therapy",
+   "nct_id": null,
+   "pmid": "43263951",
+   "doi": "10.2519/jospt.2026.14226",
+   "url": "https://europepmc.org/article/MED/43263951",
+   "evidence_value_score": 58,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
+  },
+  "ce98a90cbea1": {
+   "title": "How Effective Is Resistance Training as a Treatment for Low Back Pain? A Systematic Review With Meta-Analysis of Randomized Controlled Trials.",
+   "title_zh": "抗阻训练治疗下背痛的有效性：随机对照试验的系统评价与Meta分析",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "The Journal of orthopaedic and sports physical therapy",
+   "nct_id": null,
+   "pmid": "43263954",
+   "doi": "10.2519/jospt.2026.14184",
+   "url": "https://europepmc.org/article/MED/43263954",
+   "evidence_value_score": 58,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
+  },
   "ce983c99c044": {
    "title": "Is Age a Barrier to Primary Debulking Surgery in Octogenarians With Ovarian Cancer? A Systematic Review.",
    "title_zh": "年龄是80岁以上卵巢癌患者初次肿瘤细胞减灭术的障碍吗？一项系统综述",
@@ -290,6 +370,22 @@
    "clarity_level": "clear",
    "adds_new_evidence": "yes"
   },
+  "ce8dd6a471d5": {
+   "title": "Blood Flow Restriction Therapy Does Not Improve Quadriceps Strength After Anterior Cruciate Ligament Reconstruction With a Quadriceps Tendon Autograft: A Randomized Controlled Trial.",
+   "title_zh": "血流限制疗法不能改善股四头肌腱自体移植ACL重建后的股四头肌力量：一项随机对照试验",
+   "item_type": "research",
+   "specialty_id": "surgery_critical",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "The American journal of sports medicine",
+   "nct_id": null,
+   "pmid": "43263928",
+   "doi": "10.1177/03635465261504215",
+   "url": "https://europepmc.org/article/MED/43263928",
+   "evidence_value_score": 60,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
   "ce88f5d805cd": {
    "title": "A First-In-Human Study to Evaluate the Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of Elunetirom, a Brain-Targeting Thyromimetic.",
    "title_zh": "Elunetirom（一种脑靶向甲状腺素类似物）的安全性、耐受性、药代动力学和药效学首次人体研究",
@@ -305,6 +401,22 @@
    "evidence_value_score": 28,
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
+  },
+  "ce82cfd67ee7": {
+   "title": "Is robotic arm-assisted knee arthroplasty cost-effective? : evidence from the RACER-Knee trial.",
+   "title_zh": "机器人辅助膝关节置换是否具有成本效果？来自RACER-Knee试验的证据",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "The bone & joint journal",
+   "nct_id": null,
+   "pmid": "43263186",
+   "doi": "10.1302/0301-620x.109b1.bjj-2026-0593.r1",
+   "url": "https://europepmc.org/article/MED/43263186",
+   "evidence_value_score": 74,
+   "clarity_level": "clear",
+   "adds_new_evidence": "yes"
   },
   "ce6fa2c09c5f": {
    "title": "Cytomegalovirus-Associated Immune-Mediated Haemolytic Anaemia: A Systematic Review of Diagnostic Phenotypes, Clinical Characteristics, Treatment, and Outcomes.",
@@ -337,6 +449,22 @@
    "evidence_value_score": 62,
    "clarity_level": "moderate",
    "adds_new_evidence": "yes"
+  },
+  "ce671b675fe3": {
+   "title": "Treatment‑Stratified Predictors of Functional Outcome in Mild‑to‑Moderate Ischemic Stroke Receiving Dual Versus Mono Antiplatelet Therapy: A Secondary Analysis of the ATAMIS Study.",
+   "title_zh": "接受双联与单联抗血小板治疗的轻中度缺血性卒中患者功能结局的治疗分层预测因素：ATAMIS研究二次分析",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "Brain and behavior",
+   "nct_id": null,
+   "pmid": "43263759",
+   "doi": "10.1002/brb3.72064",
+   "url": "https://europepmc.org/article/MED/43263759",
+   "evidence_value_score": 40,
+   "clarity_level": "moderate",
+   "adds_new_evidence": "uncertain"
   },
   "ce626a10fb55": {
    "title": "Carcinoid heart disease surgery in the modern era: A systematic review and meta-regression.",
@@ -434,6 +562,22 @@
    "clarity_level": "moderate",
    "adds_new_evidence": "uncertain"
   },
+  "ce2d3a0c945e": {
+   "title": "A Randomized Controlled Trial of Repetitive Transcranial Magnetic Stimulation Combined With Acupuncture for Bell's Facial Palsy.",
+   "title_zh": "重复经颅磁刺激联合针刺治疗Bell面瘫的随机对照试验",
+   "item_type": "research",
+   "specialty_id": "general",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "Brain and behavior",
+   "nct_id": null,
+   "pmid": "43263767",
+   "doi": "10.1002/brb3.72020",
+   "url": "https://europepmc.org/article/MED/43263767",
+   "evidence_value_score": 40,
+   "clarity_level": "unclear",
+   "adds_new_evidence": "uncertain"
+  },
   "ce2c07aadfb4": {
    "title": "A Bayesian Network Meta-Analysis on Treatment-Emergent Insomnia Associated With Antipsychotic Use in Schizophrenia Patients: Stratified by Disease Stage and Treatment Duration.",
    "title_zh": "抗精神病药相关治疗中出现失眠的贝叶斯网络荟萃分析：按疾病分期与治疗持续时间分层",
@@ -448,6 +592,22 @@
    "url": "https://europepmc.org/article/MED/43253005",
    "evidence_value_score": 62,
    "clarity_level": "moderate",
+   "adds_new_evidence": "yes"
+  },
+  "ce29309ba95a": {
+   "title": "Radiographic Definition of Borderline Hip Dysplasia Lacks Consensus Across the Literature: A Systematic Review of 153 Studies.",
+   "title_zh": "临界性髋关节发育不良的影像学定义在文献中缺乏共识：153项研究的系统评价",
+   "item_type": "research",
+   "specialty_id": "orthopedics",
+   "published_at": "2027-01-01T00:00:00Z",
+   "first_seen_at": "2027-01-02T02:30:15Z",
+   "organization": "The American journal of sports medicine",
+   "nct_id": null,
+   "pmid": "43263916",
+   "doi": "10.1177/03635465261486624",
+   "url": "https://europepmc.org/article/MED/43263916",
+   "evidence_value_score": 60,
+   "clarity_level": "clear",
    "adds_new_evidence": "yes"
   },
   "ce217bf40617": {
