@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T16:50:13Z",
+ "updated_at": "2027-01-02T17:40:15Z",
  "items": {
   "ce2f03356387": {
    "title": "上海市药品监督管理局关于全面开展医疗器械临床试验方案前置咨询服务有关事项的通告",
@@ -1313,6 +1313,22 @@
    "evidence_value_score": 8,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce6aca5296f0": {
+   "title": "Sex differences in cancer prevention and patient perceptions among people aging with HIV",
+   "title_zh": "HIV感染者老龄化过程中的癌症预防与患者认知的性别差异",
+   "item_type": "research",
+   "specialty_id": "public_health",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2026-12-17T05:40:11Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s44294-026-00170-7",
+   "url": "https://www.nature.com/articles/s44294-026-00170-7",
+   "evidence_value_score": 10,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ce62778a2545": {
    "title": "Implementation of remote patient monitoring for hypertension: a secondary analysis from electronic health record data",
@@ -21777,22 +21793,6 @@
    "evidence_value_score": 30,
    "clarity_level": "unclear",
    "adds_new_evidence": "no"
-  },
-  "ce6aca5296f0": {
-   "title": "Sex differences in cancer prevention and patient perceptions among people aging with HIV",
-   "title_zh": "HIV感染老龄化人群癌症预防与患者感知的性别差异",
-   "item_type": "research",
-   "specialty_id": "public_health",
-   "published_at": "2026-11-17T00:00:00Z",
-   "first_seen_at": "2026-12-17T05:40:11Z",
-   "organization": "nature",
-   "nct_id": null,
-   "pmid": null,
-   "doi": "10.1038/s44294-026-00170-7",
-   "url": "https://www.nature.com/articles/s44294-026-00170-7",
-   "evidence_value_score": 10,
-   "clarity_level": "pending",
-   "adds_new_evidence": "uncertain"
   },
   "ce27c0539863": {
    "title": "Imaging for localizing and therapeutic management of primary aldosteronism: the primary aldosteronism imaging outcome consensus.",

@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-02T16:50:24Z",
+"updated_at": "2027-01-02T17:40:27Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -11953,31 +11953,59 @@
 }
 },
 "ce6aca5296f0": {
-"hash": "d28e28da3814dbbc",
+"hash": "cd22e21660d08090",
 "status": "ai",
 "assessment": {
 "status": "ai",
-"title_zh": "HIV感染老龄化人群癌症预防与患者感知的性别差异",
-"summary_zh": "该条目仅提供论文题名与发表信息，主题为HIV感染老龄化人群中癌症预防及患者感知的性别差异。无摘要，无法获知研究设计、样本量、结局和结果。",
+"title_zh": "HIV感染者老龄化过程中的癌症预防与患者认知的性别差异",
+"summary_zh": "该条目为 npj Women's Health（Nature Portfolio）在线发表的研究，仅提供题名与DOI，摘要正文缺失。题名提示研究关注HIV感染者老龄化人群在癌症预防及患者认知方面的性别差异。由于无研究设计、样本量、结局数据等信息，无法评估其方法与结果。",
 "clarity_level": "pending",
-"clarity_reason_zh": "仅有题名和发表信息，无摘要或结果，无法判断研究结果和推荐明确性。",
+"clarity_reason_zh": "仅有题名与期刊信息，无摘要正文、研究设计、样本与结果，无法判断结论明确性。",
 "evidence_value_level": "insufficient",
 "evidence_value_score": 10,
-"evidence_value_reason_zh": "信息不足以评估研究设计、样本和临床结局，无法形成循证价值判断。",
+"evidence_value_reason_zh": "缺少摘要与任何结果数据，无法评估方法学质量与证据强度，仅能确认其为期刊研究条目。",
 "adds_new_evidence": "uncertain",
-"new_evidence_reason_zh": "仅有题名，无法判断是否提供新的临床证据。",
+"new_evidence_reason_zh": "题名提示可能涉及HIV老龄化人群癌症预防的性别差异，但无结果信息，无法判断是否相对既往证据有增量。",
 "key_points": [
-"主题涉及HIV老龄化人群癌症预防的性别差异",
-"仅有题名，无摘要",
-"研究设计与结果不可得"
+"期刊研究条目，发表于 npj Women's Health（Nature Portfolio）",
+"题名指向HIV感染者老龄化人群癌症预防与患者认知的性别差异",
+"摘要正文缺失，无研究设计与结果信息"
 ],
 "limitations": [
-"无摘要和结果信息",
-"无法评估样本、设计及结局",
-"不能判断临床实践影响"
+"仅有题名与DOI，无摘要、方法、样本量与结局数据",
+"无法判断研究类型（横断面/队列/定性等）与偏倚风险",
+"不能据此形成任何临床或指南层面的结论"
 ],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与方法学描述，无法评估研究设计、样本量与偏倚控制。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "无结局与效应量信息，无法评估对临床实践的影响。"
+},
+"incremental_value": {
+"score": null,
+"reason": "题名提示性别差异主题，但无结果，无法判断相对既往证据的增量。"
+},
+"applicability": {
+"score": null,
+"reason": "未提供人群纳入标准、地区与场景信息，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无干预与安全性数据，获益风险无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
 "model": "deepseek-flash",
-"assessed_at": "2026-12-17T05:41:25Z"
+"assessed_at": "2027-01-02T17:40:27Z"
 }
 },
 "ce1f9efbaa21": {
