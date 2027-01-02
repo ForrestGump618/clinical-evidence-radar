@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T14:30:14Z",
+ "updated_at": "2027-01-02T16:20:11Z",
  "items": {
   "cebe81e4e09a": {
    "title": "胡大一：动脉粥样硬化性心血管病一级预防的五大处方（上）",
@@ -774,7 +774,7 @@
    "title": "Diagnostics to detect Dracunculus medinensis analytes in biospecimens in the last mile of disease eradication: The impacts of diagnostic accuracy, deployment protocol and tethering compliance",
    "title_zh": "麦地那龙线虫根除最后阶段生物标本诊断：诊断准确性、部署方案与拴养依从性的影响",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "public_health",
    "published_at": "2026-12-31T14:00:00Z",
    "first_seen_at": "2026-12-31T20:30:18Z",
    "organization": "PLOS",
@@ -1297,6 +1297,22 @@
    "evidence_value_score": 8,
    "clarity_level": "pending",
    "adds_new_evidence": "no"
+  },
+  "ce62778a2545": {
+   "title": "Implementation of remote patient monitoring for hypertension: a secondary analysis from electronic health record data",
+   "title_zh": "高血压远程患者监测的实施：基于电子健康记录数据的二次分析",
+   "item_type": "research",
+   "specialty_id": "cardiology",
+   "published_at": "2026-12-30T00:00:00Z",
+   "first_seen_at": "2027-01-02T16:20:11Z",
+   "organization": "nature",
+   "nct_id": null,
+   "pmid": null,
+   "doi": "10.1038/s41746-026-03312-y",
+   "url": "https://www.nature.com/articles/s41746-026-03312-y",
+   "evidence_value_score": 12,
+   "clarity_level": "pending",
+   "adds_new_evidence": "uncertain"
   },
   "ce5d44b66173": {
    "title": "Recombinant lactoferrin preserves ferritin levels but does not improve endurance performance in healthy active adults.",
@@ -20454,7 +20470,7 @@
    "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
    "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
    "item_type": "research",
-   "specialty_id": "infectious",
+   "specialty_id": "pediatrics",
    "published_at": "2026-12-04T23:30:02Z",
    "first_seen_at": "2026-12-24T00:30:36Z",
    "organization": "The Lancet",
@@ -22422,7 +22438,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "endocrinology",
+   "specialty_id": "gastroenterology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",

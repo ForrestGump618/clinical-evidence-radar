@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-02T02:30:56Z",
+"updated_at": "2027-01-02T16:20:25Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -68935,6 +68935,62 @@
 "provider": "deepseek",
 "model": "deepseek-flash",
 "assessed_at": "2027-01-02T02:30:56Z"
+}
+},
+"ce62778a2545": {
+"hash": "4374e78bc8a82aff",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "高血压远程患者监测的实施：基于电子健康记录数据的二次分析",
+"summary_zh": "该条目为 npj Digital Medicine 在线发表的研究，标题提示为基于电子健康记录（EHR）数据的二次分析，评估高血压远程患者监测（RPM）的实施情况。输入中仅有题名与期刊/DOI 信息，摘要正文缺失，无法获知研究设计细节、样本量、结局指标或结果。",
+"clarity_level": "pending",
+"clarity_reason_zh": "仅有题名与发表信息，无摘要正文、无结果数据，无法判断结论明确性。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 12,
+"evidence_value_reason_zh": "仅有题名，缺少研究设计、样本、对照与结局信息，无法评估方法学质量与证据强度；二次分析设计本身也提示为观察性/实施性证据而非干预性试验。",
+"adds_new_evidence": "uncertain",
+"new_evidence_reason_zh": "题名提示为实施层面的二次分析，可能提供 RPM 落地情况的描述性证据，但因无摘要与结果，无法判断是否相对既有 RPM 证据有实质增量。",
+"key_points": [
+"题名提示为高血压远程患者监测实施的 EHR 二次分析",
+"发表于 npj Digital Medicine（Nature Portfolio），DOI 10.1038/s41746-026-03312-y",
+"输入未提供摘要正文与任何结果数据"
+],
+"limitations": [
+"摘要正文缺失，仅有题名，无法评估研究设计与结局",
+"二次分析/EHR 数据存在选择偏倚与数据质量依赖，具体程度未知",
+"无对照与效应量信息，不能据此推断 RPM 的疗效或临床获益"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "无摘要与全文，研究设计、样本量、混杂控制均未知，无法评分。"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "无结果数据，证据确定性无法判断。"
+},
+"clinical_impact": {
+"score": null,
+"reason": "题名仅涉及实施情况，未提供对临床实践影响的任何数据。"
+},
+"incremental_value": {
+"score": null,
+"reason": "无法与既有 RPM 证据比较，增量价值未知。"
+},
+"applicability": {
+"score": null,
+"reason": "目标人群、机构类型与医疗体系背景均未描述，适用性未知。"
+},
+"benefit_risk": {
+"score": null,
+"reason": "无获益与风险数据，无法评估。"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-02T16:20:25Z"
 }
 }
 }

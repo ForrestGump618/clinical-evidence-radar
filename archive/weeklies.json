@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T14:30:14Z",
+ "updated_at": "2027-01-02T16:20:11Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T14:30:14Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 386 条；从当前候选池保留的 386 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T16:20:11Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 387 条；从当前候选池保留的 387 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 386,
-    "total_items": 1464,
+    "new_items": 387,
+    "total_items": 1465,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1146,6 +1146,7 @@
    "ce6047aa4dad",
    "ce6128865987",
    "ce626a10fb55",
+   "ce62778a2545",
    "ce62e0ebbf59",
    "ce6479d698ca",
    "ce6517bcb1dd",
@@ -7943,6 +7944,23 @@
     "type": "research",
     "score": 63.5,
     "score_label": "中等证据价值",
+    "tags": []
+   },
+   {
+    "id": "ce62778a2545",
+    "title": "高血压远程患者监测的实施：基于电子健康记录数据的二次分析",
+    "original_title": "Implementation of remote patient monitoring for hypertension: a secondary analysis from electronic health record data",
+    "summary": "该条目为 npj Digital Medicine 在线发表的研究，标题提示为基于电子健康记录（EHR）数据的二次分析，评估高血压远程患者监测（RPM）的实施情况。输入中仅有题名与期刊/DOI 信息，摘要正文缺失，无法获知研究设计细节、样本量、结局指标或结果。",
+    "url": "https://www.nature.com/articles/s41746-026-03312-y",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce62778a2545",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce62778a2545.html",
+    "source_name": "npj Digital Medicine · Nature Portfolio",
+    "venue": "npj Digital Medicine · Nature Portfolio",
+    "published_at": "2026-12-30T00:00:00Z",
+    "group": "研究证据",
+    "type": "research",
+    "score": 1.5,
+    "score_label": "信息不足",
     "tags": []
    }
   ]
