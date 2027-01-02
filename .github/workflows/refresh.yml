@@ -53,6 +53,13 @@ jobs:
           CE_ASSESS_LIMIT: "24"
       - name: Minify static assets
         run: npx --yes esbuild@0.28.1 web/assets/app.js web/assets/app.css web/assets/search.js --outdir=dist/assets --minify --charset=utf8 --target=es2022
+      - name: Version scripts and styles by their published content
+        run: |
+          for asset in app.css app.js; do
+            version=$(sha256sum "dist/assets/$asset" | cut -c1-16)
+            sed -i "s|assets/$asset?v=20270102pixel|assets/$asset?v=$version|g" dist/index.html
+            grep -Fq "assets/$asset?v=$version" dist/index.html
+          done
       - name: Check generated site
         run: |
           test -s dist/index.html
