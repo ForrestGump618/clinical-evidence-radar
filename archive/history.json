@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T01:10:15Z",
+ "updated_at": "2027-01-02T01:20:12Z",
  "items": {
   "cebe81e4e09a": {
    "title": "胡大一：动脉粥样硬化性心血管病一级预防的五大处方（上）",
@@ -614,7 +614,7 @@
    "title": "Diagnostics to detect Dracunculus medinensis analytes in biospecimens in the last mile of disease eradication: The impacts of diagnostic accuracy, deployment protocol and tethering compliance",
    "title_zh": "麦地那龙线虫根除最后阶段生物标本诊断：诊断准确性、部署方案与拴养依从性的影响",
    "item_type": "research",
-   "specialty_id": "public_health",
+   "specialty_id": "infectious",
    "published_at": "2026-12-31T14:00:00Z",
    "first_seen_at": "2026-12-31T20:30:18Z",
    "organization": "PLOS",
@@ -20294,7 +20294,7 @@
    "title": "[Correspondence] TORCH to ACTORS: rethinking the acronym for congenital infections",
    "title_zh": "【通讯】从TORCH到ACTORS：重新思考先天性感染的缩写",
    "item_type": "research",
-   "specialty_id": "pediatrics",
+   "specialty_id": "infectious",
    "published_at": "2026-12-04T23:30:02Z",
    "first_seen_at": "2026-12-24T00:30:36Z",
    "organization": "The Lancet",
@@ -22262,7 +22262,7 @@
    "title": "Hepatic ALP links intestinal stem-cell fate to dysglycemia in fatty liver",
    "title_zh": "肝脏ALP将肠道干细胞命运与脂肪肝血糖异常相联系（作者回复）",
    "item_type": "research",
-   "specialty_id": "gastroenterology",
+   "specialty_id": "endocrinology",
    "published_at": "2026-11-03T00:00:00Z",
    "first_seen_at": "2026-12-29T18:00:21Z",
    "organization": "Cell Press",
