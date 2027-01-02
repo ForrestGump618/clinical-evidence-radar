@@ -1,6 +1,6 @@
 {
  "schema": "weekly-archive-v2",
- "updated_at": "2027-01-02T16:30:17Z",
+ "updated_at": "2027-01-02T16:50:13Z",
  "reports": {
   "2026-W53": {
    "schema": "weekly-report-v1",
@@ -14,11 +14,11 @@
    "date_range": "2026-12-28 — 2027-01-03",
    "start_date": "2026-12-28",
    "end_date": "2027-01-03",
-   "generated_at": "2027-01-02T16:30:17Z",
-   "overview": "2026-12-28 至 2027-01-03，本周累计收录 387 条；从当前候选池保留的 387 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
+   "generated_at": "2027-01-02T16:50:13Z",
+   "overview": "2026-12-28 至 2027-01-03，本周累计收录 388 条；从当前候选池保留的 388 条中选取 16 条，覆盖 4 个学科与证据类型，整理 0 个多来源事件。",
    "stats": {
-    "new_items": 387,
-    "total_items": 1465,
+    "new_items": 388,
+    "total_items": 1466,
     "selected_items": 16,
     "groups": 4,
     "events": 0,
@@ -1070,6 +1070,7 @@
    "ce2e5f7f711d",
    "ce2e8f84a624",
    "ce2e959a510d",
+   "ce2f03356387",
    "ce2fdb102d10",
    "ce30e6e335a7",
    "ce31c6e0ac6d",
@@ -7960,6 +7961,23 @@
     "group": "研究证据",
     "type": "research",
     "score": 1.5,
+    "score_label": "信息不足",
+    "tags": []
+   },
+   {
+    "id": "ce2f03356387",
+    "title": "上海市药品监督管理局关于全面开展医疗器械临床试验方案前置咨询服务有关事项的通告",
+    "original_title": "上海市药品监督管理局关于全面开展医疗器械临床试验方案前置咨询服务有关事项的通告",
+    "summary": "上海市药监局发布通告，自2027年1月1日起对本市未纳入创新医疗器械特别审查程序的第三类医疗器械（含体外诊断试剂）开展临床试验方案前置咨询服务，申请人可自愿申请，经市局初核后报送国家药监局器审中心。该通告属监管程序性文件，不涉及任何疗效或安全性结果。",
+    "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490941&idx=1&sn=c1051b53d5afd5cd73993339842d7cbe",
+    "app_url": "https://forrestgump618.github.io/clinical-evidence-radar/#/item/ce2f03356387",
+    "static_url": "https://forrestgump618.github.io/clinical-evidence-radar/items/ce2f03356387.html",
+    "source_name": "微信公众号 · 上海器审",
+    "venue": "微信公众号",
+    "published_at": "2027-01-02T00:50:00Z",
+    "group": "新药、监管与解读",
+    "type": "commentary",
+    "score": 0.0,
     "score_label": "信息不足",
     "tags": []
    }

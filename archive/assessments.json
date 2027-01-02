@@ -1,6 +1,6 @@
 {
 "version": 1,
-"updated_at": "2027-01-02T16:20:25Z",
+"updated_at": "2027-01-02T16:50:24Z",
 "items": {
 "cee6c2e83638": {
 "hash": "2ce8cbfb45999a28",
@@ -68991,6 +68991,62 @@
 "provider": "deepseek",
 "model": "deepseek-flash",
 "assessed_at": "2027-01-02T16:20:25Z"
+}
+},
+"ce2f03356387": {
+"hash": "b903ba31874d4f48",
+"status": "ai",
+"assessment": {
+"status": "ai",
+"title_zh": "上海市药品监督管理局关于全面开展医疗器械临床试验方案前置咨询服务有关事项的通告",
+"summary_zh": "上海市药监局发布通告，自2027年1月1日起对本市未纳入创新医疗器械特别审查程序的第三类医疗器械（含体外诊断试剂）开展临床试验方案前置咨询服务，申请人可自愿申请，经市局初核后报送国家药监局器审中心。该通告属监管程序性文件，不涉及任何疗效或安全性结果。",
+"clarity_level": "clear",
+"clarity_reason_zh": "通告明确了适用范围（本市第三类医疗器械、未纳入创新特别审查程序）、启动时间（2027年1月1日）、自愿申请性质、初核与报送流程及资料要求，程序性内容表述清晰。",
+"evidence_value_level": "insufficient",
+"evidence_value_score": 10,
+"evidence_value_reason_zh": "该文件为监管服务流程通告，不含研究设计、样本、结局数据或系统评价，无法提供临床疗效或安全性证据，循证价值不适用。",
+"adds_new_evidence": "no",
+"new_evidence_reason_zh": "通告仅规定临床试验方案前置咨询的行政程序，未报告任何试验结果或临床数据，不构成新增循证医学证据。",
+"key_points": [
+"自2027年1月1日起，上海市药监局对未纳入创新特别审查程序的第三类医疗器械开展临床试验方案前置咨询服务",
+"申请为自愿性质，市局初核后符合要求的报送国家药监局器审中心",
+"申请人须确认产品已定型、完成必要非临床研究，并保证资料真实完整可追溯"
+],
+"limitations": [
+"属监管程序性通告，不含任何临床结果或疗效比较数据",
+"转载自微信公众号，非同行评议文献，仅作监管动态线索",
+"不涉及具体产品，无法评估对临床实践或患者获益风险的影响"
+],
+"evidence_dimensions": {
+"methodology_quality": {
+"score": null,
+"reason": "非研究性文件，无研究设计、样本或统计方法可评估"
+},
+"certainty_of_evidence": {
+"score": null,
+"reason": "不涉及疗效或安全性结论，证据确定性不适用"
+},
+"clinical_impact": {
+"score": null,
+"reason": "仅规范临床试验方案咨询流程，未提供可评估临床影响的结局数据"
+},
+"incremental_value": {
+"score": null,
+"reason": "属行政程序安排，与既有临床证据体系无直接增量关系"
+},
+"applicability": {
+"score": null,
+"reason": "适用对象为上海市注册申请人的第三类医疗器械，非患者人群，临床适用性不适用"
+},
+"benefit_risk": {
+"score": null,
+"reason": "未报告任何获益或风险数据，无法评估"
+}
+},
+"assessment_version": 2,
+"provider": "deepseek",
+"model": "deepseek-flash",
+"assessed_at": "2027-01-02T16:50:24Z"
 }
 }
 }

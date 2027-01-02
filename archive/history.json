@@ -1,7 +1,23 @@
 {
  "version": 1,
- "updated_at": "2027-01-02T16:30:17Z",
+ "updated_at": "2027-01-02T16:50:13Z",
  "items": {
+  "ce2f03356387": {
+   "title": "上海市药品监督管理局关于全面开展医疗器械临床试验方案前置咨询服务有关事项的通告",
+   "title_zh": "上海市药品监督管理局关于全面开展医疗器械临床试验方案前置咨询服务有关事项的通告",
+   "item_type": "commentary",
+   "specialty_id": "general",
+   "published_at": "2027-01-02T00:50:00Z",
+   "first_seen_at": "2027-01-02T16:50:13Z",
+   "organization": "上海器审",
+   "nct_id": null,
+   "pmid": null,
+   "doi": null,
+   "url": "https://mp.weixin.qq.com/s?__biz=Mzg4NTUyNzAxMA==&mid=2247490941&idx=1&sn=c1051b53d5afd5cd73993339842d7cbe",
+   "evidence_value_score": 10,
+   "clarity_level": "clear",
+   "adds_new_evidence": "no"
+  },
   "cebe81e4e09a": {
    "title": "胡大一：动脉粥样硬化性心血管病一级预防的五大处方（上）",
    "title_zh": "胡大一：动脉粥样硬化性心血管病一级预防的五大处方（上）",
